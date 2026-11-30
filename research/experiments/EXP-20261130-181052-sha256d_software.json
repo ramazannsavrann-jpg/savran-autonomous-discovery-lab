@@ -1,0 +1,54 @@
+{
+ "id": "EXP-20261130-181052-sha256d_software",
+ "experiment": "sha256d_software",
+ "project": "virtual-chip",
+ "params": {
+  "hashes": 200000
+ },
+ "fingerprint": "203c967192e1e67f",
+ "started": "2026-11-30T18:10:52+00:00",
+ "limits": {
+  "timeout_seconds": 60,
+  "memory_mb": 256
+ },
+ "environment": {
+  "python": "3.12.16",
+  "machine": "x86_64",
+  "system": "Linux",
+  "cpus": 4,
+  "runner": "github-actions"
+ },
+ "status": "ok",
+ "metrics": {
+  "naive_hashes_per_s": 1041282,
+  "midstate_hashes_per_s": 1118835,
+  "midstate_speedup": 1.074,
+  "label": "SW"
+ },
+ "correct": true,
+ "notes": "genesis hash ve midstate eşdeğerliği kontrol edildi",
+ "wall_seconds": 0.3709,
+ "peak_rss_mb": 17.8,
+ "comparison": {
+  "previous_id": "EXP-20261130-171021-sha256d_software",
+  "same_params": true,
+  "same_fingerprint": true,
+  "delta": {
+   "naive_hashes_per_s": {
+    "previous": 1178751,
+    "current": 1041282,
+    "change_pct": -11.66
+   },
+   "midstate_hashes_per_s": {
+    "previous": 1204034,
+    "current": 1118835,
+    "change_pct": -7.08
+   },
+   "midstate_speedup": {
+    "previous": 1.021,
+    "current": 1.074,
+    "change_pct": 5.19
+   }
+  }
+ }
+}
