@@ -68,3 +68,11 @@ def test_runner_executes_allowlisted_module(lab):
     rec = runner.run(lab, "sha256d_rounds", {"nonces": 40, "start": s.GENESIS_NONCE - 20})
     assert rec["status"] == "ok", rec.get("error")
     assert rec["project"] == "virtual-chip"
+
+
+def test_python_constant_matches_lean_proof():
+    # formal/SHA256EarlyReject.lean: NEED = 2753508071 = 2^32 − IV7 (Lean'de kanıtlandı)
+    from conftest import ROOT
+    lean = (ROOT / "formal" / "SHA256EarlyReject.lean").read_text(encoding="utf-8")
+    assert "def NEED : Nat := 2753508071" in lean and "def IV7 : Nat := 1541459225" in lean
+    assert s.NEED_E61 == 2753508071 and s.IV[7] == 1541459225

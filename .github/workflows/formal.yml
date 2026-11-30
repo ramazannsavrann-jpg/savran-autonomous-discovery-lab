@@ -1,0 +1,41 @@
+name: formal
+
+on:
+  push:
+    branches-ignore: ["istek/**"]
+    paths: ["formal/**", ".github/workflows/formal.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: formal-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lean araç zinciri (resmî elan; sürüm formal/lean-toolchain ile sabit)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none --no-modify-path
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Kaçak ispat yok (sorry / admit / axiom)
+        working-directory: formal
+        run: |
+          if grep -nE '\b(sorry|admit)\b|^\s*axiom\b' *.lean; then
+            echo "REDDEDİLDİ: tamamlanmamış ispat ya da yeni aksiyom" >&2
+            exit 1
+          fi
+      - name: İspatları denetle
+        working-directory: formal
+        run: |
+          lean --version
+          for f in *.lean; do
+            echo "== $f"
+            lean "$f"
+          done
