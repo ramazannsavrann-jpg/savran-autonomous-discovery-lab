@@ -103,10 +103,28 @@ Doğrulama:
   Sonuç bot commit'i `609615b` ile dala yazıldı. Bir URL reddedildiği için iş bilinçli olarak "failure" gösterir.
 - Test dalları `istek/kapsam-denemesi` ve `istek/ilk-deneme` örnek olarak duruyor; silinebilir.
 
+## 2026-11-30 — Araştırma motoru genişletmesi, ilk hipotez, ilk formal ispat (PR #4–#9)
+
+| PR | İş | GitHub'da gerçek sonuç |
+|---|---|---|
+| #4 | Kaynaklar: OpenAlex (atıflı), Zenodo, Hugging Face, resmî RSS/Atom (RISC-V, NIST, RFC, HF/OpenAI/DeepMind/Google Research, MIT, Quanta) | tam tarama 60 istek, 1280 kayıt, 401 yeni, 156 ilgisiz akış girdisi elendi, 0 hata |
+| #5 | Rakip/alternatif takibi: 20 teknoloji (GitHub + HF), günlük ölçüm, haftalık karşılaştırma | 36 istek, 0 hata; arşivlenmişler (AutoGen, Lava, cgminer) yakalandı |
+| #6 | Algoritma fırsatı: nicel iddia çıkarımı (×, %, times), karmaşıklık, yenilik, açık kod, atıf → açıklanabilir puan; `research/proposals/` deney önerileri | gerçek veride 37 fırsat, 12 öneri (sınıf E) |
+| #7 | Tekrarlı ölçüm istatistiği (n, sd, CV, gerileme), keşif kapısı; tekrar engeli artık ortam başına 3 ölçümden sonra | Actions n=3: midstate 1,119 ± 0,068 (CV %6,1) kararlı; elek 2,13 ± 0,22 (CV %10,1) kararsız |
+| #8 | **H-virtual-chip-001** + `sha256d_rounds` deneyi | tur/nonce 192 → 128 → 125 → 122,002 (−%36,46; midstate'e göre −%4,69), CV %0; saf Python süre kazancı gösterilemedi (1,04 ± 0,10) |
+| #9 | **Lean 4**: `formal/SHA256EarlyReject.lean` — h64 = e61, erken red hiçbir geçerli nonce'u atmaz; `formal` workflow | Lean 4.36.0 Actions'ta derledi; negatif deneme (yanlış teorem) reddedildi |
+
+İlkeler bu turda eklendi:
+- Keşif kapısı `novelty: new` ister: bilinen tekniğin yeniden üretimi (H-virtual-chip-001) keşif değil, doğrulanmış referanstır.
+- Başarısız/adil olmayan ölçüm kaydı: `research/failed-attempts/ANALIZ-20261130-sha256d_rounds-v1.md`.
+- Semantic Scholar (429), NIST CSRC yayın akışı (404) denendi, eklenmedi. Bu ortamdan GitHub ve Lean indirmesi 403:
+  GitHub verisi istek dalıyla, Lean denetimi Actions'ta yapılır.
+
 ## Sıradaki işler (sırayla)
-1. İlk gerçek hipotez: `python -m lab hypothesis inputs virtual-chip` → taslak → alanları doldur → `proposed`.
-   Aday (sınıf E): SHA-256d'de midstate + erken red; ölçülen midstate hızlanması 1,02–1,29× (SW, gürültülü).
-2. Haftalık raporda deney tekrarlarından ortalama/sapma ve gerileme uyarısı (tek ölçüm gürültülü — yukarıdaki kanıt).
-3. Zamanlı tetiklerin ilk kez kendiliğinden çalıştığını doğrula (daily-research 04:17 UTC, experiment-runner çarşamba,
-   weekly-report pazartesi); 60 gün etkinlik kuralına karşı aylık kontrol (LIMITLER.md).
-4. Lean 4 (`formal/`, matematik hipotezleri için), Rust (yalnız ölçülmüş darboğazda).
+1. experiment-runner'ı çalıştırıp `sha256d_rounds` için Actions'ta n=3 topla; H-virtual-chip-001 ölçümlerini güncelle.
+2. Önerilerden (research/proposals/) gerçekten ölçülebilir olanı seç: yeni deney modülü (PR) → ilk `novelty: new` adayı.
+   Aday yön (sınıf D): H-virtual-chip-002 — tur + takvim kelimesi başına iş birimi modeliyle Virtual Chip enerji tahmini.
+3. Pay (share) hedefi için erken red: `H7 < T` koşulunda 61. turda karar (elde/taşma analizi) — önce Lean'de ifade et.
+4. Mathematical Discovery için ilk hipotez (ör. Collatz rekor aramasında önbellek/budama) + Lean'de küçük bir lemma.
+5. Zamanlı tetiklerin kendiliğinden çalıştığını doğrula (yarın 04:17 UTC daily-research); 60 gün kuralı için aylık kontrol.
+6. Rust: yalnız ölçülmüş darboğazda (ör. saf Python SHA-256 → Rust ile tur başına süre), sınıf B karşılaştırma.

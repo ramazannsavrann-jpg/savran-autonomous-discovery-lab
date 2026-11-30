@@ -21,7 +21,8 @@ Telefondan yönetim için: [ANDROID.md](ANDROID.md) · Sınırlar: [LIMITLER.md]
 
 | Workflow | Tetik | Ne yapar | Değiştirdiği yer |
 |---|---|---|---|
-| `ci` | her push, elle | güvenlik denetimi, ayar/proje ve hipotez doğrulama, 100+ ağsız test | hiçbir şey (yalnız okur) |
+| `ci` | her push, elle | güvenlik denetimi, ayar/proje ve hipotez doğrulama, 160+ ağsız test | hiçbir şey (yalnız okur) |
+| `formal` | `formal/**` değişince, elle | Lean 4 ispatlarını denetler (sorry/admit/axiom yasak) | hiçbir şey |
 | `daily-research` | her gün 04:17 UTC, elle | arXiv + Crossref + GitHub taraması (zamanlıda bugün tam tarama varsa atlar) | `research/` |
 | `weekly-report` | pazartesi 05:41 UTC, elle (`week` girilebilir) | biten ISO haftanın raporu | `reports/`, `research/actions-log.jsonl` |
 | `experiment-runner` | çarşamba 03:29 UTC (`scheduled` listesi), elle (deney + `force`) | izinli deneyler | `research/` |
@@ -60,6 +61,11 @@ python scripts/security_check.py && python -m lab projects && python -m pytest -
 | `python -m lab hypothesis new <proje> "<başlık>" [--source URL]` | Hipotez taslağı → `research/hypotheses/<proje>/` |
 | `python -m lab hypothesis validate` | Tüm hipotez dosyalarını doğrular |
 | `python -m lab hypothesis inputs <proje> [--days 7] [--top 10]` | Son kayıtlardan hipotez girdisi |
+| `python -m lab competitors` | Rakip/alternatif teknolojilerin ölçümü → `research/competitors/` |
+| `python -m lab opportunities` | Algoritma fırsatları + deney önerileri → `research/opportunities/`, `research/proposals/` |
+| `python -m lab stats [<deney>]` | Tekrarlı ölçüm istatistiği (n, ortalama, sd, CV, gerileme) |
+| `python -m lab discoveries [--dry-run]` | Keşif kapısı → `research/discoveries/` (yalnız kriteri geçen yeni sonuçlar) |
+| `python -m lab experiment run <ad> --until-target` | Bu ortamda 3 başarılı ölçüme kadar tekrarla |
 
 Çıkış kodu: `0` başarılı · `1` iş başarısız (deney/tarama/hipotez) · `2` reddedildi ya da geçersiz girdi.
 
