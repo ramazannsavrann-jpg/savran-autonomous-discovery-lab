@@ -86,12 +86,21 @@ Notlar:
 `istek/<ad>` dalına itilen `research/istek/<id>/istek.yaml` → Actions indirir → sonuç aynı dala commit'lenir.
 Güvenlik: yalnız https GET, özel/yerel IP engeli (yönlendirmelerde de), boyut/sayı sınırı, dal kapsamı denetimi
 (main'e göre yalnız `research/istek/`), içerik çalıştırılmaz. CI artık `istek/**` dallarında çalışmaz.
-Testler: 17 yeni ağsız test (toplam 117). GitHub'da uçtan uca deneme: aşağıdaki "doğrulama" notuna bakın.
+Testler: 17 yeni ağsız test (toplam 117).
+Doğrulama:
+- GitHub'da **red yolu** denendi: `istek/kapsam-denemesi` dalı birleşmemiş kod içerdiği için kapsam denetimi
+  reddetti (çalışma 46482884694), bot commit atmadı. Bu sırada bulunan kusur (red durumunda da commit adımının
+  çalışması) düzeltildi.
+- İndirme kodu bu ortamın gerçek ağıyla denendi: python.org 200 (52 KB), arXiv 200. Yönlendirme ile özel IP
+  denemesi burada vekil sunucuda 403 aldığı için sonuç vermedi; yönlendirme koruması birim testleriyle doğrulandı.
+- **Doğrulanmadı:** GitHub'da başarılı yol. İstek dalı `main`'den açılmalı; bu kod `main`'e girince
+  (PR #2) ilk iş: `istek/ilk-deneme` ile uçtan uca dene. `istek/kapsam-denemesi` dalı silinebilir.
 
 ## Sıradaki işler (sırayla)
-1. İlk gerçek hipotez: `python -m lab hypothesis inputs virtual-chip` → taslak → alanları doldur → `proposed`.
+1. PR #2 birleşince istek dalı yöntemini GitHub'da başarılı yoldan dene (yukarıda).
+2. İlk gerçek hipotez: `python -m lab hypothesis inputs virtual-chip` → taslak → alanları doldur → `proposed`.
    Aday (sınıf E): SHA-256d'de midstate + erken red; ölçülen midstate hızlanması 1,02–1,29× (SW, gürültülü).
-2. Haftalık raporda deney tekrarlarından ortalama/sapma ve gerileme uyarısı (tek ölçüm gürültülü — yukarıdaki kanıt).
-3. Zamanlı tetiklerin ilk kez kendiliğinden çalıştığını doğrula (daily-research 04:17 UTC, experiment-runner çarşamba,
+3. Haftalık raporda deney tekrarlarından ortalama/sapma ve gerileme uyarısı (tek ölçüm gürültülü — yukarıdaki kanıt).
+4. Zamanlı tetiklerin ilk kez kendiliğinden çalıştığını doğrula (daily-research 04:17 UTC, experiment-runner çarşamba,
    weekly-report pazartesi); 60 gün etkinlik kuralına karşı aylık kontrol (LIMITLER.md).
-4. Lean 4 (`formal/`, matematik hipotezleri için), Rust (yalnız ölçülmüş darboğazda).
+5. Lean 4 (`formal/`, matematik hipotezleri için), Rust (yalnız ölçülmüş darboğazda).
