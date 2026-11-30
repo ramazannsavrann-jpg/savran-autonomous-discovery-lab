@@ -97,6 +97,11 @@ def run(lab: Lab, name: str, params: dict | None = None, force: bool = False,
 
     now = now or dt.datetime.now(dt.timezone.utc)
     exp_id = f"EXP-{now:%Y%m%d-%H%M%S}-{name}"
+    # Aynı saniyede ikinci çalıştırma önceki kaydın üzerine yazmasın.
+    n = 2
+    while (lab.root / "research" / "experiments" / f"{exp_id}.json").exists():
+        exp_id = f"EXP-{now:%Y%m%d-%H%M%S}-{name}-{n}"
+        n += 1
     env = {"PATH": "/usr/bin:/bin", "LANG": "C.UTF-8", "PYTHONHASHSEED": "0", "PYTHONDONTWRITEBYTECODE": "1"}
     rec = {"id": exp_id, "experiment": name, "project": spec["project"], "params": params,
            "fingerprint": fp, "started": now.isoformat(timespec="seconds"),
@@ -118,7 +123,9 @@ def run(lab: Lab, name: str, params: dict | None = None, force: bool = False,
     except subprocess.TimeoutExpired:
         rec.update(status="timeout", error=f"{spec['timeout_seconds']} sn sınırı aşıldı")
 
-    prev = next((h for h in reversed(hist) if h["status"] == "ok"), None)
+    # Önce aynı parametreli son başarılı çalıştırmayla karşılaştır; yoksa son başarılıyla.
+    oks = [h for h in hist if h["status"] == "ok"]
+    prev = next((h for h in reversed(oks) if h["params"] == params), oks[-1] if oks else None)
     rec["comparison"] = compare(prev, rec) if prev and rec["status"] == "ok" else None
     _save(lab, rec)
     return rec

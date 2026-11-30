@@ -1,0 +1,258 @@
+"""Komut satırı: `python -m lab <komut>`.
+
+  projects                                   projeleri ve ayarları doğrula/listele
+  experiments                                izinli deneyler ve son sonuçları
+  scan [--project P] [--source S] [--skip-if-done]
+  report [--week YYYY-Www | --previous]      haftalık rapor → reports/weekly/
+  experiment run <ad> [--param k=v ...] [--force]
+  experiment run --scheduled [--force]       config'deki `scheduled` listesi
+  hypothesis new <proje> "<başlık>" [--source URL ...]
+  hypothesis validate
+  hypothesis inputs <proje> [--days N] [--top N]
+  log-run --workflow W --status S --seconds N [--url U]   (GitHub Actions kaydı)
+
+Çıkış kodları: 0 başarılı · 1 iş başarısız (deney/tarama/hipotez) · 2 reddedildi/geçersiz girdi.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import sys
+from pathlib import Path
+
+from lab import hypothesis, report, research
+from lab.config import ConfigError, load
+from lab.experiments import runner
+
+
+def _parse_param(s: str) -> tuple[str, object]:
+    if "=" not in s:
+        raise argparse.ArgumentTypeError(f"parametre k=v biçiminde olmalı: {s!r}")
+    k, v = s.split("=", 1)
+    k = k.strip()
+    if not k.isidentifier():
+        raise argparse.ArgumentTypeError(f"geçersiz parametre adı: {k!r}")
+    low = v.strip().lower()
+    if low in ("true", "false"):
+        return k, low == "true"
+    for cast in (int, float):
+        try:
+            return k, cast(v)
+        except ValueError:
+            pass
+    return k, v
+
+
+def cmd_projects(lab, a) -> int:
+    print(f"Ayarlar geçerli · ücretli API: {lab.budget['paid_apis_allowed']} · "
+          f"tarama başına en çok {lab.budget['max_queries_per_run']} istek")
+    for pid, p in lab.projects.items():
+        nq = sum(len(v) for v in p.queries.values())
+        print(f"- {pid}: {p.name} · {nq} sorgu · {len(p.keywords)} anahtar kelime"
+              + (f" · repo {p.repo}" if p.repo else ""))
+    return 0
+
+
+def cmd_experiments(lab, a) -> int:
+    exps = lab.config["experiments"]
+    sched = set(exps.get("scheduled", []))
+    for name, spec in exps["allowed"].items():
+        hist = runner.history(lab, name)
+        last = hist[-1] if hist else None
+        tail = f"son: {last['status']} {last['started']}" if last else "henüz çalışmadı"
+        print(f"- {name} [{spec['project']}] {spec['timeout_seconds']} sn / {spec['memory_mb']} MB"
+              f"{' · programlı' if name in sched else ''} · {len(hist)} kayıt · {tail}")
+    return 0
+
+
+def cmd_scan(lab, a) -> int:
+    today = dt.date.today()
+    if a.skip_if_done and _scanned_today(lab, today):
+        print(f"{today}: bugün hatasız tarama zaten yapılmış; atlandı (--skip-if-done).")
+        return 0
+    st = research.scan(lab, only_project=a.project, only_source=a.source)
+    print(f"{st['date']}: {st['requests']} istek · {st['fetched']} kayıt · {st['new']} yeni · "
+          f"{st['duplicates']} tekrar · {len(st['errors'])} hata")
+    for pid, n in st["per_project"].items():
+        print(f"  {pid}: bugün toplam {n} yeni kayıt")
+    for e in st["errors"]:
+        print(f"  HATA {e.get('source')} {e.get('query')!r}: {e['error']}", file=sys.stderr)
+    # Hiç kayıt alınamadıysa ve hata varsa başarısız say (workflow kırmızı görünsün).
+    return 1 if st["errors"] and st["fetched"] == 0 else 0
+
+
+def _scanned_today(lab, today: dt.date) -> bool:
+    """Bugün hatasız ve TAM (tüm sorguları kapsayan) bir tarama var mı? Tek projelik ya da
+    tek kaynaklık elle taramalar sayılmaz."""
+    p = lab.root / "research" / "scan-log.jsonl"
+    if not p.exists():
+        return False
+    enabled = {s for s, c in lab.config["sources"].items() if c.get("enabled")}
+    full = min(lab.budget["max_queries_per_run"],
+               sum(len(q) for pr in lab.projects.values() for s, q in pr.queries.items() if s in enabled))
+    for line in p.read_text(encoding="utf-8").splitlines():
+        try:
+            e = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        if e.get("date") == today.isoformat() and not e.get("errors") and e.get("requests", 0) >= full:
+            return True
+    return False
+
+
+def cmd_report(lab, a) -> int:
+    try:
+        week = a.week or report.week_of(dt.date.today() - (dt.timedelta(days=7) if a.previous else dt.timedelta()))
+        path = report.write(lab, week)
+    except ValueError as e:
+        print(f"HATA: {e}", file=sys.stderr)
+        return 2
+    print(f"Haftalık rapor yazıldı: {path.relative_to(lab.root)}")
+    return 0
+
+
+def cmd_experiment(lab, a) -> int:
+    if a.scheduled:
+        if a.name or a.param:
+            print("HATA: --scheduled ile deney adı/parametre verilmez", file=sys.stderr)
+            return 2
+        names = list(lab.config["experiments"].get("scheduled", []))
+    elif a.name:
+        names = [a.name]
+    else:
+        print("HATA: deney adı ya da --scheduled gerekli", file=sys.stderr)
+        return 2
+    params = dict(a.param or [])
+    rc = 0
+    for name in names:
+        try:
+            rec = runner.run(lab, name, params or None, force=a.force)
+        except runner.NotAllowed as e:
+            print(f"REDDEDİLDİ: {e}", file=sys.stderr)
+            return 2
+        except ValueError as e:
+            print(f"HATA: {e}", file=sys.stderr)
+            return 2
+        if rec.get("skipped"):
+            print(f"[atlandı] {name}: {rec['reason']} ({rec['id']})")
+            continue
+        print(f"[{rec['status']}] {rec['id']} · {rec.get('wall_seconds', '-')} sn · "
+              f"{json.dumps(rec.get('metrics') or {}, ensure_ascii=False)}")
+        if rec.get("comparison"):
+            c = rec["comparison"]
+            if not c["same_params"]:
+                print(f"    (karşılaştırma {c['previous_id']} ile; parametreler FARKLI)")
+            elif not c["same_fingerprint"]:
+                print(f"    (karşılaştırma {c['previous_id']} ile; deney kodu değişmiş)")
+            for k, d in c["delta"].items():
+                print(f"    {k}: {d['previous']} → {d['current']} ({d['change_pct']:+}%)")
+        if rec["status"] != "ok":
+            rc = 1
+            print(f"    hata: {(rec.get('error') or rec.get('notes') or '')[-300:]}", file=sys.stderr)
+    return rc
+
+
+def cmd_hypothesis(lab, a) -> int:
+    if a.hyp_cmd == "new":
+        try:
+            p = hypothesis.new(lab, a.project, a.title, sources=a.source or [])
+        except ValueError as e:
+            print(f"HATA: {e}", file=sys.stderr)
+            return 2
+        print(f"Taslak oluşturuldu: {p.relative_to(lab.root)}")
+        return 0
+    if a.hyp_cmd == "validate":
+        errs = hypothesis.validate_all(lab)
+        total = len(list((lab.root / "research" / "hypotheses").rglob("*.yaml")))
+        if not errs:
+            print(f"{total} hipotez dosyası geçerli.")
+            return 0
+        for f, es in errs.items():
+            print(f"{f}:", file=sys.stderr)
+            for e in es:
+                print(f"  - {e}", file=sys.stderr)
+        return 1
+    if a.hyp_cmd == "inputs":
+        if a.project not in lab.projects:
+            print(f"HATA: bilinmeyen proje: {a.project}", file=sys.stderr)
+            return 2
+        recs = hypothesis.inputs(lab, a.project, days=a.days, top=a.top)
+        if not recs:
+            print(f"Son {a.days} günde {a.project} için kayıt yok.")
+        for r in recs:
+            print(f"- [{r['projects'].get(a.project, 0)}] {r['title']} ({r['source']}, "
+                  f"{r['reliability']}, {r.get('published') or 'tarih yok'})\n  {r['url']}")
+        return 0
+    return 2
+
+
+def cmd_log_run(lab, a) -> int:
+    rec = report.log_run(lab, a.workflow, a.status, a.seconds, a.url)
+    print(f"Kaydedildi: {rec['workflow']} {rec['status']} {rec['billed_minutes']} dk")
+    return 0
+
+
+def build_parser() -> argparse.ArgumentParser:
+    ap = argparse.ArgumentParser(prog="python -m lab", description="SAVRAN Autonomous Discovery Lab")
+    ap.add_argument("--root", help="Laboratuvar kökü (varsayılan: config/lab.yaml bulunan üst klasör)")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    sub.add_parser("projects", help="Projeleri ve ayarları doğrula").set_defaults(fn=cmd_projects)
+    sub.add_parser("experiments", help="İzinli deneyler").set_defaults(fn=cmd_experiments)
+
+    s = sub.add_parser("scan", help="Araştırma taraması")
+    s.add_argument("--project")
+    s.add_argument("--source", choices=["arxiv", "crossref", "github"])
+    s.add_argument("--skip-if-done", action="store_true", help="Bugün hatasız tarama varsa atla")
+    s.set_defaults(fn=cmd_scan)
+
+    r = sub.add_parser("report", help="Haftalık rapor")
+    g = r.add_mutually_exclusive_group()
+    g.add_argument("--week", help="ISO hafta, ör. 2026-W48 (varsayılan: bu hafta)")
+    g.add_argument("--previous", action="store_true", help="Önceki ISO hafta")
+    r.set_defaults(fn=cmd_report)
+
+    e = sub.add_parser("experiment", help="Deney")
+    esub = e.add_subparsers(dest="exp_cmd", required=True)
+    er = esub.add_parser("run", help="İzinli deneyi çalıştır")
+    er.add_argument("name", nargs="?")
+    er.add_argument("--scheduled", action="store_true", help="config'deki programlı deneyler")
+    er.add_argument("--param", action="append", type=_parse_param, metavar="k=v")
+    er.add_argument("--force", action="store_true", help="Aynı kod+parametre daha önce çalıştıysa bile")
+    e.set_defaults(fn=cmd_experiment)
+
+    h = sub.add_parser("hypothesis", help="Hipotez kayıtları")
+    hsub = h.add_subparsers(dest="hyp_cmd", required=True)
+    hn = hsub.add_parser("new")
+    hn.add_argument("project")
+    hn.add_argument("title")
+    hn.add_argument("--source", action="append", metavar="URL")
+    hsub.add_parser("validate")
+    hi = hsub.add_parser("inputs")
+    hi.add_argument("project")
+    hi.add_argument("--days", type=int, default=7)
+    hi.add_argument("--top", type=int, default=10)
+    h.set_defaults(fn=cmd_hypothesis)
+
+    lr = sub.add_parser("log-run", help="Workflow çalışmasını research/actions-log.jsonl'a yaz")
+    lr.add_argument("--workflow", required=True)
+    lr.add_argument("--status", required=True)
+    lr.add_argument("--seconds", type=int, required=True)
+    lr.add_argument("--url", default="")
+    lr.set_defaults(fn=cmd_log_run)
+    return ap
+
+
+def main(argv: list[str] | None = None) -> int:
+    a = build_parser().parse_args(argv)
+    try:
+        lab = load(Path(a.root) if a.root else None)
+    except ConfigError as e:
+        print(f"Ayar hatası: {e}", file=sys.stderr)
+        return 2
+    return a.fn(lab, a)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

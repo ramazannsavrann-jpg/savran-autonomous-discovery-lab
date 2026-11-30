@@ -1,0 +1,52 @@
+name: weekly-report
+
+on:
+  schedule:
+    - cron: "41 5 * * 1"   # pazartesi 05:41 UTC: biten ISO haftanın raporu
+  workflow_dispatch:
+    inputs:
+      week:
+        description: "ISO hafta (ör. 2026-W48). Boş = önceki hafta"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lab-data-writer
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      WEEK: ${{ inputs.week }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - run: echo "LAB_T0=$(date +%s)" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Haftalık rapor
+        run: |
+          if [ -n "$WEEK" ]; then
+            python -m lab report --week "$WEEK"
+          else
+            python -m lab report --previous
+          fi
+      - name: Raporu iş özetine ekle
+        run: cat "$(ls -t reports/weekly/*.md | head -1)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Çalışmayı kaydet ve commit'le
+        if: always()
+        env:
+          FINAL_STATUS: ${{ job.status }}
+        run: |
+          python -m lab log-run --workflow weekly-report --status "$FINAL_STATUS" \
+            --seconds $(( $(date +%s) - LAB_T0 )) --url "$RUN_URL"
+          scripts/commit_data.sh "reports: haftalık rapor"

@@ -1,0 +1,8 @@
+{"status": "ok", "message": {"items": [
+  {"DOI": "10.1234/EXAMPLE.2026.1", "title": ["A Systolic Array Accelerator for SHA-256 with RTL Synthesis"],
+   "author": [{"given": "Ada", "family": "Lovelace"}], "published": {"date-parts": [[2026, 11]]},
+   "abstract": "<jats:p>Same paper as the arXiv preprint.</jats:p>", "URL": "https://doi.org/10.1234/example.2026.1"},
+  {"DOI": "10.5555/other", "title": ["Energy Efficient Hardware Design Automation with Yosys"],
+   "author": [{"family": "Hopper"}], "published": {"date-parts": [[2025]]}, "URL": "https://doi.org/10.5555/other"},
+  {"DOI": "10.5555/notitle", "title": []}
+]}}
