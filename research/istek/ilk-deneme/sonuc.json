@@ -1,0 +1,32 @@
+{
+ "id": "ilk-deneme",
+ "processed_utc": "2026-11-30T18:32:26+00:00",
+ "results": [
+  {
+   "url": "https://www.python.org/",
+   "final_url": "https://www.python.org/",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 52334,
+   "truncated": false,
+   "sha256": "f498d7638bc1208ffc6845118226086bc5f70530e03a0b8c64e31cb1fda77a95",
+   "redirects": 0,
+   "file": "01-www.python.org.html"
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.AR&max_results=1",
+   "final_url": "https://export.arxiv.org/api/query?search_query=cat:cs.AR&max_results=1",
+   "status": 200,
+   "content_type": "application/atom+xml; charset=utf-8",
+   "bytes": 2476,
+   "truncated": false,
+   "sha256": "af30dbdd7d9ea5cc9b559730848162a2d19c188d0c157db56acc147e265e76ff",
+   "redirects": 0,
+   "file": "02-export.arxiv.org.xml"
+  },
+  {
+   "url": "https://localhost/",
+   "error": "IstekHatasi: özel/yerel adrese izin yok: localhost → ::1"
+  }
+ ]
+}

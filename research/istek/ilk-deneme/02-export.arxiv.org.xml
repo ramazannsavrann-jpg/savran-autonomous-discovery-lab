@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/sG25IQmIB/bRKrngTKW+8l3mzoo</id>
+  <title>arXiv Query: search_query=cat:cs.AR&amp;id_list=&amp;start=0&amp;max_results=1</title>
+  <updated>2026-11-30T18:19:21Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.AR&amp;start=0&amp;max_results=1&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>1</opensearch:itemsPerPage>
+  <opensearch:totalResults>9795</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2012.12381v1</id>
+    <title>Intelligent Architectures for Intelligent Computing Systems</title>
+    <updated>2020-12-22T22:01:15Z</updated>
+    <link href="https://arxiv.org/abs/2012.12381v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.12381v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Computing is bottlenecked by data. Large amounts of application data overwhelm storage capability, communication capability, and computation capability of the modern machines we design today. We argue that an intelligent architecture should be designed to handle data well. We show that handling data well requires designing architectures based on three key principles: 1) data-centric, 2) data-driven, 3) dataaware. We give several examples for how to exploit each of these principles to design a much more efficient and high performance computing system. We discuss how to enable adoption of such fundamentally more intelligent architectures, which we believe are key to efficiency, performance, and sustainability. We conclude with some guiding principles for future computing architecture and system designs. This accompanying short paper provides a summary of the associated invited talk at DATE 2021 and points the reader to further work that may be beneficial to examine.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-12-22T22:01:15Z</published>
+    <arxiv:comment>To appear as an invited talk and accompanying summary paper at DATE 2021 conference. arXiv admin note: substantial text overlap with arXiv:2008.06112</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Onur Mutlu</name>
+    </author>
+  </entry>
+</feed>
