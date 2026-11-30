@@ -1,0 +1,94 @@
+{
+ "id": "rakip-2",
+ "processed_utc": "2026-11-30T18:55:12+00:00",
+ "results": [
+  {
+   "url": "https://api.github.com/repos/leanprover-community/mathlib4",
+   "final_url": "https://api.github.com/repos/leanprover-community/mathlib4",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 7063,
+   "truncated": false,
+   "sha256": "258a18ad8b8df9807528ac0b07923f19d39ffe490bfab2b15f5dade74d6ee693",
+   "redirects": 0,
+   "file": "01-api.github.com.json"
+  },
+  {
+   "url": "https://api.github.com/repos/google-deepmind/funsearch",
+   "final_url": "https://api.github.com/repos/google-deepmind/funsearch",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 6849,
+   "truncated": false,
+   "sha256": "481319ff32525ea6921948b1ef5c8694adc1bdeed7fab201e5b24f3909c621fc",
+   "redirects": 0,
+   "file": "02-api.github.com.json"
+  },
+  {
+   "url": "https://api.github.com/repos/lean-dojo/LeanDojo",
+   "final_url": "https://api.github.com/repos/lean-dojo/LeanDojo",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 6304,
+   "truncated": false,
+   "sha256": "b2ef2180c1dae4c51f4209476c12dc9b90f150acdd71634b3f54bf2271c086a9",
+   "redirects": 0,
+   "file": "03-api.github.com.json"
+  },
+  {
+   "url": "https://api.github.com/repos/google-deepmind/alphageometry",
+   "final_url": "https://api.github.com/repos/google-deepmind/alphageometry",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 7016,
+   "truncated": false,
+   "sha256": "dc6d6da17104bb04ffbc359568c2a960ca844a71d6cf41b0186b7a09109dbc18",
+   "redirects": 0,
+   "file": "04-api.github.com.json"
+  },
+  {
+   "url": "https://api.github.com/repos/ggml-org/llama.cpp",
+   "final_url": "https://api.github.com/repos/ggml-org/llama.cpp",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 6187,
+   "truncated": false,
+   "sha256": "65bb0a6ec1ddb50437982b86e46fdc449fa9a743e1b014241514903710f350a9",
+   "redirects": 0,
+   "file": "05-api.github.com.json"
+  },
+  {
+   "url": "https://api.github.com/repos/Qiskit/qiskit",
+   "final_url": "https://api.github.com/repos/Qiskit/qiskit",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 6253,
+   "truncated": false,
+   "sha256": "1a818cb4f1d6ef309e8bcd79e722ed558d261cd9dc183baece5f721554a408c0",
+   "redirects": 0,
+   "file": "06-api.github.com.json"
+  },
+  {
+   "url": "https://api.github.com/repos/quantumlib/Cirq",
+   "final_url": "https://api.github.com/repos/quantumlib/Cirq",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 6773,
+   "truncated": false,
+   "sha256": "da8d386f45745a8bf14ae9294a6a500ee96e5647bb374896a04770d56359ce04",
+   "redirects": 0,
+   "file": "07-api.github.com.json"
+  },
+  {
+   "url": "https://api.github.com/repos/lava-nc/lava",
+   "final_url": "https://api.github.com/repos/lava-nc/lava",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 6016,
+   "truncated": false,
+   "sha256": "f1701ad4a019552cb428dad8d8ea4aed829c75be048484f99747d1870f828841",
+   "redirects": 0,
+   "file": "08-api.github.com.json"
+  }
+ ]
+}

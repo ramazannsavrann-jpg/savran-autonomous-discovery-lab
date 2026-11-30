@@ -1,0 +1,105 @@
+{
+ "id": "rakip-1",
+ "processed_utc": "2026-11-30T18:55:12+00:00",
+ "results": [
+  {
+   "url": "https://api.github.com/repos/YosysHQ/yosys",
+   "final_url": "https://api.github.com/repos/YosysHQ/yosys",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 5987,
+   "truncated": false,
+   "sha256": "982a98ade0ca5c1478f3d97d0ee2311a9662b06f683943c334f754b4221dbccf",
+   "redirects": 0,
+   "file": "01-api.github.com.json"
+  },
+  {
+   "url": "https://api.github.com/repos/The-OpenROAD-Project/OpenROAD",
+   "final_url": "https://api.github.com/repos/The-OpenROAD-Project/OpenROAD",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 7264,
+   "truncated": false,
+   "sha256": "582f770c441ef0bb7668ea15ae2895baf60aadaa14c9d733af21b3d1fc6ca22c",
+   "redirects": 0,
+   "file": "02-api.github.com.json"
+  },
+  {
+   "url": "https://api.github.com/repos/verilator/verilator",
+   "final_url": "https://api.github.com/repos/verilator/verilator",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 6406,
+   "truncated": false,
+   "sha256": "3767b9241d541e798de239fe3c8da4f4cd784617a47cf01731b170c681772d74",
+   "redirects": 0,
+   "file": "03-api.github.com.json"
+  },
+  {
+   "url": "https://api.github.com/repos/ckolivas/cgminer",
+   "final_url": "https://api.github.com/repos/ckolivas/cgminer",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 15136,
+   "truncated": false,
+   "sha256": "7e74c420543b32d2a57bad108fd6dc6db8b3613e2327e095ace98f8be9bf73d4",
+   "redirects": 0,
+   "file": "04-api.github.com.json"
+  },
+  {
+   "url": "https://api.github.com/repos/langchain-ai/langchain",
+   "final_url": "https://api.github.com/repos/langchain-ai/langchain",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 6695,
+   "truncated": false,
+   "sha256": "57603b86dcff8c89bac27f4af7d49abaca2e2f482e61f1d0c799c2ec43a24af2",
+   "redirects": 0,
+   "file": "05-api.github.com.json"
+  },
+  {
+   "url": "https://api.github.com/repos/run-llama/llama_index",
+   "final_url": "https://api.github.com/repos/run-llama/llama_index",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 6528,
+   "truncated": false,
+   "sha256": "3e15b300ef4df4d5a1d77186cafca7435902a421e62c9433d0d0224ad3a50f09",
+   "redirects": 0,
+   "file": "06-api.github.com.json"
+  },
+  {
+   "url": "https://api.github.com/repos/crewAIInc/crewAI",
+   "final_url": "https://api.github.com/repos/crewAIInc/crewAI",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 6324,
+   "truncated": false,
+   "sha256": "4b45f404dde87c72e93d9cf62724fff7e0564e036341ed8020e768f4f60ac76f",
+   "redirects": 0,
+   "file": "07-api.github.com.json"
+  },
+  {
+   "url": "https://api.github.com/repos/microsoft/autogen",
+   "final_url": "https://api.github.com/repos/microsoft/autogen",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 6575,
+   "truncated": false,
+   "sha256": "25e76307705ab0dcb5f33883fc6a1dc7bfcfa9869ae096f9b204fb97602d1a3a",
+   "redirects": 0,
+   "file": "08-api.github.com.json"
+  },
+  {
+   "url": "https://api.github.com/repos/n8n-io/n8n",
+   "final_url": "https://api.github.com/repos/n8n-io/n8n",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 6906,
+   "truncated": false,
+   "sha256": "83152a9f9b3e23dfbc37a5ff881113394ca70dd3f2bde6f19598ff49dbd25543",
+   "redirects": 0,
+   "file": "09-api.github.com.json"
+  }
+ ]
+}
