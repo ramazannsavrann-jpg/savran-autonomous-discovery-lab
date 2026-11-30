@@ -71,4 +71,5 @@ Sitelerin kullanım koşulları geçerlidir; toplu kazıma için kullanılmaz.
 - Makale tam metni okuma/özetleme (LLM gerekir; ücretsiz yerel model eklenmedi).
 - 10 dakikadan uzun, GPU gerektiren ya da ağ kullanan deneyler.
 - Otomasyonun kendi kendine yeni deney kodu yazıp çalıştırması: yeni deney yalnız PR + onayla.
-- Lean 4 ve Rust henüz eklenmedi (HANDOFF "Sıradaki işler").
+- Rust henüz eklenmedi (yalnız ölçülmüş darboğazda). Lean 4 yalnız çekirdek (mathlib yok); mathlib gerektiren
+  ispatlar 10 dk CI sınırını zorlayabilir (önbellekli mathlib indirme ~2–4 dk).
