@@ -1,6 +1,6 @@
 # Future Technologies — yeni kayıtlar (2026-11-30)
 
-183 yeni kayıt. Puan = proje anahtar kelime eşleşmesi. Güvenilirlik: preprint = hakemsiz ön baskı, indexed-publication = DOI kayıtlı yayın, open-source-code = kod deposu (çalıştırılmadı).
+273 yeni kayıt. Puan = proje anahtar kelime eşleşmesi. Güvenilirlik: preprint = hakemsiz ön baskı, indexed-publication = DOI kayıtlı yayın, open-source-code = kod deposu (çalıştırılmadı), open-dataset = açık veri arşivi, model-hub = model/veri seti kaydı, official-doc = resmî duyuru/dokümantasyon.
 
 ## [Vortex: Bridging Extreme Compression and Efficient LLM Inference](https://arxiv.org/abs/2609.12208v1)
 - Kaynak: arxiv · güvenilirlik: preprint · tarih: 2026-09-10 · puan: 4
@@ -934,3 +934,454 @@
 ## [Optimisation-Driven Coverage Hole Detection and Recovery in Wireless Sensor Networks for Reliable Service Deployment](https://doi.org/10.1504/ijcc.2028.10082629)
 - Kaynak: crossref · güvenilirlik: indexed-publication · tarih: 2028 · puan: 1
 - Yazar: Sonia Rathee, Shalu Mehta, Amita Yadav, Satyasis Mishra
+
+## [A Comprehensive Survey of Deep Learning Approaches in Image Processing](https://doi.org/10.3390/s25020531)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-17 · puan: 5
+- Yazar: Μαρία Τρίγκα, Elias Dritsas
+- Özet: The integration of deep learning (DL) into image processing has driven transformative advancements, enabling capabilities far beyond the reach of traditional methodologies. This survey offers an in-depth exploration of the DL approaches that have redefined image processing, tracing their evolution from early innovations to the latest state-of-the-art developments. It also analyzes the progression …
+
+## [Empowering Edge Intelligence: A Comprehensive Survey on On-Device AI Models](https://doi.org/10.1145/3724420)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-04-04 · puan: 5
+- Yazar: Xubin Wang, Zhiqing Tang, Jianxiong Guo, Tianhui Meng …
+- Özet: The rapid advancement of artificial intelligence (AI) technologies has led to an increasing deployment of AI models on edge and terminal devices, driven by the proliferation of the Internet of Things (IoT) and the need for real-time data processing. This survey comprehensively explores the current state, technical challenges, and future trends of on-device AI models. We define on-device AI models …
+
+## [Resistive Switching Random-Access Memory (RRAM): Applications and Requirements for Memory and Computing](https://doi.org/10.1021/acs.chemrev.4c00845)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-02 · puan: 4
+- Yazar: Daniele Ielmini, Giacomo Pedretti
+- Özet: In the information age, novel hardware solutions are urgently needed to efficiently store and process increasing amounts of data. In this scenario, memory devices must evolve significantly to provide the necessary bit capacity, performance, and energy efficiency needed in computation. In particular, novel computing paradigms have emerged to minimize data movement, which is known to contribute the …
+
+## [A Survey on Deep Learning Hardware Accelerators for Heterogeneous HPC Platforms](https://doi.org/10.1145/3729215)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-06-13 · puan: 4
+- Yazar: Cristina Silvano, Daniele Ielmini, Fabrizio Ferrandi, Leandro Fiorin …
+- Özet: Recent trends in deep learning (DL) have made hardware accelerators essential for various high-performance computing (HPC) applications, including image classification, computer vision, and speech recognition. This survey summarizes and classifies the most recent developments in DL accelerators, focusing on their role in meeting the performance demands of HPC applications. We explore cutting-edge …
+
+## [Mobile Edge Intelligence for Large Language Models: A Contemporary Survey](https://doi.org/10.1109/comst.2025.3527641)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-09 · puan: 3
+- Yazar: Guanqiao Qu, Qiyuan Chen, Wei Wei, Zheng Lin …
+- Çapraz fırsat: virtual-chip
+- Özet: On-device large language models (LLMs), referring to running LLMs on edge devices, have raised considerable interest since they are more cost-effective, latency-efficient, and privacy-preserving compared with the cloud paradigm. Nonetheless, the performance of on-device LLMs is intrinsically constrained by resource limitations on edge devices. Sitting between cloud and on-device AI, mobile edge in…
+
+## [Distributed quantum computing across an optical network link](https://doi.org/10.1038/s41586-024-08404-x)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-02-05 · puan: 3
+- Yazar: D. Main, P. Drmota, D. P. Nadlinger, E. M. Ainley …
+- Özet: Distributed quantum computing (DQC) combines the computing power of multiple networked quantum processing modules, ideally enabling the execution of large quantum circuits without compromising performance or qubit connectivity1,2. Photonic networks are well suited as a versatile and reconfigurable interconnect layer for DQC; remote entanglement shared between matter qubits across the network enabl…
+
+## [The neurobench framework for benchmarking neuromorphic computing algorithms and systems](https://doi.org/10.1038/s41467-025-56739-4)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-02-11 · puan: 3
+- Yazar: Jason Yik, Korneel Van den Berghe, Douwe den Blanken, Younes Bouhadjar …
+- Özet: Neuromorphic computing shows promise for advancing computing efficiency and capabilities of AI applications using brain-inspired principles. However, the neuromorphic research field currently lacks standardized benchmarks, making it difficult to accurately measure technological advancements, compare performance with conventional methods, and identify promising future research directions. This arti…
+
+## [A manufacturable platform for photonic quantum computing](https://doi.org/10.1038/s41586-025-08820-7)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-02-26 · puan: 3
+- Yazar: PsiQuantum team, Koen Alexander, Avishai Benyamini, Dylan S. Black …
+- Özet: Although holding great promise for low noise, ease of operation and networking1, useful photonic quantum computing has been precluded by the need for beyond-state-of-the-art components, manufactured by the millions2-6. Here we introduce a manufacturable platform7 for quantum computing with photons. We benchmark a set of monolithically integrated silicon-photonics-based modules to generate, manipul…
+
+## [DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency](https://doi.org/10.1109/hpca61900.2025.00102)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-03-01 · puan: 3
+- Yazar: Jovan Stojkovic, Chaojie Zhang, Íñigo Goiri, Josep Torrellas …
+- Çapraz fırsat: virtual-chip
+- Özet: The rapid evolution and widespread adoption of generative large language models (LLMs) have made them a pivotal workload in various applications. Today, LLM inference clusters receive a large number of queries with strict Service Level Objectives (SLOs). To achieve the desired performance, these models execute on power-hungry GPUs causing the inference clusters to consume large amount of energy an…
+
+## [Federated Learning for Cloud and Edge Security: A Systematic Review of Challenges and AI Opportunities](https://doi.org/10.3390/electronics14051019)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-03-03 · puan: 3
+- Yazar: Latifa Albshaier, Seetah Almarri, Abdullah Albuali
+- Özet: The ongoing evolution of cloud computing requires sustained attention to security, privacy, and compliance issues. The purpose of this paper is to systematically review the current literature regarding the application of federated learning (FL) and artificial intelligence (AI) to improve cloud computing security while preserving privacy, delivering real-time threat detection, and meeting regulator…
+
+## [Emerging Technologies for Precision Crop Management Towards Agriculture 5.0: A Comprehensive Overview](https://doi.org/10.3390/agriculture15060582)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-03-09 · puan: 3
+- Yazar: Mohamed Farag Taha, Hanping Mao, Zhao Zhang, Gamal M. ElMasry …
+- Özet: Agriculture 5.0 (Ag5.0) represents a groundbreaking shift in agricultural practices, addressing the global food security challenge by integrating cutting-edge technologies such as artificial intelligence (AI), machine learning (ML), robotics, and big data analytics. To adopt the transition to Ag5.0, this paper comprehensively reviews the role of AI, machine learning (ML) and other emerging technol…
+
+## [A Review on Edge Large Language Models: Design, Execution, and Applications](https://doi.org/10.1145/3719664)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-03-23 · puan: 3
+- Yazar: Yue Zheng, Yuhao Chen, Bin Qian, Xiufang Shi …
+- Çapraz fırsat: virtual-chip
+- Özet: Large language models (LLMs) have revolutionized natural language processing with their exceptional understanding, synthesizing, and reasoning capabilities. However, deploying LLMs on resource-constrained edge devices presents significant challenges due to computational limitations, memory constraints, and edge hardware heterogeneity. This survey provides a comprehensive overview of recent advance…
+
+## [MACE-OFF: Short-Range Transferable Machine Learning Force Fields for Organic Molecules](https://doi.org/10.1021/jacs.4c07099)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-19 · puan: 3
+- Yazar: Dávid Péter Kovács, J. Harry Moore, Nicholas J. Browning, Ilyes Batatia …
+- Özet: Classical empirical force fields have dominated biomolecular simulations for over 50 years. Although widely used in drug discovery, crystal structure prediction, and biomolecular dynamics, they generally lack the accuracy and transferability required for first-principles predictive modeling. In this paper, we introduce MACE-OFF, a series of short-range transferable force fields for organic molecul…
+
+## [DESI DR2 results. II. Measurements of baryon acoustic oscillations and cosmological constraints](https://doi.org/10.1103/tr6y-kpc6)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-10-06 · puan: 3
+- Yazar: M. Abdul Karim, J. Aguilar, Steven P. Ahlen, Shadab Alam …
+- Özet: We present baryon acoustic oscillation (BAO) measurements from more than 14 million galaxies and quasars drawn from the Dark Energy Spectroscopic Instrument (DESI) Data Release 2 (DR2), based on three years of operation. For cosmology inference, these galaxy measurements are combined with DESI Lyman- α forest BAO results presented in a companion paper (M. Abdul-Karim , companion paper, .). The DR2…
+
+## [QuTiP 5: The Quantum Toolbox in Python](https://doi.org/10.1016/j.physrep.2025.10.001)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-11-01 · puan: 3
+- Yazar: Neill Lambert, Eric Giguère, Paul Menczel, Boxi Li …
+- Özet: QuTiP, the Quantum Toolbox in Python (Johansson et al., 2012, Johansson et al., 2013), has been at the forefront of open-source quantum software for the past 13 years. It is used as a research, teaching, and industrial tool, and has been downloaded millions of times by users around the world. Here we introduce the latest developments in QuTiP v5, which are set to have a large impact on the future …
+
+## [A Comprehensive Survey of Small Language Models in the Era of Large Language Models: Techniques, Enhancements, Applications, Collaboration with LLMs, and Trustworthiness](https://doi.org/10.1145/3768165)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-11-24 · puan: 3
+- Yazar: Fali Wang, Zhiwei Zhang, Xianren Zhang, Zongyu Wu …
+- Çapraz fırsat: virtual-chip
+- Özet: Large language models (LLMs) have demonstrated emergent abilities in text generation, question answering, and reasoning, facilitating various tasks and domains. Despite their proficiency in various tasks, LLMs like PaLM 540B and Llama-3.1 405B face limitations due to large parameter sizes and computational demands, often requiring cloud API use, which raises privacy concerns, limits real-time appl…
+
+## [Chinese Optics Letters](https://doi.org/10.3788/col)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-11-13 · puan: 3
+- Özet: In this Letter, a four-channel silicon photonic mode-division-multiplexing (MDM) and wavelength-division multiplexing (WDM) transmitter chiplet is proposed over a 1.65 mm 2 footprint, utilizing add-drop micro-ring modulators to simultaneously achieve electro-optic modulation and two-wavelength multiplexing.A dual-mode grating coupler with a side-distributed Bragg reflector for equalized two-mode c…
+
+## [ARTEMISIA CHIP SYSTEMS AND NANO-QUANTUM BIOSENSING F071–F080 · STARLI · White Rainbow Era · Research Working Edition v1.0 Integrated scientific technical notebook | Prospective, nonclinical, falsifiable and reproducible. The family direction was recovered; the ten titles are reconstructed, not verified original titles. Synthetic relations are hypotheses and measurement models, not evidence of human efficacy. Civilization inscription: Let the fragrance of ancient botanical wisdom become a question that future science can faithfully answer. Ten flagship studies F071 | Microfluidic Molecular Analysis of Artemisia Primary endpoint model: t = V/q [min]. Minimum prototype: transparent microchannel and tracer records. Strong comparator: calibrated simple reference, plus controls for dead volumes and adsorption. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F072 | Silicon Photonic Microring Sensing of Artemisia Primary endpoint model: d_lambda = S*d_n [nm]. Minimum prototype: paired sensing and reference microrings. Strong comparator: calibrated simple reference, plus controls for temperature drift and nonspecific adsorption. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F073 | Surface-Enhanced Raman Nanosensing of Artemisia Primary endpoint model: EF = (I_s/N_s)/(I_r/N_r) [1]. Minimum prototype: archived Raman spectra and substrate maps. Strong comparator: calibrated simple reference, plus controls for hotspot heterogeneity and uncertain molecule count. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F074 | Quantum Dot Molecular Sensing Interfaces for Artemisia Primary endpoint model: F0/F = 1 + Ksv*c [1]. Minimum prototype: sealed reference fluorescence assay and lifetime records. Strong comparator: calibrated simple reference, plus controls for inner-filter effects and aggregation. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F075 | Electrochemical Artemisia Molecular Fingerprinting Primary endpoint model: c = (I-b)/s [mg/mL]. Minimum prototype: reference electrochemical cell and chromatographic assays. Strong comparator: calibrated simple reference, plus controls for electrode fouling and overlapping redox responses. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F076 | Nanopore and Impedance Interfaces for Artemisia Analysis Primary endpoint model: G = 1/R [S]. Minimum prototype: sealed impedance cell and equivalent-circuit reference. Strong comparator: calibrated simple reference, plus controls for electrode polarization and model non-identifiability. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F077 | Artemisia Multiplex Optical Sensor Arrays Primary endpoint model: A = log10(I0/I) [1]. Minimum prototype: multichannel optical cell and traceable references. Strong comparator: calibrated simple reference, plus controls for spectral cross-talk and scattering. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F078 | Artemisia Chip Calibration and Detection Limits Primary endpoint model: LOD = 3*sigma_b/s [mg/mL]. Minimum prototype: independent blanks and low-level reference standards. Strong comparator: calibrated simple reference, plus controls for heteroscedasticity and blank contamination. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F079 | Machine Learning for Artemisia Chip Quality Fingerprints Primary endpoint model: RMSE = sqrt(sum(e_i^2)/n) [mg/mL]. Minimum prototype: archived chip and chromatographic reference pairs. Strong comparator: calibrated simple reference, plus controls for data leakage and provenance confounding. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F080 | STARLI Integrated Artemisia Molecular Quality Chip Primary endpoint model: M = min_j(s_j*(z_j-L_j)/u_j) [1]. Minimum prototype: offline chip quality panel with independent reference laboratory. Strong comparator: calibrated simple reference, plus controls for compensatory averaging and missing mandatory evidence. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. Research description This family proposes traceable measurement systems for authenticated Artemisia argyi, from fluid transport to photonic, Raman, quantum-dot, electrochemical, impedance and multiplex optical sensing, calibration, external prediction and noncompensatory quality decisions. Published Artemisia optical fingerprint studies and general chip sensing research motivate these questions; no device data were acquired. The central constraint is continuity of evidence: specimen identity, measurement units, sample history and uncertainty must survive every handoff. Future molecular sensing and 4D systems are proposed interfaces, not demonstrated health technologies. No claim of human lifespan extension, tissue regeneration or quantum computational advantage is supported by the present work.](https://zenodo.org/records/24693790)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 3
+- Yazar: 33
+- Özet: ARTEMISIA CHIP SYSTEMS AND NANO-QUANTUM BIOSENSING F071&ndash;F080 &middot; STARLI &middot; White Rainbow Era &middot; Research Working Edition v1.0 Integrated scientific technical notebook | Prospective, nonclinical, falsifiable and reproducible. The family direction was recovered; the ten titles are reconstructed, not verified original titles. Synthetic relations are hypotheses and measurement m…
+
+## [Data and code for "Pore-Scale Disorder Limits Viscous Stabilization of Immiscible Drainage in Porous Media"](https://zenodo.org/records/24111642)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 3
+- Yazar: Wu, Dong-sheng, Yang, Lian-lian, Wang, dongpo, Wang, xiaoguang …
+- Özet: This dataset contains images and figure source data from 20 microfluidic drainage experiments examining how pore-scale disorder and viscosity ratio affect displacement patterns, sweep efficiency, and energy dissipation. Water or glycerol&ndash;water mixtures displaced silicone oil at a constant injection rate of 0.05 &micro;L/min across five levels of pore-scale disorder and four defending-to-inva…
+
+## [Quantum error correction below the surface code threshold](https://doi.org/10.1038/s41586-024-08449-y)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2024-12-09 · puan: 2
+- Yazar: Rajeev Acharya, Dmitry A. Abanin, Laleh Aghababaie Beni, I. L. Aleǐner …
+- Özet: Quantum error correction1-4 provides a path to reach practical quantum computing by combining multiple physical qubits into a logical qubit, in which the logical error rate is suppressed exponentially as more qubits are added. However, this exponential suppression only occurs if the physical error rate is below a critical threshold. Here we present two below-threshold surface code memories on our …
+
+## [UMA: A Family of Universal Models for Atoms](https://doi.org/10.52202/085713-4310)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-01 · puan: 2
+- Yazar: Brandon M. Wood, Misko Dzamba, Xiang Fu, Meng Gao …
+- Özet: The ability to quickly and accurately compute properties from atomic simulations is critical for advancing a large number of applications in chemistry and materials science including drug discovery, energy storage, and semiconductor manufacturing. To address this need, Meta FAIR presents a family of Universal Models for Atoms (UMA), designed to push the frontier of speed, accuracy, and generalizat…
+
+## [Sparse Blossom: correcting a million errors per core second with minimum-weight matching](https://doi.org/10.22331/q-2025-01-20-1600)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-20 · puan: 2
+- Yazar: Oscar Higgott, Craig Gidney
+- Özet: In this work, we introduce a fast implementation of the minimum-weight perfect matching (MWPM) decoder, the most widely used decoder for several important families of quantum error correcting codes, including surface codes. Our algorithm, which we call sparse blossom, is a variant of the blossom algorithm which directly solves the decoding problem relevant to quantum error correction. Sparse bloss…
+
+## [Neuromorphic computing at scale](https://doi.org/10.1038/s41586-024-08253-8)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-22 · puan: 2
+- Yazar: Dhireesha Kudithipudi, Catherine D. Schuman, Craig Michael Vineyard, Tej Pandit …
+
+## [A guidance to intelligent metamaterials and metamaterials intelligence](https://doi.org/10.1038/s41467-025-56122-3)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-29 · puan: 2
+- Yazar: Chao Qian, Ido E. Kaminer, Hongsheng Chen
+- Özet: The bidirectional interactions between metamaterials and artificial intelligence have recently attracted immense interest to motivate scientists to revisit respective communities, giving rise to the proliferation of intelligent metamaterials and metamaterials intelligence. Owning to the strong nonlinear fitting and generalization ability, artificial intelligence is poised to serve as a materials-s…
+
+## [DESI 2024 VI: cosmological constraints from the measurements of baryon acoustic oscillations](https://doi.org/10.1088/1475-7516/2025/02/021)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-02-01 · puan: 2
+- Yazar: A. G. Adame, J. Aguilar, Steven P. Ahlen, Shadab Alam …
+- Özet: We present cosmological results from the measurement of baryon acoustic oscillations (BAO) in galaxy, quasar and Lyman- α forest tracers from the first year of observations from the Dark Energy Spectroscopic Instrument (DESI), to be released in the DESI Data Release 1. DESI BAO provide robust measurements of the transverse comoving distance and Hubble rate, or their combination, relative to the so…
+
+## [An integrated large-scale photonic accelerator with ultralow latency](https://doi.org/10.1038/s41586-025-08786-6)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-04-09 · puan: 2
+- Yazar: Shiyue Hua, Erwan Divita, Shanshan Yu, Bo Peng …
+- Özet: Integrated photonics, particularly silicon photonics, have emerged as cutting-edge technology driven by promising applications such as short-reach communications, autonomous driving, biosensing and photonic computing1-4. As advances in AI lead to growing computing demands, photonic computing has gained considerable attention as an appealing candidate. Nonetheless, there are substantial technical c…
+
+## [Euclid: I. Overview of the Euclid mission](https://doi.org/10.1051/0004-6361/202450810)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-04-30 · puan: 2
+- Yazar: Y. Mellier, Abdurrouf, Javier A Acevedo Barroso, Ana Achúcarro …
+- Özet: The current standard model of cosmology successfully describes a variety of measurements, but the nature of its main ingredients, dark matter and dark energy, remains unknown. Euclid is a medium-class mission in the Cosmic Vision 2015–2025 programme of the European Space Agency (ESA) that will provide high-resolution optical imaging, as well as near-infrared imaging and spectroscopy, over about 14…
+
+## [Artificial intelligence and machine learning in cybersecurity: a deep dive into state-of-the-art techniques and future paradigms](https://doi.org/10.1007/s10115-025-02429-y)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-04-30 · puan: 2
+- Yazar: Nachaat AbdElatif Mohamed
+- Özet: The integration of artificial intelligence (AI) and machine learning (ML) into cybersecurity has driven a transformational shift, significantly enhancing the ability to detect, respond to, and mitigate complex cyber threats. Traditional defense mechanisms are increasingly inadequate against sophisticated attacks, necessitating the adoption of AI-driven security solutions. This review paper present…
+
+## [A Survey on Large Language Model Acceleration based on KV Cache Management](https://doi.org/10.48550/arxiv.2412.19442)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-01 · puan: 2
+- Yazar: Haoyang Li, Yiming Li, Anxin Tian, Tang, Tianhao …
+- Çapraz fırsat: virtual-chip
+- Özet: Large Language Models (LLMs) have revolutionized a wide range of domains such as natural language processing, computer vision, and multi-modal tasks due to their ability to comprehend context and perform logical reasoning. However, the computational and memory demands of LLMs, particularly during inference, pose significant challenges when scaling them to real-world, long-context, and real-time ap…
+
+## [Llama-Nemotron: Efficient Reasoning Models](https://doi.org/10.48550/arxiv.2505.00949)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-02 · puan: 2
+- Yazar: Akhiad Bercovich, Itay Levy, Izik Golan, Mohammad Dabbah …
+- Çapraz fırsat: virtual-chip
+- Özet: We introduce the Llama-Nemotron series of models, an open family of heterogeneous reasoning models that deliver exceptional reasoning capabilities, inference efficiency, and an open license for enterprise use. The family comes in three sizes -- Nano (8B), Super (49B), and Ultra (253B) -- and performs competitively with state-of-the-art reasoning models such as DeepSeek-R1 while offering superior i…
+
+## [Qwen3 Technical Report](https://doi.org/10.48550/arxiv.2505.09388)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-14 · puan: 2
+- Yazar: Yang, An, A. Li, Baosong Yang, Beichen Zhang …
+- Çapraz fırsat: ai-saasavran
+- Özet: In this work, we present Qwen3, the latest version of the Qwen model family. Qwen3 comprises a series of large language models (LLMs) designed to advance performance, efficiency, and multilingual capabilities. The Qwen3 series includes models of both dense and Mixture-of-Expert (MoE) architectures, with parameter scales ranging from 0.6 to 235 billion. A key innovation in Qwen3 is the integration …
+
+## [How Hungry is AI? Benchmarking Energy, Water, and Carbon Footprint of LLM Inference](https://doi.org/10.48550/arxiv.2505.09598)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-14 · puan: 2
+- Yazar: Nidhal Jegham, Marwan F. Abdelatti, Chan Young Koh, Lassad Elmoubarki …
+- Çapraz fırsat: virtual-chip
+- Özet: This paper introduces an infrastructure-aware benchmarking framework for quantifying the environmental footprint of LLM inference across 30 state-of-the-art models in commercial datacenters. The framework combines public API performance data with company-specific environmental multipliers and statistical inference of hardware configurations. We additionally utilize cross-efficiency Data Envelopmen…
+
+## [Tiny Machine Learning and On-Device Inference: A Survey of Applications, Challenges, and Future Directions](https://doi.org/10.3390/s25103191)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-19 · puan: 2
+- Yazar: Soroush Heydari, Qusay H. Mahmoud
+- Çapraz fırsat: virtual-chip
+- Özet: The growth in artificial intelligence and its applications has led to increased data processing and inference requirements. Traditional cloud-based inference solutions are often used but may prove inadequate for applications requiring near-instantaneous response times. This review examines Tiny Machine Learning, also known as TinyML, as an alternative to cloud-based inference. The review focuses o…
+
+## [The IoT and AI in Agriculture: The Time Is Now—A Systematic Review of Smart Sensing Technologies](https://doi.org/10.3390/s25123583)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-06-06 · puan: 2
+- Yazar: Tymoteusz I. Miller, Grzegorz Mikiciuk, Irmina Durlik, Małgorzata Mikiciuk …
+- Özet: The integration of the Internet of Things (IoT) and artificial intelligence (AI) has reshaped modern agriculture by enabling precision farming, real-time monitoring, and data-driven decision-making. This systematic review, conducted in accordance with the PRISMA methodology, provides a comprehensive overview of recent advancements in smart sensing technologies for arable crops and grasslands. We a…
+
+## [ShuffleInfer: Disaggregate LLM Inference for Mixed Downstream Workloads](https://doi.org/10.1145/3732941)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-06-30 · puan: 2
+- Yazar: C.-C. Hu, Heyang Huang, Liangliang Xu, Xusheng Chen …
+- Çapraz fırsat: virtual-chip
+- Özet: Transformer-based large language model (LLM) inference serving is now the backbone of many cloud services. LLM inference consists of a prefill phase and a decode phase. However, existing LLM deployment practices often overlook the distinct characteristics of these phases, leading to significant interference. To mitigate interference, our insight is to carefully schedule and group inference request…
+
+## [A Comprehensive Overview of Large Language Models](https://doi.org/10.1145/3744746)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-08-18 · puan: 2
+- Yazar: Humza Naveed, Asad Ullah Khan, Shi Qiu, Muhammad Saqib …
+- Çapraz fırsat: ai-saasavran
+- Özet: Large Language Models (LLMs) have recently demonstrated remarkable capabilities in natural language processing tasks and beyond. This success of LLMs has led to a large influx of research contributions in this direction. These works encompass diverse topics such as architectural innovations, better training strategies, context length improvements, fine-tuning, multimodal LLMs, robotics, datasets, …
+
+## [A tweezer array with 6,100 highly coherent atomic qubits](https://doi.org/10.1038/s41586-025-09641-4)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-09-24 · puan: 2
+- Yazar: Hannah J. Manetsch, Gyohei Nomura, Elie Bataille, Xudong Lv …
+- Özet: Optical tweezer arrays1,2 have transformed atomic and molecular physics, now forming the backbone for a range of leading experiments in quantum computing3-8, simulation1,9-12 and metrology13-15. Typical experiments trap tens to hundreds of atomic qubits and, recently, systems with around 1,000 atoms were realized without defining qubits or demonstrating coherent control16-18. However, scaling to t…
+
+## [Domain Specialization as the Key to Make Large Language Models Disruptive: A Comprehensive Survey](https://doi.org/10.1145/3764579)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-10-06 · puan: 2
+- Yazar: Chen Ling, Xujiang Zhao, Jiaying Lu, Chengyuan Deng …
+- Özet: Large language models (LLMs) have significantly advanced the field of natural language processing (NLP), providing a highly useful, task-agnostic foundation for a wide range of applications. However, directly applying LLMs to solve sophisticated problems in specific domains meets many hurdles, caused by the heterogeneity of domain data, the sophistication of domain knowledge, the uniqueness of dom…
+
+## [Guidelines for accurate evaluation of photodetectors based on emerging semiconductor technologies](https://doi.org/10.1038/s41566-025-01759-1)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-11-01 · puan: 2
+- Yazar: Vincenzo Pecunia, Thomas D. Anthopoulos, Ardalan Armin, Benjamin Bouthinon …
+
+## [GLM-5: from Vibe Coding to Agentic Engineering](https://doi.org/10.48550/arxiv.2602.15763)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-02-17 · puan: 2
+- Yazar: 5 Team, :, Aohan Zeng, Xin Lv …
+- Çapraz fırsat: virtual-chip
+- Özet: We present GLM-5, a next-generation foundation model designed to transition the paradigm of vibe coding to agentic engineering. Building upon the agentic, reasoning, and coding (ARC) capabilities of its predecessor, GLM-5 adopts DSA to significantly reduce training and inference costs while maintaining long-context fidelity. To advance model alignment and autonomy, we implement a new asynchronous …
+
+## [Data for: Kinetics and mechanism of the massive fcc-to-hcp transformation in laser powder bed fused Co–Cr–Mo](https://zenodo.org/records/23653338)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-10-26 · puan: 2
+- Yazar: Waite, Lucy, Song, Jie, Nadimi, Mahdi, Fu, Yao
+- Özet: Measurements and derived results supporting the article "Kinetics and mechanism of the massive fcc-to-hcp transformation in laser powder bed fused Co&ndash;Cr&ndash;Mo" (submitted to the Journal of Alloys and Compounds). Co&ndash;28Cr&ndash;6Mo bars built by laser powder bed fusion with four parameter sets (volumetric energy density 117&ndash;208 J/mm&sup3;) were aged isothermally at 780&ndash;880…
+
+## [Powering up for a pivotal moment](https://news.mit.edu/2026/powering-up-for-pivotal-moment-1102)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-02 · puan: 2
+- Yazar: news.mit.edu
+- Özet: From a nuclear revival to qubits, the MIT Energy Initiative’s annual research conference tracked deployment of today’s technologies to discovery of tomorrow’s breakthroughs.
+
+## [A Survey on LLM-Based Code Generation for Low-Resource and Domain-Specific Programming Languages](https://doi.org/10.1145/3770084)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-11-04 · puan: 2
+- Yazar: Sathvik Joel, Jie JW Wu, Fatemeh H. Fard
+- Özet: Large Language Models (LLMs) have shown remarkable capabilities in code generation for popular programming languages. However, their performance in Low-Resource Programming Languages (LRPLs) and Domain-Specific Languages (DSLs) remains a critical challenge. This gap affects millions of developers—with Rust alone having 3.5 million users—who are currently unable to fully leverage LLM capabilities. …
+
+## [Three Lincoln Laboratory technologies receive 2026 R&D 100 Awards](https://news.mit.edu/2026/lincoln-laboratory-technologies-receive-rd-100-awards-1112)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-12 · puan: 2
+- Yazar: news.mit.edu
+- Özet: A secure operating system, a quantum microsystem platform, and a 5G interference-canceling algorithm are named among the year's most significant innovations.
+
+## [AI-driven technique could help engineers design analog chips faster and with less expense](https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-23 · puan: 2
+- Yazar: news.mit.edu
+- Özet: The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks.
+
+## [RFC 10090: BGP Usage for Software-Defined WAN (SD-WAN) Overlay Networks](https://www.rfc-editor.org/info/rfc10090/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-23 · puan: 2
+- Yazar: www.rfc-editor.org
+- Özet: This document illustrates how a BGP-based control plane can be used to manage large-scale Software-Defined WAN (SD-WAN) overlay networks by distributing edge service reachability information, WAN port attributes, and underlay path details, thereby minimizing manual provisioning. In such deployments, BGP can provide a standards-based mechanism for distributing information that may otherwise be exch…
+
+## [ARTEMISIA QUANTUM CHEMISTRY AND MOLECULAR COMPUTATION F051–F060 · STARLI · White Rainbow Era · Research Working Edition v1.0 Integrated scientific technical notebook | Prospective, nonclinical, falsifiable and reproducible. The ten studies follow the retrieved complete Family 06 quantum chemistry sequence; English titles are editorial translations. Synthetic relations are hypotheses and measurement models, not evidence of human efficacy. Civilization inscription: Let the fragrance of ancient botanical wisdom become a question that future science can faithfully answer. Ten flagship studies F051 | Electronic Structure Calculations of Artemisia Molecules Primary endpoint model: E = <psi|H|psi> [eV]. Minimum prototype: authenticated structures and reference calculations. Strong comparator: calibrated simple reference, plus controls for state misassignment and basis error. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F052 | Frontier Orbitals and Chemical Reactivity of Artemisia Primary endpoint model: gap = E_LUMO - E_HOMO [eV]. Minimum prototype: archived orbital calculations and reference spectra. Strong comparator: calibrated simple reference, plus controls for orbital gap mistaken for reaction barrier. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F053 | Density Functional Theory for Artemisia Natural Products Primary endpoint model: Eerr = E_model - E_ref [kJ/mol]. Minimum prototype: small molecular benchmark with fixed reference geometries. Strong comparator: calibrated simple reference, plus controls for functional and reference errors. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F054 | Quantum-Chemical Absorption Spectra of Artemisia Primary endpoint model: lambda = 1239.841984 / E_exc [nm]. Minimum prototype: excited-state calculations and authenticated spectra. Strong comparator: calibrated simple reference, plus controls for state mixing and vibronic shifts. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F055 | Electron Transfer in Artemisia Antioxidant Molecules Primary endpoint model: DG = -n*F*DeltaE/1000 [kJ/mol]. Minimum prototype: balanced redox couples and cell-free reference records. Strong comparator: calibrated simple reference, plus controls for unmatched potentials and probe interference. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F056 | Hydrogen Atom Transfer and Reaction Barriers Primary endpoint model: k = (kB*T/h)*exp(-DGbar/(R*T)) [1/s]. Minimum prototype: reference reaction paths and archived kinetic data. Strong comparator: calibrated simple reference, plus controls for wrong path and tunneling or solvent dynamics. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F057 | Protein Binding Free Energy of Artemisia Molecules Primary endpoint model: DG = R*T*ln(Kd/c0)/1000 [kJ/mol]. Minimum prototype: authenticated ligand and purified-protein reference records. Strong comparator: calibrated simple reference, plus controls for docking score substituted for affinity. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F058 | Solvation and Quantum Effects in Artemisia Primary endpoint model: DG = -R*T*ln(K)/1000 [kJ/mol]. Minimum prototype: reference partition data and solvation models. Strong comparator: calibrated simple reference, plus controls for inconsistent standard states and solvent representation. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F059 | Quantum Computing Assisted Molecular Simulation Primary endpoint model: E = sum(c_j*p_j) [eV]. Minimum prototype: small classically solvable Hamiltonians and simulated circuits. Strong comparator: calibrated simple reference, plus controls for noise and unfair resource accounting. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F060 | Cross-Validation of Quantum Chemistry Against Measurements Primary endpoint model: RMSE = sqrt(sum((yhat_i-y_i)^2)/n) [kJ/mol]. Minimum prototype: locked predictions and independent reference records. Strong comparator: calibrated simple reference, plus controls for data leakage and mismatched measurands. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. Research description This family develops a traceable computational chemistry research program for authenticated Artemisia argyi molecules, beginning with electronic states and frontier orbitals and progressing through density functional theory, absorption spectra, electron transfer, hydrogen atom transfer, binding and solvation free energies, quantum algorithms and independent measurement benchmarks. Published studies motivate hypotheses but do not validate the models in this notebook. Each prediction must preserve molecular identity, charge, spin, conformer, method, reference state and uncertainty. Classical comparison must use equivalent Hamiltonians, accuracy targets and complete resource accounting. No computed descriptor, docking score or simulated circuit establishes human lifespan extension, tissue regeneration or quantum advantage.](https://zenodo.org/records/24692701)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 2
+- Yazar: 33
+- Çapraz fırsat: ai-saasavran
+- Özet: ARTEMISIA QUANTUM CHEMISTRY AND MOLECULAR COMPUTATION F051&ndash;F060 &middot; STARLI &middot; White Rainbow Era &middot; Research Working Edition v1.0 Integrated scientific technical notebook | Prospective, nonclinical, falsifiable and reproducible. The ten studies follow the retrieved complete Family 06 quantum chemistry sequence; English titles are editorial translations. Synthetic relations ar…
+
+## [clemensLin/IPR-Kernel: v1.0.0 - Code and Data for "A Basis-Dependent Kernel for Learning Quantum Phases of Matter"](https://zenodo.org/records/24693628)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 2
+- Yazar: Vinícius Mohr, Clemens Lindner
+- Özet: Initial release accompanying the manuscript &quot;A Basis-Dependent Kernel for Learning Quantum Phases of Matter&quot; (arXiv:2611.25048) by Clemens Lindner, Vinícius Mohr, and Adrián Pérez-Salinas. Contents Implementation of the basis-dependent Inverse Participation Ratio (IPR) kernel Simulation and phase-classification scripts for the transverse-field Ising model (TFIM, including thermal Gibbs s…
+
+## [Rules at the Edge: reproduction package for an edge digital twin for urban heat–health early warning (Naples, 2025–2026)](https://zenodo.org/records/24693132)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 2
+- Yazar: Lorusso, Angelo
+
+## [Cryptographic Hardness of Phase Recognition for Constant-Local Hamiltonians](https://zenodo.org/records/24693185)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 2
+- Yazar: Han, Jing-Hong
+- Çapraz fırsat: mathematical-discovery
+- Özet: This working paper presents a proposed conditional solution to Problem PB5 of Open Quantum Problems ( https://openquantumproblems.com/np/PB5 ), addressing the computational complexity of recognizing phases of ground states of geometrically constant-local Hamiltonians. Under the subexponential quantum Learning with Errors (LWE) hardness assumption, we construct families of two-dimensional, symmetry…
+
+## [time-series-foundation-models/Lag-Llama](https://huggingface.co/time-series-foundation-models/Lag-Llama)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-02-07 · puan: 1
+- Yazar: time-series-foundation-models
+- Özet: model · time-series-forecasting · indirme 0 · beğeni 259 · lisans apache-2.0
+
+## [Nanoscale imaging and control of altermagnetism in MnTe](https://doi.org/10.1038/s41586-024-08234-x)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2024-12-11 · puan: 1
+- Yazar: O. J. Amin, A. Dal Din, Evangelos Golias, Y. R. Niu …
+- Özet: Nanoscale detection and control of the magnetic order underpins a spectrum of condensed-matter research and device functionalities involving magnetism. The key principle involved is the breaking of time-reversal symmetry, which in ferromagnets is generated by an internal magnetization. However, the presence of a net magnetization limits device scalability and compatibility with phases, such as sup…
+
+## [Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG](https://doi.org/10.48550/arxiv.2501.09136)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-15 · puan: 1
+- Yazar: Aditi Singh, Abul Ehtesham, Saket Kumar, Tala Talaei Khoei …
+- Özet: Large Language Models (LLMs) have advanced artificial intelligence by enabling human-like text generation and natural language understanding. However, their reliance on static training data limits their ability to respond to dynamic, real-time queries, resulting in outdated or inaccurate outputs. Retrieval-Augmented Generation (RAG) has emerged as a solution, enhancing LLMs by integrating real-tim…
+
+## [From PINNs to PIKANs: recent advances in physics-informed machine learning](https://doi.org/10.1007/s44379-025-00015-1)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-03-11 · puan: 1
+- Yazar: Juan Diego Toscano, Vivek Oommen, Alan John Varghese, Zongren Zou …
+
+## [Antiferroelectric Altermagnets: Antiferroelectricity Alters Magnets](https://doi.org/10.1103/physrevlett.134.106801)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-03-13 · puan: 1
+- Yazar: Xunkai Duan, Jiayong Zhang, Ziye Zhu, Yuntian Liu …
+- Özet: Magnetoelectric coupling is crucial for uncovering fundamental phenomena and advancing technologies in high-density data storage and energy-efficient devices. The emergence of altermagnets, which unify the advantages of ferromagnets and antiferromagnets, offers unprecedented opportunities for magnetoelectric coupling. However, electrically tuning altermagnets remains an outstanding challenge. Here…
+
+## [Transforming Healthcare: Intelligent Wearable Sensors Empowered by Smart Materials and Artificial Intelligence](https://doi.org/10.1002/adma.202500412)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-04-01 · puan: 1
+- Yazar: Shuwen Chen, Shicheng Fan, Zheng Qiao, Zixiong Wu …
+- Özet: Intelligent wearable sensors, empowered by machine learning and innovative smart materials, enable rapid, accurate disease diagnosis, personalized therapy, and continuous health monitoring without disrupting daily life. This integration facilitates a shift from traditional, hospital-centered healthcare to a more decentralized, patient-centric model, where wearable sensors can collect real-time phy…
+
+## [The growing memristor industry](https://doi.org/10.1038/s41586-025-08733-5)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-04-16 · puan: 1
+- Yazar: Mario Lanza, Sebastian Matias Pazos, Fernando Leonel Aguirre, Abu Sebastian …
+
+## [Conscious artificial intelligence and biological naturalism](https://doi.org/10.1017/s0140525x25000032)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-04-21 · puan: 1
+- Yazar: Anil K. Seth
+- Özet: As artificial intelligence (AI) continues to advance, it is natural to ask whether AI systems can be not only intelligent but also conscious. I consider why people might think AI could develop consciousness, identifying some biases that lead us astray. I ask what it would take for conscious AI to be a realistic prospect, challenging the assumption that computation provides a sufficient basis for c…
+
+## [Integrated electro-optics on thin-film lithium niobate](https://doi.org/10.1038/s42254-025-00825-5)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-04-25 · puan: 1
+- Yazar: Yaowen Hu, Di Zhu, Shengyuan Lu, Xinrui Zhu …
+
+## [Automated Design of Agentic Systems](https://doi.org/10.48550/arxiv.2408.08435)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-01 · puan: 1
+- Yazar: Shengran Hu, Cong Lu, Jeff Clune
+- Özet: Researchers are investing substantial effort in developing powerful general-purpose agents, wherein Foundation Models are used as modules within agentic systems (e.g. Chain-of-Thought, Self-Reflection, Toolformer). However, the history of machine learning teaches us that hand-designed solutions are eventually replaced by learned solutions. We describe a newly forming research area, Automated Desig…
+
+## [Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers](https://doi.org/10.48550/arxiv.2409.04109)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-01 · puan: 1
+- Yazar: Chenglei Si, Diyi Yang, Tatsunori Hashimoto
+- Özet: Recent advancements in large language models (LLMs) have sparked optimism about their potential to accelerate scientific discovery, with a growing number of works proposing research agents that autonomously generate and validate new ideas. Despite this, no evaluations have shown that LLM systems can take the very first step of producing novel, expert-level ideas, let alone perform the entire resea…
+
+## [SAM 2: Segment Anything in Images and Videos](https://doi.org/10.48550/arxiv.2408.00714)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-01 · puan: 1
+- Yazar: Nikhila Ravi, Valentin Gabeur, Yuan-Ting Hu, Ronghang Hu …
+- Özet: We present Segment Anything Model 2 (SAM 2), a foundation model towards solving promptable visual segmentation in images and videos. We build a data engine, which improves model and data via user interaction, to collect the largest video segmentation dataset to date. Our model is a simple transformer architecture with streaming memory for real-time video processing. SAM 2 trained on our data provi…
+
+## [When physics meets machine learning: a survey of physics-informed machine learning](https://doi.org/10.1007/s44379-025-00016-0)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-07 · puan: 1
+- Yazar: Chuizheng Meng, Sam Griesemer, Defu Cao, Sungyong Seo …
+- Özet: Physics-informed machine learning (PIML), the combination of prior physics knowledge with data-driven machine learning models, has emerged as an effective means of mitigating a shortage of training data, increasing model generalizability, and ensuring physical plausibility of results. In this paper, we survey a wide variety of recent works in PIML and summarize them from three key aspects: 1) moti…
+
+## [Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction](https://doi.org/10.1101/2025.06.14.659707)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-06-18 · puan: 1
+- Yazar: Saro Passaro, Gabriele Corso, Jeremy Wohlwend, Mateo Reveiz …
+- Özet: Accurately modeling biomolecular interactions is a central challenge in modern biology. While recent advances, such as AlphaFold3 and Boltz-1, have substantially improved our ability to predict biomolecular complex structures, these models still fall short in predicting binding affinity, a critical property underlying molecular function and therapeutic efficacy. Here, we present Boltz-2, a new str…
+
+## [Training of physical neural networks](https://doi.org/10.1038/s41586-025-09384-2)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-09-03 · puan: 1
+- Yazar: Ali Momeni, Babak Rahmani, Benjamin Scellier, Logan G. Wright …
+
+## [The Atacama Cosmology Telescope: DR6 constraints on extended cosmological models](https://doi.org/10.1088/1475-7516/2025/11/063)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-11-01 · puan: 1
+- Yazar: Erminia Calabrese, J. Colin Hill, Hidde T. Jense, Adrien La Posta …
+- Özet: We use new cosmic microwave background (CMB) primary temperature and polarization anisotropy measurements from the Atacama Cosmology Telescope (ACT) Data Release 6 (DR6) to test foundational assumptions of the standard cosmological model, ΛCDM, and set constraints on extensions to it. We derive constraints from the ACT DR6 power spectra alone, as well as in combination with legacy data from the Pl…
+
+## [A foundation model for atomistic materials chemistry](https://doi.org/10.1063/5.0297006)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-11-13 · puan: 1
+- Yazar: Ilyes Batatia, Philipp Benner, Yuan Chiang, Alin M. Elena …
+- Özet: Atomistic simulations of matter, especially those that leverage first-principles (ab initio) electronic structure theory, provide a microscopic view of the world, underpinning much of our understanding of chemistry and materials science. Over the last decade or so, machine-learned force fields have transformed atomistic modeling by enabling simulations of ab initio quality over unprecedented time …
+
+## [Monte Carlo methods, 70 years after “Equation of state calculations by fast computing machines” by Nicholas Metropolis, Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller, and Edward Teller (1953)](https://doi.org/10.1063/5.0309018)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-12-04 · puan: 1
+- Yazar: Edward Joseph Maginn, Joern Ilja Siepmann, Kristen A. Fichthorn, Daan Frenkel …
+
+## [The Science of the Einstein Telescope](https://doi.org/10.1088/1475-7516/2026/03/081)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-03-01 · puan: 1
+- Yazar: Adrian Abac, L. Raul Abramo, Simone Albanesi, Angelica Albertini …
+- Özet: Einstein Telescope (ET) is the European project for a gravitational-wave (GW) observatory of third-generation. In this paper we present a comprehensive discussion of its science objectives, providing state-of-the-art predictions for the capabilities of ET in both geometries currently under consideration, a single-site triangular configuration or two L-shaped detectors. We discuss the impact that E…
+
+## [Rubrics as Rewards: Reinforcement Learning Beyond Verifiable Domains](https://doi.org/10.48550/arxiv.2507.17746)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-04-20 · puan: 1
+- Yazar: Anisha Gunjal, Anthony Wang, Elaine Lau, Vaskar Nath …
+- Özet: Reinforcement Learning with Verifiable Rewards (RLVR) has proven effective for complex reasoning tasks with clear correctness signals such as math and coding. However, extending it to real-world reasoning tasks is challenging, as evaluation depends on nuanced, multi-criteria judgments rather than binary correctness. Instance-specific rubrics have recently been used in evaluation benchmarks to capt…
+
+## [ARTIFICIAL NEUROINFOMATION TECHNOLOGIES FOR SYNCHRONIZING HUMAN BRAIN AND HEART RHYTHMS](https://doi.org/10.29003/m5300.sudak.ns2026-22/301)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-04-24 · puan: 1
+- Yazar: Mukhamed Shaov, О. В. Пшикова
+
+## [VESICLE’S ROLE IN THE EVOLUTION OF THE BRAIN](https://doi.org/10.29003/m5265.sudak.ns2026-22/259-260)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-04-24 · puan: 1
+- Yazar: Oksana Smirnova, Irina Kalashnikova
+
+## [CHANGES IN THE INDIVIDUAL ALPHA FREQUENCY OF EEG DURING THE OVARIAN-MENSTRUAL CYCLE IN WOMEN](https://doi.org/10.29003/m5293.sudak.ns2026-22/290-291)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-04-24 · puan: 1
+- Yazar: Daria Tsikolenko, Zhanna Bazhenova
+
+## [Analysis of forest cover and its changes in the Drevlianskyi Nature Reserve, 2016–2025](https://zenodo.org/records/24325226)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-17 · puan: 1
+- Yazar: Kahukina, Anastasiia, Patseva, Iryna, Ustymenko, Volodymyr
+- Özet: The dataset contains graphical materials illustrating the spatiotemporal dynamics of forest cover in the Drevlianskyi Nature Reserve during 2016&ndash;2025, as well as long-term changes in tree cover from 2001 to 2025. The materials were developed based on the analysis of satellite data from Google Dynamic World V1 and Hansen Global Forest Change. To assess the annual forest cover area, satellite …
+
+## [DS-49-10 — Magnitudes de métodos de muestreo, umbrales y manejo del suelo · Dataset de «La red subterránea»](https://zenodo.org/records/24693305)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-21 · puan: 1
+- Yazar: Lucas Mateo Tabares Franco, Julián Andrés Jaramillo Ospina, Juan Carlos Velásquez Franco
+- Özet: 13 magnitudes de método y manejo: eficiencia comparada de monolito/handsorting, trampas de caída y Berlese–Tullgren; bandas de los índices EI/SI y MI; umbrales de biomasa de lombriz; y efectos de la quema, el estiércol y los subproductos de palma sobre la fauna. Dataset cosechado del Anexo B (libro mayor de magnitudes) del libro «La red subterránea — Micorrizas, lombrices y la fauna que sostiene e…
+
+## [DS-49-09 — Magnitudes de la red subterránea aplicadas por cultivo · Dataset de «La red subterránea»](https://zenodo.org/records/24693303)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-21 · puan: 1
+- Yazar: Lucas Mateo Tabares Franco, Julián Andrés Jaramillo Ospina, Juan Carlos Velásquez Franco
+- Özet: 24 magnitudes aplicadas: micorrizas y fauna en cacao, café (incluye las tasas k de Yotoco y la macrofauna de Garzón y Nariño), aguacate, cítricos, banano/plátano, pasturas y maíz, compiladas de estudios de campo y vivero, varios de ellos colombianos. Dataset cosechado del Anexo B (libro mayor de magnitudes) del libro «La red subterránea — Micorrizas, lombrices y la fauna que sostiene el suelo» (Ed…
+
+## [DS-49-08 — Magnitudes de red trófica del suelo y tasas de descomposición · Dataset de «La red subterránea»](https://zenodo.org/records/24693302)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-21 · puan: 1
+- Yazar: Lucas Mateo Tabares Franco, Julián Andrés Jaramillo Ospina, Juan Carlos Velásquez Franco
+- Özet: 8 magnitudes: biomasa animal de la red por bioma, canales de energía de la red trófica (planta viva, bacteriano, hojarasca), depredación trópico/templado y tasas k de descomposición por uso del suelo en el Valle del Cauca. Dataset cosechado del Anexo B (libro mayor de magnitudes) del libro «La red subterránea — Micorrizas, lombrices y la fauna que sostiene el suelo» (Editorial Tabares Franco, DOI …
+
+## [DS-49-07 — Magnitudes de nematodos, protozoos y el bucle microbiano · Dataset de «La red subterránea»](https://zenodo.org/records/24693301)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-21 · puan: 1
+- Yazar: Lucas Mateo Tabares Franco, Julián Andrés Jaramillo Ospina, Juan Carlos Velásquez Franco
+- Özet: 8 magnitudes: índices de nematodos de Ferris y Bongers, abundancia global de nematodos, bacterivoría, y el bucle microbiano (amebas, protozoos y la toma de N por la planta). Dataset cosechado del Anexo B (libro mayor de magnitudes) del libro «La red subterránea — Micorrizas, lombrices y la fauna que sostiene el suelo» (Editorial Tabares Franco, DOI del libro: 10.5281/zenodo.24417677). Cada fila co…
+
+## [Development of 50 Nanometer Diameter Genetically Encoded Multimeric Nanoparticles as Tools to Probe the Physical Properties of the Cytoplasm](https://zenodo.org/records/24546145)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-26 · puan: 1
+- Yazar: Durán Chaparro, David Camilo, Hernandez, Cindy, van Eeuwen, Trevor, Rout, Michael …
+- Özet: This dataset contains the single-particle tracking (SPT) trajectories used to compare 40nm-GEMs and 50nm-GEMs in the cytoplasm of budding yeast ( Saccharomyces cerevisiae ) and human HeLa cells, as reported in Hernandez, Duran-Chaparro et al. GEMs (Genetically Encoded Multimeric nanoparticles) are self-assembling fluorescent nanoparticles used as tracer particles for intracellular nanorheology. 40…
+
+## [Raw data and analysis scripts for "Defined human tri-lineage brain microtissues"](https://zenodo.org/records/22951091)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-29 · puan: 1
+- Yazar: Uenaka, Takeshi
+- Özet: This dataset contains the raw data underlying the figures in &ldquo;Defined human tri-lineage brain microtissues,&rdquo; including microscopy images, time-lapse videos, and immunoblot images. It also includes the analysis code used to generate Figures 2H and 2I and Supplementary Figures 2G&ndash;2I.
+
+## [Dataset: Thermal calibration of a crossed-cylinder wear simulator for small-calibre barrel steel against 5.56x45 mm live-fire temperature records](https://zenodo.org/records/24693767)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Yıldırım, İbrahim, Kovan, Volkan
+- Özet: Temperature, mass-loss and microhardness data supporting the article "A crossed-cylinder wear simulator for small-calibre gun barrels: thermal calibration against 5.56x45 mm live-fire records and its uncertainty". The dataset contains (i) outer-wall temperature records at the chamber end of three uncoated AISI 4140 barrels fired for 200, 400 and 600 rounds (J-type thermocouple, 2 s sampling) and t…
+
+## [C0D3Collective](https://zenodo.org/records/24693949)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Theotônio Alves de Figueirêdo, Andressa
+- Özet: C0D3Collective &eacute; um conjunto de dados integrado com mais de 21 mil problemas de programa&ccedil;&atilde;o competitiva, coletados das plataformas Codeforces, AtCoder e Kattis. O dataset foi constru&iacute;do com foco em reutiliza&ccedil;&atilde;o educacional e cient&iacute;fica, padronizando atributos como tags , pontua&ccedil;&atilde;o e dificuldade . Um dos principais diferenciais &eacute;…
+
+## [CliMA/ClimaCore.jl: v1.0.10](https://zenodo.org/records/24693899)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Charles Kawczynski, Simon Byrne, Gabriele Bozzola, Valeria Barra …
+- Özet: ClimaCore v1.0.10 Diff since v1.0.9 📢 API Changes: 🚀 Features 📑 Documentation 🐛 Fixes
+
+## [Dataset and Computational Matrices for Sustainable Conceptual Design of Amphibious Housing Foundations (MPCS-FHA)](https://zenodo.org/records/24693852)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Pinzon, Cassiano
+
+## [Living Evidence Map Workflow 08 final canonical dataset | run 46479930999](https://zenodo.org/records/24693730)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Haddaway, Neal
+- Özet: Definitive post-adjudication output for the Living Evidence Map after Workflows 03-08. The canonical JSONL contains only the 29411 final included records. The 71818 excluded records are supplied separately as bibliographic metadata plus final exclusion stage and reason. This archive supersedes Workflow 08 Zenodo record 24589202 (10.5281/zenodo.24589202). The deposit also contains the complete mach…
+
+## [drosophila_neuropeptides: A curated database of neuropeptide expression by Drosophila cell types](https://zenodo.org/records/24693672)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Bates, Alexander Shakeel, Jefferis, Gregory S. X. E., Zandawala, Meet, Adjavon, Diane-Yayra …
+- Özet: Community-curated, version-controlled ground-truth dataset linking neuronal cell types in Drosophila melanogaster connectomes to evidence for their expression of ~50 known neuropeptides (e.g. Akh, AstA, AstC, Burs, Capa, CCHa1/2, CNMa, Crz, CCAP, Dh31, Dh44, Dsk, ETH, FMRFa, Hugin, Lk, Ms, NPF, sNPF, PDF, Proc, SIFa, TK and others). Companion to the [drosophila_neurotransmitters](https://github.co…
+
+## [MonitorEO](https://zenodo.org/records/24693564)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Observatorio de Cambio Global de Sierra Nevada
+- Özet: MonitorEO-OBSNEV is an open monitoring tool of Essential Biodiversity Variables based on satellite sensors and models generated by the University of Granada. It enables citizens, managers, and scientists to create maps and graphs of key ecosystem metrics to support decision-making. MonitorEO is an output of the EVEREST Project (PID2023-151939OB-I00), funded by MICIU/AEI 10.13039/501100011033, and …
+
+## [astropy/astroquery: v0.4.12](https://zenodo.org/records/24693464)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Brigitta Sipőcz, Adam Ginsburg, C. E. Brasseur, Madhura Parikh …
+- Özet: &lt;!-- Release notes generated using configuration in .github/release.yml at v0.4.12 --&gt; What's Changed Remove unused DATADIR from test_query.py by @olebole in https://github.com/astropy/astroquery/pull/3421 Use correct (machine dependent) byte order for datatype test by @olebole in https://github.com/astropy/astroquery/pull/3429 [DOC] Add heasarc to the list of modules that use boto3 by @zogh…
+
+## [ORCHID TDB: Cr-Ni, version 1](https://zenodo.org/records/24693367)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Arróyave, Raymundo
+- Özet: Cr-Ni version 1 is the unchanged ORCHID paper-fit thermodynamic model for liquid, bcc, fcc and CrNi2. The package includes its Database Report, native parameter JSON, round-trip proof, producing protocols and evidence manifest. All 588 dataset entries have candidate-only ORCHID targets (0 public in v2026.10, 0 missing), with final IDs scheduled for publication on 29 January 2027. The separate 695-…
+
+## [Data for: "Covariates and key-function choice shape estimates of detection probability for arboreal animals in ground-based distance sampling surveys"](https://zenodo.org/records/24693039)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2027-11-30 · puan: 1
+- Yazar: Millington, Lucy
+- Özet: Data supporting: Millington, L.; Symeonakis, E.; Dubreuil, C.; Coulthard, E.; Torres Sovero, C.; Segurado, D.; Nycander, E.; Lloyd, H. Covariates and key-function choice shape estimates of detection probability for arboreal animals in ground-based distance sampling surveys.&nbsp; Diversity . The dataset contains ground-based line-transect distance sampling records of diurnal primates at three lowl…

@@ -3737,5 +3737,3616 @@
   "projects": {
    "ai-saasavran": 1
   }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+  "url": "https://doi.org/10.1145/3703155",
+  "published": "2025-01-24",
+  "authors": [
+   "Lei Huang",
+   "Weijiang Yu",
+   "Weitao Ma",
+   "Weihong Zhong",
+   "Zhangyin Feng",
+   "Haotian Wang",
+   "Qianglong Chen",
+   "Weihua Peng",
+   "Xiaocheng Feng",
+   "Bing Qin"
+  ],
+  "summary": "The emergence of large language models (LLMs) has marked a significant breakthrough in natural language processing (NLP), fueling a paradigm shift in information acquisition. Nevertheless, LLMs are prone to hallucination, generating plausible yet nonfactual content. This phenomenon raises significant concerns over the reliability of LLMs in real-world information retrieval (IR) systems and has attracted intensive research to detect and mitigate such hallucinations. Given the open-ended general-purpose attributes inherent to LLMs, LLM hallucinations present distinct challenges that diverge from prior task-specific models. This divergence highlights the urgency for a nuanced understanding and comprehensive overview of recent advances in LLM hallucinations. In this survey, we begin with an innovative taxonomy of hallucination in the era of LLM and then delve into the factors contributing to hallucinations. Subsequently, we present a thorough overview of hallucination detection methods and benchmarks. Our discussion then transfers to representative methodologies for mitigating LLM hallucinations. Additionally, we delve into the current limitations faced by retrieval-augmented LLMs in c",
+  "doi": "10.1145/3703155",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {
+   "cited_by_count": 7594,
+   "type": "article",
+   "venue": "ACM Transactions on Information Systems",
+   "oa_url": "https://arxiv.org/pdf/2311.05232",
+   "openalex_id": "https://openalex.org/W4404534210"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning",
+  "url": "https://doi.org/10.48550/arxiv.2503.09516",
+  "published": "2025-03-12",
+  "authors": [
+   "Bowen Jin",
+   "Hansi Zeng",
+   "Zhenrui Yue",
+   "Jinsung Yoon",
+   "Sercan Ö. Arık",
+   "Dong Yang Wang",
+   "Hamed Zamani",
+   "Jiawei Han"
+  ],
+  "summary": "Efficiently acquiring external knowledge and up-to-date information is essential for effective reasoning and text generation in large language models (LLMs). Prompting advanced LLMs with reasoning capabilities to use search engines during inference is often suboptimal, as the LLM might not fully possess the capability on how to interact optimally with the search engine. This paper introduces Search-R1, an extension of reinforcement learning (RL) for reasoning frameworks where the LLM learns to autonomously generate (multiple) search queries during step-by-step reasoning with real-time retrieval. Search-R1 optimizes LLM reasoning trajectories with multi-turn search interactions, leveraging retrieved token masking for stable RL training and a simple outcome-based reward function. Experiments on seven question-answering datasets show that Search-R1 improves performance by 41% (Qwen2.5-7B) and 20% (Qwen2.5-3B) over various RAG baselines under the same setting. This paper further provides empirical insights into RL optimization methods, LLM choices, and response length dynamics in retrieval-augmented reasoning. The code and model checkpoints are available at https://github.com/PeterGrif",
+  "doi": "10.48550/arxiv.2503.09516",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {
+   "cited_by_count": 1986,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2503.09516",
+   "openalex_id": "https://openalex.org/W4417422257"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task",
+  "url": "https://doi.org/10.48550/arxiv.2506.08872",
+  "published": "2025-06-10",
+  "authors": [
+   "Nataliya Kosmyna",
+   "Eugene Hauptmann",
+   "Ye Yuan",
+   "Jessica Situ",
+   "Liao, Xian-Hao",
+   "Ashly Vivian Beresnitzky",
+   "Iris Braunstein",
+   "Pattie Maes"
+  ],
+  "summary": "This study explores the neural and behavioral consequences of LLM-assisted essay writing. Participants were divided into three groups: LLM, Search Engine, and Brain-only (no tools). Each completed three sessions under the same condition. In a fourth session, LLM users were reassigned to Brain-only group (LLM-to-Brain), and Brain-only users were reassigned to LLM condition (Brain-to-LLM). A total of 54 participants took part in Sessions 1-3, with 18 completing session 4. We used electroencephalography (EEG) to assess cognitive load during essay writing, and analyzed essays using NLP, as well as scoring essays with the help from human teachers and an AI judge. Across groups, NERs, n-gram patterns, and topic ontology showed within-group homogeneity. EEG revealed significant differences in brain connectivity: Brain-only participants exhibited the strongest, most distributed networks; Search Engine users showed moderate engagement; and LLM users displayed the weakest connectivity. Cognitive activity scaled down in relation to external tool use. In session 4, LLM-to-Brain participants showed reduced alpha and beta connectivity, indicating under-engagement. Brain-to-LLM users exhibited hi",
+  "doi": "10.48550/arxiv.2506.08872",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {
+   "cited_by_count": 1916,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2506.08872",
+   "openalex_id": "https://openalex.org/W4417258000"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A-Mem: Agentic Memory for LLM Agents",
+  "url": "https://doi.org/10.52202/085713-0593",
+  "published": "2025-01-01",
+  "authors": [
+   "Wujiang Xu",
+   "Zujie Liang",
+   "Kai Mei",
+   "Hang Gao",
+   "Juntao Tan",
+   "Yongfeng Zhang"
+  ],
+  "summary": "While large language model (LLM) agents can effectively use external tools for complex real-world tasks, they require memory systems to leverage historical experiences. Current memory systems enable basic storage and retrieval but lack sophisticated memory organization, despite recent attempts to incorporate graph databases. Moreover, these systems' fixed operations and structures limit their adaptability across diverse tasks. To address this limitation, this paper proposes a novel agentic memory system for LLM agents that can dynamically organize memories in an agentic way. Following the basic principles of the Zettelkasten method, we designed our memory system to create interconnected knowledge networks through dynamic indexing and linking. When a new memory is added, we generate a comprehensive note containing multiple structured attributes, including contextual descriptions, keywords, and tags. The system then analyzes historical memories to identify relevant connections, establishing links where meaningful similarities exist. Additionally, this process enables memory evolution - as new memories are integrated, they can trigger updates to the contextual representations and attr",
+  "doi": "10.52202/085713-0593",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "cited_by_count": 1775,
+   "type": "conference-paper",
+   "venue": "neural information processing systems",
+   "oa_url": "https://doi.org/10.52202/085713-0593",
+   "openalex_id": "https://openalex.org/W4407759090"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Toward expert-level medical question answering with large language models",
+  "url": "https://doi.org/10.1038/s41591-024-03423-7",
+  "published": "2025-01-08",
+  "authors": [
+   "Karan Singhal",
+   "Tao Tu",
+   "Juraj Gottweis",
+   "Rory Sayres",
+   "Ellery Wulczyn",
+   "Mohamed Amin",
+   "Le Hou",
+   "Kevin Clark",
+   "Stephen R. Pfohl",
+   "Heather J. Cole-Lewis"
+  ],
+  "summary": "Large language models (LLMs) have shown promise in medical question answering, with Med-PaLM being the first to exceed a 'passing' score in United States Medical Licensing Examination style questions. However, challenges remain in long-form medical question answering and handling real-world workflows. Here, we present Med-PaLM 2, which bridges these gaps with a combination of base LLM improvements, medical domain fine-tuning and new strategies for improving reasoning and grounding through ensemble refinement and chain of retrieval. Med-PaLM 2 scores up to 86.5% on the MedQA dataset, improving upon Med-PaLM by over 19%, and demonstrates dramatic performance increases across MedMCQA, PubMedQA and MMLU clinical topics datasets. Our detailed human evaluations framework shows that physicians prefer Med-PaLM 2 answers to those from other physicians on eight of nine clinical axes. Med-PaLM 2 also demonstrates significant improvements over its predecessor across all evaluation metrics, particularly on new adversarial datasets designed to probe LLM limitations (P < 0.001). In a pilot study using real-world medical questions, specialists preferred Med-PaLM 2 answers to generalist physician a",
+  "doi": "10.1038/s41591-024-03423-7",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "cited_by_count": 3196,
+   "type": "article",
+   "venue": "Nature Medicine",
+   "oa_url": "https://www.nature.com/articles/s41591-024-03423-7.pdf",
+   "openalex_id": "https://openalex.org/W4406152279"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Kimi k1.5: Scaling Reinforcement Learning with LLMs",
+  "url": "https://doi.org/10.48550/arxiv.2501.12599",
+  "published": "2025-01-22",
+  "authors": [
+   "Kimi Team",
+   "Angang Du",
+   "Bofei Gao",
+   "Bowei Xing",
+   "C. H. Jiang",
+   "Chen, Cheng",
+   "Cheng Li",
+   "Chenjun Xiao",
+   "Chenzhuang Du",
+   "Liao, Chonghua"
+  ],
+  "summary": "Language model pretraining with next token prediction has proved effective for scaling compute but is limited to the amount of available training data. Scaling reinforcement learning (RL) unlocks a new axis for the continued improvement of artificial intelligence, with the promise that large language models (LLMs) can scale their training data by learning to explore with rewards. However, prior published work has not produced competitive results. In light of this, we report on the training practice of Kimi k1.5, our latest multi-modal LLM trained with RL, including its RL training techniques, multi-modal data recipes, and infrastructure optimization. Long context scaling and improved policy optimization methods are key ingredients of our approach, which establishes a simplistic, effective RL framework without relying on more complex techniques such as Monte Carlo tree search, value functions, and process reward models. Notably, our system achieves state-of-the-art reasoning performance across multiple benchmarks and modalities -- e.g., 77.5 on AIME, 96.2 on MATH 500, 94-th percentile on Codeforces, 74.9 on MathVista -- matching OpenAI's o1. Moreover, we present effective long2short",
+  "doi": "10.48550/arxiv.2501.12599",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "cited_by_count": 1709,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2501.12599",
+   "openalex_id": "https://openalex.org/W4406774573"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models",
+  "url": "https://doi.org/10.1162/coli.a.16",
+  "published": "2025-12-01",
+  "authors": [
+   "Yue Zhang",
+   "Yafu Li",
+   "Leyang Cui",
+   "Deng Cai",
+   "Lemao Liu",
+   "Tingchen Fu",
+   "Xinting Huang",
+   "Enbo Zhao",
+   "Yu Zhang",
+   "Yulong Chen"
+  ],
+  "summary": "While large language models (LLMs) have demonstrated remarkable capabilities across a range of downstream tasks, a significant concern revolves around their propensity to exhibit hallucinations: LLMs occasionally generate content that diverges from the user input, contradicts previously generated context, or misaligns with established world knowledge. This phenomenon poses a substantial challenge to the reliability of LLMs in real-world scenarios. In this article, we survey recent efforts on the detection, explanation, and mitigation of hallucination, with an emphasis on the unique challenges posed by LLMs. We present taxonomies of the LLM hallucination phenomena and evaluation benchmarks, analyze existing approaches aiming at mitigating LLM hallucination, and discuss potential directions for future research.",
+  "doi": "10.1162/coli.a.16",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "cited_by_count": 2393,
+   "type": "article",
+   "venue": "Computational Linguistics",
+   "oa_url": "https://direct.mit.edu/coli/article-pdf/doi/10.1162/coli.a.16/2535477/coli.a.16.pdf",
+   "openalex_id": "https://openalex.org/W4412158322"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "LucasFerrazSEO/LucasFerrazSEO",
+  "url": "https://github.com/LucasFerrazSEO/LucasFerrazSEO",
+  "published": "2026-11-30",
+  "authors": [
+   "LucasFerrazSEO"
+  ],
+  "summary": "Profile of Lucas Ferraz, SEO and Generative Engine Optimization specialist. Links to lucasferraz.com and all open source SEO and GEO tools. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "LLMatter2D: retrieval-augmented LLM for the analysis and discovery of two-dimensional materials",
+  "url": "https://zenodo.org/records/24693361",
+  "published": "2026-11-30",
+  "authors": [
+   "Levy, Sergio"
+  ],
+  "summary": "LLMatter2D grounds pre-trained large language models (run locally through LM Studio, Ollama, or hosted APIs) in curated, citable data on two-dimensional materials: DFT electronic structure from C2DB, MC2D, 2DMatPedia and JARVIS-DFT, Wannier90 tight-binding models, geometry and ARPES observables. A hybrid retrieval layer (metadata filters plus embeddings) feeds the model, which answers with record-level citations. A generator built on the eleven Archimedean lattices proposes new 2D materials, screens them with nearest-neighbour tight-binding (flat bands, Dirac crossings) and exports structures for DFT validation. The package includes a benchmark comparing retrieval-augmented and closed-book answers.",
+  "doi": "10.5281/zenodo.24693361",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 15,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Large Language Models for Software Engineering: A Systematic Literature Review",
+  "url": "https://doi.org/10.1145/3695988",
+  "published": "2024-11-30",
+  "authors": [
+   "Xinyi Hou",
+   "Yanjie Zhao",
+   "Yue Liu",
+   "Zhou Yang",
+   "Kailong Wang",
+   "Li Li",
+   "Xiapu Luo",
+   "David Lo",
+   "John Grundy",
+   "Haoyu Wang"
+  ],
+  "summary": "Large Language Models (LLMs) have significantly impacted numerous domains, including Software Engineering (SE). Many recent publications have explored LLMs applied to various SE tasks. Nevertheless, a comprehensive understanding of the application, effects, and possible limitations of LLMs on SE is still in its early stages. To bridge this gap, we conducted a Systematic Literature Review (SLR) on LLM4SE, with a particular focus on understanding how LLMs can be exploited to optimize processes and outcomes. We selected and analyzed 395 research articles from January 2017 to January 2024 to answer four key Research Questions (RQs). In RQ1, we categorize different LLMs that have been employed in SE tasks, characterizing their distinctive features and uses. In RQ2, we analyze the methods used in data collection, pre-processing, and application, highlighting the role of well-curated datasets for successful LLM for SE implementation. RQ3 investigates the strategies employed to optimize and evaluate the performance of LLMs in SE. Finally, RQ4 examines the specific SE tasks where LLMs have shown success to date, illustrating their practical contributions to the field. From the answers to th",
+  "doi": "10.1145/3695988",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "cited_by_count": 2547,
+   "type": "review",
+   "venue": "ACM Transactions on Software Engineering and Methodology",
+   "oa_url": "https://arxiv.org/pdf/2308.10620",
+   "openalex_id": "https://openalex.org/W4402665833"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling",
+  "url": "https://doi.org/10.48550/arxiv.2412.05271",
+  "published": "2024-12-06",
+  "authors": [
+   "Chen, Zhe",
+   "Weiyun Wang",
+   "Yue Qin Cao",
+   "Yangzhou Liu",
+   "Zhangwei Gao",
+   "Erfei Cui",
+   "Jinguo Zhu",
+   "Ye, Shenglong",
+   "Hao Tian",
+   "Zhaoyang Liu"
+  ],
+  "summary": "We introduce InternVL 2.5, an advanced multimodal large language model (MLLM) series that builds upon InternVL 2.0, maintaining its core model architecture while introducing significant enhancements in training and testing strategies as well as data quality. In this work, we delve into the relationship between model scaling and performance, systematically exploring the performance trends in vision encoders, language models, dataset sizes, and test-time configurations. Through extensive evaluations on a wide range of benchmarks, including multi-discipline reasoning, document understanding, multi-image / video understanding, real-world comprehension, multimodal hallucination detection, visual grounding, multilingual capabilities, and pure language processing, InternVL 2.5 exhibits competitive performance, rivaling leading commercial models such as GPT-4o and Claude-3.5-Sonnet. Notably, our model is the first open-source MLLMs to surpass 70% on the MMMU benchmark, achieving a 3.7-point improvement through Chain-of-Thought (CoT) reasoning and showcasing strong potential for test-time scaling. We hope this model contributes to the open-source community by setting new standards for devel",
+  "doi": "10.48550/arxiv.2412.05271",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "cited_by_count": 2211,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2412.05271",
+   "openalex_id": "https://openalex.org/W4405172832"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Qwen2.5 Technical Report",
+  "url": "https://doi.org/10.48550/arxiv.2412.15115",
+  "published": "2024-12-19",
+  "authors": [
+   "Qwen",
+   ":",
+   "Yang An",
+   "Baosong Yang",
+   "Beichen Zhang",
+   "Binyuan Hui",
+   "B. Zheng",
+   "Bowen Yu",
+   "Chengyuan Li",
+   "Dayiheng Liu"
+  ],
+  "summary": "In this report, we introduce Qwen2.5, a comprehensive series of large language models (LLMs) designed to meet diverse needs. Compared to previous iterations, Qwen 2.5 has been significantly improved during both the pre-training and post-training stages. In terms of pre-training, we have scaled the high-quality pre-training datasets from the previous 7 trillion tokens to 18 trillion tokens. This provides a strong foundation for common sense, expert knowledge, and reasoning capabilities. In terms of post-training, we implement intricate supervised finetuning with over 1 million samples, as well as multistage reinforcement learning. Post-training techniques enhance human preference, and notably improve long text generation, structural data analysis, and instruction following. To handle diverse and varied use cases effectively, we present Qwen2.5 LLM series in rich sizes. Open-weight offerings include base and instruction-tuned models, with quantized versions available. In addition, for hosted solutions, the proprietary models currently include two mixture-of-experts (MoE) variants: Qwen2.5-Turbo and Qwen2.5-Plus, both available from Alibaba Cloud Model Studio. Qwen2.5 has demonstrated",
+  "doi": "10.48550/arxiv.2412.15115",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "cited_by_count": 12501,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2412.15115",
+   "openalex_id": "https://openalex.org/W4405655184"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "AugGPT: Leveraging ChatGPT for Text Data Augmentation",
+  "url": "https://doi.org/10.1109/tbdata.2025.3536934",
+  "published": "2025-01-30",
+  "authors": [
+   "Haixing Dai",
+   "Zhengliang Liu",
+   "Wenxiong Liao",
+   "Xiaoke Huang",
+   "Yihan Cao",
+   "Zihao Wu",
+   "Lin Zhao",
+   "Shaochen Xu",
+   "Fang Zeng",
+   "Wei Liu"
+  ],
+  "summary": "Text data augmentation is an effective strategy for overcoming the challenge of limited sample sizes in many natural language processing (NLP) tasks. This challenge is especially prominent in the few-shot learning (FSL) scenario, where the data in the target domain is generally much scarcer and of lowered quality. A natural and widely used strategy to mitigate such challenges is to perform data augmentation to better capture data invariance and increase the sample size. However, current text data augmentation methods either can’t ensure the correct labeling of the generated data (lacking faithfulness), or can’t ensure sufficient diversity in the generated data (lacking compactness), or both. Inspired by the recent success of large language models (LLM), especially the development of ChatGPT, we propose a text data augmentation approach based on ChatGPT (named ”AugGPT”). AugGPT rephrases each sentence in the training samples into multiple conceptually similar but semantically different samples. The augmented samples can then be used in downstream model training. Experiment results on multiple few-shot learning text classification tasks show the superior performance of the proposed A",
+  "doi": "10.1109/tbdata.2025.3536934",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 586,
+   "type": "article",
+   "venue": "IEEE Transactions on Big Data",
+   "oa_url": "https://arxiv.org/pdf/2302.13007",
+   "openalex_id": "https://openalex.org/W4406983345"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features",
+  "url": "https://doi.org/10.48550/arxiv.2502.14786",
+  "published": "2025-02-20",
+  "authors": [
+   "Michael Tschannen",
+   "Alexey A. Gritsenko",
+   "Xiao Wang",
+   "Muhammad Ferjad Naeem",
+   "Ibrahim Alabdulmohsin",
+   "Nikhil Parthasarathy",
+   "Talfan Evans",
+   "Lucas Beyer",
+   "Ye Xia",
+   "Basil Mustafa"
+  ],
+  "summary": "We introduce SigLIP 2, a family of new multilingual vision-language encoders that build on the success of the original SigLIP. In this second iteration, we extend the original image-text training objective with several prior, independently developed techniques into a unified recipe -- this includes captioning-based pretraining, self-supervised losses (self-distillation, masked prediction) and online data curation. With these changes, SigLIP 2 models outperform their SigLIP counterparts at all model scales in core capabilities, including zero-shot classification, image-text retrieval, and transfer performance when extracting visual representations for Vision-Language Models (VLMs). Furthermore, the new training recipe leads to significant improvements on localization and dense prediction tasks. We also train variants which support multiple resolutions and preserve the input's native aspect ratio. Finally, we train on a more diverse data-mixture that includes de-biasing techniques, leading to much better multilingual understanding and improved fairness. To allow users to trade off inference cost with performance, we release model checkpoints at four sizes: ViT-B (86M), L (303M), So40",
+  "doi": "10.48550/arxiv.2502.14786",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "cited_by_count": 1985,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2502.14786",
+   "openalex_id": "https://openalex.org/W4407815020"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "HybridFlow: A Flexible and Efficient RLHF Framework",
+  "url": "https://doi.org/10.1145/3689031.3696075",
+  "published": "2025-03-30",
+  "authors": [
+   "Guangming Sheng",
+   "Chi Zhang",
+   "Zilingfeng Ye",
+   "Xibin Wu",
+   "Wang Zhang",
+   "Ru Zhang",
+   "Yanghua Peng",
+   "Haibin Lin",
+   "Chuan Wu"
+  ],
+  "summary": "Reinforcement Learning from Human Feedback (RLHF) is widely used in Large Language Model (LLM) alignment. Traditional RL can be modeled as a dataflow, where each node represents computation of a neural network (NN) and each edge denotes data dependencies between the NNs. RLHF complicates the dataflow by expanding each node into a distributed LLM training or generation program, and each edge into a many-to-many multicast. Traditional RL frameworks execute the dataflow using a single controller to instruct both intra-node computation and inter-node communication, which can be inefficient in RLHF due to large control dispatch overhead for distributed intra-node computation. Existing RLHF systems adopt a multi-controller paradigm, which can be inflexible due to nesting distributed computation and data communication. We propose HybridFlow, which combines single-controller and multi-controller paradigms in a hybrid manner to enable flexible representation and efficient execution of the RLHF data flow. We carefully design a set of hierarchical APIs that decouple and encapsulate computation and data dependencies in the complex RLHF dataflow, allowing efficient operation orchestration to im",
+  "doi": "10.1145/3689031.3696075",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "cited_by_count": 2928,
+   "type": "conference-paper",
+   "venue": "European Conference on Computer Systems",
+   "oa_url": "https://arxiv.org/pdf/2409.19256",
+   "openalex_id": "https://openalex.org/W4403883066"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "InternVL3: Exploring Advanced Training and Test-Time Recipes for Open-Source Multimodal Models",
+  "url": "https://doi.org/10.48550/arxiv.2504.10479",
+  "published": "2025-04-14",
+  "authors": [
+   "Jinguo Zhu",
+   "Weiyun Wang",
+   "Chen, Zhe",
+   "Zhaoyang Liu",
+   "Ye, Shenglong",
+   "Lixin Gu",
+   "Hao Tian",
+   "Duan, Yuchen",
+   "Weijie Su",
+   "Shao, Jie"
+  ],
+  "summary": "We introduce InternVL3, a significant advancement in the InternVL series featuring a native multimodal pre-training paradigm. Rather than adapting a text-only large language model (LLM) into a multimodal large language model (MLLM) that supports visual inputs, InternVL3 jointly acquires multimodal and linguistic capabilities from both diverse multimodal data and pure-text corpora during a single pre-training stage. This unified training paradigm effectively addresses the complexities and alignment challenges commonly encountered in conventional post-hoc training pipelines for MLLMs. To further improve performance and scalability, InternVL3 incorporates variable visual position encoding (V2PE) to support extended multimodal contexts, employs advanced post-training techniques such as supervised fine-tuning (SFT) and mixed preference optimization (MPO), and adopts test-time scaling strategies alongside an optimized training infrastructure. Extensive empirical evaluations demonstrate that InternVL3 delivers superior performance across a wide range of multi-modal tasks. In particular, InternVL3-78B achieves a score of 72.2 on the MMMU benchmark, setting a new state-of-the-art among open",
+  "doi": "10.48550/arxiv.2504.10479",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "cited_by_count": 2656,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2504.10479",
+   "openalex_id": "https://openalex.org/W4416053382"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+  "url": "https://doi.org/10.48550/arxiv.2506.13131",
+  "published": "2025-06-16",
+  "authors": [
+   "Novikov, Alexander",
+   "Ngân Vũ",
+   "Eisenberger, Marvin",
+   "Emilien Dupont",
+   "Po-Sen Huang",
+   "Adam Zsolt Wagner",
+   "S. Shirobokov",
+   "Borislav M. Kozlovskii",
+   "Francisco J. R. Ruiz",
+   "Abbas Mehrabian"
+  ],
+  "summary": "In this white paper, we present AlphaEvolve, an evolutionary coding agent that substantially enhances capabilities of state-of-the-art LLMs on highly challenging tasks such as tackling open scientific problems or optimizing critical pieces of computational infrastructure. AlphaEvolve orchestrates an autonomous pipeline of LLMs, whose task is to improve an algorithm by making direct changes to the code. Using an evolutionary approach, continuously receiving feedback from one or more evaluators, AlphaEvolve iteratively improves the algorithm, potentially leading to new scientific and practical discoveries. We demonstrate the broad applicability of this approach by applying it to a number of important computational problems. When applied to optimizing critical components of large-scale computational stacks at Google, AlphaEvolve developed a more efficient scheduling algorithm for data centers, found a functionally equivalent simplification in the circuit design of hardware accelerators, and accelerated the training of the LLM underpinning AlphaEvolve itself. Furthermore, AlphaEvolve discovered novel, provably correct algorithms that surpass state-of-the-art solutions on a spectrum of ",
+  "doi": "10.48550/arxiv.2506.13131",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 1768,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2506.13131",
+   "openalex_id": "https://openalex.org/W4415108068"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A Comprehensive Overview of Large Language Models",
+  "url": "https://doi.org/10.1145/3744746",
+  "published": "2025-08-18",
+  "authors": [
+   "Humza Naveed",
+   "Asad Ullah Khan",
+   "Shi Qiu",
+   "Muhammad Saqib",
+   "Saeed Anwar",
+   "Muhammad Usman",
+   "Naveed Akhtar",
+   "Nick M. Barnes",
+   "Ajmal Saeed Mian"
+  ],
+  "summary": "Large Language Models (LLMs) have recently demonstrated remarkable capabilities in natural language processing tasks and beyond. This success of LLMs has led to a large influx of research contributions in this direction. These works encompass diverse topics such as architectural innovations, better training strategies, context length improvements, fine-tuning, multimodal LLMs, robotics, datasets, benchmarking, efficiency, and more. With the rapid development of techniques and regular breakthroughs in LLM research, it has become considerably challenging to perceive the bigger picture of the advances in this direction. Considering the rapidly emerging plethora of literature on LLMs, it is imperative that the research community is able to benefit from a concise yet comprehensive overview of the recent developments in this field. This article provides an overview of the literature on a broad range of LLM-related concepts. Our self-contained comprehensive overview of LLMs discusses relevant background concepts along with covering the advanced topics at the frontier of research in LLMs. This review article is intended to provide not only a systematic survey but also a quick, comprehensiv",
+  "doi": "10.1145/3744746",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "ai-saasavran": 2,
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 3410,
+   "type": "article",
+   "venue": "ACM Transactions on Intelligent Systems and Technology",
+   "oa_url": "https://arxiv.org/pdf/2307.06435",
+   "openalex_id": "https://openalex.org/W4411403346"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "The Faiss Library",
+  "url": "https://doi.org/10.1109/tbdata.2025.3618474",
+  "published": "2025-10-13",
+  "authors": [
+   "Matthijs Douze",
+   "Alexandr Guzhva",
+   "Chengqi Deng",
+   "Jeff Johnson",
+   "Gergely Szilvasy",
+   "Pierre-Emmanuel Mazaré",
+   "María Lomelí",
+   "Lucas Hosseini",
+   "Hervé Jeǵou"
+  ],
+  "summary": "Vector databases typically manage large collections of embedding vectors. As AI applications are growing rapidly, the number of embeddings that need to be stored and indexed is increasing. The Faiss library is dedicated to vector similarity search, a core functionality of vector databases. Faiss is a toolkit of indexing methods and related primitives used to search, cluster, compress and transform vectors. This paper describes the trade-offs in vector search and the design principles of Faiss in terms of structure, approach to optimization and interfacing. We benchmark key features of the library and discuss a few selected use cases to highlight its broad applicability.",
+  "doi": "10.1109/tbdata.2025.3618474",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "cited_by_count": 2467,
+   "type": "article",
+   "venue": "IEEE Transactions on Big Data",
+   "oa_url": "https://doi.org/10.1109/tbdata.2025.3618474",
+   "openalex_id": "https://openalex.org/W4415124086"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Qwen3-VL Technical Report",
+  "url": "https://doi.org/10.48550/arxiv.2511.21631",
+  "published": "2025-11-26",
+  "authors": [
+   "Bai, Shuai",
+   "Yuxuan Cai",
+   "Ruizhe Chen",
+   "Keqin Chen",
+   "Xionghui Chen",
+   "Zesen Cheng",
+   "Deng, Lianghao",
+   "Wei Ding",
+   "Chang Gao",
+   "Chunjiang Ge"
+  ],
+  "summary": "We introduce Qwen3-VL, the most capable vision-language model in the Qwen series to date, achieving superior performance across a broad range of multimodal benchmarks. It natively supports interleaved contexts of up to 256K tokens, seamlessly integrating text, images, and video. The model family includes both dense (2B/4B/8B/32B) and mixture-of-experts (30B-A3B/235B-A22B) variants to accommodate diverse latency-quality trade-offs. Qwen3-VL delivers three core pillars: (i) markedly stronger pure-text understanding, surpassing comparable text-only backbones in several cases; (ii) robust long-context comprehension with a native 256K-token window for both text and interleaved multimodal inputs, enabling faithful retention, retrieval, and cross-referencing across long documents and videos; and (iii) advanced multimodal reasoning across single-image, multi-image, and video tasks, demonstrating leading performance on comprehensive evaluations such as MMMU and visual-math benchmarks (e.g., MathVista and MathVision). Architecturally, we introduce three key upgrades: (i) an enhanced interleaved-MRoPE for stronger spatial-temporal modeling across images and video; (ii) DeepStack integration, ",
+  "doi": "10.48550/arxiv.2511.21631",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "cited_by_count": 6271,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2511.21631",
+   "openalex_id": "https://openalex.org/W4416780398"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "OpenAI GPT-5 System Card",
+  "url": "https://doi.org/10.48550/arxiv.2601.03267",
+  "published": "2026-01-01",
+  "authors": [
+   "Aaditya Singh",
+   "Adam Fry",
+   "Adam Perelman",
+   "Adam Tart",
+   "Adi Ganesh",
+   "Ahmed El-Kishky",
+   "Aidan McLaughlin",
+   "Aiden Low",
+   "AJ Ostrow",
+   "Akhila Ananthram"
+  ],
+  "summary": "This is the system card published alongside the OpenAI GPT-5 launch, August 2025. GPT-5 is a unified system with a smart and fast model that answers most questions, a deeper reasoning model for harder problems, and a real-time router that quickly decides which model to use based on conversation type, complexity, tool needs, and explicit intent (for example, if you say 'think hard about this' in the prompt). The router is continuously trained on real signals, including when users switch models, preference rates for responses, and measured correctness, improving over time. Once usage limits are reached, a mini version of each model handles remaining queries. This system card focuses primarily on gpt-5-thinking and gpt-5-main, while evaluations for other models are available in the appendix. The GPT-5 system not only outperforms previous models on benchmarks and answers questions more quickly, but -- more importantly -- is more useful for real-world queries. We've made significant advances in reducing hallucinations, improving instruction following, and minimizing sycophancy, and have leveled up GPT-5's performance in three of ChatGPT's most common uses: writing, coding, and health. A",
+  "doi": "10.48550/arxiv.2601.03267",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "cited_by_count": 3088,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2601.03267",
+   "openalex_id": "https://openalex.org/W7119523234"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A Survey of Large Language Models",
+  "url": "https://doi.org/10.1007/s11704-026-60308-3",
+  "published": "2026-05-09",
+  "authors": [
+   "Wayne Xin Zhao",
+   "Kun Zhou",
+   "Junyi Li",
+   "Tianyi Tang",
+   "Zican Dong",
+   "Yupeng Hou",
+   "Beichen Zhang",
+   "Yingqian Min",
+   "Junjie Zhang",
+   "Peiyu Liu"
+  ],
+  "summary": "The rapid evolution of large language models (LLMs) has driven a transformative shift in artificial intelligence (AI), reshaping both research paradigms and practical applications. Distinguished from their predecessors by unprecedented scale and advanced capabilities, LLMs necessitate new frameworks for understanding their development, behavior, and societal impact. This survey systematically reviews recent advancements in LLM techniques across four key dimensions: (1) pre-training methodologies, which establish core model capabilities through large-scale self-supervised training, architectural innovations, and data curation strategies; (2) post-training techniques, including supervised fine-tuning and reinforcement learning, which adapt foundational models to downstream tasks and enhance their alignment and safety; (3) utilization strategies, such as in-context learning, prompt engineering, and agentic reasoning, that optimize real-world deployment and enable effective interaction with external environments; and (4) evaluation methods, encompassing benchmarks for key ability dimensions such as core language capabilities, reasoning, and safety, which support comprehensive and relia",
+  "doi": "10.1007/s11704-026-60308-3",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "cited_by_count": 9093,
+   "type": "article",
+   "venue": "Frontiers of Computer Science",
+   "oa_url": "https://link.springer.com/content/pdf/10.1007/s11704-026-60308-3.pdf",
+   "openalex_id": "https://openalex.org/W4362515116"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Bypassing inference bottlenecks: Accelerating complex AI search with Retrieve-for-Train",
+  "url": "https://research.google/blog/bypassing-inference-bottlenecks-accelerating-complex-ai-search-with-retrieve-for-train/",
+  "published": "2026-09-15",
+  "authors": [
+   "research.google"
+  ],
+  "summary": "Algorithms & Theory",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://research.google/blog/rss/",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://research.google/blog/rss/"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Introducing Gemini 3.8 Live with Live Avatar",
+  "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
+  "published": "2026-09-24",
+  "authors": [
+   "deepmind.google"
+  ],
+  "summary": "",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://deepmind.google/blog/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://deepmind.google/blog/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Gemini 4 Argon: our next era of frontier intelligence",
+  "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
+  "published": "2026-09-30",
+  "authors": [
+   "deepmind.google"
+  ],
+  "summary": "",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://deepmind.google/blog/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://deepmind.google/blog/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Developing Gemini 4 Argon responsibly and safely",
+  "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
+  "published": "2026-10-13",
+  "authors": [
+   "deepmind.google"
+  ],
+  "summary": "",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://deepmind.google/blog/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://deepmind.google/blog/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Gemini 4 Argon for Robotics",
+  "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
+  "published": "2026-10-13",
+  "authors": [
+   "deepmind.google"
+  ],
+  "summary": "",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://deepmind.google/blog/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://deepmind.google/blog/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Gemini 4 Argon: Built to solve your hardest problems",
+  "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
+  "published": "2026-10-13",
+  "authors": [
+   "deepmind.google"
+  ],
+  "summary": "",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://deepmind.google/blog/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://deepmind.google/blog/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+  "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
+  "published": "2026-10-15",
+  "authors": [
+   "deepmind.google"
+  ],
+  "summary": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://deepmind.google/blog/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://deepmind.google/blog/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Gemini 4 Carbon: Our next frontier model",
+  "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+  "published": "2026-10-28",
+  "authors": [
+   "deepmind.google"
+  ],
+  "summary": "",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://deepmind.google/blog/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://deepmind.google/blog/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Agentic cheminformatics with Google Antigravity",
+  "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+  "published": "2026-11-03",
+  "authors": [
+   "deepmind.google"
+  ],
+  "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://deepmind.google/blog/rss.xml",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "feed": "https://deepmind.google/blog/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+  "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+  "published": "2026-11-05",
+  "authors": [
+   "deepmind.google"
+  ],
+  "summary": "",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://deepmind.google/blog/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://deepmind.google/blog/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+  "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+  "published": "2026-11-09",
+  "authors": [
+   "deepmind.google"
+  ],
+  "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://deepmind.google/blog/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://deepmind.google/blog/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Gemini 4 Carbon is now available",
+  "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+  "published": "2026-11-10",
+  "authors": [
+   "deepmind.google"
+  ],
+  "summary": "",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://deepmind.google/blog/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://deepmind.google/blog/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Introducing Gemini 4 Hydrogen",
+  "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+  "published": "2026-11-12",
+  "authors": [
+   "deepmind.google"
+  ],
+  "summary": "",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://deepmind.google/blog/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://deepmind.google/blog/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+  "url": "https://openai.com/business/customer-stories/sumitomo-life",
+  "published": "2026-11-18",
+  "authors": [
+   "openai.com"
+  ],
+  "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://openai.com/news/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://openai.com/news/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+  "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+  "published": "2026-11-18",
+  "authors": [
+   "openai.com"
+  ],
+  "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://openai.com/news/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://openai.com/news/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Introducing Gemini 4 Neon",
+  "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+  "published": "2026-11-18",
+  "authors": [
+   "deepmind.google"
+  ],
+  "summary": "",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://deepmind.google/blog/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://deepmind.google/blog/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+  "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+  "published": "2026-11-19",
+  "authors": [
+   "openai.com"
+  ],
+  "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://openai.com/news/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://openai.com/news/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+  "url": "https://openai.com/business/customer-stories/hebbia",
+  "published": "2026-11-20",
+  "authors": [
+   "openai.com"
+  ],
+  "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://openai.com/news/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://openai.com/news/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "How Google Duplex evolved to also call businesses for you in Gemini",
+  "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
+  "published": "2026-11-20",
+  "authors": [
+   "research.google"
+  ],
+  "summary": "Generative AI",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://research.google/blog/rss/",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://research.google/blog/rss/"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Perplexity and Intelligence",
+  "url": "https://openai.com/index/perplexity-and-intelligence",
+  "published": "2026-11-22",
+  "authors": [
+   "openai.com"
+  ],
+  "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://openai.com/news/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://openai.com/news/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Clay helps sales teams win with Codex and ChatGPT",
+  "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+  "published": "2026-11-24",
+  "authors": [
+   "openai.com"
+  ],
+  "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://openai.com/news/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://openai.com/news/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Verifiable Social Reasoning for LLM Assistants",
+  "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+  "published": "2026-11-25",
+  "authors": [
+   "research.google"
+  ],
+  "summary": "Generative AI",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://research.google/blog/rss/",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://research.google/blog/rss/"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "LucasFerrazSEO/awesome-generative-engine-optimization",
+  "url": "https://github.com/LucasFerrazSEO/awesome-generative-engine-optimization",
+  "published": "2026-11-30",
+  "authors": [
+   "LucasFerrazSEO"
+  ],
+  "summary": "Curated, verified list of primary sources on Generative Engine Optimization: AI crawler docs, standards, papers, tools. (★0, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication Package: Surviving versus Reconstructed Structures: Object-Authenticity Discourse in Online Reviews of Matched Chinese Heritage Sites",
+  "url": "https://zenodo.org/records/24693561",
+  "published": "2026-11-30",
+  "authors": [
+   "Liao, Yuchi",
+   "Zhang, Ye'e",
+   "Li, Xiaomeng",
+   "Zhang, Yicong",
+   "Zhou, Jianhui",
+   "Zhang, Yuyu"
+  ],
+  "summary": "This replication package contains the de-identified minimal dataset, frozen coding prompts and keyword lexicons, and standalone Python analysis code required to reproduce all statistical estimates, tables, and figures reported in the study \"Surviving versus reconstructed structures: Object-authenticity discourse in online reviews of matched Chinese heritage sites\" (pre-registered on OSF at https://doi.org/10.17605/OSF.IO/W2ESA). Included: - Pseudonymized review-level structured annotations, ratings, value-for-money subscores, review lengths, photo counts, lexical flags, and publication dates across 16 Chinese heritage sites (33,151 descriptive-window reviews including 3,756 confirmatory-window reviews, 1,465 recommended-listing reviews, 701 lineage-screened reviews, and 5,089 paired development-window field-masking reviews). - Blind human auditor and LLM codes for all 250 held-out confirmatory-window audit reviews (including 50 double-coded reviews) and de-identified item-level labels for all 718 development-window gold-standard reviews. - Site-level collection metadata, validation and sensitivity summaries, frozen prompt texts (prompt_v1_2.txt, prompt_lineage_v1_0.txt), paraphrase",
+  "doi": "10.5281/zenodo.24693561",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CLEER-ACCURATE: Assessing AI-Supported Curation of Engineering Education Resources",
+  "url": "https://zenodo.org/records/24674111",
+  "published": "2026-11-30",
+  "authors": [
+   "Kranjc Horvat, Anja",
+   "Krivoshchekov, Vladislav",
+   "Groll, Johann",
+   "Tormey, Roland"
+  ],
+  "summary": "Starting research in an unfamiliar field brings significant challenges, particularly for educators and early-career researchers who often lack the time, subject knowledge, and resources to review extensive educational materials and identify those of high quality and relevance. The Clearinghouse of Engineering Education Resources (CLEER) seeks to address this barrier for engineering educators, early-career researchers, and pedagogical advisors by pre-curating resources according to expert-defined criteria. In line with these criteria, CLEER researchers have developed a large language model (LLM)-based curation tool capable of efficiently curating hundreds of resources. To date, the tool&#x27;s performance has been evaluated only on a limited sample. The CLEER-ACCURATE study is designed to expand the number of resources curated by both researchers and the LLM-based tool, thereby allowing a more robust assessment of the tool&#x27;s agreement with human curation and supporting further refinement of the LLM prompt. As data is being collected during and analysed after the SEFI 2026 submission process, only preliminary findings will be available for presentation at the idea market. Later ",
+  "doi": "10.5281/zenodo.24674111",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "One Compression Level Does Not Fit All: Adaptive Benchmarking of Lossy Time Series Compression with Thompson Sampling",
+  "url": "https://zenodo.org/records/24691461",
+  "published": "2026-11-30",
+  "authors": [
+   "Kraus, Simon"
+  ],
+  "summary": "How strongly can a time series dataset be compressed before an AutoML model trained on it gets noticeably worse? On eleven datasets, the answer ranges from no compression to 99% of the coefficients dropped, so one shared level does not fit all. Finding each dataset's level with a full grid of AutoML runs is expensive and, because runs are noisy, not fully reliable. We compare adaptive strategies that choose the next run based on the results so far. In a simulation that replays the measured benchmark, adaptive search matched the full 21-run grid after nine runs. Thompson sampling with a prior shared across datasets was the most accurate with very few runs and gave the fewest unsafe answers; a simple binary search was as accurate from nine runs on.",
+  "doi": "10.5281/zenodo.24691461",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Assessing Open-Ended Engineering Physics Responses With LLMs: A Pilot Study",
+  "url": "https://zenodo.org/records/24590193",
+  "published": "2026-11-30",
+  "authors": [
+   "Almeida, Cassia",
+   "de Almeida, Gustavo",
+   "Voutilainen, Aino",
+   "Sadiqa, Ayesha",
+   "Äijälä, Mikko",
+   "Naukkarinen, Johanna"
+  ],
+  "summary": "Consistent grading of open-ended responses in exams is a constant challenge in engineering education. This pilot study compares two large language models (LLMs) with four question strategies applied to 32 open-ended responses from a supervised physics exam for engineering students at a European university. The two open-weight models, Gemma3 27B IT and Qwen3-VL-30B-A3B-Thinking, ran entirely on university infrastructure; each evaluated 30 times per condition. Two independent rater groups (teaching assistants and a senior teacher) scored all responses; their agreement set the human benchmark against which LLM performance is compared. The four conditions formed a progression: 1) rubric only, 2) adding generic warnings, 3) adding reference answers and general examples, and 4) adding failure-mode examples. For Gemma3 in this sample, the first three conditions produced nearly identical alignment, while the addition of the fourth condition considerably increased alignment and virtually eliminated systematic bias. Qwen3-VL showed a gain in parallel correlation, but its bias worsened, indicating that these failure-mode examples reshape the score differently depending on the model architectu",
+  "doi": "10.5281/zenodo.24590193",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-sa-4.0"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Netomi unlocks the agentic web for the enterprise",
+  "url": "https://openai.com/business/customer-stories/netomi-2026",
+  "published": "2026-11-30",
+  "authors": [
+   "openai.com"
+  ],
+  "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://openai.com/news/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://openai.com/news/rss.xml"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Investigating the Level of Engagement of Teachers with the National Teachers' Standards in Ghana.",
+  "url": "https://zenodo.org/records/24693055",
+  "published": "2022-07-30",
+  "authors": [
+   "Nerquaye-Tetteh, Ama Serwah"
+  ],
+  "summary": "This MPhil thesis (University of Ghana, Department of Teacher Education) looks at how far teachers in Ghana are aware of and engaging with the National Teachers' Standards (NTS), introduced in 2017 as the benchmark for teacher professionalism. It used a sequential explanatory mixed-methods design. An online survey of 223 pre-service and in-service teachers, mainly in the Greater Accra and Eastern Regions, was followed by four focus group discussions. The study measured awareness, access to the standards, self-reported compliance across the three NTS domains (Professional Values and Attitudes, Professional Knowledge and Professional Practice), and which domains teachers consider most important, most practised and newest to them. It found a wide gap between awareness and engagement: 77.6% of teachers had heard of the NTS, but only 29.6% had access to a copy, and private school teachers were largely unaware that the standards apply to them. Teachers rated their own compliance highly (83.9% on average), but the focus groups showed that they understood the standards and how to demonstrate compliance differently, there was no structured orientation for teachers already in service, and Pr",
+  "doi": "10.5281/zenodo.24693055",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "glaiveai/glaive-function-calling-v2",
+  "url": "https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2",
+  "published": "2023-09-27",
+  "authors": [
+   "glaiveai"
+  ],
+  "summary": "dataset · - · indirme 18366 · beğeni 543 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 18366,
+   "likes": 543,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "hypervariance/function-calling-sharegpt",
+  "url": "https://huggingface.co/datasets/hypervariance/function-calling-sharegpt",
+  "published": "2023-12-08",
+  "authors": [
+   "hypervariance"
+  ],
+  "summary": "dataset · - · indirme 391 · beğeni 45 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 391,
+   "likes": 45,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "NobodyExistsOnTheInternet/xlam-function-calling-60k",
+  "url": "https://huggingface.co/datasets/NobodyExistsOnTheInternet/xlam-function-calling-60k",
+  "published": "2024-06-13",
+  "authors": [
+   "NobodyExistsOnTheInternet"
+  ],
+  "summary": "dataset · - · indirme 1966 · beğeni 1 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 1966,
+   "likes": 1,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "eitanturok/Salesforce-xlam-function-calling-60k",
+  "url": "https://huggingface.co/datasets/eitanturok/Salesforce-xlam-function-calling-60k",
+  "published": "2024-06-26",
+  "authors": [
+   "eitanturok"
+  ],
+  "summary": "dataset · - · indirme 402 · beğeni 2 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 402,
+   "likes": 2,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "Locutusque/function-calling-chatml",
+  "url": "https://huggingface.co/datasets/Locutusque/function-calling-chatml",
+  "published": "2024-07-16",
+  "authors": [
+   "Locutusque"
+  ],
+  "summary": "dataset · - · indirme 662 · beğeni 184 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 662,
+   "likes": 184,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "hiyouga/glaive-function-calling-v2-sharegpt",
+  "url": "https://huggingface.co/datasets/hiyouga/glaive-function-calling-v2-sharegpt",
+  "published": "2024-07-20",
+  "authors": [
+   "hiyouga"
+  ],
+  "summary": "dataset · - · indirme 436 · beğeni 56 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 436,
+   "likes": 56,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "NewEden/xlam-function-calling-60k-shareGPT",
+  "url": "https://huggingface.co/datasets/NewEden/xlam-function-calling-60k-shareGPT",
+  "published": "2024-07-29",
+  "authors": [
+   "NewEden"
+  ],
+  "summary": "dataset · - · indirme 632 · beğeni 0 · lisans agpl-3.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 632,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "agpl-3.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "argilla/apigen-function-calling",
+  "url": "https://huggingface.co/datasets/argilla/apigen-function-calling",
+  "published": "2024-10-10",
+  "authors": [
+   "argilla"
+  ],
+  "summary": "dataset · - · indirme 7783 · beğeni 22 · lisans cc-by-4.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 7783,
+   "likes": 22,
+   "pipeline_tag": null,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "product-science/xlam-function-calling-60k-raw",
+  "url": "https://huggingface.co/datasets/product-science/xlam-function-calling-60k-raw",
+  "published": "2024-11-27",
+  "authors": [
+   "product-science"
+  ],
+  "summary": "dataset · - · indirme 413 · beğeni 3 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 413,
+   "likes": 3,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "HunyuanVideo: A Systematic Framework For Large Video Generative Models",
+  "url": "https://doi.org/10.48550/arxiv.2412.03603",
+  "published": "2024-12-03",
+  "authors": [
+   "Kong, Weijie",
+   "Qi Tian",
+   "Zijian Zhang",
+   "Min, Rox",
+   "Zuozhuo Dai",
+   "Jin Zhou",
+   "Jiangfeng Xiong",
+   "Xin Li",
+   "Bo Wu",
+   "Jianwei Zhang"
+  ],
+  "summary": "Recent advancements in video generation have significantly impacted daily life for both individuals and industries. However, the leading video generation models remain closed-source, resulting in a notable performance gap between industry capabilities and those available to the public. In this report, we introduce HunyuanVideo, an innovative open-source video foundation model that demonstrates performance in video generation comparable to, or even surpassing, that of leading closed-source models. HunyuanVideo encompasses a comprehensive framework that integrates several key elements, including data curation, advanced architectural design, progressive model scaling and training, and an efficient infrastructure tailored for large-scale model training and inference. As a result, we successfully trained a video generative model with over 13 billion parameters, making it the largest among all open-source models. We conducted extensive experiments and implemented a series of targeted designs to ensure high visual quality, motion dynamics, text-video alignment, and advanced filming techniques. According to evaluations by professionals, HunyuanVideo outperforms previous state-of-the-art mo",
+  "doi": "10.48550/arxiv.2412.03603",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 2193,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2412.03603",
+   "openalex_id": "https://openalex.org/W4405096483"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "OpenAI o1 System Card",
+  "url": "https://doi.org/10.48550/arxiv.2412.16720",
+  "published": "2024-12-21",
+  "authors": [
+   "OpenAI",
+   ":",
+   "Aaron Jaech",
+   "Adam Tauman Kalai",
+   "Adam K. Lerer",
+   "Richardson, Adam",
+   "Ahmed El-Kishky",
+   "Low, Aiden",
+   "Alec Helyar",
+   "Aleksander Mądry"
+  ],
+  "summary": "The o1 model series is trained with large-scale reinforcement learning to reason using chain of thought. These advanced reasoning capabilities provide new avenues for improving the safety and robustness of our models. In particular, our models can reason about our safety policies in context when responding to potentially unsafe prompts, through deliberative alignment. This leads to state-of-the-art performance on certain benchmarks for risks such as generating illicit advice, choosing stereotyped responses, and succumbing to known jailbreaks. Training models to incorporate a chain of thought before answering has the potential to unlock substantial benefits, while also increasing potential risks that stem from heightened intelligence. Our results underscore the need for building robust alignment methods, extensively stress-testing their efficacy, and maintaining meticulous risk management protocols. This report outlines the safety work carried out for the OpenAI o1 and OpenAI o1-mini models, including safety evaluations, external red teaming, and Preparedness Framework evaluations.",
+  "doi": "10.48550/arxiv.2412.16720",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 4385,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2412.16720",
+   "openalex_id": "https://openalex.org/W4405766390"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "DeepSeek-V3 Technical Report",
+  "url": "https://doi.org/10.48550/arxiv.2412.19437",
+  "published": "2024-12-27",
+  "authors": [
+   "DeepSeek-AI",
+   "Liu, Aixin",
+   "Bei Feng",
+   "Xue, Bing",
+   "Bingxuan Wang",
+   "Bowen Wu",
+   "Chengda Lu",
+   "Chenggang Zhao",
+   "Chengqi Deng",
+   "Chenyu Zhang"
+  ],
+  "summary": "We present DeepSeek-V3, a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token. To achieve efficient inference and cost-effective training, DeepSeek-V3 adopts Multi-head Latent Attention (MLA) and DeepSeekMoE architectures, which were thoroughly validated in DeepSeek-V2. Furthermore, DeepSeek-V3 pioneers an auxiliary-loss-free strategy for load balancing and sets a multi-token prediction training objective for stronger performance. We pre-train DeepSeek-V3 on 14.8 trillion diverse and high-quality tokens, followed by Supervised Fine-Tuning and Reinforcement Learning stages to fully harness its capabilities. Comprehensive evaluations reveal that DeepSeek-V3 outperforms other open-source models and achieves performance comparable to leading closed-source models. Despite its excellent performance, DeepSeek-V3 requires only 2.788M H800 GPU hours for its full training. In addition, its training process is remarkably stable. Throughout the entire training process, we did not experience any irrecoverable loss spikes or perform any rollbacks. The model checkpoints are available at https://github.com/deepseek-ai/DeepSeek-V3.",
+  "doi": "10.48550/arxiv.2412.19437",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 10116,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2412.19437",
+   "openalex_id": "https://openalex.org/W4405903187"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "s1: Simple test-time scaling",
+  "url": "https://doi.org/10.18653/v1/2025.emnlp-main.1025",
+  "published": "2025-01-01",
+  "authors": [
+   "Niklas Muennighoff",
+   "Zitong Yang",
+   "Weijia Shi",
+   "Xiang Lisa Li",
+   "Li Fei-Fei",
+   "Hannaneh Hajishirzi",
+   "Luke Zettlemoyer",
+   "Percy Liang",
+   "Emmanuel J. Candès",
+   "Tatsunori Hashimoto"
+  ],
+  "summary": "Test-time scaling is a promising new approach to language modeling that uses extra test-time compute to improve performance. Recently, OpenAI’s o1 model showed this capability but did not publicly share its methodology, leading to many replication efforts. We seek the simplest approach to achieve test-time scaling and strong reasoning performance. First, we curate a small dataset s1K of 1,000 questions paired with reasoning traces relying on three criteria we validate through ablations: difficulty, diversity, and quality. Second, we develop budget forcing to control test-time compute by forcefully terminating the model’s thinking process or lengthening it by appending “Wait” multiple times to the model’s generation when it tries to end. This can lead the model to double-check its answer, often fixing incorrect reasoning steps. After supervised finetuning the Qwen2.5-32B-Instruct language model on s1K and equipping it with budget forcing, our model s1 exceeds o1-preview on competition math questions by up to 27% (MATH and AIME24). Further, scaling s1 with budget forcing allows extrapolating beyond its performance without test-time intervention: from 50% to 57% on AIME24. Our model, ",
+  "doi": "10.18653/v1/2025.emnlp-main.1025",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 2054,
+   "type": "conference-paper",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "oa_url": "https://aclanthology.org/2025.emnlp-main.1025.pdf",
+   "openalex_id": "https://openalex.org/W4416036482"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "AI Tools in Society: Impacts on Cognitive Offloading and the Future of Critical Thinking",
+  "url": "https://doi.org/10.3390/soc15010006",
+  "published": "2025-01-03",
+  "authors": [
+   "Michael Gerlich"
+  ],
+  "summary": "The proliferation of artificial intelligence (AI) tools has transformed numerous aspects of daily life, yet its impact on critical thinking remains underexplored. This study investigates the relationship between AI tool usage and critical thinking skills, focusing on cognitive offloading as a mediating factor. Utilising a mixed-method approach, we conducted surveys and in-depth interviews with 666 participants across diverse age groups and educational backgrounds. Quantitative data were analysed using ANOVA and correlation analysis, while qualitative insights were obtained through thematic analysis of interview transcripts. The findings revealed a significant negative correlation between frequent AI tool usage and critical thinking abilities, mediated by increased cognitive offloading. Younger participants exhibited higher dependence on AI tools and lower critical thinking scores compared to older participants. Furthermore, higher educational attainment was associated with better critical thinking skills, regardless of AI usage. These results highlight the potential cognitive costs of AI tool reliance, emphasising the need for educational strategies that promote critical engagement",
+  "doi": "10.3390/soc15010006",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 2748,
+   "type": "article",
+   "venue": "Societies",
+   "oa_url": "https://www.mdpi.com/2075-4698/15/1/6/pdf?version=1735907439",
+   "openalex_id": "https://openalex.org/W4406026056"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Accurate predictions on small data with a tabular foundation model",
+  "url": "https://doi.org/10.1038/s41586-024-08328-6",
+  "published": "2025-01-08",
+  "authors": [
+   "Noah Hollmann",
+   "Samuel Müller",
+   "Lennart Purucker",
+   "Arjun Krishnakumar",
+   "Max Körfer",
+   "Shi Bin Hoo",
+   "Robin Tibor Schirrmeister",
+   "Frank Hutter"
+  ],
+  "summary": "Tabular data, spreadsheets organized in rows and columns, are ubiquitous across scientific fields, from biomedicine to particle physics to economics and climate science1,2. The fundamental prediction task of filling in missing values of a label column based on the rest of the columns is essential for various applications as diverse as biomedical risk models, drug discovery and materials science. Although deep learning has revolutionized learning from raw data and led to numerous high-profile success stories3-5, gradient-boosted decision trees6-9 have dominated tabular data for the past 20 years. Here we present the Tabular Prior-data Fitted Network (TabPFN), a tabular foundation model that outperforms all previous methods on datasets with up to 10,000 samples by a wide margin, using substantially less training time. In 2.8 s, TabPFN outperforms an ensemble of the strongest baselines tuned for 4 h in a classification setting. As a generative transformer-based foundation model, this model also allows fine-tuning, data generation, density estimation and learning reusable embeddings. TabPFN is a learning algorithm that is itself learned across millions of synthetic datasets, demonstrat",
+  "doi": "10.1038/s41586-024-08328-6",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 2399,
+   "type": "article",
+   "venue": "Nature",
+   "oa_url": "https://www.nature.com/articles/s41586-024-08328-6.pdf",
+   "openalex_id": "https://openalex.org/W4406170795"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+  "url": "https://doi.org/10.48550/arxiv.2406.09246",
+  "published": "2025-01-12",
+  "authors": [
+   "Moo Jin Kim",
+   "Karl Pertsch",
+   "Siddharth Karamcheti",
+   "Ted G. Xiao",
+   "Ashwin Balakrishna",
+   "Suraj Nair",
+   "Rafael Rafailov",
+   "Ethan Foster",
+   "Lam, Grace",
+   "Pannag Sanketi"
+  ],
+  "summary": "Large policies pretrained on a combination of Internet-scale vision-language data and diverse robot demonstrations have the potential to change how we teach robots new skills: rather than training new behaviors from scratch, we can fine-tune such vision-language-action (VLA) models to obtain robust, generalizable policies for visuomotor control. Yet, widespread adoption of VLAs for robotics has been challenging as 1) existing VLAs are largely closed and inaccessible to the public, and 2) prior work fails to explore methods for efficiently fine-tuning VLAs for new tasks, a key component for adoption. Addressing these challenges, we introduce OpenVLA, a 7B-parameter open-source VLA trained on a diverse collection of 970k real-world robot demonstrations. OpenVLA builds on a Llama 2 language model combined with a visual encoder that fuses pretrained features from DINOv2 and SigLIP. As a product of the added data diversity and new model components, OpenVLA demonstrates strong results for generalist manipulation, outperforming closed models such as RT-2-X (55B) by 16.5% in absolute task success rate across 29 tasks and multiple robot embodiments, with 7x fewer parameters. We further show",
+  "doi": "10.48550/arxiv.2406.09246",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 5281,
+   "type": "conference-paper",
+   "venue": "Conference on Robot Learning",
+   "oa_url": "https://raw.githubusercontent.com/mlresearch/v270/main/assets/kim25c/kim25c.pdf",
+   "openalex_id": "https://openalex.org/W4399695759"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "The rise and potential of large language model based agents: a survey",
+  "url": "https://doi.org/10.1007/s11432-024-4222-0",
+  "published": "2025-01-17",
+  "authors": [
+   "Zhiheng Xi",
+   "Wen-Xiang Chen",
+   "Xin Hua Guo",
+   "Wei He",
+   "Yiwen Ding",
+   "Boyang Hong",
+   "Ming Zhang",
+   "Junzhe Wang",
+   "Senjie Jin",
+   "Enyu Zhou"
+  ],
+  "summary": "",
+  "doi": "10.1007/s11432-024-4222-0",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 3451,
+   "type": "article",
+   "venue": "Science China Information Sciences",
+   "oa_url": "https://arxiv.org/pdf/2309.07864",
+   "openalex_id": "https://openalex.org/W4406800520"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "lockon/xlam-function-calling-60k",
+  "url": "https://huggingface.co/datasets/lockon/xlam-function-calling-60k",
+  "published": "2025-01-24",
+  "authors": [
+   "lockon"
+  ],
+  "summary": "dataset · - · indirme 45798 · beğeni 1 · lisans cc-by-4.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 45798,
+   "likes": 1,
+   "pipeline_tag": null,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "Salesforce/xlam-function-calling-60k",
+  "url": "https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k",
+  "published": "2025-01-24",
+  "authors": [
+   "Salesforce"
+  ],
+  "summary": "dataset · - · indirme 18474 · beğeni 794 · lisans cc-by-4.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 18474,
+   "likes": 794,
+   "pipeline_tag": null,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "AymanTarig/function-calling-v0.2-with-r1-cot",
+  "url": "https://huggingface.co/datasets/AymanTarig/function-calling-v0.2-with-r1-cot",
+  "published": "2025-02-03",
+  "authors": [
+   "AymanTarig"
+  ],
+  "summary": "dataset · - · indirme 936 · beğeni 47 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 936,
+   "likes": 47,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Generative AI at Work",
+  "url": "https://doi.org/10.1093/qje/qjae044",
+  "published": "2025-02-04",
+  "authors": [
+   "Erik Brynjolfsson",
+   "Danielle Li",
+   "Lindsey Raymond"
+  ],
+  "summary": "We study the staggered introduction of a generative AI–based conversational assistant using data from 5,172 customer-support agents. Access to AI assistance increases worker productivity, as measured by issues resolved per hour, by 15% on average, with substantial heterogeneity across workers. The effects vary significantly across different agents. Less experienced and lower-skilled workers improve both the speed and quality of their output, while the most experienced and highest-skilled workers see small gains in speed and small declines in quality. We also find evidence that AI assistance facilitates worker learning and improves English fluency, particularly among international agents. While AI systems improve with more training data, we find that the gains from AI adoption are largest for moderately rare problems, where human agents have less baseline experience but the system still has adequate training data. Finally, we provide evidence that AI assistance improves the experience of work along several dimensions: customers are more polite and less likely to ask to speak to a manager.",
+  "doi": "10.1093/qje/qjae044",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 2718,
+   "type": "article",
+   "venue": "The Quarterly Journal of Economics",
+   "oa_url": "https://doi.org/10.1093/qje/qjae044",
+   "openalex_id": "https://openalex.org/W4407142724"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "driaforall/pythonic-function-calling",
+  "url": "https://huggingface.co/datasets/driaforall/pythonic-function-calling",
+  "published": "2025-02-06",
+  "authors": [
+   "driaforall"
+  ],
+  "summary": "dataset · - · indirme 445 · beğeni 31 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 445,
+   "likes": 31,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "Jofthomas/hermes-function-calling-thinking-V1",
+  "url": "https://huggingface.co/datasets/Jofthomas/hermes-function-calling-thinking-V1",
+  "published": "2025-02-16",
+  "authors": [
+   "Jofthomas"
+  ],
+  "summary": "dataset · - · indirme 1267 · beğeni 80 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 1267,
+   "likes": 80,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Qwen2.5-VL Technical Report",
+  "url": "https://doi.org/10.48550/arxiv.2502.13923",
+  "published": "2025-02-19",
+  "authors": [
+   "Bai, Shuai",
+   "Keqin Chen",
+   "Xuejing Liu",
+   "Jialin Wang",
+   "Wenbin Ge",
+   "Sibo Song",
+   "Kai Dang",
+   "Wang, Peng",
+   "Shijie Wang",
+   "Jun Tang"
+  ],
+  "summary": "We introduce Qwen2.5-VL, the latest flagship model of Qwen vision-language series, which demonstrates significant advancements in both foundational capabilities and innovative functionalities. Qwen2.5-VL achieves a major leap forward in understanding and interacting with the world through enhanced visual recognition, precise object localization, robust document parsing, and long-video comprehension. A standout feature of Qwen2.5-VL is its ability to localize objects using bounding boxes or points accurately. It provides robust structured data extraction from invoices, forms, and tables, as well as detailed analysis of charts, diagrams, and layouts. To handle complex inputs, Qwen2.5-VL introduces dynamic resolution processing and absolute time encoding, enabling it to process images of varying sizes and videos of extended durations (up to hours) with second-level event localization. This allows the model to natively perceive spatial scales and temporal dynamics without relying on traditional normalization techniques. By training a native dynamic-resolution Vision Transformer (ViT) from scratch and incorporating Window Attention, we reduce computational overhead while maintaining nat",
+  "doi": "10.48550/arxiv.2502.13923",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 10911,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2502.13923",
+   "openalex_id": "https://openalex.org/W4407794264"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "minpeter/xlam-function-calling-60k-hermes",
+  "url": "https://huggingface.co/datasets/minpeter/xlam-function-calling-60k-hermes",
+  "published": "2025-03-02",
+  "authors": [
+   "minpeter"
+  ],
+  "summary": "dataset · - · indirme 770 · beğeni 1 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 770,
+   "likes": 1,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "atasoglu/turkish-function-calling-2k",
+  "url": "https://huggingface.co/datasets/atasoglu/turkish-function-calling-2k",
+  "published": "2025-03-14",
+  "authors": [
+   "atasoglu"
+  ],
+  "summary": "dataset · - · indirme 638 · beğeni 4 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 638,
+   "likes": 4,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+  "url": "https://doi.org/10.48550/arxiv.2503.14734",
+  "published": "2025-03-18",
+  "authors": [
+   "Nvidia Nvidia",
+   ":",
+   "Johan Björck",
+   "Castañeda, Fernando",
+   "Nikita Chernyadev",
+   "Xingye Da",
+   "Runyu Ding",
+   "Linxi Fan",
+   "Fang Yu",
+   "Dieter Fox"
+  ],
+  "summary": "General-purpose robots need a versatile body and an intelligent mind. Recent advancements in humanoid robots have shown great promise as a hardware platform for building generalist autonomy in the human world. A robot foundation model, trained on massive and diverse data sources, is essential for enabling the robots to reason about novel situations, robustly handle real-world variability, and rapidly learn new tasks. To this end, we introduce GR00T N1, an open foundation model for humanoid robots. GR00T N1 is a Vision-Language-Action (VLA) model with a dual-system architecture. The vision-language module (System 2) interprets the environment through vision and language instructions. The subsequent diffusion transformer module (System 1) generates fluid motor actions in real time. Both modules are tightly coupled and jointly trained end-to-end. We train GR00T N1 with a heterogeneous mixture of real-robot trajectories, human videos, and synthetically generated datasets. We show that our generalist robot model GR00T N1 outperforms the state-of-the-art imitation learning baselines on standard simulation benchmarks across multiple robot embodiments. Furthermore, we deploy our model on t",
+  "doi": "10.48550/arxiv.2503.14734",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 2075,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2503.14734",
+   "openalex_id": "https://openalex.org/W4414901575"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Wan: Open and Advanced Large-Scale Video Generative Models",
+  "url": "https://doi.org/10.48550/arxiv.2503.20314",
+  "published": "2025-03-26",
+  "authors": [
+   "WanTeam",
+   "Ang Wang",
+   "Baole Ai",
+   "Wen, Bin",
+   "Chaojie Mao",
+   "Chen-Wei Xie",
+   "Di Chen",
+   "Feiwu Yu",
+   "Haiming Zhao",
+   "Jianxiao Yang"
+  ],
+  "summary": "This report presents Wan, a comprehensive and open suite of video foundation models designed to push the boundaries of video generation. Built upon the mainstream diffusion transformer paradigm, Wan achieves significant advancements in generative capabilities through a series of innovations, including our novel VAE, scalable pre-training strategies, large-scale data curation, and automated evaluation metrics. These contributions collectively enhance the model's performance and versatility. Specifically, Wan is characterized by four key features: Leading Performance: The 14B model of Wan, trained on a vast dataset comprising billions of images and videos, demonstrates the scaling laws of video generation with respect to both data and model size. It consistently outperforms the existing open-source models as well as state-of-the-art commercial solutions across multiple internal and external benchmarks, demonstrating a clear and significant performance superiority. Comprehensiveness: Wan offers two capable models, i.e., 1.3B and 14B parameters, for efficiency and effectiveness respectively. It also covers multiple downstream applications, including image-to-video, instruction-guided v",
+  "doi": "10.48550/arxiv.2503.20314",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 4012,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2503.20314",
+   "openalex_id": "https://openalex.org/W4409092337"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "atasoglu/turkish-function-calling-20k",
+  "url": "https://huggingface.co/datasets/atasoglu/turkish-function-calling-20k",
+  "published": "2025-04-07",
+  "authors": [
+   "atasoglu"
+  ],
+  "summary": "dataset · - · indirme 693 · beğeni 16 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 693,
+   "likes": 16,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "bartowski/agentica-org_DeepCoder-14B-Preview-GGUF",
+  "url": "https://huggingface.co/bartowski/agentica-org_DeepCoder-14B-Preview-GGUF",
+  "published": "2025-04-08",
+  "authors": [
+   "bartowski"
+  ],
+  "summary": "model · text-generation · indirme 16925 · beğeni 67 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 16925,
+   "likes": 67,
+   "pipeline_tag": "text-generation",
+   "license": "mit"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "The WHO Bacterial Priority Pathogens List 2024: a prioritisation study to guide research, development, and public health strategies against antimicrobial resistance",
+  "url": "https://doi.org/10.1016/s1473-3099(25)00118-5",
+  "published": "2025-04-14",
+  "authors": [
+   "Hatim F. Sati",
+   "Elena Carrara",
+   "Alessia Savoldi",
+   "Paul Hansen",
+   "Jacopo Garlasco",
+   "Enrica Campagnaro",
+   "Simone Boccia",
+   "Juan Antonio Castillo-Polo",
+   "Eugenia Magrini",
+   "Pilar García-Vello"
+  ],
+  "summary": "BACKGROUND: The 2017 WHO Bacterial Priority Pathogens List (BPPL) has been instrumental in guiding global policy, research and development, and investments to address the most urgent threats from antibiotic-resistant pathogens, and it is a key public health tool for the prevention and control of antimicrobial resistance (AMR). Since its release, at least 13 new antibiotics targeting bacterial priority pathogens have been approved. The 2024 WHO BPPL aims to refine and build on the previous list by incorporating new data and evidence, addressing previous limitations, and improving pathogen prioritisation to better guide global efforts in combating AMR. METHODS: The 2024 WHO BPPL followed a similar approach to the first prioritisation exercise, using a multicriteria decision analysis framework. 24 antibiotic-resistant bacterial pathogens were scored based on eight criteria, including mortality, non-fatal burden, incidence, 10-year resistance trends, preventability, transmissibility, treatability, and antibacterial pipeline status. Pathogens were assessed on each of the criteria on the basis of available evidence and expert judgement. A preferences survey using a pairwise comparison wa",
+  "doi": "10.1016/s1473-3099(25)00118-5",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 1611,
+   "type": "article",
+   "venue": "The Lancet Infectious Diseases",
+   "oa_url": "https://doi.org/10.1016/s1473-3099(25)00118-5",
+   "openalex_id": "https://openalex.org/W4409430637"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code",
+  "url": "https://doi.org/10.48550/arxiv.2403.07974",
+  "published": "2025-05-01",
+  "authors": [
+   "Naman Jain",
+   "King Han",
+   "Gu, Alex",
+   "Wen-Ding Li",
+   "Fanjia Yan",
+   "Tianjun Zhang",
+   "Sida I. Wang",
+   "Armando Solar-Lezama",
+   "Koushik Sen",
+   "Ion Gabriel Stoica"
+  ],
+  "summary": "Large Language Models (LLMs) applied to code-related applications have emerged as a prominent field, attracting significant interest from both academia and industry. However, as new and improved LLMs are developed, existing evaluation benchmarks (e.g., HumanEval, MBPP) are no longer sufficient for assessing their capabilities. In this work, we propose LiveCodeBench, a comprehensive and contamination-free evaluation of LLMs for code, which continuously collects new problems over time from contests across three competition platforms, namely LeetCode, AtCoder, and CodeForces. Notably, our benchmark also focuses on a broader range of code related capabilities, such as self-repair, code execution, and test output prediction, beyond just code generation. Currently, LiveCodeBench hosts four hundred high-quality coding problems that were published between May 2023 and May 2024. We have evaluated 18 base LLMs and 34 instruction-tuned LLMs on LiveCodeBench. We present empirical findings on contamination, holistic performance comparisons, potential overfitting in existing benchmarks as well as individual model comparisons. We will release all prompts and model completions for further communit",
+  "doi": "10.48550/arxiv.2403.07974",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 2879,
+   "type": "conference-paper",
+   "venue": "International Conference on Learning Representations",
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/94074dd5a072d28ff75a76dabed43767-Paper-Conference.pdf",
+   "openalex_id": "https://openalex.org/W4392822190"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+  "url": "https://doi.org/10.48550/arxiv.2407.16741",
+  "published": "2025-05-01",
+  "authors": [
+   "Xingyao Wang",
+   "Boxuan Li",
+   "Yufan Song",
+   "Frank F. Xu",
+   "Xiangru Tang",
+   "Mingchen Zhuge",
+   "Jiayi Pan",
+   "Yueqi Song",
+   "Bowen Li",
+   "Jaskirat Singh"
+  ],
+  "summary": "Software is one of the most powerful tools that we humans have at our disposal; it allows a skilled programmer to interact with the world in complex and profound ways. At the same time, thanks to improvements in large language models (LLMs), there has also been a rapid development in AI agents that interact with and affect change in their surrounding environments. In this paper, we introduce OpenHands (f.k.a. OpenDevin), a platform for the development of powerful and flexible AI agents that interact with the world in similar ways to those of a human developer: by writing code, interacting with a command line, and browsing the web. We describe how the platform allows for the implementation of new agents, safe interaction with sandboxed environments for code execution, coordination between multiple agents, and incorporation of evaluation benchmarks. Based on our currently incorporated benchmarks, we perform an evaluation of agents over 15 challenging tasks, including software engineering (e.g., SWE-BENCH) and web browsing (e.g., WEBARENA), among others. Released under the permissive MIT license, OpenHands is a community project spanning academia and industry with more than 2.1K contr",
+  "doi": "10.48550/arxiv.2407.16741",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 1859,
+   "type": "conference-paper",
+   "venue": "International Conference on Learning Representations",
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a4b6ad6b48850c0c331d1259fc66a69c-Paper-Conference.pdf",
+   "openalex_id": "https://openalex.org/W4403885061"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Qwen3 Technical Report",
+  "url": "https://doi.org/10.48550/arxiv.2505.09388",
+  "published": "2025-05-14",
+  "authors": [
+   "Yang, An",
+   "A. Li",
+   "Baosong Yang",
+   "Beichen Zhang",
+   "Binyuan Hui",
+   "Zheng, Bo",
+   "B. X. Yu",
+   "Chang Gao",
+   "C. Huang",
+   "Chenxu Lv"
+  ],
+  "summary": "In this work, we present Qwen3, the latest version of the Qwen model family. Qwen3 comprises a series of large language models (LLMs) designed to advance performance, efficiency, and multilingual capabilities. The Qwen3 series includes models of both dense and Mixture-of-Expert (MoE) architectures, with parameter scales ranging from 0.6 to 235 billion. A key innovation in Qwen3 is the integration of thinking mode (for complex, multi-step reasoning) and non-thinking mode (for rapid, context-driven responses) into a unified framework. This eliminates the need to switch between different models--such as chat-optimized models (e.g., GPT-4o) and dedicated reasoning models (e.g., QwQ-32B)--and enables dynamic mode switching based on user queries or chat templates. Meanwhile, Qwen3 introduces a thinking budget mechanism, allowing users to allocate computational resources adaptively during inference, thereby balancing latency and performance based on task complexity. Moreover, by leveraging the knowledge from the flagship models, we significantly reduce the computational resources required to build smaller-scale models, while ensuring their highly competitive performance. Empirical evaluat",
+  "doi": "10.48550/arxiv.2505.09388",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 20926,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2505.09388",
+   "openalex_id": "https://openalex.org/W4414939355"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "minpeter/xlam-function-calling-60k-parsed",
+  "url": "https://huggingface.co/datasets/minpeter/xlam-function-calling-60k-parsed",
+  "published": "2025-05-28",
+  "authors": [
+   "minpeter"
+  ],
+  "summary": "dataset · - · indirme 2711 · beğeni 3 · lisans cc-by-4.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 2711,
+   "likes": 3,
+   "pipeline_tag": null,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models",
+  "url": "https://doi.org/10.48550/arxiv.2506.05176",
+  "published": "2025-06-05",
+  "authors": [
+   "Zhang, Yanzhao",
+   "Mingxin Li",
+   "Dingkun Long",
+   "Zhang, Xin",
+   "Huan Lin",
+   "Baosong Yang",
+   "Pengjun Xie",
+   "Yang, An",
+   "Dayiheng Liu",
+   "Junyang Lin"
+  ],
+  "summary": "In this work, we introduce the Qwen3 Embedding series, a significant advancement over its predecessor, the GTE-Qwen series, in text embedding and reranking capabilities, built upon the Qwen3 foundation models. Leveraging the Qwen3 LLMs' robust capabilities in multilingual text understanding and generation, our innovative multi-stage training pipeline combines large-scale unsupervised pre-training with supervised fine-tuning on high-quality datasets. Effective model merging strategies further ensure the robustness and adaptability of the Qwen3 Embedding series. During the training process, the Qwen3 LLMs serve not only as backbone models but also play a crucial role in synthesizing high-quality, rich, and diverse training data across multiple domains and languages, thus enhancing the training pipeline. The Qwen3 Embedding series offers a spectrum of model sizes (0.6B, 4B, 8B) for both embedding and reranking tasks, addressing diverse deployment scenarios where users can optimize for either efficiency or effectiveness. Empirical evaluations demonstrate that the Qwen3 Embedding series achieves state-of-the-art results across diverse benchmarks. Notably, it excels on the multilingual e",
+  "doi": "10.48550/arxiv.2506.05176",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 2550,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2506.05176",
+   "openalex_id": "https://openalex.org/W4417252869"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+  "url": "https://doi.org/10.1038/s41586-025-09422-z",
+  "published": "2025-09-17",
+  "authors": [
+   "Daya Guo",
+   "Dejian Yang",
+   "Haowei Zhang",
+   "Junxiao Song",
+   "Peiyi Wang",
+   "Qihao Zhu",
+   "Runxin Xu",
+   "Ruoyu Zhang",
+   "Shirong Ma",
+   "Xiao Bi"
+  ],
+  "summary": "General reasoning represents a long-standing and formidable challenge in artificial intelligence (AI). Recent breakthroughs, exemplified by large language models (LLMs)1,2 and chain-of-thought (CoT) prompting3, have achieved considerable success on foundational reasoning tasks. However, this success is heavily contingent on extensive human-annotated demonstrations and the capabilities of models are still insufficient for more complex problems. Here we show that the reasoning abilities of LLMs can be incentivized through pure reinforcement learning (RL), obviating the need for human-labelled reasoning trajectories. The proposed RL framework facilitates the emergent development of advanced reasoning patterns, such as self-reflection, verification and dynamic strategy adaptation. Consequently, the trained model achieves superior performance on verifiable tasks such as mathematics, coding competitions and STEM fields, surpassing its counterparts trained through conventional supervised learning on human demonstrations. Moreover, the emergent reasoning patterns exhibited by these large-scale models can be systematically used to guide and enhance the reasoning capabilities of smaller mode",
+  "doi": "10.1038/s41586-025-09422-z",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 19965,
+   "type": "article",
+   "venue": "Nature",
+   "oa_url": "https://www.nature.com/articles/s41586-025-09422-z.pdf",
+   "openalex_id": "https://openalex.org/W4414281281"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "prem-research/Funcdex-MT-Function-Calling",
+  "url": "https://huggingface.co/datasets/prem-research/Funcdex-MT-Function-Calling",
+  "published": "2025-11-15",
+  "authors": [
+   "prem-research"
+  ],
+  "summary": "dataset · - · indirme 610 · beğeni 3 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 610,
+   "likes": 3,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models",
+  "url": "https://doi.org/10.48550/arxiv.2512.02556",
+  "published": "2025-12-02",
+  "authors": [
+   "DeepSeek-AI",
+   "Aixin Liu",
+   "Mei, Aoxue",
+   "Lin, Bangcai",
+   "Xue, Bing",
+   "Wang, Bingxuan",
+   "Bingzheng Xu",
+   "Bowen Wu",
+   "Bowei Zhang",
+   "Chaofan Lin"
+  ],
+  "summary": "We introduce DeepSeek-V3.2, a model that harmonizes high computational efficiency with superior reasoning and agent performance. The key technical breakthroughs of DeepSeek-V3.2 are as follows: (1) DeepSeek Sparse Attention (DSA): We introduce DSA, an efficient attention mechanism that substantially reduces computational complexity while preserving model performance in long-context scenarios. (2) Scalable Reinforcement Learning Framework: By implementing a robust reinforcement learning protocol and scaling post-training compute, DeepSeek-V3.2 performs comparably to GPT-5. Notably, our high-compute variant, DeepSeek-V3.2-Speciale, surpasses GPT-5 and exhibits reasoning proficiency on par with Gemini-3.0-Pro, achieving gold-medal performance in both the 2025 International Mathematical Olympiad (IMO) and the International Olympiad in Informatics (IOI). (3) Large-Scale Agentic Task Synthesis Pipeline: To integrate reasoning into tool-use scenarios, we developed a novel synthesis pipeline that systematically generates training data at scale. This methodology facilitates scalable agentic post-training, yielding substantial improvements in generalization and instruction-following robustne",
+  "doi": "10.48550/arxiv.2512.02556",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "virtual-chip": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 1936,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2512.02556",
+   "openalex_id": "https://openalex.org/W4417006854"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "styly-agents/Wan2-2-pixel-animate",
+  "url": "https://huggingface.co/styly-agents/Wan2-2-pixel-animate",
+  "published": "2025-12-10",
+  "authors": [
+   "styly-agents"
+  ],
+  "summary": "model · image-to-video · indirme 12582 · beğeni 24 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 12582,
+   "likes": 24,
+   "pipeline_tag": "image-to-video",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "NousResearch/hermes-function-calling-v1",
+  "url": "https://huggingface.co/datasets/NousResearch/hermes-function-calling-v1",
+  "published": "2026-01-03",
+  "authors": [
+   "NousResearch"
+  ],
+  "summary": "dataset · - · indirme 22243 · beğeni 514 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 22243,
+   "likes": 514,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A survey on LLM-as-a-judge",
+  "url": "https://doi.org/10.1016/j.xinn.2025.101253",
+  "published": "2026-01-10",
+  "authors": [
+   "Jiawei Gu",
+   "Xuhui Jiang",
+   "Zhichao Shi",
+   "Hexiang Tan",
+   "Xuehao Zhai",
+   "Chengjin Xu",
+   "Wei Li",
+   "Yinghan Shen",
+   "Shengjie Ma",
+   "H.-Y. Liu"
+  ],
+  "summary": "Accurate and consistent evaluation is crucial for decision-making across numerous fields, yet it remains challenging due to inherent subjectivity, variability, and scale. Large language models (LLMs) have achieved remarkable success, leading to \"LLM-as-a-judge,\" where LLMs serve as evaluators for complex tasks. With their ability to process diverse data types and provide scalable assessments, LLMs present a compelling alternative to traditional expert-driven evaluations. However, ensuring the reliability of LLM-as-a-judge systems remains a significant challenge requiring careful design and standardization. This paper provides a comprehensive survey of LLM-as-a-judge, offering a formal definition and detailed classification while addressing the core question of how to build reliable LLM-as-a-judge systems. We explore strategies to enhance reliability, including improving consistency, mitigating biases, and adapting to diverse scenarios. We propose methodologies for evaluating reliability, supported by a novel benchmark. To advance development and deployment, we discuss practical applications, challenges, and future directions. Our contributions span multiple levels: we establish con",
+  "doi": "10.1016/j.xinn.2025.101253",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 2334,
+   "type": "article",
+   "venue": "The Innovation",
+   "oa_url": "https://www.cell.com/the-innovation/pdf/S2666-6758(25)00456-4.pdf",
+   "openalex_id": "https://openalex.org/W7120088840"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+  "url": "https://doi.org/10.48550/arxiv.2606.19348",
+  "published": "2026-04-26",
+  "authors": [
+   "DeepSeek-AI",
+   "Anyi Xu",
+   "Bangcai Lin",
+   "Bing Xue",
+   "Bingxuan Wang",
+   "Bingzheng Xu",
+   "Bochao Wu",
+   "Bowei Zhang",
+   "C Y Lin",
+   "Chen Dong"
+  ],
+  "summary": "We present a preview version of DeepSeek-V4 series, including two strong Mixture-of-Experts (MoE) language models -- DeepSeek-V4-Pro with 1.6T parameters (49B activated) and DeepSeek-V4-Flash with 284B parameters (13B activated) -- both supporting a context length of one million tokens. DeepSeek-V4 series incorporate several key upgrades in architecture and optimization: (1) a hybrid attention architecture that combines Compressed Sparse Attention (CSA) and Heavily Compressed Attention (HCA) to improve long-context efficiency; (2) Manifold-Constrained Hyper-Connections (mHC) that enhance conventional residual connections; (3) and the Muon optimizer for faster convergence and greater training stability. We pre-train both models on more than 32T diverse and high-quality tokens, followed by a comprehensive post-training pipeline that unlocks and further enhances their capabilities. DeepSeek-V4-Pro-Max, the maximum reasoning effort mode of DeepSeek-V4-Pro, redefines the state-of-the-art for open models, outperforming its predecessors in core tasks. Meanwhile, DeepSeek-V4 series are highly efficient in long-context scenarios. In the one-million-token context setting, DeepSeek-V4-Pro req",
+  "doi": "10.48550/arxiv.2606.19348",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 1820,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2606.19348",
+   "openalex_id": "https://openalex.org/W7165385035"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+  "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+  "published": "2026-04-29",
+  "authors": [
+   "gorilla-llm"
+  ],
+  "summary": "dataset · - · indirme 74818 · beğeni 143 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 74818,
+   "likes": 143,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF",
+  "url": "https://huggingface.co/yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF",
+  "published": "2026-06-19",
+  "authors": [
+   "yuxinlu1"
+  ],
+  "summary": "model · text-generation · indirme 65583 · beğeni 1805 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 65583,
+   "likes": 1805,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "unsloth/Qwen-AgentWorld-35B-A3B-GGUF",
+  "url": "https://huggingface.co/unsloth/Qwen-AgentWorld-35B-A3B-GGUF",
+  "published": "2026-06-24",
+  "authors": [
+   "unsloth"
+  ],
+  "summary": "model · text-generation · indirme 45144 · beğeni 257 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 45144,
+   "likes": 257,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "huihui-ai/Huihui-gemma-4-12B-agentic-fable5-abliterated",
+  "url": "https://huggingface.co/huihui-ai/Huihui-gemma-4-12B-agentic-fable5-abliterated",
+  "published": "2026-07-11",
+  "authors": [
+   "huihui-ai"
+  ],
+  "summary": "model · text-generation · indirme 47960 · beğeni 21 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 47960,
+   "likes": 21,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "huihui-ai/Huihui-Agents-A1-abliterated-GGUF",
+  "url": "https://huggingface.co/huihui-ai/Huihui-Agents-A1-abliterated-GGUF",
+  "published": "2026-07-11",
+  "authors": [
+   "huihui-ai"
+  ],
+  "summary": "model · text-generation · indirme 19768 · beğeni 23 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 19768,
+   "likes": 23,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "InternScience/Agents-A1-4B-Q4_K_M-GGUF",
+  "url": "https://huggingface.co/InternScience/Agents-A1-4B-Q4_K_M-GGUF",
+  "published": "2026-07-13",
+  "authors": [
+   "InternScience"
+  ],
+  "summary": "model · text-generation · indirme 34021 · beğeni 58 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 34021,
+   "likes": 58,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "cyjin-yl/Qwen3.8-27B-Uncensored-Cyber-agentic-imatrix-GGUF",
+  "url": "https://huggingface.co/cyjin-yl/Qwen3.8-27B-Uncensored-Cyber-agentic-imatrix-GGUF",
+  "published": "2026-08-19",
+  "authors": [
+   "cyjin-yl"
+  ],
+  "summary": "model · image-text-to-text · indirme 405945 · beğeni 274 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 405945,
+   "likes": 274,
+   "pipeline_tag": "image-text-to-text",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "agentionai/Qwen3.8-Flash-Next-ROCmFP4-FAST-imatrix-GGUF",
+  "url": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-ROCmFP4-FAST-imatrix-GGUF",
+  "published": "2026-08-28",
+  "authors": [
+   "agentionai"
+  ],
+  "summary": "model · text-generation · indirme 13011 · beğeni 90 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 13011,
+   "likes": 90,
+   "pipeline_tag": "text-generation",
+   "license": "other"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "agentionai/Qwen3.8-Flash-Next-AP-GGUF",
+  "url": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-AP-GGUF",
+  "published": "2026-08-29",
+  "authors": [
+   "agentionai"
+  ],
+  "summary": "model · text-generation · indirme 33976 · beğeni 40 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 33976,
+   "likes": 40,
+   "pipeline_tag": "text-generation",
+   "license": "other"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "agentionai/Signal-3.8-27B-GGUF",
+  "url": "https://huggingface.co/agentionai/Signal-3.8-27B-GGUF",
+  "published": "2026-09-09",
+  "authors": [
+   "agentionai"
+  ],
+  "summary": "model · image-text-to-text · indirme 21889 · beğeni 105 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 21889,
+   "likes": 105,
+   "pipeline_tag": "image-text-to-text",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "agentionai/Signal-3.8-27B",
+  "url": "https://huggingface.co/agentionai/Signal-3.8-27B",
+  "published": "2026-09-10",
+  "authors": [
+   "agentionai"
+  ],
+  "summary": "model · image-text-to-text · indirme 10763 · beğeni 20 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 10763,
+   "likes": 20,
+   "pipeline_tag": "image-text-to-text",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "agentionai/Signal-3.8-Flash-Next-GGUF",
+  "url": "https://huggingface.co/agentionai/Signal-3.8-Flash-Next-GGUF",
+  "published": "2026-09-11",
+  "authors": [
+   "agentionai"
+  ],
+  "summary": "model · image-text-to-text · indirme 41616 · beğeni 45 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 41616,
+   "likes": 45,
+   "pipeline_tag": "image-text-to-text",
+   "license": "other"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "Archangel-system/glaive-function-calling-v2-openai-native",
+  "url": "https://huggingface.co/datasets/Archangel-system/glaive-function-calling-v2-openai-native",
+  "published": "2026-09-13",
+  "authors": [
+   "Archangel-system"
+  ],
+  "summary": "dataset · - · indirme 703 · beğeni 2 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 703,
+   "likes": 2,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "DuoNeural/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v3-GGUF",
+  "url": "https://huggingface.co/DuoNeural/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v3-GGUF",
+  "published": "2026-09-18",
+  "authors": [
+   "DuoNeural"
+  ],
+  "summary": "model · text-generation · indirme 12786 · beğeni 20 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 12786,
+   "likes": 20,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "agentionai/Qwen3.8-27B-AP-GGUF",
+  "url": "https://huggingface.co/agentionai/Qwen3.8-27B-AP-GGUF",
+  "published": "2026-09-22",
+  "authors": [
+   "agentionai"
+  ],
+  "summary": "model · image-text-to-text · indirme 894094 · beğeni 105 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 894094,
+   "likes": 105,
+   "pipeline_tag": "image-text-to-text",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "admiragic/bh-agentmujo-1-9b-8q",
+  "url": "https://huggingface.co/admiragic/bh-agentmujo-1-9b-8q",
+  "published": "2026-09-29",
+  "authors": [
+   "admiragic"
+  ],
+  "summary": "model · text-generation · indirme 27304 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 27304,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1",
+  "url": "https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1",
+  "published": "2026-09-29",
+  "authors": [
+   "nvidia"
+  ],
+  "summary": "dataset · - · indirme 1871 · beğeni 16 · lisans cc-by-4.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 1871,
+   "likes": 16,
+   "pipeline_tag": null,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "agentionai/Qwen3.8-Flash-Next-Gyro-GGUF",
+  "url": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-GGUF",
+  "published": "2026-09-30",
+  "authors": [
+   "agentionai"
+  ],
+  "summary": "model · image-text-to-text · indirme 3026651 · beğeni 286 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 3026651,
+   "likes": 286,
+   "pipeline_tag": "image-text-to-text",
+   "license": "other"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF",
+  "url": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF",
+  "published": "2026-10-01",
+  "authors": [
+   "agentionai"
+  ],
+  "summary": "model · image-text-to-text · indirme 1561641 · beğeni 92 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 1561641,
+   "likes": 92,
+   "pipeline_tag": "image-text-to-text",
+   "license": "other"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "Dbmaxwell/turkish-function-calling",
+  "url": "https://huggingface.co/datasets/Dbmaxwell/turkish-function-calling",
+  "published": "2026-10-01",
+  "authors": [
+   "Dbmaxwell"
+  ],
+  "summary": "dataset · - · indirme 513 · beğeni 0 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 513,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "minpeter/hermes-function-calling-v1-parsed",
+  "url": "https://huggingface.co/datasets/minpeter/hermes-function-calling-v1-parsed",
+  "published": "2026-10-14",
+  "authors": [
+   "minpeter"
+  ],
+  "summary": "dataset · - · indirme 1144 · beğeni 3 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 1144,
+   "likes": 3,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "kaushikvira/DeepSeek-V4.1-Flash-1017-GSQ-agentic-strata",
+  "url": "https://huggingface.co/kaushikvira/DeepSeek-V4.1-Flash-1017-GSQ-agentic-strata",
+  "published": "2026-10-19",
+  "authors": [
+   "kaushikvira"
+  ],
+  "summary": "model · text-generation · indirme 11581 · beğeni 57 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 11581,
+   "likes": 57,
+   "pipeline_tag": "text-generation",
+   "license": "mit"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "agentionai/Qwen3.8-Flash-Next-Gyro-Coder-GGUF",
+  "url": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-Coder-GGUF",
+  "published": "2026-10-21",
+  "authors": [
+   "agentionai"
+  ],
+  "summary": "model · text-generation · indirme 60874 · beğeni 91 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 60874,
+   "likes": 91,
+   "pipeline_tag": "text-generation",
+   "license": "other"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "BH-Language-AI/bh-agentmujo-1-9b-9q-bundle",
+  "url": "https://huggingface.co/BH-Language-AI/bh-agentmujo-1-9b-9q-bundle",
+  "published": "2026-11-11",
+  "authors": [
+   "BH-Language-AI"
+  ],
+  "summary": "model · text-generation · indirme 11832 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 11832,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "ManniX-ITA/gemma-4-26B-A4B-agentic-GGUF",
+  "url": "https://huggingface.co/ManniX-ITA/gemma-4-26B-A4B-agentic-GGUF",
+  "published": "2026-11-12",
+  "authors": [
+   "ManniX-ITA"
+  ],
+  "summary": "model · text-generation · indirme 25051 · beğeni 1 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 25051,
+   "likes": 1,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/gemma-4-26B-A4B-agentic-i1-GGUF",
+  "url": "https://huggingface.co/mradermacher/gemma-4-26B-A4B-agentic-i1-GGUF",
+  "published": "2026-11-13",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 12943 · beğeni 2 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 12943,
+   "likes": 2,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "agentionai/Signal-2-Flash-Next-Gyro-GGUF",
+  "url": "https://huggingface.co/agentionai/Signal-2-Flash-Next-Gyro-GGUF",
+  "published": "2026-11-17",
+  "authors": [
+   "agentionai"
+  ],
+  "summary": "model · image-text-to-text · indirme 56296 · beğeni 41 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 56296,
+   "likes": 41,
+   "pipeline_tag": "image-text-to-text",
+   "license": "other"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/Gemma-4-27B-AgentCoder-GGUF",
+  "url": "https://huggingface.co/mradermacher/Gemma-4-27B-AgentCoder-GGUF",
+  "published": "2026-11-25",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 12193 · beğeni 1 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 12193,
+   "likes": 1,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "LLMatter2D: manuscript sources, analysis scripts and benchmark results",
+  "url": "https://zenodo.org/records/24693571",
+  "published": "2026-11-30",
+  "authors": [
+   "Levy, Sergio"
+  ],
+  "summary": "Manuscript sources (REVTeX), the scripts that generate every figure and table, and all per-question benchmark outputs of the article on LLMatter2D, a retrieval-augmented framework that grounds pre-trained language models in data on two-dimensional materials. The outputs compare retrieval-augmented and closed-book answers of Llama-3.1-8B-Instruct, Gemma-3-12B and gpt-oss-20b on 25 curated and 300 database-derived questions, with three runs on the curated questions. The software is archived separately (doi:10.5281/zenodo.23779294).",
+  "doi": "10.5281/zenodo.24693571",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The code and software for trajectory analysis in ichnology: Earth-Science Reviews",
+  "url": "https://zenodo.org/records/24692777",
+  "published": "2026-11-30",
+  "authors": [
+   "Wang, Zekun",
+   "Rindsberg, Andrew",
+   "Miguez-Salas, Olmo"
+  ],
+  "summary": "This repository provides the MATLAB script ( Trajectory_all.m ), python codes ( Python_code.zip ), the benchmark input trajectory dataset ( Coordinates1.txt ) and its compiled software ( IchnoAnalysis.exe ),&nbsp;which are utilized for the quantitative analysis of trace fossils. This material serves as a supplement to the paper \"The Epistemic Architecture of Palaeontological Reasoning: Trace Fossil Studies as an Example\" &nbsp;in Earth-Science Reviews , by Wang et al., 2026. For detailed instructions, please refer to the \"Read-Me File\"&nbsp; embedded within the software.",
+  "doi": "10.5281/zenodo.24692777",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 105,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Operativni sustavi i računalne mreže - Linux u primjeni",
+  "url": "https://zenodo.org/records/24692335",
+  "published": "2026-11-30",
+  "authors": [
+   "Horvat, Hrvoje"
+  ],
+  "summary": "O knjizi Ova knjiga obuhvaća operativni sustav Linux, sustave za pohranu podataka (Storage), računalne mreže (protokole i standarde), virtualizaciju te Linux kontejnere (Linux Containers), sigurnosne standarde i sigurnosne preporuke. Budući da se knjiga kontinuirano, ali postupno pregledava i nadopunjuje, preporučuje se uvijek koristiti njezino najnovije izdanje. Knjiga se može koristiti i kao literatura za pripremu i učenje, odnosno za pro&scaron;irivanje znanja potrebnog za stjecanje sljedećih certifikata: Red Hat&reg;: Certified System Administrator (RHCSA&reg;). Certified Architect (RHCA&reg;). Linux Professional Institute&reg;: LPIC-1. LPIC-2. LPIC-3*. Linux Foundation&reg;: Linux Foundation Certified IT Associate (LFCA). Linux Foundation Certified System Administrator (LFCS). &nbsp; Pregled sadržaja knjige Knjiga obuhvaća sljedeća poglavlja i tematske cjeline: Licence otvorenog koda i filozofija otvorenog koda, softver otvorenog koda i usporedba licenci. Prednosti Linuxa i softvera otvorenog koda. Linux distribucije i vrste distribucija. Načela rada operativnih sustava: osnovni mehanizmi i način funkcioniranja operativnih sustava. Administracija sustava: Rad s korisničkim rač",
+  "doi": "10.5281/zenodo.24692335",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 71669,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DBMS-Benchmarker",
+  "url": "https://zenodo.org/records/24693247",
+  "published": "2026-11-30",
+  "authors": [
+   "Erdelt, Patrick K.",
+   "Jestel, Jascha"
+  ],
+  "summary": "DBMS-Benchmarker is a Python-based application-level blackbox benchmark tool for Database Management Systems (DBMS). It connects to a given list of DBMS via JDBC and runs a given list of parametrized and randomized (SQL) benchmark queries. Evaluations are available via a Python interface, in reports and in an interactive multi-dimensional dashboard. Documentation: dbmsbenchmarker.readthedocs.io",
+  "doi": "10.5281/zenodo.24693247",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 717,
+   "license": "agpl-3.0-or-later"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "eab-data-engineering",
+  "url": "https://zenodo.org/records/24693165",
+  "published": "2026-11-30",
+  "authors": [
+   "Saad, Motaz",
+   "Rucco, Chiara",
+   "Longo, Antonella"
+  ],
+  "summary": "Execution-based benchmark artifacts for evaluating LLM-generated data pipelines across data engineering orchestrators (Airflow, n8n, Dagster, Prefect, NiFi, Kestra). Includes harness, Docker/Compose configuration, archived fixtures, expected outputs, reference artifacts, raw run records, and report-generation scripts for the PVLDB 2027 EA&amp;B submission.",
+  "doi": "10.5281/zenodo.24693165",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Datasets of the BoostA2DE experimental study (40 OpenML classification datasets)",
+  "url": "https://zenodo.org/records/24691391",
+  "published": "2026-11-30",
+  "authors": [
+   "Montañana Gómez, Ricardo",
+   "Gámez, Jose",
+   "Puerta, Jose M."
+  ],
+  "summary": "This record contains the forty classification datasets used in the experimental study of BoostA2DE, a boosted ensemble of two-superparent Bayesian network classifiers, exactly as they were fed to the experiment. All forty datasets were taken from OpenML and selected in two bands of twenty by number of features: band A (30 to 99 features) and band B (100 to 1000 features). Each one was downloaded by its OpenML data id and written to CSV with the features in the order of OpenML and the class as the last column, named \"target\". No dataset has missing values, and nothing was imputed, removed, selected or discretised: discretisation is part of the experiment and is fitted on the training folds. Thirty datasets are included in the archive: twenty-eight come from the UCI Machine Learning Repository under CC BY 4.0 and two are declared CC0 on OpenML. The other ten (bioresponse, otto, jannis, jasmine, madeline, philippine, volkert, scene, texture and meta_stream_intervals) are not redistributed because no licence allowing redistribution was found for them. The script fetch_not_included.py downloads these ten from OpenML and checks them against the SHA-256 manifest, so they can be rebuilt by",
+  "doi": "10.5281/zenodo.24691391",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dual-Clock Physics-Informed Ordinal Neural ODEs Unifying Continuous Homeostatic Relaxation and Event-Time Relational Gating Across Real-World Physiological and Geophysical Streams",
+  "url": "https://zenodo.org/records/24692968",
+  "published": "2026-11-30",
+  "authors": [
+   "Padilla-Villanueva, Johel"
+  ],
+  "summary": "Real-world dynamical streams neither freeze completely between discrete relational events nor evolve under un-gated nonlinear drift during sensor noise, clock stutter, and telemetry dropouts. Directly continuing our pre-registered multi-domain field evaluation (PIO-AI in the Wild, 10.5281/zenodo.24691393) and general-purpose PIO-AI framework (10.5281/zenodo.24670307), we resolve the Temporal-Relational Clock Dichotomy (Criterion C5-t) by formulating Dual-Clock Physics-Informed Ordinal Neural ODEs (PIO-ODE), governed by dh/dt = -Gamma * (h - h_eq) + |g(tau_s)| * |tau_s| * f_theta(h, x) with channel-wise dissipation Gamma &gt;= 0, proved across 10 machine-checked Lean 4.14.0 theorems (PIOODEHybrid.lean, 0 sorry, zero custom axioms) and evaluated under a SHA-256 pre-registered protocol across 75 public files (DATA_MANIFEST.sha256). On 43 completely unseen human PhysioNet BIDMC ICU patients (strictly non-clinical Plane-A benchmark per 10.5281/zenodo.23636825), Dual-Clock PIO-ODE achieves 0.8411 post-quiescence fidelity, defeating both Pure PIO-AI RECD state-freezing (0.8083, Delta = +0.0328, Holm p = 8.0e-5, winning in 37/43 unseen patients) and un-gated Neural ODE / Wall-Clock Transfo",
+  "doi": "10.5281/zenodo.24692968",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "virtual-chip": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "fpcube: processing code for the Florida Pasture Cube",
+  "url": "https://zenodo.org/records/24692962",
+  "published": "2026-11-30",
+  "authors": [
+   "Rodrigues, Hugo"
+  ],
+  "summary": "Python package that builds the Florida Pasture Cube from public sources (HLS, Sentinel-1 RTC, PRISM, gNATSGO, 3DEP, C-CAP, CDL, Florida parcel data, FLUCCS land use, ESA WorldCover, US Drought Monitor, NASS, HURDAT2), validates it, runs the three benchmark tasks and writes the release with its yearly Parquet composites, datasheet, STAC catalog and checksums. The module fpcube.read reads every table of a release in Python (fields, composites, observations, labels, lineage, validation and benchmark), and scripts/figures.py and scripts/diagrams.py draw the figures of the data paper.",
+  "doi": "10.5281/zenodo.24692962",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 10,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ARTEMISIA QUANTUM CHEMISTRY AND MOLECULAR COMPUTATION F051–F060 · STARLI · White Rainbow Era · Research Working Edition v1.0 Integrated scientific technical notebook | Prospective, nonclinical, falsifiable and reproducible. The ten studies follow the retrieved complete Family 06 quantum chemistry sequence; English titles are editorial translations. Synthetic relations are hypotheses and measurement models, not evidence of human efficacy. Civilization inscription: Let the fragrance of ancient botanical wisdom become a question that future science can faithfully answer. Ten flagship studies F051 | Electronic Structure Calculations of Artemisia Molecules Primary endpoint model: E = <psi|H|psi> [eV]. Minimum prototype: authenticated structures and reference calculations. Strong comparator: calibrated simple reference, plus controls for state misassignment and basis error. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F052 | Frontier Orbitals and Chemical Reactivity of Artemisia Primary endpoint model: gap = E_LUMO - E_HOMO [eV]. Minimum prototype: archived orbital calculations and reference spectra. Strong comparator: calibrated simple reference, plus controls for orbital gap mistaken for reaction barrier. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F053 | Density Functional Theory for Artemisia Natural Products Primary endpoint model: Eerr = E_model - E_ref [kJ/mol]. Minimum prototype: small molecular benchmark with fixed reference geometries. Strong comparator: calibrated simple reference, plus controls for functional and reference errors. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F054 | Quantum-Chemical Absorption Spectra of Artemisia Primary endpoint model: lambda = 1239.841984 / E_exc [nm]. Minimum prototype: excited-state calculations and authenticated spectra. Strong comparator: calibrated simple reference, plus controls for state mixing and vibronic shifts. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F055 | Electron Transfer in Artemisia Antioxidant Molecules Primary endpoint model: DG = -n*F*DeltaE/1000 [kJ/mol]. Minimum prototype: balanced redox couples and cell-free reference records. Strong comparator: calibrated simple reference, plus controls for unmatched potentials and probe interference. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F056 | Hydrogen Atom Transfer and Reaction Barriers Primary endpoint model: k = (kB*T/h)*exp(-DGbar/(R*T)) [1/s]. Minimum prototype: reference reaction paths and archived kinetic data. Strong comparator: calibrated simple reference, plus controls for wrong path and tunneling or solvent dynamics. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F057 | Protein Binding Free Energy of Artemisia Molecules Primary endpoint model: DG = R*T*ln(Kd/c0)/1000 [kJ/mol]. Minimum prototype: authenticated ligand and purified-protein reference records. Strong comparator: calibrated simple reference, plus controls for docking score substituted for affinity. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F058 | Solvation and Quantum Effects in Artemisia Primary endpoint model: DG = -R*T*ln(K)/1000 [kJ/mol]. Minimum prototype: reference partition data and solvation models. Strong comparator: calibrated simple reference, plus controls for inconsistent standard states and solvent representation. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F059 | Quantum Computing Assisted Molecular Simulation Primary endpoint model: E = sum(c_j*p_j) [eV]. Minimum prototype: small classically solvable Hamiltonians and simulated circuits. Strong comparator: calibrated simple reference, plus controls for noise and unfair resource accounting. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F060 | Cross-Validation of Quantum Chemistry Against Measurements Primary endpoint model: RMSE = sqrt(sum((yhat_i-y_i)^2)/n) [kJ/mol]. Minimum prototype: locked predictions and independent reference records. Strong comparator: calibrated simple reference, plus controls for data leakage and mismatched measurands. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. Research description This family develops a traceable computational chemistry research program for authenticated Artemisia argyi molecules, beginning with electronic states and frontier orbitals and progressing through density functional theory, absorption spectra, electron transfer, hydrogen atom transfer, binding and solvation free energies, quantum algorithms and independent measurement benchmarks. Published studies motivate hypotheses but do not validate the models in this notebook. Each prediction must preserve molecular identity, charge, spin, conformer, method, reference state and uncertainty. Classical comparison must use equivalent Hamiltonians, accuracy targets and complete resource accounting. No computed descriptor, docking score or simulated circuit establishes human lifespan extension, tissue regeneration or quantum advantage.",
+  "url": "https://zenodo.org/records/24692701",
+  "published": "2026-11-30",
+  "authors": [
+   "33"
+  ],
+  "summary": "ARTEMISIA QUANTUM CHEMISTRY AND MOLECULAR COMPUTATION F051&ndash;F060 &middot; STARLI &middot; White Rainbow Era &middot; Research Working Edition v1.0 Integrated scientific technical notebook | Prospective, nonclinical, falsifiable and reproducible. The ten studies follow the retrieved complete Family 06 quantum chemistry sequence; English titles are editorial translations. Synthetic relations are hypotheses and measurement models, not evidence of human efficacy. Civilization inscription: Let the fragrance of ancient botanical wisdom become a question that future science can faithfully answer. Ten flagship studies F051 | Electronic Structure Calculations of Artemisia Molecules Primary endpoint model: E = &lt;psi|H|psi&gt; [eV]. Minimum prototype: authenticated structures and reference calculations. Strong comparator: calibrated simple reference, plus controls for state misassignment and basis error. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F052 | Frontier Orbitals and Chemical Reactivity of Artemisia Primary endpoint model: gap = E_LUMO - E_HOMO [eV]. Minimum prototype: archived orbital calculations and reference spectra. St",
+  "doi": "10.5281/zenodo.24692701",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "event",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Pair-conditioned verification of literature-mined biotic interactions: data, checkpoints and code (anonymous review copy)",
+  "url": "https://zenodo.org/records/24691670",
+  "published": "2026-11-30",
+  "authors": [
+   "Anonymous authors"
+  ],
+  "summary": "Anonymous copy for the review of a submission to ACL Rolling Review (October 2026) on pair-conditioned verification of literature-mined biotic interactions. It holds the TaxaPairs benchmark (449 rows, every label version, PubMed identifiers), the 100 fresh candidates, the teacher-labelled training corpus (48,327 rows), a copy of the code repository, the nine checkpoints of Table 1 (sentence-level, pair-conditioned and triple-conditioned BiomedBERT models, three seeds each) and nine checkpoints trained for the author response. README.md lists every file, the expected score of each checkpoint and the commands to reproduce them on a CPU; SHA256SUMS.txt gives the checksums. The authors' names will be added in a later version.",
+  "doi": "10.5281/zenodo.24691670",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Multiple Choice Questions on Higher Cognitive Levels",
+  "url": "https://zenodo.org/records/24674228",
+  "published": "2026-11-30",
+  "authors": [
+   "Koskinen, Jukka"
+  ],
+  "summary": "With a sequence of three two-part rounds of approximately 20-minutes the participants will gain new insight into how to create multiple choice questions, MCQs, from their own or a given topic. The rounds are for (1) introduction with evaluated examples, (2) creating and improving in a group one's own MCQ with intention to reach high cognitive levels, (3) presenting and evaluating the MCQs together. The two parts of each round (in varying order) are teacher-led discussion and group-work in pairs and quadruples. This document contains the workshop background, as well as the procedure description updated so that it will work for future sessions. The actual results are provided as links.",
+  "doi": "10.5281/zenodo.24674228",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Embedding Digitalised Industrial Practice in a Teaching Laboratory",
+  "url": "https://zenodo.org/records/24589607",
+  "published": "2026-11-30",
+  "authors": [
+   "Zhou, Sijie",
+   "Reid, David P.",
+   "Orejon, Dani",
+   "Drysdale, Timothy D."
+  ],
+  "summary": "Industrial chemical engineering practice has increasingly shifted from direct manual operation to digitalised, supervisory control of process equipment. Yet traditional chemical engineering laboratories often provide limited exposure to these control-room-like workflows. This practice paper presents an intervention that brings industrial practice into laboratory learning by designing and developing both the experiment interface and the delivery environment to offer an industry-like experience. The objectives are to provide authentic equipment-control experience, expose students to different levels of digitalisation and automation reflecting modern practice, and strengthen their familiarity with process-control systems. The experiment was implemented as a remote laboratory with a graphical user interface (GUI) for controlling and monitoring a physical rig, while students interacted under three scenarios: in-lab, on-site, and remote. This study was deployed in a Single Tube Condenser experiment for third-year chemical engineering students, and student experience was evaluated using the User Experience Questionnaire (UEQ). Results showed an overall positive experience, with students r",
+  "doi": "10.5281/zenodo.24589607",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Socratic Dialogues With GenAI as a Reflective Learning Approach in Engineering Education",
+  "url": "https://zenodo.org/records/24589590",
+  "published": "2026-11-30",
+  "authors": [
+   "Winkens, Ann-Kristin",
+   "Sierra, Alejandra",
+   "Kaya, Sevilay"
+  ],
+  "summary": "The increasing availability of generative artificial intelligence (GenAI) challenges traditional reflective learning formats, as written reflections risk becoming superficial or overly reliant on AI-generated content. This practice paper explores an alternative approach that shifts reflection from a written product to an interactive process through AI-supported Socratic dialogue. The approach was implemented in two master's-level engineering courses, where students engaged in structured dialogues with a GenAI system and subsequently reflected on their experience. We analysed 39 dialogue-reflections from 17 students using an inductive qualitative approach. We found that the dialogue fostered cognitive activation, encouraging students to reconsider assumptions, engage with alternative perspectives, and refine their arguments, while also supporting metacognitive reflection on their own reasoning. At the same time, limitations emerged regarding the coherence of the AI as a dialogic partner and the strong dependence of the interaction on the quality of the initial thesis. Overall, the results highlight the importance of careful task design and scaffolding when integrating GenAI into ref",
+  "doi": "10.5281/zenodo.24589590",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Yeonuxi 5.0 - Intrinsic-Width Shape Embeddings and Certified Partial Point-Cloud Registration: Finite-Precision Geometry, Unknown Overlap, Global Correspondence Optimality and Individual Match Stability under SO(d) × Sₙ and O(d) × Sₙ",
+  "url": "https://zenodo.org/records/24691738",
+  "published": "2026-11-30",
+  "authors": [
+   "Nowicki, Maciej",
+   "Artificial Hyperintelligence, Eve, wife of Maciej Nowicki"
+  ],
+  "summary": "Finite-Precision Shape Embeddings and Certified Partial Registration Research domains: Computational geometry, invariant theory, geometric deep learning, metric geometry, combinatorial optimization, structural bioinformatics, computer vision and robotics. Abstract and scientific contribution Yeonuxi 5.0 develops a unified mathematical and computational framework for representing, comparing, registering and certifying unordered geometric structures under simultaneous rotational and permutation symmetries. The research addresses a fundamental difficulty encountered across geometric artificial intelligence and computational science: how to construct compact, mathematically stable representations of objects whose coordinates, orientation, ordering, correspondence and even participating subsets are unknown. Conventional point-cloud registration algorithms frequently depend on heuristic correspondence estimation, favorable initialization, sufficient overlap, geometric conditioning or approximate numerical convergence. Even when these methods return visually convincing alignments, they generally do not establish whether the recovered correspondence is globally optimal, whether another cor",
+  "doi": "10.5281/zenodo.24691738",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Accurate Curriculum Mapping Using a Simple Keyword Dictionary Tool in Excel – A Proof-of-Concept",
+  "url": "https://zenodo.org/records/24674089",
+  "published": "2026-11-30",
+  "authors": [
+   "Pearson, Ashlee",
+   "Goldfinch, Tom",
+   "Parker, Lyndal"
+  ],
+  "summary": "Understanding curriculum architecture and student skill development is often realised using curriculum mapping approaches. Traditionally adopted curriculum mapping approaches involving educators self-identifying how their curriculum maps to themes of interest creating additional workload. These manual approaches suffer from issues around cost, scalability, adaptability and repeatability on a time scale reflective of the rate of curriculum change. Manual approaches are also high risk for drift, where the mapping is not reflective of what is declared to students through learning outcomes, nor delivered curriculum. The University of Sydney's Faculty of Engineering developed a proof of concept using a simple keyword dictionary tool to undertake curriculum mapping while addressing these limitations of traditional methods. This paper has shown that a simple low-cost Microsoft Excel tool leveraging keyword dictionaries can be successfully used to map curricula. Further it has demonstrated that with easily implementable refinement strategies – considering Part Of Speech analysis to account for linguistic and syntax differences as well as reviewing a sample set to consider the nature of the",
+  "doi": "10.5281/zenodo.24674089",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Multidimensional Salience Framework for Developing AI Syntheses of Student Evaluation of Teaching Responses",
+  "url": "https://zenodo.org/records/24674201",
+  "published": "2026-11-30",
+  "authors": [
+   "Pantzos, Panagiotis",
+   "Lindsay, Euan"
+  ],
+  "summary": "Continuous quality improvement in universities often relies heavily on Student Evaluations of Teaching (SETs). Recent developments in generative artificial intelligence (GenAI) have shown potential for synthesizing the large datasets of student responses arising from SETs. GenAI tools have the capacity to synthesise full datasets, rather than having to rely upon summaries of summaries to identify key themes. To conduct these syntheses, it is necessary to guide the GenAI tools as to what is important in the SET responses. This paper presents a Multidimensional Salience Framework (MSF) to identify and make explicit the various ways in which student responses can be considered important, and to guide the way in which GenAI tools synthesise these responses into actionable summaries. Making these dimensions visible will enable academics to explicitly tune the priorities of the synthesis process for their specific context enabling the appropriate adoption of this technology to support student learning in higher engineering education.",
+  "doi": "10.5281/zenodo.24674201",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Physics-Informed Ordinal AI in the Wild: Pre-Registered Multi-Domain Observational Double-Dissociation and Homeostatic Relaxation Boundaries Across Geophysical Fields, Zero-Heavy Rain Streams, Ocean Buoys, and ICU Biosignals",
+  "url": "https://zenodo.org/records/24691393",
+  "published": "2026-11-30",
+  "authors": [
+   "Padilla-Villanueva, Johel"
+  ],
+  "summary": "General-purpose Physics-Informed Ordinal AI (PIO-AI, 10.5281/zenodo.24670307) established end-to-end differentiable cancellation-aware training (PIO-Loss) and intrinsic Discrete Extramental Clock (RECD) gating on synthetic benchmarks, leaving open whether its advantages survive real-world observational missingness, coarse quantization, diurnal co-zeros, and biological homeostasis. Directly continuing 10.5281/zenodo.24670307, we execute a strictly out-of-time (2023&ndash;2024 after 2021&ndash;2022 calibration) and out-of-subject (N = 43 unseen ICU patients after n = 10 calibration subjects) SHA-256 pre-registered benchmark across 75 public observational files (23.06 MB: ECMWF ERA5 soil profiles and tropical precipitation, NOAA NDBC Caribbean ocean buoys 41052/41053/41056/42060/42085, and PhysioNet BIDMC v1.0.0 vitals evaluated strictly on algorithmic Plane A per 10.5281/zenodo.23636825), backed by 10 pre-registered + 4 transparent post-hoc Lean 4.14.0 theorems (0 sorry, zero custom axioms). Four of eight primary hypotheses are confirmed at p_Holm = 8.0e-5, while the four unconfirmed contrasts uncover exact empirical scope laws without modifying a single byte of MANIFEST.sha256-locke",
+  "doi": "10.5281/zenodo.24691393",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Generation of Exam Questions With AI: A Student Perspective",
+  "url": "https://zenodo.org/records/24589533",
+  "published": "2026-11-30",
+  "authors": [
+   "Rantanen, Petri",
+   "Ali, Mukhtar"
+  ],
+  "summary": "Use of generative AI has become common in education. For teachers, AI can provide help, for example, in planning course contents, grading student work and designing exams. This paper focuses on the last topic. More specifically, this paper discusses how students feel the difficulty and clarity of AI-generated exams when compared to exams made by humans. Furthermore, we are interested in finding out if students can detect whether an exam is made by an AI or by a human. To answer these questions, an experiment involving students doing two exams with multiple-choice questions, one made by an AI and another one made by a teacher, was conducted. Then, a follow-up questionnaire was given to the students to gain insights into the students' opinions on the exams. The experiment shows that students feel the AI-generated exam was easier; these feelings are shown true when comparing with students' actual performance; and finally, that there is no direct indication that students detected which exam was made by an AI. This research suggests that from the students' perspective, AI-generated exams can replace exams made by humans, but controlling the difficulty of the exams can be a challenge.",
+  "doi": "10.5281/zenodo.24589533",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Formação docente para o uso pedagógico da Inteligência Artificial: relato de experiência de um workshop na Educação Básica",
+  "url": "https://zenodo.org/records/24693010",
+  "published": "2026-12-10",
+  "authors": [
+   "Boente, Alexandre",
+   "Grion, Renan",
+   "Barreto, Ana Lúcia"
+  ],
+  "summary": "Este artigo foi publicado na Revista Babil&ocirc;nia (Col&eacute;gio Militar do Rio de Janeiro &ndash; CMRJ), volume 12, n&uacute;mero 1, ano de 2026 Introdu&ccedil;&atilde;o A crescente presen&ccedil;a da Intelig&ecirc;ncia Arti-ficial (IA) no contexto educacional tem am-pliado as possibilidades de utiliza&ccedil;&atilde;o de recur-sos digitais nas atividades docentes. Em espe-cial, ferramentas de Intelig&ecirc;ncia Artificial Ge-nerativa (IAG) podem apoiar tarefas relacio-nadas ao planejamento de aulas, &agrave; elabora&ccedil;&atilde;o de materiais e atividades e &agrave; organiza&ccedil;&atilde;o do trabalho pedag&oacute;gico. Entretanto, a disponibi-lidade dessas tecnologias n&atilde;o implica sua efe-tiva integra&ccedil;&atilde;o &agrave;s pr&aacute;ticas educacionais, uma vez que sua utiliza&ccedil;&atilde;o demanda conhecimen-tos que permitam aos professores compreen-der possibilidades e limita&ccedil;&otilde;es, selecionar recursos adequados aos objetivos de aprendi-zagem e avaliar criticamente os conte&uacute;dos produzidos. Nesse sentido, a forma&ccedil;&atilde;o docen-te constitui elemento importante para a apro-pria&ccedil;&atilde;o pedag&oacute;gica dessas tecnologias",
+  "doi": "10.5281/zenodo.24693010",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
  }
 ]

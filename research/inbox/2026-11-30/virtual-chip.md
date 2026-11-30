@@ -1,6 +1,6 @@
 # SAVRAN VIRTUAL CHIP — yeni kayıtlar (2026-11-30)
 
-169 yeni kayıt. Puan = proje anahtar kelime eşleşmesi. Güvenilirlik: preprint = hakemsiz ön baskı, indexed-publication = DOI kayıtlı yayın, open-source-code = kod deposu (çalıştırılmadı).
+279 yeni kayıt. Puan = proje anahtar kelime eşleşmesi. Güvenilirlik: preprint = hakemsiz ön baskı, indexed-publication = DOI kayıtlı yayın, open-source-code = kod deposu (çalıştırılmadı), open-dataset = açık veri arşivi, model-hub = model/veri seti kaydı, official-doc = resmî duyuru/dokümantasyon.
 
 ## [LLM-Driven Design Space Exploration of FPGA-based Accelerators](https://arxiv.org/abs/2605.05920v1)
 - Kaynak: arxiv · güvenilirlik: preprint · tarih: 2026-05-07 · puan: 7
@@ -841,3 +841,562 @@
 ## [The Energy Charter Treaty](https://doi.org/10.4337/9781800885240.energy.charter)
 - Kaynak: crossref · güvenilirlik: indexed-publication · tarih: 2028-02-02 · puan: 1
 - Yazar: Rafael Leal-Arcas
+
+## [sonyashijin/RTL_verilog_claude_verified_to_simulate](https://huggingface.co/datasets/sonyashijin/RTL_verilog_claude_verified_to_simulate)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-05-31 · puan: 3
+- Yazar: sonyashijin
+- Özet: dataset · - · indirme 92 · beğeni 4 · lisans yok
+
+## [shailja/Verilog_GitHub](https://huggingface.co/datasets/shailja/Verilog_GitHub)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2023-09-20 · puan: 2
+- Yazar: shailja
+- Özet: dataset · - · indirme 2075 · beğeni 33 · lisans mit
+
+## [wangxinze/Verilog_data](https://huggingface.co/datasets/wangxinze/Verilog_data)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2023-11-14 · puan: 2
+- Yazar: wangxinze
+- Özet: dataset · - · indirme 673 · beğeni 6 · lisans apache-2.0
+
+## [ajn313/verilog_dataset](https://huggingface.co/datasets/ajn313/verilog_dataset)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-02-25 · puan: 2
+- Yazar: ajn313
+- Özet: dataset · - · indirme 326 · beğeni 0 · lisans mit
+
+## [Von-R/verilog_preprocessed_anonymized](https://huggingface.co/datasets/Von-R/verilog_preprocessed_anonymized)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-05-13 · puan: 2
+- Yazar: Von-R
+- Özet: dataset · - · indirme 89 · beğeni 0 · lisans mit
+
+## [dakies/OSS_Verilog](https://huggingface.co/datasets/dakies/OSS_Verilog)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-12-03 · puan: 2
+- Yazar: dakies
+- Özet: dataset · - · indirme 100 · beğeni 0 · lisans mit
+
+## [Cosmos World Foundation Model Platform for Physical AI](https://doi.org/10.48550/arxiv.2501.03575)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-07 · puan: 2
+- Yazar: NVIDIA, :, Niket Agarwal, Arslan Ali …
+- Özet: Physical AI needs to be trained digitally first. It needs a digital twin of itself, the policy model, and a digital twin of the world, the world model. In this paper, we present the Cosmos World Foundation Model Platform to help developers build customized world models for their Physical AI setups. We position a world foundation model as a general-purpose world model that can be fine-tuned into cu…
+
+## [Machine Learning in Polymer Research](https://doi.org/10.1002/adma.202413695)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-02-09 · puan: 2
+- Yazar: Wei Chun Ge, Ramindu De Silva, Yanan Fan, Scott A. Sisson …
+- Özet: Machine learning is increasingly being applied in polymer chemistry to link chemical structures to macroscopic properties of polymers and to identify chemical patterns in the polymer structures that help improve specific properties. To facilitate this, a chemical dataset needs to be translated into machine readable descriptors. However, limited and inadequately curated datasets, broad molecular we…
+
+## [rtl-llm/github_vhdl_verilog](https://huggingface.co/datasets/rtl-llm/github_vhdl_verilog)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-03-06 · puan: 2
+- Yazar: rtl-llm
+- Özet: dataset · - · indirme 81 · beğeni 0 · lisans yok
+
+## [A Review on Edge Large Language Models: Design, Execution, and Applications](https://doi.org/10.1145/3719664)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-03-23 · puan: 2
+- Yazar: Yue Zheng, Yuhao Chen, Bin Qian, Xiufang Shi …
+- Çapraz fırsat: future-technologies
+- Özet: Large language models (LLMs) have revolutionized natural language processing with their exceptional understanding, synthesizing, and reasoning capabilities. However, deploying LLMs on resource-constrained edge devices presents significant challenges due to computational limitations, memory constraints, and edge hardware heterogeneity. This survey provides a comprehensive overview of recent advance…
+
+## [IBM quantum computers: evolution, performance, and future directions](https://doi.org/10.1007/s11227-025-07047-7)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-04-01 · puan: 2
+- Yazar: M. AbuGhanem
+- Özet: Quantum computers represent a transformative frontier in computational technology, promising exponential speedups beyond classical computing limits. IBM Quantum has led significant advancements in both hardware and software, providing access to quantum hardware via IBM Cloud® since 2016 and achieving a milestone with the world’s first accessible quantum computer. This paper explores IBM’s journey …
+
+## [How Hungry is AI? Benchmarking Energy, Water, and Carbon Footprint of LLM Inference](https://doi.org/10.48550/arxiv.2505.09598)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-14 · puan: 2
+- Yazar: Nidhal Jegham, Marwan F. Abdelatti, Chan Young Koh, Lassad Elmoubarki …
+- Çapraz fırsat: future-technologies
+- Özet: This paper introduces an infrastructure-aware benchmarking framework for quantifying the environmental footprint of LLM inference across 30 state-of-the-art models in commercial datacenters. The framework combines public API performance data with company-specific environmental multipliers and statistical inference of hardware configurations. We additionally utilize cross-efficiency Data Envelopmen…
+
+## [Tiny Machine Learning and On-Device Inference: A Survey of Applications, Challenges, and Future Directions](https://doi.org/10.3390/s25103191)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-19 · puan: 2
+- Yazar: Soroush Heydari, Qusay H. Mahmoud
+- Çapraz fırsat: future-technologies
+- Özet: The growth in artificial intelligence and its applications has led to increased data processing and inference requirements. Traditional cloud-based inference solutions are often used but may prove inadequate for applications requiring near-instantaneous response times. This review examines Tiny Machine Learning, also known as TinyML, as an alternative to cloud-based inference. The review focuses o…
+
+## [AlphaEvolve: A coding agent for scientific and algorithmic discovery](https://doi.org/10.48550/arxiv.2506.13131)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-06-16 · puan: 2
+- Yazar: Novikov, Alexander, Ngân Vũ, Eisenberger, Marvin, Emilien Dupont …
+- Çapraz fırsat: ai-saasavran, mathematical-discovery
+- Özet: In this white paper, we present AlphaEvolve, an evolutionary coding agent that substantially enhances capabilities of state-of-the-art LLMs on highly challenging tasks such as tackling open scientific problems or optimizing critical pieces of computational infrastructure. AlphaEvolve orchestrates an autonomous pipeline of LLMs, whose task is to improve an algorithm by making direct changes to the …
+
+## [ShuffleInfer: Disaggregate LLM Inference for Mixed Downstream Workloads](https://doi.org/10.1145/3732941)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-06-30 · puan: 2
+- Yazar: C.-C. Hu, Heyang Huang, Liangliang Xu, Xusheng Chen …
+- Çapraz fırsat: future-technologies
+- Özet: Transformer-based large language model (LLM) inference serving is now the backbone of many cloud services. LLM inference consists of a prefill phase and a decode phase. However, existing LLM deployment practices often overlook the distinct characteristics of these phases, leading to significant interference. To mitigate interference, our insight is to carefully schedule and group inference request…
+
+## [Measurement of the Positive Muon Anomalous Magnetic Moment to 127 ppb](https://doi.org/10.1103/7clf-sm2v)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-09-02 · puan: 2
+- Yazar: D. P. Aguillard, T. Albahri, D. H. Allspach, J. Annala …
+- Özet: A new measurement of the magnetic anomaly a_{μ} of the positive muon is presented based on data taken from 2020 to 2023 by the Muon g-2 Experiment at Fermi National Accelerator Laboratory (FNAL). This dataset contains over 2.5 times the total statistics of our previous results. From the ratio of the precession frequencies for muons and protons in our storage ring magnetic field, together with prec…
+
+## [DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models](https://doi.org/10.48550/arxiv.2512.02556)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-12-02 · puan: 2
+- Yazar: DeepSeek-AI, Aixin Liu, Mei, Aoxue, Lin, Bangcai …
+- Çapraz fırsat: ai-saasavran
+- Özet: We introduce DeepSeek-V3.2, a model that harmonizes high computational efficiency with superior reasoning and agent performance. The key technical breakthroughs of DeepSeek-V3.2 are as follows: (1) DeepSeek Sparse Attention (DSA): We introduce DSA, an efficient attention mechanism that substantially reduces computational complexity while preserving model performance in long-context scenarios. (2) …
+
+## [verify-ppt/marin-starcoderdata_verilog](https://huggingface.co/datasets/verify-ppt/marin-starcoderdata_verilog)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-04-07 · puan: 2
+- Yazar: verify-ppt
+- Özet: dataset · - · indirme 713 · beğeni 0 · lisans yok
+
+## [ReCogDrive: A Reinforced Cognitive Framework for End-to-End Autonomous Driving](https://doi.org/10.48550/arxiv.2506.08052)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-04-20 · puan: 2
+- Yazar: Li, Yongkang, Kaixin Xiong, X. Y. Guo, Fang Li …
+- Özet: Recent studies have explored leveraging the world knowledge and cognitive capabilities of Vision-Language Models (VLMs) to address the long-tail problem in end-to-end autonomous driving. However, existing methods typically formulate trajectory planning as a language modeling task, where physical actions are output in the language space, potentially leading to issues such as format-violating output…
+
+## [Monte Cimone v3: Where RISC-V Stands in High-Performance Computing](https://riscv.org/blog/monte-cimone-v3-where-risc-v-stands-in-high-performance-computing/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-09-23 · puan: 2
+- Yazar: riscv.org
+- Özet: The post Monte Cimone v3: Where RISC-V Stands in High-Performance Computing appeared first on RISC-V International .
+
+## [V Questions with… Maven Silicon’s P R ‘Siva’ Sivakumar](https://riscv.org/blog/v-questions-with-maven-siva/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-09-24 · puan: 2
+- Yazar: riscv.org
+- Özet: Maven Silicon CEO P R Sivakumar on using RISC-V to bridge the skills gap, building a stronger engineering community and preparing new talent for an AI-driven semiconductor industry. The post &lt;span class=&quot;vq-prefix&quot;&gt;V Questions with… &lt;/span&gt;Maven Silicon’s P R ‘Siva’ Sivakumar appeared first on RISC-V International .
+
+## [Community Motion: What Are RISC-V Advocates Doing?](https://riscv.org/blog/community-motion-what-are-risc-v-advocates-doing/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-09-28 · puan: 2
+- Yazar: riscv.org
+- Özet: The post Community Motion: What Are RISC-V Advocates Doing? appeared first on RISC-V International .
+
+## [5 Ways Automakers Lose Control of Software, and How Open Standards Bring It Back](https://riscv.org/blog/codethink-automakers-software/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-10-07 · puan: 2
+- Yazar: riscv.org
+- Özet: Codethink's Paul Sherwood shares his experience on how automakers lose control of software, and how open standards like RISC-V restore independence. The post 5 Ways Automakers Lose Control of Software, and How Open Standards Bring It Back appeared first on RISC-V International .
+
+## [My RISC-V Mentorship: The Problems Nobody Assigned Me](https://riscv.org/blog/my-risc-v-mentorship-the-problems-nobody-assigned-me/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-10-13 · puan: 2
+- Yazar: riscv.org
+- Özet: The post My RISC-V Mentorship: The Problems Nobody Assigned Me appeared first on RISC-V International .
+
+## [V Questions with… DAMO Academy’s Dr. Jianyi Meng on XuanTie’s Qwen-on-RISC-V Milestone](https://riscv.org/blog/v-questions-with-damo-academy-jianyi-meng/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-10-15 · puan: 2
+- Yazar: riscv.org
+- Özet: Alibaba DAMO Academy Chief Scientist Dr. Jianyi Meng on what it took to achieve an on-chip AI milestone for RISC-V, and his hopes for RISC-V Summit China 2026. The post &lt;span class=&quot;vq-prefix&quot;&gt;V Questions with… &lt;/span&gt;DAMO Academy&#8217;s Dr. Jianyi Meng on XuanTie&#8217;s Qwen-on-RISC-V Milestone appeared first on RISC-V International .
+
+## [SoCMake: Modular RISC-V SoCs for Radiation-Harsh and Safety-Critical Environments](https://riscv.org/blog/socmake-modular-risc-v-socs-for-radiation-harsh-and-safety-critical-environments/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-10-20 · puan: 2
+- Yazar: riscv.org
+- Özet: The post SoCMake: Modular RISC-V SoCs for Radiation-Harsh and Safety-Critical Environments appeared first on RISC-V International .
+
+## [V Questions with… InspireSemi’s Doug Norton and EPCC’s Dr. Nick Brown, Representing RISC-V at SC26](https://riscv.org/blog/v-questions-with-doug-norton-nick-brown/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-17 · puan: 2
+- Yazar: riscv.org
+- Özet: Doug Norton and Dr. Nick Brown explore how far RISC-V has come in high-performance computing, what lies ahead, and what they hope to see at SC26. The post &lt;span class=&quot;vq-prefix&quot;&gt;V Questions with… &lt;/span&gt;InspireSemi&#8217;s Doug Norton and EPCC&#8217;s Dr. Nick Brown, Representing RISC-V at SC26 appeared first on RISC-V International .
+
+## [V Questions with… Infineon’s Thomas Schneid on the Launch of the AURIX™ RC1 RISC-V Microcontroller Family](https://riscv.org/blog/v-questions-with-infineon-thomas-schneid/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-19 · puan: 2
+- Yazar: riscv.org
+- Özet: Infineon’s Thomas Schneid answers our questions about what the chipmaker’s RISC-V-based AURIX RC1 family means for automakers developing their latest vehicle platforms. The post &lt;span class=&quot;vq-prefix&quot;&gt;V Questions with… &lt;/span&gt;Infineon&#8217;s Thomas Schneid on the Launch of the AURIX™ RC1 RISC-V Microcontroller Family appeared first on RISC-V International .
+
+## [And the 2026 RISC-V Advocate of the Year Is…](https://riscv.org/blog/2026-advocate-year/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-26 · puan: 2
+- Yazar: riscv.org
+- Özet: The post And the 2026 RISC-V Advocate of the Year Is&#8230; appeared first on RISC-V International .
+
+## [Dual-Clock Physics-Informed Ordinal Neural ODEs Unifying Continuous Homeostatic Relaxation and Event-Time Relational Gating Across Real-World Physiological and Geophysical Streams](https://zenodo.org/records/24692968)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 2
+- Yazar: Padilla-Villanueva, Johel
+- Çapraz fırsat: ai-saasavran
+- Özet: Real-world dynamical streams neither freeze completely between discrete relational events nor evolve under un-gated nonlinear drift during sensor noise, clock stutter, and telemetry dropouts. Directly continuing our pre-registered multi-domain field evaluation (PIO-AI in the Wild, 10.5281/zenodo.24691393) and general-purpose PIO-AI framework (10.5281/zenodo.24670307), we resolve the Temporal-Relat…
+
+## [OpenNAOE Hull Resistance CFD](https://zenodo.org/records/24693990)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 2
+- Yazar: Hannan, Mohammed Abdul
+- Özet: Hull Resistance CFD (HullCFD) prepares, runs and analyses calm-water resistance simulations of a hull from STL or OBJ geometry using OpenFOAM v2412 through a local graphical interface. OpenNAOE Hull Resistance CFD simulates the calm-water resistance of a fixed hull with OpenFOAM. It supports learning, teaching and early design exploration with documented numerical benchmarks and measured compariso…
+
+## [Vibration records from a parametric FPGA emulator](https://zenodo.org/records/24693350)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 2
+- Yazar: ZENGIN, AYDIN TARIK
+- Özet: Version 3: six-class analysis, both campaigns (jitter and no-jitter), the analysis code that regenerates every table and figure, and the FPGA design sources.
+
+## [EvidenceAgentBench v0.9: questions, rubrics, results and code of a benchmark of LLM agents on clinical evidence synthesis](https://zenodo.org/records/24375031)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 2
+- Yazar: Gumus, Abdurrahman
+- Özet: EvidenceAgentBench is a benchmark of clinical evidence synthesis by tool-using LLM agents. An agent receives a clinical PICO question, searches PubMed and Europe PMC, and submits a structured answer, which an LLM judge grades criterion by criterion against a rubric built from a recent Cochrane systematic review: direction of effect, estimate, GRADE certainty and its wording, harms, and penalties s…
+
+## [Simulated Oxford Nanopore quasimetagenomes for benchmarking strain-resolved Listeria monocytogenes detection (HayLiMoNeS)](https://zenodo.org/records/24686336)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 2
+- Yazar: Illán, Guillermo
+- Özet: This dataset contains the simulated long-read quasimetagenomes used to benchmark HayLiMoNeS, a pipeline for strain-resolved detection and genome reconstruction of Listeria monocytogenes from Oxford Nanopore sequencing of enrichment broths. It accompanies the manuscript "Strain-Resolved Quasimetagenomics for Listeria monocytogenes Surveillance in Processing Environments: Combined Use of Oxford Nano…
+
+## [KPMGuard: Reproducibility Capsule for Fail-Closed Admission Control of E2SM-KPM Telemetry in the Near-RT RIC](https://zenodo.org/records/24689764)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 2
+- Yazar: Le, Thuan
+- Özet: Reproducibility capsule for the paper "KPMGuard" submitted to IEEE Transactions on Network and Service Management. KPMGuard treats the integrity of decoded E2SM-KPM telemetry as admission control at the boundary between the near-RT RIC and the xApp. It validates each record against a provenance-bound contract and withholds an unhealthy stream through a fail-closed health state machine. Contents: -…
+
+## [github.com/MethodsDev/Diff-Splice-Finder/count_introns](https://zenodo.org/records/24689449)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 2
+- Yazar: MethodsDev
+- Özet: Diff-Splice-Finder Intron-focused differential splicing analysis for bulk RNA-seq A robust pipeline for detecting differential intron usage in bulk RNA-seq data. Each intron is tested against a local splice-plus-retained depth denominator with a DEXSeq focal-versus-other interaction model (the default); edgeR engines are also available. Overview Diff-Splice-Finder identifies changes in splicing by…
+
+## [shailja/fine-tuned-codegen-2B-Verilog](https://huggingface.co/shailja/fine-tuned-codegen-2B-Verilog)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2022-09-18 · puan: 1
+- Yazar: shailja
+- Özet: model · text-generation · indirme 393 · beğeni 8 · lisans bigcode-openrail-m
+
+## [shailja/fine-tuned-codegen-6B-Verilog](https://huggingface.co/shailja/fine-tuned-codegen-6B-Verilog)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2022-09-18 · puan: 1
+- Yazar: shailja
+- Özet: model · text-generation · indirme 240 · beğeni 2 · lisans bigcode-openrail-m
+
+## [shailja/fine-tuned-codegen-16B-Verilog](https://huggingface.co/shailja/fine-tuned-codegen-16B-Verilog)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2022-12-30 · puan: 1
+- Yazar: shailja
+- Özet: model · text-generation · indirme 272 · beğeni 16 · lisans bigcode-openrail-m
+
+## [JayZhang1/Verilogdata4pretrainCODET5](https://huggingface.co/datasets/JayZhang1/Verilogdata4pretrainCODET5)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2023-04-09 · puan: 1
+- Yazar: JayZhang1
+- Özet: dataset · - · indirme 1938 · beğeni 12 · lisans yok
+
+## [emilgoh/verilog-dataset-v2](https://huggingface.co/datasets/emilgoh/verilog-dataset-v2)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-02-12 · puan: 1
+- Yazar: emilgoh
+- Özet: dataset · - · indirme 634 · beğeni 5 · lisans apache-2.0
+
+## [emilgoh/verilog-dataset-v3](https://huggingface.co/datasets/emilgoh/verilog-dataset-v3)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-02-22 · puan: 1
+- Yazar: emilgoh
+- Özet: dataset · - · indirme 414 · beğeni 5 · lisans apache-2.0
+
+## [emilgoh/verilog-dataset-small](https://huggingface.co/datasets/emilgoh/verilog-dataset-small)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-02-24 · puan: 1
+- Yazar: emilgoh
+- Özet: dataset · - · indirme 330 · beğeni 2 · lisans apache-2.0
+
+## [davide221/verilog-raw-100k](https://huggingface.co/datasets/davide221/verilog-raw-100k)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-03-14 · puan: 1
+- Yazar: davide221
+- Özet: dataset · - · indirme 537 · beğeni 0 · lisans yok
+
+## [davide221/verilog-instruct-deepseek-60k](https://huggingface.co/datasets/davide221/verilog-instruct-deepseek-60k)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-03-15 · puan: 1
+- Yazar: davide221
+- Özet: dataset · - · indirme 107 · beğeni 0 · lisans yok
+
+## [vkenbeek/verilog-wavedrom](https://huggingface.co/datasets/vkenbeek/verilog-wavedrom)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-05-03 · puan: 1
+- Yazar: vkenbeek
+- Özet: dataset · - · indirme 427 · beğeni 7 · lisans mit
+
+## [Von-R/VerilogProtoToken](https://huggingface.co/Von-R/VerilogProtoToken)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-06-18 · puan: 1
+- Yazar: Von-R
+- Özet: model · text-generation · indirme 328 · beğeni 0 · lisans yok
+
+## [dakies/nvlabs-verilogeval](https://huggingface.co/datasets/dakies/nvlabs-verilogeval)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-11-27 · puan: 1
+- Yazar: dakies
+- Özet: dataset · - · indirme 126 · beğeni 2 · lisans mit
+
+## [Single-chip photonic deep neural network with forward-only training](https://doi.org/10.1038/s41566-024-01567-z)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2024-12-01 · puan: 1
+- Yazar: Saumil Bandyopadhyay, Alexander Sludds, Stefan Krastanov, Ryan Hamerly …
+
+## [dakies/nvlabs-verilogeval-v2-spec-to-rtl](https://huggingface.co/datasets/dakies/nvlabs-verilogeval-v2-spec-to-rtl)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-12-02 · puan: 1
+- Yazar: dakies
+- Özet: dataset · - · indirme 235 · beğeni 0 · lisans mit
+
+## [The YOLO Framework: A Comprehensive Review of Evolution, Applications, and Benchmarks in Object Detection](https://doi.org/10.3390/computers13120336)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2024-12-14 · puan: 1
+- Yazar: Momina Liaqat Ali, Zhou Zhang
+- Özet: This paper provides a comprehensive review of the YOLO (You Only Look Once) framework up to its latest version, YOLO 11. As a state-of-the-art model for object detection, YOLO has revolutionized the field by achieving an optimal balance between speed and accuracy. The review traces the evolution of YOLO variants, highlighting key architectural improvements, performance benchmarks, and applications…
+
+## [Mobile Edge Intelligence for Large Language Models: A Contemporary Survey](https://doi.org/10.1109/comst.2025.3527641)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-09 · puan: 1
+- Yazar: Guanqiao Qu, Qiyuan Chen, Wei Wei, Zheng Lin …
+- Çapraz fırsat: future-technologies
+- Özet: On-device large language models (LLMs), referring to running LLMs on edge devices, have raised considerable interest since they are more cost-effective, latency-efficient, and privacy-preserving compared with the cloud paradigm. Nonetheless, the performance of on-device LLMs is intrinsically constrained by resource limitations on edge devices. Sitting between cloud and on-device AI, mobile edge in…
+
+## [A practical guide to machine learning interatomic potentials – Status and future](https://doi.org/10.1016/j.cossms.2025.101214)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-02-25 · puan: 1
+- Yazar: Ryan M. Jacobs, Dane D. Morgan, Siamak Attarian, Jun Meng …
+
+## [DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency](https://doi.org/10.1109/hpca61900.2025.00102)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-03-01 · puan: 1
+- Yazar: Jovan Stojkovic, Chaojie Zhang, Íñigo Goiri, Josep Torrellas …
+- Çapraz fırsat: future-technologies
+- Özet: The rapid evolution and widespread adoption of generative large language models (LLMs) have made them a pivotal workload in various applications. Today, LLM inference clusters receive a large number of queries with strict Service Level Objectives (SLOs). To achieve the desired performance, these models execute on power-hungry GPUs causing the inference clusters to consume large amount of energy an…
+
+## [Mixture-of-Transformers: A Sparse and Scalable Architecture for Multi-Modal Foundation Models](https://doi.org/10.48550/arxiv.2411.04996)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-03-01 · puan: 1
+- Yazar: Weixin Liang, Yu, Lili, Luo, Liang, Srinivasan V. Iyer …
+- Özet: The development of large language models (LLMs) has expanded to multi-modal systems capable of processing text, images, and speech within a unified framework. Training these models demands significantly larger datasets and computational resources compared to text-only LLMs. To address the scaling challenges, we introduce Mixture-of-Transformers (MoT), a sparse multi-modal transformer architecture …
+
+## [Software and computing for Run 3 of the ATLAS experiment at the LHC](https://doi.org/10.1140/epjc/s10052-024-13701-w)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-03-06 · puan: 1
+- Yazar: G. Aad, Erlend Aakvaag, B. Abbott, K. Abeling …
+- Özet: The ATLAS experiment has developed extensive software and distributed computing systems for Run 3 of the LHC. These systems are described in detail, including software infrastructure and workflows, distributed data and workload management, database infrastructure, and validation. The use of these systems to prepare the data for physics analysis and assess its quality are described, along with the …
+
+## [Status report on the fourth round of the NIST post-quantum cryptography standardization process](https://doi.org/10.6028/nist.ir.8545)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-03-11 · puan: 1
+- Yazar: Gorjan Alagic, Maxime Bros, Pierre Ciadoux, David Cooper …
+- Özet: The National Institute of Standards and Technology is selecting public-key cryptographic algorithms through a public, competition-like process. The new public-key cryptography standards will specify additional digital signatures, public-key encryption, and key-establishment algorithms to supplement Federal Information Processing Standard (FIPS) 186-5, Digital Signature Standard (DSS), as well as N…
+
+## [From Sensors to Data Intelligence: Leveraging IoT, Cloud, and Edge Computing with AI](https://doi.org/10.3390/s25061763)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-03-12 · puan: 1
+- Yazar: Ilenia Ficili, Maurizio Giacobbe, Giuseppe Tricomi, Antonio Puliafito
+- Özet: The exponential growth of connected devices and sensor networks has revolutionized data collection and monitoring across industries, from healthcare to smart cities. However, the true value of these systems lies not merely in gathering data but in transforming it into actionable intelligence. The integration of IoT, cloud computing, edge computing, and AI offers a robust pathway to achieve this tr…
+
+## [Teachers and AI: Understanding the factors influencing AI integration in K-12 education](https://doi.org/10.1007/s10639-025-13463-2)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-03-20 · puan: 1
+- Yazar: Ozan Filiz, Mehmet Haldun Kaya, Tufan Adıgüzel
+- Özet: This study investigates the psychological and pedagogical factors influencing K-12 teachers' readiness to integrate artificial intelligence (AI) into educational settings. An exploratory qualitative approach was employed, involving 66 teachers from 11 disciplines at a private school in Türkiye participating in a professional development program focused on AI-enhanced teaching. Data were collected …
+
+## [HyperSIGMA: Hyperspectral Intelligence Comprehension Foundation Model](https://doi.org/10.1109/tpami.2025.3557581)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-04-08 · puan: 1
+- Yazar: Di Wang, Meiqi Hu, Yao Jin, Yuchun Miao …
+- Özet: Accurate hyperspectral image (HSI) interpretation is critical for providing valuable insights into various earth observation-related applications such as urban planning, precision agriculture, and environmental monitoring. However, existing HSI processing methods are predominantly task-specific and scene-dependent, which severely limits their ability to transfer knowledge across tasks and scenes, …
+
+## [ajn313/cl-verilog-7b-lora](https://huggingface.co/ajn313/cl-verilog-7b-lora)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-04-15 · puan: 1
+- Yazar: ajn313
+- Özet: model · text-generation · indirme 147 · beğeni 1 · lisans mit
+
+## [RAGEN: Understanding Self-Evolution in LLM Agents via Multi-Turn Reinforcement Learning](https://doi.org/10.48550/arxiv.2504.20073)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-04-24 · puan: 1
+- Yazar: Zihan Wang, Kangrui Wang, Qineng Wang, Pingyue Zhang …
+- Özet: Training large language models (LLMs) as interactive agents presents unique challenges including long-horizon decision making and interacting with stochastic environment feedback. While reinforcement learning (RL) has enabled progress in static tasks, multi-turn agent RL training remains underexplored. We propose StarPO (State-Thinking-Actions-Reward Policy Optimization), a general framework for t…
+
+## [A Survey on Large Language Model Acceleration based on KV Cache Management](https://doi.org/10.48550/arxiv.2412.19442)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-01 · puan: 1
+- Yazar: Haoyang Li, Yiming Li, Anxin Tian, Tang, Tianhao …
+- Çapraz fırsat: future-technologies
+- Özet: Large Language Models (LLMs) have revolutionized a wide range of domains such as natural language processing, computer vision, and multi-modal tasks due to their ability to comprehend context and perform logical reasoning. However, the computational and memory demands of LLMs, particularly during inference, pose significant challenges when scaling them to real-world, long-context, and real-time ap…
+
+## [Llama-Nemotron: Efficient Reasoning Models](https://doi.org/10.48550/arxiv.2505.00949)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-02 · puan: 1
+- Yazar: Akhiad Bercovich, Itay Levy, Izik Golan, Mohammad Dabbah …
+- Çapraz fırsat: future-technologies
+- Özet: We introduce the Llama-Nemotron series of models, an open family of heterogeneous reasoning models that deliver exceptional reasoning capabilities, inference efficiency, and an open license for enterprise use. The family comes in three sizes -- Nano (8B), Super (49B), and Ultra (253B) -- and performs competitively with state-of-the-art reasoning models such as DeepSeek-R1 while offering superior i…
+
+## [mradermacher/Qwen-2.5-Instruct-Verilog-7B-GGUF](https://huggingface.co/mradermacher/Qwen-2.5-Instruct-Verilog-7B-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-05-10 · puan: 1
+- Yazar: mradermacher
+- Özet: model · - · indirme 106 · beğeni 0 · lisans yok
+
+## [mradermacher/Qwen-2.5-Instruct-Verilog-Reasoning-7B-GGUF](https://huggingface.co/mradermacher/Qwen-2.5-Instruct-Verilog-Reasoning-7B-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-05-10 · puan: 1
+- Yazar: mradermacher
+- Özet: model · - · indirme 94 · beğeni 0 · lisans yok
+
+## [mradermacher/Qwen-2.5-Instruct-Verilog-Reasoning-v2-7B-GGUF](https://huggingface.co/mradermacher/Qwen-2.5-Instruct-Verilog-Reasoning-v2-7B-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-05-13 · puan: 1
+- Yazar: mradermacher
+- Özet: model · - · indirme 279 · beğeni 0 · lisans yok
+
+## [mradermacher/Qwen-2.5-Instruct-Unverified-Verilog-Reasoning-GT-7B-GGUF](https://huggingface.co/mradermacher/Qwen-2.5-Instruct-Unverified-Verilog-Reasoning-GT-7B-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-05-14 · puan: 1
+- Yazar: mradermacher
+- Özet: model · - · indirme 220 · beğeni 0 · lisans yok
+
+## [mradermacher/Qwen-2.5-Instruct-Unverified-Verilog-GEN-7B-GGUF](https://huggingface.co/mradermacher/Qwen-2.5-Instruct-Unverified-Verilog-GEN-7B-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-05-14 · puan: 1
+- Yazar: mradermacher
+- Özet: model · - · indirme 218 · beğeni 0 · lisans yok
+
+## [mradermacher/Qwen-2.5-Instruct-Unverified-Verilog-Reasoning-GEN-7B-GGUF](https://huggingface.co/mradermacher/Qwen-2.5-Instruct-Unverified-Verilog-Reasoning-GEN-7B-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-05-14 · puan: 1
+- Yazar: mradermacher
+- Özet: model · - · indirme 176 · beğeni 0 · lisans yok
+
+## [mradermacher/VeriReason-Qwen2.5-3B-Verilog-RTL-GRPO-reasoning-tb-GGUF](https://huggingface.co/mradermacher/VeriReason-Qwen2.5-3B-Verilog-RTL-GRPO-reasoning-tb-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-05-18 · puan: 1
+- Yazar: mradermacher
+- Özet: model · reinforcement-learning · indirme 442 · beğeni 0 · lisans yok
+
+## [mradermacher/VeriReason-Qwen2.5-7b-RTLCoder-Verilog-GRPO-reasoning-tb-i1-GGUF](https://huggingface.co/mradermacher/VeriReason-Qwen2.5-7b-RTLCoder-Verilog-GRPO-reasoning-tb-i1-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-05-21 · puan: 1
+- Yazar: mradermacher
+- Özet: model · reinforcement-learning · indirme 793 · beğeni 4 · lisans yok
+
+## [mradermacher/VeriReason-Qwen2.5-7b-RTLCoder-Verilog-GRPO-reasoning-tb-GGUF](https://huggingface.co/mradermacher/VeriReason-Qwen2.5-7b-RTLCoder-Verilog-GRPO-reasoning-tb-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-05-21 · puan: 1
+- Yazar: mradermacher
+- Özet: model · reinforcement-learning · indirme 456 · beğeni 1 · lisans yok
+
+## [mradermacher/VeriReason-Qwen2.5-3b-RTLCoder-Verilog-GRPO-reasoning-tb-GGUF](https://huggingface.co/mradermacher/VeriReason-Qwen2.5-3b-RTLCoder-Verilog-GRPO-reasoning-tb-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-05-21 · puan: 1
+- Yazar: mradermacher
+- Özet: model · reinforcement-learning · indirme 410 · beğeni 0 · lisans yok
+
+## [mradermacher/VeriReason-Qwen2.5-1.5b-RTLCoder-Verilog-GRPO-reasoning-tb-GGUF](https://huggingface.co/mradermacher/VeriReason-Qwen2.5-1.5b-RTLCoder-Verilog-GRPO-reasoning-tb-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-05-21 · puan: 1
+- Yazar: mradermacher
+- Özet: model · reinforcement-learning · indirme 289 · beğeni 0 · lisans yok
+
+## [RoboTwin: Dual-Arm Robot Benchmark with Generative Digital Twins](https://doi.org/10.1109/cvpr52734.2025.02575)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-06-10 · puan: 1
+- Yazar: Yao Mu, Tianxing Chen, Zanxin Chen, Shijia Peng …
+- Özet: In the rapidly advancing field of robotics, dual-arm co-ordination and complex object manipulation are essential capabilities for developing advanced autonomous systems. However, the scarcity of diverse, high-quality demonstration data and real-world-aligned evaluation benchmarks severely limits such development. To address this, we introduce RoboTwin, a generative digital twin framework that uses…
+
+## [YOLO advances to its genesis: a decadal and comprehensive review of the You Only Look Once (YOLO) series](https://doi.org/10.1007/s10462-025-11253-3)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-06-11 · puan: 1
+- Yazar: Ranjan Sapkota, Marco Flores-Calero, Rizwan Qureshi, Chetan Badgujar …
+- Özet: This review systematically examines the progression of the You Only Look Once (YOLO) object detection algorithms from YOLOv1 to the recently unveiled YOLOv12. Employing a reverse chronological analysis, this study examines the advancements introduced by YOLO algorithms, beginning with YOLOv12 and progressing through YOLO11 (or YOLOv11), YOLOv10, YOLOv9, YOLOv8, and subsequent versions to explore e…
+
+## [Recent Developments in Amber Biomolecular Simulations](https://doi.org/10.1021/acs.jcim.5c01063)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-07-29 · puan: 1
+- Yazar: David Andrew Case, David S. Cerutti, Vinícius Wilian D. Cruzeiro, Thomas A. Darden …
+- Özet: Amber is a molecular dynamics (MD) software package first conceived by Peter Kollman, his lab and collaborators to simulate biomolecular systems. The pmemd module is available as a serial version for central processing units (CPUs), NVIDIA and Advanced Micro Devices (AMD) graphics processing unit (GPU) versions as well as Message Passing Interface (MPI) parallel versions. Advanced capabilities inc…
+
+## [mradermacher/qwen2.5-coder-32b-single-verilog-GGUF](https://huggingface.co/mradermacher/qwen2.5-coder-32b-single-verilog-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-08-18 · puan: 1
+- Yazar: mradermacher
+- Özet: model · - · indirme 131 · beğeni 0 · lisans yok
+
+## [mradermacher/qwen2.5-coder-32b-combined-verilog-c-GGUF](https://huggingface.co/mradermacher/qwen2.5-coder-32b-combined-verilog-c-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-08-18 · puan: 1
+- Yazar: mradermacher
+- Özet: model · - · indirme 87 · beğeni 0 · lisans yok
+
+## [mradermacher/qwen2.5-coder-32b-single-verilog-i1-GGUF](https://huggingface.co/mradermacher/qwen2.5-coder-32b-single-verilog-i1-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-08-19 · puan: 1
+- Yazar: mradermacher
+- Özet: model · - · indirme 344 · beğeni 1 · lisans yok
+
+## [mradermacher/qwen2.5-coder-32b-combined-verilog-c-i1-GGUF](https://huggingface.co/mradermacher/qwen2.5-coder-32b-combined-verilog-c-i1-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-08-19 · puan: 1
+- Yazar: mradermacher
+- Özet: model · - · indirme 236 · beğeni 0 · lisans yok
+
+## [mradermacher/VeriReason-codeLlama-7b-RTLCoder-Verilog-GRPO-reasoning-tb-GGUF](https://huggingface.co/mradermacher/VeriReason-codeLlama-7b-RTLCoder-Verilog-GRPO-reasoning-tb-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-08-25 · puan: 1
+- Yazar: mradermacher
+- Özet: model · reinforcement-learning · indirme 379 · beğeni 0 · lisans yok
+
+## [mradermacher/Mistral-Instruct-v0.3-Verilog-7B-GGUF](https://huggingface.co/mradermacher/Mistral-Instruct-v0.3-Verilog-7B-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-09-01 · puan: 1
+- Yazar: mradermacher
+- Özet: model · - · indirme 97 · beğeni 0 · lisans yok
+
+## [bnadimi/PyraNet-Verilog](https://huggingface.co/datasets/bnadimi/PyraNet-Verilog)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-09-19 · puan: 1
+- Yazar: bnadimi
+- Özet: dataset · - · indirme 279 · beğeni 32 · lisans cc-by-nc-sa-4.0
+
+## [KernelBench: Can LLMs Write Efficient GPU Kernels?](https://doi.org/10.48550/arxiv.2502.10517)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-10-06 · puan: 1
+- Yazar: Anne Ouyang, Simon Guo, Arora, Simran, Alex Zhang …
+- Özet: Efficient GPU kernels are crucial for building performant machine learning architectures, but writing them is a time-consuming challenge that requires significant expertise; therefore, we explore using language models (LMs) to automate kernel generation. We introduce KernelBench, an open-source framework for evaluating LMs' ability to write fast and correct kernels on a suite of 250 carefully sele…
+
+## [GaTech-EIC/MG-Verilog](https://huggingface.co/datasets/GaTech-EIC/MG-Verilog)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-10-10 · puan: 1
+- Yazar: GaTech-EIC
+- Özet: dataset · - · indirme 419 · beğeni 13 · lisans mit
+
+## [IRASim: A Fine-Grained World Model for Robot Manipulation](https://doi.org/10.1109/iccv51701.2025.00917)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-10-19 · puan: 1
+- Yazar: Fangqi Zhu, Hongtao Wu, Song Guo, Yuxiao Liu …
+- Özet: World models allow autonomous agents to plan and explore by predicting the visual outcomes of different actions. However, for robot manipulation, it is challenging to accurately model the fine-grained robot-object interaction within the visual space using existing methods which overlooks precise alignment between each action and the corresponding frame. In this paper, we present IRASim, a novel wo…
+
+## [A comprehensive survey on automatic text summarization with exploration of LLM-based methods](https://doi.org/10.1016/j.neucom.2025.131928)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-11-04 · puan: 1
+- Yazar: Yang Zhang, Hanlei Jin, Dan Meng, Jun Wang …
+
+## [Zero Trust Architecture: A Systematic Literature Review](https://doi.org/10.1007/s10922-025-09998-x)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-11-13 · puan: 1
+- Yazar: Muhammad Liman Gambo, Ahmad Almulhem
+
+## [A Comprehensive Survey of Small Language Models in the Era of Large Language Models: Techniques, Enhancements, Applications, Collaboration with LLMs, and Trustworthiness](https://doi.org/10.1145/3768165)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-11-24 · puan: 1
+- Yazar: Fali Wang, Zhiwei Zhang, Xianren Zhang, Zongyu Wu …
+- Çapraz fırsat: future-technologies
+- Özet: Large language models (LLMs) have demonstrated emergent abilities in text generation, question answering, and reasoning, facilitating various tasks and domains. Despite their proficiency in various tasks, LLMs like PaLM 540B and Llama-3.1 405B face limitations due to large parameter sizes and computational demands, often requiring cloud API use, which raises privacy concerns, limits real-time appl…
+
+## [A Survey on Large Language Models for Code Generation](https://doi.org/10.1145/3747588)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-01-21 · puan: 1
+- Yazar: Juyong Jiang, Fan Wang, Jiasi Shen, Sungju Kim …
+- Özet: Large Language Models (LLMs) have garnered remarkable advancements across diverse code-related tasks, known as Code LLMs, particularly in code generation that generates source code with LLM from natural language descriptions. This burgeoning field has captured significant interest from both academic researchers and industry professionals due to its practical significance in software development, e…
+
+## [AS-SiliconMind/VerilogEval-v2-NTU](https://huggingface.co/datasets/AS-SiliconMind/VerilogEval-v2-NTU)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-02-11 · puan: 1
+- Yazar: AS-SiliconMind
+- Özet: dataset · - · indirme 124 · beğeni 1 · lisans apache-2.0
+
+## [GLM-5: from Vibe Coding to Agentic Engineering](https://doi.org/10.48550/arxiv.2602.15763)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-02-17 · puan: 1
+- Yazar: 5 Team, :, Aohan Zeng, Xin Lv …
+- Çapraz fırsat: future-technologies
+- Özet: We present GLM-5, a next-generation foundation model designed to transition the paradigm of vibe coding to agentic engineering. Building upon the agentic, reasoning, and coding (ARC) capabilities of its predecessor, GLM-5 adopts DSA to significantly reduce training and inference costs while maintaining long-context fidelity. To advance model alignment and autonomy, we implement a new asynchronous …
+
+## [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://doi.org/10.48550/arxiv.2601.11868)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-04-20 · puan: 1
+- Yazar: Mike A. Merrill, Alexander Glenn Shaw, Nicholas Carlini, Boxuan Li …
+- Özet: AI agents may soon become capable of autonomously completing valuable, long-horizon tasks in diverse domains. Current benchmarks either do not measure real-world tasks, or are not sufficiently difficult to meaningfully measure frontier models. To this end, we present Terminal-Bench 2.0: a carefully curated hard benchmark composed of 89 tasks in computer terminal environments inspired by problems f…
+
+## [beatsprom/semiconductor-rtl-verilog-chip-design-2026](https://huggingface.co/datasets/beatsprom/semiconductor-rtl-verilog-chip-design-2026)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-09-07 · puan: 1
+- Yazar: beatsprom
+- Özet: dataset · - · indirme 184 · beğeni 2 · lisans cc-by-4.0
+
+## [DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression](https://doi.org/10.48550/arxiv.2609.19969)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-09-17 · puan: 1
+- Yazar: DeepSeek-AI, :, Anyi Xu, B. Li …
+- Özet: The widespread adoption of long-horizon agents has made model workloads increasingly input-heavy. Although prior work has substantially reduced the cost of long-context computation, prefill remains computationally expensive, and large KV caches continue to strain HBM and SSD capacity and data-transfer bandwidth. Together, these compute, storage, and bandwidth demands constitute the primary bottlen…
+
+## [a015kh/rtl-ppa-verilog-reviewed-v6.3.0](https://huggingface.co/datasets/a015kh/rtl-ppa-verilog-reviewed-v6.3.0)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-10-10 · puan: 1
+- Yazar: a015kh
+- Özet: dataset · - · indirme 185 · beğeni 0 · lisans mit
+
+## [mradermacher/verilog-coder-1.5b-GGUF](https://huggingface.co/mradermacher/verilog-coder-1.5b-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-10-19 · puan: 1
+- Yazar: mradermacher
+- Özet: model · - · indirme 334 · beğeni 0 · lisans apache-2.0
+
+## [mradermacher/verilog-coder-7b-GGUF](https://huggingface.co/mradermacher/verilog-coder-7b-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-10-19 · puan: 1
+- Yazar: mradermacher
+- Özet: model · - · indirme 315 · beğeni 2 · lisans apache-2.0
+
+## [mradermacher/verilog-coder-3b-GGUF](https://huggingface.co/mradermacher/verilog-coder-3b-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-10-19 · puan: 1
+- Yazar: mradermacher
+- Özet: model · - · indirme 292 · beğeni 0 · lisans other
+
+## [xyjoey/VerilogEval-v2-EXT](https://huggingface.co/datasets/xyjoey/VerilogEval-v2-EXT)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-10-26 · puan: 1
+- Yazar: xyjoey
+- Özet: dataset · - · indirme 1035 · beğeni 0 · lisans mit
+
+## [Large Language Models for Cyber Security: A Systematic Literature Review](https://doi.org/10.1145/3769676)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-11-04 · puan: 1
+- Yazar: Hanxiang Xu, Shenao Wang, Ningke Li, Kailong Wang …
+- Özet: The rapid advancement of Large Language Models (LLMs) has opened up new opportunities for leveraging AI in a variety of application domains, including cybersecurity. As the volume and sophistication of cyber threats continue to grow, there is an increasing need for intelligent systems that can automatically detect vulnerabilities, analyze malware, and respond to attacks. In this survey, we conduct…
+
+## [botmartzai/semiconductor-verilog-spec-bench](https://huggingface.co/datasets/botmartzai/semiconductor-verilog-spec-bench)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-11-07 · puan: 1
+- Yazar: botmartzai
+- Özet: dataset · - · indirme 137 · beğeni 0 · lisans apache-2.0
+
+## [DS-49-04 — Magnitudes de hormigas en cultivos tropicales · Dataset de «La red subterránea»](https://zenodo.org/records/24693294)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-21 · puan: 1
+- Yazar: Lucas Mateo Tabares Franco, Julián Andrés Jaramillo Ospina, Juan Carlos Velásquez Franco
+- Özet: 6 magnitudes: hormigas en banano (cobertura y depredación del picudo), herbivoría de cortadoras en bosque y cultivos, depredación de broca del café y retiro de larvas de mosca de la fruta. Dataset cosechado del Anexo B (libro mayor de magnitudes) del libro «La red subterránea — Micorrizas, lombrices y la fauna que sostiene el suelo» (Editorial Tabares Franco, DOI del libro: 10.5281/zenodo.24417677…
+
+## [DS-49-03 — Magnitudes de termitas y hormigas cultivadoras de hongo · Dataset de «La red subterránea»](https://zenodo.org/records/24693293)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-21 · puan: 1
+- Yazar: Lucas Mateo Tabares Franco, Julián Andrés Jaramillo Ospina, Juan Carlos Velásquez Franco
+- Özet: 9 magnitudes: mineralización de carbono por cultivadoras, daño de termitas en cultivos africanos, enriquecimiento de suelo en montículos, biomasa de termitas y los basureros de Atta. Dataset cosechado del Anexo B (libro mayor de magnitudes) del libro «La red subterránea — Micorrizas, lombrices y la fauna que sostiene el suelo» (Editorial Tabares Franco, DOI del libro: 10.5281/zenodo.24417677). Cad…
+
+## [yil384/rtl-verilog-sft](https://huggingface.co/datasets/yil384/rtl-verilog-sft)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-11-28 · puan: 1
+- Yazar: yil384
+- Özet: dataset · - · indirme 210 · beğeni 1 · lisans other
+
+## [Guided Interaction With Generative AI for Scaffolding Engineering Students' Learning in Linear Algebra](https://zenodo.org/records/24589237)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Kangaslampi, Riikka, Kiiskinen, Henni, Kaarakka, Terhi
+- Özet: Providing individualized support in large first year engineering mathematics courses is a challenge, as cohorts often include hundreds of students with diverse learning needs. Generative AI tools offer new opportunities for personalized guidance, yet students do not always use them in ways that meaningfully support learning. To address this issue, we implemented a guided intervention in a mandator…
+
+## [SoK: Beyond Performance -- How Secure and Private Are Agentic Frameworks?](https://zenodo.org/records/24690140)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Rasheed, Zeeshan, Khan, Tanveer
+- Özet: This Excel workbook provides an overview of the framework selection, benchmark selection, experimental setup, summarized evaluation results, and source-code analysis of the 12 selected agentic frameworks across the three benchmarks (ASB, ConfAIde, and DecodingTrust). It serves as supplementary material to support the transparency and reproducibility of the study.
+
+## [Analysis Code for "Not All Dropouts Are Created Equal"](https://zenodo.org/records/24693894)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Kloppe Eicher, Sophie
+- Özet: This repository contains the R scripts used for the analyses reported in the manuscript Not all dropouts are created equal: Differentiating treatment dropout with and without symptom improvement in a guided internet-based intervention for depression . The scripts cover sample selection, classification of treatment dropout, descriptive analyses, baseline group comparisons, symptom patterns, treatme…

@@ -3625,5 +3625,2536 @@
   "projects": {
    "future-technologies": 1
   }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A Comprehensive Survey of Deep Learning Approaches in Image Processing",
+  "url": "https://doi.org/10.3390/s25020531",
+  "published": "2025-01-17",
+  "authors": [
+   "Μαρία Τρίγκα",
+   "Elias Dritsas"
+  ],
+  "summary": "The integration of deep learning (DL) into image processing has driven transformative advancements, enabling capabilities far beyond the reach of traditional methodologies. This survey offers an in-depth exploration of the DL approaches that have redefined image processing, tracing their evolution from early innovations to the latest state-of-the-art developments. It also analyzes the progression of architectural designs and learning paradigms that have significantly enhanced the ability to process and interpret complex visual data. Key advancements, such as techniques improving model efficiency, generalization, and robustness, are examined, showcasing DL's ability to address increasingly sophisticated image-processing tasks across diverse domains. Metrics used for rigorous model evaluation are also discussed, underscoring the importance of performance assessment in varied application contexts. The impact of DL in image processing is highlighted through its ability to tackle complex challenges and generate actionable insights. Finally, this survey identifies potential future directions, including the integration of emerging technologies like quantum computing and neuromorphic archi",
+  "doi": "10.3390/s25020531",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 5
+  },
+  "meta": {
+   "cited_by_count": 217,
+   "type": "review",
+   "venue": "Sensors",
+   "oa_url": "https://www.mdpi.com/1424-8220/25/2/531/pdf?version=1737121212",
+   "openalex_id": "https://openalex.org/W4406526284"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Empowering Edge Intelligence: A Comprehensive Survey on On-Device AI Models",
+  "url": "https://doi.org/10.1145/3724420",
+  "published": "2025-04-04",
+  "authors": [
+   "Xubin Wang",
+   "Zhiqing Tang",
+   "Jianxiong Guo",
+   "Tianhui Meng",
+   "Chenhao Wang",
+   "Tian Wang",
+   "Weijia Jia"
+  ],
+  "summary": "The rapid advancement of artificial intelligence (AI) technologies has led to an increasing deployment of AI models on edge and terminal devices, driven by the proliferation of the Internet of Things (IoT) and the need for real-time data processing. This survey comprehensively explores the current state, technical challenges, and future trends of on-device AI models. We define on-device AI models as those designed to perform local data processing and inference, emphasizing their characteristics such as real-time performance, resource constraints, and enhanced data privacy. The survey is structured around key themes, including the fundamental concepts of AI models, application scenarios across various domains, and technical challenges faced in edge environments. We also discuss optimization and implementation strategies, such as data preprocessing, model compression, and hardware acceleration, which are essential for effective deployment. Furthermore, we examine the impact of emerging technologies, including edge computing and foundation models, on the evolution of on-device AI models. By providing a structured overview of the challenges, solutions, and future directions, this surve",
+  "doi": "10.1145/3724420",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 5
+  },
+  "meta": {
+   "cited_by_count": 405,
+   "type": "article",
+   "venue": "ACM Computing Surveys",
+   "oa_url": "https://arxiv.org/pdf/2503.06027",
+   "openalex_id": "https://openalex.org/W4408529725"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Resistive Switching Random-Access Memory (RRAM): Applications and Requirements for Memory and Computing",
+  "url": "https://doi.org/10.1021/acs.chemrev.4c00845",
+  "published": "2025-05-02",
+  "authors": [
+   "Daniele Ielmini",
+   "Giacomo Pedretti"
+  ],
+  "summary": "In the information age, novel hardware solutions are urgently needed to efficiently store and process increasing amounts of data. In this scenario, memory devices must evolve significantly to provide the necessary bit capacity, performance, and energy efficiency needed in computation. In particular, novel computing paradigms have emerged to minimize data movement, which is known to contribute the largest amount of energy consumption in conventional computing systems based on the von Neumann architecture. In-memory computing (IMC) provides a means to compute within data with minimum data movement and excellent energy efficiency and performance. To meet these goals, resistive-switching random-access memory (RRAM) appears to be an ideal candidate thanks to its excellent scalability and nonvolatile storage. However, circuit implementations of modern artificial intelligence (AI) models require highly specialized device properties that need careful RRAM device engineering. This work addresses the RRAM concept from materials, device, circuit, and application viewpoints, focusing on the physical device properties and the requirements for storage and computing applications. Memory applicati",
+  "doi": "10.1021/acs.chemrev.4c00845",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 4
+  },
+  "meta": {
+   "cited_by_count": 242,
+   "type": "review",
+   "venue": "Chemical Reviews",
+   "oa_url": "https://doi.org/10.1021/acs.chemrev.4c00845",
+   "openalex_id": "https://openalex.org/W4410036595"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A Survey on Deep Learning Hardware Accelerators for Heterogeneous HPC Platforms",
+  "url": "https://doi.org/10.1145/3729215",
+  "published": "2025-06-13",
+  "authors": [
+   "Cristina Silvano",
+   "Daniele Ielmini",
+   "Fabrizio Ferrandi",
+   "Leandro Fiorin",
+   "Serena Curzel",
+   "L. Benini",
+   "Francesco Conti",
+   "Angelo Garofalo",
+   "Cristian Zambelli",
+   "Enrico Calore"
+  ],
+  "summary": "Recent trends in deep learning (DL) have made hardware accelerators essential for various high-performance computing (HPC) applications, including image classification, computer vision, and speech recognition. This survey summarizes and classifies the most recent developments in DL accelerators, focusing on their role in meeting the performance demands of HPC applications. We explore cutting-edge approaches to DL acceleration, covering not only GPU- and TPU-based platforms but also specialized hardware such as FPGA- and ASIC-based accelerators, Neural Processing Units, open hardware RISC-V-based accelerators, and co-processors. This survey also describes accelerators leveraging emerging memory technologies and computing paradigms, including 3D-stacked Processor-In-Memory, non-volatile memories like Resistive RAM and Phase Change Memories used for in-memory computing, as well as Neuromorphic Processing Units, and Multi-Chip Module-based accelerators. Furthermore, we provide insights into emerging quantum-based accelerators and photonics. Finally, this survey categorizes the most influential architectures and technologies from recent years, offering readers a comprehensive perspectiv",
+  "doi": "10.1145/3729215",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 4
+  },
+  "meta": {
+   "cited_by_count": 268,
+   "type": "article",
+   "venue": "ACM Computing Surveys",
+   "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3729215",
+   "openalex_id": "https://openalex.org/W4409568286"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Mobile Edge Intelligence for Large Language Models: A Contemporary Survey",
+  "url": "https://doi.org/10.1109/comst.2025.3527641",
+  "published": "2025-01-09",
+  "authors": [
+   "Guanqiao Qu",
+   "Qiyuan Chen",
+   "Wei Wei",
+   "Zheng Lin",
+   "Xianhao Chen",
+   "Kaibin Huang"
+  ],
+  "summary": "On-device large language models (LLMs), referring to running LLMs on edge devices, have raised considerable interest since they are more cost-effective, latency-efficient, and privacy-preserving compared with the cloud paradigm. Nonetheless, the performance of on-device LLMs is intrinsically constrained by resource limitations on edge devices. Sitting between cloud and on-device AI, mobile edge intelligence (MEI) presents a viable solution by provisioning AI capabilities at the edge of mobile networks. This article provides a contemporary survey on harnessing MEI for LLMs. We begin by illustrating several killer applications to demonstrate the urgent need for deploying LLMs at the network edge. Next, we present the preliminaries of LLMs and MEI, followed by resource-efficient LLM techniques. We then present an architectural overview of MEI for LLMs (MEI4LLM), outlining its core components and how it supports the deployment of LLMs. Subsequently, we delve into various aspects of MEI4LLM, extensively covering edge LLM caching and delivery, edge LLM training, and edge LLM inference. Finally, we identify future research opportunities. We hope this article inspires researchers in the fi",
+  "doi": "10.1109/comst.2025.3527641",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "future-technologies": 3,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 509,
+   "type": "article",
+   "venue": "IEEE Communications Surveys & Tutorials",
+   "oa_url": "https://doi.org/10.36227/techrxiv.172115025.57884352/v1",
+   "openalex_id": "https://openalex.org/W4406207083"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Distributed quantum computing across an optical network link",
+  "url": "https://doi.org/10.1038/s41586-024-08404-x",
+  "published": "2025-02-05",
+  "authors": [
+   "D. Main",
+   "P. Drmota",
+   "D. P. Nadlinger",
+   "E. M. Ainley",
+   "A. Agrawal",
+   "B. C. Nichol",
+   "R. Srinivas",
+   "G. Araneda",
+   "D. M. Lucas"
+  ],
+  "summary": "Distributed quantum computing (DQC) combines the computing power of multiple networked quantum processing modules, ideally enabling the execution of large quantum circuits without compromising performance or qubit connectivity1,2. Photonic networks are well suited as a versatile and reconfigurable interconnect layer for DQC; remote entanglement shared between matter qubits across the network enables all-to-all logical connectivity through quantum gate teleportation (QGT)3,4. For a scalable DQC architecture, the QGT implementation must be deterministic and repeatable; until now, no demonstration has satisfied these requirements. Here we experimentally demonstrate the distribution of quantum computations between two photonically interconnected trapped-ion modules. The modules, separated by about two metres, each contain dedicated network and circuit qubits. By using heralded remote entanglement between the network qubits, we deterministically teleport a controlled-Z (CZ) gate between two circuit qubits in separate modules, achieving 86% fidelity. We then execute Grover's search algorithm5-to our knowledge, the first implementation of a distributed quantum algorithm comprising several",
+  "doi": "10.1038/s41586-024-08404-x",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "cited_by_count": 444,
+   "type": "article",
+   "venue": "Nature",
+   "oa_url": "https://www.nature.com/articles/s41586-024-08404-x.pdf",
+   "openalex_id": "https://openalex.org/W4407158326"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "The neurobench framework for benchmarking neuromorphic computing algorithms and systems",
+  "url": "https://doi.org/10.1038/s41467-025-56739-4",
+  "published": "2025-02-11",
+  "authors": [
+   "Jason Yik",
+   "Korneel Van den Berghe",
+   "Douwe den Blanken",
+   "Younes Bouhadjar",
+   "Maxime Fabre",
+   "Paul Hueber",
+   "Weijie Ke",
+   "Mina A. Khoei",
+   "Denis V. Kleyko",
+   "Noah Pacik-Nelson"
+  ],
+  "summary": "Neuromorphic computing shows promise for advancing computing efficiency and capabilities of AI applications using brain-inspired principles. However, the neuromorphic research field currently lacks standardized benchmarks, making it difficult to accurately measure technological advancements, compare performance with conventional methods, and identify promising future research directions. This article presents NeuroBench, a benchmark framework for neuromorphic algorithms and systems, which is collaboratively designed from an open community of researchers across industry and academia. NeuroBench introduces a common set of tools and systematic methodology for inclusive benchmark measurement, delivering an objective reference framework for quantifying neuromorphic approaches in both hardware-independent and hardware-dependent settings. For latest project updates, visit the project website ( neurobench.ai ).",
+  "doi": "10.1038/s41467-025-56739-4",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "cited_by_count": 211,
+   "type": "review",
+   "venue": "Nature Communications",
+   "oa_url": "https://www.nature.com/articles/s41467-025-56739-4.pdf",
+   "openalex_id": "https://openalex.org/W4407386505"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A manufacturable platform for photonic quantum computing",
+  "url": "https://doi.org/10.1038/s41586-025-08820-7",
+  "published": "2025-02-26",
+  "authors": [
+   "PsiQuantum team",
+   "Koen Alexander",
+   "Avishai Benyamini",
+   "Dylan S. Black",
+   "Damien Bonneau",
+   "Stanley P. Burgos",
+   "Ben M. Burridge",
+   "Hugo V. Cable",
+   "Geoff Campbell",
+   "Gabriel Catalano"
+  ],
+  "summary": "Although holding great promise for low noise, ease of operation and networking1, useful photonic quantum computing has been precluded by the need for beyond-state-of-the-art components, manufactured by the millions2-6. Here we introduce a manufacturable platform7 for quantum computing with photons. We benchmark a set of monolithically integrated silicon-photonics-based modules to generate, manipulate, network and detect heralded photonic qubits, demonstrating dual-rail photonic qubits with 99.98% ± 0.01% state preparation and measurement fidelity, Hong-Ou-Mandel (HOM) quantum interference between independent photon sources with 99.50% ± 0.25% visibility, two-qubit fusion with 99.22% ± 0.12% fidelity and a chip-to-chip qubit interconnect with 99.72% ± 0.04% fidelity, conditional on photon detection and not accounting for loss. We preview a selection of next-generation technologies: low-loss silicon nitride (SiN) waveguides and components to address loss, as well as fabrication-tolerant photon sources, high-efficiency photon-number-resolving detectors (PNRDs), low-loss chip-to-fibre coupling and barium titanate (BTO) electro-optic phase shifters for high-performance fast switching.",
+  "doi": "10.1038/s41586-025-08820-7",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "cited_by_count": 523,
+   "type": "article",
+   "venue": "Nature",
+   "oa_url": "https://www.nature.com/articles/s41586-025-08820-7_reference.pdf",
+   "openalex_id": "https://openalex.org/W4407956947"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency",
+  "url": "https://doi.org/10.1109/hpca61900.2025.00102",
+  "published": "2025-03-01",
+  "authors": [
+   "Jovan Stojkovic",
+   "Chaojie Zhang",
+   "Íñigo Goiri",
+   "Josep Torrellas",
+   "Esha Choukse"
+  ],
+  "summary": "The rapid evolution and widespread adoption of generative large language models (LLMs) have made them a pivotal workload in various applications. Today, LLM inference clusters receive a large number of queries with strict Service Level Objectives (SLOs). To achieve the desired performance, these models execute on power-hungry GPUs causing the inference clusters to consume large amount of energy and, consequently, result in excessive carbon emissions. Fortunately, we find that there is a great opportunity to exploit the heterogeneity in inference compute properties and fluctuations in inference workloads, to significantly improve energy-efficiency. However, such a diverse and dynamic environment creates a large search-space where different system configurations (e.g., number of instances, model parallelism, and GPU frequency) translate into different energy-performance trade-offs. To address these challenges, we propose DynamoLLM, the first energy-management framework for LLM inference environments. DynamoLLM automatically and dynamically reconfigures the inference cluster to optimize for energy and cost of LLM serving under the service's performance SLOs. We show that at a service-",
+  "doi": "10.1109/hpca61900.2025.00102",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "future-technologies": 3,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 433,
+   "type": "conference-paper",
+   "venue": "IEEE International Symposium on High-Performance Computer Architecture (HPCA)",
+   "oa_url": "https://arxiv.org/pdf/2408.00741",
+   "openalex_id": "https://openalex.org/W4409248734"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Federated Learning for Cloud and Edge Security: A Systematic Review of Challenges and AI Opportunities",
+  "url": "https://doi.org/10.3390/electronics14051019",
+  "published": "2025-03-03",
+  "authors": [
+   "Latifa Albshaier",
+   "Seetah Almarri",
+   "Abdullah Albuali"
+  ],
+  "summary": "The ongoing evolution of cloud computing requires sustained attention to security, privacy, and compliance issues. The purpose of this paper is to systematically review the current literature regarding the application of federated learning (FL) and artificial intelligence (AI) to improve cloud computing security while preserving privacy, delivering real-time threat detection, and meeting regulatory requirements. The current research follows a systematic literature review (SLR) approach, which examined 30 studies published between 2020 and 2024 and followed the PRISMA 2020 checklist. The analysis shows that FL provides significant privacy risk reduction by 25%, especially in healthcare and similar domains, and it improves threat detection by 40% in critical infrastructure areas. A total of 80% of reviewed implementations showed improved privacy, but challenges like communication overhead and resource limitations persist, with 50% of studies reporting latency issues. To overcome these obstacles, this study also explores some emerging solutions, which include model compression, hybrid federated architectures, and cryptographic enhancements. Additionally, this paper demonstrates the un",
+  "doi": "10.3390/electronics14051019",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "cited_by_count": 225,
+   "type": "review",
+   "venue": "Electronics",
+   "oa_url": "https://www.mdpi.com/2079-9292/14/5/1019/pdf?version=1741077451",
+   "openalex_id": "https://openalex.org/W4408156900"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Emerging Technologies for Precision Crop Management Towards Agriculture 5.0: A Comprehensive Overview",
+  "url": "https://doi.org/10.3390/agriculture15060582",
+  "published": "2025-03-09",
+  "authors": [
+   "Mohamed Farag Taha",
+   "Hanping Mao",
+   "Zhao Zhang",
+   "Gamal M. ElMasry",
+   "Mohamed A. Awad",
+   "Alwaseela Abdalla",
+   "Samar Mousa",
+   "Abdallah Elshawadfy Elwakeel",
+   "Osama Elsherbiny"
+  ],
+  "summary": "Agriculture 5.0 (Ag5.0) represents a groundbreaking shift in agricultural practices, addressing the global food security challenge by integrating cutting-edge technologies such as artificial intelligence (AI), machine learning (ML), robotics, and big data analytics. To adopt the transition to Ag5.0, this paper comprehensively reviews the role of AI, machine learning (ML) and other emerging technologies to overcome current and future crop management challenges. Crop management has progressed significantly from early agricultural methods to the advanced capabilities of Ag5.0, marking a notable leap in precision agriculture. Emerging technologies such as collaborative robots, 6G, digital twins, the Internet of Things (IoT), blockchain, cloud computing, and quantum technologies are central to this evolution. The paper also highlights how machine learning and modern agricultural tools are improving the way we perceive, analyze, and manage crop growth. Additionally, it explores real-world case studies showcasing the application of machine learning and deep learning in crop monitoring. Innovations in smart sensors, AI-based robotics, and advanced communication systems are driving the next",
+  "doi": "10.3390/agriculture15060582",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "cited_by_count": 212,
+   "type": "article",
+   "venue": "Agriculture",
+   "oa_url": "https://www.mdpi.com/2077-0472/15/6/582/pdf?version=1741585675",
+   "openalex_id": "https://openalex.org/W4408290774"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A Review on Edge Large Language Models: Design, Execution, and Applications",
+  "url": "https://doi.org/10.1145/3719664",
+  "published": "2025-03-23",
+  "authors": [
+   "Yue Zheng",
+   "Yuhao Chen",
+   "Bin Qian",
+   "Xiufang Shi",
+   "Yuanchao Shu",
+   "Jiming Chen"
+  ],
+  "summary": "Large language models (LLMs) have revolutionized natural language processing with their exceptional understanding, synthesizing, and reasoning capabilities. However, deploying LLMs on resource-constrained edge devices presents significant challenges due to computational limitations, memory constraints, and edge hardware heterogeneity. This survey provides a comprehensive overview of recent advancements in edge LLMs, covering the entire lifecycle—from resource-efficient model design and pre-deployment strategies to runtime inference optimizations. It also explores on-device applications across various domains. By synthesizing state-of-the-art techniques and identifying future research directions, this survey bridges the gap between the immense potential of LLMs and the constraints of edge computing.",
+  "doi": "10.1145/3719664",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "future-technologies": 3,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 444,
+   "type": "article",
+   "venue": "ACM Computing Surveys",
+   "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3719664",
+   "openalex_id": "https://openalex.org/W4407881031"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "MACE-OFF: Short-Range Transferable Machine Learning Force Fields for Organic Molecules",
+  "url": "https://doi.org/10.1021/jacs.4c07099",
+  "published": "2025-05-19",
+  "authors": [
+   "Dávid Péter Kovács",
+   "J. Harry Moore",
+   "Nicholas J. Browning",
+   "Ilyes Batatia",
+   "Joshua T. Horton",
+   "Yixuan Pu",
+   "Venkat Kapil",
+   "William C. Witt",
+   "Ioan-Bogdan Magdău",
+   "Daniel J. Cole"
+  ],
+  "summary": "Classical empirical force fields have dominated biomolecular simulations for over 50 years. Although widely used in drug discovery, crystal structure prediction, and biomolecular dynamics, they generally lack the accuracy and transferability required for first-principles predictive modeling. In this paper, we introduce MACE-OFF, a series of short-range transferable force fields for organic molecules created using state-of-the-art machine learning technology and first-principles reference data computed with a high level of quantum mechanical theory. MACE-OFF demonstrates the remarkable capabilities of short-range models by accurately predicting a wide variety of gas- and condensed-phase properties of molecular systems. It produces accurate, easy-to-converge dihedral torsion scans of unseen molecules as well as reliable descriptions of molecular crystals and liquids, including quantum nuclear effects. We further demonstrate the capabilities of MACE-OFF by determining free energy surfaces in explicit solvent as well as the folding dynamics of peptides and nanosecond simulations of a fully solvated protein. These developments enable first-principles simulations of molecular systems for",
+  "doi": "10.1021/jacs.4c07099",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "cited_by_count": 583,
+   "type": "article",
+   "venue": "Journal of the American Chemical Society",
+   "oa_url": "https://pubs.acs.org/doi/pdf/10.1021/jacs.4c07099?ref=article_openPDF",
+   "openalex_id": "https://openalex.org/W4410498985"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "DESI DR2 results. II. Measurements of baryon acoustic oscillations and cosmological constraints",
+  "url": "https://doi.org/10.1103/tr6y-kpc6",
+  "published": "2025-10-06",
+  "authors": [
+   "M. Abdul Karim",
+   "J. Aguilar",
+   "Steven P. Ahlen",
+   "Shadab Alam",
+   "L. Allen",
+   "Carlos Allende Prieto",
+   "O. Alves",
+   "Abhishek Anand",
+   "U. Andrade",
+   "Eric Armengaud"
+  ],
+  "summary": "We present baryon acoustic oscillation (BAO) measurements from more than 14 million galaxies and quasars drawn from the Dark Energy Spectroscopic Instrument (DESI) Data Release 2 (DR2), based on three years of operation. For cosmology inference, these galaxy measurements are combined with DESI Lyman- α forest BAO results presented in a companion paper (M. Abdul-Karim , companion paper, .). The DR2 BAO results are consistent with DESI DR1 and the Sloan Digital Sky Survey, and their distance-redshift relationship matches those from recent compilations of supernovae (SNe) over the same redshift range. The results are well described by a flat Λ cold dark matter (Λ CDM) model, but the parameters preferred by BAO are in mild, 2.3 σ tension with those determined from the cosmic microwave background (CMB), although the DESI results are consistent with the acoustic angular scale θ * that is well measured by Planck. This tension is alleviated by dark energy with a time-evolving equation of state parametrized by w 0 and w a, which provides a better fit to the data, with a favored solution in the quadrant with w 0 > − 1 and w a < 0. This solution is preferred over Λ CDM at 3.1 σ for the combin",
+  "doi": "10.1103/tr6y-kpc6",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "cited_by_count": 2329,
+   "type": "article",
+   "venue": "Physical review. D/Physical review. D.",
+   "oa_url": "https://doi.org/10.1103/tr6y-kpc6",
+   "openalex_id": "https://openalex.org/W4410636511"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "QuTiP 5: The Quantum Toolbox in Python",
+  "url": "https://doi.org/10.1016/j.physrep.2025.10.001",
+  "published": "2025-11-01",
+  "authors": [
+   "Neill Lambert",
+   "Eric Giguère",
+   "Paul Menczel",
+   "Boxi Li",
+   "Patrick Hopf",
+   "Gerardo Suárez",
+   "M. A. Galí Labarias",
+   "Jake Lishman",
+   "Rushiraj Gadhvi",
+   "Rochisha Agarwal"
+  ],
+  "summary": "QuTiP, the Quantum Toolbox in Python (Johansson et al., 2012, Johansson et al., 2013), has been at the forefront of open-source quantum software for the past 13 years. It is used as a research, teaching, and industrial tool, and has been downloaded millions of times by users around the world. Here we introduce the latest developments in QuTiP v5, which are set to have a large impact on the future of QuTiP and enable it to be a modern, continuously developed and popular tool for another decade and more. We summarize the code design and fundamental data layer changes as well as efficiency improvements, new solvers, applications to quantum circuits with QuTiP-QIP, and new quantum control tools with QuTiP-QOC. Additional flexibility in the data layer underlying all “quantum objects” in QuTiP allows us to harness the power of state-of-the-art data formats and packages like JAX, CuPy, and more. We explain these new features with a series of both well-known and new examples. The code for these examples is available in a static form on GitHub ( https://github.com/qutip/qutip-paper-v5-examples ) and as continuously updated and documented notebooks in the qutip-tutorials package ( https://gi",
+  "doi": "10.1016/j.physrep.2025.10.001",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "cited_by_count": 434,
+   "type": "article",
+   "venue": "Physics Reports",
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S0370157325002704/pdf",
+   "openalex_id": "https://openalex.org/W4415767100"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A Comprehensive Survey of Small Language Models in the Era of Large Language Models: Techniques, Enhancements, Applications, Collaboration with LLMs, and Trustworthiness",
+  "url": "https://doi.org/10.1145/3768165",
+  "published": "2025-11-24",
+  "authors": [
+   "Fali Wang",
+   "Zhiwei Zhang",
+   "Xianren Zhang",
+   "Zongyu Wu",
+   "Tzuhao Mo",
+   "Qiuhao Lu",
+   "Wanjing Wang",
+   "Rui Li",
+   "Junjie Xu",
+   "Xianfeng Tang"
+  ],
+  "summary": "Large language models (LLMs) have demonstrated emergent abilities in text generation, question answering, and reasoning, facilitating various tasks and domains. Despite their proficiency in various tasks, LLMs like PaLM 540B and Llama-3.1 405B face limitations due to large parameter sizes and computational demands, often requiring cloud API use, which raises privacy concerns, limits real-time applications on edge devices, and increases fine-tuning costs. Additionally, LLMs often underperform in specialized domains such as healthcare and law due to insufficient domain-specific knowledge, necessitating specialized models. Therefore, Small Language Models (SLMs) are increasingly favored for their low inference latency, cost-effectiveness, efficient development, and easy customization and adaptability. These models are particularly well-suited for resource-limited environments and domain knowledge acquisition, addressing LLMs’ challenges and proving ideal for applications that require localized data handling for privacy, minimal inference latency for efficiency, and domain knowledge acquisition through lightweight fine-tuning. The rising demand for SLMs has spurred extensive research a",
+  "doi": "10.1145/3768165",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "future-technologies": 3,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 423,
+   "type": "article",
+   "venue": "ACM Transactions on Intelligent Systems and Technology",
+   "oa_url": "https://arxiv.org/pdf/2411.03350",
+   "openalex_id": "https://openalex.org/W4414320956"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Chinese Optics Letters",
+  "url": "https://doi.org/10.3788/col",
+  "published": "2026-11-13",
+  "authors": [],
+  "summary": "In this Letter, a four-channel silicon photonic mode-division-multiplexing (MDM) and wavelength-division multiplexing (WDM) transmitter chiplet is proposed over a 1.65 mm 2 footprint, utilizing add-drop micro-ring modulators to simultaneously achieve electro-optic modulation and two-wavelength multiplexing.A dual-mode grating coupler with a side-distributed Bragg reflector for equalized two-mode coupling is realized with high chip-to-fiber coupling efficiency, so as to support the MDM optical fiber interface.A high data rate of up to 4 × 56 Gbps signaling is experimentally demonstrated, featuring applications like 200G quad small form-factor pluggable (QSFP) transceivers and indicating significant potential for highdensity and large-capacity 3D co-packaged optical interconnects through flip-chip-based electronic-photonic packaging.",
+  "doi": "10.3788/col",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "cited_by_count": 1260,
+   "type": "paratext",
+   "venue": "Chinese Optics Letters",
+   "oa_url": "https://www.researching.cn/ArticlePdf/m00005/2024/22/12/120001.pdf",
+   "openalex_id": "https://openalex.org/W4213028051"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ARTEMISIA CHIP SYSTEMS AND NANO-QUANTUM BIOSENSING F071–F080 · STARLI · White Rainbow Era · Research Working Edition v1.0 Integrated scientific technical notebook | Prospective, nonclinical, falsifiable and reproducible. The family direction was recovered; the ten titles are reconstructed, not verified original titles. Synthetic relations are hypotheses and measurement models, not evidence of human efficacy. Civilization inscription: Let the fragrance of ancient botanical wisdom become a question that future science can faithfully answer. Ten flagship studies F071 | Microfluidic Molecular Analysis of Artemisia Primary endpoint model: t = V/q [min]. Minimum prototype: transparent microchannel and tracer records. Strong comparator: calibrated simple reference, plus controls for dead volumes and adsorption. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F072 | Silicon Photonic Microring Sensing of Artemisia Primary endpoint model: d_lambda = S*d_n [nm]. Minimum prototype: paired sensing and reference microrings. Strong comparator: calibrated simple reference, plus controls for temperature drift and nonspecific adsorption. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F073 | Surface-Enhanced Raman Nanosensing of Artemisia Primary endpoint model: EF = (I_s/N_s)/(I_r/N_r) [1]. Minimum prototype: archived Raman spectra and substrate maps. Strong comparator: calibrated simple reference, plus controls for hotspot heterogeneity and uncertain molecule count. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F074 | Quantum Dot Molecular Sensing Interfaces for Artemisia Primary endpoint model: F0/F = 1 + Ksv*c [1]. Minimum prototype: sealed reference fluorescence assay and lifetime records. Strong comparator: calibrated simple reference, plus controls for inner-filter effects and aggregation. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F075 | Electrochemical Artemisia Molecular Fingerprinting Primary endpoint model: c = (I-b)/s [mg/mL]. Minimum prototype: reference electrochemical cell and chromatographic assays. Strong comparator: calibrated simple reference, plus controls for electrode fouling and overlapping redox responses. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F076 | Nanopore and Impedance Interfaces for Artemisia Analysis Primary endpoint model: G = 1/R [S]. Minimum prototype: sealed impedance cell and equivalent-circuit reference. Strong comparator: calibrated simple reference, plus controls for electrode polarization and model non-identifiability. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F077 | Artemisia Multiplex Optical Sensor Arrays Primary endpoint model: A = log10(I0/I) [1]. Minimum prototype: multichannel optical cell and traceable references. Strong comparator: calibrated simple reference, plus controls for spectral cross-talk and scattering. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F078 | Artemisia Chip Calibration and Detection Limits Primary endpoint model: LOD = 3*sigma_b/s [mg/mL]. Minimum prototype: independent blanks and low-level reference standards. Strong comparator: calibrated simple reference, plus controls for heteroscedasticity and blank contamination. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F079 | Machine Learning for Artemisia Chip Quality Fingerprints Primary endpoint model: RMSE = sqrt(sum(e_i^2)/n) [mg/mL]. Minimum prototype: archived chip and chromatographic reference pairs. Strong comparator: calibrated simple reference, plus controls for data leakage and provenance confounding. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F080 | STARLI Integrated Artemisia Molecular Quality Chip Primary endpoint model: M = min_j(s_j*(z_j-L_j)/u_j) [1]. Minimum prototype: offline chip quality panel with independent reference laboratory. Strong comparator: calibrated simple reference, plus controls for compensatory averaging and missing mandatory evidence. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. Research description This family proposes traceable measurement systems for authenticated Artemisia argyi, from fluid transport to photonic, Raman, quantum-dot, electrochemical, impedance and multiplex optical sensing, calibration, external prediction and noncompensatory quality decisions. Published Artemisia optical fingerprint studies and general chip sensing research motivate these questions; no device data were acquired. The central constraint is continuity of evidence: specimen identity, measurement units, sample history and uncertainty must survive every handoff. Future molecular sensing and 4D systems are proposed interfaces, not demonstrated health technologies. No claim of human lifespan extension, tissue regeneration or quantum computational advantage is supported by the present work.",
+  "url": "https://zenodo.org/records/24693790",
+  "published": "2026-11-30",
+  "authors": [
+   "33"
+  ],
+  "summary": "ARTEMISIA CHIP SYSTEMS AND NANO-QUANTUM BIOSENSING F071&ndash;F080 &middot; STARLI &middot; White Rainbow Era &middot; Research Working Edition v1.0 Integrated scientific technical notebook | Prospective, nonclinical, falsifiable and reproducible. The family direction was recovered; the ten titles are reconstructed, not verified original titles. Synthetic relations are hypotheses and measurement models, not evidence of human efficacy. Civilization inscription: Let the fragrance of ancient botanical wisdom become a question that future science can faithfully answer. Ten flagship studies F071 | Microfluidic Molecular Analysis of Artemisia Primary endpoint model: t = V/q [min]. Minimum prototype: transparent microchannel and tracer records. Strong comparator: calibrated simple reference, plus controls for dead volumes and adsorption. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F072 | Silicon Photonic Microring Sensing of Artemisia Primary endpoint model: d_lambda = S*d_n [nm]. Minimum prototype: paired sensing and reference microrings. Strong comparator: calibrated simple reference, plus controls for temperature drift and nonspecif",
+  "doi": "10.5281/zenodo.24693790",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "resource_type": "event",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for \"Pore-Scale Disorder Limits Viscous Stabilization of Immiscible Drainage in Porous Media\"",
+  "url": "https://zenodo.org/records/24111642",
+  "published": "2026-11-30",
+  "authors": [
+   "Wu, Dong-sheng",
+   "Yang, Lian-lian",
+   "Wang, dongpo",
+   "Wang, xiaoguang",
+   "Li, Si-Yi",
+   "Li, Tian-bin"
+  ],
+  "summary": "This dataset contains images and figure source data from 20 microfluidic drainage experiments examining how pore-scale disorder and viscosity ratio affect displacement patterns, sweep efficiency, and energy dissipation. Water or glycerol&ndash;water mixtures displaced silicone oil at a constant injection rate of 0.05 &micro;L/min across five levels of pore-scale disorder and four defending-to-invading viscosity ratios. The files include displacement images, measurements of front advance and pressure drop, energy estimates at breakthrough, and a MATLAB script that reproduces the regime diagram in Figure 6a.",
+  "doi": "10.5281/zenodo.24111642",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Quantum error correction below the surface code threshold",
+  "url": "https://doi.org/10.1038/s41586-024-08449-y",
+  "published": "2024-12-09",
+  "authors": [
+   "Rajeev Acharya",
+   "Dmitry A. Abanin",
+   "Laleh Aghababaie Beni",
+   "I. L. Aleǐner",
+   "Trond I. Andersen",
+   "M. Ansmann",
+   "Frank Arute",
+   "Kunal Arya",
+   "Abraham T. Asfaw",
+   "Nikita Astrakhantsev"
+  ],
+  "summary": "Quantum error correction1-4 provides a path to reach practical quantum computing by combining multiple physical qubits into a logical qubit, in which the logical error rate is suppressed exponentially as more qubits are added. However, this exponential suppression only occurs if the physical error rate is below a critical threshold. Here we present two below-threshold surface code memories on our newest generation of superconducting processors, Willow: a distance-7 code and a distance-5 code integrated with a real-time decoder. The logical error rate of our larger quantum memory is suppressed by a factor of Λ = 2.14 ± 0.02 when increasing the code distance by 2, culminating in a 101-qubit distance-7 code with 0.143% ± 0.003 per cent error per cycle of error correction. This logical memory is also beyond breakeven, exceeding the lifetime of its best physical qubit by a factor of 2.4 ± 0.3. Our system maintains below-threshold performance when decoding in real time, achieving an average decoder latency of 63 microseconds at distance 5 up to a million cycles, with a cycle time of 1.1 microseconds. We also run repetition codes up to distance 29 and find that logical performance is limi",
+  "doi": "10.1038/s41586-024-08449-y",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 2125,
+   "type": "article",
+   "venue": "Nature",
+   "oa_url": "https://www.nature.com/articles/s41586-024-08449-y.pdf",
+   "openalex_id": "https://openalex.org/W4405183524"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "UMA: A Family of Universal Models for Atoms",
+  "url": "https://doi.org/10.52202/085713-4310",
+  "published": "2025-01-01",
+  "authors": [
+   "Brandon M. Wood",
+   "Misko Dzamba",
+   "Xiang Fu",
+   "Meng Gao",
+   "Muhammed Shuaibi",
+   "Luis Barroso-Luque",
+   "Kareem Abdelmaqsoud",
+   "Vahe Gharakhanyan",
+   "John R. Kitchin",
+   "Daniel Levine"
+  ],
+  "summary": "The ability to quickly and accurately compute properties from atomic simulations is critical for advancing a large number of applications in chemistry and materials science including drug discovery, energy storage, and semiconductor manufacturing. To address this need, Meta FAIR presents a family of Universal Models for Atoms (UMA), designed to push the frontier of speed, accuracy, and generalization. UMA models are trained on half a billion unique 3D atomic structures (the largest training runs to date) by compiling data across multiple chemical domains, e.g. molecules, materials, and catalysts. We develop empirical scaling laws to help understand how to increase model capacity alongside dataset size to achieve the best accuracy. The UMA small and medium models utilize a novel architectural design we refer to as mixture of linear experts that enables increasing model capacity without sacrificing speed. For example, UMA-medium has 1.4B parameters but only ~50M active parameters per atomic structure. We evaluate UMA models on a diverse set of applications across multiple domains and find that, remarkably, a single model without any fine-tuning can perform similarly or better than sp",
+  "doi": "10.52202/085713-4310",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 602,
+   "type": "conference-paper",
+   "venue": "neural information processing systems",
+   "oa_url": "https://doi.org/10.52202/085713-4310",
+   "openalex_id": "https://openalex.org/W4416524231"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Sparse Blossom: correcting a million errors per core second with minimum-weight matching",
+  "url": "https://doi.org/10.22331/q-2025-01-20-1600",
+  "published": "2025-01-20",
+  "authors": [
+   "Oscar Higgott",
+   "Craig Gidney"
+  ],
+  "summary": "In this work, we introduce a fast implementation of the minimum-weight perfect matching (MWPM) decoder, the most widely used decoder for several important families of quantum error correcting codes, including surface codes. Our algorithm, which we call sparse blossom, is a variant of the blossom algorithm which directly solves the decoding problem relevant to quantum error correction. Sparse blossom avoids the need for all-to-all Dijkstra searches, common amongst MWPM decoder implementations. For 0.1% circuit-level depolarising noise, sparse blossom processes syndrome data in both X and Z bases of distance-17 surface code circuits in less than one microsecond per round of syndrome extraction on a single core, which matches the rate at which syndrome data is generated by superconducting quantum computers. Our implementation is open-source, and has been released in version 2 of the PyMatching library.",
+  "doi": "10.22331/q-2025-01-20-1600",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 534,
+   "type": "article",
+   "venue": "Quantum",
+   "oa_url": "https://quantum-journal.org/papers/q-2025-01-20-1600/pdf/",
+   "openalex_id": "https://openalex.org/W4406617380"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Neuromorphic computing at scale",
+  "url": "https://doi.org/10.1038/s41586-024-08253-8",
+  "published": "2025-01-22",
+  "authors": [
+   "Dhireesha Kudithipudi",
+   "Catherine D. Schuman",
+   "Craig Michael Vineyard",
+   "Tej Pandit",
+   "Cory E. Merkel",
+   "Rajkumar Chinnakonda Kubendran",
+   "James B. Aimone",
+   "Garrick Orchard",
+   "Christian Mayr",
+   "Ryad Benjamin Benosman"
+  ],
+  "summary": "",
+  "doi": "10.1038/s41586-024-08253-8",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 605,
+   "type": "review",
+   "venue": "Nature",
+   "oa_url": null,
+   "openalex_id": "https://openalex.org/W4406694068"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A guidance to intelligent metamaterials and metamaterials intelligence",
+  "url": "https://doi.org/10.1038/s41467-025-56122-3",
+  "published": "2025-01-29",
+  "authors": [
+   "Chao Qian",
+   "Ido E. Kaminer",
+   "Hongsheng Chen"
+  ],
+  "summary": "The bidirectional interactions between metamaterials and artificial intelligence have recently attracted immense interest to motivate scientists to revisit respective communities, giving rise to the proliferation of intelligent metamaterials and metamaterials intelligence. Owning to the strong nonlinear fitting and generalization ability, artificial intelligence is poised to serve as a materials-savvy surrogate electromagnetic simulator and a high-speed computing nucleus that drives numerous self-driving metamaterial applications, such as invisibility cloak, imaging, detection, and wireless communication. In turn, metamaterials create a versatile electromagnetic manipulator for wave-based analogue computing to be complementary with conventional electronic computing. In this Review, we stand from a unified perspective to review the recent advancements in these two nascent fields. For intelligent metamaterials, we discuss how artificial intelligence, exemplified by deep learning, streamline the photonic design, foster independent working manner, and unearth latent physics. For metamaterials intelligence, we particularly unfold three canonical categories, i.e., wave-based neural netwo",
+  "doi": "10.1038/s41467-025-56122-3",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 344,
+   "type": "review",
+   "venue": "Nature Communications",
+   "oa_url": "https://www.nature.com/articles/s41467-025-56122-3.pdf",
+   "openalex_id": "https://openalex.org/W4406951686"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "DESI 2024 VI: cosmological constraints from the measurements of baryon acoustic oscillations",
+  "url": "https://doi.org/10.1088/1475-7516/2025/02/021",
+  "published": "2025-02-01",
+  "authors": [
+   "A. G. Adame",
+   "J. Aguilar",
+   "Steven P. Ahlen",
+   "Shadab Alam",
+   "D. M. Alexander",
+   "Marcelo A. Alvarez",
+   "O. Alves",
+   "Abhishek Anand",
+   "U. Andrade",
+   "Eric Armengaud"
+  ],
+  "summary": "We present cosmological results from the measurement of baryon acoustic oscillations (BAO) in galaxy, quasar and Lyman- α forest tracers from the first year of observations from the Dark Energy Spectroscopic Instrument (DESI), to be released in the DESI Data Release 1. DESI BAO provide robust measurements of the transverse comoving distance and Hubble rate, or their combination, relative to the sound horizon, in seven redshift bins from over 6 million extragalactic objects in the redshift range 0.1 < z < 4.2. To mitigate confirmation bias, a blind analysis was implemented to measure the BAO scales. DESI BAO data alone are consistent with the standard flat ΛCDM cosmological model with a matter density Ω m =0.295±0.015. Paired with a baryon density prior from Big Bang Nucleosynthesis and the robustly measured acoustic angular scale from the cosmic microwave background (CMB), DESI requires H 0 =(68.52±0.62) km s -1 Mpc -1. In conjunction with CMB anisotropies from Planck and CMB lensing data from Planck and ACT, we find Ω m =0.307± 0.005 and H 0 =(67.97±0.38) km s -1 Mpc -1. Extending the baseline model with a constant dark energy equation of state parameter w, DESI BAO alone require ",
+  "doi": "10.1088/1475-7516/2025/02/021",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 2645,
+   "type": "article",
+   "venue": "Journal of Cosmology and Astroparticle Physics",
+   "oa_url": "https://doi.org/10.1088/1475-7516/2025/02/021",
+   "openalex_id": "https://openalex.org/W4394029306"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "An integrated large-scale photonic accelerator with ultralow latency",
+  "url": "https://doi.org/10.1038/s41586-025-08786-6",
+  "published": "2025-04-09",
+  "authors": [
+   "Shiyue Hua",
+   "Erwan Divita",
+   "Shanshan Yu",
+   "Bo Peng",
+   "Charles Roques‐Carmes",
+   "Zhan Su",
+   "Chen Zhang",
+   "Yanfei Bai",
+   "Jinghui Zou",
+   "Yunpeng Zhu"
+  ],
+  "summary": "Integrated photonics, particularly silicon photonics, have emerged as cutting-edge technology driven by promising applications such as short-reach communications, autonomous driving, biosensing and photonic computing1-4. As advances in AI lead to growing computing demands, photonic computing has gained considerable attention as an appealing candidate. Nonetheless, there are substantial technical challenges in the scaling up of integrated photonics systems to realize these advantages, such as ensuring consistent performance gains in upscaled integrated device clusters, establishing standard designs and verification processes for complex circuits, as well as packaging large-scale systems. These obstacles arise primarily because of the relative immaturity of integrated photonics manufacturing and the scarcity of advanced packaging solutions involving photonics. Here we report a large-scale integrated photonic accelerator comprising more than 16,000 photonic components. The accelerator is designed to deliver standard linear matrix multiply-accumulate (MAC) functions, enabling computing with high speed up to 1 GHz frequency and low latency as small as 3 ns per cycle. Logic, memory and c",
+  "doi": "10.1038/s41586-025-08786-6",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 347,
+   "type": "article",
+   "venue": "Nature",
+   "oa_url": "https://www.nature.com/articles/s41586-025-08786-6.pdf",
+   "openalex_id": "https://openalex.org/W4409283793"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Euclid: I. Overview of the Euclid mission",
+  "url": "https://doi.org/10.1051/0004-6361/202450810",
+  "published": "2025-04-30",
+  "authors": [
+   "Y. Mellier",
+   "Abdurrouf",
+   "Javier A Acevedo Barroso",
+   "Ana Achúcarro",
+   "Julian Adamek",
+   "R. Adam",
+   "Graeme E. Addison",
+   "N. Aghanim",
+   "M. Aguena",
+   "Virginia Ajani"
+  ],
+  "summary": "The current standard model of cosmology successfully describes a variety of measurements, but the nature of its main ingredients, dark matter and dark energy, remains unknown. Euclid is a medium-class mission in the Cosmic Vision 2015–2025 programme of the European Space Agency (ESA) that will provide high-resolution optical imaging, as well as near-infrared imaging and spectroscopy, over about 14 000 deg 2 of extragalactic sky. In addition to accurate weak lensing and clustering measurements that probe structure formation over half of the age of the Universe, its primary probes for cosmology, these exquisite data will enable a wide range of science. This paper provides a high-level overview of the mission, summarising the survey characteristics, the various data-processing steps, and data products. We also highlight the main science objectives and expected performance.",
+  "doi": "10.1051/0004-6361/202450810",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 1390,
+   "type": "article",
+   "venue": "Astronomy and Astrophysics",
+   "oa_url": "https://doi.org/10.1051/0004-6361/202450810",
+   "openalex_id": "https://openalex.org/W4398795509"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Artificial intelligence and machine learning in cybersecurity: a deep dive into state-of-the-art techniques and future paradigms",
+  "url": "https://doi.org/10.1007/s10115-025-02429-y",
+  "published": "2025-04-30",
+  "authors": [
+   "Nachaat AbdElatif Mohamed"
+  ],
+  "summary": "The integration of artificial intelligence (AI) and machine learning (ML) into cybersecurity has driven a transformational shift, significantly enhancing the ability to detect, respond to, and mitigate complex cyber threats. Traditional defense mechanisms are increasingly inadequate against sophisticated attacks, necessitating the adoption of AI-driven security solutions. This review paper presents a novel, in-depth analysis of state-of-the-art AI and ML techniques applied to intrusion detection, malware classification, behavioral analysis, and threat intelligence. Unlike existing studies, this work not only synthesizes current advancements but also identifies key limitations and emerging research gaps in AI-powered cybersecurity. A key novelty of this paper lies in its comprehensive evaluation of adversarial defense mechanisms, addressing how AI models can be hardened against adversarial attacks and data manipulation techniques. Additionally, we explore the growing role of federated learning in collaborative threat intelligence, offering privacy-preserving security models that enhance real-time cyber defense across decentralized networks. Another major contribution is our discussi",
+  "doi": "10.1007/s10115-025-02429-y",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 485,
+   "type": "article",
+   "venue": "Knowledge and Information Systems",
+   "oa_url": "https://link.springer.com/content/pdf/10.1007/s10115-025-02429-y.pdf",
+   "openalex_id": "https://openalex.org/W4409974568"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A Survey on Large Language Model Acceleration based on KV Cache Management",
+  "url": "https://doi.org/10.48550/arxiv.2412.19442",
+  "published": "2025-05-01",
+  "authors": [
+   "Haoyang Li",
+   "Yiming Li",
+   "Anxin Tian",
+   "Tang, Tianhao",
+   "Zhanchao XU",
+   "Chen, Xuejia",
+   "Nicole Hu",
+   "Dong, Wei",
+   "Qing Li",
+   "Lei Chen"
+  ],
+  "summary": "Large Language Models (LLMs) have revolutionized a wide range of domains such as natural language processing, computer vision, and multi-modal tasks due to their ability to comprehend context and perform logical reasoning. However, the computational and memory demands of LLMs, particularly during inference, pose significant challenges when scaling them to real-world, long-context, and real-time applications. Key-Value (KV) cache management has emerged as a critical optimization technique for accelerating LLM inference by reducing redundant computations and improving memory utilization. This survey provides a comprehensive overview of KV cache management strategies for LLM acceleration, categorizing them into token-level, model-level, and system-level optimizations. Token-level strategies include KV cache selection, budget allocation, merging, quantization, and low-rank decomposition, while model-level optimizations focus on architectural innovations and attention mechanisms to enhance KV reuse. System-level approaches address memory management, scheduling, and hardware-aware designs to improve efficiency across diverse computing environments. Additionally, the survey provides an ov",
+  "doi": "10.48550/arxiv.2412.19442",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 203,
+   "type": "article",
+   "venue": "Transactions on machine learning research",
+   "oa_url": "https://openreview.net/pdf?id=z3JZzu9EA3",
+   "openalex_id": "https://openalex.org/W4405902850"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Llama-Nemotron: Efficient Reasoning Models",
+  "url": "https://doi.org/10.48550/arxiv.2505.00949",
+  "published": "2025-05-02",
+  "authors": [
+   "Akhiad Bercovich",
+   "Itay Levy",
+   "Izik Golan",
+   "Mohammad Dabbah",
+   "Ran El‐Yaniv",
+   "Omri Puny",
+   "Ido Galil",
+   "Zach Moshe",
+   "Tomer Ronen",
+   "Najeeb Nabwani"
+  ],
+  "summary": "We introduce the Llama-Nemotron series of models, an open family of heterogeneous reasoning models that deliver exceptional reasoning capabilities, inference efficiency, and an open license for enterprise use. The family comes in three sizes -- Nano (8B), Super (49B), and Ultra (253B) -- and performs competitively with state-of-the-art reasoning models such as DeepSeek-R1 while offering superior inference throughput and memory efficiency. In this report, we discuss the training procedure for these models, which entails using neural architecture search from Llama 3 models for accelerated inference, knowledge distillation, and continued pretraining, followed by a reasoning-focused post-training stage consisting of two main parts: supervised fine-tuning and large scale reinforcement learning. Llama-Nemotron models are the first open-source models to support a dynamic reasoning toggle, allowing users to switch between standard chat and reasoning modes during inference. To further support open research and facilitate model development, we provide the following resources: 1. We release the Llama-Nemotron reasoning models -- LN-Nano, LN-Super, and LN-Ultra -- under the commercially permis",
+  "doi": "10.48550/arxiv.2505.00949",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 266,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2505.00949",
+   "openalex_id": "https://openalex.org/W4416063600"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Qwen3 Technical Report",
+  "url": "https://doi.org/10.48550/arxiv.2505.09388",
+  "published": "2025-05-14",
+  "authors": [
+   "Yang, An",
+   "A. Li",
+   "Baosong Yang",
+   "Beichen Zhang",
+   "Binyuan Hui",
+   "Zheng, Bo",
+   "B. X. Yu",
+   "Chang Gao",
+   "C. Huang",
+   "Chenxu Lv"
+  ],
+  "summary": "In this work, we present Qwen3, the latest version of the Qwen model family. Qwen3 comprises a series of large language models (LLMs) designed to advance performance, efficiency, and multilingual capabilities. The Qwen3 series includes models of both dense and Mixture-of-Expert (MoE) architectures, with parameter scales ranging from 0.6 to 235 billion. A key innovation in Qwen3 is the integration of thinking mode (for complex, multi-step reasoning) and non-thinking mode (for rapid, context-driven responses) into a unified framework. This eliminates the need to switch between different models--such as chat-optimized models (e.g., GPT-4o) and dedicated reasoning models (e.g., QwQ-32B)--and enables dynamic mode switching based on user queries or chat templates. Meanwhile, Qwen3 introduces a thinking budget mechanism, allowing users to allocate computational resources adaptively during inference, thereby balancing latency and performance based on task complexity. Moreover, by leveraging the knowledge from the flagship models, we significantly reduce the computational resources required to build smaller-scale models, while ensuring their highly competitive performance. Empirical evaluat",
+  "doi": "10.48550/arxiv.2505.09388",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 20926,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2505.09388",
+   "openalex_id": "https://openalex.org/W4414939355"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "How Hungry is AI? Benchmarking Energy, Water, and Carbon Footprint of LLM Inference",
+  "url": "https://doi.org/10.48550/arxiv.2505.09598",
+  "published": "2025-05-14",
+  "authors": [
+   "Nidhal Jegham",
+   "Marwan F. Abdelatti",
+   "Chan Young Koh",
+   "Lassad Elmoubarki",
+   "Abdeltawab Hendawi"
+  ],
+  "summary": "This paper introduces an infrastructure-aware benchmarking framework for quantifying the environmental footprint of LLM inference across 30 state-of-the-art models in commercial datacenters. The framework combines public API performance data with company-specific environmental multipliers and statistical inference of hardware configurations. We additionally utilize cross-efficiency Data Envelopment Analysis (DEA) to rank models by performance relative to environmental cost and provide a dynamically updated dashboard that visualizes model-level energy, water, and carbon metrics. Results show the most energy-intensive models exceed 29 Wh per long prompt, over 65 times the most efficient systems. Even a 0.42 Wh short query, when scaled to 700M queries/day, aggregates to annual electricity comparable to 35{,}000 U.S. homes, evaporative freshwater equal to the annual drinking needs of 1.2M people, and carbon emissions requiring a Chicago-sized forest to offset. These findings highlight a growing paradox: as AI becomes cheaper and faster, global adoption drives disproportionate resource consumption. Our methodology offers a standardized, empirically grounded basis for sustainability benc",
+  "doi": "10.48550/arxiv.2505.09598",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 360,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2505.09598",
+   "openalex_id": "https://openalex.org/W4415137654"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Tiny Machine Learning and On-Device Inference: A Survey of Applications, Challenges, and Future Directions",
+  "url": "https://doi.org/10.3390/s25103191",
+  "published": "2025-05-19",
+  "authors": [
+   "Soroush Heydari",
+   "Qusay H. Mahmoud"
+  ],
+  "summary": "The growth in artificial intelligence and its applications has led to increased data processing and inference requirements. Traditional cloud-based inference solutions are often used but may prove inadequate for applications requiring near-instantaneous response times. This review examines Tiny Machine Learning, also known as TinyML, as an alternative to cloud-based inference. The review focuses on applications where transmission delays make traditional Internet of Things (IoT) approaches impractical, thus necessitating a solution that uses TinyML and on-device inference. This study, which follows the PRISMA guidelines, covers TinyML's use cases for real-world applications by analyzing experimental studies and synthesizing current research on the characteristics of TinyML experiments, such as machine learning techniques and the hardware used for experiments. This review identifies existing gaps in research as well as the means to address these gaps. The review findings suggest that TinyML has a strong record of real-world usability and offers advantages over cloud-based inference, particularly in environments with bandwidth constraints and use cases that require rapid response time",
+  "doi": "10.3390/s25103191",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 296,
+   "type": "review",
+   "venue": "Sensors",
+   "oa_url": "https://www.mdpi.com/1424-8220/25/10/3191/pdf?version=1747650727",
+   "openalex_id": "https://openalex.org/W4410500889"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "The IoT and AI in Agriculture: The Time Is Now—A Systematic Review of Smart Sensing Technologies",
+  "url": "https://doi.org/10.3390/s25123583",
+  "published": "2025-06-06",
+  "authors": [
+   "Tymoteusz I. Miller",
+   "Grzegorz Mikiciuk",
+   "Irmina Durlik",
+   "Małgorzata Mikiciuk",
+   "Adrianna Łobodzińska",
+   "M. Śnieg"
+  ],
+  "summary": "The integration of the Internet of Things (IoT) and artificial intelligence (AI) has reshaped modern agriculture by enabling precision farming, real-time monitoring, and data-driven decision-making. This systematic review, conducted in accordance with the PRISMA methodology, provides a comprehensive overview of recent advancements in smart sensing technologies for arable crops and grasslands. We analyzed the peer-reviewed literature published between 2020 and 2024, focusing on the adoption of IoT-based sensor networks and AI-driven analytics across various agricultural applications. The findings reveal a significant increase in research output, particularly in the use of optical, acoustic, electromagnetic, and soil sensors, alongside machine learning models such as SVMs, CNNs, and random forests for optimizing irrigation, fertilization, and pest management strategies. However, this review also identifies critical challenges, including high infrastructure costs, limited interoperability, connectivity constraints in rural areas, and ethical concerns regarding transparency and data privacy. To address these barriers, recent innovations have emphasized the potential of Edge AI for loca",
+  "doi": "10.3390/s25123583",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 490,
+   "type": "review",
+   "venue": "Sensors",
+   "oa_url": "https://www.mdpi.com/1424-8220/25/12/3583/pdf?version=1749215159",
+   "openalex_id": "https://openalex.org/W4411091570"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "ShuffleInfer: Disaggregate LLM Inference for Mixed Downstream Workloads",
+  "url": "https://doi.org/10.1145/3732941",
+  "published": "2025-06-30",
+  "authors": [
+   "C.-C. Hu",
+   "Heyang Huang",
+   "Liangliang Xu",
+   "Xusheng Chen",
+   "Chenxi Wang",
+   "Jiang Xu",
+   "Shuang Chen",
+   "Hao Feng",
+   "Sa Wang",
+   "Yungang Bao"
+  ],
+  "summary": "Transformer-based large language model (LLM) inference serving is now the backbone of many cloud services. LLM inference consists of a prefill phase and a decode phase. However, existing LLM deployment practices often overlook the distinct characteristics of these phases, leading to significant interference. To mitigate interference, our insight is to carefully schedule and group inference requests based on their characteristics. We realize this idea in ShuffleInfer through three pillars. First, it partitions prompts into fixed-size chunks so that the accelerator always runs close to its computation-saturated limit. Second, it disaggregates prefill and decode instances so each can run independently. Finally, it uses a smart two-level scheduling algorithm augmented with predicted resource usage to avoid decode scheduling hotspots. Results show that ShuffleInfer improves time-to-first-token (TTFT), job completion time (JCT), and inference efficiency in terms of performance per dollar by a large margin, e.g., it uses 38% less resources all the while lowering average TTFT and average JCT by 97% and 47%, respectively.",
+  "doi": "10.1145/3732941",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 232,
+   "type": "article",
+   "venue": "ACM Transactions on Architecture and Code Optimization",
+   "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3732941",
+   "openalex_id": "https://openalex.org/W4409963643"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A Comprehensive Overview of Large Language Models",
+  "url": "https://doi.org/10.1145/3744746",
+  "published": "2025-08-18",
+  "authors": [
+   "Humza Naveed",
+   "Asad Ullah Khan",
+   "Shi Qiu",
+   "Muhammad Saqib",
+   "Saeed Anwar",
+   "Muhammad Usman",
+   "Naveed Akhtar",
+   "Nick M. Barnes",
+   "Ajmal Saeed Mian"
+  ],
+  "summary": "Large Language Models (LLMs) have recently demonstrated remarkable capabilities in natural language processing tasks and beyond. This success of LLMs has led to a large influx of research contributions in this direction. These works encompass diverse topics such as architectural innovations, better training strategies, context length improvements, fine-tuning, multimodal LLMs, robotics, datasets, benchmarking, efficiency, and more. With the rapid development of techniques and regular breakthroughs in LLM research, it has become considerably challenging to perceive the bigger picture of the advances in this direction. Considering the rapidly emerging plethora of literature on LLMs, it is imperative that the research community is able to benefit from a concise yet comprehensive overview of the recent developments in this field. This article provides an overview of the literature on a broad range of LLM-related concepts. Our self-contained comprehensive overview of LLMs discusses relevant background concepts along with covering the advanced topics at the frontier of research in LLMs. This review article is intended to provide not only a systematic survey but also a quick, comprehensiv",
+  "doi": "10.1145/3744746",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "ai-saasavran": 2,
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 3410,
+   "type": "article",
+   "venue": "ACM Transactions on Intelligent Systems and Technology",
+   "oa_url": "https://arxiv.org/pdf/2307.06435",
+   "openalex_id": "https://openalex.org/W4411403346"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A tweezer array with 6,100 highly coherent atomic qubits",
+  "url": "https://doi.org/10.1038/s41586-025-09641-4",
+  "published": "2025-09-24",
+  "authors": [
+   "Hannah J. Manetsch",
+   "Gyohei Nomura",
+   "Elie Bataille",
+   "Xudong Lv",
+   "Kon H. Leung",
+   "Manuel Endres"
+  ],
+  "summary": "Optical tweezer arrays1,2 have transformed atomic and molecular physics, now forming the backbone for a range of leading experiments in quantum computing3-8, simulation1,9-12 and metrology13-15. Typical experiments trap tens to hundreds of atomic qubits and, recently, systems with around 1,000 atoms were realized without defining qubits or demonstrating coherent control16-18. However, scaling to thousands of atomic qubits with long coherence times and low-loss and high-fidelity imaging is an outstanding challenge and critical for progress in quantum science, particularly towards quantum error correction (QEC)19,20. Here we experimentally realize an array of optical tweezers trapping more than 6,100 neutral atoms in around 12,000 sites, simultaneously surpassing state-of-the-art performance for several metrics that underpin the success of the platform. Specifically, while scaling to such a large number of atoms, we demonstrate a coherence time of 12.6(1) s, a record for hyperfine qubits in an optical tweezer array. We show room-temperature trapping lifetimes of about 23 min, enabling record-high imaging survival of 99.98952(1)% with an imaging fidelity of more than 99.99%. We presen",
+  "doi": "10.1038/s41586-025-09641-4",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 501,
+   "type": "article",
+   "venue": "Nature",
+   "oa_url": "https://doi.org/10.1038/s41586-025-09641-4",
+   "openalex_id": "https://openalex.org/W4414473421"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Domain Specialization as the Key to Make Large Language Models Disruptive: A Comprehensive Survey",
+  "url": "https://doi.org/10.1145/3764579",
+  "published": "2025-10-06",
+  "authors": [
+   "Chen Ling",
+   "Xujiang Zhao",
+   "Jiaying Lu",
+   "Chengyuan Deng",
+   "Can Zheng",
+   "Junxiang Wang",
+   "Tanmoy Chowdhury",
+   "Yun Li",
+   "Hejie Cui",
+   "Xuchao Zhang"
+  ],
+  "summary": "Large language models (LLMs) have significantly advanced the field of natural language processing (NLP), providing a highly useful, task-agnostic foundation for a wide range of applications. However, directly applying LLMs to solve sophisticated problems in specific domains meets many hurdles, caused by the heterogeneity of domain data, the sophistication of domain knowledge, the uniqueness of domain objectives, and the diversity of the constraints (e.g., various social norms, cultural conformity, religious beliefs, and ethical standards in the domain applications). Domain specification techniques are key to making large language models disruptive in many applications. Specifically, to solve these hurdles, there has been a notable increase in research and practices conducted in recent years on the domain specialization of LLMs. This emerging field of study, with its substantial potential for impact, necessitates a comprehensive and systematic review to summarize better and guide ongoing work in this area. In this article, we present a comprehensive survey on domain specification techniques for large language models, an emerging direction critical for large language model applicatio",
+  "doi": "10.1145/3764579",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 490,
+   "type": "article",
+   "venue": "ACM Computing Surveys",
+   "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3764579",
+   "openalex_id": "https://openalex.org/W4413941679"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Guidelines for accurate evaluation of photodetectors based on emerging semiconductor technologies",
+  "url": "https://doi.org/10.1038/s41566-025-01759-1",
+  "published": "2025-11-01",
+  "authors": [
+   "Vincenzo Pecunia",
+   "Thomas D. Anthopoulos",
+   "Ardalan Armin",
+   "Benjamin Bouthinon",
+   "Mario Caironi",
+   "Andrés Castellanos-Gómez",
+   "Yongsheng Chen",
+   "Kilwon Cho",
+   "Charlotte Clegg",
+   "Xiaosheng Fang"
+  ],
+  "summary": "",
+  "doi": "10.1038/s41566-025-01759-1",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 281,
+   "type": "article",
+   "venue": "Nature Photonics",
+   "oa_url": "https://www.nature.com/articles/s41566-025-01759-1.pdf",
+   "openalex_id": "https://openalex.org/W4415816113"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "GLM-5: from Vibe Coding to Agentic Engineering",
+  "url": "https://doi.org/10.48550/arxiv.2602.15763",
+  "published": "2026-02-17",
+  "authors": [
+   "5 Team",
+   ":",
+   "Aohan Zeng",
+   "Xin Lv",
+   "Zhenyu Hou",
+   "Zhengxiao Du",
+   "Qinkai Zheng",
+   "Bin Chen",
+   "Da Yin",
+   "Chendi Ge"
+  ],
+  "summary": "We present GLM-5, a next-generation foundation model designed to transition the paradigm of vibe coding to agentic engineering. Building upon the agentic, reasoning, and coding (ARC) capabilities of its predecessor, GLM-5 adopts DSA to significantly reduce training and inference costs while maintaining long-context fidelity. To advance model alignment and autonomy, we implement a new asynchronous reinforcement learning infrastructure that drastically improves post-training efficiency by decoupling generation from training. Furthermore, we propose novel asynchronous agent RL algorithms that further improve RL quality, enabling the model to learn from complex, long-horizon interactions more effectively. Through these innovations, GLM-5 achieves state-of-the-art performance on major open benchmarks. Most critically, GLM-5 demonstrates unprecedented capability in real-world coding tasks, surpassing previous baselines in handling end-to-end software engineering challenges. Code, models, and more information are available at https://github.com/zai-org/GLM-5.",
+  "doi": "10.48550/arxiv.2602.15763",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 1047,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2602.15763",
+   "openalex_id": "https://openalex.org/W7130402983"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data for: Kinetics and mechanism of the massive fcc-to-hcp transformation in laser powder bed fused Co–Cr–Mo",
+  "url": "https://zenodo.org/records/23653338",
+  "published": "2026-10-26",
+  "authors": [
+   "Waite, Lucy",
+   "Song, Jie",
+   "Nadimi, Mahdi",
+   "Fu, Yao"
+  ],
+  "summary": "Measurements and derived results supporting the article \"Kinetics and mechanism of the massive fcc-to-hcp transformation in laser powder bed fused Co&ndash;Cr&ndash;Mo\" (submitted to the Journal of Alloys and Compounds). Co&ndash;28Cr&ndash;6Mo bars built by laser powder bed fusion with four parameter sets (volumetric energy density 117&ndash;208 J/mm&sup3;) were aged isothermally at 780&ndash;880 &deg;C in a thermomechanical analyzer. The dataset contains the raw dilatometry curves, normalized transformed-fraction curves and Johnson&ndash;Mehl&ndash;Avrami&ndash;Kolmogorov fits; time&ndash;temperature&ndash;transformation times, Arrhenius and nucleation-theory fit parameters, repeatability and time-origin sensitivity analyses; raw electron backscatter diffraction maps (EDAX OIM HDF5) of the as-built, ~50% HCP and 100% HCP conditions of two parameter sets, with derived orientation-relationship (Shoji&ndash;Nishiyama), grain-boundary-character, kernel average misorientation and pole-figure results; and the source data of the article figures. See README.md for the folder structure, sample codes, units and column definitions.",
+  "doi": "10.5281/zenodo.23653338",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Powering up for a pivotal moment",
+  "url": "https://news.mit.edu/2026/powering-up-for-pivotal-moment-1102",
+  "published": "2026-11-02",
+  "authors": [
+   "news.mit.edu"
+  ],
+  "summary": "From a nuclear revival to qubits, the MIT Energy Initiative’s annual research conference tracked deployment of today’s technologies to discovery of tomorrow’s breakthroughs.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A Survey on LLM-Based Code Generation for Low-Resource and Domain-Specific Programming Languages",
+  "url": "https://doi.org/10.1145/3770084",
+  "published": "2026-11-04",
+  "authors": [
+   "Sathvik Joel",
+   "Jie JW Wu",
+   "Fatemeh H. Fard"
+  ],
+  "summary": "Large Language Models (LLMs) have shown remarkable capabilities in code generation for popular programming languages. However, their performance in Low-Resource Programming Languages (LRPLs) and Domain-Specific Languages (DSLs) remains a critical challenge. This gap affects millions of developers—with Rust alone having 3.5 million users—who are currently unable to fully leverage LLM capabilities. LRPLs and DSLs face unique challenges, including severe data scarcity and, for DSLs, highly specialized syntax and semantics that are poorly represented in general-purpose datasets. Addressing these challenges is crucial as LRPLs and DSLs significantly enhance development efficiency in specialized domains and applications, including financial and scientific works. While several surveys on LLMs for software engineering and code exist, none comprehensively address the challenges and opportunities specific to LRPLs and DSLs. Our survey fills this gap by providing a systematic review of the current state, methodologies, and challenges in leveraging LLMs for code generation in LRPL and DSL. We filtered 111 papers from over 27,000 published studies from 2020–2024 to understand the capabilities a",
+  "doi": "10.1145/3770084",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 218,
+   "type": "article",
+   "venue": "ACM Transactions on Software Engineering and Methodology",
+   "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3770084",
+   "openalex_id": "https://openalex.org/W4414913062"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Three Lincoln Laboratory technologies receive 2026 R&D 100 Awards",
+  "url": "https://news.mit.edu/2026/lincoln-laboratory-technologies-receive-rd-100-awards-1112",
+  "published": "2026-11-12",
+  "authors": [
+   "news.mit.edu"
+  ],
+  "summary": "A secure operating system, a quantum microsystem platform, and a 5G interference-canceling algorithm are named among the year's most significant innovations.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
+  "url": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
+  "published": "2026-11-23",
+  "authors": [
+   "news.mit.edu"
+  ],
+  "summary": "The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "RFC 10090: BGP Usage for Software-Defined WAN (SD-WAN) Overlay Networks",
+  "url": "https://www.rfc-editor.org/info/rfc10090/",
+  "published": "2026-11-23",
+  "authors": [
+   "www.rfc-editor.org"
+  ],
+  "summary": "This document illustrates how a BGP-based control plane can be used to manage large-scale Software-Defined WAN (SD-WAN) overlay networks by distributing edge service reachability information, WAN port attributes, and underlay path details, thereby minimizing manual provisioning. In such deployments, BGP can provide a standards-based mechanism for distributing information that may otherwise be exchanged using proprietary SD-WAN control plane mechanisms. However, extensions to BGP are needed to achieve this.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://www.rfc-editor.org/rfcrss.xml",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "feed": "https://www.rfc-editor.org/rfcrss.xml"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ARTEMISIA QUANTUM CHEMISTRY AND MOLECULAR COMPUTATION F051–F060 · STARLI · White Rainbow Era · Research Working Edition v1.0 Integrated scientific technical notebook | Prospective, nonclinical, falsifiable and reproducible. The ten studies follow the retrieved complete Family 06 quantum chemistry sequence; English titles are editorial translations. Synthetic relations are hypotheses and measurement models, not evidence of human efficacy. Civilization inscription: Let the fragrance of ancient botanical wisdom become a question that future science can faithfully answer. Ten flagship studies F051 | Electronic Structure Calculations of Artemisia Molecules Primary endpoint model: E = <psi|H|psi> [eV]. Minimum prototype: authenticated structures and reference calculations. Strong comparator: calibrated simple reference, plus controls for state misassignment and basis error. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F052 | Frontier Orbitals and Chemical Reactivity of Artemisia Primary endpoint model: gap = E_LUMO - E_HOMO [eV]. Minimum prototype: archived orbital calculations and reference spectra. Strong comparator: calibrated simple reference, plus controls for orbital gap mistaken for reaction barrier. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F053 | Density Functional Theory for Artemisia Natural Products Primary endpoint model: Eerr = E_model - E_ref [kJ/mol]. Minimum prototype: small molecular benchmark with fixed reference geometries. Strong comparator: calibrated simple reference, plus controls for functional and reference errors. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F054 | Quantum-Chemical Absorption Spectra of Artemisia Primary endpoint model: lambda = 1239.841984 / E_exc [nm]. Minimum prototype: excited-state calculations and authenticated spectra. Strong comparator: calibrated simple reference, plus controls for state mixing and vibronic shifts. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F055 | Electron Transfer in Artemisia Antioxidant Molecules Primary endpoint model: DG = -n*F*DeltaE/1000 [kJ/mol]. Minimum prototype: balanced redox couples and cell-free reference records. Strong comparator: calibrated simple reference, plus controls for unmatched potentials and probe interference. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F056 | Hydrogen Atom Transfer and Reaction Barriers Primary endpoint model: k = (kB*T/h)*exp(-DGbar/(R*T)) [1/s]. Minimum prototype: reference reaction paths and archived kinetic data. Strong comparator: calibrated simple reference, plus controls for wrong path and tunneling or solvent dynamics. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F057 | Protein Binding Free Energy of Artemisia Molecules Primary endpoint model: DG = R*T*ln(Kd/c0)/1000 [kJ/mol]. Minimum prototype: authenticated ligand and purified-protein reference records. Strong comparator: calibrated simple reference, plus controls for docking score substituted for affinity. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F058 | Solvation and Quantum Effects in Artemisia Primary endpoint model: DG = -R*T*ln(K)/1000 [kJ/mol]. Minimum prototype: reference partition data and solvation models. Strong comparator: calibrated simple reference, plus controls for inconsistent standard states and solvent representation. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F059 | Quantum Computing Assisted Molecular Simulation Primary endpoint model: E = sum(c_j*p_j) [eV]. Minimum prototype: small classically solvable Hamiltonians and simulated circuits. Strong comparator: calibrated simple reference, plus controls for noise and unfair resource accounting. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F060 | Cross-Validation of Quantum Chemistry Against Measurements Primary endpoint model: RMSE = sqrt(sum((yhat_i-y_i)^2)/n) [kJ/mol]. Minimum prototype: locked predictions and independent reference records. Strong comparator: calibrated simple reference, plus controls for data leakage and mismatched measurands. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. Research description This family develops a traceable computational chemistry research program for authenticated Artemisia argyi molecules, beginning with electronic states and frontier orbitals and progressing through density functional theory, absorption spectra, electron transfer, hydrogen atom transfer, binding and solvation free energies, quantum algorithms and independent measurement benchmarks. Published studies motivate hypotheses but do not validate the models in this notebook. Each prediction must preserve molecular identity, charge, spin, conformer, method, reference state and uncertainty. Classical comparison must use equivalent Hamiltonians, accuracy targets and complete resource accounting. No computed descriptor, docking score or simulated circuit establishes human lifespan extension, tissue regeneration or quantum advantage.",
+  "url": "https://zenodo.org/records/24692701",
+  "published": "2026-11-30",
+  "authors": [
+   "33"
+  ],
+  "summary": "ARTEMISIA QUANTUM CHEMISTRY AND MOLECULAR COMPUTATION F051&ndash;F060 &middot; STARLI &middot; White Rainbow Era &middot; Research Working Edition v1.0 Integrated scientific technical notebook | Prospective, nonclinical, falsifiable and reproducible. The ten studies follow the retrieved complete Family 06 quantum chemistry sequence; English titles are editorial translations. Synthetic relations are hypotheses and measurement models, not evidence of human efficacy. Civilization inscription: Let the fragrance of ancient botanical wisdom become a question that future science can faithfully answer. Ten flagship studies F051 | Electronic Structure Calculations of Artemisia Molecules Primary endpoint model: E = &lt;psi|H|psi&gt; [eV]. Minimum prototype: authenticated structures and reference calculations. Strong comparator: calibrated simple reference, plus controls for state misassignment and basis error. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F052 | Frontier Orbitals and Chemical Reactivity of Artemisia Primary endpoint model: gap = E_LUMO - E_HOMO [eV]. Minimum prototype: archived orbital calculations and reference spectra. St",
+  "doi": "10.5281/zenodo.24692701",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "event",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "clemensLin/IPR-Kernel: v1.0.0 - Code and Data for \"A Basis-Dependent Kernel for Learning Quantum Phases of Matter\"",
+  "url": "https://zenodo.org/records/24693628",
+  "published": "2026-11-30",
+  "authors": [
+   "Vinícius Mohr",
+   "Clemens Lindner"
+  ],
+  "summary": "Initial release accompanying the manuscript &quot;A Basis-Dependent Kernel for Learning Quantum Phases of Matter&quot; (arXiv:2611.25048) by Clemens Lindner, Vinícius Mohr, and Adrián Pérez-Salinas. Contents Implementation of the basis-dependent Inverse Participation Ratio (IPR) kernel Simulation and phase-classification scripts for the transverse-field Ising model (TFIM, including thermal Gibbs states) and the XXZ Heisenberg chain Scripts and numerical datasets reproducing the figures and benchmarks reported in the paper",
+  "doi": "10.5281/zenodo.24693628",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Rules at the Edge: reproduction package for an edge digital twin for urban heat–health early warning (Naples, 2025–2026)",
+  "url": "https://zenodo.org/records/24693132",
+  "published": "2026-11-30",
+  "authors": [
+   "Lorusso, Angelo"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.24693132",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Cryptographic Hardness of Phase Recognition for Constant-Local Hamiltonians",
+  "url": "https://zenodo.org/records/24693185",
+  "published": "2026-11-30",
+  "authors": [
+   "Han, Jing-Hong"
+  ],
+  "summary": "This working paper presents a proposed conditional solution to Problem PB5 of Open Quantum Problems ( https://openquantumproblems.com/np/PB5 ), addressing the computational complexity of recognizing phases of ground states of geometrically constant-local Hamiltonians. Under the subexponential quantum Learning with Errors (LWE) hardness assumption, we construct families of two-dimensional, symmetry-preserving, constant-local Hamiltonians whose ground-state phase recognition requires stretched-exponential computational time in the correlation length. The construction employs biased distributed history states to preserve symmetry-protected topological phases and cryptographic indistinguishability. The result holds under the gap and correlation-length conventions specified in the paper. Lean formal verification has not yet been completed.",
+  "doi": "10.5281/zenodo.24693185",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "time-series-foundation-models/Lag-Llama",
+  "url": "https://huggingface.co/time-series-foundation-models/Lag-Llama",
+  "published": "2024-02-07",
+  "authors": [
+   "time-series-foundation-models"
+  ],
+  "summary": "model · time-series-forecasting · indirme 0 · beğeni 259 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:time series foundation",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 0,
+   "likes": 259,
+   "pipeline_tag": "time-series-forecasting",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Nanoscale imaging and control of altermagnetism in MnTe",
+  "url": "https://doi.org/10.1038/s41586-024-08234-x",
+  "published": "2024-12-11",
+  "authors": [
+   "O. J. Amin",
+   "A. Dal Din",
+   "Evangelos Golias",
+   "Y. R. Niu",
+   "Alexei A. Zakharov",
+   "S. C. Fromage",
+   "Connor Fields",
+   "S. L. Heywood",
+   "Richard Cousins",
+   "Francesco Maccherozzi"
+  ],
+  "summary": "Nanoscale detection and control of the magnetic order underpins a spectrum of condensed-matter research and device functionalities involving magnetism. The key principle involved is the breaking of time-reversal symmetry, which in ferromagnets is generated by an internal magnetization. However, the presence of a net magnetization limits device scalability and compatibility with phases, such as superconductors and topological insulators. Recently, altermagnetism has been proposed as a solution to these restrictions, as it shares the enabling time-reversal-symmetry-breaking characteristic of ferromagnetism, combined with the antiferromagnetic-like vanishing net magnetization1-4. So far, altermagnetic ordering has been inferred from spatially averaged probes4-19. Here we demonstrate nanoscale imaging of altermagnetic states from 100-nanometre-scale vortices and domain walls to 10-micrometre-scale single-domain states in manganese telluride (MnTe)2,7,9,14-16,18,20,21. We combine the time-reversal-symmetry-breaking sensitivity of X-ray magnetic circular dichroism12 with magnetic linear dichroism and photoemission electron microscopy to achieve maps of the local altermagnetic ordering ve",
+  "doi": "10.1038/s41586-024-08234-x",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 377,
+   "type": "article",
+   "venue": "Nature",
+   "oa_url": "https://doi.org/10.1038/s41586-024-08234-x",
+   "openalex_id": "https://openalex.org/W4405268505"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG",
+  "url": "https://doi.org/10.48550/arxiv.2501.09136",
+  "published": "2025-01-15",
+  "authors": [
+   "Aditi Singh",
+   "Abul Ehtesham",
+   "Saket Kumar",
+   "Tala Talaei Khoei",
+   "Athanasios V. Vasilakos"
+  ],
+  "summary": "Large Language Models (LLMs) have advanced artificial intelligence by enabling human-like text generation and natural language understanding. However, their reliance on static training data limits their ability to respond to dynamic, real-time queries, resulting in outdated or inaccurate outputs. Retrieval-Augmented Generation (RAG) has emerged as a solution, enhancing LLMs by integrating real-time data retrieval to provide contextually relevant and up-to-date responses. Despite its promise, traditional RAG systems are constrained by static workflows and lack the adaptability required for multi-step reasoning and complex task management. Agentic Retrieval-Augmented Generation (Agentic RAG) transcends these limitations by embedding autonomous AI agents into the RAG pipeline. These agents leverage agentic design patterns reflection, planning, tool use, and multi-agent collaboration to dynamically manage retrieval strategies, iteratively refine contextual understanding, and adapt workflows through operational structures ranging from sequential steps to adaptive collaboration. This integration enables Agentic RAG systems to deliver flexibility, scalability, and context-awareness across",
+  "doi": "10.48550/arxiv.2501.09136",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 716,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2501.09136",
+   "openalex_id": "https://openalex.org/W4406542750"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "From PINNs to PIKANs: recent advances in physics-informed machine learning",
+  "url": "https://doi.org/10.1007/s44379-025-00015-1",
+  "published": "2025-03-11",
+  "authors": [
+   "Juan Diego Toscano",
+   "Vivek Oommen",
+   "Alan John Varghese",
+   "Zongren Zou",
+   "Nazanin Ahmadi Daryakenari",
+   "Chenxi Wu",
+   "George Em Karniadakis"
+  ],
+  "summary": "",
+  "doi": "10.1007/s44379-025-00015-1",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 423,
+   "type": "article",
+   "venue": "Machine learning for computational science and engineering",
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13290273/",
+   "openalex_id": "https://openalex.org/W4408339746"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Antiferroelectric Altermagnets: Antiferroelectricity Alters Magnets",
+  "url": "https://doi.org/10.1103/physrevlett.134.106801",
+  "published": "2025-03-13",
+  "authors": [
+   "Xunkai Duan",
+   "Jiayong Zhang",
+   "Ziye Zhu",
+   "Yuntian Liu",
+   "Zhenyu Zhang",
+   "Igor Žutić",
+   "Tong Zhou"
+  ],
+  "summary": "Magnetoelectric coupling is crucial for uncovering fundamental phenomena and advancing technologies in high-density data storage and energy-efficient devices. The emergence of altermagnets, which unify the advantages of ferromagnets and antiferromagnets, offers unprecedented opportunities for magnetoelectric coupling. However, electrically tuning altermagnets remains an outstanding challenge. Here, we demonstrate how this challenge can be overcome by using antiferroelectricity and ferroelectricity to modulate the spin splitting in altermagnets, employing a universal, symmetry-based design principle supported by an effective model. We introduce an unexplored class of multiferroics: antiferroelectric altermagnets (AFEAM), where antiferroelectricity and altermagnetism coexist in a single material. From first-principles calculations, we validate the feasibility of AFEAM in well-established van der Waals metal thio(seleno)phosphates and perovskite oxides. We reveal the design of AFEAM ranging from two-dimensional monolayers to three-dimensional bulk structures. Remarkably, even a weak electric field can effectively toggle spin polarization in the AFEAM by switching between antiferroelec",
+  "doi": "10.1103/physrevlett.134.106801",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 332,
+   "type": "article",
+   "venue": "Physical Review Letters",
+   "oa_url": "https://arxiv.org/pdf/2410.06071",
+   "openalex_id": "https://openalex.org/W4408407144"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Transforming Healthcare: Intelligent Wearable Sensors Empowered by Smart Materials and Artificial Intelligence",
+  "url": "https://doi.org/10.1002/adma.202500412",
+  "published": "2025-04-01",
+  "authors": [
+   "Shuwen Chen",
+   "Shicheng Fan",
+   "Zheng Qiao",
+   "Zixiong Wu",
+   "Baobao Lin",
+   "Zhijie Li",
+   "Michael Alexander Riegler",
+   "Matthew Yu Heng Wong",
+   "Arve Isak Opheim",
+   "O. Korostynska"
+  ],
+  "summary": "Intelligent wearable sensors, empowered by machine learning and innovative smart materials, enable rapid, accurate disease diagnosis, personalized therapy, and continuous health monitoring without disrupting daily life. This integration facilitates a shift from traditional, hospital-centered healthcare to a more decentralized, patient-centric model, where wearable sensors can collect real-time physiological data, provide deep analysis of these data streams, and generate actionable insights for point-of-care precise diagnostics and personalized therapy. Despite rapid advancements in smart materials, machine learning, and wearable sensing technologies, there is a lack of comprehensive reviews that systematically examine the intersection of these fields. This review addresses this gap, providing a critical analysis of wearable sensing technologies empowered by smart advanced materials and artificial Intelligence. The state-of-the-art smart materials-including self-healing, metamaterials, and responsive materials-that enhance sensor functionality are first examined. Advanced machine learning methodologies integrated into wearable devices are discussed, and their role in biomedical appl",
+  "doi": "10.1002/adma.202500412",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 265,
+   "type": "review",
+   "venue": "Advanced Materials",
+   "oa_url": "https://doi.org/10.1002/adma.202500412",
+   "openalex_id": "https://openalex.org/W4409086446"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "The growing memristor industry",
+  "url": "https://doi.org/10.1038/s41586-025-08733-5",
+  "published": "2025-04-16",
+  "authors": [
+   "Mario Lanza",
+   "Sebastian Matias Pazos",
+   "Fernando Leonel Aguirre",
+   "Abu Sebastian",
+   "Manuel Le Gallo",
+   "S. M. Alam",
+   "S. Ikegawa",
+   "J. Joshua Yang",
+   "Elisa Vianello",
+   "Meng‐Fan Chang"
+  ],
+  "summary": "",
+  "doi": "10.1038/s41586-025-08733-5",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 252,
+   "type": "review",
+   "venue": "Nature",
+   "oa_url": null,
+   "openalex_id": "https://openalex.org/W4409486619"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Conscious artificial intelligence and biological naturalism",
+  "url": "https://doi.org/10.1017/s0140525x25000032",
+  "published": "2025-04-21",
+  "authors": [
+   "Anil K. Seth"
+  ],
+  "summary": "As artificial intelligence (AI) continues to advance, it is natural to ask whether AI systems can be not only intelligent but also conscious. I consider why people might think AI could develop consciousness, identifying some biases that lead us astray. I ask what it would take for conscious AI to be a realistic prospect, challenging the assumption that computation provides a sufficient basis for consciousness. I'll instead make the case that consciousness depends on our nature as living organisms - a form of biological naturalism. I lay out a range of scenarios for conscious AI, concluding that real artificial consciousness is unlikely along current trajectories but becomes more plausible as AI becomes more brain-like and/or life-like. I finish by exploring ethical considerations arising from AI that either is or convincingly appears to be conscious. If we sell our minds too cheaply to our machine creations, we not only overestimate them - we underestimate ourselves.",
+  "doi": "10.1017/s0140525x25000032",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 244,
+   "type": "article",
+   "venue": "Behavioral and Brain Sciences",
+   "oa_url": "https://osf.io/tz6an_v2/download",
+   "openalex_id": "https://openalex.org/W4409624349"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Integrated electro-optics on thin-film lithium niobate",
+  "url": "https://doi.org/10.1038/s42254-025-00825-5",
+  "published": "2025-04-25",
+  "authors": [
+   "Yaowen Hu",
+   "Di Zhu",
+   "Shengyuan Lu",
+   "Xinrui Zhu",
+   "Yunxiang Song",
+   "Dylan L. Renaud",
+   "Daniel Assumpção",
+   "Rebecca Cheng",
+   "C. J. Xin",
+   "Matthew Yeh"
+  ],
+  "summary": "",
+  "doi": "10.1038/s42254-025-00825-5",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 254,
+   "type": "review",
+   "venue": "Nature Reviews Physics",
+   "oa_url": "https://arxiv.org/pdf/2404.06398",
+   "openalex_id": "https://openalex.org/W4409808365"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Automated Design of Agentic Systems",
+  "url": "https://doi.org/10.48550/arxiv.2408.08435",
+  "published": "2025-05-01",
+  "authors": [
+   "Shengran Hu",
+   "Cong Lu",
+   "Jeff Clune"
+  ],
+  "summary": "Researchers are investing substantial effort in developing powerful general-purpose agents, wherein Foundation Models are used as modules within agentic systems (e.g. Chain-of-Thought, Self-Reflection, Toolformer). However, the history of machine learning teaches us that hand-designed solutions are eventually replaced by learned solutions. We describe a newly forming research area, Automated Design of Agentic Systems (ADAS), which aims to automatically create powerful agentic system designs, including inventing novel building blocks and/or combining them in new ways. We further demonstrate that there is an unexplored yet promising approach within ADAS where agents can be defined in code and new agents can be automatically discovered by a meta agent programming ever better ones in code. Given that programming languages are Turing Complete, this approach theoretically enables the learning of any possible agentic system: including novel prompts, tool use, workflows, and combinations thereof. We present a simple yet effective algorithm named Meta Agent Search to demonstrate this idea, where a meta agent iteratively programs interesting new agents based on an ever-growing archive of pre",
+  "doi": "10.48550/arxiv.2408.08435",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 883,
+   "type": "conference-paper",
+   "venue": "International Conference on Learning Representations",
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/36b7acf6f6010652b3f2a433774a66fe-Paper-Conference.pdf",
+   "openalex_id": "https://openalex.org/W4402500863"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers",
+  "url": "https://doi.org/10.48550/arxiv.2409.04109",
+  "published": "2025-05-01",
+  "authors": [
+   "Chenglei Si",
+   "Diyi Yang",
+   "Tatsunori Hashimoto"
+  ],
+  "summary": "Recent advancements in large language models (LLMs) have sparked optimism about their potential to accelerate scientific discovery, with a growing number of works proposing research agents that autonomously generate and validate new ideas. Despite this, no evaluations have shown that LLM systems can take the very first step of producing novel, expert-level ideas, let alone perform the entire research process. We address this by establishing an experimental design that evaluates research idea generation while controlling for confounders and performs the first head-to-head comparison between expert NLP researchers and an LLM ideation agent. By recruiting over 100 NLP researchers to write novel ideas and blind reviews of both LLM and human ideas, we obtain the first statistically significant conclusion on current LLM capabilities for research ideation: we find LLM-generated ideas are judged as more novel (p < 0.05) than human expert ideas while being judged slightly weaker on feasibility. Studying our agent baselines closely, we identify open problems in building and evaluating research agents, including failures of LLM self-evaluation and their lack of diversity in generation. Finall",
+  "doi": "10.48550/arxiv.2409.04109",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 729,
+   "type": "conference-paper",
+   "venue": "International Conference on Learning Representations",
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ea94957d81b1c1caf87ef5319fa6b467-Paper-Conference.pdf",
+   "openalex_id": "https://openalex.org/W4403586302"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "SAM 2: Segment Anything in Images and Videos",
+  "url": "https://doi.org/10.48550/arxiv.2408.00714",
+  "published": "2025-05-01",
+  "authors": [
+   "Nikhila Ravi",
+   "Valentin Gabeur",
+   "Yuan-Ting Hu",
+   "Ronghang Hu",
+   "Chaitanya K. Ryali",
+   "Ma, Tengyu",
+   "Haitham Khedr",
+   "Roman Rädle",
+   "Chloe Rolland",
+   "Laura Gustafson"
+  ],
+  "summary": "We present Segment Anything Model 2 (SAM 2), a foundation model towards solving promptable visual segmentation in images and videos. We build a data engine, which improves model and data via user interaction, to collect the largest video segmentation dataset to date. Our model is a simple transformer architecture with streaming memory for real-time video processing. SAM 2 trained on our data provides strong performance across a wide range of tasks. In video segmentation, we observe better accuracy, using 3x fewer interactions than prior approaches. In image segmentation, our model is more accurate and 6x faster than the Segment Anything Model (SAM). We believe that our data, model, and insights will serve as a significant milestone for video segmentation and related perception tasks. We are releasing our main model, dataset, as well as code for model training and our demo.",
+  "doi": "10.48550/arxiv.2408.00714",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 6862,
+   "type": "conference-paper",
+   "venue": "International Conference on Learning Representations",
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/45c1f6a8cbf2da59ebf2c802b4f742cd-Paper-Conference.pdf",
+   "openalex_id": "https://openalex.org/W4401307635"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "When physics meets machine learning: a survey of physics-informed machine learning",
+  "url": "https://doi.org/10.1007/s44379-025-00016-0",
+  "published": "2025-05-07",
+  "authors": [
+   "Chuizheng Meng",
+   "Sam Griesemer",
+   "Defu Cao",
+   "Sungyong Seo",
+   "Yan Liu"
+  ],
+  "summary": "Physics-informed machine learning (PIML), the combination of prior physics knowledge with data-driven machine learning models, has emerged as an effective means of mitigating a shortage of training data, increasing model generalizability, and ensuring physical plausibility of results. In this paper, we survey a wide variety of recent works in PIML and summarize them from three key aspects: 1) motivations of PIML, 2) physics knowledge in PIML, and 3) methods of physics knowledge integration in PIML. We additionally discuss current challenges and corresponding research opportunities in PIML.",
+  "doi": "10.1007/s44379-025-00016-0",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 462,
+   "type": "article",
+   "venue": "Machine learning for computational science and engineering",
+   "oa_url": "https://link.springer.com/content/pdf/10.1007/s44379-025-00016-0.pdf",
+   "openalex_id": "https://openalex.org/W4410165966"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction",
+  "url": "https://doi.org/10.1101/2025.06.14.659707",
+  "published": "2025-06-18",
+  "authors": [
+   "Saro Passaro",
+   "Gabriele Corso",
+   "Jeremy Wohlwend",
+   "Mateo Reveiz",
+   "Stephan Thaler",
+   "Vignesh Ram Somnath",
+   "Noah Getz",
+   "Tally Portnoi",
+   "Julien Roy",
+   "Hannes Stark"
+  ],
+  "summary": "Accurately modeling biomolecular interactions is a central challenge in modern biology. While recent advances, such as AlphaFold3 and Boltz-1, have substantially improved our ability to predict biomolecular complex structures, these models still fall short in predicting binding affinity, a critical property underlying molecular function and therapeutic efficacy. Here, we present Boltz-2, a new structural biology foundation model that exhibits strong performance for both structure and affinity prediction. Boltz-2 introduces controllability features including experimental method conditioning, distance constraints, and multi-chain template integration for structure prediction, and is, to our knowledge, the first AI model to approach the performance of free-energy perturbation (FEP) methods in estimating small molecule-protein binding affinity. Crucially, it achieves strong correlation with experimental readouts on many benchmarks, while being at least 1000× more computationally efficient than FEP. By coupling Boltz-2 with a generative model for small molecules, we demonstrate an effective workflow to find diverse, synthesizable, high-affinity binders, as estimated by absolute FEP simu",
+  "doi": "10.1101/2025.06.14.659707",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 1411,
+   "type": "preprint",
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2025/06/18/2025.06.14.659707.full.pdf",
+   "openalex_id": "https://openalex.org/W4411463597"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Training of physical neural networks",
+  "url": "https://doi.org/10.1038/s41586-025-09384-2",
+  "published": "2025-09-03",
+  "authors": [
+   "Ali Momeni",
+   "Babak Rahmani",
+   "Benjamin Scellier",
+   "Logan G. Wright",
+   "Peter L. McMahon",
+   "Clara C. Wanjura",
+   "Yuhang Li",
+   "Anas Skalli",
+   "Natalia G. Berloff",
+   "Tatsuhiro Onodera"
+  ],
+  "summary": "",
+  "doi": "10.1038/s41586-025-09384-2",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 282,
+   "type": "review",
+   "venue": "Nature",
+   "oa_url": "https://arxiv.org/pdf/2406.03372",
+   "openalex_id": "https://openalex.org/W4413946588"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "The Atacama Cosmology Telescope: DR6 constraints on extended cosmological models",
+  "url": "https://doi.org/10.1088/1475-7516/2025/11/063",
+  "published": "2025-11-01",
+  "authors": [
+   "Erminia Calabrese",
+   "J. Colin Hill",
+   "Hidde T. Jense",
+   "Adrien La Posta",
+   "Irene Abril-Cabezas",
+   "Graeme E. Addison",
+   "Peter A. R. Ade",
+   "Simone Aiola",
+   "Tommy Alford",
+   "David Alonso"
+  ],
+  "summary": "We use new cosmic microwave background (CMB) primary temperature and polarization anisotropy measurements from the Atacama Cosmology Telescope (ACT) Data Release 6 (DR6) to test foundational assumptions of the standard cosmological model, ΛCDM, and set constraints on extensions to it. We derive constraints from the ACT DR6 power spectra alone, as well as in combination with legacy data from the Planck mission. To break geometric degeneracies, we include ACT and Planck CMB lensing data and baryon acoustic oscillation data from DESI Year-1. To test the dependence of our results on non-ACT data, we also explore combinations replacing Planck with WMAP and DESI with BOSS, and further add supernovae measurements from Pantheon+ for models that affect the late-time expansion history. We verify the near-scale-invariance (running of the spectral index dn s / d ln k = 0.0062 ± 0.0052) and adiabaticity of the primordial perturbations. Neutrino properties are consistent with Standard Model predictions: we find no evidence for new light, relativistic species that are free-streaming (N eff = 2.86 ± 0.13, which combined with astrophysical measurements of primordial helium and deuterium abundances ",
+  "doi": "10.1088/1475-7516/2025/11/063",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 751,
+   "type": "article",
+   "venue": "Journal of Cosmology and Astroparticle Physics",
+   "oa_url": "https://doi.org/10.1088/1475-7516/2025/11/063",
+   "openalex_id": "https://openalex.org/W7106028304"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A foundation model for atomistic materials chemistry",
+  "url": "https://doi.org/10.1063/5.0297006",
+  "published": "2025-11-13",
+  "authors": [
+   "Ilyes Batatia",
+   "Philipp Benner",
+   "Yuan Chiang",
+   "Alin M. Elena",
+   "Dávid Péter Kovács",
+   "Janosh Riebesell",
+   "Xavier R. Advincula",
+   "Mark Asta",
+   "Matthew Avaylon",
+   "William J. Baldwin"
+  ],
+  "summary": "Atomistic simulations of matter, especially those that leverage first-principles (ab initio) electronic structure theory, provide a microscopic view of the world, underpinning much of our understanding of chemistry and materials science. Over the last decade or so, machine-learned force fields have transformed atomistic modeling by enabling simulations of ab initio quality over unprecedented time and length scales. However, early machine-learning (ML) force fields have largely been limited by (i) the substantial computational and human effort required to develop and validate potentials for each particular system of interest and (ii) a general lack of transferability from one chemical system to the next. Here, we show that it is possible to create a general-purpose atomistic ML model, trained on a public dataset of moderate size, that is capable of running stable molecular dynamics for a wide range of molecules and materials. We demonstrate the power of the MACE-MP-0 model-and its qualitative and at times quantitative accuracy-on a diverse set of problems in the physical sciences, including properties of solids, liquids, gases, chemical reactions, interfaces, and even the dynamics o",
+  "doi": "10.1063/5.0297006",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 1372,
+   "type": "article",
+   "venue": "The Journal of Chemical Physics",
+   "oa_url": "https://doi.org/10.1063/5.0297006",
+   "openalex_id": "https://openalex.org/W4416191329"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Monte Carlo methods, 70 years after “Equation of state calculations by fast computing machines” by Nicholas Metropolis, Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller, and Edward Teller (1953)",
+  "url": "https://doi.org/10.1063/5.0309018",
+  "published": "2025-12-04",
+  "authors": [
+   "Edward Joseph Maginn",
+   "Joern Ilja Siepmann",
+   "Kristen A. Fichthorn",
+   "Daan Frenkel",
+   "Yuko Okamoto",
+   "Werner Krauth",
+   "Claudia Filippi"
+  ],
+  "summary": "",
+  "doi": "10.1063/5.0309018",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 1124,
+   "type": "article",
+   "venue": "The Journal of Chemical Physics",
+   "oa_url": "https://pubs.aip.org/aip/jcp/article-pdf/doi/10.1063/5.0309018/20826292/210402_1_5.0309018.pdf",
+   "openalex_id": "https://openalex.org/W4416990272"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "The Science of the Einstein Telescope",
+  "url": "https://doi.org/10.1088/1475-7516/2026/03/081",
+  "published": "2026-03-01",
+  "authors": [
+   "Adrian Abac",
+   "L. Raul Abramo",
+   "Simone Albanesi",
+   "Angelica Albertini",
+   "Alessandro Agapito",
+   "M. Agathos",
+   "C. Albertus",
+   "Nils Andersson",
+   "Tomás Andrade",
+   "Igor Andreoni"
+  ],
+  "summary": "Einstein Telescope (ET) is the European project for a gravitational-wave (GW) observatory of third-generation. In this paper we present a comprehensive discussion of its science objectives, providing state-of-the-art predictions for the capabilities of ET in both geometries currently under consideration, a single-site triangular configuration or two L-shaped detectors. We discuss the impact that ET will have on domains as broad and diverse as fundamental physics, cosmology, early Universe, astrophysics of compact objects, physics of matter in extreme conditions, and dynamics of stellar collapse. We discuss how the study of extreme astrophysical events will be enhanced by multi-messenger observations. We highlight the ET synergies with ground-based and space-borne GW observatories, including multi-band investigations of the same sources, improved parameter estimation, and complementary information on astrophysical or cosmological mechanisms obtained combining observations from different frequency bands. We present advancements in waveform modeling dedicated to third-generation observatories, along with open tools developed within the ET Collaboration for assessing the scientific pot",
+  "doi": "10.1088/1475-7516/2026/03/081",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 641,
+   "type": "article",
+   "venue": "Journal of Cosmology and Astroparticle Physics",
+   "oa_url": "https://doi.org/10.1088/1475-7516/2026/03/081",
+   "openalex_id": "https://openalex.org/W4414818252"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Rubrics as Rewards: Reinforcement Learning Beyond Verifiable Domains",
+  "url": "https://doi.org/10.48550/arxiv.2507.17746",
+  "published": "2026-04-20",
+  "authors": [
+   "Anisha Gunjal",
+   "Anthony Wang",
+   "Elaine Lau",
+   "Vaskar Nath",
+   "Yunzhong He",
+   "Bing Liu",
+   "Sean M. Hendryx"
+  ],
+  "summary": "Reinforcement Learning with Verifiable Rewards (RLVR) has proven effective for complex reasoning tasks with clear correctness signals such as math and coding. However, extending it to real-world reasoning tasks is challenging, as evaluation depends on nuanced, multi-criteria judgments rather than binary correctness. Instance-specific rubrics have recently been used in evaluation benchmarks to capture such judgments, but their potential as reward signals for on-policy post-training remains underexplored. We introduce $\\textbf{Rubrics as Rewards}$ (RaR), an on-policy reinforcement learning method that extends RLVR beyond verifiable domains by using rubric-based feedback. Across both medical and science domains, we evaluate multiple strategies for aggregating rubric feedback into rewards. The best RaR variant achieves relative improvements of up to $31\\%$ on HealthBench and $7\\%$ on GPQA-Diamond over popular LLM-as-judge baselines that rely on direct Likert-based rewards. These results demonstrate that RaR-trained policies adapt well to diverse evaluation formats, performing strongly on both rubric-based and multiple-choice tasks. Moreover, we find that using rubrics as structured rew",
+  "doi": "10.48550/arxiv.2507.17746",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 505,
+   "type": "conference-paper",
+   "venue": "International Conference on Learning Representations",
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/cfd7bee7a651ee9af525098ef67a9e45-Paper-Conference.pdf",
+   "openalex_id": "https://openalex.org/W4414886170"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "ARTIFICIAL NEUROINFOMATION TECHNOLOGIES FOR SYNCHRONIZING HUMAN BRAIN AND HEART RHYTHMS",
+  "url": "https://doi.org/10.29003/m5300.sudak.ns2026-22/301",
+  "published": "2026-04-24",
+  "authors": [
+   "Mukhamed Shaov",
+   "О. В. Пшикова"
+  ],
+  "summary": "",
+  "doi": "10.29003/m5300.sudak.ns2026-22/301",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 246,
+   "type": "conference-paper",
+   "venue": "Neuroscience for Medicine and Psychology: International Interdisciplinary Congress",
+   "oa_url": "https://doi.org/10.29003/m5300.sudak.ns2026-22/301",
+   "openalex_id": "https://openalex.org/W7167887348"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "VESICLE’S ROLE IN THE EVOLUTION OF THE BRAIN",
+  "url": "https://doi.org/10.29003/m5265.sudak.ns2026-22/259-260",
+  "published": "2026-04-24",
+  "authors": [
+   "Oksana Smirnova",
+   "Irina Kalashnikova"
+  ],
+  "summary": "",
+  "doi": "10.29003/m5265.sudak.ns2026-22/259-260",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 246,
+   "type": "conference-paper",
+   "venue": "Neuroscience for Medicine and Psychology: International Interdisciplinary Congress",
+   "oa_url": "https://doi.org/10.29003/m5265.sudak.ns2026-22/259-260",
+   "openalex_id": "https://openalex.org/W7167905503"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "CHANGES IN THE INDIVIDUAL ALPHA FREQUENCY OF EEG DURING THE OVARIAN-MENSTRUAL CYCLE IN WOMEN",
+  "url": "https://doi.org/10.29003/m5293.sudak.ns2026-22/290-291",
+  "published": "2026-04-24",
+  "authors": [
+   "Daria Tsikolenko",
+   "Zhanna Bazhenova"
+  ],
+  "summary": "",
+  "doi": "10.29003/m5293.sudak.ns2026-22/290-291",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 246,
+   "type": "conference-paper",
+   "venue": "Neuroscience for Medicine and Psychology: International Interdisciplinary Congress",
+   "oa_url": "https://doi.org/10.29003/m5293.sudak.ns2026-22/290-291",
+   "openalex_id": "https://openalex.org/W7167944160"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Analysis of forest cover and its changes in the Drevlianskyi Nature Reserve, 2016–2025",
+  "url": "https://zenodo.org/records/24325226",
+  "published": "2026-11-17",
+  "authors": [
+   "Kahukina, Anastasiia",
+   "Patseva, Iryna",
+   "Ustymenko, Volodymyr"
+  ],
+  "summary": "The dataset contains graphical materials illustrating the spatiotemporal dynamics of forest cover in the Drevlianskyi Nature Reserve during 2016&ndash;2025, as well as long-term changes in tree cover from 2001 to 2025. The materials were developed based on the analysis of satellite data from Google Dynamic World V1 and Hansen Global Forest Change. To assess the annual forest cover area, satellite observations acquired during the growing season (May&ndash;September) were used, applying a combined classification criterion: a probability of pixel membership in the trees class of &ge; 0.60 and a frequency of pixel classification as tree cover of &ge; 0.60. For the long-term analysis of tree cover loss, Hansen Global Forest Change data were used, applying a threshold of at least 30% tree canopy cover in the year 2000. The graphical materials characterize the annual area and proportion of forest cover, the extent of forest cover losses and gains, net interannual changes, differences between five-year periods, long-term dynamics of tree cover loss, and the sensitivity of classification results to selected threshold values. The results revealed that the maximum forest cover area was record",
+  "doi": "10.5281/zenodo.24325226",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DS-49-10 — Magnitudes de métodos de muestreo, umbrales y manejo del suelo · Dataset de «La red subterránea»",
+  "url": "https://zenodo.org/records/24693305",
+  "published": "2026-11-21",
+  "authors": [
+   "Lucas Mateo Tabares Franco",
+   "Julián Andrés Jaramillo Ospina",
+   "Juan Carlos Velásquez Franco"
+  ],
+  "summary": "13 magnitudes de método y manejo: eficiencia comparada de monolito/handsorting, trampas de caída y Berlese–Tullgren; bandas de los índices EI/SI y MI; umbrales de biomasa de lombriz; y efectos de la quema, el estiércol y los subproductos de palma sobre la fauna. Dataset cosechado del Anexo B (libro mayor de magnitudes) del libro «La red subterránea — Micorrizas, lombrices y la fauna que sostiene el suelo» (Editorial Tabares Franco, DOI del libro: 10.5281/zenodo.24417677). Cada fila conserva la etiqueta de evidencia y la marca de fuente débil del propio libro. Incluye el diccionario de variables. Editorial Tabares Franco — lectura y catálogo completo: https://lucasmateo.cloud/libro/la-red-subterranea",
+  "doi": "10.5281/zenodo.24693305",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 13,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DS-49-09 — Magnitudes de la red subterránea aplicadas por cultivo · Dataset de «La red subterránea»",
+  "url": "https://zenodo.org/records/24693303",
+  "published": "2026-11-21",
+  "authors": [
+   "Lucas Mateo Tabares Franco",
+   "Julián Andrés Jaramillo Ospina",
+   "Juan Carlos Velásquez Franco"
+  ],
+  "summary": "24 magnitudes aplicadas: micorrizas y fauna en cacao, café (incluye las tasas k de Yotoco y la macrofauna de Garzón y Nariño), aguacate, cítricos, banano/plátano, pasturas y maíz, compiladas de estudios de campo y vivero, varios de ellos colombianos. Dataset cosechado del Anexo B (libro mayor de magnitudes) del libro «La red subterránea — Micorrizas, lombrices y la fauna que sostiene el suelo» (Editorial Tabares Franco, DOI del libro: 10.5281/zenodo.24417677). Cada fila conserva la etiqueta de evidencia y la marca de fuente débil del propio libro. Incluye el diccionario de variables. Editorial Tabares Franco — lectura y catálogo completo: https://lucasmateo.cloud/libro/la-red-subterranea",
+  "doi": "10.5281/zenodo.24693303",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 15,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DS-49-08 — Magnitudes de red trófica del suelo y tasas de descomposición · Dataset de «La red subterránea»",
+  "url": "https://zenodo.org/records/24693302",
+  "published": "2026-11-21",
+  "authors": [
+   "Lucas Mateo Tabares Franco",
+   "Julián Andrés Jaramillo Ospina",
+   "Juan Carlos Velásquez Franco"
+  ],
+  "summary": "8 magnitudes: biomasa animal de la red por bioma, canales de energía de la red trófica (planta viva, bacteriano, hojarasca), depredación trópico/templado y tasas k de descomposición por uso del suelo en el Valle del Cauca. Dataset cosechado del Anexo B (libro mayor de magnitudes) del libro «La red subterránea — Micorrizas, lombrices y la fauna que sostiene el suelo» (Editorial Tabares Franco, DOI del libro: 10.5281/zenodo.24417677). Cada fila conserva la etiqueta de evidencia y la marca de fuente débil del propio libro. Incluye el diccionario de variables. Editorial Tabares Franco — lectura y catálogo completo: https://lucasmateo.cloud/libro/la-red-subterranea",
+  "doi": "10.5281/zenodo.24693302",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 14,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DS-49-07 — Magnitudes de nematodos, protozoos y el bucle microbiano · Dataset de «La red subterránea»",
+  "url": "https://zenodo.org/records/24693301",
+  "published": "2026-11-21",
+  "authors": [
+   "Lucas Mateo Tabares Franco",
+   "Julián Andrés Jaramillo Ospina",
+   "Juan Carlos Velásquez Franco"
+  ],
+  "summary": "8 magnitudes: índices de nematodos de Ferris y Bongers, abundancia global de nematodos, bacterivoría, y el bucle microbiano (amebas, protozoos y la toma de N por la planta). Dataset cosechado del Anexo B (libro mayor de magnitudes) del libro «La red subterránea — Micorrizas, lombrices y la fauna que sostiene el suelo» (Editorial Tabares Franco, DOI del libro: 10.5281/zenodo.24417677). Cada fila conserva la etiqueta de evidencia y la marca de fuente débil del propio libro. Incluye el diccionario de variables. Editorial Tabares Franco — lectura y catálogo completo: https://lucasmateo.cloud/libro/la-red-subterranea",
+  "doi": "10.5281/zenodo.24693301",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 11,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Development of 50 Nanometer Diameter Genetically Encoded Multimeric Nanoparticles as Tools to Probe the Physical Properties of the Cytoplasm",
+  "url": "https://zenodo.org/records/24546145",
+  "published": "2026-11-26",
+  "authors": [
+   "Durán Chaparro, David Camilo",
+   "Hernandez, Cindy",
+   "van Eeuwen, Trevor",
+   "Rout, Michael",
+   "Holt, Liam"
+  ],
+  "summary": "This dataset contains the single-particle tracking (SPT) trajectories used to compare 40nm-GEMs and 50nm-GEMs in the cytoplasm of budding yeast ( Saccharomyces cerevisiae ) and human HeLa cells, as reported in Hernandez, Duran-Chaparro et al. GEMs (Genetically Encoded Multimeric nanoparticles) are self-assembling fluorescent nanoparticles used as tracer particles for intracellular nanorheology. 40nm-GEMs are based on the Pyrococcus furiosus encapsulin (PfV) and 50nm-GEMs on the Quasibacillus thermotolerans encapsulin (QtE). The files are .csv trajectory tables, one set per cell type and GEM size: Yeast: 40nm-GEMs and 50nm-GEMs, 24,594 tracked particles in total, &ge;300 cells per replicate, N = 3 biological replicates. HeLa: 40nm-GEMs and 50nm-GEMs, 91,333 tracked particles in total, &ge;50 cells per replicate, N = 3 biological replicates.",
+  "doi": "10.5281/zenodo.24546145",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Raw data and analysis scripts for \"Defined human tri-lineage brain microtissues\"",
+  "url": "https://zenodo.org/records/22951091",
+  "published": "2026-11-29",
+  "authors": [
+   "Uenaka, Takeshi"
+  ],
+  "summary": "This dataset contains the raw data underlying the figures in &ldquo;Defined human tri-lineage brain microtissues,&rdquo; including microscopy images, time-lapse videos, and immunoblot images. It also includes the analysis code used to generate Figures 2H and 2I and Supplementary Figures 2G&ndash;2I.",
+  "doi": "10.5281/zenodo.22951091",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset: Thermal calibration of a crossed-cylinder wear simulator for small-calibre barrel steel against 5.56x45 mm live-fire temperature records",
+  "url": "https://zenodo.org/records/24693767",
+  "published": "2026-11-30",
+  "authors": [
+   "Yıldırım, İbrahim",
+   "Kovan, Volkan"
+  ],
+  "summary": "Temperature, mass-loss and microhardness data supporting the article \"A crossed-cylinder wear simulator for small-calibre gun barrels: thermal calibration against 5.56x45 mm live-fire records and its uncertainty\". The dataset contains (i) outer-wall temperature records at the chamber end of three uncoated AISI 4140 barrels fired for 200, 400 and 600 rounds (J-type thermocouple, 2 s sampling) and their mass loss; (ii) specimen temperature histories of a 3 x 3 x 3 factorial programme on a crossed-cylinder rig (500/750/1000 N; 600/750/900 rpm; 194/388/582 s; two repeats, 54 tests) and their peak values; (iii) the temperature records of a 20-cycle accelerated life test at 1000 N and 900 rpm; and (iv) Vickers microhardness at three depth stations on the 600-round barrel and on the thermally matched laboratory specimen. File contents and units are described in README.md.",
+  "doi": "10.5281/zenodo.24693767",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "C0D3Collective",
+  "url": "https://zenodo.org/records/24693949",
+  "published": "2026-11-30",
+  "authors": [
+   "Theotônio Alves de Figueirêdo, Andressa"
+  ],
+  "summary": "C0D3Collective &eacute; um conjunto de dados integrado com mais de 21 mil problemas de programa&ccedil;&atilde;o competitiva, coletados das plataformas Codeforces, AtCoder e Kattis. O dataset foi constru&iacute;do com foco em reutiliza&ccedil;&atilde;o educacional e cient&iacute;fica, padronizando atributos como tags , pontua&ccedil;&atilde;o e dificuldade . Um dos principais diferenciais &eacute; a normaliza&ccedil;&atilde;o da dificuldade em uma escala &uacute;nica baseada no rating do Codeforces, permitindo compara&ccedil;&otilde;es entre plataformas heterog&ecirc;neas. Cada inst&acirc;ncia inclui metadados como t&iacute;tulo, link, tags (quando dispon&iacute;veis), n&uacute;mero de resolu&ccedil;&otilde;es e dificuldade original e escalada. O C0D3Collective pode ser utilizado para an&aacute;lises educacionais, sistemas de recomenda&ccedil;&atilde;o, classifica&ccedil;&atilde;o de t&oacute;picos, estimativas de dificuldade e visualiza&ccedil;&otilde;es de perfil de problemas. O dataset est&aacute; dispon&iacute;vel em formato .csv com documenta&ccedil;&atilde;o completa e scripts reprodut&iacute;veis.",
+  "doi": "10.5281/zenodo.24693949",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 44,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CliMA/ClimaCore.jl: v1.0.10",
+  "url": "https://zenodo.org/records/24693899",
+  "published": "2026-11-30",
+  "authors": [
+   "Charles Kawczynski",
+   "Simon Byrne",
+   "Gabriele Bozzola",
+   "Valeria Barra",
+   "Dennis Yatunin",
+   "Sriharsha Kandala",
+   "Teja Reddy",
+   "Jake Bolewski",
+   "Tapio Schneider",
+   "Julia Sloan"
+  ],
+  "summary": "ClimaCore v1.0.10 Diff since v1.0.9 📢 API Changes: 🚀 Features 📑 Documentation 🐛 Fixes",
+  "doi": "10.5281/zenodo.24693899",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 2216,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset and Computational Matrices for Sustainable Conceptual Design of Amphibious Housing Foundations (MPCS-FHA)",
+  "url": "https://zenodo.org/records/24693852",
+  "published": "2026-11-30",
+  "authors": [
+   "Pinzon, Cassiano"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.24693852",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 44,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Living Evidence Map Workflow 08 final canonical dataset | run 46479930999",
+  "url": "https://zenodo.org/records/24693730",
+  "published": "2026-11-30",
+  "authors": [
+   "Haddaway, Neal"
+  ],
+  "summary": "Definitive post-adjudication output for the Living Evidence Map after Workflows 03-08. The canonical JSONL contains only the 29411 final included records. The 71818 excluded records are supplied separately as bibliographic metadata plus final exclusion stage and reason. This archive supersedes Workflow 08 Zenodo record 24589202 (10.5281/zenodo.24589202). The deposit also contains the complete machine-readable Workflow 08 adjudication ledger and checksum/provenance manifest.",
+  "doi": "10.5281/zenodo.24693730",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "drosophila_neuropeptides: A curated database of neuropeptide expression by Drosophila cell types",
+  "url": "https://zenodo.org/records/24693672",
+  "published": "2026-11-30",
+  "authors": [
+   "Bates, Alexander Shakeel",
+   "Jefferis, Gregory S. X. E.",
+   "Zandawala, Meet",
+   "Adjavon, Diane-Yayra",
+   "Funke, Jan"
+  ],
+  "summary": "Community-curated, version-controlled ground-truth dataset linking neuronal cell types in Drosophila melanogaster connectomes to evidence for their expression of ~50 known neuropeptides (e.g. Akh, AstA, AstC, Burs, Capa, CCHa1/2, CNMa, Crz, CCAP, Dh31, Dh44, Dsk, ETH, FMRFa, Hugin, Lk, Ms, NPF, sNPF, PDF, Proc, SIFa, TK and others). Companion to the [drosophila_neurotransmitters](https://github.com/flyconnectome/drosophila_neurotransmitters) dataset and curated under the same Pull-Request-driven workflow. Used as ground truth and reference annotation for connectome analyses in Drosophila, including the BANC connectome paper (Bates, Phelps, Kim, Yang et al., 2026, Nature, open access; doi: 10.1038/s41586-026-10735-w; preprint v3: https://www.biorxiv.org/content/10.1101/2025.07.31.667571v3). Also the neuropeptide ground truth for the dense core vesicle (DCV) paper (Azatian, Delgado et al., 2026, \"Dense core vesicles map neuropeptide signaling across the fly brain-and-cord\", bioRxiv), whose analysis code is at https://github.com/htem/drosophila_dense_core_vesicles and whose data are on Harvard Dataverse (doi: 10.7910/DVN/AJTJKJ).",
+  "doi": "10.5281/zenodo.24693672",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 80,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MonitorEO",
+  "url": "https://zenodo.org/records/24693564",
+  "published": "2026-11-30",
+  "authors": [
+   "Observatorio de Cambio Global de Sierra Nevada"
+  ],
+  "summary": "MonitorEO-OBSNEV is an open monitoring tool of Essential Biodiversity Variables based on satellite sensors and models generated by the University of Granada. It enables citizens, managers, and scientists to create maps and graphs of key ecosystem metrics to support decision-making. MonitorEO is an output of the EVEREST Project (PID2023-151939OB-I00), funded by MICIU/AEI 10.13039/501100011033, and co-funded by ERDF – European Union, as well as of the NevadEO Project (C-EXP-074-UGR23), co-funded by the ERDF 2014-2020 Program and the Regional Ministry of Economy, Knowledge, Enterprise, and Universities of the Regional Government of Andalusia. It is also an output of the PRESINMED Project (Preserving the singularity of Mediterranean high-mountain biodiversity hotspots: a NBS approach, PCI 2025-163175) of the Biodiversa+ NBS 2023 call. MonitorEO computes with Google Earth Engine (Gorelick et al., 2017). The references are those of the formulas and algorithms of its variables, of the Earth Engine datasets that it uses (cited as their pages of the Earth Engine catalog suggest) and of its methods; each result of MonitorEO lists its own.",
+  "doi": "10.5281/zenodo.24693564",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 263,
+   "license": "gpl-3.0-or-later"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "astropy/astroquery: v0.4.12",
+  "url": "https://zenodo.org/records/24693464",
+  "published": "2026-11-30",
+  "authors": [
+   "Brigitta Sipőcz",
+   "Adam Ginsburg",
+   "C. E. Brasseur",
+   "Madhura Parikh",
+   "Sam Bianco",
+   "jcsegovia",
+   "Austen Groener",
+   "Henrik Norman",
+   "Michael Kelley",
+   "derdon"
+  ],
+  "summary": "&lt;!-- Release notes generated using configuration in .github/release.yml at v0.4.12 --&gt; What's Changed Remove unused DATADIR from test_query.py by @olebole in https://github.com/astropy/astroquery/pull/3421 Use correct (machine dependent) byte order for datatype test by @olebole in https://github.com/astropy/astroquery/pull/3429 [DOC] Add heasarc to the list of modules that use boto3 by @zoghbi-a in https://github.com/astropy/astroquery/pull/3434 DOC: Remove defaults channel from RTD by @pllim in https://github.com/astropy/astroquery/pull/3441 DOC: Remove unused files by @pllim in https://github.com/astropy/astroquery/pull/3442 ESA_ehst-improvements-datalabs: extend to fallback to other root datalabs path by @lauramasselos in https://github.com/astropy/astroquery/pull/3437 TAP: include schema name in delete_user_table method by @cosmoJFH in https://github.com/astropy/astroquery/pull/3439 resolve_object should accept integers by @snbianco in https://github.com/astropy/astroquery/pull/3435 Make filter strings case insensitive in filter_products methods by @snbianco in https://github.com/astropy/astroquery/pull/3427 Fix docstring for eccentricity and perihelion time by @jonesmg i",
+  "doi": "10.5281/zenodo.24693464",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 1127,
+   "license": "bsd-3-clause"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ORCHID TDB: Cr-Ni, version 1",
+  "url": "https://zenodo.org/records/24693367",
+  "published": "2026-11-30",
+  "authors": [
+   "Arróyave, Raymundo"
+  ],
+  "summary": "Cr-Ni version 1 is the unchanged ORCHID paper-fit thermodynamic model for liquid, bcc, fcc and CrNi2. The package includes its Database Report, native parameter JSON, round-trip proof, producing protocols and evidence manifest. All 588 dataset entries have candidate-only ORCHID targets (0 public in v2026.10, 0 missing), with final IDs scheduled for publication on 29 January 2027. The separate 695-state ledger has 535 candidate-linked entries and 160 unlinked campaign constraints. All 408 provisional IDs cited by the paper resolve by alias. The report retains source and topology limitations, six failed trace vertices and the full or partial data-likelihood evaluations of the seven catalog models. The author approved the report on 30 November 2026. This TDB is already included in the ORCHID-SAGE record . Package revision 2 (30 November 2026): the package README now states that all 408 provisional identifiers resolve by alias; model, data, numbers and report content unchanged from the first version of this record.",
+  "doi": "10.5281/zenodo.24693367",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data for: \"Covariates and key-function choice shape estimates of detection probability for arboreal animals in ground-based distance sampling surveys\"",
+  "url": "https://zenodo.org/records/24693039",
+  "published": "2027-11-30",
+  "authors": [
+   "Millington, Lucy"
+  ],
+  "summary": "Data supporting: Millington, L.; Symeonakis, E.; Dubreuil, C.; Coulthard, E.; Torres Sovero, C.; Segurado, D.; Nycander, E.; Lloyd, H. Covariates and key-function choice shape estimates of detection probability for arboreal animals in ground-based distance sampling surveys.&nbsp; Diversity . The dataset contains ground-based line-transect distance sampling records of diurnal primates at three lowland forest sites (Tambopata Research Centre, Posada Amazonas and Refugio Amazonas) in the Madre de Dios region of south-eastern Peru, collected in 2022&ndash;2024. It includes 290 detections of six primate species ( Alouatta seniculus , Ateles chamek , Leontocebus weddelli , Plecturocebus toppini , Saimiri boliviensis and Sapajus apella ) within a 100 m truncation distance, together with the survey effort for each transect visit. Rows labelled \"NONE\" are transect visits with no detections. For each detection the file gives the perpendicular distance (m), species, time of day (AM/PM), forest strata (where recorded) and survey year/observer-team code.&nbsp; Analyses were run in R (version 4.5.1) using the Distance package (version 1.0.3). R Code will be uploaded shortly. &nbsp;",
+  "doi": "10.5281/zenodo.24693039",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
  }
 ]

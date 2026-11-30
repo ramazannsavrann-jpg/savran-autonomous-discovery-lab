@@ -1,6 +1,6 @@
 # AI SaaSavran — yeni kayıtlar (2026-11-30)
 
-194 yeni kayıt. Puan = proje anahtar kelime eşleşmesi. Güvenilirlik: preprint = hakemsiz ön baskı, indexed-publication = DOI kayıtlı yayın, open-source-code = kod deposu (çalıştırılmadı).
+335 yeni kayıt. Puan = proje anahtar kelime eşleşmesi. Güvenilirlik: preprint = hakemsiz ön baskı, indexed-publication = DOI kayıtlı yayın, open-source-code = kod deposu (çalıştırılmadı), open-dataset = açık veri arşivi, model-hub = model/veri seti kaydı, official-doc = resmî duyuru/dokümantasyon.
 
 ## [CorrectHDL: Agentic HDL Design with LLMs Leveraging High-Level Synthesis as Reference](https://arxiv.org/abs/2511.16395v1)
 - Kaynak: arxiv · güvenilirlik: preprint · tarih: 2025-11-20 · puan: 2
@@ -952,3 +952,705 @@
 - Kaynak: crossref · güvenilirlik: indexed-publication · tarih: 2121-10-01 · puan: 1
 - Yazar: , Eghbal Sekhavati, Reza Jalilzadeh Yengejeh, 
 - Özet: Background: Investigating human health during work importantly affect the safety and efficiency of the society. Different types of activity, including industrial, constructional, heavy duty ones, etc., affect the health of workers during their activities. In this study, the Multi-Objective Decision-Making (MODM) method was combined with fuzzy TOPSIS to investigate and optimize the air pollution ri…
+
+## [A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions](https://doi.org/10.1145/3703155)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-24 · puan: 4
+- Yazar: Lei Huang, Weijiang Yu, Weitao Ma, Weihong Zhong …
+- Özet: The emergence of large language models (LLMs) has marked a significant breakthrough in natural language processing (NLP), fueling a paradigm shift in information acquisition. Nevertheless, LLMs are prone to hallucination, generating plausible yet nonfactual content. This phenomenon raises significant concerns over the reliability of LLMs in real-world information retrieval (IR) systems and has att…
+
+## [Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning](https://doi.org/10.48550/arxiv.2503.09516)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-03-12 · puan: 4
+- Yazar: Bowen Jin, Hansi Zeng, Zhenrui Yue, Jinsung Yoon …
+- Özet: Efficiently acquiring external knowledge and up-to-date information is essential for effective reasoning and text generation in large language models (LLMs). Prompting advanced LLMs with reasoning capabilities to use search engines during inference is often suboptimal, as the LLM might not fully possess the capability on how to interact optimally with the search engine. This paper introduces Searc…
+
+## [Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task](https://doi.org/10.48550/arxiv.2506.08872)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-06-10 · puan: 4
+- Yazar: Nataliya Kosmyna, Eugene Hauptmann, Ye Yuan, Jessica Situ …
+- Özet: This study explores the neural and behavioral consequences of LLM-assisted essay writing. Participants were divided into three groups: LLM, Search Engine, and Brain-only (no tools). Each completed three sessions under the same condition. In a fourth session, LLM users were reassigned to Brain-only group (LLM-to-Brain), and Brain-only users were reassigned to LLM condition (Brain-to-LLM). A total o…
+
+## [A-Mem: Agentic Memory for LLM Agents](https://doi.org/10.52202/085713-0593)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-01 · puan: 3
+- Yazar: Wujiang Xu, Zujie Liang, Kai Mei, Hang Gao …
+- Özet: While large language model (LLM) agents can effectively use external tools for complex real-world tasks, they require memory systems to leverage historical experiences. Current memory systems enable basic storage and retrieval but lack sophisticated memory organization, despite recent attempts to incorporate graph databases. Moreover, these systems' fixed operations and structures limit their adap…
+
+## [Toward expert-level medical question answering with large language models](https://doi.org/10.1038/s41591-024-03423-7)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-08 · puan: 3
+- Yazar: Karan Singhal, Tao Tu, Juraj Gottweis, Rory Sayres …
+- Özet: Large language models (LLMs) have shown promise in medical question answering, with Med-PaLM being the first to exceed a 'passing' score in United States Medical Licensing Examination style questions. However, challenges remain in long-form medical question answering and handling real-world workflows. Here, we present Med-PaLM 2, which bridges these gaps with a combination of base LLM improvements…
+
+## [Kimi k1.5: Scaling Reinforcement Learning with LLMs](https://doi.org/10.48550/arxiv.2501.12599)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-22 · puan: 3
+- Yazar: Kimi Team, Angang Du, Bofei Gao, Bowei Xing …
+- Özet: Language model pretraining with next token prediction has proved effective for scaling compute but is limited to the amount of available training data. Scaling reinforcement learning (RL) unlocks a new axis for the continued improvement of artificial intelligence, with the promise that large language models (LLMs) can scale their training data by learning to explore with rewards. However, prior pu…
+
+## [🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models](https://doi.org/10.1162/coli.a.16)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-12-01 · puan: 3
+- Yazar: Yue Zhang, Yafu Li, Leyang Cui, Deng Cai …
+- Özet: While large language models (LLMs) have demonstrated remarkable capabilities across a range of downstream tasks, a significant concern revolves around their propensity to exhibit hallucinations: LLMs occasionally generate content that diverges from the user input, contradicts previously generated context, or misaligns with established world knowledge. This phenomenon poses a substantial challenge …
+
+## [LucasFerrazSEO/LucasFerrazSEO](https://github.com/LucasFerrazSEO/LucasFerrazSEO)
+- Kaynak: github · güvenilirlik: open-source-code · tarih: 2026-11-30 · puan: 3
+- Yazar: LucasFerrazSEO
+- Özet: Profile of Lucas Ferraz, SEO and Generative Engine Optimization specialist. Links to lucasferraz.com and all open source SEO and GEO tools. (★0, lisans: yok)
+
+## [LLMatter2D: retrieval-augmented LLM for the analysis and discovery of two-dimensional materials](https://zenodo.org/records/24693361)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 3
+- Yazar: Levy, Sergio
+- Özet: LLMatter2D grounds pre-trained large language models (run locally through LM Studio, Ollama, or hosted APIs) in curated, citable data on two-dimensional materials: DFT electronic structure from C2DB, MC2D, 2DMatPedia and JARVIS-DFT, Wannier90 tight-binding models, geometry and ARPES observables. A hybrid retrieval layer (metadata filters plus embeddings) feeds the model, which answers with record-…
+
+## [Large Language Models for Software Engineering: A Systematic Literature Review](https://doi.org/10.1145/3695988)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2024-11-30 · puan: 2
+- Yazar: Xinyi Hou, Yanjie Zhao, Yue Liu, Zhou Yang …
+- Özet: Large Language Models (LLMs) have significantly impacted numerous domains, including Software Engineering (SE). Many recent publications have explored LLMs applied to various SE tasks. Nevertheless, a comprehensive understanding of the application, effects, and possible limitations of LLMs on SE is still in its early stages. To bridge this gap, we conducted a Systematic Literature Review (SLR) on …
+
+## [Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling](https://doi.org/10.48550/arxiv.2412.05271)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2024-12-06 · puan: 2
+- Yazar: Chen, Zhe, Weiyun Wang, Yue Qin Cao, Yangzhou Liu …
+- Özet: We introduce InternVL 2.5, an advanced multimodal large language model (MLLM) series that builds upon InternVL 2.0, maintaining its core model architecture while introducing significant enhancements in training and testing strategies as well as data quality. In this work, we delve into the relationship between model scaling and performance, systematically exploring the performance trends in vision…
+
+## [Qwen2.5 Technical Report](https://doi.org/10.48550/arxiv.2412.15115)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2024-12-19 · puan: 2
+- Yazar: Qwen, :, Yang An, Baosong Yang …
+- Özet: In this report, we introduce Qwen2.5, a comprehensive series of large language models (LLMs) designed to meet diverse needs. Compared to previous iterations, Qwen 2.5 has been significantly improved during both the pre-training and post-training stages. In terms of pre-training, we have scaled the high-quality pre-training datasets from the previous 7 trillion tokens to 18 trillion tokens. This pr…
+
+## [AugGPT: Leveraging ChatGPT for Text Data Augmentation](https://doi.org/10.1109/tbdata.2025.3536934)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-30 · puan: 2
+- Yazar: Haixing Dai, Zhengliang Liu, Wenxiong Liao, Xiaoke Huang …
+- Çapraz fırsat: mathematical-discovery
+- Özet: Text data augmentation is an effective strategy for overcoming the challenge of limited sample sizes in many natural language processing (NLP) tasks. This challenge is especially prominent in the few-shot learning (FSL) scenario, where the data in the target domain is generally much scarcer and of lowered quality. A natural and widely used strategy to mitigate such challenges is to perform data au…
+
+## [SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features](https://doi.org/10.48550/arxiv.2502.14786)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-02-20 · puan: 2
+- Yazar: Michael Tschannen, Alexey A. Gritsenko, Xiao Wang, Muhammad Ferjad Naeem …
+- Özet: We introduce SigLIP 2, a family of new multilingual vision-language encoders that build on the success of the original SigLIP. In this second iteration, we extend the original image-text training objective with several prior, independently developed techniques into a unified recipe -- this includes captioning-based pretraining, self-supervised losses (self-distillation, masked prediction) and onli…
+
+## [HybridFlow: A Flexible and Efficient RLHF Framework](https://doi.org/10.1145/3689031.3696075)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-03-30 · puan: 2
+- Yazar: Guangming Sheng, Chi Zhang, Zilingfeng Ye, Xibin Wu …
+- Özet: Reinforcement Learning from Human Feedback (RLHF) is widely used in Large Language Model (LLM) alignment. Traditional RL can be modeled as a dataflow, where each node represents computation of a neural network (NN) and each edge denotes data dependencies between the NNs. RLHF complicates the dataflow by expanding each node into a distributed LLM training or generation program, and each edge into a…
+
+## [InternVL3: Exploring Advanced Training and Test-Time Recipes for Open-Source Multimodal Models](https://doi.org/10.48550/arxiv.2504.10479)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-04-14 · puan: 2
+- Yazar: Jinguo Zhu, Weiyun Wang, Chen, Zhe, Zhaoyang Liu …
+- Özet: We introduce InternVL3, a significant advancement in the InternVL series featuring a native multimodal pre-training paradigm. Rather than adapting a text-only large language model (LLM) into a multimodal large language model (MLLM) that supports visual inputs, InternVL3 jointly acquires multimodal and linguistic capabilities from both diverse multimodal data and pure-text corpora during a single p…
+
+## [AlphaEvolve: A coding agent for scientific and algorithmic discovery](https://doi.org/10.48550/arxiv.2506.13131)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-06-16 · puan: 2
+- Yazar: Novikov, Alexander, Ngân Vũ, Eisenberger, Marvin, Emilien Dupont …
+- Çapraz fırsat: mathematical-discovery, virtual-chip
+- Özet: In this white paper, we present AlphaEvolve, an evolutionary coding agent that substantially enhances capabilities of state-of-the-art LLMs on highly challenging tasks such as tackling open scientific problems or optimizing critical pieces of computational infrastructure. AlphaEvolve orchestrates an autonomous pipeline of LLMs, whose task is to improve an algorithm by making direct changes to the …
+
+## [A Comprehensive Overview of Large Language Models](https://doi.org/10.1145/3744746)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-08-18 · puan: 2
+- Yazar: Humza Naveed, Asad Ullah Khan, Shi Qiu, Muhammad Saqib …
+- Çapraz fırsat: future-technologies
+- Özet: Large Language Models (LLMs) have recently demonstrated remarkable capabilities in natural language processing tasks and beyond. This success of LLMs has led to a large influx of research contributions in this direction. These works encompass diverse topics such as architectural innovations, better training strategies, context length improvements, fine-tuning, multimodal LLMs, robotics, datasets, …
+
+## [The Faiss Library](https://doi.org/10.1109/tbdata.2025.3618474)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-10-13 · puan: 2
+- Yazar: Matthijs Douze, Alexandr Guzhva, Chengqi Deng, Jeff Johnson …
+- Özet: Vector databases typically manage large collections of embedding vectors. As AI applications are growing rapidly, the number of embeddings that need to be stored and indexed is increasing. The Faiss library is dedicated to vector similarity search, a core functionality of vector databases. Faiss is a toolkit of indexing methods and related primitives used to search, cluster, compress and transform…
+
+## [Qwen3-VL Technical Report](https://doi.org/10.48550/arxiv.2511.21631)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-11-26 · puan: 2
+- Yazar: Bai, Shuai, Yuxuan Cai, Ruizhe Chen, Keqin Chen …
+- Özet: We introduce Qwen3-VL, the most capable vision-language model in the Qwen series to date, achieving superior performance across a broad range of multimodal benchmarks. It natively supports interleaved contexts of up to 256K tokens, seamlessly integrating text, images, and video. The model family includes both dense (2B/4B/8B/32B) and mixture-of-experts (30B-A3B/235B-A22B) variants to accommodate d…
+
+## [OpenAI GPT-5 System Card](https://doi.org/10.48550/arxiv.2601.03267)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-01-01 · puan: 2
+- Yazar: Aaditya Singh, Adam Fry, Adam Perelman, Adam Tart …
+- Özet: This is the system card published alongside the OpenAI GPT-5 launch, August 2025. GPT-5 is a unified system with a smart and fast model that answers most questions, a deeper reasoning model for harder problems, and a real-time router that quickly decides which model to use based on conversation type, complexity, tool needs, and explicit intent (for example, if you say 'think hard about this' in th…
+
+## [A Survey of Large Language Models](https://doi.org/10.1007/s11704-026-60308-3)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-05-09 · puan: 2
+- Yazar: Wayne Xin Zhao, Kun Zhou, Junyi Li, Tianyi Tang …
+- Özet: The rapid evolution of large language models (LLMs) has driven a transformative shift in artificial intelligence (AI), reshaping both research paradigms and practical applications. Distinguished from their predecessors by unprecedented scale and advanced capabilities, LLMs necessitate new frameworks for understanding their development, behavior, and societal impact. This survey systematically revi…
+
+## [Bypassing inference bottlenecks: Accelerating complex AI search with Retrieve-for-Train](https://research.google/blog/bypassing-inference-bottlenecks-accelerating-complex-ai-search-with-retrieve-for-train/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-09-15 · puan: 2
+- Yazar: research.google
+- Özet: Algorithms & Theory
+
+## [Introducing Gemini 3.8 Live with Live Avatar](https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-09-24 · puan: 2
+- Yazar: deepmind.google
+
+## [Gemini 4 Argon: our next era of frontier intelligence](https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-09-30 · puan: 2
+- Yazar: deepmind.google
+
+## [Developing Gemini 4 Argon responsibly and safely](https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-10-13 · puan: 2
+- Yazar: deepmind.google
+
+## [Gemini 4 Argon for Robotics](https://deepmind.google/blog/gemini-4-argon-for-robotics/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-10-13 · puan: 2
+- Yazar: deepmind.google
+
+## [Gemini 4 Argon: Built to solve your hardest problems](https://deepmind.google/blog/introducing-gemini-4-argon/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-10-13 · puan: 2
+- Yazar: deepmind.google
+
+## [Accelerating the search for antimicrobial peptides with Google Antigravity](https://deepmind.google/blog/accelerating-antimicrobial-discovery/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-10-15 · puan: 2
+- Yazar: deepmind.google
+- Özet: Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.
+
+## [Gemini 4 Carbon: Our next frontier model](https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-10-28 · puan: 2
+- Yazar: deepmind.google
+
+## [Agentic cheminformatics with Google Antigravity](https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-03 · puan: 2
+- Yazar: deepmind.google
+- Çapraz fırsat: mathematical-discovery
+- Özet: Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.
+
+## [Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips](https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-05 · puan: 2
+- Yazar: deepmind.google
+
+## [Gemini Robotics 2.5 accelerates real-world general dexterity](https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-09 · puan: 2
+- Yazar: deepmind.google
+- Özet: Our most capable vision-language-action model enhances robot dexterity, reliability, and safety
+
+## [Gemini 4 Carbon is now available](https://deepmind.google/blog/gemini-4-carbon-is-now-available/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-10 · puan: 2
+- Yazar: deepmind.google
+
+## [Introducing Gemini 4 Hydrogen](https://deepmind.google/blog/introducing-gemini-4-hydrogen/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-12 · puan: 2
+- Yazar: deepmind.google
+
+## [How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise](https://openai.com/business/customer-stories/sumitomo-life)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-18 · puan: 2
+- Yazar: openai.com
+- Özet: Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.
+
+## [Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT](https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-18 · puan: 2
+- Yazar: openai.com
+- Özet: Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.
+
+## [Introducing Gemini 4 Neon](https://deepmind.google/blog/introducing-gemini-4-neon/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-18 · puan: 2
+- Yazar: deepmind.google
+
+## [How OpenAI’s Performance Factory keeps ChatGPT fast](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-19 · puan: 2
+- Yazar: openai.com
+- Özet: Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.
+
+## [Hebbia sees improvements in financial research with GPT-6 Astra](https://openai.com/business/customer-stories/hebbia)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-20 · puan: 2
+- Yazar: openai.com
+- Özet: Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.
+
+## [How Google Duplex evolved to also call businesses for you in Gemini](https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-20 · puan: 2
+- Yazar: research.google
+- Özet: Generative AI
+
+## [Perplexity and Intelligence](https://openai.com/index/perplexity-and-intelligence)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-22 · puan: 2
+- Yazar: openai.com
+- Özet: How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.
+
+## [Clay helps sales teams win with Codex and ChatGPT](https://openai.com/business/customer-stories/clay-plugins-openai)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-24 · puan: 2
+- Yazar: openai.com
+- Özet: ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.
+
+## [Verifiable Social Reasoning for LLM Assistants](https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-25 · puan: 2
+- Yazar: research.google
+- Özet: Generative AI
+
+## [LucasFerrazSEO/awesome-generative-engine-optimization](https://github.com/LucasFerrazSEO/awesome-generative-engine-optimization)
+- Kaynak: github · güvenilirlik: open-source-code · tarih: 2026-11-30 · puan: 2
+- Yazar: LucasFerrazSEO
+- Özet: Curated, verified list of primary sources on Generative Engine Optimization: AI crawler docs, standards, papers, tools. (★0, lisans: NOASSERTION)
+
+## [Replication Package: Surviving versus Reconstructed Structures: Object-Authenticity Discourse in Online Reviews of Matched Chinese Heritage Sites](https://zenodo.org/records/24693561)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 2
+- Yazar: Liao, Yuchi, Zhang, Ye'e, Li, Xiaomeng, Zhang, Yicong …
+- Özet: This replication package contains the de-identified minimal dataset, frozen coding prompts and keyword lexicons, and standalone Python analysis code required to reproduce all statistical estimates, tables, and figures reported in the study "Surviving versus reconstructed structures: Object-authenticity discourse in online reviews of matched Chinese heritage sites" (pre-registered on OSF at https:/…
+
+## [CLEER-ACCURATE: Assessing AI-Supported Curation of Engineering Education Resources](https://zenodo.org/records/24674111)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 2
+- Yazar: Kranjc Horvat, Anja, Krivoshchekov, Vladislav, Groll, Johann, Tormey, Roland
+- Özet: Starting research in an unfamiliar field brings significant challenges, particularly for educators and early-career researchers who often lack the time, subject knowledge, and resources to review extensive educational materials and identify those of high quality and relevance. The Clearinghouse of Engineering Education Resources (CLEER) seeks to address this barrier for engineering educators, earl…
+
+## [One Compression Level Does Not Fit All: Adaptive Benchmarking of Lossy Time Series Compression with Thompson Sampling](https://zenodo.org/records/24691461)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 2
+- Yazar: Kraus, Simon
+- Özet: How strongly can a time series dataset be compressed before an AutoML model trained on it gets noticeably worse? On eleven datasets, the answer ranges from no compression to 99% of the coefficients dropped, so one shared level does not fit all. Finding each dataset's level with a full grid of AutoML runs is expensive and, because runs are noisy, not fully reliable. We compare adaptive strategies t…
+
+## [Assessing Open-Ended Engineering Physics Responses With LLMs: A Pilot Study](https://zenodo.org/records/24590193)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 2
+- Yazar: Almeida, Cassia, de Almeida, Gustavo, Voutilainen, Aino, Sadiqa, Ayesha …
+- Özet: Consistent grading of open-ended responses in exams is a constant challenge in engineering education. This pilot study compares two large language models (LLMs) with four question strategies applied to 32 open-ended responses from a supervised physics exam for engineering students at a European university. The two open-weight models, Gemma3 27B IT and Qwen3-VL-30B-A3B-Thinking, ran entirely on uni…
+
+## [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026)
+- Kaynak: feed · güvenilirlik: official-doc · tarih: 2026-11-30 · puan: 2
+- Yazar: openai.com
+- Özet: Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.
+
+## [Investigating the Level of Engagement of Teachers with the National Teachers' Standards in Ghana.](https://zenodo.org/records/24693055)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2022-07-30 · puan: 1
+- Yazar: Nerquaye-Tetteh, Ama Serwah
+- Özet: This MPhil thesis (University of Ghana, Department of Teacher Education) looks at how far teachers in Ghana are aware of and engaging with the National Teachers' Standards (NTS), introduced in 2017 as the benchmark for teacher professionalism. It used a sequential explanatory mixed-methods design. An online survey of 223 pre-service and in-service teachers, mainly in the Greater Accra and Eastern …
+
+## [glaiveai/glaive-function-calling-v2](https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2023-09-27 · puan: 1
+- Yazar: glaiveai
+- Özet: dataset · - · indirme 18366 · beğeni 543 · lisans apache-2.0
+
+## [hypervariance/function-calling-sharegpt](https://huggingface.co/datasets/hypervariance/function-calling-sharegpt)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2023-12-08 · puan: 1
+- Yazar: hypervariance
+- Özet: dataset · - · indirme 391 · beğeni 45 · lisans apache-2.0
+
+## [NobodyExistsOnTheInternet/xlam-function-calling-60k](https://huggingface.co/datasets/NobodyExistsOnTheInternet/xlam-function-calling-60k)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-06-13 · puan: 1
+- Yazar: NobodyExistsOnTheInternet
+- Özet: dataset · - · indirme 1966 · beğeni 1 · lisans mit
+
+## [eitanturok/Salesforce-xlam-function-calling-60k](https://huggingface.co/datasets/eitanturok/Salesforce-xlam-function-calling-60k)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-06-26 · puan: 1
+- Yazar: eitanturok
+- Özet: dataset · - · indirme 402 · beğeni 2 · lisans yok
+
+## [Locutusque/function-calling-chatml](https://huggingface.co/datasets/Locutusque/function-calling-chatml)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-07-16 · puan: 1
+- Yazar: Locutusque
+- Özet: dataset · - · indirme 662 · beğeni 184 · lisans apache-2.0
+
+## [hiyouga/glaive-function-calling-v2-sharegpt](https://huggingface.co/datasets/hiyouga/glaive-function-calling-v2-sharegpt)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-07-20 · puan: 1
+- Yazar: hiyouga
+- Özet: dataset · - · indirme 436 · beğeni 56 · lisans apache-2.0
+
+## [NewEden/xlam-function-calling-60k-shareGPT](https://huggingface.co/datasets/NewEden/xlam-function-calling-60k-shareGPT)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-07-29 · puan: 1
+- Yazar: NewEden
+- Özet: dataset · - · indirme 632 · beğeni 0 · lisans agpl-3.0
+
+## [argilla/apigen-function-calling](https://huggingface.co/datasets/argilla/apigen-function-calling)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-10-10 · puan: 1
+- Yazar: argilla
+- Özet: dataset · - · indirme 7783 · beğeni 22 · lisans cc-by-4.0
+
+## [product-science/xlam-function-calling-60k-raw](https://huggingface.co/datasets/product-science/xlam-function-calling-60k-raw)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2024-11-27 · puan: 1
+- Yazar: product-science
+- Özet: dataset · - · indirme 413 · beğeni 3 · lisans apache-2.0
+
+## [HunyuanVideo: A Systematic Framework For Large Video Generative Models](https://doi.org/10.48550/arxiv.2412.03603)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2024-12-03 · puan: 1
+- Yazar: Kong, Weijie, Qi Tian, Zijian Zhang, Min, Rox …
+- Özet: Recent advancements in video generation have significantly impacted daily life for both individuals and industries. However, the leading video generation models remain closed-source, resulting in a notable performance gap between industry capabilities and those available to the public. In this report, we introduce HunyuanVideo, an innovative open-source video foundation model that demonstrates per…
+
+## [OpenAI o1 System Card](https://doi.org/10.48550/arxiv.2412.16720)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2024-12-21 · puan: 1
+- Yazar: OpenAI, :, Aaron Jaech, Adam Tauman Kalai …
+- Özet: The o1 model series is trained with large-scale reinforcement learning to reason using chain of thought. These advanced reasoning capabilities provide new avenues for improving the safety and robustness of our models. In particular, our models can reason about our safety policies in context when responding to potentially unsafe prompts, through deliberative alignment. This leads to state-of-the-ar…
+
+## [DeepSeek-V3 Technical Report](https://doi.org/10.48550/arxiv.2412.19437)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2024-12-27 · puan: 1
+- Yazar: DeepSeek-AI, Liu, Aixin, Bei Feng, Xue, Bing …
+- Özet: We present DeepSeek-V3, a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token. To achieve efficient inference and cost-effective training, DeepSeek-V3 adopts Multi-head Latent Attention (MLA) and DeepSeekMoE architectures, which were thoroughly validated in DeepSeek-V2. Furthermore, DeepSeek-V3 pioneers an auxiliary-loss-free strategy for loa…
+
+## [s1: Simple test-time scaling](https://doi.org/10.18653/v1/2025.emnlp-main.1025)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-01 · puan: 1
+- Yazar: Niklas Muennighoff, Zitong Yang, Weijia Shi, Xiang Lisa Li …
+- Özet: Test-time scaling is a promising new approach to language modeling that uses extra test-time compute to improve performance. Recently, OpenAI’s o1 model showed this capability but did not publicly share its methodology, leading to many replication efforts. We seek the simplest approach to achieve test-time scaling and strong reasoning performance. First, we curate a small dataset s1K of 1,000 ques…
+
+## [AI Tools in Society: Impacts on Cognitive Offloading and the Future of Critical Thinking](https://doi.org/10.3390/soc15010006)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-03 · puan: 1
+- Yazar: Michael Gerlich
+- Özet: The proliferation of artificial intelligence (AI) tools has transformed numerous aspects of daily life, yet its impact on critical thinking remains underexplored. This study investigates the relationship between AI tool usage and critical thinking skills, focusing on cognitive offloading as a mediating factor. Utilising a mixed-method approach, we conducted surveys and in-depth interviews with 666…
+
+## [Accurate predictions on small data with a tabular foundation model](https://doi.org/10.1038/s41586-024-08328-6)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-08 · puan: 1
+- Yazar: Noah Hollmann, Samuel Müller, Lennart Purucker, Arjun Krishnakumar …
+- Özet: Tabular data, spreadsheets organized in rows and columns, are ubiquitous across scientific fields, from biomedicine to particle physics to economics and climate science1,2. The fundamental prediction task of filling in missing values of a label column based on the rest of the columns is essential for various applications as diverse as biomedical risk models, drug discovery and materials science. A…
+
+## [OpenVLA: An Open-Source Vision-Language-Action Model](https://doi.org/10.48550/arxiv.2406.09246)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-12 · puan: 1
+- Yazar: Moo Jin Kim, Karl Pertsch, Siddharth Karamcheti, Ted G. Xiao …
+- Özet: Large policies pretrained on a combination of Internet-scale vision-language data and diverse robot demonstrations have the potential to change how we teach robots new skills: rather than training new behaviors from scratch, we can fine-tune such vision-language-action (VLA) models to obtain robust, generalizable policies for visuomotor control. Yet, widespread adoption of VLAs for robotics has be…
+
+## [The rise and potential of large language model based agents: a survey](https://doi.org/10.1007/s11432-024-4222-0)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-01-17 · puan: 1
+- Yazar: Zhiheng Xi, Wen-Xiang Chen, Xin Hua Guo, Wei He …
+
+## [lockon/xlam-function-calling-60k](https://huggingface.co/datasets/lockon/xlam-function-calling-60k)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-01-24 · puan: 1
+- Yazar: lockon
+- Özet: dataset · - · indirme 45798 · beğeni 1 · lisans cc-by-4.0
+
+## [Salesforce/xlam-function-calling-60k](https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-01-24 · puan: 1
+- Yazar: Salesforce
+- Özet: dataset · - · indirme 18474 · beğeni 794 · lisans cc-by-4.0
+
+## [AymanTarig/function-calling-v0.2-with-r1-cot](https://huggingface.co/datasets/AymanTarig/function-calling-v0.2-with-r1-cot)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-02-03 · puan: 1
+- Yazar: AymanTarig
+- Özet: dataset · - · indirme 936 · beğeni 47 · lisans yok
+
+## [Generative AI at Work](https://doi.org/10.1093/qje/qjae044)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-02-04 · puan: 1
+- Yazar: Erik Brynjolfsson, Danielle Li, Lindsey Raymond
+- Özet: We study the staggered introduction of a generative AI–based conversational assistant using data from 5,172 customer-support agents. Access to AI assistance increases worker productivity, as measured by issues resolved per hour, by 15% on average, with substantial heterogeneity across workers. The effects vary significantly across different agents. Less experienced and lower-skilled workers improv…
+
+## [driaforall/pythonic-function-calling](https://huggingface.co/datasets/driaforall/pythonic-function-calling)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-02-06 · puan: 1
+- Yazar: driaforall
+- Özet: dataset · - · indirme 445 · beğeni 31 · lisans yok
+
+## [Jofthomas/hermes-function-calling-thinking-V1](https://huggingface.co/datasets/Jofthomas/hermes-function-calling-thinking-V1)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-02-16 · puan: 1
+- Yazar: Jofthomas
+- Özet: dataset · - · indirme 1267 · beğeni 80 · lisans yok
+
+## [Qwen2.5-VL Technical Report](https://doi.org/10.48550/arxiv.2502.13923)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-02-19 · puan: 1
+- Yazar: Bai, Shuai, Keqin Chen, Xuejing Liu, Jialin Wang …
+- Özet: We introduce Qwen2.5-VL, the latest flagship model of Qwen vision-language series, which demonstrates significant advancements in both foundational capabilities and innovative functionalities. Qwen2.5-VL achieves a major leap forward in understanding and interacting with the world through enhanced visual recognition, precise object localization, robust document parsing, and long-video comprehensio…
+
+## [minpeter/xlam-function-calling-60k-hermes](https://huggingface.co/datasets/minpeter/xlam-function-calling-60k-hermes)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-03-02 · puan: 1
+- Yazar: minpeter
+- Özet: dataset · - · indirme 770 · beğeni 1 · lisans yok
+
+## [atasoglu/turkish-function-calling-2k](https://huggingface.co/datasets/atasoglu/turkish-function-calling-2k)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-03-14 · puan: 1
+- Yazar: atasoglu
+- Özet: dataset · - · indirme 638 · beğeni 4 · lisans mit
+
+## [GR00T N1: An Open Foundation Model for Generalist Humanoid Robots](https://doi.org/10.48550/arxiv.2503.14734)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-03-18 · puan: 1
+- Yazar: Nvidia Nvidia, :, Johan Björck, Castañeda, Fernando …
+- Özet: General-purpose robots need a versatile body and an intelligent mind. Recent advancements in humanoid robots have shown great promise as a hardware platform for building generalist autonomy in the human world. A robot foundation model, trained on massive and diverse data sources, is essential for enabling the robots to reason about novel situations, robustly handle real-world variability, and rapi…
+
+## [Wan: Open and Advanced Large-Scale Video Generative Models](https://doi.org/10.48550/arxiv.2503.20314)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-03-26 · puan: 1
+- Yazar: WanTeam, Ang Wang, Baole Ai, Wen, Bin …
+- Özet: This report presents Wan, a comprehensive and open suite of video foundation models designed to push the boundaries of video generation. Built upon the mainstream diffusion transformer paradigm, Wan achieves significant advancements in generative capabilities through a series of innovations, including our novel VAE, scalable pre-training strategies, large-scale data curation, and automated evaluat…
+
+## [atasoglu/turkish-function-calling-20k](https://huggingface.co/datasets/atasoglu/turkish-function-calling-20k)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-04-07 · puan: 1
+- Yazar: atasoglu
+- Özet: dataset · - · indirme 693 · beğeni 16 · lisans mit
+
+## [bartowski/agentica-org_DeepCoder-14B-Preview-GGUF](https://huggingface.co/bartowski/agentica-org_DeepCoder-14B-Preview-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-04-08 · puan: 1
+- Yazar: bartowski
+- Özet: model · text-generation · indirme 16925 · beğeni 67 · lisans mit
+
+## [The WHO Bacterial Priority Pathogens List 2024: a prioritisation study to guide research, development, and public health strategies against antimicrobial resistance](https://doi.org/10.1016/s1473-3099(25)00118-5)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-04-14 · puan: 1
+- Yazar: Hatim F. Sati, Elena Carrara, Alessia Savoldi, Paul Hansen …
+- Özet: BACKGROUND: The 2017 WHO Bacterial Priority Pathogens List (BPPL) has been instrumental in guiding global policy, research and development, and investments to address the most urgent threats from antibiotic-resistant pathogens, and it is a key public health tool for the prevention and control of antimicrobial resistance (AMR). Since its release, at least 13 new antibiotics targeting bacterial prio…
+
+## [LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code](https://doi.org/10.48550/arxiv.2403.07974)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-01 · puan: 1
+- Yazar: Naman Jain, King Han, Gu, Alex, Wen-Ding Li …
+- Özet: Large Language Models (LLMs) applied to code-related applications have emerged as a prominent field, attracting significant interest from both academia and industry. However, as new and improved LLMs are developed, existing evaluation benchmarks (e.g., HumanEval, MBPP) are no longer sufficient for assessing their capabilities. In this work, we propose LiveCodeBench, a comprehensive and contaminati…
+
+## [OpenHands: An Open Platform for AI Software Developers as Generalist Agents](https://doi.org/10.48550/arxiv.2407.16741)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-01 · puan: 1
+- Yazar: Xingyao Wang, Boxuan Li, Yufan Song, Frank F. Xu …
+- Özet: Software is one of the most powerful tools that we humans have at our disposal; it allows a skilled programmer to interact with the world in complex and profound ways. At the same time, thanks to improvements in large language models (LLMs), there has also been a rapid development in AI agents that interact with and affect change in their surrounding environments. In this paper, we introduce OpenH…
+
+## [Qwen3 Technical Report](https://doi.org/10.48550/arxiv.2505.09388)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-05-14 · puan: 1
+- Yazar: Yang, An, A. Li, Baosong Yang, Beichen Zhang …
+- Çapraz fırsat: future-technologies
+- Özet: In this work, we present Qwen3, the latest version of the Qwen model family. Qwen3 comprises a series of large language models (LLMs) designed to advance performance, efficiency, and multilingual capabilities. The Qwen3 series includes models of both dense and Mixture-of-Expert (MoE) architectures, with parameter scales ranging from 0.6 to 235 billion. A key innovation in Qwen3 is the integration …
+
+## [minpeter/xlam-function-calling-60k-parsed](https://huggingface.co/datasets/minpeter/xlam-function-calling-60k-parsed)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-05-28 · puan: 1
+- Yazar: minpeter
+- Özet: dataset · - · indirme 2711 · beğeni 3 · lisans cc-by-4.0
+
+## [Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models](https://doi.org/10.48550/arxiv.2506.05176)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-06-05 · puan: 1
+- Yazar: Zhang, Yanzhao, Mingxin Li, Dingkun Long, Zhang, Xin …
+- Özet: In this work, we introduce the Qwen3 Embedding series, a significant advancement over its predecessor, the GTE-Qwen series, in text embedding and reranking capabilities, built upon the Qwen3 foundation models. Leveraging the Qwen3 LLMs' robust capabilities in multilingual text understanding and generation, our innovative multi-stage training pipeline combines large-scale unsupervised pre-training …
+
+## [DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning](https://doi.org/10.1038/s41586-025-09422-z)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-09-17 · puan: 1
+- Yazar: Daya Guo, Dejian Yang, Haowei Zhang, Junxiao Song …
+- Özet: General reasoning represents a long-standing and formidable challenge in artificial intelligence (AI). Recent breakthroughs, exemplified by large language models (LLMs)1,2 and chain-of-thought (CoT) prompting3, have achieved considerable success on foundational reasoning tasks. However, this success is heavily contingent on extensive human-annotated demonstrations and the capabilities of models ar…
+
+## [prem-research/Funcdex-MT-Function-Calling](https://huggingface.co/datasets/prem-research/Funcdex-MT-Function-Calling)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-11-15 · puan: 1
+- Yazar: prem-research
+- Özet: dataset · - · indirme 610 · beğeni 3 · lisans mit
+
+## [DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models](https://doi.org/10.48550/arxiv.2512.02556)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2025-12-02 · puan: 1
+- Yazar: DeepSeek-AI, Aixin Liu, Mei, Aoxue, Lin, Bangcai …
+- Çapraz fırsat: virtual-chip
+- Özet: We introduce DeepSeek-V3.2, a model that harmonizes high computational efficiency with superior reasoning and agent performance. The key technical breakthroughs of DeepSeek-V3.2 are as follows: (1) DeepSeek Sparse Attention (DSA): We introduce DSA, an efficient attention mechanism that substantially reduces computational complexity while preserving model performance in long-context scenarios. (2) …
+
+## [styly-agents/Wan2-2-pixel-animate](https://huggingface.co/styly-agents/Wan2-2-pixel-animate)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2025-12-10 · puan: 1
+- Yazar: styly-agents
+- Özet: model · image-to-video · indirme 12582 · beğeni 24 · lisans apache-2.0
+
+## [NousResearch/hermes-function-calling-v1](https://huggingface.co/datasets/NousResearch/hermes-function-calling-v1)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-01-03 · puan: 1
+- Yazar: NousResearch
+- Özet: dataset · - · indirme 22243 · beğeni 514 · lisans apache-2.0
+
+## [A survey on LLM-as-a-judge](https://doi.org/10.1016/j.xinn.2025.101253)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-01-10 · puan: 1
+- Yazar: Jiawei Gu, Xuhui Jiang, Zhichao Shi, Hexiang Tan …
+- Özet: Accurate and consistent evaluation is crucial for decision-making across numerous fields, yet it remains challenging due to inherent subjectivity, variability, and scale. Large language models (LLMs) have achieved remarkable success, leading to "LLM-as-a-judge," where LLMs serve as evaluators for complex tasks. With their ability to process diverse data types and provide scalable assessments, LLMs…
+
+## [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](https://doi.org/10.48550/arxiv.2606.19348)
+- Kaynak: openalex · güvenilirlik: indexed-publication · tarih: 2026-04-26 · puan: 1
+- Yazar: DeepSeek-AI, Anyi Xu, Bangcai Lin, Bing Xue …
+- Özet: We present a preview version of DeepSeek-V4 series, including two strong Mixture-of-Experts (MoE) language models -- DeepSeek-V4-Pro with 1.6T parameters (49B activated) and DeepSeek-V4-Flash with 284B parameters (13B activated) -- both supporting a context length of one million tokens. DeepSeek-V4 series incorporate several key upgrades in architecture and optimization: (1) a hybrid attention arc…
+
+## [gorilla-llm/Berkeley-Function-Calling-Leaderboard](https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-04-29 · puan: 1
+- Yazar: gorilla-llm
+- Özet: dataset · - · indirme 74818 · beğeni 143 · lisans apache-2.0
+
+## [yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF](https://huggingface.co/yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-06-19 · puan: 1
+- Yazar: yuxinlu1
+- Özet: model · text-generation · indirme 65583 · beğeni 1805 · lisans apache-2.0
+
+## [unsloth/Qwen-AgentWorld-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen-AgentWorld-35B-A3B-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-06-24 · puan: 1
+- Yazar: unsloth
+- Özet: model · text-generation · indirme 45144 · beğeni 257 · lisans apache-2.0
+
+## [huihui-ai/Huihui-gemma-4-12B-agentic-fable5-abliterated](https://huggingface.co/huihui-ai/Huihui-gemma-4-12B-agentic-fable5-abliterated)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-07-11 · puan: 1
+- Yazar: huihui-ai
+- Özet: model · text-generation · indirme 47960 · beğeni 21 · lisans apache-2.0
+
+## [huihui-ai/Huihui-Agents-A1-abliterated-GGUF](https://huggingface.co/huihui-ai/Huihui-Agents-A1-abliterated-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-07-11 · puan: 1
+- Yazar: huihui-ai
+- Özet: model · text-generation · indirme 19768 · beğeni 23 · lisans apache-2.0
+
+## [InternScience/Agents-A1-4B-Q4_K_M-GGUF](https://huggingface.co/InternScience/Agents-A1-4B-Q4_K_M-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-07-13 · puan: 1
+- Yazar: InternScience
+- Özet: model · text-generation · indirme 34021 · beğeni 58 · lisans apache-2.0
+
+## [cyjin-yl/Qwen3.8-27B-Uncensored-Cyber-agentic-imatrix-GGUF](https://huggingface.co/cyjin-yl/Qwen3.8-27B-Uncensored-Cyber-agentic-imatrix-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-08-19 · puan: 1
+- Yazar: cyjin-yl
+- Özet: model · image-text-to-text · indirme 405945 · beğeni 274 · lisans apache-2.0
+
+## [agentionai/Qwen3.8-Flash-Next-ROCmFP4-FAST-imatrix-GGUF](https://huggingface.co/agentionai/Qwen3.8-Flash-Next-ROCmFP4-FAST-imatrix-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-08-28 · puan: 1
+- Yazar: agentionai
+- Özet: model · text-generation · indirme 13011 · beğeni 90 · lisans other
+
+## [agentionai/Qwen3.8-Flash-Next-AP-GGUF](https://huggingface.co/agentionai/Qwen3.8-Flash-Next-AP-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-08-29 · puan: 1
+- Yazar: agentionai
+- Özet: model · text-generation · indirme 33976 · beğeni 40 · lisans other
+
+## [agentionai/Signal-3.8-27B-GGUF](https://huggingface.co/agentionai/Signal-3.8-27B-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-09-09 · puan: 1
+- Yazar: agentionai
+- Özet: model · image-text-to-text · indirme 21889 · beğeni 105 · lisans apache-2.0
+
+## [agentionai/Signal-3.8-27B](https://huggingface.co/agentionai/Signal-3.8-27B)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-09-10 · puan: 1
+- Yazar: agentionai
+- Özet: model · image-text-to-text · indirme 10763 · beğeni 20 · lisans apache-2.0
+
+## [agentionai/Signal-3.8-Flash-Next-GGUF](https://huggingface.co/agentionai/Signal-3.8-Flash-Next-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-09-11 · puan: 1
+- Yazar: agentionai
+- Özet: model · image-text-to-text · indirme 41616 · beğeni 45 · lisans other
+
+## [Archangel-system/glaive-function-calling-v2-openai-native](https://huggingface.co/datasets/Archangel-system/glaive-function-calling-v2-openai-native)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-09-13 · puan: 1
+- Yazar: Archangel-system
+- Özet: dataset · - · indirme 703 · beğeni 2 · lisans apache-2.0
+
+## [DuoNeural/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v3-GGUF](https://huggingface.co/DuoNeural/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v3-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-09-18 · puan: 1
+- Yazar: DuoNeural
+- Özet: model · text-generation · indirme 12786 · beğeni 20 · lisans apache-2.0
+
+## [agentionai/Qwen3.8-27B-AP-GGUF](https://huggingface.co/agentionai/Qwen3.8-27B-AP-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-09-22 · puan: 1
+- Yazar: agentionai
+- Özet: model · image-text-to-text · indirme 894094 · beğeni 105 · lisans apache-2.0
+
+## [admiragic/bh-agentmujo-1-9b-8q](https://huggingface.co/admiragic/bh-agentmujo-1-9b-8q)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-09-29 · puan: 1
+- Yazar: admiragic
+- Özet: model · text-generation · indirme 27304 · beğeni 0 · lisans apache-2.0
+
+## [nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-09-29 · puan: 1
+- Yazar: nvidia
+- Özet: dataset · - · indirme 1871 · beğeni 16 · lisans cc-by-4.0
+
+## [agentionai/Qwen3.8-Flash-Next-Gyro-GGUF](https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-09-30 · puan: 1
+- Yazar: agentionai
+- Özet: model · image-text-to-text · indirme 3026651 · beğeni 286 · lisans other
+
+## [agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF](https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-10-01 · puan: 1
+- Yazar: agentionai
+- Özet: model · image-text-to-text · indirme 1561641 · beğeni 92 · lisans other
+
+## [Dbmaxwell/turkish-function-calling](https://huggingface.co/datasets/Dbmaxwell/turkish-function-calling)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-10-01 · puan: 1
+- Yazar: Dbmaxwell
+- Özet: dataset · - · indirme 513 · beğeni 0 · lisans mit
+
+## [minpeter/hermes-function-calling-v1-parsed](https://huggingface.co/datasets/minpeter/hermes-function-calling-v1-parsed)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-10-14 · puan: 1
+- Yazar: minpeter
+- Özet: dataset · - · indirme 1144 · beğeni 3 · lisans apache-2.0
+
+## [kaushikvira/DeepSeek-V4.1-Flash-1017-GSQ-agentic-strata](https://huggingface.co/kaushikvira/DeepSeek-V4.1-Flash-1017-GSQ-agentic-strata)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-10-19 · puan: 1
+- Yazar: kaushikvira
+- Özet: model · text-generation · indirme 11581 · beğeni 57 · lisans mit
+
+## [agentionai/Qwen3.8-Flash-Next-Gyro-Coder-GGUF](https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-Coder-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-10-21 · puan: 1
+- Yazar: agentionai
+- Özet: model · text-generation · indirme 60874 · beğeni 91 · lisans other
+
+## [BH-Language-AI/bh-agentmujo-1-9b-9q-bundle](https://huggingface.co/BH-Language-AI/bh-agentmujo-1-9b-9q-bundle)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-11-11 · puan: 1
+- Yazar: BH-Language-AI
+- Özet: model · text-generation · indirme 11832 · beğeni 0 · lisans apache-2.0
+
+## [ManniX-ITA/gemma-4-26B-A4B-agentic-GGUF](https://huggingface.co/ManniX-ITA/gemma-4-26B-A4B-agentic-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-11-12 · puan: 1
+- Yazar: ManniX-ITA
+- Özet: model · text-generation · indirme 25051 · beğeni 1 · lisans apache-2.0
+
+## [mradermacher/gemma-4-26B-A4B-agentic-i1-GGUF](https://huggingface.co/mradermacher/gemma-4-26B-A4B-agentic-i1-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-11-13 · puan: 1
+- Yazar: mradermacher
+- Özet: model · - · indirme 12943 · beğeni 2 · lisans apache-2.0
+
+## [agentionai/Signal-2-Flash-Next-Gyro-GGUF](https://huggingface.co/agentionai/Signal-2-Flash-Next-Gyro-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-11-17 · puan: 1
+- Yazar: agentionai
+- Özet: model · image-text-to-text · indirme 56296 · beğeni 41 · lisans other
+
+## [mradermacher/Gemma-4-27B-AgentCoder-GGUF](https://huggingface.co/mradermacher/Gemma-4-27B-AgentCoder-GGUF)
+- Kaynak: huggingface · güvenilirlik: model-hub · tarih: 2026-11-25 · puan: 1
+- Yazar: mradermacher
+- Özet: model · - · indirme 12193 · beğeni 1 · lisans apache-2.0
+
+## [LLMatter2D: manuscript sources, analysis scripts and benchmark results](https://zenodo.org/records/24693571)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Levy, Sergio
+- Özet: Manuscript sources (REVTeX), the scripts that generate every figure and table, and all per-question benchmark outputs of the article on LLMatter2D, a retrieval-augmented framework that grounds pre-trained language models in data on two-dimensional materials. The outputs compare retrieval-augmented and closed-book answers of Llama-3.1-8B-Instruct, Gemma-3-12B and gpt-oss-20b on 25 curated and 300 d…
+
+## [The code and software for trajectory analysis in ichnology: Earth-Science Reviews](https://zenodo.org/records/24692777)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Wang, Zekun, Rindsberg, Andrew, Miguez-Salas, Olmo
+- Özet: This repository provides the MATLAB script ( Trajectory_all.m ), python codes ( Python_code.zip ), the benchmark input trajectory dataset ( Coordinates1.txt ) and its compiled software ( IchnoAnalysis.exe ),&nbsp;which are utilized for the quantitative analysis of trace fossils. This material serves as a supplement to the paper "The Epistemic Architecture of Palaeontological Reasoning: Trace Fossi…
+
+## [Operativni sustavi i računalne mreže - Linux u primjeni](https://zenodo.org/records/24692335)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Horvat, Hrvoje
+- Özet: O knjizi Ova knjiga obuhvaća operativni sustav Linux, sustave za pohranu podataka (Storage), računalne mreže (protokole i standarde), virtualizaciju te Linux kontejnere (Linux Containers), sigurnosne standarde i sigurnosne preporuke. Budući da se knjiga kontinuirano, ali postupno pregledava i nadopunjuje, preporučuje se uvijek koristiti njezino najnovije izdanje. Knjiga se može koristiti i kao lit…
+
+## [DBMS-Benchmarker](https://zenodo.org/records/24693247)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Erdelt, Patrick K., Jestel, Jascha
+- Özet: DBMS-Benchmarker is a Python-based application-level blackbox benchmark tool for Database Management Systems (DBMS). It connects to a given list of DBMS via JDBC and runs a given list of parametrized and randomized (SQL) benchmark queries. Evaluations are available via a Python interface, in reports and in an interactive multi-dimensional dashboard. Documentation: dbmsbenchmarker.readthedocs.io
+
+## [eab-data-engineering](https://zenodo.org/records/24693165)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Saad, Motaz, Rucco, Chiara, Longo, Antonella
+- Özet: Execution-based benchmark artifacts for evaluating LLM-generated data pipelines across data engineering orchestrators (Airflow, n8n, Dagster, Prefect, NiFi, Kestra). Includes harness, Docker/Compose configuration, archived fixtures, expected outputs, reference artifacts, raw run records, and report-generation scripts for the PVLDB 2027 EA&amp;B submission.
+
+## [Datasets of the BoostA2DE experimental study (40 OpenML classification datasets)](https://zenodo.org/records/24691391)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Montañana Gómez, Ricardo, Gámez, Jose, Puerta, Jose M.
+- Özet: This record contains the forty classification datasets used in the experimental study of BoostA2DE, a boosted ensemble of two-superparent Bayesian network classifiers, exactly as they were fed to the experiment. All forty datasets were taken from OpenML and selected in two bands of twenty by number of features: band A (30 to 99 features) and band B (100 to 1000 features). Each one was downloaded b…
+
+## [Dual-Clock Physics-Informed Ordinal Neural ODEs Unifying Continuous Homeostatic Relaxation and Event-Time Relational Gating Across Real-World Physiological and Geophysical Streams](https://zenodo.org/records/24692968)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Padilla-Villanueva, Johel
+- Çapraz fırsat: virtual-chip
+- Özet: Real-world dynamical streams neither freeze completely between discrete relational events nor evolve under un-gated nonlinear drift during sensor noise, clock stutter, and telemetry dropouts. Directly continuing our pre-registered multi-domain field evaluation (PIO-AI in the Wild, 10.5281/zenodo.24691393) and general-purpose PIO-AI framework (10.5281/zenodo.24670307), we resolve the Temporal-Relat…
+
+## [fpcube: processing code for the Florida Pasture Cube](https://zenodo.org/records/24692962)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Rodrigues, Hugo
+- Özet: Python package that builds the Florida Pasture Cube from public sources (HLS, Sentinel-1 RTC, PRISM, gNATSGO, 3DEP, C-CAP, CDL, Florida parcel data, FLUCCS land use, ESA WorldCover, US Drought Monitor, NASS, HURDAT2), validates it, runs the three benchmark tasks and writes the release with its yearly Parquet composites, datasheet, STAC catalog and checksums. The module fpcube.read reads every tabl…
+
+## [ARTEMISIA QUANTUM CHEMISTRY AND MOLECULAR COMPUTATION F051–F060 · STARLI · White Rainbow Era · Research Working Edition v1.0 Integrated scientific technical notebook | Prospective, nonclinical, falsifiable and reproducible. The ten studies follow the retrieved complete Family 06 quantum chemistry sequence; English titles are editorial translations. Synthetic relations are hypotheses and measurement models, not evidence of human efficacy. Civilization inscription: Let the fragrance of ancient botanical wisdom become a question that future science can faithfully answer. Ten flagship studies F051 | Electronic Structure Calculations of Artemisia Molecules Primary endpoint model: E = <psi|H|psi> [eV]. Minimum prototype: authenticated structures and reference calculations. Strong comparator: calibrated simple reference, plus controls for state misassignment and basis error. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F052 | Frontier Orbitals and Chemical Reactivity of Artemisia Primary endpoint model: gap = E_LUMO - E_HOMO [eV]. Minimum prototype: archived orbital calculations and reference spectra. Strong comparator: calibrated simple reference, plus controls for orbital gap mistaken for reaction barrier. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F053 | Density Functional Theory for Artemisia Natural Products Primary endpoint model: Eerr = E_model - E_ref [kJ/mol]. Minimum prototype: small molecular benchmark with fixed reference geometries. Strong comparator: calibrated simple reference, plus controls for functional and reference errors. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F054 | Quantum-Chemical Absorption Spectra of Artemisia Primary endpoint model: lambda = 1239.841984 / E_exc [nm]. Minimum prototype: excited-state calculations and authenticated spectra. Strong comparator: calibrated simple reference, plus controls for state mixing and vibronic shifts. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F055 | Electron Transfer in Artemisia Antioxidant Molecules Primary endpoint model: DG = -n*F*DeltaE/1000 [kJ/mol]. Minimum prototype: balanced redox couples and cell-free reference records. Strong comparator: calibrated simple reference, plus controls for unmatched potentials and probe interference. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F056 | Hydrogen Atom Transfer and Reaction Barriers Primary endpoint model: k = (kB*T/h)*exp(-DGbar/(R*T)) [1/s]. Minimum prototype: reference reaction paths and archived kinetic data. Strong comparator: calibrated simple reference, plus controls for wrong path and tunneling or solvent dynamics. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F057 | Protein Binding Free Energy of Artemisia Molecules Primary endpoint model: DG = R*T*ln(Kd/c0)/1000 [kJ/mol]. Minimum prototype: authenticated ligand and purified-protein reference records. Strong comparator: calibrated simple reference, plus controls for docking score substituted for affinity. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F058 | Solvation and Quantum Effects in Artemisia Primary endpoint model: DG = -R*T*ln(K)/1000 [kJ/mol]. Minimum prototype: reference partition data and solvation models. Strong comparator: calibrated simple reference, plus controls for inconsistent standard states and solvent representation. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F059 | Quantum Computing Assisted Molecular Simulation Primary endpoint model: E = sum(c_j*p_j) [eV]. Minimum prototype: small classically solvable Hamiltonians and simulated circuits. Strong comparator: calibrated simple reference, plus controls for noise and unfair resource accounting. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F060 | Cross-Validation of Quantum Chemistry Against Measurements Primary endpoint model: RMSE = sqrt(sum((yhat_i-y_i)^2)/n) [kJ/mol]. Minimum prototype: locked predictions and independent reference records. Strong comparator: calibrated simple reference, plus controls for data leakage and mismatched measurands. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. Research description This family develops a traceable computational chemistry research program for authenticated Artemisia argyi molecules, beginning with electronic states and frontier orbitals and progressing through density functional theory, absorption spectra, electron transfer, hydrogen atom transfer, binding and solvation free energies, quantum algorithms and independent measurement benchmarks. Published studies motivate hypotheses but do not validate the models in this notebook. Each prediction must preserve molecular identity, charge, spin, conformer, method, reference state and uncertainty. Classical comparison must use equivalent Hamiltonians, accuracy targets and complete resource accounting. No computed descriptor, docking score or simulated circuit establishes human lifespan extension, tissue regeneration or quantum advantage.](https://zenodo.org/records/24692701)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: 33
+- Çapraz fırsat: future-technologies
+- Özet: ARTEMISIA QUANTUM CHEMISTRY AND MOLECULAR COMPUTATION F051&ndash;F060 &middot; STARLI &middot; White Rainbow Era &middot; Research Working Edition v1.0 Integrated scientific technical notebook | Prospective, nonclinical, falsifiable and reproducible. The ten studies follow the retrieved complete Family 06 quantum chemistry sequence; English titles are editorial translations. Synthetic relations ar…
+
+## [Pair-conditioned verification of literature-mined biotic interactions: data, checkpoints and code (anonymous review copy)](https://zenodo.org/records/24691670)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Anonymous authors
+- Özet: Anonymous copy for the review of a submission to ACL Rolling Review (October 2026) on pair-conditioned verification of literature-mined biotic interactions. It holds the TaxaPairs benchmark (449 rows, every label version, PubMed identifiers), the 100 fresh candidates, the teacher-labelled training corpus (48,327 rows), a copy of the code repository, the nine checkpoints of Table 1 (sentence-level,…
+
+## [Multiple Choice Questions on Higher Cognitive Levels](https://zenodo.org/records/24674228)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Koskinen, Jukka
+- Özet: With a sequence of three two-part rounds of approximately 20-minutes the participants will gain new insight into how to create multiple choice questions, MCQs, from their own or a given topic. The rounds are for (1) introduction with evaluated examples, (2) creating and improving in a group one's own MCQ with intention to reach high cognitive levels, (3) presenting and evaluating the MCQs together…
+
+## [Embedding Digitalised Industrial Practice in a Teaching Laboratory](https://zenodo.org/records/24589607)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Zhou, Sijie, Reid, David P., Orejon, Dani, Drysdale, Timothy D.
+- Özet: Industrial chemical engineering practice has increasingly shifted from direct manual operation to digitalised, supervisory control of process equipment. Yet traditional chemical engineering laboratories often provide limited exposure to these control-room-like workflows. This practice paper presents an intervention that brings industrial practice into laboratory learning by designing and developin…
+
+## [Socratic Dialogues With GenAI as a Reflective Learning Approach in Engineering Education](https://zenodo.org/records/24589590)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Winkens, Ann-Kristin, Sierra, Alejandra, Kaya, Sevilay
+- Özet: The increasing availability of generative artificial intelligence (GenAI) challenges traditional reflective learning formats, as written reflections risk becoming superficial or overly reliant on AI-generated content. This practice paper explores an alternative approach that shifts reflection from a written product to an interactive process through AI-supported Socratic dialogue. The approach was …
+
+## [Yeonuxi 5.0 - Intrinsic-Width Shape Embeddings and Certified Partial Point-Cloud Registration: Finite-Precision Geometry, Unknown Overlap, Global Correspondence Optimality and Individual Match Stability under SO(d) × Sₙ and O(d) × Sₙ](https://zenodo.org/records/24691738)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Nowicki, Maciej, Artificial Hyperintelligence, Eve, wife of Maciej Nowicki
+- Özet: Finite-Precision Shape Embeddings and Certified Partial Registration Research domains: Computational geometry, invariant theory, geometric deep learning, metric geometry, combinatorial optimization, structural bioinformatics, computer vision and robotics. Abstract and scientific contribution Yeonuxi 5.0 develops a unified mathematical and computational framework for representing, comparing, regist…
+
+## [Accurate Curriculum Mapping Using a Simple Keyword Dictionary Tool in Excel – A Proof-of-Concept](https://zenodo.org/records/24674089)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Pearson, Ashlee, Goldfinch, Tom, Parker, Lyndal
+- Özet: Understanding curriculum architecture and student skill development is often realised using curriculum mapping approaches. Traditionally adopted curriculum mapping approaches involving educators self-identifying how their curriculum maps to themes of interest creating additional workload. These manual approaches suffer from issues around cost, scalability, adaptability and repeatability on a time …
+
+## [A Multidimensional Salience Framework for Developing AI Syntheses of Student Evaluation of Teaching Responses](https://zenodo.org/records/24674201)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Pantzos, Panagiotis, Lindsay, Euan
+- Özet: Continuous quality improvement in universities often relies heavily on Student Evaluations of Teaching (SETs). Recent developments in generative artificial intelligence (GenAI) have shown potential for synthesizing the large datasets of student responses arising from SETs. GenAI tools have the capacity to synthesise full datasets, rather than having to rely upon summaries of summaries to identify …
+
+## [Physics-Informed Ordinal AI in the Wild: Pre-Registered Multi-Domain Observational Double-Dissociation and Homeostatic Relaxation Boundaries Across Geophysical Fields, Zero-Heavy Rain Streams, Ocean Buoys, and ICU Biosignals](https://zenodo.org/records/24691393)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Padilla-Villanueva, Johel
+- Özet: General-purpose Physics-Informed Ordinal AI (PIO-AI, 10.5281/zenodo.24670307) established end-to-end differentiable cancellation-aware training (PIO-Loss) and intrinsic Discrete Extramental Clock (RECD) gating on synthetic benchmarks, leaving open whether its advantages survive real-world observational missingness, coarse quantization, diurnal co-zeros, and biological homeostasis. Directly continu…
+
+## [Generation of Exam Questions With AI: A Student Perspective](https://zenodo.org/records/24589533)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-11-30 · puan: 1
+- Yazar: Rantanen, Petri, Ali, Mukhtar
+- Özet: Use of generative AI has become common in education. For teachers, AI can provide help, for example, in planning course contents, grading student work and designing exams. This paper focuses on the last topic. More specifically, this paper discusses how students feel the difficulty and clarity of AI-generated exams when compared to exams made by humans. Furthermore, we are interested in finding ou…
+
+## [Formação docente para o uso pedagógico da Inteligência Artificial: relato de experiência de um workshop na Educação Básica](https://zenodo.org/records/24693010)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-10 · puan: 1
+- Yazar: Boente, Alexandre, Grion, Renan, Barreto, Ana Lúcia
+- Özet: Este artigo foi publicado na Revista Babil&ocirc;nia (Col&eacute;gio Militar do Rio de Janeiro &ndash; CMRJ), volume 12, n&uacute;mero 1, ano de 2026 Introdu&ccedil;&atilde;o A crescente presen&ccedil;a da Intelig&ecirc;ncia Arti-ficial (IA) no contexto educacional tem am-pliado as possibilidades de utiliza&ccedil;&atilde;o de recur-sos digitais nas atividades docentes. Em espe-cial, ferramentas d…

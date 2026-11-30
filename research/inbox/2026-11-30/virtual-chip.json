@@ -3369,5 +3369,2856 @@
   "projects": {
    "virtual-chip": 1
   }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "sonyashijin/RTL_verilog_claude_verified_to_simulate",
+  "url": "https://huggingface.co/datasets/sonyashijin/RTL_verilog_claude_verified_to_simulate",
+  "published": "2025-05-31",
+  "authors": [
+   "sonyashijin"
+  ],
+  "summary": "dataset · - · indirme 92 · beğeni 4 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 3
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 92,
+   "likes": 4,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "shailja/Verilog_GitHub",
+  "url": "https://huggingface.co/datasets/shailja/Verilog_GitHub",
+  "published": "2023-09-20",
+  "authors": [
+   "shailja"
+  ],
+  "summary": "dataset · - · indirme 2075 · beğeni 33 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 2075,
+   "likes": 33,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "wangxinze/Verilog_data",
+  "url": "https://huggingface.co/datasets/wangxinze/Verilog_data",
+  "published": "2023-11-14",
+  "authors": [
+   "wangxinze"
+  ],
+  "summary": "dataset · - · indirme 673 · beğeni 6 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 673,
+   "likes": 6,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "ajn313/verilog_dataset",
+  "url": "https://huggingface.co/datasets/ajn313/verilog_dataset",
+  "published": "2024-02-25",
+  "authors": [
+   "ajn313"
+  ],
+  "summary": "dataset · - · indirme 326 · beğeni 0 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 326,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "Von-R/verilog_preprocessed_anonymized",
+  "url": "https://huggingface.co/datasets/Von-R/verilog_preprocessed_anonymized",
+  "published": "2024-05-13",
+  "authors": [
+   "Von-R"
+  ],
+  "summary": "dataset · - · indirme 89 · beğeni 0 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 89,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "dakies/OSS_Verilog",
+  "url": "https://huggingface.co/datasets/dakies/OSS_Verilog",
+  "published": "2024-12-03",
+  "authors": [
+   "dakies"
+  ],
+  "summary": "dataset · - · indirme 100 · beğeni 0 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 100,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Cosmos World Foundation Model Platform for Physical AI",
+  "url": "https://doi.org/10.48550/arxiv.2501.03575",
+  "published": "2025-01-07",
+  "authors": [
+   "NVIDIA",
+   ":",
+   "Niket Agarwal",
+   "Arslan Ali",
+   "Bala, Maciej",
+   "Yogesh Balaji",
+   "Barker, Erik",
+   "Tiffany Cai",
+   "Prithvijit Chattopadhyay",
+   "Yongxin Chen"
+  ],
+  "summary": "Physical AI needs to be trained digitally first. It needs a digital twin of itself, the policy model, and a digital twin of the world, the world model. In this paper, we present the Cosmos World Foundation Model Platform to help developers build customized world models for their Physical AI setups. We position a world foundation model as a general-purpose world model that can be fine-tuned into customized world models for downstream applications. Our platform covers a video curation pipeline, pre-trained world foundation models, examples of post-training of pre-trained world foundation models, and video tokenizers. To help Physical AI builders solve the most critical problems of our society, we make Cosmos open-source and our models open-weight with permissive licenses available via https://github.com/nvidia-cosmos/cosmos-predict1.",
+  "doi": "10.48550/arxiv.2501.03575",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 1200,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2501.03575",
+   "openalex_id": "https://openalex.org/W4406191642"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Machine Learning in Polymer Research",
+  "url": "https://doi.org/10.1002/adma.202413695",
+  "published": "2025-02-09",
+  "authors": [
+   "Wei Chun Ge",
+   "Ramindu De Silva",
+   "Yanan Fan",
+   "Scott A. Sisson",
+   "Martina H. Stenzel"
+  ],
+  "summary": "Machine learning is increasingly being applied in polymer chemistry to link chemical structures to macroscopic properties of polymers and to identify chemical patterns in the polymer structures that help improve specific properties. To facilitate this, a chemical dataset needs to be translated into machine readable descriptors. However, limited and inadequately curated datasets, broad molecular weight distributions, and irregular polymer configurations pose significant challenges. Most off the shelf mathematical models often need refinement for specific applications. Addressing these challenges demand a close collaboration between chemists and mathematicians as chemists must formulate research questions in mathematical terms while mathematicians are required to refine models for specific applications. This review unites both disciplines to address dataset curation hurdles and highlight advances in polymer synthesis and modeling that enhance data availability. It then surveys ML approaches used to predict solid-state properties, solution behavior, composite performance, and emerging applications such as drug delivery and the polymer-biology interface. A perspective of the field is c",
+  "doi": "10.1002/adma.202413695",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 284,
+   "type": "review",
+   "venue": "Advanced Materials",
+   "oa_url": "https://doi.org/10.1002/adma.202413695",
+   "openalex_id": "https://openalex.org/W4407348879"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "rtl-llm/github_vhdl_verilog",
+  "url": "https://huggingface.co/datasets/rtl-llm/github_vhdl_verilog",
+  "published": "2025-03-06",
+  "authors": [
+   "rtl-llm"
+  ],
+  "summary": "dataset · - · indirme 81 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 81,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A Review on Edge Large Language Models: Design, Execution, and Applications",
+  "url": "https://doi.org/10.1145/3719664",
+  "published": "2025-03-23",
+  "authors": [
+   "Yue Zheng",
+   "Yuhao Chen",
+   "Bin Qian",
+   "Xiufang Shi",
+   "Yuanchao Shu",
+   "Jiming Chen"
+  ],
+  "summary": "Large language models (LLMs) have revolutionized natural language processing with their exceptional understanding, synthesizing, and reasoning capabilities. However, deploying LLMs on resource-constrained edge devices presents significant challenges due to computational limitations, memory constraints, and edge hardware heterogeneity. This survey provides a comprehensive overview of recent advancements in edge LLMs, covering the entire lifecycle—from resource-efficient model design and pre-deployment strategies to runtime inference optimizations. It also explores on-device applications across various domains. By synthesizing state-of-the-art techniques and identifying future research directions, this survey bridges the gap between the immense potential of LLMs and the constraints of edge computing.",
+  "doi": "10.1145/3719664",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "future-technologies": 3,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 444,
+   "type": "article",
+   "venue": "ACM Computing Surveys",
+   "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3719664",
+   "openalex_id": "https://openalex.org/W4407881031"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "IBM quantum computers: evolution, performance, and future directions",
+  "url": "https://doi.org/10.1007/s11227-025-07047-7",
+  "published": "2025-04-01",
+  "authors": [
+   "M. AbuGhanem"
+  ],
+  "summary": "Quantum computers represent a transformative frontier in computational technology, promising exponential speedups beyond classical computing limits. IBM Quantum has led significant advancements in both hardware and software, providing access to quantum hardware via IBM Cloud® since 2016 and achieving a milestone with the world’s first accessible quantum computer. This paper explores IBM’s journey in quantum computing, focusing on its contributions to both hardware and software, as well as the development of practical quantum computers. We trace the evolution of IBM Quantum’s processors, from the early canary processors to the milestone of surpassing the 1000-qubit barrier. In addition to these technological strides, we delve into the practical applications of quantum computing, particularly within nine key industries: airlines, banking, healthcare, electronics, life sciences, and more. We also explore IBM Quantum’s case studies and strategic partnerships with organizations such as Boeing, CERN, ExxonMobil, and Cleveland Clinic, which are helping to bridge the gap between theoretical research and real-world applications. Further, we examine the key challenges and solutions in scalin",
+  "doi": "10.1007/s11227-025-07047-7",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 348,
+   "type": "article",
+   "venue": "The Journal of Supercomputing",
+   "oa_url": "https://link.springer.com/content/pdf/10.1007/s11227-025-07047-7.pdf",
+   "openalex_id": "https://openalex.org/W4409126690"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "How Hungry is AI? Benchmarking Energy, Water, and Carbon Footprint of LLM Inference",
+  "url": "https://doi.org/10.48550/arxiv.2505.09598",
+  "published": "2025-05-14",
+  "authors": [
+   "Nidhal Jegham",
+   "Marwan F. Abdelatti",
+   "Chan Young Koh",
+   "Lassad Elmoubarki",
+   "Abdeltawab Hendawi"
+  ],
+  "summary": "This paper introduces an infrastructure-aware benchmarking framework for quantifying the environmental footprint of LLM inference across 30 state-of-the-art models in commercial datacenters. The framework combines public API performance data with company-specific environmental multipliers and statistical inference of hardware configurations. We additionally utilize cross-efficiency Data Envelopment Analysis (DEA) to rank models by performance relative to environmental cost and provide a dynamically updated dashboard that visualizes model-level energy, water, and carbon metrics. Results show the most energy-intensive models exceed 29 Wh per long prompt, over 65 times the most efficient systems. Even a 0.42 Wh short query, when scaled to 700M queries/day, aggregates to annual electricity comparable to 35{,}000 U.S. homes, evaporative freshwater equal to the annual drinking needs of 1.2M people, and carbon emissions requiring a Chicago-sized forest to offset. These findings highlight a growing paradox: as AI becomes cheaper and faster, global adoption drives disproportionate resource consumption. Our methodology offers a standardized, empirically grounded basis for sustainability benc",
+  "doi": "10.48550/arxiv.2505.09598",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 360,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2505.09598",
+   "openalex_id": "https://openalex.org/W4415137654"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Tiny Machine Learning and On-Device Inference: A Survey of Applications, Challenges, and Future Directions",
+  "url": "https://doi.org/10.3390/s25103191",
+  "published": "2025-05-19",
+  "authors": [
+   "Soroush Heydari",
+   "Qusay H. Mahmoud"
+  ],
+  "summary": "The growth in artificial intelligence and its applications has led to increased data processing and inference requirements. Traditional cloud-based inference solutions are often used but may prove inadequate for applications requiring near-instantaneous response times. This review examines Tiny Machine Learning, also known as TinyML, as an alternative to cloud-based inference. The review focuses on applications where transmission delays make traditional Internet of Things (IoT) approaches impractical, thus necessitating a solution that uses TinyML and on-device inference. This study, which follows the PRISMA guidelines, covers TinyML's use cases for real-world applications by analyzing experimental studies and synthesizing current research on the characteristics of TinyML experiments, such as machine learning techniques and the hardware used for experiments. This review identifies existing gaps in research as well as the means to address these gaps. The review findings suggest that TinyML has a strong record of real-world usability and offers advantages over cloud-based inference, particularly in environments with bandwidth constraints and use cases that require rapid response time",
+  "doi": "10.3390/s25103191",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 296,
+   "type": "review",
+   "venue": "Sensors",
+   "oa_url": "https://www.mdpi.com/1424-8220/25/10/3191/pdf?version=1747650727",
+   "openalex_id": "https://openalex.org/W4410500889"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+  "url": "https://doi.org/10.48550/arxiv.2506.13131",
+  "published": "2025-06-16",
+  "authors": [
+   "Novikov, Alexander",
+   "Ngân Vũ",
+   "Eisenberger, Marvin",
+   "Emilien Dupont",
+   "Po-Sen Huang",
+   "Adam Zsolt Wagner",
+   "S. Shirobokov",
+   "Borislav M. Kozlovskii",
+   "Francisco J. R. Ruiz",
+   "Abbas Mehrabian"
+  ],
+  "summary": "In this white paper, we present AlphaEvolve, an evolutionary coding agent that substantially enhances capabilities of state-of-the-art LLMs on highly challenging tasks such as tackling open scientific problems or optimizing critical pieces of computational infrastructure. AlphaEvolve orchestrates an autonomous pipeline of LLMs, whose task is to improve an algorithm by making direct changes to the code. Using an evolutionary approach, continuously receiving feedback from one or more evaluators, AlphaEvolve iteratively improves the algorithm, potentially leading to new scientific and practical discoveries. We demonstrate the broad applicability of this approach by applying it to a number of important computational problems. When applied to optimizing critical components of large-scale computational stacks at Google, AlphaEvolve developed a more efficient scheduling algorithm for data centers, found a functionally equivalent simplification in the circuit design of hardware accelerators, and accelerated the training of the LLM underpinning AlphaEvolve itself. Furthermore, AlphaEvolve discovered novel, provably correct algorithms that surpass state-of-the-art solutions on a spectrum of ",
+  "doi": "10.48550/arxiv.2506.13131",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 1768,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2506.13131",
+   "openalex_id": "https://openalex.org/W4415108068"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "ShuffleInfer: Disaggregate LLM Inference for Mixed Downstream Workloads",
+  "url": "https://doi.org/10.1145/3732941",
+  "published": "2025-06-30",
+  "authors": [
+   "C.-C. Hu",
+   "Heyang Huang",
+   "Liangliang Xu",
+   "Xusheng Chen",
+   "Chenxi Wang",
+   "Jiang Xu",
+   "Shuang Chen",
+   "Hao Feng",
+   "Sa Wang",
+   "Yungang Bao"
+  ],
+  "summary": "Transformer-based large language model (LLM) inference serving is now the backbone of many cloud services. LLM inference consists of a prefill phase and a decode phase. However, existing LLM deployment practices often overlook the distinct characteristics of these phases, leading to significant interference. To mitigate interference, our insight is to carefully schedule and group inference requests based on their characteristics. We realize this idea in ShuffleInfer through three pillars. First, it partitions prompts into fixed-size chunks so that the accelerator always runs close to its computation-saturated limit. Second, it disaggregates prefill and decode instances so each can run independently. Finally, it uses a smart two-level scheduling algorithm augmented with predicted resource usage to avoid decode scheduling hotspots. Results show that ShuffleInfer improves time-to-first-token (TTFT), job completion time (JCT), and inference efficiency in terms of performance per dollar by a large margin, e.g., it uses 38% less resources all the while lowering average TTFT and average JCT by 97% and 47%, respectively.",
+  "doi": "10.1145/3732941",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 232,
+   "type": "article",
+   "venue": "ACM Transactions on Architecture and Code Optimization",
+   "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3732941",
+   "openalex_id": "https://openalex.org/W4409963643"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Measurement of the Positive Muon Anomalous Magnetic Moment to 127 ppb",
+  "url": "https://doi.org/10.1103/7clf-sm2v",
+  "published": "2025-09-02",
+  "authors": [
+   "D. P. Aguillard",
+   "T. Albahri",
+   "D. H. Allspach",
+   "J. Annala",
+   "Karie E. Badgley",
+   "S. Baeßler",
+   "I. Bailey",
+   "Laura Bailey",
+   "E. Barlas-Yucel",
+   "Thomas F. Barrett"
+  ],
+  "summary": "A new measurement of the magnetic anomaly a_{μ} of the positive muon is presented based on data taken from 2020 to 2023 by the Muon g-2 Experiment at Fermi National Accelerator Laboratory (FNAL). This dataset contains over 2.5 times the total statistics of our previous results. From the ratio of the precession frequencies for muons and protons in our storage ring magnetic field, together with precisely known ratios of fundamental constants, we determine a_{μ}=1 165 920 710(162)×10^{-12} (139 ppb) for the new datasets, and a_{μ}=1 165 920 705(148)×10^{-12} (127 ppb) when combined with our previous results. The new experimental world average, dominated by the measurements at FNAL, is a_{μ}(exp)=1 165 920 715(145)×10^{-12} (124 ppb). The measurements at FNAL have improved the precision on the world average by over a factor of 4.",
+  "doi": "10.1103/7clf-sm2v",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 330,
+   "type": "article",
+   "venue": "Physical Review Letters",
+   "oa_url": "https://link.aps.org/pdf/10.1103/7clf-sm2v",
+   "openalex_id": "https://openalex.org/W4412403322"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models",
+  "url": "https://doi.org/10.48550/arxiv.2512.02556",
+  "published": "2025-12-02",
+  "authors": [
+   "DeepSeek-AI",
+   "Aixin Liu",
+   "Mei, Aoxue",
+   "Lin, Bangcai",
+   "Xue, Bing",
+   "Wang, Bingxuan",
+   "Bingzheng Xu",
+   "Bowen Wu",
+   "Bowei Zhang",
+   "Chaofan Lin"
+  ],
+  "summary": "We introduce DeepSeek-V3.2, a model that harmonizes high computational efficiency with superior reasoning and agent performance. The key technical breakthroughs of DeepSeek-V3.2 are as follows: (1) DeepSeek Sparse Attention (DSA): We introduce DSA, an efficient attention mechanism that substantially reduces computational complexity while preserving model performance in long-context scenarios. (2) Scalable Reinforcement Learning Framework: By implementing a robust reinforcement learning protocol and scaling post-training compute, DeepSeek-V3.2 performs comparably to GPT-5. Notably, our high-compute variant, DeepSeek-V3.2-Speciale, surpasses GPT-5 and exhibits reasoning proficiency on par with Gemini-3.0-Pro, achieving gold-medal performance in both the 2025 International Mathematical Olympiad (IMO) and the International Olympiad in Informatics (IOI). (3) Large-Scale Agentic Task Synthesis Pipeline: To integrate reasoning into tool-use scenarios, we developed a novel synthesis pipeline that systematically generates training data at scale. This methodology facilitates scalable agentic post-training, yielding substantial improvements in generalization and instruction-following robustne",
+  "doi": "10.48550/arxiv.2512.02556",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "virtual-chip": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 1936,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2512.02556",
+   "openalex_id": "https://openalex.org/W4417006854"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "verify-ppt/marin-starcoderdata_verilog",
+  "url": "https://huggingface.co/datasets/verify-ppt/marin-starcoderdata_verilog",
+  "published": "2026-04-07",
+  "authors": [
+   "verify-ppt"
+  ],
+  "summary": "dataset · - · indirme 713 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 713,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "ReCogDrive: A Reinforced Cognitive Framework for End-to-End Autonomous Driving",
+  "url": "https://doi.org/10.48550/arxiv.2506.08052",
+  "published": "2026-04-20",
+  "authors": [
+   "Li, Yongkang",
+   "Kaixin Xiong",
+   "X. Y. Guo",
+   "Fang Li",
+   "Sixu Yan",
+   "Gangwei Xu",
+   "Lijun Zhou",
+   "Long Chen",
+   "Haiyang Sun",
+   "Wang, Bing"
+  ],
+  "summary": "Recent studies have explored leveraging the world knowledge and cognitive capabilities of Vision-Language Models (VLMs) to address the long-tail problem in end-to-end autonomous driving. However, existing methods typically formulate trajectory planning as a language modeling task, where physical actions are output in the language space, potentially leading to issues such as format-violating outputs, infeasible actions, and slow inference speeds. In this paper, we propose ReCogDrive, a novel Reinforced Cognitive framework for end-to-end autonomous Driving, unifying driving understanding and planning by integrating an autoregressive model with a diffusion planner. First, to instill human driving cognition into the VLM, we introduce a hierarchical data pipeline that mimics the sequential cognitive process of human drivers through three stages: generation, refinement, and quality control. Building on this cognitive foundation, we then address the language-action mismatch by injecting the VLM's learned driving priors into a diffusion planner to efficiently generate continuous and stable trajectories. Furthermore, to enhance driving safety and reduce collisions, we introduce a Diffusion ",
+  "doi": "10.48550/arxiv.2506.08052",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 263,
+   "type": "conference-paper",
+   "venue": "International Conference on Learning Representations",
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ff7bf6014f7826da531aa50f4538ee19-Paper-Conference.pdf",
+   "openalex_id": "https://openalex.org/W4415337225"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Monte Cimone v3: Where RISC-V Stands in High-Performance Computing",
+  "url": "https://riscv.org/blog/monte-cimone-v3-where-risc-v-stands-in-high-performance-computing/",
+  "published": "2026-09-23",
+  "authors": [
+   "riscv.org"
+  ],
+  "summary": "The post Monte Cimone v3: Where RISC-V Stands in High-Performance Computing appeared first on RISC-V International .",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://riscv.org/feed/",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "feed": "https://riscv.org/feed/"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "V Questions with… Maven Silicon’s P R ‘Siva’ Sivakumar",
+  "url": "https://riscv.org/blog/v-questions-with-maven-siva/",
+  "published": "2026-09-24",
+  "authors": [
+   "riscv.org"
+  ],
+  "summary": "Maven Silicon CEO P R Sivakumar on using RISC-V to bridge the skills gap, building a stronger engineering community and preparing new talent for an AI-driven semiconductor industry. The post &lt;span class=&quot;vq-prefix&quot;&gt;V Questions with… &lt;/span&gt;Maven Silicon’s P R ‘Siva’ Sivakumar appeared first on RISC-V International .",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://riscv.org/feed/",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "feed": "https://riscv.org/feed/"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Community Motion: What Are RISC-V Advocates Doing?",
+  "url": "https://riscv.org/blog/community-motion-what-are-risc-v-advocates-doing/",
+  "published": "2026-09-28",
+  "authors": [
+   "riscv.org"
+  ],
+  "summary": "The post Community Motion: What Are RISC-V Advocates Doing? appeared first on RISC-V International .",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://riscv.org/feed/",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "feed": "https://riscv.org/feed/"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "5 Ways Automakers Lose Control of Software, and How Open Standards Bring It Back",
+  "url": "https://riscv.org/blog/codethink-automakers-software/",
+  "published": "2026-10-07",
+  "authors": [
+   "riscv.org"
+  ],
+  "summary": "Codethink's Paul Sherwood shares his experience on how automakers lose control of software, and how open standards like RISC-V restore independence. The post 5 Ways Automakers Lose Control of Software, and How Open Standards Bring It Back appeared first on RISC-V International .",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://riscv.org/feed/",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "feed": "https://riscv.org/feed/"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "My RISC-V Mentorship: The Problems Nobody Assigned Me",
+  "url": "https://riscv.org/blog/my-risc-v-mentorship-the-problems-nobody-assigned-me/",
+  "published": "2026-10-13",
+  "authors": [
+   "riscv.org"
+  ],
+  "summary": "The post My RISC-V Mentorship: The Problems Nobody Assigned Me appeared first on RISC-V International .",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://riscv.org/feed/",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "feed": "https://riscv.org/feed/"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "V Questions with… DAMO Academy’s Dr. Jianyi Meng on XuanTie’s Qwen-on-RISC-V Milestone",
+  "url": "https://riscv.org/blog/v-questions-with-damo-academy-jianyi-meng/",
+  "published": "2026-10-15",
+  "authors": [
+   "riscv.org"
+  ],
+  "summary": "Alibaba DAMO Academy Chief Scientist Dr. Jianyi Meng on what it took to achieve an on-chip AI milestone for RISC-V, and his hopes for RISC-V Summit China 2026. The post &lt;span class=&quot;vq-prefix&quot;&gt;V Questions with… &lt;/span&gt;DAMO Academy&#8217;s Dr. Jianyi Meng on XuanTie&#8217;s Qwen-on-RISC-V Milestone appeared first on RISC-V International .",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://riscv.org/feed/",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "feed": "https://riscv.org/feed/"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "SoCMake: Modular RISC-V SoCs for Radiation-Harsh and Safety-Critical Environments",
+  "url": "https://riscv.org/blog/socmake-modular-risc-v-socs-for-radiation-harsh-and-safety-critical-environments/",
+  "published": "2026-10-20",
+  "authors": [
+   "riscv.org"
+  ],
+  "summary": "The post SoCMake: Modular RISC-V SoCs for Radiation-Harsh and Safety-Critical Environments appeared first on RISC-V International .",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://riscv.org/feed/",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "feed": "https://riscv.org/feed/"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "V Questions with… InspireSemi’s Doug Norton and EPCC’s Dr. Nick Brown, Representing RISC-V at SC26",
+  "url": "https://riscv.org/blog/v-questions-with-doug-norton-nick-brown/",
+  "published": "2026-11-17",
+  "authors": [
+   "riscv.org"
+  ],
+  "summary": "Doug Norton and Dr. Nick Brown explore how far RISC-V has come in high-performance computing, what lies ahead, and what they hope to see at SC26. The post &lt;span class=&quot;vq-prefix&quot;&gt;V Questions with… &lt;/span&gt;InspireSemi&#8217;s Doug Norton and EPCC&#8217;s Dr. Nick Brown, Representing RISC-V at SC26 appeared first on RISC-V International .",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://riscv.org/feed/",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "feed": "https://riscv.org/feed/"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "V Questions with… Infineon’s Thomas Schneid on the Launch of the AURIX™ RC1 RISC-V Microcontroller Family",
+  "url": "https://riscv.org/blog/v-questions-with-infineon-thomas-schneid/",
+  "published": "2026-11-19",
+  "authors": [
+   "riscv.org"
+  ],
+  "summary": "Infineon’s Thomas Schneid answers our questions about what the chipmaker’s RISC-V-based AURIX RC1 family means for automakers developing their latest vehicle platforms. The post &lt;span class=&quot;vq-prefix&quot;&gt;V Questions with… &lt;/span&gt;Infineon&#8217;s Thomas Schneid on the Launch of the AURIX™ RC1 RISC-V Microcontroller Family appeared first on RISC-V International .",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://riscv.org/feed/",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "feed": "https://riscv.org/feed/"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "And the 2026 RISC-V Advocate of the Year Is…",
+  "url": "https://riscv.org/blog/2026-advocate-year/",
+  "published": "2026-11-26",
+  "authors": [
+   "riscv.org"
+  ],
+  "summary": "The post And the 2026 RISC-V Advocate of the Year Is&#8230; appeared first on RISC-V International .",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://riscv.org/feed/",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "feed": "https://riscv.org/feed/"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dual-Clock Physics-Informed Ordinal Neural ODEs Unifying Continuous Homeostatic Relaxation and Event-Time Relational Gating Across Real-World Physiological and Geophysical Streams",
+  "url": "https://zenodo.org/records/24692968",
+  "published": "2026-11-30",
+  "authors": [
+   "Padilla-Villanueva, Johel"
+  ],
+  "summary": "Real-world dynamical streams neither freeze completely between discrete relational events nor evolve under un-gated nonlinear drift during sensor noise, clock stutter, and telemetry dropouts. Directly continuing our pre-registered multi-domain field evaluation (PIO-AI in the Wild, 10.5281/zenodo.24691393) and general-purpose PIO-AI framework (10.5281/zenodo.24670307), we resolve the Temporal-Relational Clock Dichotomy (Criterion C5-t) by formulating Dual-Clock Physics-Informed Ordinal Neural ODEs (PIO-ODE), governed by dh/dt = -Gamma * (h - h_eq) + |g(tau_s)| * |tau_s| * f_theta(h, x) with channel-wise dissipation Gamma &gt;= 0, proved across 10 machine-checked Lean 4.14.0 theorems (PIOODEHybrid.lean, 0 sorry, zero custom axioms) and evaluated under a SHA-256 pre-registered protocol across 75 public files (DATA_MANIFEST.sha256). On 43 completely unseen human PhysioNet BIDMC ICU patients (strictly non-clinical Plane-A benchmark per 10.5281/zenodo.23636825), Dual-Clock PIO-ODE achieves 0.8411 post-quiescence fidelity, defeating both Pure PIO-AI RECD state-freezing (0.8083, Delta = +0.0328, Holm p = 8.0e-5, winning in 37/43 unseen patients) and un-gated Neural ODE / Wall-Clock Transfo",
+  "doi": "10.5281/zenodo.24692968",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "virtual-chip": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "OpenNAOE Hull Resistance CFD",
+  "url": "https://zenodo.org/records/24693990",
+  "published": "2026-11-30",
+  "authors": [
+   "Hannan, Mohammed Abdul"
+  ],
+  "summary": "Hull Resistance CFD (HullCFD) prepares, runs and analyses calm-water resistance simulations of a hull from STL or OBJ geometry using OpenFOAM v2412 through a local graphical interface. OpenNAOE Hull Resistance CFD simulates the calm-water resistance of a fixed hull with OpenFOAM. It supports learning, teaching and early design exploration with documented numerical benchmarks and measured comparisons. Please visit Verification and validation for details. The application includes resistance comparisons for the KCS and DTC benchmark hulls. The download contains one Windows x64 setup program, OpenNAOE-HullCFD-Setup.exe, digitally signed by Mohammed Abdul Hannan. Setup requires x64 Windows 10 version 21H1 or later or Windows 11, WSL 2, hardware virtualisation, internet access and 8 GiB of free space for initial installation. Setup obtains Ubuntu 24.04 and OpenFOAM v2412 from their publishers. In version 1.0.18, Setup asks before closing a running HullCFD application for an update, repair or removal. It warns when a mesh build or solve would be interrupted. The OpenNAOE Tool Licence 1.0 applies to the application. The OpenFOAM-derived case templates and scripts are supplied under GPL-3.0",
+  "doi": "10.5281/zenodo.24693990",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 18,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Vibration records from a parametric FPGA emulator",
+  "url": "https://zenodo.org/records/24693350",
+  "published": "2026-11-30",
+  "authors": [
+   "ZENGIN, AYDIN TARIK"
+  ],
+  "summary": "Version 3: six-class analysis, both campaigns (jitter and no-jitter), the analysis code that regenerates every table and figure, and the FPGA design sources.",
+  "doi": "10.5281/zenodo.24693350",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 14,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "EvidenceAgentBench v0.9: questions, rubrics, results and code of a benchmark of LLM agents on clinical evidence synthesis",
+  "url": "https://zenodo.org/records/24375031",
+  "published": "2026-11-30",
+  "authors": [
+   "Gumus, Abdurrahman"
+  ],
+  "summary": "EvidenceAgentBench is a benchmark of clinical evidence synthesis by tool-using LLM agents. An agent receives a clinical PICO question, searches PubMed and Europe PMC, and submits a structured answer, which an LLM judge grades criterion by criterion against a rubric built from a recent Cochrane systematic review: direction of effect, estimate, GRADE certainty and its wording, harms, and penalties such as citing a source that was never retrieved. This archive is release v0.9 of the repository https://github.com/agumus/EvidenceAgentBench. It accompanies version 1 of the paper \"EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis\" (arXiv:2611.37125). Contents: 65 questions from 50 Cochrane reviews published between July and October 2026, with the author's paraphrase of each review's finding; the draft-0 rubrics; the agent harness (Inspect AI) and the analysis scripts; result tables of a first evaluation of four locally run open-weight agents (780 Open and 160 Clean-room rollouts, a budget sensitivity run, a failure analysis, agreement between three local LLM judges); redacted transcripts; the paper with its sources; and the protocol of the physician",
+  "doi": "10.5281/zenodo.24375031",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Simulated Oxford Nanopore quasimetagenomes for benchmarking strain-resolved Listeria monocytogenes detection (HayLiMoNeS)",
+  "url": "https://zenodo.org/records/24686336",
+  "published": "2026-11-30",
+  "authors": [
+   "Illán, Guillermo"
+  ],
+  "summary": "This dataset contains the simulated long-read quasimetagenomes used to benchmark HayLiMoNeS, a pipeline for strain-resolved detection and genome reconstruction of Listeria monocytogenes from Oxford Nanopore sequencing of enrichment broths. It accompanies the manuscript \"Strain-Resolved Quasimetagenomics for Listeria monocytogenes Surveillance in Processing Environments: Combined Use of Oxford Nanopore Sequencing and Adaptive Sampling\" (Section 3.1, Figure 1, Tables S1&ndash;S2). The real sequencing data of the study are deposited in ENA under study PRJEB130975. Those data are 11 quasimetagenomes of enrichment broths from a frozen-vegetable processing plant and 22 L. monocytogenes isolates. Simulated reads cannot be deposited in ENA, so they are shared here. Design. There are 24 communities. In each, one or two L. monocytogenes strains are spiked into a 9-taxon background. The background is Listeria innocua plus eight other bacterial species: Pseudomonas rhodesiae, Enterobacter ludwigii, Corynebacterium glutamicum, Klebsiella pneumoniae, Escherichia coli, Serratia marcescens, Staphylococcus aureus and Enterococcus saccharolyticus . - 1-strain design (12 samples, sim&lt;N&gt;_1strain",
+  "doi": "10.5281/zenodo.24686336",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "KPMGuard: Reproducibility Capsule for Fail-Closed Admission Control of E2SM-KPM Telemetry in the Near-RT RIC",
+  "url": "https://zenodo.org/records/24689764",
+  "published": "2026-11-30",
+  "authors": [
+   "Le, Thuan"
+  ],
+  "summary": "Reproducibility capsule for the paper \"KPMGuard\" submitted to IEEE Transactions on Network and Service Management. KPMGuard treats the integrity of decoded E2SM-KPM telemetry as admission control at the boundary between the near-RT RIC and the xApp. It validates each record against a provenance-bound contract and withholds an unhealthy stream through a fail-closed health state machine. Contents: - code/: Python implementation of the validator, fault injectors, renewal and Markov containment analysis, detector calibration, decision replay and testbed import; 208 unit tests; srsRAN Project and FlexRIC build scripts and the inline admission gate patch for the FlexRIC xApp SDK; figure generators. - data/: per-run outputs and ground-truth ledgers of every campaign, frozen validator configurations, the ns-O-RAN simulation trace, srsRAN-FlexRIC E2SM-KPM indications with encoded ASN.1 bytes (1 s capture and a 100 ms development capture), inline-gate logs with the predeclared fault plan, the paced load benchmark, detector flag traces, and SHA-256 checksums (data/SHA256SUMS). Reproduction: `cd code &amp;&amp; python -m pytest -q` runs the unit tests. `python code/scripts/reproduce_core.py --",
+  "doi": "10.5281/zenodo.24689764",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "github.com/MethodsDev/Diff-Splice-Finder/count_introns",
+  "url": "https://zenodo.org/records/24689449",
+  "published": "2026-11-30",
+  "authors": [
+   "MethodsDev"
+  ],
+  "summary": "Diff-Splice-Finder Intron-focused differential splicing analysis for bulk RNA-seq A robust pipeline for detecting differential intron usage in bulk RNA-seq data. Each intron is tested against a local splice-plus-retained depth denominator with a DEXSeq focal-versus-other interaction model (the default); edgeR engines are also available. Overview Diff-Splice-Finder identifies changes in splicing by testing individual intron usage relative to a selected depth denominator , rather than absolute intron counts. This approach: ✅ Works consistently across short and long-read technologies ✅ Separates splicing changes from expression changes ✅ Uses DEXSeq (default) or edgeR count models with selected depth denominators ✅ Tests each intron once without donor/acceptor clustering ✅ Requires minimal annotation (splice junctions define features) Key Concepts Selected Denominator Model For each intron and sample, DSF uses a selected local read-depth denominator. The default denominator is: max_splice_plus_retained_depth = max(left_splice_depth + left_retained_depth, right_splice_depth + right_retained_depth) Splice depths are sums of canonical intron counts sharing each splice-site boundary. Reta",
+  "doi": "10.5281/zenodo.24689449",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 16,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "shailja/fine-tuned-codegen-2B-Verilog",
+  "url": "https://huggingface.co/shailja/fine-tuned-codegen-2B-Verilog",
+  "published": "2022-09-18",
+  "authors": [
+   "shailja"
+  ],
+  "summary": "model · text-generation · indirme 393 · beğeni 8 · lisans bigcode-openrail-m",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 393,
+   "likes": 8,
+   "pipeline_tag": "text-generation",
+   "license": "bigcode-openrail-m"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "shailja/fine-tuned-codegen-6B-Verilog",
+  "url": "https://huggingface.co/shailja/fine-tuned-codegen-6B-Verilog",
+  "published": "2022-09-18",
+  "authors": [
+   "shailja"
+  ],
+  "summary": "model · text-generation · indirme 240 · beğeni 2 · lisans bigcode-openrail-m",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 240,
+   "likes": 2,
+   "pipeline_tag": "text-generation",
+   "license": "bigcode-openrail-m"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "shailja/fine-tuned-codegen-16B-Verilog",
+  "url": "https://huggingface.co/shailja/fine-tuned-codegen-16B-Verilog",
+  "published": "2022-12-30",
+  "authors": [
+   "shailja"
+  ],
+  "summary": "model · text-generation · indirme 272 · beğeni 16 · lisans bigcode-openrail-m",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 272,
+   "likes": 16,
+   "pipeline_tag": "text-generation",
+   "license": "bigcode-openrail-m"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "JayZhang1/Verilogdata4pretrainCODET5",
+  "url": "https://huggingface.co/datasets/JayZhang1/Verilogdata4pretrainCODET5",
+  "published": "2023-04-09",
+  "authors": [
+   "JayZhang1"
+  ],
+  "summary": "dataset · - · indirme 1938 · beğeni 12 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 1938,
+   "likes": 12,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "emilgoh/verilog-dataset-v2",
+  "url": "https://huggingface.co/datasets/emilgoh/verilog-dataset-v2",
+  "published": "2024-02-12",
+  "authors": [
+   "emilgoh"
+  ],
+  "summary": "dataset · - · indirme 634 · beğeni 5 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 634,
+   "likes": 5,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "emilgoh/verilog-dataset-v3",
+  "url": "https://huggingface.co/datasets/emilgoh/verilog-dataset-v3",
+  "published": "2024-02-22",
+  "authors": [
+   "emilgoh"
+  ],
+  "summary": "dataset · - · indirme 414 · beğeni 5 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 414,
+   "likes": 5,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "emilgoh/verilog-dataset-small",
+  "url": "https://huggingface.co/datasets/emilgoh/verilog-dataset-small",
+  "published": "2024-02-24",
+  "authors": [
+   "emilgoh"
+  ],
+  "summary": "dataset · - · indirme 330 · beğeni 2 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 330,
+   "likes": 2,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "davide221/verilog-raw-100k",
+  "url": "https://huggingface.co/datasets/davide221/verilog-raw-100k",
+  "published": "2024-03-14",
+  "authors": [
+   "davide221"
+  ],
+  "summary": "dataset · - · indirme 537 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 537,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "davide221/verilog-instruct-deepseek-60k",
+  "url": "https://huggingface.co/datasets/davide221/verilog-instruct-deepseek-60k",
+  "published": "2024-03-15",
+  "authors": [
+   "davide221"
+  ],
+  "summary": "dataset · - · indirme 107 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 107,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "vkenbeek/verilog-wavedrom",
+  "url": "https://huggingface.co/datasets/vkenbeek/verilog-wavedrom",
+  "published": "2024-05-03",
+  "authors": [
+   "vkenbeek"
+  ],
+  "summary": "dataset · - · indirme 427 · beğeni 7 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 427,
+   "likes": 7,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "Von-R/VerilogProtoToken",
+  "url": "https://huggingface.co/Von-R/VerilogProtoToken",
+  "published": "2024-06-18",
+  "authors": [
+   "Von-R"
+  ],
+  "summary": "model · text-generation · indirme 328 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 328,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "dakies/nvlabs-verilogeval",
+  "url": "https://huggingface.co/datasets/dakies/nvlabs-verilogeval",
+  "published": "2024-11-27",
+  "authors": [
+   "dakies"
+  ],
+  "summary": "dataset · - · indirme 126 · beğeni 2 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 126,
+   "likes": 2,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Single-chip photonic deep neural network with forward-only training",
+  "url": "https://doi.org/10.1038/s41566-024-01567-z",
+  "published": "2024-12-01",
+  "authors": [
+   "Saumil Bandyopadhyay",
+   "Alexander Sludds",
+   "Stefan Krastanov",
+   "Ryan Hamerly",
+   "Nicholas C. Harris",
+   "Darius Bunandar",
+   "Matthew Streshinsky",
+   "Michael Hochberg",
+   "Dirk Robert Englund"
+  ],
+  "summary": "",
+  "doi": "10.1038/s41566-024-01567-z",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 403,
+   "type": "article",
+   "venue": "Nature Photonics",
+   "oa_url": "https://arxiv.org/pdf/2208.01623",
+   "openalex_id": "https://openalex.org/W4404905249"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "dakies/nvlabs-verilogeval-v2-spec-to-rtl",
+  "url": "https://huggingface.co/datasets/dakies/nvlabs-verilogeval-v2-spec-to-rtl",
+  "published": "2024-12-02",
+  "authors": [
+   "dakies"
+  ],
+  "summary": "dataset · - · indirme 235 · beğeni 0 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 235,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "The YOLO Framework: A Comprehensive Review of Evolution, Applications, and Benchmarks in Object Detection",
+  "url": "https://doi.org/10.3390/computers13120336",
+  "published": "2024-12-14",
+  "authors": [
+   "Momina Liaqat Ali",
+   "Zhou Zhang"
+  ],
+  "summary": "This paper provides a comprehensive review of the YOLO (You Only Look Once) framework up to its latest version, YOLO 11. As a state-of-the-art model for object detection, YOLO has revolutionized the field by achieving an optimal balance between speed and accuracy. The review traces the evolution of YOLO variants, highlighting key architectural improvements, performance benchmarks, and applications in domains such as healthcare, autonomous vehicles, and robotics. It also evaluates the framework’s strengths and limitations in practical scenarios, addressing challenges like small object detection, environmental variability, and computational constraints. By synthesizing findings from recent research, this work identifies critical gaps in the literature and outlines future directions to enhance YOLO’s adaptability, robustness, and integration into emerging technologies. This review provides researchers and practitioners with valuable insights to drive innovation in object detection and related applications.",
+  "doi": "10.3390/computers13120336",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 835,
+   "type": "article",
+   "venue": "Computers",
+   "oa_url": "https://www.mdpi.com/2073-431X/13/12/336/pdf?version=1734336408",
+   "openalex_id": "https://openalex.org/W4405446156"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Mobile Edge Intelligence for Large Language Models: A Contemporary Survey",
+  "url": "https://doi.org/10.1109/comst.2025.3527641",
+  "published": "2025-01-09",
+  "authors": [
+   "Guanqiao Qu",
+   "Qiyuan Chen",
+   "Wei Wei",
+   "Zheng Lin",
+   "Xianhao Chen",
+   "Kaibin Huang"
+  ],
+  "summary": "On-device large language models (LLMs), referring to running LLMs on edge devices, have raised considerable interest since they are more cost-effective, latency-efficient, and privacy-preserving compared with the cloud paradigm. Nonetheless, the performance of on-device LLMs is intrinsically constrained by resource limitations on edge devices. Sitting between cloud and on-device AI, mobile edge intelligence (MEI) presents a viable solution by provisioning AI capabilities at the edge of mobile networks. This article provides a contemporary survey on harnessing MEI for LLMs. We begin by illustrating several killer applications to demonstrate the urgent need for deploying LLMs at the network edge. Next, we present the preliminaries of LLMs and MEI, followed by resource-efficient LLM techniques. We then present an architectural overview of MEI for LLMs (MEI4LLM), outlining its core components and how it supports the deployment of LLMs. Subsequently, we delve into various aspects of MEI4LLM, extensively covering edge LLM caching and delivery, edge LLM training, and edge LLM inference. Finally, we identify future research opportunities. We hope this article inspires researchers in the fi",
+  "doi": "10.1109/comst.2025.3527641",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "future-technologies": 3,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 509,
+   "type": "article",
+   "venue": "IEEE Communications Surveys & Tutorials",
+   "oa_url": "https://doi.org/10.36227/techrxiv.172115025.57884352/v1",
+   "openalex_id": "https://openalex.org/W4406207083"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A practical guide to machine learning interatomic potentials – Status and future",
+  "url": "https://doi.org/10.1016/j.cossms.2025.101214",
+  "published": "2025-02-25",
+  "authors": [
+   "Ryan M. Jacobs",
+   "Dane D. Morgan",
+   "Siamak Attarian",
+   "Jun Meng",
+   "Chen Shen",
+   "Zhenghao Wu",
+   "Clare Yijia Xie",
+   "Julia H. Yang",
+   "Nongnuch Artrith",
+   "Ben J. Blaiszik"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.cossms.2025.101214",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 375,
+   "type": "review",
+   "venue": "Current Opinion in Solid State and Materials Science",
+   "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S1359028625000014",
+   "openalex_id": "https://openalex.org/W4407925765"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency",
+  "url": "https://doi.org/10.1109/hpca61900.2025.00102",
+  "published": "2025-03-01",
+  "authors": [
+   "Jovan Stojkovic",
+   "Chaojie Zhang",
+   "Íñigo Goiri",
+   "Josep Torrellas",
+   "Esha Choukse"
+  ],
+  "summary": "The rapid evolution and widespread adoption of generative large language models (LLMs) have made them a pivotal workload in various applications. Today, LLM inference clusters receive a large number of queries with strict Service Level Objectives (SLOs). To achieve the desired performance, these models execute on power-hungry GPUs causing the inference clusters to consume large amount of energy and, consequently, result in excessive carbon emissions. Fortunately, we find that there is a great opportunity to exploit the heterogeneity in inference compute properties and fluctuations in inference workloads, to significantly improve energy-efficiency. However, such a diverse and dynamic environment creates a large search-space where different system configurations (e.g., number of instances, model parallelism, and GPU frequency) translate into different energy-performance trade-offs. To address these challenges, we propose DynamoLLM, the first energy-management framework for LLM inference environments. DynamoLLM automatically and dynamically reconfigures the inference cluster to optimize for energy and cost of LLM serving under the service's performance SLOs. We show that at a service-",
+  "doi": "10.1109/hpca61900.2025.00102",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "future-technologies": 3,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 433,
+   "type": "conference-paper",
+   "venue": "IEEE International Symposium on High-Performance Computer Architecture (HPCA)",
+   "oa_url": "https://arxiv.org/pdf/2408.00741",
+   "openalex_id": "https://openalex.org/W4409248734"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Mixture-of-Transformers: A Sparse and Scalable Architecture for Multi-Modal Foundation Models",
+  "url": "https://doi.org/10.48550/arxiv.2411.04996",
+  "published": "2025-03-01",
+  "authors": [
+   "Weixin Liang",
+   "Yu, Lili",
+   "Luo, Liang",
+   "Srinivasan V. Iyer",
+   "Dong, Ning",
+   "Chunting Zhou",
+   "Ghosh, Gargi",
+   "Lewis, Mike",
+   "Wen-tau Yih",
+   "Luke Zettlemoyer"
+  ],
+  "summary": "The development of large language models (LLMs) has expanded to multi-modal systems capable of processing text, images, and speech within a unified framework. Training these models demands significantly larger datasets and computational resources compared to text-only LLMs. To address the scaling challenges, we introduce Mixture-of-Transformers (MoT), a sparse multi-modal transformer architecture that significantly reduces pretraining computational costs. MoT decouples non-embedding parameters of the model by modality -- including feed-forward networks, attention matrices, and layer normalization -- enabling modality-specific processing with global self-attention over the full input sequence. We evaluate MoT across multiple settings and model scales. In the Chameleon 7B setting (autoregressive text-and-image generation), MoT matches the dense baseline's performance using only 55.8\\% of the FLOPs. When extended to include speech, MoT reaches speech performance comparable to the dense baseline with only 37.2\\% of the FLOPs. In the Transfusion setting, where text and image are trained with different objectives, a 7B MoT model matches the image modality performance of the dense baselin",
+  "doi": "10.48550/arxiv.2411.04996",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 241,
+   "type": "article",
+   "venue": "Transactions on machine learning research",
+   "oa_url": "https://openreview.net/pdf?id=Nu6N69i8SB",
+   "openalex_id": "https://openalex.org/W4404363168"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Software and computing for Run 3 of the ATLAS experiment at the LHC",
+  "url": "https://doi.org/10.1140/epjc/s10052-024-13701-w",
+  "published": "2025-03-06",
+  "authors": [
+   "G. Aad",
+   "Erlend Aakvaag",
+   "B. Abbott",
+   "K. Abeling",
+   "Nils Julius Abicht",
+   "S. H. Abidi",
+   "Mohammed Aboelela",
+   "A. Aboulhorma",
+   "H. Abramowicz",
+   "H. Abreu"
+  ],
+  "summary": "The ATLAS experiment has developed extensive software and distributed computing systems for Run 3 of the LHC. These systems are described in detail, including software infrastructure and workflows, distributed data and workload management, database infrastructure, and validation. The use of these systems to prepare the data for physics analysis and assess its quality are described, along with the software tools used for data analysis itself. An outlook for the development of these projects towards Run 4 is also provided.",
+  "doi": "10.1140/epjc/s10052-024-13701-w",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 297,
+   "type": "article",
+   "venue": "The European Physical Journal C",
+   "oa_url": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-024-13701-w.pdf",
+   "openalex_id": "https://openalex.org/W4408207634"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Status report on the fourth round of the NIST post-quantum cryptography standardization process",
+  "url": "https://doi.org/10.6028/nist.ir.8545",
+  "published": "2025-03-11",
+  "authors": [
+   "Gorjan Alagic",
+   "Maxime Bros",
+   "Pierre Ciadoux",
+   "David Cooper",
+   "Quynh Dang",
+   "Thinh Dang",
+   "John Kelsey",
+   "Jacob Lichtinger",
+   "Yi-Kai Liu",
+   "Carl A. Miller"
+  ],
+  "summary": "The National Institute of Standards and Technology is selecting public-key cryptographic algorithms through a public, competition-like process. The new public-key cryptography standards will specify additional digital signatures, public-key encryption, and key-establishment algorithms to supplement Federal Information Processing Standard (FIPS) 186-5, Digital Signature Standard (DSS), as well as NIST Special Publication (SP) 800-56A Revision 3, Recommendation for Pair-Wise Key-Establishment Schemes Using Discrete Logarithm Cryptography, and SP 800-56B Revision 2, Recommendation for Pair-Wise Key Establishment Using Integer Factorization Cryptography. It is intended that these algorithms will be capable of protecting sensitive information well into the foreseeable future, including after the advent of quantum computers. After three rounds of evaluation and analysis, NIST announced the selection of the first algorithms to be standardized \\cite {NISTIR8413}. The public-key encapsulation mechanism (KEM) selected for standardization was CRYSTALS-Kyber (ML-KEM). The digital signatures selected were CRYSTALS-Di lithium (ML-DSA), Falcon (FN-DSA), and SPHINCS+ (SLH-DSA). In August 2024, NIS",
+  "doi": "10.6028/nist.ir.8545",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 289,
+   "type": "report",
+   "venue": "",
+   "oa_url": "https://doi.org/10.6028/nist.ir.8545",
+   "openalex_id": "https://openalex.org/W4403291154"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "From Sensors to Data Intelligence: Leveraging IoT, Cloud, and Edge Computing with AI",
+  "url": "https://doi.org/10.3390/s25061763",
+  "published": "2025-03-12",
+  "authors": [
+   "Ilenia Ficili",
+   "Maurizio Giacobbe",
+   "Giuseppe Tricomi",
+   "Antonio Puliafito"
+  ],
+  "summary": "The exponential growth of connected devices and sensor networks has revolutionized data collection and monitoring across industries, from healthcare to smart cities. However, the true value of these systems lies not merely in gathering data but in transforming it into actionable intelligence. The integration of IoT, cloud computing, edge computing, and AI offers a robust pathway to achieve this transformation, enabling real-time decision-making and predictive insights. This paper explores innovative approaches to combine these technologies, emphasizing their role in enabling real-time decision-making, predictive analytics, and low-latency data processing. This work analyzes several integration approaches among IoT, cloud/edge computing, and AI through examples and applications, highlighting challenges and approaches to seamlessly integrate these techniques to achieve pervasive environmental intelligence. The findings contribute to advancing pervasive environmental intelligence, offering a roadmap for building smarter, more sustainable infrastructure.",
+  "doi": "10.3390/s25061763",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 362,
+   "type": "article",
+   "venue": "Sensors",
+   "oa_url": "https://doi.org/10.3390/s25061763",
+   "openalex_id": "https://openalex.org/W4408363154"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Teachers and AI: Understanding the factors influencing AI integration in K-12 education",
+  "url": "https://doi.org/10.1007/s10639-025-13463-2",
+  "published": "2025-03-20",
+  "authors": [
+   "Ozan Filiz",
+   "Mehmet Haldun Kaya",
+   "Tufan Adıgüzel"
+  ],
+  "summary": "This study investigates the psychological and pedagogical factors influencing K-12 teachers' readiness to integrate artificial intelligence (AI) into educational settings. An exploratory qualitative approach was employed, involving 66 teachers from 11 disciplines at a private school in Türkiye participating in a professional development program focused on AI-enhanced teaching. Data were collected through online discussion forums and AI-supported learning activity design tasks and analyzed using inductive thematic analysis. Findings reveal that teachers valued AI for its efficiency, interactivity, and adaptability, particularly in tools like ChatGPT and MagicSchool, which supported personalized learning and lesson planning. However, significant challenges emerged, including technical issues, curriculum misalignment, ethical concerns, and cultural barriers, such as difficulties adapting AI-generated content to local contexts. The study concludes that while AI offers significant potential to enhance education, successful integration requires addressing the identified barriers through targeted support, resources, and ethical guidelines. Implications for further research include explori",
+  "doi": "10.1007/s10639-025-13463-2",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 288,
+   "type": "article",
+   "venue": "Education and Information Technologies",
+   "oa_url": "https://link.springer.com/content/pdf/10.1007/s10639-025-13463-2.pdf",
+   "openalex_id": "https://openalex.org/W4408656469"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "HyperSIGMA: Hyperspectral Intelligence Comprehension Foundation Model",
+  "url": "https://doi.org/10.1109/tpami.2025.3557581",
+  "published": "2025-04-08",
+  "authors": [
+   "Di Wang",
+   "Meiqi Hu",
+   "Yao Jin",
+   "Yuchun Miao",
+   "Jiaqi Yang",
+   "Yichu Xu",
+   "Xiaolei Qin",
+   "Jiaqi Ma",
+   "Lingyu Sun",
+   "Chenxing Li"
+  ],
+  "summary": "Accurate hyperspectral image (HSI) interpretation is critical for providing valuable insights into various earth observation-related applications such as urban planning, precision agriculture, and environmental monitoring. However, existing HSI processing methods are predominantly task-specific and scene-dependent, which severely limits their ability to transfer knowledge across tasks and scenes, thereby reducing the practicality in real-world applications. To address these challenges, we present HyperSIGMA, a vision transformer-based foundation model that unifies HSI interpretation across tasks and scenes, scalable to over one billion parameters. To overcome the spectral and spatial redundancy inherent in HSIs, we introduce a novel sparse sampling attention (SSA) mechanism, which effectively promotes the learning of diverse contextual features and serves as the basic block of HyperSIGMA. HyperSIGMA integrates spatial and spectral features using a specially designed spectral enhancement module. In addition, we construct a large-scale hyperspectral dataset, HyperGlobal-450K, for pre-training, which contains about 450 K hyperspectral images, significantly surpassing existing datasets",
+  "doi": "10.1109/tpami.2025.3557581",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 372,
+   "type": "article",
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "oa_url": "https://arxiv.org/pdf/2406.11519",
+   "openalex_id": "https://openalex.org/W4409263216"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "ajn313/cl-verilog-7b-lora",
+  "url": "https://huggingface.co/ajn313/cl-verilog-7b-lora",
+  "published": "2025-04-15",
+  "authors": [
+   "ajn313"
+  ],
+  "summary": "model · text-generation · indirme 147 · beğeni 1 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 147,
+   "likes": 1,
+   "pipeline_tag": "text-generation",
+   "license": "mit"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "RAGEN: Understanding Self-Evolution in LLM Agents via Multi-Turn Reinforcement Learning",
+  "url": "https://doi.org/10.48550/arxiv.2504.20073",
+  "published": "2025-04-24",
+  "authors": [
+   "Zihan Wang",
+   "Kangrui Wang",
+   "Qineng Wang",
+   "Pingyue Zhang",
+   "Linjie Li",
+   "Zhengyuan Yang",
+   "Xing Jin",
+   "Kai F. Yu",
+   "Minh Nhat Nguyen",
+   "Licheng Liu"
+  ],
+  "summary": "Training large language models (LLMs) as interactive agents presents unique challenges including long-horizon decision making and interacting with stochastic environment feedback. While reinforcement learning (RL) has enabled progress in static tasks, multi-turn agent RL training remains underexplored. We propose StarPO (State-Thinking-Actions-Reward Policy Optimization), a general framework for trajectory-level agent RL, and introduce RAGEN, a modular system for training and evaluating LLM agents. Our study on four stylized environments reveals three core findings. First, our agent RL training shows a recurring mode of Echo Trap where reward variance cliffs and gradient spikes; we address this with StarPO-S, a stabilized variant with trajectory filtering, critic incorporation, and gradient stabilization. Second, we find the shaping of RL rollouts would benefit from diverse initial states, medium interaction granularity and more frequent sampling. Third, we show that without fine-grained, reasoning-aware reward signals, agent reasoning hardly emerge through multi-turn RL and they may show shallow strategies or hallucinated thoughts. Code and environments are available at https://gi",
+  "doi": "10.48550/arxiv.2504.20073",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 559,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2504.20073",
+   "openalex_id": "https://openalex.org/W4417167303"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A Survey on Large Language Model Acceleration based on KV Cache Management",
+  "url": "https://doi.org/10.48550/arxiv.2412.19442",
+  "published": "2025-05-01",
+  "authors": [
+   "Haoyang Li",
+   "Yiming Li",
+   "Anxin Tian",
+   "Tang, Tianhao",
+   "Zhanchao XU",
+   "Chen, Xuejia",
+   "Nicole Hu",
+   "Dong, Wei",
+   "Qing Li",
+   "Lei Chen"
+  ],
+  "summary": "Large Language Models (LLMs) have revolutionized a wide range of domains such as natural language processing, computer vision, and multi-modal tasks due to their ability to comprehend context and perform logical reasoning. However, the computational and memory demands of LLMs, particularly during inference, pose significant challenges when scaling them to real-world, long-context, and real-time applications. Key-Value (KV) cache management has emerged as a critical optimization technique for accelerating LLM inference by reducing redundant computations and improving memory utilization. This survey provides a comprehensive overview of KV cache management strategies for LLM acceleration, categorizing them into token-level, model-level, and system-level optimizations. Token-level strategies include KV cache selection, budget allocation, merging, quantization, and low-rank decomposition, while model-level optimizations focus on architectural innovations and attention mechanisms to enhance KV reuse. System-level approaches address memory management, scheduling, and hardware-aware designs to improve efficiency across diverse computing environments. Additionally, the survey provides an ov",
+  "doi": "10.48550/arxiv.2412.19442",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 203,
+   "type": "article",
+   "venue": "Transactions on machine learning research",
+   "oa_url": "https://openreview.net/pdf?id=z3JZzu9EA3",
+   "openalex_id": "https://openalex.org/W4405902850"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Llama-Nemotron: Efficient Reasoning Models",
+  "url": "https://doi.org/10.48550/arxiv.2505.00949",
+  "published": "2025-05-02",
+  "authors": [
+   "Akhiad Bercovich",
+   "Itay Levy",
+   "Izik Golan",
+   "Mohammad Dabbah",
+   "Ran El‐Yaniv",
+   "Omri Puny",
+   "Ido Galil",
+   "Zach Moshe",
+   "Tomer Ronen",
+   "Najeeb Nabwani"
+  ],
+  "summary": "We introduce the Llama-Nemotron series of models, an open family of heterogeneous reasoning models that deliver exceptional reasoning capabilities, inference efficiency, and an open license for enterprise use. The family comes in three sizes -- Nano (8B), Super (49B), and Ultra (253B) -- and performs competitively with state-of-the-art reasoning models such as DeepSeek-R1 while offering superior inference throughput and memory efficiency. In this report, we discuss the training procedure for these models, which entails using neural architecture search from Llama 3 models for accelerated inference, knowledge distillation, and continued pretraining, followed by a reasoning-focused post-training stage consisting of two main parts: supervised fine-tuning and large scale reinforcement learning. Llama-Nemotron models are the first open-source models to support a dynamic reasoning toggle, allowing users to switch between standard chat and reasoning modes during inference. To further support open research and facilitate model development, we provide the following resources: 1. We release the Llama-Nemotron reasoning models -- LN-Nano, LN-Super, and LN-Ultra -- under the commercially permis",
+  "doi": "10.48550/arxiv.2505.00949",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 266,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2505.00949",
+   "openalex_id": "https://openalex.org/W4416063600"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/Qwen-2.5-Instruct-Verilog-7B-GGUF",
+  "url": "https://huggingface.co/mradermacher/Qwen-2.5-Instruct-Verilog-7B-GGUF",
+  "published": "2025-05-10",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 106 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 106,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/Qwen-2.5-Instruct-Verilog-Reasoning-7B-GGUF",
+  "url": "https://huggingface.co/mradermacher/Qwen-2.5-Instruct-Verilog-Reasoning-7B-GGUF",
+  "published": "2025-05-10",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 94 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 94,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/Qwen-2.5-Instruct-Verilog-Reasoning-v2-7B-GGUF",
+  "url": "https://huggingface.co/mradermacher/Qwen-2.5-Instruct-Verilog-Reasoning-v2-7B-GGUF",
+  "published": "2025-05-13",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 279 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 279,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/Qwen-2.5-Instruct-Unverified-Verilog-Reasoning-GT-7B-GGUF",
+  "url": "https://huggingface.co/mradermacher/Qwen-2.5-Instruct-Unverified-Verilog-Reasoning-GT-7B-GGUF",
+  "published": "2025-05-14",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 220 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 220,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/Qwen-2.5-Instruct-Unverified-Verilog-GEN-7B-GGUF",
+  "url": "https://huggingface.co/mradermacher/Qwen-2.5-Instruct-Unverified-Verilog-GEN-7B-GGUF",
+  "published": "2025-05-14",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 218 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 218,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/Qwen-2.5-Instruct-Unverified-Verilog-Reasoning-GEN-7B-GGUF",
+  "url": "https://huggingface.co/mradermacher/Qwen-2.5-Instruct-Unverified-Verilog-Reasoning-GEN-7B-GGUF",
+  "published": "2025-05-14",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 176 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 176,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/VeriReason-Qwen2.5-3B-Verilog-RTL-GRPO-reasoning-tb-GGUF",
+  "url": "https://huggingface.co/mradermacher/VeriReason-Qwen2.5-3B-Verilog-RTL-GRPO-reasoning-tb-GGUF",
+  "published": "2025-05-18",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · reinforcement-learning · indirme 442 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 442,
+   "likes": 0,
+   "pipeline_tag": "reinforcement-learning",
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/VeriReason-Qwen2.5-7b-RTLCoder-Verilog-GRPO-reasoning-tb-i1-GGUF",
+  "url": "https://huggingface.co/mradermacher/VeriReason-Qwen2.5-7b-RTLCoder-Verilog-GRPO-reasoning-tb-i1-GGUF",
+  "published": "2025-05-21",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · reinforcement-learning · indirme 793 · beğeni 4 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 793,
+   "likes": 4,
+   "pipeline_tag": "reinforcement-learning",
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/VeriReason-Qwen2.5-7b-RTLCoder-Verilog-GRPO-reasoning-tb-GGUF",
+  "url": "https://huggingface.co/mradermacher/VeriReason-Qwen2.5-7b-RTLCoder-Verilog-GRPO-reasoning-tb-GGUF",
+  "published": "2025-05-21",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · reinforcement-learning · indirme 456 · beğeni 1 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 456,
+   "likes": 1,
+   "pipeline_tag": "reinforcement-learning",
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/VeriReason-Qwen2.5-3b-RTLCoder-Verilog-GRPO-reasoning-tb-GGUF",
+  "url": "https://huggingface.co/mradermacher/VeriReason-Qwen2.5-3b-RTLCoder-Verilog-GRPO-reasoning-tb-GGUF",
+  "published": "2025-05-21",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · reinforcement-learning · indirme 410 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 410,
+   "likes": 0,
+   "pipeline_tag": "reinforcement-learning",
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/VeriReason-Qwen2.5-1.5b-RTLCoder-Verilog-GRPO-reasoning-tb-GGUF",
+  "url": "https://huggingface.co/mradermacher/VeriReason-Qwen2.5-1.5b-RTLCoder-Verilog-GRPO-reasoning-tb-GGUF",
+  "published": "2025-05-21",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · reinforcement-learning · indirme 289 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 289,
+   "likes": 0,
+   "pipeline_tag": "reinforcement-learning",
+   "license": "yok"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "RoboTwin: Dual-Arm Robot Benchmark with Generative Digital Twins",
+  "url": "https://doi.org/10.1109/cvpr52734.2025.02575",
+  "published": "2025-06-10",
+  "authors": [
+   "Yao Mu",
+   "Tianxing Chen",
+   "Zanxin Chen",
+   "Shijia Peng",
+   "Zhiqian Lan",
+   "Zeyu Gao",
+   "Zhixuan Liang",
+   "Qiaojun Yu",
+   "Yude Zou",
+   "Mingkun Xu"
+  ],
+  "summary": "In the rapidly advancing field of robotics, dual-arm co-ordination and complex object manipulation are essential capabilities for developing advanced autonomous systems. However, the scarcity of diverse, high-quality demonstration data and real-world-aligned evaluation benchmarks severely limits such development. To address this, we introduce RoboTwin, a generative digital twin framework that uses 3D generative foundation models and large language models to produce diverse expert datasets and provide a real-world-aligned evaluation platform for dual-arm robotic tasks. Specifically, RoboTwin creates varied digital twins of objects from single 2D images, generating realistic and interactive scenarios. It also introduces a spatial relation-aware code generation framework that combines object annotations with large language models to break down tasks, determine spatial constraints, and generate precise robotic movement code. Our framework offers a comprehensive benchmark with both simulated and real-world data, enabling standardized evaluation and better alignment between simulated training and real-world performance. We validated our approach using the open-source COBOT Magic Robot pl",
+  "doi": "10.1109/cvpr52734.2025.02575",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 253,
+   "type": "conference-paper",
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "oa_url": "https://arxiv.org/pdf/2504.13059",
+   "openalex_id": "https://openalex.org/W4413144615"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "YOLO advances to its genesis: a decadal and comprehensive review of the You Only Look Once (YOLO) series",
+  "url": "https://doi.org/10.1007/s10462-025-11253-3",
+  "published": "2025-06-11",
+  "authors": [
+   "Ranjan Sapkota",
+   "Marco Flores-Calero",
+   "Rizwan Qureshi",
+   "Chetan Badgujar",
+   "Upesh Nepal",
+   "Alwin Poulose",
+   "Peter J. Zeno",
+   "Uday Bhanu Prakash Vaddevolu",
+   "Sheheryar Khan",
+   "Maged Shoman"
+  ],
+  "summary": "This review systematically examines the progression of the You Only Look Once (YOLO) object detection algorithms from YOLOv1 to the recently unveiled YOLOv12. Employing a reverse chronological analysis, this study examines the advancements introduced by YOLO algorithms, beginning with YOLOv12 and progressing through YOLO11 (or YOLOv11), YOLOv10, YOLOv9, YOLOv8, and subsequent versions to explore each version’s contributions to enhancing speed, detection accuracy, and computational efficiency in real-time object detection. Additionally, this study reviews the alternative versions derived from YOLO architectural advancements of YOLO-NAS, YOLO-X, YOLO-R, DAMO-YOLO, and Gold-YOLO. Moreover, the study highlights the transformative impact of YOLO models across five critical application areas: autonomous vehicles and traffic safety, healthcare and medical imaging, industrial manufacturing, surveillance and security, and agriculture. By detailing the incremental technological advancements in subsequent YOLO versions, this review chronicles the evolution of YOLO, and discusses the challenges and limitations in each of the earlier versions. The evolution signifies a path towards integrating ",
+  "doi": "10.1007/s10462-025-11253-3",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 631,
+   "type": "article",
+   "venue": "Artificial Intelligence Review",
+   "oa_url": "https://link.springer.com/content/pdf/10.1007/s10462-025-11253-3.pdf",
+   "openalex_id": "https://openalex.org/W4400266963"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Recent Developments in Amber Biomolecular Simulations",
+  "url": "https://doi.org/10.1021/acs.jcim.5c01063",
+  "published": "2025-07-29",
+  "authors": [
+   "David Andrew Case",
+   "David S. Cerutti",
+   "Vinícius Wilian D. Cruzeiro",
+   "Thomas A. Darden",
+   "Robert E. Duke",
+   "Seyedeh Mahdieh Ghazimirsaeed",
+   "George M. Giambaşu",
+   "Timothy J. Giese",
+   "Andreas W. Götz",
+   "Robert C. Harris"
+  ],
+  "summary": "Amber is a molecular dynamics (MD) software package first conceived by Peter Kollman, his lab and collaborators to simulate biomolecular systems. The pmemd module is available as a serial version for central processing units (CPUs), NVIDIA and Advanced Micro Devices (AMD) graphics processing unit (GPU) versions as well as Message Passing Interface (MPI) parallel versions. Advanced capabilities include thermodynamic integration, replica exchange MD and accelerated MD methods. A brief update to the software and recently added capabilities is described in this Application Note.",
+  "doi": "10.1021/acs.jcim.5c01063",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 357,
+   "type": "article",
+   "venue": "Journal of Chemical Information and Modeling",
+   "oa_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.jcim.5c01063?ref=article_openPDF",
+   "openalex_id": "https://openalex.org/W4412727004"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/qwen2.5-coder-32b-single-verilog-GGUF",
+  "url": "https://huggingface.co/mradermacher/qwen2.5-coder-32b-single-verilog-GGUF",
+  "published": "2025-08-18",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 131 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 131,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/qwen2.5-coder-32b-combined-verilog-c-GGUF",
+  "url": "https://huggingface.co/mradermacher/qwen2.5-coder-32b-combined-verilog-c-GGUF",
+  "published": "2025-08-18",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 87 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 87,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/qwen2.5-coder-32b-single-verilog-i1-GGUF",
+  "url": "https://huggingface.co/mradermacher/qwen2.5-coder-32b-single-verilog-i1-GGUF",
+  "published": "2025-08-19",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 344 · beğeni 1 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 344,
+   "likes": 1,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/qwen2.5-coder-32b-combined-verilog-c-i1-GGUF",
+  "url": "https://huggingface.co/mradermacher/qwen2.5-coder-32b-combined-verilog-c-i1-GGUF",
+  "published": "2025-08-19",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 236 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 236,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/VeriReason-codeLlama-7b-RTLCoder-Verilog-GRPO-reasoning-tb-GGUF",
+  "url": "https://huggingface.co/mradermacher/VeriReason-codeLlama-7b-RTLCoder-Verilog-GRPO-reasoning-tb-GGUF",
+  "published": "2025-08-25",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · reinforcement-learning · indirme 379 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 379,
+   "likes": 0,
+   "pipeline_tag": "reinforcement-learning",
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/Mistral-Instruct-v0.3-Verilog-7B-GGUF",
+  "url": "https://huggingface.co/mradermacher/Mistral-Instruct-v0.3-Verilog-7B-GGUF",
+  "published": "2025-09-01",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 97 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 97,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "bnadimi/PyraNet-Verilog",
+  "url": "https://huggingface.co/datasets/bnadimi/PyraNet-Verilog",
+  "published": "2025-09-19",
+  "authors": [
+   "bnadimi"
+  ],
+  "summary": "dataset · - · indirme 279 · beğeni 32 · lisans cc-by-nc-sa-4.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 279,
+   "likes": 32,
+   "pipeline_tag": null,
+   "license": "cc-by-nc-sa-4.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
+  "url": "https://doi.org/10.48550/arxiv.2502.10517",
+  "published": "2025-10-06",
+  "authors": [
+   "Anne Ouyang",
+   "Simon Guo",
+   "Arora, Simran",
+   "Alex Zhang",
+   "Hu, William",
+   "Christopher Ré",
+   "Azalia Mirhoseini"
+  ],
+  "summary": "Efficient GPU kernels are crucial for building performant machine learning architectures, but writing them is a time-consuming challenge that requires significant expertise; therefore, we explore using language models (LMs) to automate kernel generation. We introduce KernelBench, an open-source framework for evaluating LMs' ability to write fast and correct kernels on a suite of 250 carefully selected PyTorch ML workloads. KernelBench represents a real-world engineering environment and making progress on the introduced benchmark directly translates to faster practical kernels. We introduce a new evaluation metric fast_p, which measures the percentage of generated kernels that are functionally correct and offer a speedup greater than an adjustable threshold p over baseline. Our experiments across various state-of-the-art models and test-time methods show that frontier reasoning models perform the best out of the box but still fall short overall, matching the PyTorch baseline in less than 20% of the cases. While we show that results can improve by leveraging execution and profiling feedback during iterative refinement, KernelBench remains a challenging benchmark, with its difficulty ",
+  "doi": "10.48550/arxiv.2502.10517",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 420,
+   "type": "conference-paper",
+   "venue": "International Conference on Machine Learning",
+   "oa_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/ouyang25a/ouyang25a.pdf",
+   "openalex_id": "https://openalex.org/W4407683692"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "GaTech-EIC/MG-Verilog",
+  "url": "https://huggingface.co/datasets/GaTech-EIC/MG-Verilog",
+  "published": "2025-10-10",
+  "authors": [
+   "GaTech-EIC"
+  ],
+  "summary": "dataset · - · indirme 419 · beğeni 13 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 419,
+   "likes": 13,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "IRASim: A Fine-Grained World Model for Robot Manipulation",
+  "url": "https://doi.org/10.1109/iccv51701.2025.00917",
+  "published": "2025-10-19",
+  "authors": [
+   "Fangqi Zhu",
+   "Hongtao Wu",
+   "Song Guo",
+   "Yuxiao Liu",
+   "Chilam Cheang",
+   "Tao Kong"
+  ],
+  "summary": "World models allow autonomous agents to plan and explore by predicting the visual outcomes of different actions. However, for robot manipulation, it is challenging to accurately model the fine-grained robot-object interaction within the visual space using existing methods which overlooks precise alignment between each action and the corresponding frame. In this paper, we present IRASim, a novel world model capable of generating videos with fine-grained robot-object interaction details, conditioned on historical observations and robot action trajectories. We train a diffusion transformer and introduce a novel frame-level action-conditioning module within each transformer block to explicitly model and strengthen the action-frame alignment. Extensive experiments show that: (1) the quality of the videos generated by our method surpasses all the baseline methods and scales effectively with increased model size and computation; (2) policy evaluations using IRASim exhibit a strong correlation with those using the ground-truth simulator, highlighting its potential to accelerate real-world policy evaluation; (3) testing-time scaling through model-based planning with IRASim significantly enh",
+  "doi": "10.1109/iccv51701.2025.00917",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 234,
+   "type": "conference-paper",
+   "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+   "oa_url": "https://arxiv.org/pdf/2406.14540",
+   "openalex_id": "https://openalex.org/W7160076956"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A comprehensive survey on automatic text summarization with exploration of LLM-based methods",
+  "url": "https://doi.org/10.1016/j.neucom.2025.131928",
+  "published": "2025-11-04",
+  "authors": [
+   "Yang Zhang",
+   "Hanlei Jin",
+   "Dan Meng",
+   "Jun Wang",
+   "Jinghua Tan"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.neucom.2025.131928",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 333,
+   "type": "article",
+   "venue": "Neurocomputing",
+   "oa_url": "https://arxiv.org/pdf/2403.02901",
+   "openalex_id": "https://openalex.org/W4415829728"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Zero Trust Architecture: A Systematic Literature Review",
+  "url": "https://doi.org/10.1007/s10922-025-09998-x",
+  "published": "2025-11-13",
+  "authors": [
+   "Muhammad Liman Gambo",
+   "Ahmad Almulhem"
+  ],
+  "summary": "",
+  "doi": "10.1007/s10922-025-09998-x",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 221,
+   "type": "review",
+   "venue": "Journal of Network and Systems Management",
+   "oa_url": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.173933211.18231232",
+   "openalex_id": "https://openalex.org/W4416237116"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A Comprehensive Survey of Small Language Models in the Era of Large Language Models: Techniques, Enhancements, Applications, Collaboration with LLMs, and Trustworthiness",
+  "url": "https://doi.org/10.1145/3768165",
+  "published": "2025-11-24",
+  "authors": [
+   "Fali Wang",
+   "Zhiwei Zhang",
+   "Xianren Zhang",
+   "Zongyu Wu",
+   "Tzuhao Mo",
+   "Qiuhao Lu",
+   "Wanjing Wang",
+   "Rui Li",
+   "Junjie Xu",
+   "Xianfeng Tang"
+  ],
+  "summary": "Large language models (LLMs) have demonstrated emergent abilities in text generation, question answering, and reasoning, facilitating various tasks and domains. Despite their proficiency in various tasks, LLMs like PaLM 540B and Llama-3.1 405B face limitations due to large parameter sizes and computational demands, often requiring cloud API use, which raises privacy concerns, limits real-time applications on edge devices, and increases fine-tuning costs. Additionally, LLMs often underperform in specialized domains such as healthcare and law due to insufficient domain-specific knowledge, necessitating specialized models. Therefore, Small Language Models (SLMs) are increasingly favored for their low inference latency, cost-effectiveness, efficient development, and easy customization and adaptability. These models are particularly well-suited for resource-limited environments and domain knowledge acquisition, addressing LLMs’ challenges and proving ideal for applications that require localized data handling for privacy, minimal inference latency for efficiency, and domain knowledge acquisition through lightweight fine-tuning. The rising demand for SLMs has spurred extensive research a",
+  "doi": "10.1145/3768165",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "future-technologies": 3,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 423,
+   "type": "article",
+   "venue": "ACM Transactions on Intelligent Systems and Technology",
+   "oa_url": "https://arxiv.org/pdf/2411.03350",
+   "openalex_id": "https://openalex.org/W4414320956"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A Survey on Large Language Models for Code Generation",
+  "url": "https://doi.org/10.1145/3747588",
+  "published": "2026-01-21",
+  "authors": [
+   "Juyong Jiang",
+   "Fan Wang",
+   "Jiasi Shen",
+   "Sungju Kim",
+   "Sunghun Kim"
+  ],
+  "summary": "Large Language Models (LLMs) have garnered remarkable advancements across diverse code-related tasks, known as Code LLMs, particularly in code generation that generates source code with LLM from natural language descriptions. This burgeoning field has captured significant interest from both academic researchers and industry professionals due to its practical significance in software development, e.g., GitHub Copilot. Despite the active exploration of LLMs for a variety of code tasks, either from the perspective of Natural Language Processing (NLP) or Software Engineering (SE) or both, there is a noticeable absence of a comprehensive and up-to-date literature review dedicated to LLM for code generation. In this survey, we aim to bridge this gap by providing a systematic literature review that serves as a valuable reference for researchers investigating the cutting-edge progress in LLMs for code generation. We introduce a taxonomy to categorize and discuss the recent developments in LLMs for code generation, covering aspects such as data curation, latest advances, performance evaluation, ethical implications, environmental impact, and real-world applications. In addition, we present ",
+  "doi": "10.1145/3747588",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 1581,
+   "type": "article",
+   "venue": "ACM Transactions on Software Engineering and Methodology",
+   "oa_url": "https://arxiv.org/pdf/2406.00515",
+   "openalex_id": "https://openalex.org/W7125135101"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "AS-SiliconMind/VerilogEval-v2-NTU",
+  "url": "https://huggingface.co/datasets/AS-SiliconMind/VerilogEval-v2-NTU",
+  "published": "2026-02-11",
+  "authors": [
+   "AS-SiliconMind"
+  ],
+  "summary": "dataset · - · indirme 124 · beğeni 1 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 124,
+   "likes": 1,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "GLM-5: from Vibe Coding to Agentic Engineering",
+  "url": "https://doi.org/10.48550/arxiv.2602.15763",
+  "published": "2026-02-17",
+  "authors": [
+   "5 Team",
+   ":",
+   "Aohan Zeng",
+   "Xin Lv",
+   "Zhenyu Hou",
+   "Zhengxiao Du",
+   "Qinkai Zheng",
+   "Bin Chen",
+   "Da Yin",
+   "Chendi Ge"
+  ],
+  "summary": "We present GLM-5, a next-generation foundation model designed to transition the paradigm of vibe coding to agentic engineering. Building upon the agentic, reasoning, and coding (ARC) capabilities of its predecessor, GLM-5 adopts DSA to significantly reduce training and inference costs while maintaining long-context fidelity. To advance model alignment and autonomy, we implement a new asynchronous reinforcement learning infrastructure that drastically improves post-training efficiency by decoupling generation from training. Furthermore, we propose novel asynchronous agent RL algorithms that further improve RL quality, enabling the model to learn from complex, long-horizon interactions more effectively. Through these innovations, GLM-5 achieves state-of-the-art performance on major open benchmarks. Most critically, GLM-5 demonstrates unprecedented capability in real-world coding tasks, surpassing previous baselines in handling end-to-end software engineering challenges. Code, models, and more information are available at https://github.com/zai-org/GLM-5.",
+  "doi": "10.48550/arxiv.2602.15763",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 1047,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2602.15763",
+   "openalex_id": "https://openalex.org/W7130402983"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",
+  "url": "https://doi.org/10.48550/arxiv.2601.11868",
+  "published": "2026-04-20",
+  "authors": [
+   "Mike A. Merrill",
+   "Alexander Glenn Shaw",
+   "Nicholas Carlini",
+   "Boxuan Li",
+   "Harsh Raj",
+   "Ivan Bercovich",
+   "Lin Shi",
+   "Jeong Yeon Shin",
+   "Thomas Walshe",
+   "E. Kelly Buchanan"
+  ],
+  "summary": "AI agents may soon become capable of autonomously completing valuable, long-horizon tasks in diverse domains. Current benchmarks either do not measure real-world tasks, or are not sufficiently difficult to meaningfully measure frontier models. To this end, we present Terminal-Bench 2.0: a carefully curated hard benchmark composed of 89 tasks in computer terminal environments inspired by problems from real workflows. Each task features a unique environment, human-written solution, and comprehensive tests for verification. We show that frontier models and agents score less than 65\\% on the benchmark and conduct an error analysis to identify areas for model and agent improvement. We publish the dataset and evaluation harness to assist developers and researchers in future work at https://www.tbench.ai/ .",
+  "doi": "10.48550/arxiv.2601.11868",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 748,
+   "type": "conference-paper",
+   "venue": "International Conference on Learning Representations",
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/444a3737adaee10d86ad2ef5f74468e6-Paper-Conference.pdf",
+   "openalex_id": "https://openalex.org/W7125193990"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "beatsprom/semiconductor-rtl-verilog-chip-design-2026",
+  "url": "https://huggingface.co/datasets/beatsprom/semiconductor-rtl-verilog-chip-design-2026",
+  "published": "2026-09-07",
+  "authors": [
+   "beatsprom"
+  ],
+  "summary": "dataset · - · indirme 184 · beğeni 2 · lisans cc-by-4.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 184,
+   "likes": 2,
+   "pipeline_tag": null,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression",
+  "url": "https://doi.org/10.48550/arxiv.2609.19969",
+  "published": "2026-09-17",
+  "authors": [
+   "DeepSeek-AI",
+   ":",
+   "Anyi Xu",
+   "B. Li",
+   "Bangcai Lin",
+   "Bing Xue",
+   "Bingcheng Xian",
+   "Bingzheng Xu",
+   "Bochao Wu",
+   "Bowei Zhang"
+  ],
+  "summary": "The widespread adoption of long-horizon agents has made model workloads increasingly input-heavy. Although prior work has substantially reduced the cost of long-context computation, prefill remains computationally expensive, and large KV caches continue to strain HBM and SSD capacity and data-transfer bandwidth. Together, these compute, storage, and bandwidth demands constitute the primary bottleneck to further lowering deployment costs. To address this challenge, we introduce DeepSeek-V4.1-Flash, a multimodal Mixture-of-Experts (MoE) model with 552B backbone parameters and support for contexts of up to one million tokens. With its Causal Encoder-Decoder (CED) architecture, the model activates 16B parameters per token during decode but only 8B parameters during prefill, substantially improving cost efficiency for agentic workloads. To push the limits of KV cache compression, DeepSeek-V4.1-Flash combines cross-layer KV cache reuse in Compressed Sparse Attention 2 (CSA2) with FP4 KV caching. These designs reduce its global KV cache footprint (always in HBM) to 890 bytes per token, roughly 1/4 of the corresponding footprint of DeepSeek-V4-Flash. Further, through a dedicated deployment",
+  "doi": "10.48550/arxiv.2609.19969",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 299,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2609.19969",
+   "openalex_id": "https://openalex.org/W7213595079"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "a015kh/rtl-ppa-verilog-reviewed-v6.3.0",
+  "url": "https://huggingface.co/datasets/a015kh/rtl-ppa-verilog-reviewed-v6.3.0",
+  "published": "2026-10-10",
+  "authors": [
+   "a015kh"
+  ],
+  "summary": "dataset · - · indirme 185 · beğeni 0 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 185,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/verilog-coder-1.5b-GGUF",
+  "url": "https://huggingface.co/mradermacher/verilog-coder-1.5b-GGUF",
+  "published": "2026-10-19",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 334 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 334,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/verilog-coder-7b-GGUF",
+  "url": "https://huggingface.co/mradermacher/verilog-coder-7b-GGUF",
+  "published": "2026-10-19",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 315 · beğeni 2 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 315,
+   "likes": 2,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/verilog-coder-3b-GGUF",
+  "url": "https://huggingface.co/mradermacher/verilog-coder-3b-GGUF",
+  "published": "2026-10-19",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 292 · beğeni 0 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 292,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "other"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "xyjoey/VerilogEval-v2-EXT",
+  "url": "https://huggingface.co/datasets/xyjoey/VerilogEval-v2-EXT",
+  "published": "2026-10-26",
+  "authors": [
+   "xyjoey"
+  ],
+  "summary": "dataset · - · indirme 1035 · beğeni 0 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 1035,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Large Language Models for Cyber Security: A Systematic Literature Review",
+  "url": "https://doi.org/10.1145/3769676",
+  "published": "2026-11-04",
+  "authors": [
+   "Hanxiang Xu",
+   "Shenao Wang",
+   "Ningke Li",
+   "Kailong Wang",
+   "Yanjie Zhao",
+   "Kai Chen",
+   "Ting Yu",
+   "Yang Liu",
+   "Haoyu Wang"
+  ],
+  "summary": "The rapid advancement of Large Language Models (LLMs) has opened up new opportunities for leveraging AI in a variety of application domains, including cybersecurity. As the volume and sophistication of cyber threats continue to grow, there is an increasing need for intelligent systems that can automatically detect vulnerabilities, analyze malware, and respond to attacks. In this survey, we conduct a comprehensive review of the literature on the application of LLMs in cybersecurity (LLM4Security). By comprehensively collecting over 40K relevant papers and systematically analyzing 185 papers from top security and software engineering venues, we aim to provide a holistic view of how LLMs are being used to solve diverse problems across the cybersecurity domain. Through our analysis, we identify several key findings. First, we observe that LLMs are being applied to an expanding range of cybersecurity tasks, including vulnerability detection, malware analysis, and network intrusion detection. Second, we analyze application trends of different LLM architectures (such as encoder-only, encoder–decoder, and decoder-only) across security domains. Third, we identify increasingly sophisticated ",
+  "doi": "10.1145/3769676",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 521,
+   "type": "review",
+   "venue": "ACM Transactions on Software Engineering and Methodology",
+   "oa_url": "https://arxiv.org/pdf/2405.04760",
+   "openalex_id": "https://openalex.org/W4414594130"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "botmartzai/semiconductor-verilog-spec-bench",
+  "url": "https://huggingface.co/datasets/botmartzai/semiconductor-verilog-spec-bench",
+  "published": "2026-11-07",
+  "authors": [
+   "botmartzai"
+  ],
+  "summary": "dataset · - · indirme 137 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 137,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DS-49-04 — Magnitudes de hormigas en cultivos tropicales · Dataset de «La red subterránea»",
+  "url": "https://zenodo.org/records/24693294",
+  "published": "2026-11-21",
+  "authors": [
+   "Lucas Mateo Tabares Franco",
+   "Julián Andrés Jaramillo Ospina",
+   "Juan Carlos Velásquez Franco"
+  ],
+  "summary": "6 magnitudes: hormigas en banano (cobertura y depredación del picudo), herbivoría de cortadoras en bosque y cultivos, depredación de broca del café y retiro de larvas de mosca de la fruta. Dataset cosechado del Anexo B (libro mayor de magnitudes) del libro «La red subterránea — Micorrizas, lombrices y la fauna que sostiene el suelo» (Editorial Tabares Franco, DOI del libro: 10.5281/zenodo.24417677). Cada fila conserva la etiqueta de evidencia y la marca de fuente débil del propio libro. Incluye el diccionario de variables. Editorial Tabares Franco — lectura y catálogo completo: https://lucasmateo.cloud/libro/la-red-subterranea",
+  "doi": "10.5281/zenodo.24693294",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 11,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DS-49-03 — Magnitudes de termitas y hormigas cultivadoras de hongo · Dataset de «La red subterránea»",
+  "url": "https://zenodo.org/records/24693293",
+  "published": "2026-11-21",
+  "authors": [
+   "Lucas Mateo Tabares Franco",
+   "Julián Andrés Jaramillo Ospina",
+   "Juan Carlos Velásquez Franco"
+  ],
+  "summary": "9 magnitudes: mineralización de carbono por cultivadoras, daño de termitas en cultivos africanos, enriquecimiento de suelo en montículos, biomasa de termitas y los basureros de Atta. Dataset cosechado del Anexo B (libro mayor de magnitudes) del libro «La red subterránea — Micorrizas, lombrices y la fauna que sostiene el suelo» (Editorial Tabares Franco, DOI del libro: 10.5281/zenodo.24417677). Cada fila conserva la etiqueta de evidencia y la marca de fuente débil del propio libro. Incluye el diccionario de variables. Editorial Tabares Franco — lectura y catálogo completo: https://lucasmateo.cloud/libro/la-red-subterranea",
+  "doi": "10.5281/zenodo.24693293",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 11,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "yil384/rtl-verilog-sft",
+  "url": "https://huggingface.co/datasets/yil384/rtl-verilog-sft",
+  "published": "2026-11-28",
+  "authors": [
+   "yil384"
+  ],
+  "summary": "dataset · - · indirme 210 · beğeni 1 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 210,
+   "likes": 1,
+   "pipeline_tag": null,
+   "license": "other"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Guided Interaction With Generative AI for Scaffolding Engineering Students' Learning in Linear Algebra",
+  "url": "https://zenodo.org/records/24589237",
+  "published": "2026-11-30",
+  "authors": [
+   "Kangaslampi, Riikka",
+   "Kiiskinen, Henni",
+   "Kaarakka, Terhi"
+  ],
+  "summary": "Providing individualized support in large first year engineering mathematics courses is a challenge, as cohorts often include hundreds of students with diverse learning needs. Generative AI tools offer new opportunities for personalized guidance, yet students do not always use them in ways that meaningfully support learning. To address this issue, we implemented a guided intervention in a mandatory first year linear algebra course. The activity focused on the Basic Theorem of Invertible Matrices and aimed to demonstrate how generative AI can be used constructively. During a 50 minute session, students interacted with an AI tool using structured prompts and a short background text. They examined the correctness and clarity of the AI's responses and reflected on the usefulness of the interaction. Data from 515 students were collected through a questionnaire embedded in the activity. Most students reported that the AI provided understandable, mathematically appropriate explanations and that the guided interaction helped them learn something new. Their responses suggest that, under structured guidance, generative AI can offer support resembling scaffolding within the Zone of Proximal D",
+  "doi": "10.5281/zenodo.24589237",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SoK: Beyond Performance -- How Secure and Private Are Agentic Frameworks?",
+  "url": "https://zenodo.org/records/24690140",
+  "published": "2026-11-30",
+  "authors": [
+   "Rasheed, Zeeshan",
+   "Khan, Tanveer"
+  ],
+  "summary": "This Excel workbook provides an overview of the framework selection, benchmark selection, experimental setup, summarized evaluation results, and source-code analysis of the 12 selected agentic frameworks across the three benchmarks (ASB, ConfAIde, and DecodingTrust). It serves as supplementary material to support the transparency and reproducibility of the study.",
+  "doi": "10.5281/zenodo.24690140",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Analysis Code for \"Not All Dropouts Are Created Equal\"",
+  "url": "https://zenodo.org/records/24693894",
+  "published": "2026-11-30",
+  "authors": [
+   "Kloppe Eicher, Sophie"
+  ],
+  "summary": "This repository contains the R scripts used for the analyses reported in the manuscript Not all dropouts are created equal: Differentiating treatment dropout with and without symptom improvement in a guided internet-based intervention for depression . The scripts cover sample selection, classification of treatment dropout, descriptive analyses, baseline group comparisons, symptom patterns, treatment exposure, landmark analyses, discrete-time survival analyses, and counselor-level sensitivity analyses.&nbsp;The analyses were conducted in R. Required packages are specified in the scripts.&nbsp;The participant-level dataset is not publicly available due to data protection and confidentiality restrictions.&nbsp;",
+  "doi": "10.5281/zenodo.24693894",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
  }
 ]

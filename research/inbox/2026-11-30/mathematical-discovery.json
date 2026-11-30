@@ -2649,5 +2649,2217 @@
   "projects": {
    "mathematical-discovery": 1
   }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition",
+  "url": "https://doi.org/10.48550/arxiv.2504.21801",
+  "published": "2025-04-30",
+  "authors": [
+   "Z. Z. Ren",
+   "Zhihong Shao",
+   "Junxiao Song",
+   "Huajian Xin",
+   "Haocheng Wang",
+   "Wanjia Zhao",
+   "Liyue Zhang",
+   "Fu, Zhe",
+   "Qihao Zhu",
+   "Dejian Yang"
+  ],
+  "summary": "We introduce DeepSeek-Prover-V2, an open-source large language model designed for formal theorem proving in Lean 4, with initialization data collected through a recursive theorem proving pipeline powered by DeepSeek-V3. The cold-start training procedure begins by prompting DeepSeek-V3 to decompose complex problems into a series of subgoals. The proofs of resolved subgoals are synthesized into a chain-of-thought process, combined with DeepSeek-V3's step-by-step reasoning, to create an initial cold start for reinforcement learning. This process enables us to integrate both informal and formal mathematical reasoning into a unified model. The resulting model, DeepSeek-Prover-V2-671B, achieves state-of-the-art performance in neural theorem proving, reaching 88.9% pass ratio on the MiniF2F-test and solving 49 out of 658 problems from PutnamBench. In addition to standard benchmarks, we introduce ProverBench, a collection of 325 formalized problems, to enrich our evaluation, including 15 selected problems from the recent AIME competitions (years 24-25). Further evaluation on these 15 AIME problems shows that the model successfully solves 6 of them. In comparison, DeepSeek-V3 solves 8 of th",
+  "doi": "10.48550/arxiv.2504.21801",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "cited_by_count": 432,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2504.21801",
+   "openalex_id": "https://openalex.org/W4417525574"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A mathematical perspective on transformers",
+  "url": "https://doi.org/10.1090/bull/1863",
+  "published": "2025-04-29",
+  "authors": [
+   "Borjan Geshkovski",
+   "Cyril Letrouit",
+   "Yury Polyanskiy",
+   "Philippe Rigollet"
+  ],
+  "summary": "Transformers play a central role in the inner workings of large language models. We develop a mathematical framework for analyzing transformers based on their interpretation as interacting particle systems, with a particular emphasis on long-time clustering behavior. Our study explores the underlying theory and offers new perspectives for mathematicians as well as computer scientists. Contents Outline 427 1. Modeling 429 2. Clustering 442 3. Further questions 453 Appendix A. Proof of Theorem 2.1 462 Appendix B. Proof of Theorem 2.4 464 Appendix C. Proof of Theorem 2.3 467 Appendix D. Proof of Theorem 2.13",
+  "doi": "10.1090/bull/1863",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "cited_by_count": 321,
+   "type": "article",
+   "venue": "Bulletin of the American Mathematical Society",
+   "oa_url": "https://www.ams.org/bull/2025-62-03/S0273-0979-2025-01863-7/S0273-0979-2025-01863-7.pdf",
+   "openalex_id": "https://openalex.org/W4411881822"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
+  "url": "https://doi.org/10.70777/si.v2i3.15063",
+  "published": "2025-07-20",
+  "authors": [
+   "Jenny Zhang",
+   "Shengran Hu",
+   "Cong Lu",
+   "Robert Lange",
+   "Jeff Clune"
+  ],
+  "summary": "Most of today’s AI systems are constrained by human-designed, fixed architectures and cannot autonomously and continuously improve themselves. The scientific method, on the other hand, provides a cumulative and open-ended system, where each innovation builds upon previous artifacts, enabling future discoveries. There is growing hope that the current manual process of advancing AI could itself be automated. If done safely, such automation would accelerate AI development and allow us to reap its benefits much sooner. This prospect raises the question of how AI systems can endlessly improve themselves while getting better at solving relevant problems. Previous approaches, such as meta-learning, provide a toolset for automating the discovery of novel algorithms but are limited by the human design of a suitable search space and first-order improvements. The Godel machine [116], on the other hand, introduced a theoretical approach to a self-improving AI, capable of modifying itself in a provably beneficial manner. Unfortunately, this original formulation is in practice impossible to create due to the inability to prove the impact of most self-modifications. To address this limitation, we",
+  "doi": "10.70777/si.v2i3.15063",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "cited_by_count": 518,
+   "type": "article",
+   "venue": "SuperIntelligence - Robotics - Safety & Alignment",
+   "oa_url": "https://s-rsa.com/index.php/agi/article/download/15063/11061",
+   "openalex_id": "https://openalex.org/W4412505633"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "kfdong/STP_model_Lean_0320",
+  "url": "https://huggingface.co/kfdong/STP_model_Lean_0320",
+  "published": "2025-03-20",
+  "authors": [
+   "kfdong"
+  ],
+  "summary": "model · text-generation · indirme 371 · beğeni 1 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 371,
+   "likes": 1,
+   "pipeline_tag": "text-generation",
+   "license": "mit"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "KAN: Kolmogorov-Arnold Networks",
+  "url": "https://doi.org/10.48550/arxiv.2404.19756",
+  "published": "2025-05-01",
+  "authors": [
+   "Ziming Liu",
+   "Yixuan Wang",
+   "Sachin Vaidya",
+   "Fabian Ruehle",
+   "James Halverson",
+   "Marin Soljacic",
+   "Thomas Y. Hou",
+   "Max Tegmark"
+  ],
+  "summary": "Inspired by the Kolmogorov-Arnold representation theorem, we propose Kolmogorov-Arnold Networks (KANs) as promising alternatives to Multi-Layer Perceptrons (MLPs). While MLPs have fixed activation functions on nodes (\"neurons\"), KANs have learnable activation functions on edges (\"weights\"). KANs have no linear weights at all -- every weight parameter is replaced by a univariate function parametrized as a spline. We show that this seemingly simple change makes KANs outperform MLPs in terms of accuracy and interpretability. For accuracy, much smaller KANs can achieve comparable or better accuracy than much larger MLPs in data fitting and PDE solving. Theoretically and empirically, KANs possess faster neural scaling laws than MLPs. For interpretability, KANs can be intuitively visualized and can easily interact with human users. Through two examples in mathematics and physics, KANs are shown to be useful collaborators helping scientists (re)discover mathematical and physical laws. In summary, KANs are promising alternatives for MLPs, opening opportunities for further improving today's deep learning models which rely heavily on MLPs.",
+  "doi": "10.48550/arxiv.2404.19756",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "cited_by_count": 4916,
+   "type": "conference-paper",
+   "venue": "International Conference on Learning Representations",
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/afaed89642ea100935e39d39a4da602c-Paper-Conference.pdf",
+   "openalex_id": "https://openalex.org/W4396821501"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Learn then test: Calibrating predictive algorithms to achieve risk control",
+  "url": "https://doi.org/10.1214/24-aoas1998",
+  "published": "2025-05-28",
+  "authors": [
+   "Anastasios N. Angelopoulos",
+   "Stephen Bates",
+   "Emmanuel J. Candès",
+   "Michael I. Jordan",
+   "Lihua Lei"
+  ],
+  "summary": "We introduce a framework for calibrating machine learning models to satisfy finite-sample statistical guarantees. Our calibration algorithms work with any model and (unknown) data-generating distribution and do not require retraining. The algorithms address, among other examples, false discovery rate control in multilabel classification, intersection-over-union control in instance segmentation, and simultaneous control of the type-1 outlier error and confidence set coverage in classification or regression. Our main insight is to reframe risk control as multiple hypothesis testing, enabling different mathematical arguments. We demonstrate our algorithms with detailed worked examples in computer vision and tabular medical data. The computer vision experiments demonstrate the utility of our approach in calibrating state-of-the-art predictive architectures that have been deployed widely, such as the detectron2 object detection system.",
+  "doi": "10.1214/24-aoas1998",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "cited_by_count": 534,
+   "type": "article",
+   "venue": "The Annals of Applied Statistics",
+   "oa_url": "https://arxiv.org/pdf/2110.01052",
+   "openalex_id": "https://openalex.org/W4410803261"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Scaling Inference Time Compute for Diffusion Models",
+  "url": "https://doi.org/10.1109/cvpr52734.2025.00241",
+  "published": "2025-06-10",
+  "authors": [
+   "Nanye Ma",
+   "Shangyuan Tong",
+   "Haolin Jia",
+   "Hexiang Hu",
+   "Yu-Chuan Su",
+   "Mingda Zhang",
+   "Xuan Yang",
+   "Yandong Li",
+   "Tommi Jaakkola",
+   "Xuhui Jia"
+  ],
+  "summary": "Generative models have made significant impacts across various domains, largely due to their ability to scale during training by increasing data, computational resources, and model size, a phenomenon characterized by the scaling laws. Recent research has begun to explore inference-time scaling behavior in Large Language Models (LLMs), revealing how performance can further improve with additional computation during inference. Unlike LLMs, diffusion models inherently possess the flexibility to adjust inference-time computation via the number of denoising steps, although the performance gains typically flatten after a few dozen. In this work, we explore the inference-time scaling behavior of diffusion models beyond increasing denoising steps and investigate how the generation performance can further improve with increased computation. Specifically, we consider a search problem aimed at identifying better noises for the diffusion sampling process. We structure the design space along two axes: the verifiers used to provide feedback, and the algorithms used to find better noise candidates. Through extensive experiments on class-conditioned and text-conditioned image generation benchmarks",
+  "doi": "10.1109/cvpr52734.2025.00241",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "cited_by_count": 334,
+   "type": "conference-paper",
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "oa_url": "https://arxiv.org/pdf/2501.09732",
+   "openalex_id": "https://openalex.org/W4413144994"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+  "url": "https://doi.org/10.48550/arxiv.2506.13131",
+  "published": "2025-06-16",
+  "authors": [
+   "Novikov, Alexander",
+   "Ngân Vũ",
+   "Eisenberger, Marvin",
+   "Emilien Dupont",
+   "Po-Sen Huang",
+   "Adam Zsolt Wagner",
+   "S. Shirobokov",
+   "Borislav M. Kozlovskii",
+   "Francisco J. R. Ruiz",
+   "Abbas Mehrabian"
+  ],
+  "summary": "In this white paper, we present AlphaEvolve, an evolutionary coding agent that substantially enhances capabilities of state-of-the-art LLMs on highly challenging tasks such as tackling open scientific problems or optimizing critical pieces of computational infrastructure. AlphaEvolve orchestrates an autonomous pipeline of LLMs, whose task is to improve an algorithm by making direct changes to the code. Using an evolutionary approach, continuously receiving feedback from one or more evaluators, AlphaEvolve iteratively improves the algorithm, potentially leading to new scientific and practical discoveries. We demonstrate the broad applicability of this approach by applying it to a number of important computational problems. When applied to optimizing critical components of large-scale computational stacks at Google, AlphaEvolve developed a more efficient scheduling algorithm for data centers, found a functionally equivalent simplification in the circuit design of hardware accelerators, and accelerated the training of the LLM underpinning AlphaEvolve itself. Furthermore, AlphaEvolve discovered novel, provably correct algorithms that surpass state-of-the-art solutions on a spectrum of ",
+  "doi": "10.48550/arxiv.2506.13131",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 1768,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2506.13131",
+   "openalex_id": "https://openalex.org/W4415108068"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/Lean_prover_v1-GGUF",
+  "url": "https://huggingface.co/mradermacher/Lean_prover_v1-GGUF",
+  "published": "2025-08-29",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 377 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 377,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Kolmogorov-Arnold Networks Meet Science",
+  "url": "https://doi.org/10.1103/4t7t-v19l",
+  "published": "2025-12-17",
+  "authors": [
+   "Ziming Liu",
+   "Max Tegmark",
+   "Pingchuan Ma",
+   "Wojciech Matusik",
+   "Yixuan Wang"
+  ],
+  "summary": "A major challenge of AI plus science lies in its inherent incompatibility: Today’s AI is primarily based on connectionism, while science depends on symbolism. To bridge the two worlds, we propose a framework to seamlessly synergize Kolmogorov-Arnold networks (KANs) and science. The framework highlights KANs’ usage for three aspects of scientific discovery: identifying relevant features, revealing modular structures, and discovering symbolic formulas. The synergy is bidirectional: science to KAN (incorporating scientific knowledge into KANs), and KAN to science (extracting scientific insights from KANs). We highlight major new functionalities in : (1) MultKAN, KANs with multiplication nodes, (2) kanpiler, a KAN compiler that compiles symbolic formulas into KANs; (3) tree converter, convert KANs (or any neural networks) into tree graphs. Based on these tools, we demonstrate KANs’ capability to discover various types of physical laws, including conserved quantities, Lagrangians, symmetries, and constitutive laws.",
+  "doi": "10.1103/4t7t-v19l",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "cited_by_count": 706,
+   "type": "article",
+   "venue": "Physical Review X",
+   "oa_url": "https://doi.org/10.1103/4t7t-v19l",
+   "openalex_id": "https://openalex.org/W4417268310"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Process Reinforcement through Implicit Rewards",
+  "url": "https://doi.org/10.48550/arxiv.2502.01456",
+  "published": "2026-05-01",
+  "authors": [
+   "Ganqu Cui",
+   "Lifan Yuan",
+   "Zefan Wang",
+   "Hanbin Wang",
+   "Zhang, Yuchen",
+   "Chen, Jiacheng",
+   "Wendi Li",
+   "He, Bingxiang",
+   "Fan, Yuchen",
+   "Tianyi Yu"
+  ],
+  "summary": "Dense process rewards have proven a more effective alternative to the sparse outcome-level rewards in the inference-time scaling of large language models (LLMs), particularly in tasks requiring complex multi-step reasoning. While dense rewards also offer an appealing choice for the reinforcement learning (RL) of LLMs since their fine-grained rewards have the potential to address some inherent issues of outcome rewards, such as training efficiency and credit assignment, this potential remains largely unrealized. This can be primarily attributed to the challenges of training process reward models (PRMs) online, where collecting high-quality process labels is prohibitively expensive, making them particularly vulnerable to reward hacking. To address these challenges, we propose PRIME (Process Reinforcement through IMplicit rEwards), which enables online PRM updates using only policy rollouts and outcome labels through implict process rewards. PRIME combines well with various advantage functions and forgoes the dedicated reward model training phrase that existing approaches require, substantially reducing the development overhead. We demonstrate PRIME's effectiveness on competitional ma",
+  "doi": "10.48550/arxiv.2502.01456",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "cited_by_count": 703,
+   "type": "article",
+   "venue": "Transactions on machine learning research",
+   "oa_url": "https://openreview.net/forum?id=9SkkifLopZ",
+   "openalex_id": "https://openalex.org/W4407174758"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Accelerating scientific discovery with Co-Scientist",
+  "url": "https://doi.org/10.1038/s41586-026-10644-y",
+  "published": "2026-05-19",
+  "authors": [
+   "Juraj Gottweis",
+   "Wei‐Hung Weng",
+   "Alexander Daryin",
+   "Tao Tu",
+   "Petar Sirkovic",
+   "Anatoly Myaskovsky",
+   "Grzegorz Glowaty",
+   "Felix Weissenberger",
+   "Alessio Orlandi",
+   "Dan Popovici"
+  ],
+  "summary": "Scientific discovery is driven by scientists generating hypotheses for complex problems that undergo rigorous experimental validation. To augment this process, we introduce Co-Scientist, a multi-agent artificial intelligence (AI) system built on Gemini for structured scientific thinking and hypothesis generation. Co-Scientist aims to help scientists discover new original knowledge. Conditioned on their research objectives and previous scientific evidence, it formulates demonstrably novel research hypotheses for experimental verification. The system's design involves agents continuously generating, critiquing and refining hypotheses accelerated by scaling test-time compute. Key contributions include (1) a multi-agent architecture with an asynchronous task execution framework for flexible compute scaling, and (2) a tournament evolution process for self-improving hypotheses generation. Automated evaluations show continued benefits of test-time compute scaling, improving hypothesis quality over time. Although this is a general-purpose system, we focus the validation in three biomedical applications: drug repurposing; novel-target discovery1; and explaining mechanisms of antimicrobial r",
+  "doi": "10.1038/s41586-026-10644-y",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "cited_by_count": 1301,
+   "type": "article",
+   "venue": "Nature",
+   "oa_url": "https://www.nature.com/articles/s41586-026-10644-y_reference.pdf",
+   "openalex_id": "https://openalex.org/W4416043407"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Agentic cheminformatics with Google Antigravity",
+  "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+  "published": "2026-11-03",
+  "authors": [
+   "deepmind.google"
+  ],
+  "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://deepmind.google/blog/rss.xml",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "feed": "https://deepmind.google/blog/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "How M.C. Escher’s Art Creates Bizarre Mathematical Worlds",
+  "url": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/",
+  "published": "2026-11-18",
+  "authors": [
+   "www.quantamagazine.org"
+  ],
+  "summary": "The artist had no formal math education, yet as a new exhibition shows, the insights revealed in his artwork became an enduring inspiration to mathematicians. The post How M.C. Escher’s Art Creates Bizarre Mathematical Worlds first appeared on Quanta Magazine",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://www.quantamagazine.org/feed/",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "feed": "https://www.quantamagazine.org/feed/"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
+  "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
+  "published": "2026-11-25",
+  "authors": [
+   "www.quantamagazine.org"
+  ],
+  "summary": "Scientists are inventing new ways to search for the missing mass of the universe. The post Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter first appeared on Quanta Magazine",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://www.quantamagazine.org/feed/",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "feed": "https://www.quantamagazine.org/feed/"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Cryptographic Hardness of Phase Recognition for Constant-Local Hamiltonians",
+  "url": "https://zenodo.org/records/24693185",
+  "published": "2026-11-30",
+  "authors": [
+   "Han, Jing-Hong"
+  ],
+  "summary": "This working paper presents a proposed conditional solution to Problem PB5 of Open Quantum Problems ( https://openquantumproblems.com/np/PB5 ), addressing the computational complexity of recognizing phases of ground states of geometrically constant-local Hamiltonians. Under the subexponential quantum Learning with Errors (LWE) hardness assumption, we construct families of two-dimensional, symmetry-preserving, constant-local Hamiltonians whose ground-state phase recognition requires stretched-exponential computational time in the correlation length. The construction employs biased distributed history states to preserve symmetry-protected topological phases and cryptographic indistinguishability. The result holds under the gap and correlation-length conventions specified in the paper. Lean formal verification has not yet been completed.",
+  "doi": "10.5281/zenodo.24693185",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ORCHID TDB: Bi-Na, version 2",
+  "url": "https://zenodo.org/records/24692812",
+  "published": "2026-11-30",
+  "authors": [
+   "Arróyave, Raymundo"
+  ],
+  "summary": "Provisional Bi-Na modified-quasichemical thermodynamic model in ChemSage DAT, with Database Report, full ORCHID parameter JSON and numerical round-trip proof, SAGE protocol distribution copies and evidence manifest. First released version of this lineage; v1 was unreleased. R. Arroyave is the sole author; the report was approved on 30 November 2026. Of 240 inventory observations, 45 are public in ORCHID v2026.10 and 195 are in the v2027.01 candidate, public on 29 January 2027 with final ORC IDs. Missing state identifiers, source metadata, SAGE replay and scientific limitations are explicit in the report. Report revision 2 (30 November 2026): figures recoloured within the ORCHID palette; model, data and numbers unchanged from the first version of this record.",
+  "doi": "10.5281/zenodo.24692812",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 3,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ARTEMISIA NANOMOLECULAR ENCAPSULATION AND DELIVERY F061–F070 · STARLI · White Rainbow Era · Research Working Edition v1.0 Integrated scientific technical notebook | Prospective, nonclinical, falsifiable and reproducible. The family theme follows the earlier Family 07 plan; the ten individual titles are reconstructed editorial research proposals because the original full title list was unavailable. Synthetic relations are hypotheses and measurement models, not evidence of human efficacy. Civilization inscription: Let the fragrance of ancient botanical wisdom become a question that future science can faithfully answer. Ten flagship studies F061 | Liposome Encapsulation of Artemisia Bioactive Molecules Primary endpoint model: EE = m_assoc / m_total [1]. Minimum prototype: authenticated Artemisia marker and cell-free lipid vesicle dispersion. Strong comparator: calibrated simple reference, plus controls for free marker co-separation and vesicle disruption. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F062 | Artemisia Essential Oil Nanoemulsion Engineering Primary endpoint model: d_h = kB*T/(3*pi*eta*D_t) [m]. Minimum prototype: cell-free authenticated oil dispersion with viscosity and scattering records. Strong comparator: calibrated simple reference, plus controls for multiple scattering and nonspherical or polydisperse droplets. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F063 | Solid Lipid Nanocarriers for Artemisia Molecules Primary endpoint model: DL = m_marker / m_dry [1]. Minimum prototype: cell-free solid lipid particle samples and composition records. Strong comparator: calibrated simple reference, plus controls for surface crystallization and residual moisture. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F064 | Polymeric Nanoparticles and Artemisia Molecular Interfaces Primary endpoint model: J = D_eff*(c_in-c_out)/L [mol/(m2 s)]. Minimum prototype: cell-free polymer films or particles with measured geometry. Strong comparator: calibrated simple reference, plus controls for surface adsorption and boundary-layer resistance. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F065 | Cyclodextrin Inclusion and Artemisia Molecular Complexes Primary endpoint model: f_bound = K*c_host/(1+K*c_host) [1]. Minimum prototype: cell-free authenticated marker and host equilibrium measurements. Strong comparator: calibrated simple reference, plus controls for nonspecific solubilization and multi-stoichiometry association. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F066 | Artemisia Nano-Hydrogel Retention and Time-Dependent Release Primary endpoint model: Q = (m_wet-m_dry)/m_dry [1]. Minimum prototype: cell-free hydrogel coupons with measured mass and marker inventory. Strong comparator: calibrated simple reference, plus controls for dissolution and adherent external liquid. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F067 | Controlled Release Kinetics of Artemisia Nanocarriers Primary endpoint model: F = 1-exp(-k*t) [1]. Minimum prototype: cell-free release apparatus with identified marker and recovery records. Strong comparator: calibrated simple reference, plus controls for membrane lag, non-sink conditions and marker degradation. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F068 | Artemisia Molecular Transport Across Model Barriers Primary endpoint model: P_app = J / dc [m/s]. Minimum prototype: acellular membrane or reconstructed nonclinical barrier assay. Strong comparator: calibrated simple reference, plus controls for barrier damage and unstirred-layer effects. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F069 | Colloidal and Chemical Stability of Artemisia Nanocarriers Primary endpoint model: R = m_intact_t / m_intact_0 [1]. Minimum prototype: sealed cell-free carrier samples and stability reference records. Strong comparator: calibrated simple reference, plus controls for evaporation, phase separation and assay drift. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F070 | Artemisia Nanoencapsulation Quality and Independent Safety Boundaries Primary endpoint model: M = min_j(s_j*(z_j-lim_j)/u_j) [1]. Minimum prototype: cell-free quality evidence and independent nonclinical compatibility records. Strong comparator: calibrated simple reference, plus controls for missing evidence and compensatory scoring. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. Research description This family proposes a traceable research program for authenticated Artemisia argyi molecules in lipid, emulsion, polymer, host-guest and hydrated carriers. It separates marker association, loading, size, transport, release, stability and independent safety margins. Existing Artemisia argyi nanoemulsion research motivates testable questions but does not validate the proposed models or a cosmetic product. Every interpretation must preserve marker identity, formulation lot, mass balance, free concentration, geometry, reference conditions and uncertainty. A high associated fraction is not proof of internal encapsulation; a slow receiver signal is not proof of controlled release. No model establishes human lifespan extension, tissue regeneration or product safety.",
+  "url": "https://zenodo.org/records/24693679",
+  "published": "2026-11-30",
+  "authors": [
+   "33"
+  ],
+  "summary": "ARTEMISIA NANOMOLECULAR ENCAPSULATION AND DELIVERY F061&ndash;F070 &middot; STARLI &middot; White Rainbow Era &middot; Research Working Edition v1.0 Integrated scientific technical notebook | Prospective, nonclinical, falsifiable and reproducible. The family theme follows the earlier Family 07 plan; the ten individual titles are reconstructed editorial research proposals because the original full title list was unavailable. Synthetic relations are hypotheses and measurement models, not evidence of human efficacy. Civilization inscription: Let the fragrance of ancient botanical wisdom become a question that future science can faithfully answer. Ten flagship studies F061 | Liposome Encapsulation of Artemisia Bioactive Molecules Primary endpoint model: EE = m_assoc / m_total [1]. Minimum prototype: authenticated Artemisia marker and cell-free lipid vesicle dispersion. Strong comparator: calibrated simple reference, plus controls for free marker co-separation and vesicle disruption. Independent stop: unresolved identity, invalid calibration, or failure in a reserved test cohort. F062 | Artemisia Essential Oil Nanoemulsion Engineering Primary endpoint model: d_h = kB*T/(3*pi*eta*D_t) [m",
+  "doi": "10.5281/zenodo.24693679",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "event",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "kaiyuy/leandojo-lean4-retriever-byt5-small",
+  "url": "https://huggingface.co/kaiyuy/leandojo-lean4-retriever-byt5-small",
+  "published": "2023-09-16",
+  "authors": [
+   "kaiyuy"
+  ],
+  "summary": "model · - · indirme 455 · beğeni 5 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 455,
+   "likes": 5,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Tool Learning with Foundation Models",
+  "url": "https://doi.org/10.1145/3704435",
+  "published": "2024-12-24",
+  "authors": [
+   "Yujia Qin",
+   "Shengding Hu",
+   "Yankai Lin",
+   "Weize Chen",
+   "Ning Ding",
+   "Ganqu Cui",
+   "Zheni Zeng",
+   "Xuanhe Zhou",
+   "Yufei Huang",
+   "Chaojun Xiao"
+  ],
+  "summary": "Humans possess an extraordinary ability to create and utilize tools. With the advent of foundation models, artificial intelligence systems have the potential to be equally adept in tool use as humans. This paradigm, which is dubbed as tool learning with foundation models, combines the strengths of tools and foundation models to achieve enhanced accuracy, efficiency, and automation in problem-solving. This article presents a systematic investigation and comprehensive review of tool learning. We first introduce the background of tool learning, including its cognitive origins, the paradigm shift of foundation models, and the complementary roles of tools and models. Then we recapitulate existing tool learning research and formulate a general framework: starting from understanding the user instruction, models should learn to decompose a complex task into several subtasks, dynamically adjust their plan through reasoning, and effectively conquer each sub-task by selecting appropriate tools. We also discuss how to train models for improved tool-use capabilities and facilitate generalization in tool learning. Finally, we discuss several open problems that require further investigation, such",
+  "doi": "10.1145/3704435",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 790,
+   "type": "article",
+   "venue": "ACM Computing Surveys",
+   "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3704435",
+   "openalex_id": "https://openalex.org/W4404594861"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+  "url": "https://doi.org/10.52202/085713-3775",
+  "published": "2025-01-01",
+  "authors": [
+   "Qiying Yu",
+   "Zheng Zhang",
+   "Ruofei Zhu",
+   "Yufeng Yuan",
+   "Xiaochen Zuo",
+   "Yu Yue",
+   "Weinan Dai",
+   "Tiantian Fan",
+   "Gaohong Liu",
+   "juncai liu"
+  ],
+  "summary": "Inference scaling empowers LLMs with unprecedented reasoning ability, with reinforcement learning as the core technique to elicit complex reasoning. However, key technical details of state-of-the-art reasoning LLMs are concealed (such as in OpenAI o1 blog and DeepSeek R1 technical report), thus the community still struggles to reproduce their RL training results. We propose the $\\textbf{D}$ecoupled Clip and $\\textbf{D}$ynamic s$\\textbf{A}$mpling $\\textbf{P}$olicy $\\textbf{O}$ptimization ($\\textbf{DAPO}$) algorithm, and fully open-source a state-of-the-art large-scale RL system that achieves 50 points on AIME 2024 using Qwen2.5-32B base model. Unlike previous works that withhold training details, we introduce four key techniques of our algorithm that make large-scale LLM RL a success. In addition, we open-source our training code, which is built on the verl framework, along with a carefully curated and processed dataset. These components of our open-source system enhance reproducibility and support future research in large-scale LLM RL.",
+  "doi": "10.52202/085713-3775",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 4243,
+   "type": "conference-paper",
+   "venue": "neural information processing systems",
+   "oa_url": "https://doi.org/10.52202/085713-3775",
+   "openalex_id": "https://openalex.org/W7196953391"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Can AI-Generated Text be Reliably Detected?",
+  "url": "https://doi.org/10.48550/arxiv.2303.11156",
+  "published": "2025-01-01",
+  "authors": [
+   "Vinu Sankar Sadasivan",
+   "Aounon Kumar",
+   "Sriram Balasubramanian",
+   "Wenxiao Wang",
+   "Soheil Feizi"
+  ],
+  "summary": "Large Language Models (LLMs) perform impressively well in various applications. However, the potential for misuse of these models in activities such as plagiarism, generating fake news, and spamming has raised concern about their responsible use. Consequently, the reliable detection of AI-generated text has become a critical area of research. AI text detectors have shown to be effective under their specific settings. In this paper, we stress-test the robustness of these AI text detectors in the presence of an attacker. We introduce recursive paraphrasing attack to stress test a wide range of detection schemes, including the ones using the watermarking as well as neural network-based detectors, zero shot classifiers, and retrieval-based detectors. Our experiments conducted on passages, each approximately 300 tokens long, reveal the varying sensitivities of these detectors to our attacks. Our findings indicate that while our recursive paraphrasing method can significantly reduce detection rates, it only slightly degrades text quality in many cases, highlighting potential vulnerabilities in current detection systems in the presence of an attacker. Additionally, we investigate the susc",
+  "doi": "10.48550/arxiv.2303.11156",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 1107,
+   "type": "article",
+   "venue": "Transactions on machine learning research",
+   "oa_url": "https://openreview.net/pdf?id=OOgsAZdFOt",
+   "openalex_id": "https://openalex.org/W4353007481"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach",
+  "url": "https://doi.org/10.52202/085713-1380",
+  "published": "2025-01-01",
+  "authors": [
+   "Jonas Geiping",
+   "Sean McLeish",
+   "Neel Jain",
+   "John Kirchenbauer",
+   "Siddharth Singh",
+   "Brian R. Bartoldson",
+   "Bhavya Kailkhura",
+   "Abhinav S Bhatele",
+   "Tom Goldstein"
+  ],
+  "summary": "We study a novel language model architecture that is capable of scaling test-time computation by implicitly reasoning in latent space. Our model works by iterating a recurrent block, thereby unrolling to arbitrary depth at test-time. This stands in contrast to mainstream reasoning models that scale up compute by producing more tokens. Unlike approaches based on chain-of-thought, our approach does not require any specialized training data, can work with small context windows, and can capture types of reasoning that are not easily represented in words. We scale a proof-of-concept model to 3.5 billion parameters and 800 billion tokens. We show that the resulting model can improve its performance on reasoning benchmarks, sometimes dramatically, up to a computation load equivalent to 50 billion parameters.",
+  "doi": "10.52202/085713-1380",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 640,
+   "type": "conference-paper",
+   "venue": "neural information processing systems",
+   "oa_url": "https://doi.org/10.52202/085713-1380",
+   "openalex_id": "https://openalex.org/W4407310640"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Large Language Diffusion Models",
+  "url": "https://doi.org/10.52202/085713-1689",
+  "published": "2025-01-01",
+  "authors": [
+   "Shen Nie",
+   "Fengqi Zhu",
+   "Zebin You",
+   "Xiaolu Zhang",
+   "Jingyang Ou",
+   "Jun Hu",
+   "Jun Zhou",
+   "Yankai Lin",
+   "Ji-Rong Wen",
+   "Chongxuan Li"
+  ],
+  "summary": "The capabilities of large language models (LLMs) are widely regarded as relying on autoregressive models (ARMs). We challenge this notion by introducing LLaDA, a diffusion model trained from scratch under the pre-training and supervised fine-tuning (SFT) paradigm. LLaDA employs a forward data masking process and a reverse generation process, parameterized by a Transformer to predict masked tokens. It provides a principled generative approach for probabilistic inference by optimizing a likelihood lower bound. Across extensive benchmarks on general tasks, math, code, and so on, LLaDA demonstrates strong scalability and performs comparably to our self-constructed ARM baselines. Remarkably, LLaDA 8B is competitive with strong LLMs like LLaMA3 8B in in-context learning and, after SFT, exhibits impressive instruction-following abilities in case studies such as multi-turn dialogue. Moreover, LLaDA addresses the reversal curse, surpassing GPT-4o in a reversal poem completion task. Our findings show the promise of diffusion models for language modeling at scale and challenge the common assumption that core LLM capabilities discussed above inherently depend on ARMs. Project page and codes: h",
+  "doi": "10.52202/085713-1689",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 1558,
+   "type": "conference-paper",
+   "venue": "neural information processing systems",
+   "oa_url": "https://doi.org/10.52202/085713-1689",
+   "openalex_id": "https://openalex.org/W4407679583"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "2 OLMo 2 Furious",
+  "url": "https://doi.org/10.48550/arxiv.2501.00656",
+  "published": "2025-01-01",
+  "authors": [
+   "Team OLMo",
+   "Pete Walsh",
+   "Luca Soldaini",
+   "Dirk Groeneveld",
+   "Kyle Lo",
+   "Shane Arora",
+   "Akshita Bhagia",
+   "Yuling Gu",
+   "Shengyi Huang",
+   "Matt Jordan"
+  ],
+  "summary": "We present OLMo 2, the next generation of our fully open language models. OLMo 2 includes a family of dense autoregressive language models at 7B, 13B and 32B scales with fully released artifacts -- model weights, full training data, training code and recipes, training logs and thousands of intermediate checkpoints. In this work, we describe our modified model architecture and training recipe, focusing on techniques for achieving better training stability and improved per-token efficiency. Our updated pretraining data mixture introduces a new, specialized data mix called Dolmino Mix 1124, which significantly improves model capabilities across many downstream task benchmarks when introduced via late-stage curriculum training (i.e. specialized data during the annealing phase of pretraining). Finally, we incorporate best practices from Tülu 3 to develop OLMo 2-Instruct, focusing on permissive data and extending our final-stage reinforcement learning with verifiable rewards (RLVR). Our OLMo 2 base models sit at the Pareto frontier of performance to training compute, often matching or outperforming open-weight only models like Llama 3.1, Qwen 2.5, and Gemma 2 while using fewer FLOPs and ",
+  "doi": "10.48550/arxiv.2501.00656",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 945,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2501.00656",
+   "openalex_id": "https://openalex.org/W4406032137"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Reinforcement Learning for Reasoning in Large Language Models with One Training Example",
+  "url": "https://doi.org/10.52202/085713-4093",
+  "published": "2025-01-01",
+  "authors": [
+   "Yiping Wang",
+   "Qing Kun Yang",
+   "Zhiyuan Zeng",
+   "Liliang Ren",
+   "Liyuan Liu",
+   "Baolin Peng",
+   "Hao Cheng",
+   "Xuehai He",
+   "Kuan Wang",
+   "Jianfeng Gao"
+  ],
+  "summary": "We show that reinforcement learning with verifiable reward using one training example (1-shot RLVR) is effective in incentivizing the math reasoning capabilities of large language models (LLMs). Applying RLVR to the base model Qwen2.5-Math-1.5B, we identify a single example that elevates model performance on MATH500 from 36.0% to 73.6% (8.6% improvement beyond format correction), and improves the average performance across six common mathematical reasoning benchmarks from 17.6% to 35.7% (7.0% non-format gain). This result matches the performance obtained using the 1.2k DeepScaleR subset (MATH500: 73.6%, average: 35.9%), which contains the aforementioned example. Furthermore, RLVR with only two examples even slightly exceeds these results (MATH500: 74.8%, average: 36.6%). Similar substantial improvements are observed across various models (Qwen2.5-Math-7B, Llama3.2-3B-Instruct, DeepSeek-R1-Distill-Qwen-1.5B), RL algorithms (GRPO and PPO), and different math examples. In addition, we identify some interesting phenomena during 1-shot RLVR, including cross-category generalization, increased frequency of self-reflection, and sustained test performance improvement even after the training",
+  "doi": "10.52202/085713-4093",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 405,
+   "type": "conference-paper",
+   "venue": "neural information processing systems",
+   "oa_url": "https://doi.org/10.52202/085713-4093",
+   "openalex_id": "https://openalex.org/W4417170767"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "An Empirical Study of the Non-Determinism of ChatGPT in Code Generation",
+  "url": "https://doi.org/10.1145/3697010",
+  "published": "2025-01-22",
+  "authors": [
+   "Shuyin Ouyang",
+   "Jie M. Zhang",
+   "Mark Harman",
+   "Meng Wang"
+  ],
+  "summary": "There has been a recent explosion of research on Large Language Models (LLMs) for software engineering tasks, in particular code generation. However, results from LLMs can be highly unstable; non-deterministically returning very different code for the same prompt. Such non-determinism affects the correctness and consistency of the generated code, undermines developers’ trust in LLMs, and yields low reproducibility in LLM-based papers. Nevertheless, there is no work investigating how serious this non-determinism threat is. To fill this gap, this article conducts an empirical study on the non-determinism of ChatGPT in code generation. We chose to study ChatGPT because it is already highly prevalent in the code generation research literature. We report results from a study of 829 code generation problems across three code generation benchmarks (i.e., CodeContests, APPS and HumanEval) with three aspects of code similarities: semantic similarity, syntactic similarity, and structural similarity. Our results reveal that ChatGPT exhibits a high degree of non-determinism under the default setting: the ratio of coding tasks with zero equal test output across different requests is 75.76%, 51.",
+  "doi": "10.1145/3697010",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 716,
+   "type": "article",
+   "venue": "ACM Transactions on Software Engineering and Methodology",
+   "oa_url": "https://doi.org/10.1145/3697010",
+   "openalex_id": "https://openalex.org/W4402860127"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Evolutionary optimization of model merging recipes",
+  "url": "https://doi.org/10.1038/s42256-024-00975-8",
+  "published": "2025-01-27",
+  "authors": [
+   "Takuya Akiba",
+   "Makoto Shing",
+   "Yujin Tang",
+   "Qi Sun",
+   "David Ha"
+  ],
+  "summary": "Large language models (LLMs) have become increasingly capable, but their development often requires substantial computational resources. Although model merging has emerged as a cost-effective promising approach for creating new models by combining existing ones, it currently relies on human intuition and domain knowledge, limiting its potential. Here we propose an evolutionary approach that overcomes this limitation by automatically discovering effective combinations of diverse open-source models, harnessing their collective intelligence without requiring extensive additional training data or compute. Our approach operates in both parameter space and data flow space, allowing optimization beyond just the weights of the individual models. This approach even facilitates cross-domain merging, generating models such as a Japanese LLM with math reasoning capabilities. Surprisingly, our Japanese math LLM achieved state-of-the-art performance on a variety of established Japanese LLM benchmarks, even surpassing models with substantially more parameters, despite not being explicitly trained for such tasks. Furthermore, a culturally aware Japanese vision–language model generated through our ",
+  "doi": "10.1038/s42256-024-00975-8",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 351,
+   "type": "article",
+   "venue": "Nature Machine Intelligence",
+   "oa_url": "https://www.nature.com/articles/s42256-024-00975-8.pdf",
+   "openalex_id": "https://openalex.org/W4406844855"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "AugGPT: Leveraging ChatGPT for Text Data Augmentation",
+  "url": "https://doi.org/10.1109/tbdata.2025.3536934",
+  "published": "2025-01-30",
+  "authors": [
+   "Haixing Dai",
+   "Zhengliang Liu",
+   "Wenxiong Liao",
+   "Xiaoke Huang",
+   "Yihan Cao",
+   "Zihao Wu",
+   "Lin Zhao",
+   "Shaochen Xu",
+   "Fang Zeng",
+   "Wei Liu"
+  ],
+  "summary": "Text data augmentation is an effective strategy for overcoming the challenge of limited sample sizes in many natural language processing (NLP) tasks. This challenge is especially prominent in the few-shot learning (FSL) scenario, where the data in the target domain is generally much scarcer and of lowered quality. A natural and widely used strategy to mitigate such challenges is to perform data augmentation to better capture data invariance and increase the sample size. However, current text data augmentation methods either can’t ensure the correct labeling of the generated data (lacking faithfulness), or can’t ensure sufficient diversity in the generated data (lacking compactness), or both. Inspired by the recent success of large language models (LLM), especially the development of ChatGPT, we propose a text data augmentation approach based on ChatGPT (named ”AugGPT”). AugGPT rephrases each sentence in the training samples into multiple conceptually similar but semantically different samples. The augmented samples can then be used in downstream model training. Experiment results on multiple few-shot learning text classification tasks show the superior performance of the proposed A",
+  "doi": "10.1109/tbdata.2025.3536934",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 586,
+   "type": "article",
+   "venue": "IEEE Transactions on Big Data",
+   "oa_url": "https://arxiv.org/pdf/2302.13007",
+   "openalex_id": "https://openalex.org/W4406983345"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "BasedAGI/Evil-Alpaca-Right-Lean-L3.2-3B-i1-GGUF",
+  "url": "https://huggingface.co/BasedAGI/Evil-Alpaca-Right-Lean-L3.2-3B-i1-GGUF",
+  "published": "2025-02-16",
+  "authors": [
+   "BasedAGI"
+  ],
+  "summary": "model · - · indirme 536 · beğeni 0 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 536,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Agent-Based Modeling in Economics and Finance: Past, Present, and Future",
+  "url": "https://doi.org/10.1257/jel.20221319",
+  "published": "2025-03-01",
+  "authors": [
+   "Robert L. Axtell",
+   "J. Doyne Farmer"
+  ],
+  "summary": "Agent-based modeling (ABM) is a novel computational methodology for representing the behavior of individuals in order to study social phenomena. Its use is rapidly growing in many fields. We review ABM in economics and finance and highlight how it can be used to relax conventional assumptions in standard economic models. ABM has enriched our understanding of markets, industrial organization, labor, macro, development, public policy, and environmental economics. In financial markets, substantial accomplishments include understanding clustered volatility, market impact, systemic risk, and housing markets. We present a vision for how ABMs might be used in the future to build more realistic models of the economy and review some of hurdles that must be overcome to achieve this. (JEL C63, D00, E00, G00)",
+  "doi": "10.1257/jel.20221319",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 393,
+   "type": "article",
+   "venue": "Journal of Economic Literature",
+   "oa_url": "https://ora.ox.ac.uk/objects/uuid:8af3b96e-a088-4e29-ba1e-0760222277b7/files/s6969z182c",
+   "openalex_id": "https://openalex.org/W4408164074"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Barren plateaus in variational quantum computing",
+  "url": "https://doi.org/10.1038/s42254-025-00813-9",
+  "published": "2025-03-26",
+  "authors": [
+   "Martín Larocca",
+   "Supanut Thanasilp",
+   "Samson Wang",
+   "Kunal Sharma",
+   "Jacob Biamonte",
+   "Patrick J. Coles",
+   "Łukasz Cincio",
+   "Jarrod R. McClean",
+   "Zoë Holmes",
+   "Marco Cerezo"
+  ],
+  "summary": "",
+  "doi": "10.1038/s42254-025-00813-9",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 934,
+   "type": "review",
+   "venue": "Nature Reviews Physics",
+   "oa_url": "https://arxiv.org/pdf/2405.00781",
+   "openalex_id": "https://openalex.org/W4408847956"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Large Language Model Agent: A Survey on Methodology, Applications and Challenges",
+  "url": "https://doi.org/10.48550/arxiv.2503.21460",
+  "published": "2025-03-27",
+  "authors": [
+   "Junyu Luo",
+   "Weizhi Zhang",
+   "Ye Yuan",
+   "Yusheng Zhao",
+   "Junwei Yang",
+   "Yiyang Gu",
+   "Bo-Han Wu",
+   "Binqi Chen",
+   "Ziyue Qiao",
+   "Qingqing Long"
+  ],
+  "summary": "The era of intelligent agents is upon us, driven by revolutionary advancements in large language models. Large Language Model (LLM) agents, with goal-driven behaviors and dynamic adaptation capabilities, potentially represent a critical pathway toward artificial general intelligence. This survey systematically deconstructs LLM agent systems through a methodology-centered taxonomy, linking architectural foundations, collaboration mechanisms, and evolutionary pathways. We unify fragmented research threads by revealing fundamental connections between agent design principles and their emergent behaviors in complex environments. Our work provides a unified architectural perspective, examining how agents are constructed, how they collaborate, and how they evolve over time, while also addressing evaluation methodologies, tool applications, practical challenges, and diverse application domains. By surveying the latest developments in this rapidly evolving field, we offer researchers a structured taxonomy for understanding LLM agents and identify promising directions for future research. The collection is available at https://github.com/luo-junyu/Awesome-Agent-Papers.",
+  "doi": "10.48550/arxiv.2503.21460",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 537,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2503.21460",
+   "openalex_id": "https://openalex.org/W4415062702"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Kimi-VL Technical Report",
+  "url": "https://doi.org/10.48550/arxiv.2504.07491",
+  "published": "2025-04-10",
+  "authors": [
+   "Kimi Team",
+   "Angang Du",
+   "Yin, Bohong",
+   "Bowei Xing",
+   "Qu, Bowen",
+   "Bowen Wang",
+   "Cheng Chen",
+   "Chenlin Zhang",
+   "Chenzhuang Du",
+   "Wei, Chu"
+  ],
+  "summary": "We present Kimi-VL, an efficient open-source Mixture-of-Experts (MoE) vision-language model (VLM) that offers advanced multimodal reasoning, long-context understanding, and strong agent capabilities - all while activating only 2.8B parameters in its language decoder (Kimi-VL-A3B). Kimi-VL demonstrates strong performance across challenging domains: as a general-purpose VLM, Kimi-VL excels in multi-turn agent tasks (e.g., OSWorld), matching flagship models. Furthermore, it exhibits remarkable capabilities across diverse challenging vision language tasks, including college-level image and video comprehension, OCR, mathematical reasoning, and multi-image understanding. In comparative evaluations, it effectively competes with cutting-edge efficient VLMs such as GPT-4o-mini, Qwen2.5-VL-7B, and Gemma-3-12B-IT, while surpassing GPT-4o in several key domains. Kimi-VL also advances in processing long contexts and perceiving clearly. With a 128K extended context window, Kimi-VL can process diverse long inputs, achieving impressive scores of 64.5 on LongVideoBench and 35.1 on MMLongBench-Doc. Its native-resolution vision encoder, MoonViT, further allows it to see and understand ultra-high-reso",
+  "doi": "10.48550/arxiv.2504.07491",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 624,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2504.07491",
+   "openalex_id": "https://openalex.org/W4417250113"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "AI integration in financial services: a systematic review of trends and regulatory challenges",
+  "url": "https://doi.org/10.1057/s41599-025-04850-8",
+  "published": "2025-04-22",
+  "authors": [
+   "Darko B. Vukovic",
+   "Senanu Dekpo-Adza",
+   "Stefana Matović"
+  ],
+  "summary": "The integration of Artificial Intelligence (AI) into financial services represents a developmental shift in the industry, presenting unprecedented opportunities and challenges. This scientometric review examines the evolution of AI in finance from 1989 to 2024, analyzing its pivotal applications in credit scoring, fraud detection, digital insurance, robo-advisory services, and financial inclusion. The analysis reveals significant trends, particularly the growing adoption of machine learning, natural language processing, and blockchain technologies in reshaping financial operations and decision-making processes. The review addresses critical regulatory and ethical challenges, emphasizing the imperative for explainable AI (XAI) and robust governance frameworks to ensure transparency, fairness, and accountability in AI-driven systems. Despite rapid advancements, persistent gaps remain, the most notable of which is the lack of standardized frameworks for AI implementation across financial sectors. The findings support the need for a balanced approach that promotes innovation while addressing ethical, regulatory, and societal concerns. This comprehensive synthesis maps the trajectory of",
+  "doi": "10.1057/s41599-025-04850-8",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 321,
+   "type": "review",
+   "venue": "Humanities and Social Sciences Communications",
+   "oa_url": "https://www.nature.com/articles/s41599-025-04850-8.pdf",
+   "openalex_id": "https://openalex.org/W4409635594"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/Goedel-Formalizer-32B-LeanWorkbookAnnotated-GGUF",
+  "url": "https://huggingface.co/mradermacher/Goedel-Formalizer-32B-LeanWorkbookAnnotated-GGUF",
+  "published": "2025-04-23",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 407 · beğeni 1 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 407,
+   "likes": 1,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "RepairAgent: An Autonomous, LLM-Based Agent for Program Repair",
+  "url": "https://doi.org/10.1109/icse55347.2025.00157",
+  "published": "2025-04-26",
+  "authors": [
+   "Islem Bouzenia",
+   "Prémkumar Dévanbu",
+   "Michael Pradel"
+  ],
+  "summary": "Automated program repair has emerged as a powerful technique to mitigate the impact of software bugs on system reliability and user experience. This paper introduces Repair Agent, the first work to address the program repair challenge through an autonomous agent based on a large language model (LLM). Unlike existing deep learning-based approaches, which prompt a model with a fixed prompt or in a fixed feedback loop, our work treats the LLM as an agent capable of autonomously planning and executing actions to fix bugs by invoking suitable tools. Repair Agent freely interleaves gathering information about the bug, gathering repair ingredients, and validating fixes, while deciding which tools to invoke based on the gathered information and feedback from previous fix attempts. Key contributions that enable Repair Agent include a set of tools that are useful for program repair, a dynamically updated prompt format that allows the LLM to interact with these tools, and a finite state machine that guides the agent in invoking the tools. Our evaluation on the popular Defects4J dataset demonstrates Repair Agent's effectiveness in autonomously repairing 164 bugs, including 39 bugs not fixed by",
+  "doi": "10.1109/icse55347.2025.00157",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 695,
+   "type": "conference-paper",
+   "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "oa_url": "https://arxiv.org/pdf/2403.17134",
+   "openalex_id": "https://openalex.org/W4411551762"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "matous-volf/political-leaning-politics",
+  "url": "https://huggingface.co/matous-volf/political-leaning-politics",
+  "published": "2025-04-28",
+  "authors": [
+   "matous-volf"
+  ],
+  "summary": "model · text-classification · indirme 802 · beğeni 10 · lisans cc-by-nc-4.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 802,
+   "likes": 10,
+   "pipeline_tag": "text-classification",
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "WizardMath: Empowering Mathematical Reasoning for Large Language Models via Reinforced Evol-Instruct",
+  "url": "https://doi.org/10.48550/arxiv.2308.09583",
+  "published": "2025-05-01",
+  "authors": [
+   "Haipeng Luo",
+   "Qingfeng Sun",
+   "Can Xu",
+   "Pu Zhao",
+   "Jian–Guang Lou",
+   "Chongyang Tao",
+   "Xiubo Geng",
+   "Qingwei Lin",
+   "Shifeng Chen",
+   "Tang, Yansong"
+  ],
+  "summary": "Large language models (LLMs), such as GPT-4, have shown remarkable performance in natural language processing (NLP) tasks, including challenging mathematical reasoning. However, most existing open-source models are only pre-trained on large-scale internet data and without math-related optimization. In this paper, we present WizardMath, which enhances the mathematical CoT reasoning abilities of LLMs without using external python tools, by applying our proposed Reinforcement Learning from Evol-Instruct Feedback (RLEIF) method to the domain of math. Through extensive experiments on two mathematical reasoning benchmarks, namely GSM8k and MATH, we reveal the extraordinary capabilities of our model. Remarkably, WizardMath-Mistral 7B surpasses top-tier open-source LLMs by a substantial margin with higher data efficiency. Furthermore, WizardMath 70B even outperforms GPT-3.5-Turbo, Claude 2, Gemini Pro and GPT-4-early-version. Additionally, our preliminary exploration highlights the pivotal role of instruction evolution and process supervision in achieving exceptional math performance. For more details refer to https://github.com/nlpxucan/WizardLM",
+  "doi": "10.48550/arxiv.2308.09583",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 879,
+   "type": "conference-paper",
+   "venue": "International Conference on Learning Representations",
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/7c04aea54c2a60a632a47bd451cd2849-Paper-Conference.pdf",
+   "openalex_id": "https://openalex.org/W4386044080"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "To CoT or not to CoT? Chain-of-thought helps mainly on math and symbolic reasoning",
+  "url": "https://doi.org/10.48550/arxiv.2409.12183",
+  "published": "2025-05-01",
+  "authors": [
+   "Zayne Sprague",
+   "Fangcong Yin",
+   "Juan Diego Rodríguez",
+   "Dongwei Jiang",
+   "Manya Wadhwa",
+   "Prasann Singhal",
+   "Zhao, Xinyu",
+   "Ye, Xi",
+   "Kyle Mahowald",
+   "Greg Durrett"
+  ],
+  "summary": "Chain-of-thought (CoT) via prompting is the de facto method for eliciting reasoning capabilities from large language models (LLMs). But for what kinds of tasks is this extra ``thinking'' really helpful? To analyze this, we conducted a quantitative meta-analysis covering over 100 papers using CoT and ran our own evaluations of 20 datasets across 14 models. Our results show that CoT gives strong performance benefits primarily on tasks involving math or logic, with much smaller gains on other types of tasks. On MMLU, directly generating the answer without CoT leads to almost identical accuracy as CoT unless the question or model's response contains an equals sign, indicating symbolic operations and reasoning. Following this finding, we analyze the behavior of CoT on these problems by separating planning and execution and comparing against tool-augmented LLMs. Much of CoT's gain comes from improving symbolic execution, but it underperforms relative to using a symbolic solver. Our results indicate that CoT can be applied selectively, maintaining performance while saving inference costs. Furthermore, they suggest a need to move beyond prompt-based CoT to new paradigms that better leverag",
+  "doi": "10.48550/arxiv.2409.12183",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 442,
+   "type": "conference-paper",
+   "venue": "International Conference on Learning Representations",
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ead542f13a38179d1b55b88610f959a1-Paper-Conference.pdf",
+   "openalex_id": "https://openalex.org/W4404394948"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Reasoning with Latent Thoughts: On the Power of Looped Transformers",
+  "url": "https://doi.org/10.48550/arxiv.2502.17416",
+  "published": "2025-05-01",
+  "authors": [
+   "Nikunj Saunshi",
+   "Nishanth Dikkala",
+   "Zhiyuan Li",
+   "Sanjiv Kumar",
+   "Sashank Jakkam Reddi"
+  ],
+  "summary": "Large language models have shown remarkable reasoning abilities and scaling laws suggest that large parameter count, especially along the depth axis, is the primary driver. In this work, we make a stronger claim -- many reasoning problems require a large depth but not necessarily many parameters. This unlocks a novel application of looped models for reasoning. Firstly, we show that for many synthetic reasoning problems like addition, $p$-hop induction, and math problems, a $k$-layer transformer looped $L$ times nearly matches the performance of a $kL$-layer non-looped model, and is significantly better than a $k$-layer model. This is further corroborated by theoretical results showing that many such reasoning problems can be solved via iterative algorithms, and thus, can be solved effectively using looped models with nearly optimal depth. Perhaps surprisingly, these benefits also translate to practical settings of language modeling -- on many downstream reasoning tasks, a language model with $k$-layers looped $L$ times can be competitive to, if not better than, a $kL$-layer language model. In fact, our empirical analysis reveals an intriguing phenomenon: looped and non-looped model",
+  "doi": "10.48550/arxiv.2502.17416",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 364,
+   "type": "conference-paper",
+   "venue": "International Conference on Learning Representations",
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/2676109d49d1eb26d6bc584a8f556305-Paper-Conference.pdf",
+   "openalex_id": "https://openalex.org/W4414850566"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Retrieval augmented generation for large language models in healthcare: A systematic review",
+  "url": "https://doi.org/10.1371/journal.pdig.0000877",
+  "published": "2025-06-11",
+  "authors": [
+   "Lameck Mbangula Amugongo",
+   "Pietro Mascheroni",
+   "Steven Brooks",
+   "Stefan Doering",
+   "Jan Seidel"
+  ],
+  "summary": "Large Language Models (LLMs) have demonstrated promising capabilities to solve complex tasks in critical sectors such as healthcare. However, LLMs are limited by their training data which is often outdated, the tendency to generate inaccurate (\"hallucinated\") content and a lack of transparency in the content they generate. To address these limitations, retrieval augmented generation (RAG) grounds the responses of LLMs by exposing them to external knowledge sources. However, in the healthcare domain there is currently a lack of systematic understanding of which datasets, RAG methodologies and evaluation frameworks are available. This review aims to bridge this gap by assessing RAG-based approaches employed by LLMs in healthcare, focusing on the different steps of retrieval, augmentation and generation. Additionally, we identify the limitations, strengths and gaps in the existing literature. Our synthesis shows that 78.9% of studies used English datasets and 21.1% of the datasets are in Chinese. We find that a range of techniques are employed RAG-based LLMs in healthcare, including Naive RAG, Advanced RAG, and Modular RAG. Surprisingly, proprietary models such as GPT-3.5/4 are the mo",
+  "doi": "10.1371/journal.pdig.0000877",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 495,
+   "type": "review",
+   "venue": "PLOS Digital Health",
+   "oa_url": "https://doi.org/10.1371/journal.pdig.0000877",
+   "openalex_id": "https://openalex.org/W4411203672"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "The CosmoVerse White Paper: Addressing observational tensions in cosmology with systematics and fundamental physics",
+  "url": "https://doi.org/10.1016/j.dark.2025.101965",
+  "published": "2025-06-20",
+  "authors": [
+   "Eleonora Di Valentino",
+   "Jackson Levi Said",
+   "Adam G. Riess",
+   "A. Pollo",
+   "Vivian Poulin",
+   "Adrià Gómez-Valent",
+   "Amanda Weltman",
+   "A. Palmese",
+   "Caroline D. Huang",
+   "Carsten van de Bruck"
+  ],
+  "summary": "The standard model of cosmology has provided a good phenomenological description of a wide range of observations both at astrophysical and cosmological scales for several decades. This concordance model is constructed by a universal cosmological constant and supported by a matter sector described by the standard model of particle physics and a cold dark matter contribution, as well as very early-time inflationary physics, and underpinned by gravitation through general relativity. There have always been open questions about the soundness of the foundations of the standard model. However, recent years have shown that there may also be questions from the observational sector with the emergence of differences between certain cosmological probes. In this White Paper, we identify the key objectives that need to be addressed over the coming decade together with the core science projects that aim to meet these challenges. These discordances primarily rest on the divergence in the measurement of core cosmological parameters with varying levels of statistical confidence. These possible statistical tensions may be partially accounted for by systematics in various measurements or cosmological ",
+  "doi": "10.1016/j.dark.2025.101965",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 754,
+   "type": "article",
+   "venue": "Physics of the Dark Universe",
+   "oa_url": "https://doi.org/10.1016/j.dark.2025.101965",
+   "openalex_id": "https://openalex.org/W4411476267"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Hierarchical Reasoning Model",
+  "url": "https://doi.org/10.48550/arxiv.2506.21734",
+  "published": "2025-06-26",
+  "authors": [
+   "Wang, Guan",
+   "Li Jin",
+   "Yu-Hao P. Sun",
+   "Xing Chen",
+   "Changling Liu",
+   "Yue Ping Wu",
+   "Lu, Meng",
+   "Sen Song",
+   "Yasin Abbasi Yadkori"
+  ],
+  "summary": "Reasoning, the process of devising and executing complex goal-oriented action sequences, remains a critical challenge in AI. Current large language models (LLMs) primarily employ Chain-of-Thought (CoT) techniques, which suffer from brittle task decomposition, extensive data requirements, and high latency. Inspired by the hierarchical and multi-timescale processing in the human brain, we propose the Hierarchical Reasoning Model (HRM), a novel recurrent architecture that attains significant computational depth while maintaining both training stability and efficiency. HRM executes sequential reasoning tasks in a single forward pass without explicit supervision of the intermediate process, through two interdependent recurrent modules: a high-level module responsible for slow, abstract planning, and a low-level module handling rapid, detailed computations. With only 27 million parameters, HRM achieves exceptional performance on complex reasoning tasks using only 1000 training samples. The model operates without pre-training or CoT data, yet achieves nearly perfect performance on challenging tasks including complex Sudoku puzzles and optimal path finding in large mazes. Furthermore, HRM ",
+  "doi": "10.48550/arxiv.2506.21734",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 310,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2506.21734",
+   "openalex_id": "https://openalex.org/W4417156095"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Random unitaries in extremely low depth",
+  "url": "https://doi.org/10.1126/science.adv8590",
+  "published": "2025-07-03",
+  "authors": [
+   "Thomas Schuster",
+   "Jonas Haferkamp",
+   "Hsin-Yuan Huang"
+  ],
+  "summary": "Random unitaries are central to quantum technologies and the study of complex quantum many-body physics. However, existing protocols for generating random unitaries require long evolution times and deep circuits. In this work, we prove that local quantum circuits can form random unitaries in extremely low depth on any geometry. These shallow circuits have low complexity and create only short-range correlations, yet are indistinguishable from random unitaries with exponential complexity. This finding contrasts sharply with classical systems, in which a long evolution time is required to appear random. Our results have widespread applications across quantum science, from device benchmarking to quantum advantages. Moreover, they reveal that fundamental physical properties-including evolution time, causal structure, and phases of matter-are provably hard to learn.",
+  "doi": "10.1126/science.adv8590",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 304,
+   "type": "article",
+   "venue": "Science",
+   "oa_url": "https://arxiv.org/pdf/2407.07754",
+   "openalex_id": "https://openalex.org/W4411983890"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Toward large reasoning models: A survey of reinforced reasoning with large language models",
+  "url": "https://doi.org/10.1016/j.patter.2025.101370",
+  "published": "2025-10-01",
+  "authors": [
+   "Fengli Xu",
+   "Qianyue Hao",
+   "Changhui Shao",
+   "Zefang Zong",
+   "Yu Li",
+   "Jingwei Wang",
+   "Yunke Zhang",
+   "Jing‐Yi Wang",
+   "Xiaochong Lan",
+   "Jiahui Gong"
+  ],
+  "summary": "Language has long been an essential tool for human reasoning. The rise of large language models (LLMs) has led to research on their application in complex reasoning tasks. Researchers are exploring the concept of \"thought,\" which represents intermediate reasoning steps, allowing LLMs to emulate humanlike reasoning processes. Recent work has applied reinforcement learning (RL) to train LLMs by searching for high-quality reasoning trajectories through trial-and-error exploration. In parallel, studies also demonstrate that allowing LLMs to \"think\" with longer chains of intermediate tokens at test time can also substantially improve reasoning accuracy. The combination of training and test-time advancements outlines a path toward large reasoning models. This survey reviews recent progress in LLM reasoning. It covers foundational concepts behind LLMs and the key technical components that contribute to the development of large reasoning models, and it highlights popular open-source projects for building these models. The survey concludes by discussing ongoing challenges and future research directions in this field.",
+  "doi": "10.1016/j.patter.2025.101370",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 665,
+   "type": "review",
+   "venue": "Patterns",
+   "oa_url": "https://www.cell.com/patterns/pdf/S2666-3899(25)00218-1.pdf",
+   "openalex_id": "https://openalex.org/W4415070954"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Large Language Models for Education: A survey and outlook",
+  "url": "https://doi.org/10.1109/msp.2025.3594309",
+  "published": "2025-11-01",
+  "authors": [
+   "Shen Wang",
+   "Tianlong Xu",
+   "Hang Li",
+   "Chaoli Zhang",
+   "Joleen Liang",
+   "Jiliang Tang",
+   "Philip S. Yu",
+   "Qingsong Wen"
+  ],
+  "summary": "The advent of large language models (LLMs) has ushered in a new era of possibilities in the realm of education. This survey article summarizes recent progress in the application of LLMs in educational settings from multiple perspectives, including student and teacher assistance, adaptive learning, and commercial tools. Additionally, it systematically reviews technological advancements in each area, compiles related datasets and benchmarks, and identifies the risks and challenges associated with deploying LLMs in education. Furthermore, the article outlines future research opportunities, highlighting promising directions. This article aims to provide a comprehensive technological overview for educators, researchers, and policy makers to harness the power of LLMs, revolutionize educational practices, and foster a more effective personalized learning environment.",
+  "doi": "10.1109/msp.2025.3594309",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 580,
+   "type": "article",
+   "venue": "IEEE Signal Processing Magazine",
+   "oa_url": "https://arxiv.org/pdf/2403.18105",
+   "openalex_id": "https://openalex.org/W7125975657"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "AI Alignment: A Contemporary Survey",
+  "url": "https://doi.org/10.1145/3770749",
+  "published": "2025-11-21",
+  "authors": [
+   "Jiaming Ji",
+   "Tianyi Qiu",
+   "Boyuan Chen",
+   "Jiayi Zhou",
+   "Borong Zhang",
+   "Donghai Hong",
+   "Hantao Lou",
+   "Kaile Wang",
+   "Yawen Duan",
+   "Zhonghao He"
+  ],
+  "summary": "AI alignment aims to make AI systems behave in line with human intentions and values. As AI systems grow more capable, so do risks from misalignment. To provide a comprehensive and up-to-date overview of the alignment field, in this survey, we delve into the core concepts, methodology, and practice of alignment. First, we identify four principles as the key objectives of AI alignment: Robustness, Interpretability, Controllability, and Ethicality (RICE). Guided by these four principles, we outline the landscape of current alignment research and decompose them into two key components: forward alignment and backward alignment. The former aims to make AI systems aligned via alignment training, while the latter aims to gain evidence about the systems’ alignment and govern them appropriately to avoid exacerbating misalignment risks. On forward alignment, we discuss techniques for learning from feedback and learning under the distribution shift. Specifically, we survey traditional preference modeling methods and reinforcement learning from human feedback and further discuss potential frameworks to reach scalable oversight for tasks where effective human oversight is hard to obtain. Within",
+  "doi": "10.1145/3770749",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 822,
+   "type": "article",
+   "venue": "ACM Computing Surveys",
+   "oa_url": "https://arxiv.org/pdf/2310.19852",
+   "openalex_id": "https://openalex.org/W4415207023"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "From System 1 to System 2: A Survey of Reasoning Large Language Models",
+  "url": "https://doi.org/10.1109/tpami.2025.3637037",
+  "published": "2025-11-25",
+  "authors": [
+   "Duzhen Zhang",
+   "Zhongzhi Li",
+   "Ming-Liang Zhang",
+   "Jiaxin Zhang",
+   "Zengyan Liu",
+   "Yuxuan Yao",
+   "Haotian Xu",
+   "Junhao Zheng",
+   "Xiuyi Chen",
+   "Yingying Zhang"
+  ],
+  "summary": "Achieving human-level intelligence requires refining the transition from the fast, intuitive System 1 to the slower, more deliberate System 2 reasoning. While System 1 excels in quick, heuristic decisions, System 2 relies on logical reasoning for more accurate judgments and reduced biases. Foundational Large Language Models (LLMs) excel at fast decision-making but lack the depth for complex reasoning, as they have not yet fully embraced the step-by-step analysis characteristic of true System 2 thinking. Recently, reasoning LLMs like OpenAI's o1/o3 and DeepSeek's R1 have demonstrated expert-level performance in fields such as mathematics and coding, closely mimicking the deliberate reasoning of System 2 and showcasing human-like cognitive abilities. This survey begins with a brief overview of the progress in foundational LLMs and the early development of System 2 technologies, exploring how their combination has paved the way for reasoning LLMs. Next, we discuss how to construct reasoning LLMs, trace the evolution of various reasoning models, and examine the core methods that enable advanced reasoning behind them. Additionally, we provide an overview of reasoning benchmarks, offerin",
+  "doi": "10.1109/tpami.2025.3637037",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 631,
+   "type": "review",
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "oa_url": "https://arxiv.org/pdf/2502.17419",
+   "openalex_id": "https://openalex.org/W4416649973"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Olmo 3",
+  "url": "https://doi.org/10.48550/arxiv.2512.13961",
+  "published": "2025-12-15",
+  "authors": [
+   "Team OLMo",
+   ":",
+   "Allyson Ettinger",
+   "Amanda Bertsch",
+   "Bailey Kuehl",
+   "Graham, David",
+   "David Heineman",
+   "Dirk Groeneveld",
+   "Faeze Brahman",
+   "Finbarr Timbers"
+  ],
+  "summary": "We introduce Olmo 3, a family of state-of-the-art, fully-open language models at the 7B and 32B parameter scales. Olmo 3 model construction targets long-context reasoning, function calling, coding, instruction following, general chat, and knowledge recall. This release includes the entire model flow, i.e., the full lifecycle of the family of models, including every stage, checkpoint, data point, and dependency used to build it. Our flagship model, Olmo 3 Think 32B, is the strongest fully-open thinking model released to-date.",
+  "doi": "10.48550/arxiv.2512.13961",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 659,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2512.13961",
+   "openalex_id": "https://openalex.org/W4417465430"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "The Landscape of Agentic Reinforcement Learning for LLMs: A Survey",
+  "url": "https://doi.org/10.48550/arxiv.2509.02547",
+  "published": "2026-01-01",
+  "authors": [
+   "Guibin Zhang",
+   "Hejia Geng",
+   "Xiaohang Yu",
+   "Zhenfei Yin",
+   "Zhang, Zaibin",
+   "Tan, Zelin",
+   "Heng Zhou",
+   "Zhongzhi Li",
+   "Xiangyuan Xue",
+   "Yijiang Li"
+  ],
+  "summary": "The emergence of agentic reinforcement learning (Agentic RL) marks a paradigm shift from conventional reinforcement learning applied to large language models (LLM RL), reframing LLMs from passive sequence generators into autonomous, decision-making agents embedded in complex, dynamic worlds. This survey formalizes this conceptual shift by contrasting the degenerate single-step Markov Decision Processes (MDPs) of LLM-RL with the temporally extended, partially observable Markov decision processes (POMDPs) that define Agentic RL. Building on this foundation, we propose a comprehensive twofold taxonomy: one organized around core agentic capabilities, including planning, tool use, memory, reasoning, self-improvement, and perception, and the other around their applications across diverse task domains. Central to our thesis is that reinforcement learning serves as the critical mechanism for transforming these capabilities from static, heuristic modules into adaptive, robust agentic behavior. To support and accelerate future research, we consolidate the landscape of open-source environments, benchmarks, and frameworks into a practical compendium. By synthesizing over five hundred recent wo",
+  "doi": "10.48550/arxiv.2509.02547",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 318,
+   "type": "article",
+   "venue": "Transactions on machine learning research",
+   "oa_url": "https://openreview.net/forum?id=RY19y2RI1O",
+   "openalex_id": "https://openalex.org/W4416711932"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Retrieval-Augmented Generation for AI-Generated Content: A Survey",
+  "url": "https://doi.org/10.1007/s41019-025-00335-5",
+  "published": "2026-01-02",
+  "authors": [
+   "Penghao Zhao",
+   "Hailin Zhang",
+   "Qinhan Yu",
+   "Zhengren Wang",
+   "Yunteng Geng",
+   "Fangcheng Fu",
+   "Ling Yang",
+   "Wentao Zhang",
+   "Jie Jiang",
+   "Bin Cui"
+  ],
+  "summary": "Advancements in model algorithms, the growth of foundational models, and access to high-quality datasets have propelled the evolution of Artificial Intelligence Generated Content (AIGC). Despite its notable successes, AIGC still faces hurdles such as updating knowledge, handling long-tail data, mitigating data leakage, and managing high training and inference costs. Retrieval-augmented generation (RAG) has recently emerged as a paradigm to address such challenges. In particular, RAG introduces the information retrieval process, which enhances the generation process by retrieving relevant objects from available data stores, leading to higher accuracy and better robustness. In this paper, we comprehensively review existing efforts that integrate RAG techniques into AIGC scenarios. We first classify RAG foundations according to how the retriever augments the generator, distilling the fundamental abstractions of the augmentation methodologies for various retrievers and generators. This unified perspective encompasses all RAG scenarios, illuminating advancements and pivotal technologies that help with potential future progress. We also summarize additional enhancement methods for RAG, f",
+  "doi": "10.1007/s41019-025-00335-5",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 1020,
+   "type": "article",
+   "venue": "Data Science and Engineering",
+   "oa_url": "https://doi.org/10.1007/s41019-025-00335-5",
+   "openalex_id": "https://openalex.org/W7118085507"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Jailbreak and Guard Aligned Language Models With Only Few In-Context Demonstrations",
+  "url": "https://doi.org/10.1109/tpami.2026.3660147",
+  "published": "2026-02-02",
+  "authors": [
+   "Zeming Wei",
+   "Yue Wang",
+   "Ang Li",
+   "Yichuan Mo",
+   "Yisen Wang"
+  ],
+  "summary": "Large Language Models (LLMs) have demonstrated remarkable success across diverse applications, yet their susceptibility to malicious exploitation remains a critical challenge. Notably, LLMs are known to be vulnerable to jailbreaking attacks, where adversaries craft malicious inputs to induce harmful or unethical outputs. In this paper, motivated by the unique effectiveness and scalability of In-Context Learning (ICL) in LLMs, we explore its potential to modulate the safety alignment of LLMs. Specifically, we propose the In-Context Attack (ICA), which employs harmful demonstrations to subvert LLMs' safety, and the In-Context Defense (ICD), which bolsters their resilience through examples that demonstrate refusal to produce harmful responses. By adjusting the distribution of safety in LLM outputs through adversarial demonstrations, our proposed in-context attack and defense facilitate effective manipulation of their alignment. We first provide theoretical insights to illustrate how minimal in-context demonstrations can efficiently alter safety alignment. Empirically, we validate ICA and ICD across multiple models, datasets, and attack baselines, showing their efficacy and scalability",
+  "doi": "10.1109/tpami.2026.3660147",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 580,
+   "type": "article",
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "oa_url": "https://arxiv.org/pdf/2310.06387",
+   "openalex_id": "https://openalex.org/W7127179963"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "jackcloudman/Leanstral-2603-GGUF",
+  "url": "https://huggingface.co/jackcloudman/Leanstral-2603-GGUF",
+  "published": "2026-03-17",
+  "authors": [
+   "jackcloudman"
+  ],
+  "summary": "model · - · indirme 406 · beğeni 10 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 406,
+   "likes": 10,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Meta-Harness: End-to-End Optimization of Model Harnesses",
+  "url": "https://doi.org/10.48550/arxiv.2603.28052",
+  "published": "2026-03-30",
+  "authors": [
+   "Yoonho Lee",
+   "Roshen Nair",
+   "Qizheng Zhang",
+   "Kangwook Lee",
+   "Omar Khattab",
+   "Chelsea Finn"
+  ],
+  "summary": "The performance of large language model (LLM) systems depends not only on model weights, but also on their harness: the code that determines what information to store, retrieve, and present to the model. Yet harnesses are still designed largely by hand, and existing text optimizers are poorly matched to this setting because they compress feedback too aggressively. We introduce Meta-Harness, an outer-loop system that searches over harness code for LLM applications. It uses an agentic proposer that accesses the source code, scores, and execution traces of all prior candidates through a filesystem. On online text classification, Meta-Harness improves over a state-of-the-art context management system by 7.7 points while using 4x fewer context tokens. On retrieval-augmented math reasoning, a single discovered harness improves accuracy on 200 IMO-level problems by 4.7 points on average across five held-out models. On agentic coding, discovered harnesses surpass the best hand-engineered baselines on TerminalBench-2. Together, these results show that richer access to prior experience can enable automated harness engineering.",
+  "doi": "10.48550/arxiv.2603.28052",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 465,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2603.28052",
+   "openalex_id": "https://openalex.org/W7147383744"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Towards reasoning era: a survey of long chain-of-thought for reasoning large language models",
+  "url": "https://doi.org/10.1007/s11432-025-4665-8",
+  "published": "2026-05-12",
+  "authors": [
+   "Qiguang Chen",
+   "Libo Qin",
+   "Jinhao Liu",
+   "Dengyun Peng",
+   "Jiannan Guan",
+   "Peng Wang",
+   "Mengkang Hu",
+   "Yu Zhou",
+   "Te Gao",
+   "Wanxiang Che"
+  ],
+  "summary": "Recent advancements in reasoning with large language models (RLLMs), such as OpenAI-o1 and DeepSeek-R1, have demonstrated their impressive capabilities in complex domains like mathematics and coding. A central factor in their success lies in the application of long chain-of-thought (Long CoT) characteristics, which enhance reasoning abilities and enable the solution of intricate problems. However, despite these developments, a comprehensive survey on Long CoT is still lacking, limiting our understanding of its distinctions from traditional short chain-of-thought (Short CoT) and complicating ongoing debates on issues like “overthinking” and “inference-time scaling”. This survey seeks to fill this gap by offering a unified perspective on Long CoT. Specifically, (1) we first distinguish Long CoT from Short CoT and introduce a novel taxonomy to categorize current reasoning paradigms. (2) Next, we explore the key characteristics of Long CoT: deep reasoning, extensive exploration, and feasible reflection, which enable models to handle more complex tasks and produce more efficient, coherent outcomes compared to the shallower Short CoT. (3) We then investigate key phenomena such as the eme",
+  "doi": "10.1007/s11432-025-4665-8",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 655,
+   "type": "article",
+   "venue": "Science China Information Sciences",
+   "oa_url": "https://doi.org/10.1007/s11432-025-4665-8",
+   "openalex_id": "https://openalex.org/W4416031380"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "jinreiyu/Bonsai-REDUX2-GGUF-Q4_K_M-BLANK-PRIMED-V5-LeanV2-gguf",
+  "url": "https://huggingface.co/jinreiyu/Bonsai-REDUX2-GGUF-Q4_K_M-BLANK-PRIMED-V5-LeanV2-gguf",
+  "published": "2026-05-20",
+  "authors": [
+   "jinreiyu"
+  ],
+  "summary": "model · text-generation · indirme 682 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 682,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "kleinnner/article-theorem-proving",
+  "url": "https://huggingface.co/datasets/kleinnner/article-theorem-proving",
+  "published": "2026-06-25",
+  "authors": [
+   "kleinnner"
+  ],
+  "summary": "dataset · - · indirme 22 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 22,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "Anticloud/article-theorem-proving",
+  "url": "https://huggingface.co/datasets/Anticloud/article-theorem-proving",
+  "published": "2026-06-25",
+  "authors": [
+   "Anticloud"
+  ],
+  "summary": "dataset · - · indirme 11 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 11,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mistralai/Leanstral-1.5-119B-A6B",
+  "url": "https://huggingface.co/mistralai/Leanstral-1.5-119B-A6B",
+  "published": "2026-07-01",
+  "authors": [
+   "mistralai"
+  ],
+  "summary": "model · - · indirme 799 · beğeni 237 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 799,
+   "likes": 237,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "GZGavinZhao/Leanstral-1.5-119B-A6B-GGUF",
+  "url": "https://huggingface.co/GZGavinZhao/Leanstral-1.5-119B-A6B-GGUF",
+  "published": "2026-07-04",
+  "authors": [
+   "GZGavinZhao"
+  ],
+  "summary": "model · - · indirme 10697 · beğeni 7 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 10697,
+   "likes": 7,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "kingjones777/Ornith-1.5-35B-A3B-ROCmFP4-STRIX-LEAN-GGUF",
+  "url": "https://huggingface.co/kingjones777/Ornith-1.5-35B-A3B-ROCmFP4-STRIX-LEAN-GGUF",
+  "published": "2026-08-20",
+  "authors": [
+   "kingjones777"
+  ],
+  "summary": "model · image-text-to-text · indirme 446 · beğeni 3 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 446,
+   "likes": 3,
+   "pipeline_tag": "image-text-to-text",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Lingshu: Generalist Foundation Model for Unified Multimodal Medical Understanding and Reasoning",
+  "url": "https://doi.org/10.1109/tpami.2026.3730310",
+  "published": "2026-09-02",
+  "authors": [
+   "Weiwen Xu",
+   "Hou Pong Chan",
+   "Long Li",
+   "Mahani Aljunied",
+   "Ruifeng Yuan",
+   "Jianyu Wang",
+   "Chenghao Xiao",
+   "陈贵珍",
+   "Chaoqun Liu",
+   "Zhaodonghui Li"
+  ],
+  "summary": "Multimodal Large Language Models (MLLMs) excel at understanding generic visual content, such as landscapes, objects, and events, thanks to extensive datasets and advanced training regimes. However, their effectiveness in medical applications remains limited due to the inherent discrepancies between data and tasks in medical scenarios and those in the general domain. Existing medical MLLMs face the following critical deficiencies: 1) inadequate coverage of medical knowledge beyond imaging; 2) elevated propensity for hallucinations due to suboptimal data curation; and 3) limited reasoning capacity tailored to complex medical tasks. To address these challenges, we first propose a comprehensive data-curation procedure that 1) efficiently acquires rich medical knowledge data not only from medical imaging but also from extensive medical texts and general domain data; and 2) synthesizes high-quality medical captions, visual question answering, and reasoning samples. Leveraging the curated data, we build a multimodal dataset imbued with extensive medical knowledge and develop our medical-specialized MLLM, Lingshu-Med, which undergoes multi-stage training to embed the medical expertise and ",
+  "doi": "10.1109/tpami.2026.3730310",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 377,
+   "type": "article",
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "oa_url": "https://arxiv.org/pdf/2506.07044",
+   "openalex_id": "https://openalex.org/W7206206818"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "kingjones777/Qwen3.8-Flash-Next-Uncensored-ROCmFP4-STRIX_LEAN-imatrix-GGUF",
+  "url": "https://huggingface.co/kingjones777/Qwen3.8-Flash-Next-Uncensored-ROCmFP4-STRIX_LEAN-imatrix-GGUF",
+  "published": "2026-09-16",
+  "authors": [
+   "kingjones777"
+  ],
+  "summary": "model · text-generation · indirme 593 · beğeni 2 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 593,
+   "likes": 2,
+   "pipeline_tag": "text-generation",
+   "license": "other"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "EPFL-LARA/lean-feedback-qwen3-4b",
+  "url": "https://huggingface.co/EPFL-LARA/lean-feedback-qwen3-4b",
+  "published": "2026-10-15",
+  "authors": [
+   "EPFL-LARA"
+  ],
+  "summary": "model · text-generation · indirme 753 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 753,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/PyRUA-Lean-Coder-v0.1-4B-GGUF",
+  "url": "https://huggingface.co/mradermacher/PyRUA-Lean-Coder-v0.1-4B-GGUF",
+  "published": "2026-10-15",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · robotics · indirme 607 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 607,
+   "likes": 0,
+   "pipeline_tag": "robotics",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "EPFL-LARA/lean-standard-prover-qwen3-8b-sft",
+  "url": "https://huggingface.co/EPFL-LARA/lean-standard-prover-qwen3-8b-sft",
+  "published": "2026-10-16",
+  "authors": [
+   "EPFL-LARA"
+  ],
+  "summary": "model · text-generation · indirme 1734 · beğeni 1 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 1734,
+   "likes": 1,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "EPFL-LARA/lean-world-model-qwen3-8b-grpo",
+  "url": "https://huggingface.co/EPFL-LARA/lean-world-model-qwen3-8b-grpo",
+  "published": "2026-10-16",
+  "authors": [
+   "EPFL-LARA"
+  ],
+  "summary": "model · text-generation · indirme 1088 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 1088,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "EPFL-LARA/lean-standard-prover-qwen3-8b-grpo",
+  "url": "https://huggingface.co/EPFL-LARA/lean-standard-prover-qwen3-8b-grpo",
+  "published": "2026-10-16",
+  "authors": [
+   "EPFL-LARA"
+  ],
+  "summary": "model · text-generation · indirme 896 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 896,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "EPFL-LARA/lean-world-model-qwen3-4b-grpo",
+  "url": "https://huggingface.co/EPFL-LARA/lean-world-model-qwen3-4b-grpo",
+  "published": "2026-10-16",
+  "authors": [
+   "EPFL-LARA"
+  ],
+  "summary": "model · text-generation · indirme 829 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 829,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "EPFL-LARA/lean-standard-prover-qwen3-8b-reasoning-grpo",
+  "url": "https://huggingface.co/EPFL-LARA/lean-standard-prover-qwen3-8b-reasoning-grpo",
+  "published": "2026-10-16",
+  "authors": [
+   "EPFL-LARA"
+  ],
+  "summary": "model · text-generation · indirme 824 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 824,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "EPFL-LARA/lean-world-model-qwen3-8b-reasoning-grpo",
+  "url": "https://huggingface.co/EPFL-LARA/lean-world-model-qwen3-8b-reasoning-grpo",
+  "published": "2026-10-16",
+  "authors": [
+   "EPFL-LARA"
+  ],
+  "summary": "model · text-generation · indirme 820 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 820,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "EPFL-LARA/lean-world-model-qwen3-8b-sft",
+  "url": "https://huggingface.co/EPFL-LARA/lean-world-model-qwen3-8b-sft",
+  "published": "2026-10-16",
+  "authors": [
+   "EPFL-LARA"
+  ],
+  "summary": "model · text-generation · indirme 801 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 801,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/lean-standard-prover-qwen3-8b-reasoning-grpo-GGUF",
+  "url": "https://huggingface.co/mradermacher/lean-standard-prover-qwen3-8b-reasoning-grpo-GGUF",
+  "published": "2026-10-17",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 788 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 788,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "elisepaul/Qwen3.8-Flash-Next-NVFP4-Coder-Lean",
+  "url": "https://huggingface.co/elisepaul/Qwen3.8-Flash-Next-NVFP4-Coder-Lean",
+  "published": "2026-10-24",
+  "authors": [
+   "elisepaul"
+  ],
+  "summary": "model · text-generation · indirme 788 · beğeni 1 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 788,
+   "likes": 1,
+   "pipeline_tag": "text-generation",
+   "license": "other"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "leonmodal/arb-theorem-proving-data",
+  "url": "https://huggingface.co/datasets/leonmodal/arb-theorem-proving-data",
+  "published": "2026-10-27",
+  "authors": [
+   "leonmodal"
+  ],
+  "summary": "dataset · - · indirme 83 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 83,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "Mihai-LeanZero/Qwen3.8-Flash-Next-oQ4e-DWQ-LeanZero",
+  "url": "https://huggingface.co/Mihai-LeanZero/Qwen3.8-Flash-Next-oQ4e-DWQ-LeanZero",
+  "published": "2026-11-04",
+  "authors": [
+   "Mihai-LeanZero"
+  ],
+  "summary": "model · image-text-to-text · indirme 535 · beğeni 1 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 535,
+   "likes": 1,
+   "pipeline_tag": "image-text-to-text",
+   "license": "other"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DS-49-06 — Magnitudes de mesofauna, microfauna y descomposición · Dataset de «La red subterránea»",
+  "url": "https://zenodo.org/records/24693300",
+  "published": "2026-11-21",
+  "authors": [
+   "Lucas Mateo Tabares Franco",
+   "Julián Andrés Jaramillo Ospina",
+   "Juan Carlos Velásquez Franco"
+  ],
+  "summary": "9 magnitudes: colémbolos y dispersión de micorriza, densidades de mesofauna amazónica, enquitréidos, y los metaanálisis del efecto de la fauna sobre la descomposición global y por bioma. Dataset cosechado del Anexo B (libro mayor de magnitudes) del libro «La red subterránea — Micorrizas, lombrices y la fauna que sostiene el suelo» (Editorial Tabares Franco, DOI del libro: 10.5281/zenodo.24417677). Cada fila conserva la etiqueta de evidencia y la marca de fuente débil del propio libro. Incluye el diccionario de variables. Editorial Tabares Franco — lectura y catálogo completo: https://lucasmateo.cloud/libro/la-red-subterranea",
+  "doi": "10.5281/zenodo.24693300",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 12,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DS-49-05 — Magnitudes de artrópodos, coprófagos y descomposición de hojarasca · Dataset de «La red subterránea»",
+  "url": "https://zenodo.org/records/24693299",
+  "published": "2026-11-21",
+  "authors": [
+   "Lucas Mateo Tabares Franco",
+   "Julián Andrés Jaramillo Ospina",
+   "Juan Carlos Velásquez Franco"
+  ],
+  "summary": "9 magnitudes: efecto de artrópodos sobre hojarasca no foliar, carábidos y remoción de semillas, servicios de coprófagos (remoción, N enterrado, valor económico), milpiés y descomposición, y coprolitos en ladera. Dataset cosechado del Anexo B (libro mayor de magnitudes) del libro «La red subterránea — Micorrizas, lombrices y la fauna que sostiene el suelo» (Editorial Tabares Franco, DOI del libro: 10.5281/zenodo.24417677). Cada fila conserva la etiqueta de evidencia y la marca de fuente débil del propio libro. Incluye el diccionario de variables. Editorial Tabares Franco — lectura y catálogo completo: https://lucasmateo.cloud/libro/la-red-subterranea",
+  "doi": "10.5281/zenodo.24693299",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 8,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "zhy936/Qwen3.8-27B-Abliterated-HiFi-LeanReasoning-GGUF",
+  "url": "https://huggingface.co/zhy936/Qwen3.8-27B-Abliterated-HiFi-LeanReasoning-GGUF",
+  "published": "2026-11-29",
+  "authors": [
+   "zhy936"
+  ],
+  "summary": "model · text-generation · indirme 504 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 504,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
  }
 ]
