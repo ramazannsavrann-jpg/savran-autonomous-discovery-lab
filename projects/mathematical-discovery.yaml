@@ -25,3 +25,19 @@ queries:
   feeds:
     - 'https://www.quantamagazine.org/feed/'
 keywords: [theorem, proof, lean, conjecture, combinatorics, number theory, prime, formal, mathlib, discovery, search, funsearch, alphaevolve, integer sequence]
+competitors:   # rakip/alternatif; yalnız ölçülen veri (yıldız, sürüm, indirme) izlenir
+  - name: mathlib4
+    github: leanprover-community/mathlib4
+    note: Lean matematik kütüphanesi
+  - name: FunSearch
+    github: google-deepmind/funsearch
+    note: LLM ile program arama
+  - name: LeanDojo
+    github: lean-dojo/LeanDojo
+    note: Lean için ML araçları
+  - name: AlphaGeometry
+    github: google-deepmind/alphageometry
+    note: geometri ispatlayıcı
+  - name: DeepSeek-Prover-V2
+    huggingface: deepseek-ai/DeepSeek-Prover-V2-7B
+    note: Lean ispat modeli

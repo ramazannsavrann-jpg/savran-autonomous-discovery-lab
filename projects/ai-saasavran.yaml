@@ -29,3 +29,22 @@ queries:
     - 'https://deepmind.google/blog/rss.xml'
     - 'https://research.google/blog/rss/'
 keywords: [generative engine optimization, geo, llm, search, recommendation, brand, visibility, citation, factuality, hallucination, retrieval, perplexity, chatgpt, gemini, ranking]
+competitors:   # rakip/alternatif; yalnız ölçülen veri (yıldız, sürüm, indirme) izlenir
+  - name: LangChain
+    github: langchain-ai/langchain
+    note: LLM uygulama çatısı
+  - name: LlamaIndex
+    github: run-llama/llama_index
+    note: RAG/veri çatısı
+  - name: CrewAI
+    github: crewAIInc/crewAI
+    note: çok ajanlı çatı
+  - name: AutoGen
+    github: microsoft/autogen
+    note: çok ajanlı çatı
+  - name: n8n
+    github: n8n-io/n8n
+    note: iş akışı otomasyonu
+  - name: Qwen2.5-Coder
+    huggingface: Qwen/Qwen2.5-Coder-7B-Instruct
+    note: açık kod modeli

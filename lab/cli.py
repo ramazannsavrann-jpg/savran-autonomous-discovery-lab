@@ -12,6 +12,7 @@
   log-run --workflow W --status S --seconds N [--url U]   (GitHub Actions kaydı)
   istek-yeni <id> <url> [<url> ...] [--amac METİN]          istek dalı için istek dosyası
   istek-isle                                  bekleyen istekleri indir (GitHub Actions'ta çalışır)
+  competitors                                 rakip/alternatif teknolojilerin günlük ölçümü
 
 Çıkış kodları: 0 başarılı · 1 iş başarısız (deney/tarama/hipotez) · 2 reddedildi/geçersiz girdi.
 """
@@ -25,7 +26,7 @@ from pathlib import Path
 
 import yaml
 
-from lab import hypothesis, istek, report, research, sources
+from lab import competitors, hypothesis, istek, report, research, sources
 from lab.config import ConfigError, load
 from lab.experiments import runner
 
@@ -240,6 +241,20 @@ def cmd_istek_isle(lab, a) -> int:
     return rc
 
 
+def cmd_competitors(lab, a) -> int:
+    snap = competitors.snapshot(lab)
+    ok = [i for i in snap["items"] if not i.get("error")]
+    print(f"{snap['date']}: {len(ok)}/{len(snap['items'])} rakip ölçüldü · {snap['requests']} istek")
+    for i in ok:
+        print(f"  [{i['project']}] {i['name']}: ★{i.get('stars', '-')} · son sürüm {i.get('latest_release') or '-'}"
+              f" ({i.get('release_date') or '-'}) · son push {i.get('pushed_at') or '-'}"
+              + (f" · HF indirme {i['hf_downloads']}" if i.get("hf_downloads") is not None else "")
+              + (" · ARŞİVLENMİŞ" if i.get("archived") else ""))
+    for e in snap["errors"]:
+        print(f"  HATA {e['name']}: {e['error']}", file=sys.stderr)
+    return 1 if snap["items"] and not ok else 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     ap = argparse.ArgumentParser(prog="python -m lab", description="SAVRAN Autonomous Discovery Lab")
     ap.add_argument("--root", help="Laboratuvar kökü (varsayılan: config/lab.yaml bulunan üst klasör)")
@@ -295,6 +310,7 @@ def build_parser() -> argparse.ArgumentParser:
     iy.add_argument("--amac", default="")
     iy.set_defaults(fn=cmd_istek_yeni)
     sub.add_parser("istek-isle", help="Bekleyen istekleri indir").set_defaults(fn=cmd_istek_isle)
+    sub.add_parser("competitors", help="Rakip teknolojileri ölç").set_defaults(fn=cmd_competitors)
     return ap
 
 

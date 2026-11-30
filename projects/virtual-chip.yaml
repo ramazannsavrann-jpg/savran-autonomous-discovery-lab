@@ -30,3 +30,16 @@ queries:
     - 'https://www.nist.gov/news-events/news/rss.xml'
     - 'https://github.blog/changelog/feed/'
 keywords: [asic, rtl, verilog, systemverilog, accelerator, systolic, dataflow, sha-256, sha256, synthesis, yosys, openroad, fpga, microarchitecture, pipeline, ppa, hardware, eda, risc-v, design space exploration]
+competitors:   # rakip/alternatif; yalnız ölçülen veri (yıldız, sürüm, indirme) izlenir
+  - name: Yosys
+    github: YosysHQ/yosys
+    note: açık kaynak sentez
+  - name: OpenROAD
+    github: The-OpenROAD-Project/OpenROAD
+    note: açık kaynak RTL→GDS
+  - name: Verilator
+    github: verilator/verilator
+    note: açık kaynak simülatör
+  - name: cgminer
+    github: ckolivas/cgminer
+    note: SHA-256d madenci yazılımı (referans)

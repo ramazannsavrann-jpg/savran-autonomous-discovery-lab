@@ -1,6 +1,7 @@
 """Ayar ve proje tanımlarını yükler, doğrular."""
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -19,6 +20,7 @@ class Project:
     queries: dict
     keywords: list
     repo: str | None = None
+    competitors: list = field(default_factory=list)
 
 
 @dataclass
@@ -95,5 +97,14 @@ def _validate_project(d: dict, fname: str) -> Project:
             raise ConfigError(f"{fname}: '{k}' eksik")
     if fname != f"{d['id']}.yaml":
         raise ConfigError(f"{fname}: dosya adı id ile aynı olmalı ({d['id']}.yaml)")
+    comps = d.get("competitors") or []
+    if not isinstance(comps, list):
+        raise ConfigError(f"{fname}: competitors liste olmalı")
+    for c in comps:
+        if not isinstance(c, dict) or not c.get("name") or not (c.get("github") or c.get("huggingface")):
+            raise ConfigError(f"{fname}: rakip girdisinde name ve github/huggingface gerekli: {c!r}")
+        for key in ("github", "huggingface"):
+            if c.get(key) and not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", c[key]):
+                raise ConfigError(f"{fname}: geçersiz {key} adı: {c[key]!r}")
     return Project(id=d["id"], name=d["name"], goal=d["goal"].strip(), queries=d["queries"],
-                   keywords=[k.lower() for k in d["keywords"]], repo=d.get("repo"))
+                   keywords=[k.lower() for k in d["keywords"]], repo=d.get("repo"), competitors=comps)

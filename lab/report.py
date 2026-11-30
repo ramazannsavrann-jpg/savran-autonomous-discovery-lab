@@ -15,7 +15,7 @@ from pathlib import Path
 
 import yaml
 
-from lab import hypothesis
+from lab import competitors, hypothesis
 from lab.config import Lab
 
 WEEK_RE = re.compile(r"^(\d{4})-W(\d{2})$")
@@ -128,7 +128,9 @@ def collect(lab: Lab, week: str) -> dict:
         hyps.append({"id": doc.get("id", f.stem), "project": doc.get("project", "?"),
                      "status": doc.get("status", "?"), "evidence": doc.get("evidence_class", "?"),
                      "title": doc.get("title", "")})
+    comp = competitors.compare(lab, end, records)
     return {"week": week, "start": start, "end": end, "records": records, "experiments": experiments,
+            "competitors": comp,
             "failed": failed, "scans": scans, "runs": runs, "hypotheses": hyps,
             "hypothesis_errors": hypothesis.validate_all(lab)}
 
@@ -170,6 +172,25 @@ def render(lab: Lab, c: dict, top: int = 10) -> str:
             L.append(f"- [{_cell(r.get('title', '?'))}]({r.get('url', '')}) — {r.get('source')}, "
                      f"{r.get('reliability')}, {r.get('published') or 'tarih yok'}, "
                      f"puan {(r.get('projects') or {}).get(pid, 0)}")
+        L.append("")
+
+    L += ["## Rakip ve alternatif teknolojiler (ölçülen veri)", ""]
+    comp = c.get("competitors") or []
+    if not comp:
+        L += ["_Henüz rakip ölçümü yok (`python -m lab competitors`)._", ""]
+    else:
+        L += [f"Anlık görüntü: {comp[0]['snapshot']} · karşılaştırılan: {comp[0]['previous_snapshot'] or 'yok (ilk ölçüm)'}. "
+              "Anılma = bu haftanın kayıtlarında adı geçme sayısı.", "",
+              "| Proje | Teknoloji | ★ (Δ) | Son sürüm | Son push | HF indirme (Δ) | Anılma | Durum |",
+              "|---|---|---|---|---|---|---|---|"]
+        for r in sorted(comp, key=lambda r: (r["project"], -(r.get("stars") or 0))):
+            def dv(k):
+                v, d = r.get(k), r.get(f"{k}_delta")
+                return "-" if v is None else (f"{v} ({d:+})" if d is not None else str(v))
+            status = "HATA" if r.get("error") else ("arşivlenmiş" if r.get("archived") else "aktif")
+            L.append(f"| {r['project']} | {r['name']} | {dv('stars')} | {r.get('latest_release') or '-'} "
+                     f"{('(' + r['release_date'] + ')') if r.get('release_date') else ''} | {r.get('pushed_at') or '-'} | "
+                     f"{dv('hf_downloads')} | {r.get('mentions', 0)} | {status} |")
         L.append("")
 
     L += ["## Deneyler ve karşılaştırma (sınıf B: bu ortamda gerçek ölçüm)", ""]
