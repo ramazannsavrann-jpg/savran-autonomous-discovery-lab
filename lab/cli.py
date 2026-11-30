@@ -13,6 +13,7 @@
   istek-yeni <id> <url> [<url> ...] [--amac METİN]          istek dalı için istek dosyası
   istek-isle                                  bekleyen istekleri indir (GitHub Actions'ta çalışır)
   competitors                                 rakip/alternatif teknolojilerin günlük ölçümü
+  opportunities [--days 7] [--top 10] [--per-project 3]   algoritma fırsatları + deney önerileri
 
 Çıkış kodları: 0 başarılı · 1 iş başarısız (deney/tarama/hipotez) · 2 reddedildi/geçersiz girdi.
 """
@@ -26,7 +27,7 @@ from pathlib import Path
 
 import yaml
 
-from lab import competitors, hypothesis, istek, report, research, sources
+from lab import competitors, hypothesis, istek, opportunities, report, research, sources
 from lab.config import ConfigError, load
 from lab.experiments import runner
 
@@ -255,6 +256,21 @@ def cmd_competitors(lab, a) -> int:
     return 1 if snap["items"] and not ok else 0
 
 
+def cmd_opportunities(lab, a) -> int:
+    res = opportunities.find(lab, days=a.days, top=a.top)
+    for pid, items in res["projects"].items():
+        print(f"[{pid}] {len(items)} fırsat (sınıf E — dış iddia, doğrulanmadı)")
+        for o in items[:5]:
+            claims = ", ".join(f"{c['value']:g}{'×' if c['unit'] == 'x' else c['unit']} {c['metric']}"
+                               for c in o["claims"][:3])
+            print(f"  {o['score']:>5} · {(o['title'] or '')[:70]} · {claims or ', '.join(o['complexity'])}"
+                  f"{' · kod açık' if o['code_available'] else ''}")
+    written = opportunities.propose(lab, res, per_project=a.per_project)
+    print(f"{len(written)} yeni deney önerisi: " + ", ".join(p.stem for p in written) if written
+          else "Yeni deney önerisi yok (fırsatlar daha önce önerilmiş ya da nicel iddia yok).")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     ap = argparse.ArgumentParser(prog="python -m lab", description="SAVRAN Autonomous Discovery Lab")
     ap.add_argument("--root", help="Laboratuvar kökü (varsayılan: config/lab.yaml bulunan üst klasör)")
@@ -311,6 +327,11 @@ def build_parser() -> argparse.ArgumentParser:
     iy.set_defaults(fn=cmd_istek_yeni)
     sub.add_parser("istek-isle", help="Bekleyen istekleri indir").set_defaults(fn=cmd_istek_isle)
     sub.add_parser("competitors", help="Rakip teknolojileri ölç").set_defaults(fn=cmd_competitors)
+    op = sub.add_parser("opportunities", help="Algoritma fırsatları ve deney önerileri")
+    op.add_argument("--days", type=int, default=7)
+    op.add_argument("--top", type=int, default=10)
+    op.add_argument("--per-project", type=int, default=3)
+    op.set_defaults(fn=cmd_opportunities)
     return ap
 
 
