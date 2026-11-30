@@ -1,0 +1,33 @@
+{
+ "id": "EXP-20261130-171021-sha256d_software",
+ "experiment": "sha256d_software",
+ "project": "virtual-chip",
+ "params": {
+  "hashes": 200000
+ },
+ "fingerprint": "203c967192e1e67f",
+ "started": "2026-11-30T17:10:21+00:00",
+ "limits": {
+  "timeout_seconds": 60,
+  "memory_mb": 256
+ },
+ "environment": {
+  "python": "3.13.18",
+  "machine": "x86_64",
+  "system": "Linux",
+  "cpus": 2,
+  "runner": "local"
+ },
+ "status": "ok",
+ "metrics": {
+  "naive_hashes_per_s": 1178751,
+  "midstate_hashes_per_s": 1204034,
+  "midstate_speedup": 1.021,
+  "label": "SW"
+ },
+ "correct": true,
+ "notes": "genesis hash ve midstate eşdeğerliği kontrol edildi",
+ "wall_seconds": 0.3358,
+ "peak_rss_mb": 15.2,
+ "comparison": null
+}

@@ -1,0 +1,18 @@
+id: ai-saasavran
+name: AI SaaSavran
+repo: ramazannsavrann-jpg/ai-saasavran
+goal: >
+  Markaların ChatGPT, Gemini, Claude ve Perplexity cevaplarındaki görünürlüğünü ölçmek (GEO).
+  Ölçüm yöntemi, tutarlılık ve bilgi doğruluğu (TruthGuard) araştırması.
+queries:
+  arxiv:
+    - 'abs:"generative engine optimization"'
+    - 'abs:"brand" AND abs:"large language model" AND abs:recommendation'
+    - 'abs:"LLM" AND abs:"factuality" AND abs:"evaluation"'
+  crossref:
+    - generative engine optimization
+    - large language model product recommendation bias
+  github:
+    - 'generative engine optimization'
+    - 'llm brand visibility'
+keywords: [generative engine optimization, geo, llm, search, recommendation, brand, visibility, citation, factuality, hallucination, retrieval, perplexity, chatgpt, gemini, ranking]

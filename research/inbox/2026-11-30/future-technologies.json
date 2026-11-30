@@ -1,0 +1,665 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Vortex: Bridging Extreme Compression and Efficient LLM Inference",
+  "url": "https://arxiv.org/abs/2609.12208v1",
+  "published": "2026-09-10",
+  "authors": [
+   "Haoxuan Shan",
+   "Cong Guo",
+   "Bowen Duan",
+   "Chiyue Wei",
+   "Feng Cheng",
+   "Yuzhe Fu",
+   "Yintao He",
+   "Hai \"Helen\" Li",
+   "Yiran Chen"
+  ],
+  "summary": "Extreme compression techniques, including vector quantization (VQ) and input-dependent sparsity, can significantly reduce the memory footprint of large language models (LLMs). However, a key challenge remains in translating such compression into practical efficiency. On conventional systolic-array-based accelerators, VQ incurs high dequantization overhead, while the irregular patterns of input-dependent sparsity are difficult to exploit. In this study, we address these challenges with Vortex, an architecture compatible with systolic-array-based accelerators with minimal hardware overhead, bridging the gap between extreme compression and efficient inference. Vortex adopts a bi-flow execution strategy that efficiently supports vector-quantized models across both prefill and decoding workloads, and we further optimize it through systematic design space exploration. On the algorithm side, we propose codebook-wise contextual sparsity to align with VQ execution. Across end-to-end workloads, Vortex achieves $8.03\\times$--$23.7\\times$ speedup and $5.68\\times$--$12.5\\times$ energy reduction over state-of-the-art accelerators.",
+  "doi": null,
+  "arxiv_id": "2609.12208v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "future-technologies": 4,
+   "virtual-chip": 3
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "HippocamFLEX: FPGA Prototyping of Hippocampus-Inspired Architecture for Context-Aware Sequence Prediction",
+  "url": "https://arxiv.org/abs/2610.40932v1",
+  "published": "2026-10-29",
+  "authors": [
+   "Bhuvanesh S. Kayarabettu",
+   "Hamed Poursiami",
+   "Keiland Cooper",
+   "Babak Shahbaba",
+   "Norbert Fortin",
+   "Maryam Parsa",
+   "Akhilesh Jaiswal"
+  ],
+  "summary": "Unlike conventional architectures that treat memory as static pattern storage, the hippocampus organizes experience as ordered sequences and retrieves them through temporally compressed replay spanning prior, current, and anticipated states. This capacity of context-appropriate sequence prediction remains absent from conventional deep learning accelerators and existing neuromorphic fabrics. We present HippocamFLEX, a fully synthesizable digital implementation of these hippocampal computational principles, realized with SystemVerilog RTL on the AMD Zynq UltraScale+,XCZU9EG. The design maps the hippocampal trisynaptic pathway onto three pipeline stages: a Dentate Gyrus / Entorhinal Cortex (DG/EC) stage for hypervector proximity matching, a CA3 stage for context-gated recurrent sequence prediction with multi-phase temporal tagging, and a CA1 stage that integrates past, present, and predicted future events into a theta-sequence inspired output. While much brain-inspired hardware relies on analog mixed-signal design for energy efficiency, this work targets FPGA prototyping as a deliberate architectural choice: FPGAs offer rapid design-space exploration without tape-out cost, bit-exact d",
+  "doi": null,
+  "arxiv_id": "2610.40932v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "virtual-chip": 6,
+   "future-technologies": 4
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Crypto-RV: High-Efficiency FPGA-Based RISC-V Cryptographic Co-Processor for IoT Security",
+  "url": "https://arxiv.org/abs/2602.04415v1",
+  "published": "2026-02-04",
+  "authors": [
+   "Anh Kiet Pham",
+   "Van Truong Vo",
+   "Vu Trung Duong Le",
+   "Tuan Hai Vu",
+   "Hoai Luan Pham",
+   "Van Tinh Nguyen",
+   "Yasuhiko Nakashima"
+  ],
+  "summary": "Cryptographic operations are critical for securing IoT, edge computing, and autonomous systems. However, current RISC-V platforms lack efficient hardware support for comprehensive cryptographic algorithm families and post-quantum cryptography. This paper presents Crypto-RV, a RISC-V co-processor architecture that unifies support for SHA-256, SHA-512, SM3, SHA3-256, SHAKE-128, SHAKE-256 AES-128, HARAKA-256, and HARAKA-512 within a single 64-bit datapath. Crypto-RV introduces three key architectural innovations: a high-bandwidth internal buffer (128x64-bit), cryptography-specialized execution units with four-stage pipelined datapaths, and a double-buffering mechanism with adaptive scheduling optimized for large-hash. Implemented on Xilinx ZCU102 FPGA at 160 MHz with 0.851 W dynamic power, Crypto-RV achieves 165 times to 1,061 times speedup over baseline RISC-V cores, 5.8 times to 17.4 times better energy efficiency compared to powerful CPUs. The design occupies only 34,704 LUTs, 37,329 FFs, and 22 BRAMs demonstrating viability for high-performance, energy-efficient cryptographic processing in resource-constrained IoT environments.",
+  "doi": null,
+  "arxiv_id": "2602.04415v1",
+  "query": "abs:\"SHA-256\" AND abs:hardware",
+  "projects": {
+   "virtual-chip": 5,
+   "future-technologies": 3
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "LAAFD: LLM-based Agents for Accelerated FPGA Design",
+  "url": "https://arxiv.org/abs/2602.06085v1",
+  "published": "2026-02-04",
+  "authors": [
+   "Maxim Moraru",
+   "Kamalavasan Kamalakkannan",
+   "Jered Dominguez-Trujillo",
+   "Patrick Diehl",
+   "Atanu Barai",
+   "Julien Loiseau",
+   "Zachary Kent Baker",
+   "Howard Pritchard",
+   "Galen M Shipman"
+  ],
+  "summary": "FPGAs offer high performance, low latency, and energy efficiency for accelerated computing, yet adoption in scientific and edge settings is limited by the specialized hardware expertise required. High-level synthesis (HLS) boosts productivity over HDLs, but competitive designs still demand hardware-aware optimizations and careful dataflow design. We introduce LAAFD, an agentic workflow that uses large language models to translate general-purpose C++ into optimized Vitis HLS kernels. LAAFD automates key transfor mations: deep pipelining, vectorization, and dataflow partitioning and closes the loop with HLS co-simulation and synthesis feedback to verify correctness while iteratively improving execution time in cycles. Over a suite of 15 kernels representing common compute patterns in HPC, LAFFD achieves 99.9% geomean performance when compared to the hand tuned baseline for Vitis HLS. For stencil workloads, LAAFD matches the performance of SODA, a state-of-the-art DSL-based HLS code generator for stencil solvers, while yielding more readable kernels. These results suggest LAAFD substantially lowers the expertise barrier to FPGA acceleration without sacrificing efficiency.",
+  "doi": "10.1615/JMachLearnModelComput.2026064494",
+  "arxiv_id": "2602.06085v1",
+  "query": "abs:\"high-level synthesis\" AND abs:\"large language model\"",
+  "projects": {
+   "virtual-chip": 5,
+   "future-technologies": 3
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Kardashev scale Quantum Computing for Bitcoin Mining",
+  "url": "https://arxiv.org/abs/2603.25519v2",
+  "published": "2026-03-26",
+  "authors": [
+   "Pierre-Luc Dallaire-Demers",
+   "BTQ Technologies Team"
+  ],
+  "summary": "Bitcoin already faces a quantum threat through Shor attacks on elliptic-curve signatures. This paper isolates the other component that public discussion often conflates with it: mining. Grover's algorithm halves the exponent of brute-force search, promising a quadratic edge to any quantum miner of Bitcoin. Exactly how large that edge grows depends on fault-tolerant hardware. No prior study has costed that hardware end to end. We build an open-source estimator that sweeps the full attack surface: reversible oracles for double-SHA-256 mining and RIPEMD-based address preimages, surface-code factory sizing, fleet logistics under Nakamoto-consensus timing, and Kardashev-scale energy accounting. A parametric sweep over difficulty bits b, runtime caps, and target success probabilities reveals a sharp transition. At the most favourable partial-preimage setting (b = 32, 2^224 marked states), a superconducting surface-code fleet still requires about 10^8 physical qubits and about 10^4 MW. That load is comparable to a large national grid. Tightening to Bitcoin's January 2025 mainnet difficulty (b about 79) explodes the bill to about 10^23 qubits and about 10^25 W, approaching the Kardashev Ty",
+  "doi": null,
+  "arxiv_id": "2603.25519v2",
+  "query": "abs:\"SHA-256\" AND abs:hardware",
+  "projects": {
+   "future-technologies": 3,
+   "virtual-chip": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "HBQ: Hierarchical Scaling Block Quantization with Hardware-Efficiency-Aware Design for Accurate LLM Inference",
+  "url": "https://arxiv.org/abs/2609.00450v2",
+  "published": "2026-08-31",
+  "authors": [
+   "Chun-Ting Chen",
+   "Dongmin Han",
+   "Hangyeol Mun",
+   "Jake Hyun",
+   "Arnab Raha",
+   "Amit Agarwal",
+   "Mark Anders",
+   "Mohamed Abdelfattah",
+   "Jae-sun Seo"
+  ],
+  "summary": "Block Quantization (BQ) enables efficient LLM inference by quantizing both weights and activations, but its design space remains underexplored. Through hardware-accuracy design space exploration, we identify block size as a key trade-off: larger blocks improve hardware efficiency by amortizing dequantization and accumulation costs, but degrade accuracy. Motivated by this insight, we propose Hierarchical Block Quantization (HBQ), which combines large blocks with low-overhead significand (SIG) scaling for second-level quantization. SIG scaling effectively compensates for large-block quantization errors while accounting for distinct weight and activation distributions. HBQ-A achieves W4A16-level accuracy with W4A5 and lower area than NVFP4, while HBQ-E further reduces hardware cost by 17% while outperforming existing BQ methods in accuracy. We implement HBQ for weights, activations, and KV cache in a 28nm ASIC accelerator and introduce partial-sum BQ to reduce EMA energy. At comparable accuracy, HBQ achieves 2.3x/4.6x higher area/energy efficiency than state-of-the-art weight-only quantization and 1.6-3.3x lower system energy with 1.5-3x speedup over prior BQ methods. Our implementati",
+  "doi": null,
+  "arxiv_id": "2609.00450v2",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "virtual-chip": 5,
+   "future-technologies": 3
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "FlexPosit: Tunable Fractional Precision for LLM Inference Accelerators",
+  "url": "https://arxiv.org/abs/2609.04724v2",
+  "published": "2026-09-04",
+  "authors": [
+   "Yimin Gao",
+   "Liangtao Dai",
+   "Jun Yin",
+   "Xinfei Guo",
+   "Mircea Stan"
+  ],
+  "summary": "Large language models (LLMs) offer remarkable capabilities but impose prohibitive compute and energy costs. Quantization governs the trade-offs between accuracy and hardware efficiency across granularity and bit-width. Finer granularity (e.g., group-wise) provides high accuracy but incurs scaling and control overhead, while coarser granularity (e.g., channel-wise) has lower overhead but loses accuracy at low precision. Meanwhile, mixed-precision quantization exposes rich accuracy-efficiency trade-offs algorithmically, but existing LLM accelerators remain limited to discrete precision modes, leaving the fractional design space between them unexplored. FlexPosit bridges these gaps through co-design of Posit-based quantization and a precision-tunable bit-serial architecture. Algorithmically, FlexPosit employs distribution-aware quantization with hardware-aligned, sensitivity-guided mixed-precision allocation, leveraging the Posit format's tapered precision to achieve group-wise-like accuracy with channel-wise-like regularity. Architecturally, FlexPosit is a unified bit-serial systolic array with lightweight per-column decoders, unified Processing Elements (PEs), and a global precision",
+  "doi": null,
+  "arxiv_id": "2609.04724v2",
+  "query": "cat:cs.AR AND abs:\"systolic array\"",
+  "projects": {
+   "future-technologies": 3,
+   "virtual-chip": 3
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "TranSAGE: Automating Spatial Accelerator Generation for Large-Scale Transformer Models",
+  "url": "https://arxiv.org/abs/2610.32279v1",
+  "published": "2026-10-23",
+  "authors": [
+   "Chi Zhang",
+   "Yi Sun",
+   "Weichuang Zhang",
+   "Quan Chen",
+   "Jieru Zhao"
+  ],
+  "summary": "Large-scale Transformers have achieved remarkable success across NLP, computer vision, and robotics, but their growing computational and memory demands challenge efficient inference. Spatial accelerators offer advantages in on-chip bandwidth and energy efficiency, yet designing them for large models remains costly and time-consuming. Existing accelerator generators typically focus on single-operation support, overlooking the benefits of multi-operation pipelining, which limits throughput and energy efficiency. We propose TranSAGE, a compiler-based framework that jointly optimizes scheduling for large-scale Transformers under multi-operation pipelining and generates corresponding accelerator implementations. Our approach integrates a design space exploration (DSE) engine with multi-operation dataflow optimization and a dynamic programming-based graph partitioning algorithm to efficiently identify pipeline-friendly operation clusters and their optimal dataflow parameters. We further design spatial architecture primitives and lowering passes to automatically generate efficient RTL implementations. Evaluations on four representative LLMs demonstrate that TranSAGE achieves up to 2.41x h",
+  "doi": null,
+  "arxiv_id": "2610.32279v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "virtual-chip": 5,
+   "future-technologies": 3
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "TADA: Technology Aware DNN Accelerator Performance and Energy Estimator",
+  "url": "https://arxiv.org/abs/2611.00292v1",
+  "published": "2026-10-30",
+  "authors": [
+   "Tanvi Sharma",
+   "Surya Selvam",
+   "Anand Raghunathan",
+   "Kaushik Roy"
+  ],
+  "summary": "Deep neural network (DNN) accelerators for edge inference must meet tight energy, latency, and area (EDP) constraints, and their optimal hardware architecture and dataflow configuration is typically identified through design space exploration (DSE). However, on-chip memory technology including cell type, bank organization, and process node, is rarely treated as a first-class citizen in DSE. For example, increasing memory capacity can reduce memory accesses through greater data reuse, but at the cost of higher area and access energy, thereby limiting the compute units budget. Consequently, memory technology can fundamentally shift the optimal accelerator architecture for a given area and EDP budget. Existing machine learning (ML)-based DSE methods require repeating simulation, data generation, and model training for each new memory technology. We present TADA, a memory technology-aware DNN accelerator performance and energy estimator that predicts system latency and energy for a given workload, hardware configuration, and memory technology. TADA is trained on a synthetic dataset that generalizes across memory technologies. The dataset spans current and future technology trends while",
+  "doi": "10.1145/3840404.3848163",
+  "arxiv_id": "2611.00292v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "virtual-chip": 5,
+   "future-technologies": 3
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "A Cross-Domain Matrix Engine for Signal Processing and Deep Neural Net Inference",
+  "url": "https://arxiv.org/abs/2611.03503v1",
+  "published": "2026-11-02",
+  "authors": [
+   "Mehdi Safarpour"
+  ],
+  "summary": "Matrix multiplication dominates both PHY signal processing and Deep Neural Network (DNN) inference, yet these domains place opposing demands on the matrix engine. Signal processing requires low-latency execution of relatively small matrix operations, whereas DNN inference, particularly at large batch sizes, prioritizes high throughput and energy efficiency for large matrix multiplications. While offering efficient memory access profile, a Systolic Array (SA) adds fill and drain delays per matrix. Those can be amortized for large matrices but not for small matrices. Conversely, a tensor unit completes the kernel in few cycles but would require repeated reads of same operand tiles over large matrices. This makes SA too slow for signal processing and tensor too inefficient for AI. We show that this need not be a choice between systolic and tensor structuring of Multiply-Accumulate (MAC) units. We propose a single engine that operates primarily as a SA and, through low-cost reconfiguration, transforms into a tensor-style engine on a per-operation basis. MUXes create both the spatial reduction adder tree and temporal reduction accumulators from the existing MACs and registers within the",
+  "doi": null,
+  "arxiv_id": "2611.03503v1",
+  "query": "cat:cs.AR AND abs:\"systolic array\"",
+  "projects": {
+   "future-technologies": 3,
+   "virtual-chip": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Phantom: Temporal Caching for Diffusion Models",
+  "url": "https://arxiv.org/abs/2611.06019v1",
+  "published": "2026-11-04",
+  "authors": [
+   "Yuzhe Fu",
+   "Cong Guo",
+   "Zishan Shao",
+   "Bowen Duan",
+   "Chiyue Wei",
+   "Haoxuan Shan",
+   "Ting Jiang",
+   "Hancheng Ye",
+   "Jonathan Ku",
+   "Changchun Zhou"
+  ],
+  "summary": "Diffusion models have become the dominant paradigm for high-quality image generation, but their iterative inference across tens of timesteps incurs substantial computational overhead. Prior accelerators exploit temporal similarity in diffusion models via differential quantization or output sparsity, yet suffer from increased memory footprint, design complexity, and image degradation. In this work, we present Phantom, an algorithm-architecture co-designed accelerator built on temporal caching. We view temporal similarity as differential sparsity: between adjacent timesteps, only a small fraction of tokens (outliers) change significantly. Phantom recomputes only these outlier tokens and reuses the rest from a temporal cache. Phantom runs on standard systolic arrays with lightweight additions: a Phantom Engine at the global buffer that detects outliers and updates the cache as activations stream through, and a condensed pipeline that maps the resulting sparse updates onto dense systolic computation for FC, convolution, and attention layers. Evaluations on modern diffusion models show that Phantom achieves an average 4.0x speedup and 5.5x energy saving over GPUs and prior accelerators ",
+  "doi": null,
+  "arxiv_id": "2611.06019v1",
+  "query": "cat:cs.AR AND abs:\"systolic array\"",
+  "projects": {
+   "virtual-chip": 4,
+   "future-technologies": 3
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "The lower energy consumption in cryptocurrency mining processes by SHA-256 Quantum circuit design used in hybrid computing domains",
+  "url": "https://arxiv.org/abs/2401.10902v1",
+  "published": "2023-12-30",
+  "authors": [
+   "Ahmet Orun",
+   "Fatih Kurugollu"
+  ],
+  "summary": "Cryptocurrency mining processes always lead to a high energy consumption at considerably high production cost, which is nearly one-third of cryptocurrency (e.g. Bitcoin) price itself. As the core of mining process is based on SHA-256 cryptographic hashing function, by using the alternative quantum computers, hybrid quantum computers or more larger quantum computing devices like quantum annealers, it would be possible to reduce the mining energy consumption with a quantum hardware's low-energy-operation characteristics. Within this work we demonstrated the use of optimized quantum mining facilities which would replace the classical SHA-256 and high energy consuming classical hardware in near future.",
+  "doi": null,
+  "arxiv_id": "2401.10902v1",
+  "query": "abs:\"SHA-256\" AND abs:hardware",
+  "projects": {
+   "virtual-chip": 3,
+   "future-technologies": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "SEADA: An efficient methodology for optimizing mixed-precision DNNs on multi-precision spatial architectures",
+  "url": "https://arxiv.org/abs/2606.27884v1",
+  "published": "2026-06-26",
+  "authors": [
+   "Leandro Fiorin",
+   "Marco Ronzani",
+   "Cristina Silvano"
+  ],
+  "summary": "Mixed-precision computation has been introduced in deep neural networks (DNNs) as an effective approach to reduce latency, energy consumption, and memory footprint. However, efficiently mapping mixed-precision networks onto multi-precision spatial architectures poses several challenges. These include determining the appropriate precision for each layer, balancing layer-wise accuracy sensitivity to quantization against architectural heterogeneity and system-level constraints, and accurately estimating the system-level cost of heterogeneous precision assignments. This work presents SEADA, an efficient methodology designed to address these challenges. SEADA comprises: (i) a configurable system-level analytical cost model of a multi-precision spatial accelerator architecture; (ii) a fast mapping tool that identifies near-optimal mappings of DNN workloads onto the target integer accelerator; (iii) analytical models for floating-point layers to estimate the overall benefits of mixed-precision execution; and (iv) a per-layer precision selection methodology based on bit-level entropy, enabling efficient assignment across multiple numerical precisions. SEADA's efficiency provides designers ",
+  "doi": null,
+  "arxiv_id": "2606.27884v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Optimizing ML Workload Partitioning between CPUs and CIM Accelerators for Heterogeneous Computing",
+  "url": "https://arxiv.org/abs/2607.05240v1",
+  "published": "2026-07-06",
+  "authors": [
+   "Joel Klein",
+   "Rebecca Pelke",
+   "Roberto Laudani",
+   "Jan Moritz Joseph",
+   "Rainer Leupers"
+  ],
+  "summary": "Computing-in-Memory (CIM) accelerators execute Matrix-Vector Multiplications (MVMs) in memory, making them a compelling solution for Machine Learning (ML) workloads. However, existing ML workload partitioning approaches for CIM accelerators do not fully account for Resistive Random Access Memory (RRAM) constraints such as limited memory, high write latency, and limited endurance. They also neglect parallelism, low-level architectural effects, or the Central Processing Unit (CPU) as a complementary compute resource. To address these limitations, we propose an Integer Linear Programming (ILP)-based workload partitioning framework for heterogeneous CPU-CIM systems. It minimizes end-to-end inference latency under RRAM constraints, captures parallelism, and combines empirical profiling with analytical models. Using our framework, heterogeneous CPU-CIM execution achieves speedups of up to 30.9x over CPU-only execution on an edge CPU and 7.3x over a high-performance CPU. A Design Space Exploration (DSE) yields further design insights for future CIM accelerators.",
+  "doi": "10.1109/VLSI-SoC70418.2026.11740573",
+  "arxiv_id": "2607.05240v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "FSGen: Agile Fused and Sparse Accelerator Generator with Accurate Power Model for LLM Applications",
+  "url": "https://arxiv.org/abs/2608.09252v1",
+  "published": "2026-08-10",
+  "authors": [
+   "Jay Zhe-An Mok",
+   "Qijun Zhang",
+   "Zhiyao Xie"
+  ],
+  "summary": "With the growing demand of artificial intelligence (AI) applications, large language models (LLMs) have become important workloads in many domains. The question of how to efficiently generate optimal AI chip accelerator designs remains unresolved and challenging. Currently, there is a lack of end-to-end design methodologies for efficient design space exploration (DSE). We propose FSGen, an agile framework for attention-based LLM accelerator generation with an early-stage PPA estimator. FSGen supports fused operator dataflows and sparsity with a diverse design space and finds designs with 1.4x better power efficiency or 10x speedup with similar PPA metrics compared to prior work. Pareto-optimal designs have much better performance over a wide range of LLM benchmarks and have 58x better figures of merit (FoM). Design exploration is also faster due to our PPA estimators, which have better accuracy than prior art and reduce DSE runtime drastically.",
+  "doi": null,
+  "arxiv_id": "2608.09252v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "virtual-chip": 4,
+   "future-technologies": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "HyperCut: Fast Inter-Layer Scheduling via Directed Hypergraph and Early Filtering",
+  "url": "https://arxiv.org/abs/2608.19296v1",
+  "published": "2026-08-19",
+  "authors": [
+   "Ziang Wei",
+   "Zirui Xu",
+   "Sufeng Guo",
+   "Chuanchao Gao",
+   "Yiyang Gao",
+   "Arvind Easwaran",
+   "Yuxiang Fu"
+  ],
+  "summary": "As deep neural networks (DNNs) continue to scale, inter-layer scheduling, which orchestrates the spatial allocation of compute resources and the temporal execution order across layers, has become a decisive factor in sustaining high utilization and energy efficiency on tiled accelerators. However, existing inter-layer schedulers defer cost feedback until a complete fine-grained intra-layer scheduling has been resolved. The resulting decoupled flow repeatedly explores sub-optimal or even infeasible inter-layer schedules, and the absence of early pruning during the inter-layer phase remains a critical bottleneck for design-space exploration (DSE) in DNN compilers. Our key observation is that the cost of an intra-layer scheduling can be tightly upper-bounded once the inter-layer cut fixes the sub-mesh shape, which lets us cost every inter-layer candidate without solving the intra-layer problem. Hence, we propose a hierarchical partitioning-and-mapping framework, HyperCut, that enables early filtering of inter-layer schedules based on hypergraph partitioning. Based on the directed hypergraph (DHG) abstraction of DNN, we introduce a unified representation, State, that jointly encodes th",
+  "doi": null,
+  "arxiv_id": "2608.19296v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Gen-TAS: A Generative AI-Aided Hardware-Software Task Allocation Framework for FPGA-GPP Heterogeneous Systems",
+  "url": "https://arxiv.org/abs/2608.28160v1",
+  "published": "2026-08-28",
+  "authors": [
+   "Mary Kong",
+   "Yuqin Zhao",
+   "Semih Vazgecen",
+   "Cristian Sestito",
+   "Themis Prodromakis"
+  ],
+  "summary": "FPGA-GPP heterogeneous systems combine software flexibility with the performance and energy efficiency of reconfigurable hardware. However, determining which application tasks should execute on the GPP or FPGA requires extensive expertise and design-space exploration, particularly when user objectives vary across latency, communication, resource utilisation, and power. This paper proposes Gen-TAS, a knowledge-grounded LLM framework for user-specific FPGA-GPP task allocation. By combining task-graph analysis with RAG, Gen-TAS grounds LLM reasoning in historical implementation knowledge and generates multiple explainable strategies tailored to the specified objectives. Human-in-the-loop selection and a deterministic backend connect LLM-generated decisions to reproducible FPGA SoC implementations. Experiments on CNN and SDR workloads across multiple LLMs demonstrate stable, requirement-driven allocation. Under latency-oriented objectives, implementations following the selected strategies achieve speedups of up to 2.45$\\times$ and 92.53$\\times$, respectively, relative to the corresponding all-GPP baselines while other objectives select strategies that trade some acceleration performanc",
+  "doi": null,
+  "arxiv_id": "2608.28160v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "virtual-chip": 3,
+   "future-technologies": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Beacon: LLM Multi-Agent Driven Hardware Design Space Exploration for Heterogeneous Multi-Chiplet Deep Learning Accelerators",
+  "url": "https://arxiv.org/abs/2608.30932v1",
+  "published": "2026-08-31",
+  "authors": [
+   "Boyu Li",
+   "Zongwei Zhu",
+   "Qianyue Cao",
+   "Xi Li",
+   "Xuehai Zhou"
+  ],
+  "summary": "Heterogeneous multi-chiplet accelerators allow chiplets to be configured independently to better match different operator characteristics and improve inference efficiency. However, heterogeneity makes simulator evaluation expensive, limiting the number of iterations affordable for hardware design space exploration (HW-DSE). Mainstream data-driven methods rely mainly on final metrics and a few predefined states, and require many search iterations to implicitly learn the relationships between input parameters and optimization objectives, making them less effective in this setting. In practice, evaluators also generate detailed reports on execution timelines, resource utilization, memory accesses, and communication behavior. Large language models (LLMs) can combine domain knowledge with these reports to explicitly identify bottleneck locations, degradation causes, and parameter adjustment directions, thereby improving each design decision under limited iteration budgets. Based on this observation, we propose Beacon, a report-driven LLM multi-agent framework for heterogeneous multi-chiplet HW-DSE. Beacon employs hierarchical agents for bottleneck localization, root-cause diagnosis, and",
+  "doi": null,
+  "arxiv_id": "2608.30932v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "virtual-chip": 3,
+   "ai-saasavran": 2,
+   "future-technologies": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Hardware Acceleration of Block-Diffusion LLM for Edge Devices",
+  "url": "https://arxiv.org/abs/2609.01084v1",
+  "published": "2026-09-01",
+  "authors": [
+   "Wei-Hsing Huang",
+   "Kiseok Lee",
+   "Ming-Yen Lee",
+   "Weiyu Sun",
+   "Cheng-Jhih Shih",
+   "Gayatri Tanksali",
+   "Arpit Khandelwal",
+   "Pin-Jun Chen",
+   "Yingyan Celine Lin",
+   "Shimeng Yu"
+  ],
+  "summary": "Single-stream (batch-one) edge inference cannot amortize weight traffic across requests. Full-attention diffusion LLMs recompute the entire sequence at every step; native block diffusion makes completed blocks immutable and exactly cacheable, yet refinement still streams prefix KV and FFN weights. We co-design WIFiV-LPDDR, a wide-I/O LPDDR system for precision-tagged reads, BRQ-KV for a canonical low-rank-plus-INT8-residual prefix with query-dependent per-entry precision, and DAT-FFN for drift-mapped canonical replacement, adjacent-stage-corrected low-bit delta, or cached-state carry while keeping live activations unquantized. Both map to an input-stationary mixed-precision systolic array. For the evaluated 1.5B/7B models on modeled Jetson-class platforms, the full stack provides arithmetic-mean energy-reduction factors of 3.79x/3.96x and arithmetic-mean latency speedups of 2.88x/4.44x at the reported DAT-FFN settings; every corresponding compressed model-benchmark score drops by less than one absolute percentage point from its baseline.",
+  "doi": null,
+  "arxiv_id": "2609.01084v1",
+  "query": "cat:cs.AR AND abs:\"systolic array\"",
+  "projects": {
+   "virtual-chip": 3,
+   "future-technologies": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "TernScope: Model-Hardware Co-Design for Efficient Ternary Endoscopic Segmentation",
+  "url": "https://arxiv.org/abs/2610.29617v1",
+  "published": "2026-10-21",
+  "authors": [
+   "Zhuoyu Wu",
+   "Wenhui Ou",
+   "Qiawei Zheng",
+   "Xuhong Qiu",
+   "Wenqi Fang",
+   "Raphaël C. -W. Phan"
+  ],
+  "summary": "Edge medical segmentation must reconcile small model size, high accuracy, and fast inference. TernScope addresses this tradeoff through model--hardware co-design, learning a compact segmentation network whose low-bit operators also simplify hardware execution. Split-channel large-kernel blocks preserve spatial context with limited computation, while branch fusion removes redundant inference paths. Ternary Progressive Quantization-aware Training (TPQ) then adapts the fused network from deep to shallow layers, through the decoder, and finally to the input and prediction layers. All 25 convolutions use ternary weights and 8-bit activations, enabling packed storage and multiplier-free computation. The resulting model uses 0.2483 M parameters and 0.0949 GMACs while retaining competitive segmentation accuracy on in-domain and external datasets. Under the same 45 nm technology, TernScope reduces compute-array area by 88.46% compared with the original Gemmini, a systolic-array accelerator with 8-bit $\\times$ 8-bit multipliers. These results demonstrate a path from accurate lightweight medical segmentation to compact low-bit hardware.",
+  "doi": null,
+  "arxiv_id": "2610.29617v1",
+  "query": "cat:cs.AR AND abs:\"systolic array\"",
+  "projects": {
+   "virtual-chip": 3,
+   "future-technologies": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Adapting DNNs to Embrace Voltage Scaling Induced Errors via Accumulation-Aware Quantization",
+  "url": "https://arxiv.org/abs/2610.33824v1",
+  "published": "2026-10-24",
+  "authors": [
+   "Alexis Maras",
+   "Panagiotis Chaidos",
+   "Georgios Alexandris",
+   "Dimitrios Soudris",
+   "Sotirios Xydis"
+  ],
+  "summary": "The pervasive deployment of Deep Neural Networks (DNNs) across the computing spectrum has brought growing attention to energy efficiency, alongside raw performance. While voltage scaling is a potent knob for power reduction, its application in next-generation nodes is hampered by severe throughput degradation and susceptibility to process variation. This work aims to address these energy-reliability trade-offs by introducing a hardware-software co-design methodology, based on the observation that timing-robust bit ranges within the accumulator of a systolic array vary significantly across different voltage-frequency operating points. At the software level, we propose an Accumulation-Aware Training approach that incorporates this information as a first-order optimization constraint during training. By integrating mixed-precision quantization with unstructured pruning, we effectively constrain the model's weight distribution to avoid activating the hardware's sensitized high-rank carry chains. At the architectural level, we complement this with selective MSB-masking and fine-grained clock-gating to minimize unnecessary dynamic switching activity. Furthermore, we employ a layer-wise D",
+  "doi": "10.1145/3831252.3834137",
+  "arxiv_id": "2610.33824v1",
+  "query": "cat:cs.AR AND abs:\"systolic array\"",
+  "projects": {
+   "virtual-chip": 3,
+   "future-technologies": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "PISim: A Unified Photonic Inference Simulator for Hardware-Aware Cross-Layer Design-Space Exploration",
+  "url": "https://arxiv.org/abs/2611.16522v1",
+  "published": "2026-11-12",
+  "authors": [
+   "Andreas Falkenberg"
+  ],
+  "summary": "Photonic neural accelerators offer ultra-low latency linear algebra, yet their usable numerical precision, sustainable throughput, and application accuracy remain tightly bounded by surrounding electro-optical interfaces and physical non-idealities. Pre-fabrication design-space exploration (DSE) requires a cross-layer electronic design automation (EDA) framework capable of evaluating disparate optical topologies under identical neural workloads and physical assumptions. We present \\textbf{PISim}, a unified Photonic Inference Simulator that couples pretrained deep neural network execution with physics-based models of six accelerator architecture families, six electro-optic modulator technologies, four optical source organizations, and direct or coherent readout schemes. PISim embeds stage-resolved impairment operators---covering control and analog-to-digital quantization, finite extinction ratio, shot noise, correlated relative-intensity noise (RIN), thermal drift, propagation loss, and channel crosstalk---alongside an analytical cycle-level interface timing model to expose electronic-optical bottlenecks. Using simulated MNIST multilayer perceptron (MLP) benchmarks, we demonstrate h",
+  "doi": null,
+  "arxiv_id": "2611.16522v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "virtual-chip": 3,
+   "future-technologies": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "MIAO: Microscaling Intermediate Accumulation Optimization",
+  "url": "https://arxiv.org/abs/2611.19722v1",
+  "published": "2026-11-15",
+  "authors": [
+   "Chloe Wong",
+   "Nicolas Rakela",
+   "Man Shi",
+   "Hansung Kim",
+   "Ruohan Richard Yan",
+   "Coleman Richard Charles Hooper",
+   "Yakun Sophia Shao"
+  ],
+  "summary": "Microscaling (MX) quantization enables lower-precision large language model (LLM) inference with limited accuracy degradation, reducing memory requirement and multiplication cost. However, despite reduced operand precision, accumulation is often retained at high floating-point precisions, leaving a substantial hardware cost that operand quantization alone does not address. In particular, systolic arrays, as used in tensor accelerators such as Google TPU and AWS Trainium, distribute accumulation across distinct processing elements but conventionally use uniform accumulator precision throughout the array. This spatial organization offers an opportunity to reduce hardware cost by tailoring precision to individual accumulation stages. In this work, we present MIAO, a hardware-software co-design framework that jointly selects product precision and stage-dependent accumulator widths to minimize hardware area and energy cost under an end-to-end perplexity constraint. MIAO first calibrates MX block-scale shifts to reduce intermediate magnitudes while preserving operand quantization accuracy, then assigns narrower accumulators to earlier stages and progressively wider accumulators to later ",
+  "doi": null,
+  "arxiv_id": "2611.19722v1",
+  "query": "cat:cs.AR AND abs:\"systolic array\"",
+  "projects": {
+   "virtual-chip": 3,
+   "ai-saasavran": 2,
+   "future-technologies": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "MaskPE: One Mask, Two Roles: Weight Placement and MAC Gating in Systolic Arrays",
+  "url": "https://arxiv.org/abs/2611.26432v1",
+  "published": "2026-11-19",
+  "authors": [
+   "Shu-Lin Shih",
+   "Chandra Sekhar Mummidi",
+   "Aamir Gujral Elhaissouni",
+   "Sandip Kundu"
+  ],
+  "summary": "Unstructured pruning reduces weight storage but does not inherently reduce execution cost in conventional weight-stationary systolic arrays. Packed nonzero weights must be restored to fixed processing-element positions, while zero-weight positions must preserve data forwarding. This paper presents MaskPE, a mask-directed systolic architecture that uses positional masks to steer nonzero weights during preload and clock-gate arithmetic registers in zero-weight processing elements during execution, reducing dynamic power while preserving systolic dataflow. At 50% sparsity, MaskPE reduces compressed weight storage by 34.9%, including metadata overhead. RTL validation confirms exact execution with no additional steady-state tile stalls, while gate-level simulations demonstrate 12.5--14.4% lower execution energy across samples of seven LLM projections.",
+  "doi": null,
+  "arxiv_id": "2611.26432v1",
+  "query": "cat:cs.AR AND abs:\"systolic array\"",
+  "projects": {
+   "virtual-chip": 4,
+   "future-technologies": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Splice-Core: Low-Order-Bit-Splicing GEMM for Highly Energy-Efficient AI Inference Accelerators",
+  "url": "https://arxiv.org/abs/2611.25617v1",
+  "published": "2026-11-19",
+  "authors": [
+   "Prabhu Vellaisamy",
+   "Hsien-Fu Hung",
+   "Andrew Kim",
+   "Shawn Blanton",
+   "John Paul Shen"
+  ],
+  "summary": "Splice-Core is a temporal-unary/binary (tub) hybrid general matrix multiplication (GEMM) unit that minimizes low-order accumulation latency, while retaining value-dependent execution for high-order activation bits. We present two novel processing element (PE) variants: (i) Splice-BP utilizing bit planes, and (ii) Splice-LUT, which selects a shared weight multiple in a single cycle. Compared to a binary systolic array, Splice-BP/Splice-LUT achieve 77.4%/76.4% geometric-mean tile energy reductions, respectively, across 26 INT4 convolutional neural network (CNN) and large language model (LLM) workloads in 45nm. Splice-LUT further increases geometric-mean tile throughput by 44.4% and reduces geometric-mean energy-delay product (EDP) by 6.13x across the 26 configurations. Across the evaluated W8A8 convolution and expert-projection workloads, Splice-BP and Splice-LUT reduce tile energy by 77.3-88.1%. Post-place-and-route INT4 yields 14%/9% smaller area for Splice-BP/Splice-LUT, compared to the systolic array.",
+  "doi": null,
+  "arxiv_id": "2611.25617v1",
+  "query": "cat:cs.AR AND abs:\"systolic array\"",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "FOREST: Coordinating Tree-based HBF, RRAM, and HBM for Efficient Speculative LLM Inference",
+  "url": "https://arxiv.org/abs/2611.27701v1",
+  "published": "2026-11-20",
+  "authors": [
+   "Hao Ding",
+   "Zheng Shi",
+   "Dongxue Zhao",
+   "Huiying Bian",
+   "Meng Li",
+   "Xu Zheng",
+   "Kun Wang",
+   "Nanjian Wu",
+   "Jie Chen",
+   "Yimao Cai"
+  ],
+  "summary": "Speculative decoding (SD) accelerates large language model (LLM) inference by combining lightweight drafting with parallel target-model verification. However, its stages impose distinct resource demands: target verification requires high-throughput access to large weight sets, sequential drafting executes a compact model under tight latency constraints, and long-context attention processes growing key-value (KV) caches. Conventional GPU-centric SD systems serve these workloads through shared HBM-centric memory and general-purpose compute, creating mismatches in capacity, bandwidth, and computation. These mismatches constrain deployable model-context configurations and limit the efficiency of bandwidth-bound and latency-sensitive operations. We propose FOREST, a heterogeneous memory-centric architecture coordinating HBF, 3D-stacked RRAM, and HBM memory-compute trees for efficient SD. It features: (1) compute-aligned 3D RRAM, combining ultra-wide, low-frequency reads with clock-decoupled interfaces and overlapped SRAM-DCIM weight refills for latency-sensitive drafting; (2) cross-tree numerical co-design, moving block-scaled Q/K/V preprocessing to HBF and RRAM root plates and enabling",
+  "doi": null,
+  "arxiv_id": "2611.27701v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Towards Green Computing: Optimizing Resource Utilization and Energy Efficiency in Virtual Machine Allocation",
+  "url": "https://doi.org/10.1504/ijcc.2028.10081202",
+  "published": "2028",
+  "authors": [
+   "Riyan Choudhury",
+   "Ayushman Das",
+   "Anukampa Behera",
+   "Chhabi Rani Panigrahi"
+  ],
+  "summary": "",
+  "doi": "10.1504/ijcc.2028.10081202",
+  "arxiv_id": null,
+  "query": "SHA-256 ASIC energy efficiency",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "A Multi-Criteria Framework for Energy Efficiency Evaluation in Public Cloud Computing: Integrating Performance Metrics, Resource Allocation, and Environmental Impact Assessment",
+  "url": "https://doi.org/10.1504/ijcc.2028.10082415",
+  "published": "2028",
+  "authors": [
+   "Neerav Nishant"
+  ],
+  "summary": "",
+  "doi": "10.1504/ijcc.2028.10082415",
+  "arxiv_id": null,
+  "query": "SHA-256 ASIC energy efficiency",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Space is the Same thing as Energy-The Underlying Structure of the Observed Universe",
+  "url": "https://doi.org/10.33140/atcp.02.02.1",
+  "published": "2029-05-15",
+  "authors": [],
+  "summary": "Energy and Matter is the same thing. Space and Energy is the same thing. Time and change are different. These conclusions give rise to a different view of Atomic and molecular Structure and force. The model universe is a Quantum Universe, Quantum solution for quantum point driven, Time Free, Dimension Free, Thermodynamic Free and therefore entropy free. AuT built this list which is foundational and unique. 1. All dimensions present (at least 5) exist together within the matrix of the universe and in any regional matrix; subgroups of these dimensions are present. • Space has no dimension, precharge exists in a single dimension, prephotons exist in two; neutrons (complete matter) in 3 and blackholes in 4. • The definitions of time and space mean that exchanges of information state (ct state) between space and prephotonsoccur independent of time. Time as we experience arises between the prephoton states and ends with compression to neutrons. 2. All change is quantum change in response to a single variable leading to the universe existing as a series of quantum states or snapshots. Force and time are effects based on this quantum change. 3. Time and change are different. Changes in the",
+  "doi": "10.33140/atcp.02.02.1",
+  "arxiv_id": null,
+  "query": "SHA-256 ASIC energy efficiency",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Weeding Rake Design, Fabrication and Performance Evaluation",
+  "url": "https://doi.org/10.47363/jpma/2025(3)138",
+  "published": "2029-09-12",
+  "authors": [
+   "Rabiu Ahmad Abubakar"
+  ],
+  "summary": "This study focused on the design, fabrication, and performance evaluation of a hand-push weeding rake equipped with a single front wheel. The device was developed to provide a cost-effective and environmentally friendly alternative to herbicide application for smallholder farmers. Performance evaluation was conducted across three soil types (sandy, loamy, and clay), with measurements of operational time, weeding efficiency, and human energy expenditure. The results indicated that soil type significantly influenced performance. Sandy soil required the least operational time (12.8 min) and energy input (245.3 kJ) but achieved moderate efficiency (87.6%). Loamy soil recorded the highest efficiency (92.4%) with intermediate energy expenditure (312.7 kJ). Conversely, clay soils presented the greatest operational resistance, leading to higher time (21.8 min), lower efficiency (79.6%), and higher energy demand (358.1 kJ). Statistical analysis using ANOVA confirmed significant differences (p &lt; 0.0001) in all measured parameters across soil types. Tukey’s post-hoc tests further revealed that all pairwise soil comparisons were statistically significant. The findings demonstrate that the s",
+  "doi": "10.47363/jpma/2025(3)138",
+  "arxiv_id": null,
+  "query": "LLM hardware design automation RTL generation",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  }
+ }
+]

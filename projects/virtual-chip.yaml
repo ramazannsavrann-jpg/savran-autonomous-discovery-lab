@@ -1,0 +1,19 @@
+id: virtual-chip
+name: SAVRAN VIRTUAL CHIP
+repo: ramazannsavrann-jpg/savran-virtual-chip
+goal: >
+  Henüz tasarlanmamış işlemci/hızlandırıcı mimarilerini yapay zekâ ile keşfetmek, doğrulamak ve ölçmek.
+  İlk kanıtlanabilir deney SHA-256d sanal ASIC.
+queries:
+  arxiv:
+    - 'abs:"design space exploration" AND abs:accelerator'
+    - 'abs:"SHA-256" AND abs:hardware'
+    - 'abs:"high-level synthesis" AND abs:"large language model"'
+    - 'cat:cs.AR AND abs:"systolic array"'
+  crossref:
+    - SHA-256 ASIC energy efficiency
+    - LLM hardware design automation RTL generation
+  github:
+    - 'yosys openroad design space exploration'
+    - 'sha256 asic verilog'
+keywords: [asic, rtl, verilog, systemverilog, accelerator, systolic, dataflow, sha-256, sha256, synthesis, yosys, openroad, fpga, microarchitecture, pipeline, ppa, hardware, eda, risc-v, design space exploration]

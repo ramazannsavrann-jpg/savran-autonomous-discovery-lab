@@ -1,0 +1,17 @@
+id: future-technologies
+name: Future Technologies
+repo: null
+goal: >
+  Yeni teknolojileri erken tespit etmek: verimli yapay zekâ, yeni hesaplama paradigmaları, enerji verimliliği.
+queries:
+  arxiv:
+    - 'abs:"neuromorphic" AND abs:"energy efficiency"'
+    - 'abs:"in-memory computing"'
+    - 'abs:"small language model" AND abs:"on-device"'
+  crossref:
+    - photonic computing accelerator
+    - analog in-memory computing
+  github:
+    - 'on-device llm inference'
+    - 'neuromorphic simulator'
+keywords: [neuromorphic, photonic, quantum, in-memory, analog, energy, efficiency, on-device, edge, emerging, battery, inference, sparsity, low-power]

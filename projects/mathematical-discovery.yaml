@@ -1,0 +1,17 @@
+id: mathematical-discovery
+name: Mathematical Discovery
+repo: null
+goal: >
+  Yapay zekâ destekli matematiksel keşif: hipotez üretimi, sayısal deney, uygun problemlerde Lean 4 ile formal doğrulama.
+queries:
+  arxiv:
+    - 'abs:"automated theorem proving" AND abs:Lean'
+    - 'abs:"mathematical discovery" AND abs:"language model"'
+    - 'abs:"FunSearch" OR abs:"AlphaEvolve"'
+  crossref:
+    - automated conjecture generation
+    - formal verification Lean 4 mathlib
+  github:
+    - 'lean4 mathlib automation'
+    - 'conjecture generation machine learning'
+keywords: [theorem, proof, lean, conjecture, combinatorics, number theory, prime, formal, mathlib, discovery, search, funsearch, alphaevolve, integer sequence]
