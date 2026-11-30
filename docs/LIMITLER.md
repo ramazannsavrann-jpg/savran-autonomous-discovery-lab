@@ -42,6 +42,12 @@ Son kontrol: 2026-11-30. Ücret ve limitler değişebilir; karar öncesi resmi s
 Bir kaynak hata verirse tarama durmaz; hata `research/scan-log.jsonl`'a ve haftalık rapora yazılır.
 Veri uydurulmaz. Tüm dış kayıtlar sınıf **E** (doğrulanmamış girdi) sayılır.
 
+## İstek dalı yöntemi
+
+GitHub Actions üzerinden sayfa indirme (KURULUM §5). Yalnız https, herkese açık IP, URL başına 5 MB,
+istek başına en çok 10 URL / 20 MB, 10 dk iş sınırı. Her istek ~1 dk Actions süresi harcar. İçerik çalıştırılmaz.
+Sitelerin kullanım koşulları geçerlidir; toplu kazıma için kullanılmaz.
+
 ## Deney motorunun sınırları
 
 - İzolasyon **yumuşak kum havuzudur**: ayrı süreç, `python -I`, temiz ortam (gizli değişken görünmez),

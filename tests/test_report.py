@@ -76,11 +76,14 @@ def test_render_contents(lab):
     assert "H-virtual-chip-001" in md
     assert "TimeoutError: yavaş" in md and "q\\|x" in md
     assert "Dış istek: 32" in md and "faturalanabilir dakika: **3**" in md
+    # 2 farklı günde 3 dk → günde 1,5 dk → 30 günde 45 dk; az veri uyarısı
+    assert "aylık tahmin ≈ 45 dk (2 günlük kayıttan — 7 günden az veri" in md
     assert "Başarısız workflow" in md and "https://run/1" in md
 
 
 def test_empty_week(lab):
     md = report.render(lab, report.collect(lab, "2026-W10"))
+    assert "aylık tahmin: veri yok" in md
     assert "Bu hafta deney çalışmadı" in md and "Henüz hipotez yok" in md and "Hata yok" in md
 
 
