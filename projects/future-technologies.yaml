@@ -26,3 +26,16 @@ queries:
     - 'https://www.rfc-editor.org/rfcrss.xml'
     - 'https://www.quantamagazine.org/feed/'
 keywords: [neuromorphic, photonic, quantum, in-memory, analog, energy, efficiency, on-device, edge, emerging, battery, inference, sparsity, low-power]
+competitors:   # rakip/alternatif; yalnız ölçülen veri (yıldız, sürüm, indirme) izlenir
+  - name: llama.cpp
+    github: ggml-org/llama.cpp
+    note: cihaz üstü LLM çıkarımı
+  - name: Qiskit
+    github: Qiskit/qiskit
+    note: kuantum yazılım çatısı
+  - name: Cirq
+    github: quantumlib/Cirq
+    note: kuantum yazılım çatısı
+  - name: Lava
+    github: lava-nc/lava
+    note: nöromorfik çatı (Intel)

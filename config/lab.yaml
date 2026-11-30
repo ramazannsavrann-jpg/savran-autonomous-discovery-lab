@@ -6,6 +6,7 @@ budget:
   max_results_per_query: 25       # kaynak başına sorgu sonucu
   max_queries_per_run: 80         # bir taramada toplam dış istek (7 kaynak; ~4 dk, 10 dk iş sınırının altında)
   request_delay_seconds: 3        # arXiv kuralı: istekler arası en az 3 sn
+  max_competitor_requests: 50     # rakip ölçümü (GitHub anahtarsız sınır: saatte 60)
   http_timeout_seconds: 25
 
 sources:
