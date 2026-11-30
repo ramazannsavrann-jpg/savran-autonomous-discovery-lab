@@ -80,6 +80,11 @@ Notlar:
 - Rapordaki aylık dakika tahmini yanlıştı (tek günlük veriyi haftalık sayıyordu); artık veri olan gün sayısına göre
   hesaplanıyor ve 7 günden az veride "kaba tahmin" uyarısı veriyor.
 
+## Birleştirme yetkisi
+
+2026-11-30: sahip `.claude/settings.json`'a `gh api -X PUT …/pulls/*` iznini ekledi; PR #2 Claude tarafından squash ile
+birleştirildi (`6d5356e`). CLAUDE.md kuralı: testler + `security_check.py` geçince Claude birleştirir.
+
 ## 2026-11-30 — İstek dalı yöntemi (CLAUDE.md'deki "istek dalı yöntemi")
 
 `lab/istek.py`, `python -m lab istek-yeni|istek-isle`, `.github/workflows/istek.yml`, belgeler: KURULUM §5.
@@ -93,14 +98,15 @@ Doğrulama:
   çalışması) düzeltildi.
 - İndirme kodu bu ortamın gerçek ağıyla denendi: python.org 200 (52 KB), arXiv 200. Yönlendirme ile özel IP
   denemesi burada vekil sunucuda 403 aldığı için sonuç vermedi; yönlendirme koruması birim testleriyle doğrulandı.
-- **Doğrulanmadı:** GitHub'da başarılı yol. İstek dalı `main`'den açılmalı; bu kod `main`'e girince
-  (PR #2) ilk iş: `istek/ilk-deneme` ile uçtan uca dene. `istek/kapsam-denemesi` dalı silinebilir.
+- **GitHub'da başarılı yol doğrulandı** (PR #2 birleştikten sonra, çalışma 46485369051, dal `istek/ilk-deneme`):
+  python.org 200 (52 KB), arXiv 200, `https://localhost/` → "özel/yerel adrese izin yok" (reddedildi).
+  Sonuç bot commit'i `609615b` ile dala yazıldı. Bir URL reddedildiği için iş bilinçli olarak "failure" gösterir.
+- Test dalları `istek/kapsam-denemesi` ve `istek/ilk-deneme` örnek olarak duruyor; silinebilir.
 
 ## Sıradaki işler (sırayla)
-1. PR #2 birleşince istek dalı yöntemini GitHub'da başarılı yoldan dene (yukarıda).
-2. İlk gerçek hipotez: `python -m lab hypothesis inputs virtual-chip` → taslak → alanları doldur → `proposed`.
+1. İlk gerçek hipotez: `python -m lab hypothesis inputs virtual-chip` → taslak → alanları doldur → `proposed`.
    Aday (sınıf E): SHA-256d'de midstate + erken red; ölçülen midstate hızlanması 1,02–1,29× (SW, gürültülü).
-3. Haftalık raporda deney tekrarlarından ortalama/sapma ve gerileme uyarısı (tek ölçüm gürültülü — yukarıdaki kanıt).
-4. Zamanlı tetiklerin ilk kez kendiliğinden çalıştığını doğrula (daily-research 04:17 UTC, experiment-runner çarşamba,
+2. Haftalık raporda deney tekrarlarından ortalama/sapma ve gerileme uyarısı (tek ölçüm gürültülü — yukarıdaki kanıt).
+3. Zamanlı tetiklerin ilk kez kendiliğinden çalıştığını doğrula (daily-research 04:17 UTC, experiment-runner çarşamba,
    weekly-report pazartesi); 60 gün etkinlik kuralına karşı aylık kontrol (LIMITLER.md).
-5. Lean 4 (`formal/`, matematik hipotezleri için), Rust (yalnız ölçülmüş darboğazda).
+4. Lean 4 (`formal/`, matematik hipotezleri için), Rust (yalnız ölçülmüş darboğazda).
