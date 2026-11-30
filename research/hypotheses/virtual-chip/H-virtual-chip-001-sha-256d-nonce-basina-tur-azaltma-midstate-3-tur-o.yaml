@@ -18,8 +18,8 @@ success_criterion: 'Deney sha256d_rounds: early_round_reduction_vs_naive_pct ≥
 experiment_method: 'lab/experiments/modules/sha256d_rounds.py: saf Python SHA-256 sıkıştırması, tur sayaçları; 1500
   nonce''luk genesis penceresi; izole deney motoru (n=3 yerel, Actions''ta programlı).'
 failure_modes:
-- 'Saf Python''da süreyi tur sayısı değil yorumlayıcı ek yükü belirler: erken redin süre kazancı gürültü içinde
-  (1,04× ± 0,10) — gösterilemedi.'
+- 'Saf Python''da süre yorumlayıcı ek yüküne duyarlı: yerel (paylaşımlı) ortamda erken redin süre kazancı gürültü
+  içinde kaldı (1,04 ± 0,10); GitHub Actions''ta n=3 ile 1,068 ± 0,004 ölçüldü. Donanım kazancı ayrı hipotezdir.'
 - Hedef 'H7 = 0'dan gevşekse (havuz payı) erken red koşulu farklıdır; burada yalnız H7 = 0 incelendi.
 - Bilinen teknikler (midstate, erken red) — yenilik iddiası yok; doğrulanmış referans olarak kullanılır.
 algorithm:
@@ -46,8 +46,13 @@ measurements:
     early_round_reduction_vs_midstate_pct: 4.686 ± 0
     early_speedup_vs_midstate: 1.041 ± 0.101 (CV %9,7) — fark gösterilemedi
     early_speedup_vs_naive: 1.588 ± 0.176 (CV %11,1, kararsız)
-  github_actions: 'n=1 (2026-11-30): early_round_reduction_vs_naive_pct 36.457, early_speedup_vs_midstate 1.064;
-    n=3 bir sonraki experiment-runner çalışmasında'
+  github_actions:
+    n: 3
+    run: '46495023103'
+    early_round_reduction_vs_naive_pct: 36.457 ± 0 (CV %0)
+    early_speedup_vs_midstate: 1.068 ± 0.004 (CV %0,4) — kararlı; kazanç tur azaltımı (%4,7) + takvim ön hesabının
+      toplamı, ayrıştırılmadı
+    early_speedup_vs_naive: 1.606 ± 0.010 (CV %0,6)
 next_hypotheses:
 - 'H-virtual-chip-002 (D): Virtual Chip RTL''inde tur başına enerji modeliyle 122/128 tur oranının enerjiye yansıması'
 - 'Pay (share) hedefleri için H7 < T koşulunda erken red: 61. turda e61 aralık kontrolü (taşma/elde analizi gerekir)'
