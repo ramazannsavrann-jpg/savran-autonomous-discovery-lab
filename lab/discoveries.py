@@ -5,6 +5,7 @@ Kriterler (hepsi gerekli):
   2. `result` alanı: experiment (izinli), metric, threshold, direction (">=" ya da "<="), runner (isteğe bağlı).
   3. O deneyin aynı kod + parametre + ortam grubunda n ≥ 3 başarılı ölçüm ve CV < %10.
   4. Ortalama, eşiği `direction` yönünde geçiyor.
+  5. `novelty: new` — bilinen bir tekniğin yeniden üretimi (`novelty: known`) doğrulanmış referanstır, keşif değildir.
 Geçmeyen hipotez için nedenler raporlanır; dosya yazılmaz. Keşif uydurulamaz: kayıt ölçümden üretilir.
 """
 from __future__ import annotations
@@ -28,6 +29,9 @@ def evaluate(lab: Lab, doc: dict) -> tuple[bool, list[str], dict | None]:
         reasons.append(f"durum 'supported' değil ({doc.get('status')})")
     if doc.get("evidence_class") not in OK_EVIDENCE:
         reasons.append(f"kanıt sınıfı A/B/C değil ({doc.get('evidence_class')})")
+    if doc.get("novelty") != "new":
+        reasons.append(f"novelty 'new' değil ({doc.get('novelty')!r}): bilinen tekniğin yeniden üretimi keşif "
+                       "sayılmaz (doğrulanmış referans olarak kalır)")
     res = doc.get("result") or {}
     exp, metric, thr, direction = res.get("experiment"), res.get("metric"), res.get("threshold"), res.get("direction")
     if exp not in allowed:

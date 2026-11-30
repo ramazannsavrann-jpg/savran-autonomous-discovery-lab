@@ -61,7 +61,13 @@ experiments:
       timeout_seconds: 60
       memory_mb: 512
       default_params: {start: 1, stop: 3000000}
+    sha256d_rounds:
+      project: virtual-chip
+      timeout_seconds: 30        # ölçülen süre ~2–3 sn (1500 nonce, saf Python)
+      memory_mb: 256
+      default_params: {nonces: 1500, start: 2083235893}   # genesis nonce'unu (2083236893) içeren pencere
   repeat_target: 3      # aynı kod+parametre+ortam için istatistik amaçlı başarılı ölçüm hedefi
   scheduled:            # haftalık programda otomatik çalışanlar (onaylı)
     - sieve_compare
     - sha256d_software
+    - sha256d_rounds

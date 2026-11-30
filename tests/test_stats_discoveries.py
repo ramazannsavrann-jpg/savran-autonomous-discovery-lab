@@ -51,7 +51,7 @@ def _supported_hyp(lab, **result):
         doc[k] = "dolu"
     doc["failure_modes"] = ["gürültü"]
     doc["algorithm"] = {"definition": "tanım", "pseudocode": "kod", "prototype": "sieve_compare"}
-    doc.update(status="supported", evidence_class="B",
+    doc.update(status="supported", evidence_class="B", novelty="new",
                result={"experiment": "sieve_compare", "metric": "speedup", "threshold": 1.5, "direction": ">=",
                        **result})
     p.write_text(yaml.safe_dump(doc, allow_unicode=True))
@@ -85,6 +85,7 @@ def test_discovery_written_when_all_criteria_pass(lab):
 
 @pytest.mark.parametrize("change, msg", [
     ({"evidence_class": "D"}, "A, B veya C"),
+    ({"novelty": "known"}, "keşif sayılmaz"),
     ({"result": {"experiment": "rm_rf", "metric": "x", "threshold": 1, "direction": ">="}}, "izinli deney değil"),
     ({"result": {"experiment": "sieve_compare", "metric": "x", "threshold": "çok", "direction": ">="}}, "threshold"),
 ])
