@@ -122,6 +122,18 @@ Doğrulama:
   GitHub verisi istek dalıyla, Lean denetimi Actions'ta yapılır.
 
 ## Sıradaki işler (sırayla)
+0. **Önce (sahibin onayı, 30 Kasım 23:22):** Virtual Chip tam çip kritik yol teşhisi. Kaynak: ai-saasavran
+   `tartisma` dalı, `tartisma/sonuc/2026-11-28-1048-sha-256d-madenci-pipeline-inda-intel-tur.md` (Gemini hakem kararı).
+   Soru: DA=1/DA=3 tur düzleştirmesi 4 aşamalı dilimde gecikmeyi −%22–24 düşürüyor ama tam madencide alan başına hız
+   yalnız +%0–5 (SYNTH:sky130). Tam çipte frekansı sınırlayan yol SHA turu mu, yoksa giriş/orta aşama, mesaj çizelgesi
+   (W) fan-out'u ya da kablolama mı? (sınıf E — test edilmedi)
+   - Adım 1: taban tasarımda OpenSTA ile en kötü 20 yolun başlangıç/bitiş register'ları ve net/hücre gecikme oranı.
+   - Adım 2: yalnız bundan sonra DA=3 ve DA=1 aynı PNR ayarları ve birden fazla tohumla (ortanca + aralık).
+   - Kabul eşiği (değişmedi): PNR fmax ≥ +%8, alan başına hız ≥ +%5, döngü başına enerji ≤ +%5.
+   - Kısıt: PNR ~1,5 saat → laboratuvar Actions'ında çalışmaz (CLAUDE.md "ağır iş"); ücretli sunucu yok. İş
+     savran-virtual-chip reposunda yapılır, laboratuvara yalnız sonuç/hipotez kaydı girer. Önce yalnız sentez sonrası
+     STA (ağsız, hafif) ile başla; PNR gerekirse ücretsiz yol yoksa sahibe tek karar olarak bildir.
+   - US10755242 "ertelenmiş A" metni doğrulanamadı (sınıf D); patent metni istek dalıyla alınırsa kontrol et.
 1. Önerilerden (research/proposals/) gerçekten ölçülebilir olanı seç: yeni deney modülü (PR) → ilk `novelty: new` adayı.
    Aday yön (sınıf D): H-virtual-chip-002 — tur + takvim kelimesi başına iş birimi modeliyle Virtual Chip enerji tahmini.
 2. Pay (share) hedefi için erken red: `H7 < T` koşulunda 61. turda karar (elde/taşma analizi) — önce Lean'de ifade et.
