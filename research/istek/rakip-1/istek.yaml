@@ -1,0 +1,12 @@
+id: rakip-1
+amac: rakip depo adlarını doğrula
+urls:
+- https://api.github.com/repos/YosysHQ/yosys
+- https://api.github.com/repos/The-OpenROAD-Project/OpenROAD
+- https://api.github.com/repos/verilator/verilator
+- https://api.github.com/repos/ckolivas/cgminer
+- https://api.github.com/repos/langchain-ai/langchain
+- https://api.github.com/repos/run-llama/llama_index
+- https://api.github.com/repos/crewAIInc/crewAI
+- https://api.github.com/repos/microsoft/autogen
+- https://api.github.com/repos/n8n-io/n8n

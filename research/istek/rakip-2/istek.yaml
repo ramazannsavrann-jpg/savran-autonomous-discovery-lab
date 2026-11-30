@@ -1,0 +1,11 @@
+id: rakip-2
+amac: rakip depo adlarını doğrula
+urls:
+- https://api.github.com/repos/leanprover-community/mathlib4
+- https://api.github.com/repos/google-deepmind/funsearch
+- https://api.github.com/repos/lean-dojo/LeanDojo
+- https://api.github.com/repos/google-deepmind/alphageometry
+- https://api.github.com/repos/ggml-org/llama.cpp
+- https://api.github.com/repos/Qiskit/qiskit
+- https://api.github.com/repos/quantumlib/Cirq
+- https://api.github.com/repos/lava-nc/lava
