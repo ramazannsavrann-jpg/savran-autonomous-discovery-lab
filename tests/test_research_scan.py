@@ -13,26 +13,28 @@ DAY = dt.date(2026, 11, 25)
 def test_scan_writes_inbox_index_and_log(lab):
     c = FakeClient()
     st = research.scan(lab, client=c, today=DAY, only_project="virtual-chip")
-    assert c.count == 8 and st["requests"] == 8
-    # 2 arXiv + 2 Crossref + 1 GitHub benzersiz; Crossref'teki aynı makale tekrar sayılır
-    assert st["new"] == 4
-    assert st["duplicates"] == st["fetched"] - 4
+    n_queries = sum(len(q) for q in lab.projects["virtual-chip"].queries.values())
+    assert c.count == n_queries == st["requests"] == 17
+    # arXiv 2 + Crossref 1 (diğeri arXiv'deki makalenin aynısı) + GitHub 1 + OpenAlex 1 + Zenodo 1
+    # + HF 2 (model ve veri seti ayrı adres) + akıştan ilgili 1 girdi = 9; ilgisiz akış girdisi elenir
+    assert st["new"] == 9
+    assert st["duplicates"] + st["new"] + st.get("filtered", 0) == st["fetched"]
     inbox = lab.root / "research" / "inbox" / DAY.isoformat()
     assert (inbox / "virtual-chip.json").exists() and (inbox / "virtual-chip.md").exists()
     log = (lab.root / "research" / "scan-log.jsonl").read_text().splitlines()
-    assert json.loads(log[-1])["new"] == 4
+    assert json.loads(log[-1])["new"] == 9
 
 
 def test_second_scan_finds_only_duplicates(lab):
     research.scan(lab, client=FakeClient(), today=DAY, only_project="virtual-chip")
     st = research.scan(lab, client=FakeClient(), today=DAY + dt.timedelta(days=1), only_project="virtual-chip")
-    assert st["new"] == 0 and st["duplicates"] == st["fetched"]
+    assert st["new"] == 0 and st["duplicates"] + st.get("filtered", 0) == st["fetched"]
 
 
 def test_source_error_does_not_stop_scan(lab):
     st = research.scan(lab, client=FakeClient(fail={"crossref"}), today=DAY, only_project="virtual-chip")
     assert len(st["errors"]) == 2 and all(e["source"] == "crossref" for e in st["errors"])
-    assert st["new"] == 3
+    assert st["new"] == 8  # yalnız Crossref'in benzersiz kaydı eksik
 
 
 def test_budget_stops_scan_and_still_saves(lab):

@@ -1,0 +1,32 @@
+{
+ "hits": {
+  "hits": [
+   {
+    "id": 7240327,
+    "doi": "10.5281/zenodo.7240327",
+    "links": {
+     "self_html": "https://zenodo.org/records/7240327"
+    },
+    "stats": {
+     "downloads": 64
+    },
+    "metadata": {
+     "title": "Koios benchmarks' netlist files (BLIF format)",
+     "publication_date": "2022-10-22",
+     "resource_type": {
+      "type": "dataset"
+     },
+     "description": "<p>Koios is a benchmark suite for FPGA architecture.</p>",
+     "creators": [
+      {
+       "name": "Arora, Aman"
+      }
+     ],
+     "license": {
+      "id": "cc-by-4.0"
+     }
+    }
+   }
+  ]
+ }
+}

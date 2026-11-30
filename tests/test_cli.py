@@ -59,10 +59,10 @@ def test_scan_and_skip_if_done(capsys, lab_root, monkeypatch):
     orig = research.scan
     monkeypatch.setattr(research, "scan", lambda lab, **kw: orig(lab, client=FakeClient(), **kw))
     rc, out, _ = run(capsys, lab_root, "scan", "--project", "virtual-chip")
-    assert rc == 0 and "8 istek" in out and "4 yeni" in out
+    assert rc == 0 and "17 istek" in out and "9 yeni" in out
     # Tek projelik tarama tam tarama sayılmaz → günlük tarama atlanmaz.
     rc, out, _ = run(capsys, lab_root, "scan", "--skip-if-done")
-    assert rc == 0 and "atlandı" not in out and "29 istek" in out
+    assert rc == 0 and "atlandı" not in out and "60 istek" in out
     rc, out, _ = run(capsys, lab_root, "scan", "--skip-if-done")
     assert rc == 0 and "atlandı" in out
 
@@ -70,7 +70,7 @@ def test_scan_and_skip_if_done(capsys, lab_root, monkeypatch):
 def test_scan_all_failed_returns_1(capsys, lab_root, monkeypatch):
     orig = research.scan
     monkeypatch.setattr(research, "scan", lambda lab, **kw: orig(
-        lab, client=FakeClient(fail={"arxiv", "crossref", "github"}), **kw))
+        lab, client=FakeClient(fail={"https://"}), **kw))
     rc, _, err = run(capsys, lab_root, "scan", "--project", "virtual-chip")
     assert rc == 1 and "HATA" in err
 

@@ -38,6 +38,13 @@ Son kontrol: 2026-11-30. Ücret ve limitler değişebilir; karar öncesi resmi s
 | arXiv API | istekler arası ≥ 3 sn (bizde zorunlu) | `preprint` — hakemsiz ön baskı |
 | Crossref REST | `mailto` ile "polite pool"; bizim hızımız 3 sn'de 1 istek | `indexed-publication` — DOI kayıtlı |
 | GitHub arama | anahtarsız dakikada 10 arama; tarama başına 8 istek | `open-source-code` — kod **çalıştırılmaz** |
+| OpenAlex | anahtarsız, `mailto` ile; son 2 yılın en çok atıf alanları | `indexed-publication` + atıf sayısı |
+| Zenodo (CERN) | anahtarsız; açık veri/yazılım kayıtları | `open-dataset` — dosyalar indirilmez |
+| Hugging Face Hub | anahtarsız; model/veri seti kayıtları (indirme, beğeni, lisans) | `model-hub` — model indirilmez |
+| Resmî akışlar (RSS/Atom) | RISC-V, NIST, GitHub changelog, RFC Editor, HF/OpenAI/DeepMind/Google Research blogları, MIT News, Quanta | `official-doc` — yalnız proje anahtar kelimesiyle eşleşenler |
+
+Denenip eklenmeyenler (2026-11-30): Semantic Scholar (anahtarsız 429), NIST CSRC yayın akışı (404),
+PyTorch ve Lean blog akışları (404). Tam tarama 60 istek ≈ 3–4 dk (sınır 80).
 
 Bir kaynak hata verirse tarama durmaz; hata `research/scan-log.jsonl`'a ve haftalık rapora yazılır.
 Veri uydurulmaz. Tüm dış kayıtlar sınıf **E** (doğrulanmamış girdi) sayılır.

@@ -60,7 +60,7 @@ class FakeClient:
         self.fail = fail or set()
         self.max_requests = max_requests
 
-    def _check(self, url, params):
+    def _check(self, url, params):  # noqa: D401
         from lab.http import BudgetExceeded
         if self.count >= self.max_requests:
             raise BudgetExceeded("istek sınırı doldu")
@@ -72,14 +72,15 @@ class FakeClient:
 
     def get(self, url, params=None, headers=None):
         self._check(url, params)
-        if "arxiv" in url:
+        if "export.arxiv.org" in url:
             return (FIX / "arxiv.xml").read_bytes()
-        raise AssertionError(url)
+        return (FIX / "feed_rss.xml").read_bytes()  # RSS/Atom akışları
 
     def get_json(self, url, params=None, headers=None):
         self._check(url, params)
-        if "crossref" in url:
-            return json.loads((FIX / "crossref.json").read_text())
-        if "github" in url:
-            return json.loads((FIX / "github.json").read_text())
+        for host, fix in (("crossref", "crossref.json"), ("api.github.com", "github.json"),
+                          ("openalex", "openalex.json"), ("zenodo", "zenodo.json"),
+                          ("huggingface", "hf_models.json")):
+            if host in url:
+                return json.loads((FIX / fix).read_text())
         raise AssertionError(url)

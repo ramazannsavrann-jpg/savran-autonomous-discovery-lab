@@ -63,6 +63,10 @@ def scan(lab: Lab, client: Client | None = None, today: dt.date | None = None,
                         stats["duplicates"] += 1
                         continue
                     r.projects = classify(r, lab.projects, origin=pid)
+                    if scfg.get("require_keyword_match") and r.projects.get(pid, 0) <= 1:
+                        # Genel akışlardan (ör. RFC, blog) yalnız projeyle ilgili girdiler alınır.
+                        stats["filtered"] = stats.get("filtered", 0) + 1
+                        continue
                     ref = {"first_seen": today.isoformat(), "source": r.source, "title": r.title[:120]}
                     for k in ks:
                         idx[k] = ref
@@ -97,7 +101,8 @@ def _md(lab: Lab, pid: str, day: str, recs: list[dict]) -> str:
     lines = [f"# {p.name} — yeni kayıtlar ({day})", "",
              f"{len(recs)} yeni kayıt. Puan = proje anahtar kelime eşleşmesi. "
              "Güvenilirlik: preprint = hakemsiz ön baskı, indexed-publication = DOI kayıtlı yayın, "
-             "open-source-code = kod deposu (çalıştırılmadı).", ""]
+             "open-source-code = kod deposu (çalıştırılmadı), open-dataset = açık veri arşivi, "
+             "model-hub = model/veri seti kaydı, official-doc = resmî duyuru/dokümantasyon.", ""]
     for r in recs:
         lines.append(f"## [{r['title']}]({r['url']})")
         lines.append(f"- Kaynak: {r['source']} · güvenilirlik: {r['reliability']} · tarih: {r['published'] or 'bilinmiyor'}"

@@ -4,7 +4,7 @@
 budget:
   paid_apis_allowed: false        # ücretli API yok; kod bu değeri true görürse durur
   max_results_per_query: 25       # kaynak başına sorgu sonucu
-  max_queries_per_run: 40         # bir taramada toplam dış istek
+  max_queries_per_run: 80         # bir taramada toplam dış istek (7 kaynak; ~4 dk, 10 dk iş sınırının altında)
   request_delay_seconds: 3        # arXiv kuralı: istekler arası en az 3 sn
   http_timeout_seconds: 25
 
@@ -22,6 +22,25 @@ sources:
     enabled: true
     reliability: open-source-code      # kod; bilimsel hakemlik yok
     url: https://api.github.com/search/repositories
+  openalex:
+    enabled: true
+    reliability: indexed-publication   # hakemli/indeksli yayın; atıf sayısı ile
+    url: https://api.openalex.org/works
+    mailto: info@aisaasavran.com
+    since_days: 730                    # son 2 yıl, en çok atıf alanlar
+  zenodo:
+    enabled: true
+    reliability: open-dataset          # açık veri/yazılım arşivi (CERN); dosyalar indirilmez
+    url: https://zenodo.org/api/records
+  huggingface:
+    enabled: true
+    reliability: model-hub             # model/veri seti kaydı; indirilmez, çalıştırılmaz
+    url: https://huggingface.co/api
+  feeds:
+    enabled: true
+    reliability: official-doc          # resmî duyuru/dokümantasyon akışları (RSS/Atom)
+    require_keyword_match: true        # yalnız proje anahtar kelimesiyle eşleşen girdiler
+  # semantic_scholar: anahtarsız erişim 429 veriyor (denendi 2026-11-30); eklenmedi.
 
 experiments:
   # Yalnız bu listedeki modüller çalışır. Yeni modül = PR + sahibin onayı.

@@ -15,4 +15,17 @@ queries:
   github:
     - 'generative engine optimization'
     - 'llm brand visibility'
+  openalex:
+    - large language model agents software
+    - retrieval augmented generation evaluation
+  zenodo:
+    - LLM benchmark
+  huggingface:
+    - 'model:agent'
+    - 'dataset:function calling'
+  feeds:
+    - 'https://huggingface.co/blog/feed.xml'
+    - 'https://openai.com/news/rss.xml'
+    - 'https://deepmind.google/blog/rss.xml'
+    - 'https://research.google/blog/rss/'
 keywords: [generative engine optimization, geo, llm, search, recommendation, brand, visibility, citation, factuality, hallucination, retrieval, perplexity, chatgpt, gemini, ranking]

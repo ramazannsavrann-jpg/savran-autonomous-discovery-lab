@@ -16,4 +16,17 @@ queries:
   github:
     - 'yosys openroad design space exploration'
     - 'sha256 asic verilog'
+  openalex:
+    - hardware accelerator energy efficiency
+    - SHA-256 hardware implementation
+  zenodo:
+    - FPGA benchmark
+    - RTL dataset
+  huggingface:
+    - 'model:verilog'
+    - 'dataset:verilog'
+  feeds:
+    - 'https://riscv.org/feed/'
+    - 'https://www.nist.gov/news-events/news/rss.xml'
+    - 'https://github.blog/changelog/feed/'
 keywords: [asic, rtl, verilog, systemverilog, accelerator, systolic, dataflow, sha-256, sha256, synthesis, yosys, openroad, fpga, microarchitecture, pipeline, ppa, hardware, eda, risc-v, design space exploration]
