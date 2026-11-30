@@ -1,0 +1,16 @@
+[project]
+name = "savran-lab"
+version = "0.1.0"
+description = "SAVRAN Autonomous Discovery Lab — sıfır bütçeli otonom araştırma ve deney laboratuvarı"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0,<7"]
+
+[project.scripts]
+savran-lab = "lab.cli:main"
+
+[tool.setuptools]
+packages = ["lab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,55 @@
+# SAVRAN Autonomous Discovery Lab — ana yapılandırma
+# Bu dosya laboratuvarın TEK yetki kaynağıdır. Burada listelenmeyen deney çalışmaz.
+
+lab:
+  name: "SAVRAN Autonomous Discovery Lab"
+  version: "0.1"
+
+budget:
+  monthly_usd: 0            # Sıfır bütçe. scripts/security_check.py 0 dışını reddeder.
+  paid_apis_allowed: false  # Ücretli API (Claude API dahil) yasak.
+
+research:
+  source: arxiv             # Ücretsiz, anahtarsız: https://export.arxiv.org/api/query
+  max_results_per_query: 10
+  request_delay_seconds: 3  # arXiv kullanım kuralı: istekler arası >= 3 sn
+  keywords:                 # Basit alaka puanı için (sezgisel, kanıt değildir)
+    - "faster"
+    - "speedup"
+    - "energy"
+    - "efficient"
+    - "lower bound"
+    - "novel algorithm"
+  queries:
+    - id: algorithms
+      query: 'cat:cs.DS'
+    - id: hardware-architecture
+      query: 'cat:cs.AR'
+    - id: numerical-methods
+      query: 'cat:math.NA AND abs:efficient'
+
+experiments:
+  # Sınırlar (security_check.py ile denetlenir):
+  #   - her deney timeout_seconds <= 300
+  #   - tüm deneylerin timeout toplamı <= 480 (workflow 10 dk sınırına sığsın)
+  allowlist:
+    sorting_benchmark:
+      description: "Sıralama algoritmalarının gerçek süre ölçümü ve doğruluk kontrolü"
+      timeout_seconds: 120
+      params:
+        sizes: [1000, 10000, 50000]
+        repeats: 3
+        seed: 42
+    monte_carlo_pi:
+      description: "Pi tahmini: düz Monte Carlo vs antitetik vs tabakalı örnekleme (varyans azaltma)"
+      timeout_seconds: 120
+      params:
+        samples: 200000
+        trials: 20
+        seed: 7
+    prime_sieve:
+      description: "Eratosthenes eleği varyantları: düz, yalnız-tek, bytearray dilimleme"
+      timeout_seconds: 120
+      params:
+        limit: 1000000
+        repeats: 3

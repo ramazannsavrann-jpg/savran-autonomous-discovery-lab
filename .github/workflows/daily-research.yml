@@ -1,0 +1,41 @@
+name: daily-research
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # her gün 04:17 UTC (07:17 TR)
+  workflow_dispatch:
+
+permissions:
+  contents: write   # yalnızca lab-data dalına veri yazmak için
+
+# lab-data dalına yazan tüm workflow'lar aynı grubu paylaşır: push çakışması olmaz.
+concurrency:
+  group: lab-data-writer
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      LAB_DATA_DIR: lab-data
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: lab-data dalını hazırla
+        run: scripts/data_branch.sh prepare
+      - name: arXiv taraması
+        run: python -m lab research
+      - name: Sonuçları lab-data dalına yaz
+        if: always()
+        run: scripts/data_branch.sh publish "research $(date -u +%F)"
+      - name: Özet
+        if: always()
+        run: |
+          f="lab-data/research/$(date -u +%F).md"
+          if [ -f "$f" ]; then cat "$f" >> "$GITHUB_STEP_SUMMARY"; fi

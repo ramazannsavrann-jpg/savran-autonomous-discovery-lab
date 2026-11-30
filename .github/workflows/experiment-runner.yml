@@ -1,0 +1,48 @@
+name: experiment-runner
+
+on:
+  schedule:
+    - cron: "29 3 * * 3"   # çarşamba 03:29 UTC — tüm izinli deneyler
+  workflow_dispatch:
+    inputs:
+      experiment:
+        description: "Çalıştırılacak deney (yalnız config/lab.yaml izin listesi)"
+        type: choice
+        default: all
+        options:
+          - all
+          - sorting_benchmark
+          - monte_carlo_pi
+          - prime_sieve
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lab-data-writer
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      LAB_DATA_DIR: lab-data
+      EXPERIMENT: ${{ inputs.experiment || 'all' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Yapılandırma doğrulama
+        run: python -m lab validate
+      - name: lab-data dalını hazırla
+        run: scripts/data_branch.sh prepare
+      - name: Deney (izin listesi CLI'da da denetlenir)
+        run: python -m lab experiment run "$EXPERIMENT"
+      - name: Sonuçları lab-data dalına yaz
+        if: always()
+        run: scripts/data_branch.sh publish "experiment $EXPERIMENT"
