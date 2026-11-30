@@ -1,0 +1,44 @@
+{
+ "id": "EXP-20261130-191625-sha256d_rounds",
+ "experiment": "sha256d_rounds",
+ "project": "virtual-chip",
+ "params": {
+  "nonces": 1500,
+  "start": 2083235893
+ },
+ "fingerprint": "7ecadc68285e1a17",
+ "started": "2026-11-30T19:16:25+00:00",
+ "limits": {
+  "timeout_seconds": 30,
+  "memory_mb": 256
+ },
+ "environment": {
+  "python": "3.13.18",
+  "machine": "x86_64",
+  "system": "Linux",
+  "cpus": 4,
+  "runner": "local"
+ },
+ "status": "ok",
+ "metrics": {
+  "naive_rounds_per_nonce": 192.0,
+  "midstate_rounds_per_nonce": 128.0,
+  "pre3_rounds_per_nonce": 125.0,
+  "early_rounds_per_nonce": 122.002,
+  "naive_us_per_nonce": 458.97,
+  "midstate_us_per_nonce": 288.25,
+  "pre3_us_per_nonce": 291.41,
+  "early_us_per_nonce": 285.97,
+  "early_round_reduction_vs_naive_pct": 36.457,
+  "early_round_reduction_vs_midstate_pct": 4.686,
+  "early_speedup_vs_naive": 1.605,
+  "early_speedup_vs_midstate": 1.008,
+  "hits": 1,
+  "label": "SW-pure-python"
+ },
+ "correct": true,
+ "notes": "kabul kümeleri aynı=True, hashlib eşleşmesi=True, genesis bulundu=True",
+ "wall_seconds": 1.9946,
+ "peak_rss_mb": 18.4,
+ "comparison": null
+}

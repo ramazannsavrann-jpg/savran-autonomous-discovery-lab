@@ -1,0 +1,52 @@
+id: H-virtual-chip-001
+project: virtual-chip
+title: 'SHA-256d nonce basina tur azaltma: midstate + 3 tur on hesap + erken red'
+status: supported
+evidence_class: B
+problem: 'SHA-256d madenciliğinde her nonce için SHA256(SHA256(80 bayt başlık)) hesaplanır: düz yöntemde 3 sıkıştırma
+  × 64 tur = 192 tur. Sanal ASIC (Virtual Chip) için nonce başına iş miktarının alt sınırına yaklaşmak gerekiyor.'
+current_method: Düz SHA-256d (192 tur/nonce); endüstride yaygın midstate (128 tur/nonce).
+proposed_method: 'Midstate + ikinci bloğun nonce''tan bağımsız ilk 3 turu ve W16, W17''nin bir kez hesaplanması
+  + erken red: hedef ''H7 = 0'' iken H7 = IV7 + h64 ve SHA-256 kaydırma yapısı gereği h64 = e61 olduğundan, e61
+  ≠ −IV7 (mod 2^32) ise 61. turda reddedilir.'
+rationale: SHA-256 turunda h←g, g←f, f←e olduğundan h(t+3) = e(t); dolayısıyla son kelime 61. turdan sonra belirlidir.
+  İkinci bloğun W0..W2'si ve W16 = f(W14, W9, W1, W0), W17 = f(W15, W10, W2, W1) nonce (W3) içermez.
+expected_advantage: 'Nonce başına tur: 192 → 122 (%36,5 azalma; midstate''e göre %4,7). Donanımda (Virtual Chip)
+  tur sayısı ≈ enerji/alan vekili — donanım kazancı ayrı hipotezdir (sınıf D).'
+success_criterion: 'Deney sha256d_rounds: early_round_reduction_vs_naive_pct ≥ 35, n ≥ 3, CV < %10; dört yöntemin
+  kabul kümesi aynı, hashlib ile bit bit eşleşme ve genesis nonce''unun bulunması.'
+experiment_method: 'lab/experiments/modules/sha256d_rounds.py: saf Python SHA-256 sıkıştırması, tur sayaçları; 1500
+  nonce''luk genesis penceresi; izole deney motoru (n=3 yerel, Actions''ta programlı).'
+failure_modes:
+- 'Saf Python''da süreyi tur sayısı değil yorumlayıcı ek yükü belirler: erken redin süre kazancı gürültü içinde
+  (1,04× ± 0,10) — gösterilemedi.'
+- Hedef 'H7 = 0'dan gevşekse (havuz payı) erken red koşulu farklıdır; burada yalnız H7 = 0 incelendi.
+- Bilinen teknikler (midstate, erken red) — yenilik iddiası yok; doğrulanmış referans olarak kullanılır.
+algorithm:
+  definition: 'pre = (S3 = tur_0..2(midstate, W0..W2), W16, W17). Her nonce n için: W3 = bswap32(n); W18..63 hesapla;
+    S = midstate + tur_3..63(S3); ikinci hash: W''0..7 = S, sabit dolgu; tur_0..60; e61 ≠ 2^32 − 0x5be0cd19 ise
+    red; değilse tur_61..63 ve tam hedef kontrolü.'
+  pseudocode: "for n in nonces:\n  W[3] = bswap32(n); W[18..63] = schedule(W)\n  S = MID + rounds(S3, W, 3..63)\n\
+    \  W2 = pad(S); X = rounds(IV, W2, 0..60)\n  if X.e != (-IV7 mod 2^32): continue   # 61 turda red\n  X = rounds(X,\
+    \ W2, 61..63)\n  if IV7 + X.h == 0 and full_target_ok(IV + X): found(n)"
+  prototype: sha256d_rounds
+sources:
+- https://en.bitcoin.it/wiki/Block_hashing_algorithm
+- FIPS 180-4 (SHA-256 standardı)
+created: '2026-11-30'
+novelty: known
+result:
+  experiment: sha256d_rounds
+  metric: early_round_reduction_vs_naive_pct
+  threshold: 35
+  direction: '>='
+measurements:
+  local_n3:
+    early_round_reduction_vs_naive_pct: 36.457 ± 0 (CV %0)
+    early_round_reduction_vs_midstate_pct: 4.686 ± 0
+    early_speedup_vs_midstate: 1.041 ± 0.101 (CV %9,7) — fark gösterilemedi
+    early_speedup_vs_naive: 1.588 ± 0.176 (CV %11,1, kararsız)
+  github_actions: ölçülmedi (bir sonraki experiment-runner çalışmasında)
+next_hypotheses:
+- 'H-virtual-chip-002 (D): Virtual Chip RTL''inde tur başına enerji modeliyle 122/128 tur oranının enerjiye yansıması'
+- 'Pay (share) hedefleri için H7 < T koşulunda erken red: 61. turda e61 aralık kontrolü (taşma/elde analizi gerekir)'
