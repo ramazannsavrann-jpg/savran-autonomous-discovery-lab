@@ -1,0 +1,62 @@
+name: experiment-runner
+
+on:
+  schedule:
+    - cron: "29 3 * * 3"   # çarşamba 03:29 UTC: config'deki `scheduled` listesi
+  workflow_dispatch:
+    inputs:
+      experiment:
+        description: "Deney (yalnız config/lab.yaml izin listesi) ya da 'scheduled'"
+        type: choice
+        default: scheduled
+        options:
+          - scheduled
+          - sieve_compare
+          - sha256d_software
+          - collatz_records
+      force:
+        description: "Aynı kod+parametre daha önce çalıştıysa bile yeniden ölç"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lab-data-writer
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      EXPERIMENT: ${{ inputs.experiment || 'scheduled' }}
+      FORCE: ${{ inputs.force && 'true' || 'false' }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - run: echo "LAB_T0=$(date +%s)" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Deney (izin listesi CLI ve deney motorunda da denetlenir)
+        run: |
+          args=()
+          if [ "$FORCE" = "true" ]; then args+=(--force); fi
+          if [ "$EXPERIMENT" = "scheduled" ]; then
+            python -m lab experiment run --scheduled "${args[@]}"
+          else
+            python -m lab experiment run "$EXPERIMENT" "${args[@]}"
+          fi
+      - name: Çalışmayı kaydet ve sonuçları commit'le
+        if: always()
+        env:
+          FINAL_STATUS: ${{ job.status }}
+        run: |
+          python -m lab log-run --workflow experiment-runner --status "$FINAL_STATUS" \
+            --seconds $(( $(date +%s) - LAB_T0 )) --url "$RUN_URL"
+          scripts/commit_data.sh "experiments: $EXPERIMENT"

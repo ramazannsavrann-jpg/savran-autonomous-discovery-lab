@@ -26,17 +26,44 @@ Gerçek başarısızlık kaydı: `research/failed-attempts/EXP-20261130-171022-c
 Deney izolasyonu: ayrı süreç, `python -I`, temiz ortam, CPU/bellek/dosya sınırı, süre aşımı, deney içinde ağ ve
 alt süreç kapalı. Bu **yumuşak bir kum havuzu**, işletim sistemi seviyesinde izolasyon değil. Bu yüzden yalnız repodaki onaylı modüller çalışır.
 
+## 2026-11-30 — v0.2: HANDOFF 1–6 tamamlandı (Claude Code, dal `claude/savran-discovery-lab-tasks-m302sa`)
+
+v0.1 kodu yeniden yazılmadı; üzerine eklendi. Doğrulama: `python scripts/security_check.py` temiz,
+`python -m pytest -q` → **100 passed** (ağsız), actionlint 1.7.12 → 4 workflow temiz.
+
+| # | İş | Dosya | Kanıt |
+|---|---|---|---|
+| 1 | CLI | `lab/cli.py` | HANDOFF'taki tüm komutlar + `scan --skip-if-done`, `experiment run --scheduled`, `log-run`; `tests/test_cli.py` |
+| 2 | Haftalık rapor | `lab/report.py` | kayıtlar (proje başına en iyi 10), deney + karşılaştırma, başarısızlıklar, hipotezler, tarama hataları, istek ve Actions dakikası; `tests/test_report.py` |
+| 3 | Ağsız testler | `tests/` (+ `fixtures/` arXiv XML, Crossref/GitHub JSON) | 100 test; soket engeli `conftest.py`, engelin çalıştığı ayrıca test ediliyor |
+| 4 | Güvenlik denetimi | `scripts/security_check.py` | 30 test, ihlaller kasıtlı enjekte edilerek; ek: deney modüllerinde ağ/alt süreç importu yasağı, ücretli SDK/bağımlılık taraması |
+| 5 | Workflow'lar | `.github/workflows/{ci,daily-research,weekly-report,experiment-runner}.yml`, `scripts/commit_data.sh` | bot commit yalnız `research/`+`reports/` (betik + `--bot-diff`, yerel bare repo ile 4 test); her çalışma `research/actions-log.jsonl`'a |
+| 6 | Belgeler | `docs/KURULUM.md`, `docs/ANDROID.md`, `docs/LIMITLER.md` | — |
+
+Uçtan uca (yerel, gerçek ağ): `scan --project mathematical-discovery` → 7 istek, 127 kayıt, 124 yeni, 0 hata, 21 sn;
+ardından rapor bu verilerle üretildi. (Bu tarama geçici kopyada yapıldı, repoya veri eklenmedi.)
+
+### v0.1 kodunda bulunan ve düzeltilen hatalar
+1. **Deney kaydı üzerine yazma:** aynı saniyede iki çalıştırma aynı `EXP-…` kimliğini alıyor, ilk JSON kaydı
+   siliniyordu. Artık `-2`, `-3` eki alıyor (`runner.run`). Test: `test_duplicate_run_skipped_unless_forced`.
+2. **Yanıltıcı karşılaştırma:** deney, parametreleri farklı önceki çalıştırmayla kıyaslanıyordu ("asal sayısı −%47").
+   Artık önce aynı parametreli son başarılı çalıştırma seçiliyor; farklıysa CLI ve rapor bunu açıkça yazıyor.
+3. **Tekrar ayıklama — başlık normalleştirme:** `—`, `’` gibi ASCII dışı noktalama kelimeleri birleştiriyordu
+   (`Hızlı—Algoritma` → `hzlalgoritma`), `ı` düşüyordu. Düzeltildi. Mevcut 191 kayıttan yalnız 2'sinin başlık
+   anahtarı değişiyor ve ikisinin de DOI anahtarı var; tekrar ayıklama bozulmaz.
+
+### Doğrulanmamış olanlar (dürüstlük notu)
+- Workflow'lar **GitHub'da hiç çalışmadı** (PR birleşmeden `schedule` çalışmaz). İlk iş: sıradaki işler 1.
+- `GITHUB_TOKEN` ile `main`'e push, repo/kuruluş "Workflow permissions" ayarına ve dal korumasına bağlı (KURULUM §1).
+- `docs/ANDROID.md` adımları telefonda denenmedi.
+- Programlı deneyler yerelde zaten ölçüldüğü için Actions'ta tekrar-önleme yüzünden **atlanacak**; Actions
+  ölçümü için ilk seferde `force` seçilmeli (bilinçli tasarım; LIMITLER.md).
+
 ## Sıradaki işler (sırayla)
-1. `lab/cli.py`: `python -m lab scan | report | experiment run <ad> [--param k=v] [--force] | experiments | hypothesis new|validate|inputs | projects`
-2. `lab/report.py`: haftalık rapor → `reports/weekly/YYYY-Www.md` (son 7 günün yeni kayıtları (proje başına en iyi 10),
-   deneyler ve karşılaştırmaları, başarısızlıklar, hipotez durumu, tarama hataları, istek/dakika kullanımı)
-3. `tests/` (pytest, ağsız; kaynak çıktıları için örnek XML/JSON fixture): config doğrulama, ayrıştırıcılar, tekrar ayıklama,
-   sınıflandırma, hipotez doğrulama, deney izin listesi, süre aşımı, bellek sınırı, ağ engeli, rapor.
-4. `scripts/security_check.py` (CI'da çalışır): gizli anahtar desenleri; her workflow'da `timeout-minutes`,
-   en az izin (`permissions`), `pull_request_target` yok, yalnız `ubuntu-latest`; `paid_apis_allowed: false`;
-   bot commit'lerinin yalnız `research/` ve `reports/` altını değiştirmesi.
-5. `.github/workflows/`: `ci.yml` (push + workflow_dispatch, test + güvenlik), `daily-research.yml` (zamanlı + dispatch),
-   `weekly-report.yml`, `experiment-runner.yml` (yalnız dispatch'te seçmeli liste + haftalık programda `scheduled` listesi).
-   Hepsinde: `timeout-minutes` ≤ 10, `concurrency`, hata olursa günlük dosyaya yazılsın, otomasyon commit'i yalnız veri dosyalarını değiştirsin.
-6. `docs/KURULUM.md`, `docs/ANDROID.md` (GitHub Mobile ile: kayıt okuma, Actions durumu, deney başlatma, PR onayı), `docs/LIMITLER.md`.
-7. Sonra: Lean 4 (`formal/`, matematik hipotezleri için), Rust (yalnız ölçülmüş darboğazda).
+1. PR birleşince Actions'tan elle: `experiment-runner` (`scheduled`, `force` işaretli) → `daily-research` →
+   `weekly-report`. `main`'de veri commit'lerini ve `research/actions-log.jsonl`'u doğrula; sonucu buraya yaz.
+2. İlk gerçek hipotez: `python -m lab hypothesis inputs virtual-chip` → taslak → alanları doldur → `proposed`.
+   Aday (sınıf E): SHA-256d'de midstate + erken red; mevcut ölçüm midstate hızlanması yalnız ~1,02–1,09× (SW).
+3. Haftalık raporda deney tekrarlarından ortalama/sapma ve gerileme uyarısı (tek ölçüm gürültülü).
+4. 60 gün etkinlik kuralına karşı aylık kontrol (LIMITLER.md).
+5. Lean 4 (`formal/`, matematik hipotezleri için), Rust (yalnız ölçülmüş darboğazda).

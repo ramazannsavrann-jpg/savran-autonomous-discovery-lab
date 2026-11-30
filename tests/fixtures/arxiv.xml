@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">
+  <title>ArXiv Query</title>
+  <entry>
+    <id>http://arxiv.org/abs/2611.00001v2</id>
+    <published>2026-11-29T10:00:00Z</published>
+    <title>A Systolic Array
+      Accelerator for SHA-256 with RTL Synthesis</title>
+    <summary>We present an ASIC accelerator using a pipeline microarchitecture.</summary>
+    <author><name>Ada Lovelace</name></author>
+    <author><name>Alan Turing</name></author>
+    <arxiv:doi>10.1234/example.2026.1</arxiv:doi>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.00002v1</id>
+    <published>2026-11-28T10:00:00Z</published>
+    <title>On the Geometry of Something Entirely Unrelated</title>
+    <summary>A purely descriptive study.</summary>
+    <author><name>Emmy Noether</name></author>
+  </entry>
+</feed>

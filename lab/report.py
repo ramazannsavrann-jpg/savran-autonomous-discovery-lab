@@ -1,0 +1,241 @@
+"""Haftalık rapor → reports/weekly/YYYY-Www.md
+
+İçerik: haftanın yeni kayıtları (proje başına en iyi 10), deneyler ve önceki sonuçla
+karşılaştırmaları, başarısız denemeler, hipotez durumu, tarama hataları, istek ve
+GitHub Actions dakika kullanımı. Yalnız diskteki kayıtlardan üretilir; ağ kullanmaz.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import math
+import re
+from collections import Counter
+from pathlib import Path
+
+import yaml
+
+from lab import hypothesis
+from lab.config import Lab
+
+WEEK_RE = re.compile(r"^(\d{4})-W(\d{2})$")
+FREE_PRIVATE_MINUTES = 2000  # GitHub Free, özel repo, aylık (bkz. docs/LIMITLER.md)
+
+EVIDENCE = ("A bilimsel olarak kanıtlanmış · B gerçek deneyle doğrulanmış · C simülasyonla desteklenmiş · "
+            "D teorik olarak mümkün görünen hipotez · E henüz test edilmemiş fikir · "
+            "F mevcut bilgilerle mümkün görünmüyor")
+
+
+def week_of(d: dt.date) -> str:
+    y, w, _ = d.isocalendar()
+    return f"{y}-W{w:02d}"
+
+
+def week_range(week: str) -> tuple[dt.date, dt.date]:
+    m = WEEK_RE.match(week or "")
+    if not m:
+        raise ValueError(f"hafta YYYY-Www biçiminde olmalı (ör. 2026-W48): {week!r}")
+    try:
+        start = dt.date.fromisocalendar(int(m.group(1)), int(m.group(2)), 1)
+    except ValueError as e:
+        raise ValueError(f"geçersiz hafta: {week}") from e
+    return start, start + dt.timedelta(days=6)
+
+
+def _jsonl(p: Path) -> list[dict]:
+    if not p.exists():
+        return []
+    out = []
+    for i, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip():
+            continue
+        try:
+            out.append(json.loads(line))
+        except json.JSONDecodeError:
+            out.append({"_bozuk_satir": i, "_dosya": p.name})
+    return out
+
+
+def _date(s: str | None) -> dt.date | None:
+    try:
+        return dt.date.fromisoformat((s or "")[:10])
+    except ValueError:
+        return None
+
+
+def log_run(lab: Lab, workflow: str, status: str, seconds: int, url: str = "",
+            now: dt.datetime | None = None) -> dict:
+    """Bir workflow çalışmasını kaydeder. GitHub her işi dakikaya yukarı yuvarlar."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    rec = {"ts": now.isoformat(timespec="seconds"), "workflow": workflow, "status": status,
+           "seconds": max(0, int(seconds)), "billed_minutes": max(1, math.ceil(max(0, seconds) / 60)),
+           "url": url}
+    p = lab.root / "research" / "actions-log.jsonl"
+    p.parent.mkdir(parents=True, exist_ok=True)
+    with p.open("a", encoding="utf-8") as f:
+        f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    return rec
+
+
+def collect(lab: Lab, week: str) -> dict:
+    start, end = week_range(week)
+    inw = lambda d: d is not None and start <= d <= end  # noqa: E731
+    R = lab.root / "research"
+
+    records: dict[str, list[dict]] = {}
+    for pid in lab.projects:
+        recs = []
+        d = start
+        while d <= end:
+            f = R / "inbox" / d.isoformat() / f"{pid}.json"
+            if f.exists():
+                try:
+                    recs += json.loads(f.read_text(encoding="utf-8"))
+                except json.JSONDecodeError:
+                    pass
+            d += dt.timedelta(days=1)
+        recs.sort(key=lambda r: (-(r.get("projects") or {}).get(pid, 0), r.get("title", "")))
+        records[pid] = recs
+
+    experiments = []
+    for f in sorted((R / "experiments").glob("EXP-*.json")):
+        try:
+            e = json.loads(f.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            continue
+        if inw(_date(e.get("started"))):
+            experiments.append(e)
+    experiments.sort(key=lambda e: (e.get("started", ""), len(e.get("id", "")), e.get("id", "")))
+
+    failed = []
+    for f in sorted((R / "failed-attempts").glob("EXP-*.md")):
+        m = re.match(r"EXP-(\d{8})-", f.name)
+        d = dt.datetime.strptime(m.group(1), "%Y%m%d").date() if m else None
+        if inw(d):
+            text = f.read_text(encoding="utf-8")
+            failed.append({"file": f"research/failed-attempts/{f.name}",
+                           "analysed": "DOLDURULACAK" not in text})
+
+    scans = [s for s in _jsonl(R / "scan-log.jsonl") if inw(_date(s.get("date")))]
+    runs = [r for r in _jsonl(R / "actions-log.jsonl") if inw(_date(r.get("ts")))]
+
+    hyps = []
+    for f in sorted((R / "hypotheses").rglob("*.yaml")):
+        try:
+            doc = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
+        except yaml.YAMLError:
+            doc = {}
+        hyps.append({"id": doc.get("id", f.stem), "project": doc.get("project", "?"),
+                     "status": doc.get("status", "?"), "evidence": doc.get("evidence_class", "?"),
+                     "title": doc.get("title", "")})
+    return {"week": week, "start": start, "end": end, "records": records, "experiments": experiments,
+            "failed": failed, "scans": scans, "runs": runs, "hypotheses": hyps,
+            "hypothesis_errors": hypothesis.validate_all(lab)}
+
+
+def _cell(x) -> str:
+    return str(x).replace("|", "\\|").replace("\n", " ")
+
+
+def render(lab: Lab, c: dict, top: int = 10) -> str:
+    L = [f"# Haftalık laboratuvar raporu — {c['week']}", "",
+         f"Dönem: {c['start']} – {c['end']} · Üretim: kayıtlardan otomatik · Kanıt sınıfları: {EVIDENCE}", ""]
+
+    exps, scans, runs = c["experiments"], c["scans"], c["runs"]
+    st = Counter(e.get("status") for e in exps)
+    n_new = sum(len(v) for v in c["records"].values())
+    L += ["## Özet", "",
+          f"- Tarama: **{len(scans)}** · istek: **{sum(s.get('requests', 0) for s in scans)}** · "
+          f"yeni kayıt (proje atamaları dahil): **{n_new}** · tekrar ayıklanan: "
+          f"**{sum(s.get('duplicates', 0) for s in scans)}**",
+          f"- Deney: **{len(exps)}** ({', '.join(f'{k}: {v}' for k, v in sorted(st.items())) or 'yok'})",
+          f"- Başarısız deney kaydı: **{len(c['failed'])}** "
+          f"(analizi bekleyen: {sum(not f['analysed'] for f in c['failed'])})",
+          f"- Hipotez: **{len(c['hypotheses'])}** · doğrulama hatalı dosya: **{len(c['hypothesis_errors'])}**", ""]
+
+    L += [f"## Yeni kayıtlar (proje başına en iyi {top})", "",
+          "> Kayıtlar dış kaynaktır, laboratuvarca doğrulanmamıştır (sınıf E). "
+          "Güvenilirlik: preprint = hakemsiz · indexed-publication = DOI kayıtlı · open-source-code = kod (çalıştırılmadı).", ""]
+    for pid, recs in c["records"].items():
+        p = lab.projects[pid]
+        src = Counter(r.get("source") for r in recs)
+        L.append(f"### {p.name} — {len(recs)} kayıt"
+                 + (f" ({', '.join(f'{k} {v}' for k, v in sorted(src.items()))})" if recs else ""))
+        L.append("")
+        if not recs:
+            L += ["_Bu hafta yeni kayıt yok._", ""]
+            continue
+        for r in recs[:top]:
+            L.append(f"- [{_cell(r.get('title', '?'))}]({r.get('url', '')}) — {r.get('source')}, "
+                     f"{r.get('reliability')}, {r.get('published') or 'tarih yok'}, "
+                     f"puan {(r.get('projects') or {}).get(pid, 0)}")
+        L.append("")
+
+    L += ["## Deneyler ve karşılaştırma (sınıf B: bu ortamda gerçek ölçüm)", ""]
+    if not exps:
+        L += ["_Bu hafta deney çalışmadı._", ""]
+    else:
+        L += ["| Kimlik | Proje | Durum | Ortam | Süre (sn) | Ölçümler | Önceki sonuca göre |", "|---|---|---|---|---|---|---|"]
+        for e in exps:
+            m = e.get("metrics") or {}
+            ms = ", ".join(f"{k}={v}" for k, v in m.items())
+            comp = e.get("comparison") or {}
+            deltas = ", ".join(f"{k} {d['change_pct']:+}%" for k, d in (comp.get("delta") or {}).items())
+            if comp and not comp.get("same_params"):
+                deltas = (deltas + " " if deltas else "") + "(parametreler FARKLI)"
+            elif comp and not comp.get("same_fingerprint"):
+                deltas = (deltas + " " if deltas else "") + "(deney kodu değişmiş)"
+            env = e.get("environment") or {}
+            L.append(f"| {e['id']} | {e.get('project')} | **{e.get('status')}** | "
+                     f"{env.get('runner', '?')}/{env.get('cpus', '?')} çekirdek | {e.get('wall_seconds', '-')} | "
+                     f"{_cell(ms) or '-'} | {_cell(deltas) or 'ilk ölçüm'} |")
+        L += ["", "> Süre ölçümleri paylaşımlı makinelerde %10–30 oynayabilir; yerel ve Actions ölçümleri "
+                  "birbiriyle karşılaştırılmaz.", ""]
+
+    L += ["## Başarısız denemeler", ""]
+    if not c["failed"]:
+        L.append("_Bu hafta başarısız deney yok._")
+    for f in c["failed"]:
+        L.append(f"- `{f['file']}` — analiz: {'yazıldı' if f['analysed'] else '**BEKLİYOR** (DOLDURULACAK)'}")
+    L.append("")
+
+    L += ["## Hipotez durumu", ""]
+    if not c["hypotheses"]:
+        L.append("_Henüz hipotez yok._ Girdi için: `python -m lab hypothesis inputs <proje>`")
+    else:
+        L += ["| Kimlik | Proje | Durum | Kanıt | Başlık |", "|---|---|---|---|---|"]
+        for h in c["hypotheses"]:
+            L.append(f"| {h['id']} | {h['project']} | {h['status']} | {h['evidence']} | {_cell(h['title'])} |")
+    for f, errs in c["hypothesis_errors"].items():
+        L.append(f"- `{f}`: {'; '.join(errs)}")
+    L.append("")
+
+    L += ["## Tarama hataları", ""]
+    errs = [(s.get("date"), e) for s in scans for e in (s.get("errors") or [])]
+    if not errs:
+        L.append("_Hata yok._")
+    for d, e in errs:
+        L.append(f"- {d} · {e.get('source')} · `{_cell(e.get('query', ''))}`: {_cell(e.get('error', ''))}")
+    L.append("")
+
+    L += ["## Kaynak kullanımı", ""]
+    mins = sum(r.get("billed_minutes", 0) for r in runs)
+    fails = [r for r in runs if r.get("status") not in ("success", "ok")]
+    L += [f"- Dış istek: {sum(s.get('requests', 0) for s in scans)} "
+          f"(tarama başına sınır {lab.budget['max_queries_per_run']})",
+          f"- Kayıtlı GitHub Actions çalışması: {len(runs)} · faturalanabilir dakika: **{mins}** "
+          f"(aylık tahmin ≈ {mins * 30 // 7} dk; özel repoda ücretsiz kota {FREE_PRIVATE_MINUTES} dk, "
+          "herkese açık repoda standart runner ücretsiz)",
+          "- Not: CI çalışmaları veri yazmadığı için bu sayıya dahil değil; kesin değer GitHub → Settings → Billing."]
+    for r in fails:
+        L.append(f"- Başarısız workflow: {r.get('ts')} `{r.get('workflow')}` → {r.get('status')} {r.get('url', '')}")
+    L.append("")
+    return "\n".join(L)
+
+
+def write(lab: Lab, week: str) -> Path:
+    c = collect(lab, week)
+    out = lab.root / "reports" / "weekly" / f"{week}.md"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(render(lab, c), encoding="utf-8")
+    return out

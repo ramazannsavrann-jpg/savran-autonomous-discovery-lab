@@ -26,8 +26,10 @@ class Record:
 
 
 def norm_title(t: str) -> str:
-    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
-    return re.sub(r"[^a-z0-9]+", " ", t).strip()
+    # Aksanlar atılır (é→e); ASCII dışı noktalama (—, ’) kelimeleri birleştirmesin diye boşluk olur.
+    t = unicodedata.normalize("NFKD", t.replace("ı", "i").replace("İ", "I"))
+    t = "".join(c if c.isascii() else ("" if unicodedata.combining(c) else " ") for c in t)
+    return re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
 
 
 def keys(r: Record) -> list[str]:
