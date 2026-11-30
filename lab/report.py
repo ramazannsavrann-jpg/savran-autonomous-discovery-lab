@@ -224,13 +224,23 @@ def render(lab: Lab, c: dict, top: int = 10) -> str:
     L += [f"- Dış istek: {sum(s.get('requests', 0) for s in scans)} "
           f"(tarama başına sınır {lab.budget['max_queries_per_run']})",
           f"- Kayıtlı GitHub Actions çalışması: {len(runs)} · faturalanabilir dakika: **{mins}** "
-          f"(aylık tahmin ≈ {mins * 30 // 7} dk; özel repoda ücretsiz kota {FREE_PRIVATE_MINUTES} dk, "
+          f"({_monthly_estimate(runs, mins)}; özel repoda ücretsiz kota {FREE_PRIVATE_MINUTES} dk, "
           "herkese açık repoda standart runner ücretsiz)",
           "- Not: CI çalışmaları veri yazmadığı için bu sayıya dahil değil; kesin değer GitHub → Settings → Billing."]
     for r in fails:
         L.append(f"- Başarısız workflow: {r.get('ts')} `{r.get('workflow')}` → {r.get('status')} {r.get('url', '')}")
     L.append("")
     return "\n".join(L)
+
+
+def _monthly_estimate(runs: list[dict], mins: int) -> str:
+    """Kaydı olan gün başına ortalamadan 30 günlük tahmin. Az günlük veriyle tahmin kabadır."""
+    days = {(r.get("ts") or "")[:10] for r in runs if r.get("ts")}
+    if not days:
+        return "aylık tahmin: veri yok"
+    est = round(mins / len(days) * 30)
+    note = " — 7 günden az veri, kaba tahmin" if len(days) < 7 else ""
+    return f"aylık tahmin ≈ {est} dk ({len(days)} günlük kayıttan{note})"
 
 
 def write(lab: Lab, week: str) -> Path:

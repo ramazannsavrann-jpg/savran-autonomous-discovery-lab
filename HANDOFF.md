@@ -59,11 +59,31 @@ ardından rapor bu verilerle üretildi. (Bu tarama geçici kopyada yapıldı, re
 - Programlı deneyler yerelde zaten ölçüldüğü için Actions'ta tekrar-önleme yüzünden **atlanacak**; Actions
   ölçümü için ilk seferde `force` seçilmeli (bilinçli tasarım; LIMITLER.md).
 
+## 2026-11-30 — İlk gerçek GitHub Actions çalışmaları (PR #1 birleşti)
+
+Workflow'lar `main`'de API ile elle tetiklendi; üçü de **başarılı**. Bot commit'leri yalnız `research/` ve `reports/` değiştirdi.
+
+| Workflow | Çalışma | Süre | Sonuç | Bot commit |
+|---|---|---|---|---|
+| ci (main) | 46481319449 | ~15 sn | success | — |
+| experiment-runner (`scheduled`, `force`) | 46481415657 | 11 sn | sieve_compare ok, sha256d_software ok (github-actions, 4 çekirdek) | `fd01451` |
+| daily-research | 46481583154 | ~1 dk 47 sn | 29 istek · 631 kayıt · 445 yeni · 186 tekrar · 0 hata | `21ca9e0` |
+| weekly-report (`week=2026-W49`) | 46481968320 | — | `reports/weekly/2026-W49.md` | `81e6f4e` |
+
+İlk Actions ölçümleri (sınıf B, github-actions, 4 çekirdek; tek ölçüm): sieve en iyi/klasik 2,36× (odd_only);
+SHA-256d midstate hızlanması 1,074× (SW). Aynı deney yerelde 1,02× ve 1,29× vermişti ⇒ tek ölçüm gürültülü
+(madde 3'ün gerekçesi).
+
+Notlar:
+- PR #1 squash yerine merge commit ile birleşti; ilk sıfırdan denemenin commit'leri geçmişte var, dosyaları ağaçta yok.
+- Sahibin diğer oturumu `c399332` ile CLAUDE.md'ye kalıcı birleştirme onayı ve `.claude/settings.json` izin listesi ekledi.
+- Rapordaki aylık dakika tahmini yanlıştı (tek günlük veriyi haftalık sayıyordu); artık veri olan gün sayısına göre
+  hesaplanıyor ve 7 günden az veride "kaba tahmin" uyarısı veriyor.
+
 ## Sıradaki işler (sırayla)
-1. PR birleşince Actions'tan elle: `experiment-runner` (`scheduled`, `force` işaretli) → `daily-research` →
-   `weekly-report`. `main`'de veri commit'lerini ve `research/actions-log.jsonl`'u doğrula; sonucu buraya yaz.
-2. İlk gerçek hipotez: `python -m lab hypothesis inputs virtual-chip` → taslak → alanları doldur → `proposed`.
-   Aday (sınıf E): SHA-256d'de midstate + erken red; mevcut ölçüm midstate hızlanması yalnız ~1,02–1,09× (SW).
-3. Haftalık raporda deney tekrarlarından ortalama/sapma ve gerileme uyarısı (tek ölçüm gürültülü).
-4. 60 gün etkinlik kuralına karşı aylık kontrol (LIMITLER.md).
-5. Lean 4 (`formal/`, matematik hipotezleri için), Rust (yalnız ölçülmüş darboğazda).
+1. İlk gerçek hipotez: `python -m lab hypothesis inputs virtual-chip` → taslak → alanları doldur → `proposed`.
+   Aday (sınıf E): SHA-256d'de midstate + erken red; ölçülen midstate hızlanması 1,02–1,29× (SW, gürültülü).
+2. Haftalık raporda deney tekrarlarından ortalama/sapma ve gerileme uyarısı (tek ölçüm gürültülü — yukarıdaki kanıt).
+3. Zamanlı tetiklerin ilk kez kendiliğinden çalıştığını doğrula (daily-research 04:17 UTC, experiment-runner çarşamba,
+   weekly-report pazartesi); 60 gün etkinlik kuralına karşı aylık kontrol (LIMITLER.md).
+4. Lean 4 (`formal/`, matematik hipotezleri için), Rust (yalnız ölçülmüş darboğazda).
