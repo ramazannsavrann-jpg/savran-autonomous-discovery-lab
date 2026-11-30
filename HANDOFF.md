@@ -80,6 +80,14 @@ Notlar:
 - Rapordaki aylık dakika tahmini yanlıştı (tek günlük veriyi haftalık sayıyordu); artık veri olan gün sayısına göre
   hesaplanıyor ve 7 günden az veride "kaba tahmin" uyarısı veriyor.
 
+## 2026-11-30 — İstek dalı yöntemi (CLAUDE.md'deki "istek dalı yöntemi")
+
+`lab/istek.py`, `python -m lab istek-yeni|istek-isle`, `.github/workflows/istek.yml`, belgeler: KURULUM §5.
+`istek/<ad>` dalına itilen `research/istek/<id>/istek.yaml` → Actions indirir → sonuç aynı dala commit'lenir.
+Güvenlik: yalnız https GET, özel/yerel IP engeli (yönlendirmelerde de), boyut/sayı sınırı, dal kapsamı denetimi
+(main'e göre yalnız `research/istek/`), içerik çalıştırılmaz. CI artık `istek/**` dallarında çalışmaz.
+Testler: 17 yeni ağsız test (toplam 117). GitHub'da uçtan uca deneme: aşağıdaki "doğrulama" notuna bakın.
+
 ## Sıradaki işler (sırayla)
 1. İlk gerçek hipotez: `python -m lab hypothesis inputs virtual-chip` → taslak → alanları doldur → `proposed`.
    Aday (sınıf E): SHA-256d'de midstate + erken red; ölçülen midstate hızlanması 1,02–1,29× (SW, gürültülü).

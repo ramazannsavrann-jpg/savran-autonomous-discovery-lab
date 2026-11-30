@@ -72,3 +72,21 @@ python scripts/security_check.py && python -m lab projects && python -m pytest -
    `default_params`. Programlıysa `scheduled` listesine (programlıların süre toplamı ≤ 480 sn).
 3. `.github/workflows/experiment-runner.yml` → `options` listesine aynı adı ekleyin (denetim uyumsuzluğu yakalar).
 4. `tests/` altına ağsız test; `python scripts/security_check.py && python -m pytest -q`.
+
+## 5. İstek dalı yöntemi (erişilemeyen bir sayfayı GitHub Actions'a indirtmek)
+
+Claude'un çalıştığı ortam bazı siteleri açamayabilir. Bu durumda ağ ayarı istenmez; sayfa GitHub Actions'a indirtilir:
+
+```bash
+git checkout -b istek/<ad> origin/main
+python -m lab istek-yeni <id> https://ornek.org/sayfa [https://...] --amac "neden gerekli"
+git add research/istek/<id>/istek.yaml && git commit -m "istek: <id>" && git push -u origin istek/<ad>
+# ~1 dk sonra:
+git pull   # research/istek/<id>/sonuc.json + indirilen dosyalar
+```
+
+- `istek` workflow'u yalnız `istek/**` dallarında, yalnız `research/istek/**/istek.yaml` değişince çalışır.
+- Dal `main`'e göre **yalnız** `research/istek/` altını değiştirmiş olmalı; aksi halde iş reddedilir
+  (istek dalı kod/workflow değiştirmek için kullanılamaz).
+- Yalnız https GET; özel/yerel IP'ler (yönlendirmeler dahil) engelli; URL başına 5 MB, istek başına 10 URL / 20 MB.
+- İndirilen içerik **çalıştırılmaz**, yalnız kaydedilir (CLAUDE.md kuralı). İstek dalları `main`'e birleştirilmez.

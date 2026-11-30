@@ -2,6 +2,7 @@ name: ci
 
 on:
   push:
+    branches-ignore: ["istek/**"]   # istek dalları yalnız veri taşır; istek.yml denetler
   workflow_dispatch:
 
 permissions:

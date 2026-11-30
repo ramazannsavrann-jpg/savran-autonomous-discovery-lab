@@ -10,6 +10,8 @@
   hypothesis validate
   hypothesis inputs <proje> [--days N] [--top N]
   log-run --workflow W --status S --seconds N [--url U]   (GitHub Actions kaydı)
+  istek-yeni <id> <url> [<url> ...] [--amac METİN]          istek dalı için istek dosyası
+  istek-isle                                  bekleyen istekleri indir (GitHub Actions'ta çalışır)
 
 Çıkış kodları: 0 başarılı · 1 iş başarısız (deney/tarama/hipotez) · 2 reddedildi/geçersiz girdi.
 """
@@ -21,7 +23,9 @@ import json
 import sys
 from pathlib import Path
 
-from lab import hypothesis, report, research
+import yaml
+
+from lab import hypothesis, istek, report, research
 from lab.config import ConfigError, load
 from lab.experiments import runner
 
@@ -193,6 +197,49 @@ def cmd_log_run(lab, a) -> int:
     return 0
 
 
+def cmd_istek_yeni(lab, a) -> int:
+    d = lab.root / istek.ISTEK_DIR / a.id
+    p = d / "istek.yaml"
+    if p.exists():
+        print(f"HATA: zaten var: {p.relative_to(lab.root)}", file=sys.stderr)
+        return 2
+    d.mkdir(parents=True, exist_ok=True)
+    p.write_text(yaml.safe_dump({"id": a.id, "amac": a.amac or "", "urls": a.urls},
+                                allow_unicode=True, sort_keys=False), encoding="utf-8")
+    try:
+        istek.load_request(p)
+        for u in a.urls:
+            if not u.startswith("https://"):
+                raise istek.IstekHatasi(f"yalnız https: {u}")
+    except istek.IstekHatasi as e:
+        p.unlink()
+        print(f"HATA: {e}", file=sys.stderr)
+        return 2
+    print(f"İstek yazıldı: {p.relative_to(lab.root)} — istek/{a.id} dalına itin.")
+    return 0
+
+
+def cmd_istek_isle(lab, a) -> int:
+    done = istek.process(lab.root)
+    if not done:
+        print("Bekleyen istek yok.")
+        return 0
+    rc = 0
+    for s in done:
+        if s.get("error"):
+            rc = 1
+            print(f"[hata] {s['id']}: {s['error']}", file=sys.stderr)
+            continue
+        for r in s["results"]:
+            if r.get("error"):
+                rc = 1
+                print(f"[hata] {s['id']} {r['url']}: {r['error']}", file=sys.stderr)
+            else:
+                print(f"[{r['status']}] {s['id']} {r['url']} → {r['file']} ({r['bytes']} bayt"
+                      f"{', KESİLDİ' if r['truncated'] else ''})")
+    return rc
+
+
 def build_parser() -> argparse.ArgumentParser:
     ap = argparse.ArgumentParser(prog="python -m lab", description="SAVRAN Autonomous Discovery Lab")
     ap.add_argument("--root", help="Laboratuvar kökü (varsayılan: config/lab.yaml bulunan üst klasör)")
@@ -241,6 +288,13 @@ def build_parser() -> argparse.ArgumentParser:
     lr.add_argument("--seconds", type=int, required=True)
     lr.add_argument("--url", default="")
     lr.set_defaults(fn=cmd_log_run)
+
+    iy = sub.add_parser("istek-yeni", help="İstek dalı için istek dosyası oluştur")
+    iy.add_argument("id")
+    iy.add_argument("urls", nargs="+")
+    iy.add_argument("--amac", default="")
+    iy.set_defaults(fn=cmd_istek_yeni)
+    sub.add_parser("istek-isle", help="Bekleyen istekleri indir").set_defaults(fn=cmd_istek_isle)
     return ap
 
 
