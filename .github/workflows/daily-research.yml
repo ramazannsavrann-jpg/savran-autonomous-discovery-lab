@@ -39,6 +39,9 @@ jobs:
       - name: Rakip teknoloji ölçümü
         if: always()
         run: python -m lab competitors
+      - name: Algoritma fırsatları ve deney önerileri
+        if: always()
+        run: python -m lab opportunities
       - name: Çalışmayı kaydet ve veriyi commit'le
         if: always()
         env:

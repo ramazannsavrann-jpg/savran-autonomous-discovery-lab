@@ -129,8 +129,21 @@ def collect(lab: Lab, week: str) -> dict:
                      "status": doc.get("status", "?"), "evidence": doc.get("evidence_class", "?"),
                      "title": doc.get("title", "")})
     comp = competitors.compare(lab, end, records)
+    opp = None
+    for f in sorted((R / "opportunities").glob("*.json"), reverse=True):
+        if start.isoformat() <= f.stem <= end.isoformat():
+            opp = json.loads(f.read_text(encoding="utf-8"))
+            break
+    proposals = []
+    for f in sorted((R / "proposals").rglob("P-*.yaml")):
+        try:
+            doc = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
+        except yaml.YAMLError:
+            continue
+        if inw(_date(str(doc.get("created")))):
+            proposals.append(doc)
     return {"week": week, "start": start, "end": end, "records": records, "experiments": experiments,
-            "competitors": comp,
+            "competitors": comp, "opportunities": opp, "proposals": proposals,
             "failed": failed, "scans": scans, "runs": runs, "hypotheses": hyps,
             "hypothesis_errors": hypothesis.validate_all(lab)}
 
@@ -191,6 +204,36 @@ def render(lab: Lab, c: dict, top: int = 10) -> str:
             L.append(f"| {r['project']} | {r['name']} | {dv('stars')} | {r.get('latest_release') or '-'} "
                      f"{('(' + r['release_date'] + ')') if r.get('release_date') else ''} | {r.get('pushed_at') or '-'} | "
                      f"{dv('hf_downloads')} | {r.get('mentions', 0)} | {status} |")
+        L.append("")
+
+    L += ["## Algoritma fırsatları (sınıf E — dış iddialar, doğrulanmadı)", ""]
+    opp = c.get("opportunities")
+    if not opp:
+        L += ["_Bu hafta fırsat taraması yok (`python -m lab opportunities`)._", ""]
+    else:
+        L += [f"Tarama: {opp['date']} (son {opp['days']} gün). Puan = alaka + nicel iddia + karmaşıklık + yenilik + "
+              "açık kod + etki (atıf/indirme).", ""]
+        for pid, items in opp["projects"].items():
+            if not items:
+                continue
+            L.append(f"**{lab.projects[pid].name if pid in lab.projects else pid}**")
+            for o in items[:3]:
+                cl = ", ".join(f"{x['value']:g}{'×' if x['unit'] == 'x' else x['unit']} {x['metric']}" for x in o["claims"][:3])
+                L.append(f"- {o['score']} · [{_cell(o['title'])}]({o['url']}) — {cl or ', '.join(o['complexity'])}"
+                         f"{' · açık kod' if o['code_available'] else ''}")
+            L.append("")
+    props = c.get("proposals") or []
+    L += ["## Deney önerileri (otomatik üretildi, çalıştırılmadı)", ""]
+    if not props:
+        L += ["_Bu hafta yeni öneri yok._", ""]
+    else:
+        L += ["| Öneri | İddia | Deney | Kaynak |", "|---|---|---|---|"]
+        for d in props:
+            cl = d.get("claim") or {}
+            ex = d.get("experiment") or {}
+            L.append(f"| {d.get('id')} | {cl.get('value')}{'×' if cl.get('unit') == 'x' else cl.get('unit')} "
+                     f"{cl.get('metric')} | {ex.get('name') or 'yeni modül (PR + onay)'} | "
+                     f"[{_cell((d.get('source') or {}).get('title', ''))[:60]}]({(d.get('source') or {}).get('url', '')}) |")
         L.append("")
 
     L += ["## Deneyler ve karşılaştırma (sınıf B: bu ortamda gerçek ölçüm)", ""]
