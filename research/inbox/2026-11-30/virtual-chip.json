@@ -3092,5 +3092,282 @@
   "projects": {
    "virtual-chip": 1
   }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Low-Power Spiking Neural Network Acceleration with Differential Time Representation: A Modular Hardware Framework",
+  "url": "https://arxiv.org/abs/2611.32758v1",
+  "published": "2026-11-24",
+  "authors": [
+   "Daniel Windhager",
+   "Lothar Ratschbacher",
+   "Bernhard A. Moser",
+   "Michael Lunglmayr"
+  ],
+  "summary": "Spiking Neural Networks (SNNs) offer promising energy efficiency, making them well suited for energy-constrained applications. Much of their energy savings stems from the sparse encoding of spike trains. We show that spike trains can be represented more efficiently using Differential Time Representation (DTR), which requires fewer bits than Address-Event Representation (AER) or equidistantly sampled 1-bit spike trains. To support multiple input spike trains, we provide a rigorous proof that DTR sequences can be merged with low complexity. We also provide a set of modular hardware streaming components using this representation that can be flexibly connected to construct custom accelerator architectures for specific SNNs. Tailoring the hardware architecture to the selected SNN is streamlined by a Python framework combining the modular hardware components into a full SNN implementation. We use the framework to generate three accelerators for the Spiking Heidelberg Digits (SHD), Spiking Speech Commands (SSC), and PSMNIST benchmarks, each in a throughput-optimized parallel variant and a resource-reduced time-multiplexed variant. We report results for FPGA and ASIC implementations, the l",
+  "doi": null,
+  "arxiv_id": "2611.32758v1",
+  "query": "abs:\"neuromorphic\" AND abs:\"energy efficiency\"",
+  "projects": {
+   "future-technologies": 4,
+   "virtual-chip": 4
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "krishharma/aegis-mtstdp",
+  "url": "https://github.com/krishharma/aegis-mtstdp",
+  "published": "2026-09-16",
+  "authors": [
+   "krishharma"
+  ],
+  "summary": "Integer STDP continual-learning core for FPGA (Python golden model + Verilog). Tiny-net co-sim. IMU/power carrier PCB. Tables are simulator results. Not an ASIC. (★0, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "neuromorphic simulator",
+  "projects": {
+   "virtual-chip": 3,
+   "future-technologies": 1
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "varsith333/NeuroContinuum-1",
+  "url": "https://github.com/varsith333/NeuroContinuum-1",
+  "published": "2026-10-29",
+  "authors": [
+   "varsith333"
+  ],
+  "summary": "Self-healing neuromorphic edge chip: Python SNN simulator + Verilog RTL (verified on Icarus and Vivado xsim) + ASIC energy analysis + full docs. BCM meta-plasticity, Monte-Carlo confidence, first-spike decoding, online self-repair. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "neuromorphic simulator",
+  "projects": {
+   "future-technologies": 4,
+   "virtual-chip": 3
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Goedel-Prover-V2: Scaling Formal Theorem Proving with Scaffolded Data Synthesis and Self-Correction",
+  "url": "https://arxiv.org/abs/2508.03613v1",
+  "published": "2025-08-05",
+  "authors": [
+   "Yong Lin",
+   "Shange Tang",
+   "Bohan Lyu",
+   "Ziran Yang",
+   "Jui-Hui Chung",
+   "Haoyu Zhao",
+   "Lai Jiang",
+   "Yihan Geng",
+   "Jiawei Ge",
+   "Jingruo Sun"
+  ],
+  "summary": "We introduce Goedel-Prover-V2, a series of open-source language models that set a new state-of-the-art in automated theorem proving. Built on the standard expert iteration and reinforcement learning pipeline, our approach incorporates three key innovations: (1) Scaffolded data synthesis: We generate synthetic tasks of increasing difficulty to train the model to master increasingly complex theorems; (2) Verifier-guided self-correction: We enable the model to iteratively revise its proofs by leveraging feedback from the Lean compiler; (3) Model averaging: We merge model checkpoints to mitigate the decrease in model output diversity in later stages of training. Our small model, Goedel-Prover-V2-8B, reaches 84.6% pass@32 on MiniF2F and outperforms DeepSeek-Prover-V2-671B under the same metric, despite being 80X smaller. Our flagship model, Goedel-Prover-V2-32B, achieves 88.1% on MiniF2F at pass@32 in standard mode and 90.4% in self-correction mode, outperforming prior SOTA by a large margin. Additionally, our flagship model solves 86 problems on PutnamBench at pass@184, securing the first place among open-source models on the leaderboard, surpassing DeepSeek-Prover-V2-671B's record of ",
+  "doi": null,
+  "arxiv_id": "2508.03613v1",
+  "query": "abs:\"automated theorem proving\" AND abs:Lean",
+  "projects": {
+   "mathematical-discovery": 4,
+   "virtual-chip": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "CHIA: An open-source framework for principled, agentic AI-driven hardware/software co-design research",
+  "url": "https://arxiv.org/abs/2606.27350v3",
+  "published": "2026-06-25",
+  "authors": [
+   "Angela Cui",
+   "Ferran Hermida-Rivera",
+   "Jack Toubes",
+   "Raghav Gupta",
+   "Jim Fang",
+   "Chengyi Lux Zhang",
+   "Ella Schwarz",
+   "Junha Kim",
+   "Yakun Sophia Shao",
+   "Borivoje Nikolic"
+  ],
+  "summary": "Agentic artificial intelligence shows great promise for radically improving the pace of innovation in hardware/software co-design research across computer architecture, systems, compilers, and VLSI. Thus far, however, applications of AI in these contexts have generally been demonstrated in isolated settings on small-scale problems, due to the difficulty of designing and deploying complex AI-infused hardware and software development workflows. This paper introduces CHIA, an open-source hardware/software co-design framework for agile and principled research on the application of AI to co-design. CHIA treats the productive construction and scalable deployment of the co-design flow itself as a first-class objective. In CHIA, agentic AI-driven hardware and software design flows are expressed as CHIA loops: directed cyclic graphs whose nodes execute various system-on-chip design tools, microarchitectural simulators, software build systems, AI models, evolutionary coding agents, and more. The CHIA library provides node implementations for many popular tools, including Chipyard, gem5, ChampSim, FireSim, Hammer (thus several commercial ASIC CAD tools), Vivado, AlphaEvolve, AdaEvolve, and ma",
+  "doi": null,
+  "arxiv_id": "2606.27350v3",
+  "query": "abs:\"FunSearch\" OR abs:\"AlphaEvolve\"",
+  "projects": {
+   "mathematical-discovery": 2,
+   "virtual-chip": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Teaching LLMs to Self-Evolve: Cultivating Core Meta-Skills with Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2607.21971v2",
+  "published": "2026-07-24",
+  "authors": [
+   "Shujin Wu",
+   "Cheng Qian",
+   "Xiusi Chen",
+   "Heng Ji"
+  ],
+  "summary": "Test-time scaling through iterative self-evolution with environment feedback, as demonstrated by AlphaEvolve, shows remarkable performance gains. We hypothesize that the success of such evolution frameworks hinges on meta-skills, such as self-reflection with environment feedback, that enable effective multi-round refinement, yet are largely neglected by traditional post-training. To bridge this gap, we present MetaEvolve, a framework designed to develop these meta-skills via a data synthesis pipeline, evolution-aware reinforcement learning (RL), and inference-time evolutionary search. Concretely, we ground MetaEvolve in coding, where program execution provides natural, continuous reward signals beyond binary correctness. Building on these signals, we synthesize evolution trajectories as training data, each containing a current program, its fitness score (combining correctness and efficiency), and a history of prior attempts, and train the model via RL with verifiable rewards derived from test case execution. By training on large-scale code data, we aim to inspire generalizable domain-agnostic meta-skills that can transfer broadly to open-ended problems where such rich training sign",
+  "doi": null,
+  "arxiv_id": "2607.21971v2",
+  "query": "abs:\"FunSearch\" OR abs:\"AlphaEvolve\"",
+  "projects": {
+   "mathematical-discovery": 3,
+   "virtual-chip": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Evaluating Spiking MoveNet Deployability for Near-Future Onboard Spiking Satellite Pose Estimation",
+  "url": "https://arxiv.org/abs/2610.33061v1",
+  "published": "2026-10-19",
+  "authors": [
+   "Jonathan Courtois",
+   "Christophe Marabotto",
+   "Benoit Miramond",
+   "Alain Pegatoquet"
+  ],
+  "summary": "SNNs are attracting interest due to their potential for energy efficiency and event-driven processing. However, neuromorphic hardware is not yet mature enough to enable embedded deployment of complex spiking network architectures. In this work, we investigate a spiking version of the MoveNet architecture tailored for autonomous spacecraft operation, aiming to evaluate the deployability of this complex architecture compared to the non-spiking version for embedded, fully event-based solutions in space applications. Using the RAPTOR dataset, we compare the performance and operational cost of the proposed S-MoveNet-Lightning architecture with its standard version, MoveNet-Lightning. Our results show balanced advantages in computational resources and architectural settings for spiking U-Net-like architectures. An evaluation of the performance and hardware footprint of the proposed Spiking Neural Network (SNN) approach for pose estimation shows that, on average, 2.2 times fewer multiplication and accumulation operations are required compared to the non-spiking solution deployed on FPGA platforms with the AMD Deep Learning Processor Unit (DPU). These results provide valuable insights into",
+  "doi": null,
+  "arxiv_id": "2610.33061v1",
+  "query": "abs:\"neuromorphic\" AND abs:\"energy efficiency\"",
+  "projects": {
+   "future-technologies": 4,
+   "virtual-chip": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Capacity Planning for Resource-Constrained Clinical LLM Serving",
+  "url": "https://arxiv.org/abs/2611.01152v1",
+  "published": "2026-10-31",
+  "authors": [
+   "Yi Tang",
+   "Geoffrey Martin",
+   "Yiye Zhang",
+   "Yifan Peng"
+  ],
+  "summary": "Deploying large language models (LLMs) under a fixed accelerator budget requires jointly deciding how computational capacity is allocated across model sizes and how incoming requests are routed across that capacity. Although prior work has extensively studied LLM routing and serving efficiency, the relative importance of fleet composition and routing under resource constraints remains less understood. We investigate this question using a controlled four-GPU serving environment with heterogeneous clinical NLP workloads spanning short factual verification, biomedical semantic matching, and long-context clinical summarization. We systematically vary fleet composition, routing policy, and offered load while holding the workload trace and hardware budget fixed. Across 24 configurations, descriptive main-effect shares attribute more variation to fleet composition than to the evaluated routing policies in time to first token, latency, and long-context coverage. All-small fleets provide the best responsiveness and throughput but substantially lower long-context coverage, whereas larger-model capacity improves coverage at the cost of serving efficiency. Heterogeneous fleets provide intermed",
+  "doi": null,
+  "arxiv_id": "2611.01152v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 2,
+   "virtual-chip": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "The World Model Planning Accelerator (WMPA): Hardware-Algorithm Co-Design for Embedded AI in Robotics",
+  "url": "https://arxiv.org/abs/2611.10316v1",
+  "published": "2026-11-06",
+  "authors": [
+   "Prerana Ramkumar",
+   "Suhas Suresh Bharadwaj",
+   "Fazal Hameed"
+  ],
+  "summary": "Embedded AI is moving from perception to prediction. Robots now use world models$\\unicode{x2014}$learned simulators that predict the outcome of candidate actions in a compressed latent space before any is executed. Every predicted step must be computed on board within a tight power and thermal budget, yet the energy these steps fundamentally require, and how far real hardware sits from it, have not been characterized. We derive lower bounds on the arithmetic operations and the CMOS dynamic energy of a latent state transition from information theory and Boolean circuit complexity. Profiling a DreamerV3-style Recurrent State Space Model (RSSM) shows that every rollout operation is memory-bandwidth bound and that a GPU consumes at least $5.9\\times10^{10}$ times the CMOS energy floor. Transient 3D thermal simulations show that this inefficiency is also a thermal one, since sustained back-to-back planning heats a millimeter-scale silicon tile to 556 K even behind an ideal copper heat spreader. Guided by this chain from bound to bottleneck, we propose the World Model Planning Accelerator (WMPA), a chip architecture for embedded world model planning that combines near-memory computation, ",
+  "doi": null,
+  "arxiv_id": "2611.10316v1",
+  "query": "abs:\"in-memory computing\"",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "BPU-SpikeMM:Exact Matrix Multiplication via Spatio-Temporal Spike Encoding on Real Neuromorphic Hardware",
+  "url": "https://arxiv.org/abs/2611.18275v1",
+  "published": "2026-11-13",
+  "authors": [
+   "Rongyuan Guo",
+   "Yufeng Zhang",
+   "Haotian Wang",
+   "Canming Yao",
+   "Yuxiang Huan",
+   "Wangdong Yang",
+   "Kenli Li"
+  ],
+  "summary": "Matrix multiplication is the dominant computational kernel in deep learning, yet its growing scale strains conventional von Neumann hardware in energy efficiency and bandwidth. Neuromorphic architectures offer a promising alternative, but mathematical equivalence between matrix multiplication and spiking computation does not guarantee direct execution on real neuromorphic hardware, as the specific hardware paradigm may still require additional data recovery, bit-weight reconstruction, or state readout after neuromorphic execution. This paper presents BPU-SpikeMM (Brain Processing Unit-based Spike Matrix Multiplication), an exact spatio-temporal spike encoding framework for matrix multiplication on real neuromorphic hardware. We prove the exact equivalence of spike-encoded matrix multiplication under the BPU execution paradigm, distinguish mathematical equivalence from native direct-readout equivalence on BPU hardware, and build a spatio-temporal offloading pipeline supporting multiple encoding schemes. Furthermore, we extend the framework to a multi-dimensional encoding design space and evaluate the applicability of different encodings on real BPU hardware in terms of correctness, ",
+  "doi": null,
+  "arxiv_id": "2611.18275v1",
+  "query": "abs:\"neuromorphic\" AND abs:\"energy efficiency\"",
+  "projects": {
+   "future-technologies": 4,
+   "virtual-chip": 2
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "CHARMING: Parallel Edge AI Acceleration Across Tensor Processing and In-Memory Computation",
+  "url": "https://arxiv.org/abs/2611.17785v1",
+  "published": "2026-11-13",
+  "authors": [
+   "Md Omar Faruque",
+   "Jingang Jin",
+   "João Paulo C. de Lima",
+   "Shouzhi Fang",
+   "William C. Tegge",
+   "Peipei Zhou",
+   "Qinru Qiu",
+   "Alex K. Jones"
+  ],
+  "summary": "Edge AI increasingly relies on specialized accelerators for low-latency inference under tight resource and energy constraints, yet their efficiency remains limited by data movement. Prior work, CHARM, mitigates this overhead by overlapping data movement with computation. We observe that in-memory computing can further supplement tensor processing as a parallel accelerator while eliminating certain data movements entirely. We present CHARMING, a heterogeneous edge AI architecture that uses accuracy- and quantization-aware partitioning to distribute and concurrently execute inference workloads across tensor processing and in-memory computation. CHARMING partitions attention heads between an AIE array and an in-DRAM compute unit, balancing execution according to model architecture, sequence length, and precision while selecting heads to minimize accuracy degradation. CHARMING also integrates quantization into the AIE projection stage to further reduce data movement. We validate CHARMING end-to-end in hardware on AMD Versal VCK5000 and Alveo U200 platforms and evaluate LLM and video-generation models across multiple precisions using measured hardware results and simulation of the lates",
+  "doi": null,
+  "arxiv_id": "2611.17785v1",
+  "query": "abs:\"in-memory computing\"",
+  "projects": {
+   "future-technologies": 6,
+   "virtual-chip": 2
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Energy Solidarity, Principle of",
+  "url": "https://doi.org/10.4337/9781800885240.energy.solidarity",
+  "published": "2028-02-02",
+  "authors": [
+   "Athanase Popov"
+  ],
+  "summary": "",
+  "doi": "10.4337/9781800885240.energy.solidarity",
+  "arxiv_id": null,
+  "query": "SHA-256 ASIC energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "The Energy Charter Treaty",
+  "url": "https://doi.org/10.4337/9781800885240.energy.charter",
+  "published": "2028-02-02",
+  "authors": [
+   "Rafael Leal-Arcas"
+  ],
+  "summary": "",
+  "doi": "10.4337/9781800885240.energy.charter",
+  "arxiv_id": null,
+  "query": "SHA-256 ASIC energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  }
  }
 ]

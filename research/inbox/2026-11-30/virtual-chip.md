@@ -1,6 +1,6 @@
 # SAVRAN VIRTUAL CHIP — yeni kayıtlar (2026-11-30)
 
-156 yeni kayıt. Puan = proje anahtar kelime eşleşmesi. Güvenilirlik: preprint = hakemsiz ön baskı, indexed-publication = DOI kayıtlı yayın, open-source-code = kod deposu (çalıştırılmadı).
+169 yeni kayıt. Puan = proje anahtar kelime eşleşmesi. Güvenilirlik: preprint = hakemsiz ön baskı, indexed-publication = DOI kayıtlı yayın, open-source-code = kod deposu (çalıştırılmadı).
 
 ## [LLM-Driven Design Space Exploration of FPGA-based Accelerators](https://arxiv.org/abs/2605.05920v1)
 - Kaynak: arxiv · güvenilirlik: preprint · tarih: 2026-05-07 · puan: 7
@@ -767,3 +767,77 @@
 ## [Supervisors and subordinates relationship impact on job satisfaction and efficiency: The case of obstetric clinics in Greece](https://doi.org/10.15556/ijsim.03.03.001)
 - Kaynak: crossref · güvenilirlik: indexed-publication · tarih: 2116-12-01 · puan: 1
 - Yazar: G. Tsitmideli, M. Skordoulis, M. Chalikias, G. Sidiropoulos …
+
+## [Low-Power Spiking Neural Network Acceleration with Differential Time Representation: A Modular Hardware Framework](https://arxiv.org/abs/2611.32758v1)
+- Kaynak: arxiv · güvenilirlik: preprint · tarih: 2026-11-24 · puan: 4
+- Yazar: Daniel Windhager, Lothar Ratschbacher, Bernhard A. Moser, Michael Lunglmayr
+- Çapraz fırsat: future-technologies
+- Özet: Spiking Neural Networks (SNNs) offer promising energy efficiency, making them well suited for energy-constrained applications. Much of their energy savings stems from the sparse encoding of spike trains. We show that spike trains can be represented more efficiently using Differential Time Representation (DTR), which requires fewer bits than Address-Event Representation (AER) or equidistantly sampl…
+
+## [krishharma/aegis-mtstdp](https://github.com/krishharma/aegis-mtstdp)
+- Kaynak: github · güvenilirlik: open-source-code · tarih: 2026-09-16 · puan: 3
+- Yazar: krishharma
+- Çapraz fırsat: future-technologies
+- Özet: Integer STDP continual-learning core for FPGA (Python golden model + Verilog). Tiny-net co-sim. IMU/power carrier PCB. Tables are simulator results. Not an ASIC. (★0, lisans: NOASSERTION)
+
+## [varsith333/NeuroContinuum-1](https://github.com/varsith333/NeuroContinuum-1)
+- Kaynak: github · güvenilirlik: open-source-code · tarih: 2026-10-29 · puan: 3
+- Yazar: varsith333
+- Çapraz fırsat: future-technologies
+- Özet: Self-healing neuromorphic edge chip: Python SNN simulator + Verilog RTL (verified on Icarus and Vivado xsim) + ASIC energy analysis + full docs. BCM meta-plasticity, Monte-Carlo confidence, first-spike decoding, online self-repair. (★0, lisans: yok)
+
+## [Goedel-Prover-V2: Scaling Formal Theorem Proving with Scaffolded Data Synthesis and Self-Correction](https://arxiv.org/abs/2508.03613v1)
+- Kaynak: arxiv · güvenilirlik: preprint · tarih: 2025-08-05 · puan: 2
+- Yazar: Yong Lin, Shange Tang, Bohan Lyu, Ziran Yang …
+- Çapraz fırsat: mathematical-discovery
+- Özet: We introduce Goedel-Prover-V2, a series of open-source language models that set a new state-of-the-art in automated theorem proving. Built on the standard expert iteration and reinforcement learning pipeline, our approach incorporates three key innovations: (1) Scaffolded data synthesis: We generate synthetic tasks of increasing difficulty to train the model to master increasingly complex theorems…
+
+## [CHIA: An open-source framework for principled, agentic AI-driven hardware/software co-design research](https://arxiv.org/abs/2606.27350v3)
+- Kaynak: arxiv · güvenilirlik: preprint · tarih: 2026-06-25 · puan: 2
+- Yazar: Angela Cui, Ferran Hermida-Rivera, Jack Toubes, Raghav Gupta …
+- Çapraz fırsat: mathematical-discovery
+- Özet: Agentic artificial intelligence shows great promise for radically improving the pace of innovation in hardware/software co-design research across computer architecture, systems, compilers, and VLSI. Thus far, however, applications of AI in these contexts have generally been demonstrated in isolated settings on small-scale problems, due to the difficulty of designing and deploying complex AI-infuse…
+
+## [Teaching LLMs to Self-Evolve: Cultivating Core Meta-Skills with Reinforcement Learning](https://arxiv.org/abs/2607.21971v2)
+- Kaynak: arxiv · güvenilirlik: preprint · tarih: 2026-07-24 · puan: 2
+- Yazar: Shujin Wu, Cheng Qian, Xiusi Chen, Heng Ji
+- Çapraz fırsat: mathematical-discovery
+- Özet: Test-time scaling through iterative self-evolution with environment feedback, as demonstrated by AlphaEvolve, shows remarkable performance gains. We hypothesize that the success of such evolution frameworks hinges on meta-skills, such as self-reflection with environment feedback, that enable effective multi-round refinement, yet are largely neglected by traditional post-training. To bridge this ga…
+
+## [Evaluating Spiking MoveNet Deployability for Near-Future Onboard Spiking Satellite Pose Estimation](https://arxiv.org/abs/2610.33061v1)
+- Kaynak: arxiv · güvenilirlik: preprint · tarih: 2026-10-19 · puan: 2
+- Yazar: Jonathan Courtois, Christophe Marabotto, Benoit Miramond, Alain Pegatoquet
+- Çapraz fırsat: future-technologies
+- Özet: SNNs are attracting interest due to their potential for energy efficiency and event-driven processing. However, neuromorphic hardware is not yet mature enough to enable embedded deployment of complex spiking network architectures. In this work, we investigate a spiking version of the MoveNet architecture tailored for autonomous spacecraft operation, aiming to evaluate the deployability of this com…
+
+## [Capacity Planning for Resource-Constrained Clinical LLM Serving](https://arxiv.org/abs/2611.01152v1)
+- Kaynak: arxiv · güvenilirlik: preprint · tarih: 2026-10-31 · puan: 2
+- Yazar: Yi Tang, Geoffrey Martin, Yiye Zhang, Yifan Peng
+- Çapraz fırsat: ai-saasavran
+- Özet: Deploying large language models (LLMs) under a fixed accelerator budget requires jointly deciding how computational capacity is allocated across model sizes and how incoming requests are routed across that capacity. Although prior work has extensively studied LLM routing and serving efficiency, the relative importance of fleet composition and routing under resource constraints remains less underst…
+
+## [The World Model Planning Accelerator (WMPA): Hardware-Algorithm Co-Design for Embedded AI in Robotics](https://arxiv.org/abs/2611.10316v1)
+- Kaynak: arxiv · güvenilirlik: preprint · tarih: 2026-11-06 · puan: 2
+- Yazar: Prerana Ramkumar, Suhas Suresh Bharadwaj, Fazal Hameed
+- Çapraz fırsat: future-technologies
+- Özet: Embedded AI is moving from perception to prediction. Robots now use world models$\unicode{x2014}$learned simulators that predict the outcome of candidate actions in a compressed latent space before any is executed. Every predicted step must be computed on board within a tight power and thermal budget, yet the energy these steps fundamentally require, and how far real hardware sits from it, have no…
+
+## [BPU-SpikeMM:Exact Matrix Multiplication via Spatio-Temporal Spike Encoding on Real Neuromorphic Hardware](https://arxiv.org/abs/2611.18275v1)
+- Kaynak: arxiv · güvenilirlik: preprint · tarih: 2026-11-13 · puan: 2
+- Yazar: Rongyuan Guo, Yufeng Zhang, Haotian Wang, Canming Yao …
+- Çapraz fırsat: future-technologies
+- Özet: Matrix multiplication is the dominant computational kernel in deep learning, yet its growing scale strains conventional von Neumann hardware in energy efficiency and bandwidth. Neuromorphic architectures offer a promising alternative, but mathematical equivalence between matrix multiplication and spiking computation does not guarantee direct execution on real neuromorphic hardware, as the specific…
+
+## [CHARMING: Parallel Edge AI Acceleration Across Tensor Processing and In-Memory Computation](https://arxiv.org/abs/2611.17785v1)
+- Kaynak: arxiv · güvenilirlik: preprint · tarih: 2026-11-13 · puan: 2
+- Yazar: Md Omar Faruque, Jingang Jin, João Paulo C. de Lima, Shouzhi Fang …
+- Çapraz fırsat: future-technologies
+- Özet: Edge AI increasingly relies on specialized accelerators for low-latency inference under tight resource and energy constraints, yet their efficiency remains limited by data movement. Prior work, CHARM, mitigates this overhead by overlapping data movement with computation. We observe that in-memory computing can further supplement tensor processing as a parallel accelerator while eliminating certain…
+
+## [Energy Solidarity, Principle of](https://doi.org/10.4337/9781800885240.energy.solidarity)
+- Kaynak: crossref · güvenilirlik: indexed-publication · tarih: 2028-02-02 · puan: 1
+- Yazar: Athanase Popov
+
+## [The Energy Charter Treaty](https://doi.org/10.4337/9781800885240.energy.charter)
+- Kaynak: crossref · güvenilirlik: indexed-publication · tarih: 2028-02-02 · puan: 1
+- Yazar: Rafael Leal-Arcas
