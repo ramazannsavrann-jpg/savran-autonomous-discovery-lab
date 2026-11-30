@@ -112,6 +112,7 @@ Doğrulama:
 | #6 | Algoritma fırsatı: nicel iddia çıkarımı (×, %, times), karmaşıklık, yenilik, açık kod, atıf → açıklanabilir puan; `research/proposals/` deney önerileri | gerçek veride 37 fırsat, 12 öneri (sınıf E) |
 | #7 | Tekrarlı ölçüm istatistiği (n, sd, CV, gerileme), keşif kapısı; tekrar engeli artık ortam başına 3 ölçümden sonra | Actions n=3: midstate 1,119 ± 0,068 (CV %6,1) kararlı; elek 2,13 ± 0,22 (CV %10,1) kararsız |
 | #8 | **H-virtual-chip-001** + `sha256d_rounds` deneyi | tur/nonce 192 → 128 → 125 → 122,002 (−%36,46; midstate'e göre −%4,69), CV %0; saf Python süre kazancı gösterilemedi (1,04 ± 0,10) |
+| (veri) | `sha256d_rounds` Actions n=3 (çalışma 46495023103) | pre3+erken red / midstate **1,068 ± 0,004 (CV %0,4)**, naive'e göre 1,606 ± 0,010 — yerelde gürültülü olan süre kazancı Actions'ta kararlı |
 | #9 | **Lean 4**: `formal/SHA256EarlyReject.lean` — h64 = e61, erken red hiçbir geçerli nonce'u atmaz; `formal` workflow | Lean 4.36.0 Actions'ta derledi; negatif deneme (yanlış teorem) reddedildi |
 
 İlkeler bu turda eklendi:
@@ -121,10 +122,9 @@ Doğrulama:
   GitHub verisi istek dalıyla, Lean denetimi Actions'ta yapılır.
 
 ## Sıradaki işler (sırayla)
-1. experiment-runner'ı çalıştırıp `sha256d_rounds` için Actions'ta n=3 topla; H-virtual-chip-001 ölçümlerini güncelle.
-2. Önerilerden (research/proposals/) gerçekten ölçülebilir olanı seç: yeni deney modülü (PR) → ilk `novelty: new` adayı.
+1. Önerilerden (research/proposals/) gerçekten ölçülebilir olanı seç: yeni deney modülü (PR) → ilk `novelty: new` adayı.
    Aday yön (sınıf D): H-virtual-chip-002 — tur + takvim kelimesi başına iş birimi modeliyle Virtual Chip enerji tahmini.
-3. Pay (share) hedefi için erken red: `H7 < T` koşulunda 61. turda karar (elde/taşma analizi) — önce Lean'de ifade et.
-4. Mathematical Discovery için ilk hipotez (ör. Collatz rekor aramasında önbellek/budama) + Lean'de küçük bir lemma.
-5. Zamanlı tetiklerin kendiliğinden çalıştığını doğrula (yarın 04:17 UTC daily-research); 60 gün kuralı için aylık kontrol.
-6. Rust: yalnız ölçülmüş darboğazda (ör. saf Python SHA-256 → Rust ile tur başına süre), sınıf B karşılaştırma.
+2. Pay (share) hedefi için erken red: `H7 < T` koşulunda 61. turda karar (elde/taşma analizi) — önce Lean'de ifade et.
+3. Mathematical Discovery için ilk hipotez (ör. Collatz rekor aramasında önbellek/budama) + Lean'de küçük bir lemma.
+4. Zamanlı tetiklerin kendiliğinden çalıştığını doğrula (yarın 04:17 UTC daily-research); 60 gün kuralı için aylık kontrol.
+5. Rust: yalnız ölçülmüş darboğazda (ör. saf Python SHA-256 → Rust ile tur başına süre), sınıf B karşılaştırma.
