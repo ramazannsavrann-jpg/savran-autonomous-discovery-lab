@@ -31,6 +31,7 @@ jobs:
           cache-dependency-path: requirements.txt
       - run: pip install -r requirements.txt
       - name: Dal kapsamı denetimi (main'e göre yalnız research/istek/ değişmiş olmalı)
+        id: kapsam
         run: |
           changed="$(git diff --name-only origin/main...HEAD)"
           echo "$changed"
@@ -41,9 +42,11 @@ jobs:
             exit 1
           fi
       - name: Güvenlik denetimi
+        id: guvenlik
         run: python scripts/security_check.py
       - name: İstekleri indir
         run: python -m lab istek-isle
       - name: Sonucu istek dalına commit'le
-        if: always()
+        # Kapsam ve güvenlik denetimi geçtiyse; indirme hatalı olsa da hata kaydı commit'lenir.
+        if: always() && steps.kapsam.outcome == 'success' && steps.guvenlik.outcome == 'success'
         run: scripts/commit_data.sh "istek sonucu $GITHUB_REF_NAME"
