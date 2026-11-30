@@ -33,6 +33,10 @@ def test_experiment_run_rejected_and_ok(capsys, lab_root):
     rc, out, _ = run(capsys, lab_root, "experiment", "run", "sieve_compare", "--param", "limit=10000",
                      "--param", "repeats=1")
     assert rc == 0 and "[ok]" in out and "78498" not in out and "1229" in out
+    for _ in range(2):  # repeat_target = 3 başarılı ölçüm
+        rc, out, _ = run(capsys, lab_root, "experiment", "run", "sieve_compare", "--param", "limit=10000",
+                         "--param", "repeats=1")
+        assert rc == 0 and "[ok]" in out
     rc, out, _ = run(capsys, lab_root, "experiment", "run", "sieve_compare", "--param", "limit=10000",
                      "--param", "repeats=1")
     assert rc == 0 and "[atlandı]" in out

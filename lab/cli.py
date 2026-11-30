@@ -14,6 +14,8 @@
   istek-isle                                  bekleyen istekleri indir (GitHub Actions'ta çalışır)
   competitors                                 rakip/alternatif teknolojilerin günlük ölçümü
   opportunities [--days 7] [--top 10] [--per-project 3]   algoritma fırsatları + deney önerileri
+  stats [<deney>]                             tekrarlı ölçüm istatistiği (n, ortalama, sapma, CV)
+  discoveries [--dry-run]                     keşif kapısı: kriteri geçen hipotezleri research/discoveries/'e yaz
 
 Çıkış kodları: 0 başarılı · 1 iş başarısız (deney/tarama/hipotez) · 2 reddedildi/geçersiz girdi.
 """
@@ -27,7 +29,7 @@ from pathlib import Path
 
 import yaml
 
-from lab import competitors, hypothesis, istek, opportunities, report, research, sources
+from lab import competitors, discoveries, hypothesis, istek, opportunities, report, research, sources, stats
 from lab.config import ConfigError, load
 from lab.experiments import runner
 
@@ -130,6 +132,8 @@ def cmd_experiment(lab, a) -> int:
         print("HATA: deney adı ya da --scheduled gerekli", file=sys.stderr)
         return 2
     params = dict(a.param or [])
+    if a.until_target:
+        names = [n for n in names for _ in range(int(lab.config["experiments"].get("repeat_target", 3)))]
     rc = 0
     for name in names:
         try:
@@ -271,6 +275,37 @@ def cmd_opportunities(lab, a) -> int:
     return 0
 
 
+def cmd_stats(lab, a) -> int:
+    gs = stats.groups(lab, a.name) if a.name else stats.all_groups(lab)
+    if a.name and a.name not in lab.config["experiments"]["allowed"]:
+        print(f"HATA: izinli deney değil: {a.name}", file=sys.stderr)
+        return 2
+    if not gs:
+        print("Başarılı ölçüm yok.")
+    for g in gs:
+        print(f"{g['experiment']} [{g['runner']}] parmak izi {g['fingerprint']} · {g['runs']} ölçüm · {g['params']}")
+        for k, m in g["metrics"].items():
+            flag = ("" if m["enough"] else " · YETERSİZ (n<3)") + (" · KARARSIZ" if m["enough"] and not m["stable"] else "") \
+                + (" · GERİLEME" if m.get("regression") else "")
+            sd = f"±{m['stdev']:.4g}" if m["stdev"] is not None else ""
+            cv = f" CV {m['cv'] * 100:.1f}%" if m["cv"] is not None else ""
+            print(f"  {k}: {m['mean']:.6g}{sd} (n={m['n']}{cv}){flag}")
+    return 0
+
+
+def cmd_discoveries(lab, a) -> int:
+    res = discoveries.check(lab, write=not a.dry_run)
+    if not res:
+        print("Keşif adayı yok ('supported' durumda hipotez yok). Keşif uydurulmaz.")
+        return 0
+    for r in res:
+        if r["ok"]:
+            print(f"[KEŞİF] {r['id']} → {r.get('written', '(dry-run)')}")
+        else:
+            print(f"[geçmedi] {r.get('id') or r['file']}: " + "; ".join(r["reasons"]))
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     ap = argparse.ArgumentParser(prog="python -m lab", description="SAVRAN Autonomous Discovery Lab")
     ap.add_argument("--root", help="Laboratuvar kökü (varsayılan: config/lab.yaml bulunan üst klasör)")
@@ -298,6 +333,8 @@ def build_parser() -> argparse.ArgumentParser:
     er.add_argument("--scheduled", action="store_true", help="config'deki programlı deneyler")
     er.add_argument("--param", action="append", type=_parse_param, metavar="k=v")
     er.add_argument("--force", action="store_true", help="Aynı kod+parametre daha önce çalıştıysa bile")
+    er.add_argument("--until-target", action="store_true",
+                    help="Bu ortamda repeat_target başarılı ölçüme ulaşana kadar tekrarla (ulaşınca atlar)")
     e.set_defaults(fn=cmd_experiment)
 
     h = sub.add_parser("hypothesis", help="Hipotez kayıtları")
@@ -327,6 +364,12 @@ def build_parser() -> argparse.ArgumentParser:
     iy.set_defaults(fn=cmd_istek_yeni)
     sub.add_parser("istek-isle", help="Bekleyen istekleri indir").set_defaults(fn=cmd_istek_isle)
     sub.add_parser("competitors", help="Rakip teknolojileri ölç").set_defaults(fn=cmd_competitors)
+    st = sub.add_parser("stats", help="Tekrarlı ölçüm istatistiği")
+    st.add_argument("name", nargs="?")
+    st.set_defaults(fn=cmd_stats)
+    dc = sub.add_parser("discoveries", help="Keşif kapısı")
+    dc.add_argument("--dry-run", action="store_true")
+    dc.set_defaults(fn=cmd_discoveries)
     op = sub.add_parser("opportunities", help="Algoritma fırsatları ve deney önerileri")
     op.add_argument("--days", type=int, default=7)
     op.add_argument("--top", type=int, default=10)

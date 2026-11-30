@@ -48,10 +48,15 @@ jobs:
           args=()
           if [ "$FORCE" = "true" ]; then args+=(--force); fi
           if [ "$EXPERIMENT" = "scheduled" ]; then
-            python -m lab experiment run --scheduled "${args[@]}"
+            python -m lab experiment run --scheduled --until-target "${args[@]}"
           else
             python -m lab experiment run "$EXPERIMENT" "${args[@]}"
           fi
+      - name: İstatistik ve keşif kapısı
+        if: always()
+        run: |
+          python -m lab stats
+          python -m lab discoveries
       - name: Çalışmayı kaydet ve sonuçları commit'le
         if: always()
         env:

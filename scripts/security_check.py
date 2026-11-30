@@ -150,9 +150,12 @@ def check_config(root: Path, rep: Report) -> dict:
         if not (mods / f"{name}.py").is_file():
             rep.fail("config/lab.yaml", f"{name}: modül dosyası yok (lab/experiments/modules/{name}.py)")
     sched = exps.get("scheduled") or []
-    total = sum((allowed.get(s) or {}).get("timeout_seconds", 0) for s in sched)
+    repeat = exps.get("repeat_target", 3) if isinstance(exps.get("repeat_target", 3), int) else 3
+    # experiment-runner programlı deneyleri `--until-target` ile repeat_target kez çalıştırabilir.
+    total = sum((allowed.get(s) or {}).get("timeout_seconds", 0) for s in sched) * repeat
     if total > MAX_EXPERIMENT_BUDGET_SECONDS:
-        rep.fail("config/lab.yaml", f"programlı deneylerin süre toplamı {total} sn > {MAX_EXPERIMENT_BUDGET_SECONDS}")
+        rep.fail("config/lab.yaml", f"programlı deneylerin en kötü süresi (timeout × repeat_target) {total} sn "
+                                    f"> {MAX_EXPERIMENT_BUDGET_SECONDS}")
     for s in sched:
         if s not in allowed:
             rep.fail("config/lab.yaml", f"programlı deney izinli değil: {s}")
