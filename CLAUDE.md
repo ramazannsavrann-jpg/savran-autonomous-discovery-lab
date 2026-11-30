@@ -12,14 +12,18 @@ Her oturum önce `HANDOFF.md`'yi okur, iş bitince günceller. Sahibe Türkçe y
 - İnternetten bulunan kod çalıştırılmaz; yalnız kayıt olarak saklanır.
 - Başarısız deneyler silinmez (`research/failed-attempts/`), analiz bölümü doldurulur.
 - Ana projelere (ai-saasavran, savran-virtual-chip…) bu laboratuvardan otomatik kod gönderilmez.
-- Kod değişiklikleri ayrı dalda + PR. **`main`'e birleştirme sahibin onayıyla.** Otomasyonun veri commit'leri
-  (`research/`, `reports/`) bu kuralın dışında, ama başka dosyaya dokunamaz.
+- Kod değişiklikleri ayrı dalda + PR. **Birleştirme için izin istenmez (sahibin kararı, 30 Kasım 2026):** testler ve
+  `scripts/security_check.py` geçince Claude PR'ı `main`'e kendisi birleştirir (squash) ve sonucu bildirir. Bu, sahibin
+  bütün PR'lar için verdiği kalıcı onaydır. Force push, geçmiş silme ve bütçe/güvenlik kurallarını gevşeten değişiklik bu onayın dışındadır.
+  Otomasyonun veri commit'leri (`research/`, `reports/`) başka dosyaya dokunamaz.
+- **Sahibe iş verme.** Sahip yalnız Android telefon kullanıyor; ayar, tıklama, elle iş istenmez. Claude yapabildiği her şeyi
+  kendisi yapar. Bu ortamdan erişilemeyen bir site gerekirse işi GitHub Actions'a yaptırır (istek dalı yöntemi), ağ ayarı istemez.
 - Güvenlik kurallarını (bu dosya, `config/lab.yaml` bütçe/izin bölümleri, `scripts/security_check.py`) otomasyon değiştiremez.
 - Her sonuç kanıt sınıfıyla yazılır (A–F, aşağıdaki protokol 7. madde). Ölçülmemiş = "ölçülmedi".
 
 ## SAVRAN – SINIRLARI ZORLAYAN OTONOM AR-GE VE BİLİMSEL KEŞİF PROTOKOLÜ (30 Kasım, sahibin talimatı, tüm oturumlar)
 
-Sahibin profil talimatının birebir kopyasıdır. Bu dosyadaki değişmez kurallar (sıfır bütçe, onaylı deneyler, main için sahip onayı) geçerli kalır.
+Sahibin profil talimatının birebir kopyasıdır. Bu dosyadaki değişmez kurallar (sıfır bütçe, onaylı deneyler, güvenlik kuralları) geçerli kalır.
 
 ### 1. ANA GÖREVİN
 
