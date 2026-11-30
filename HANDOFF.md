@@ -130,9 +130,6 @@ Doğrulama:
    - Adım 1: taban tasarımda OpenSTA ile en kötü 20 yolun başlangıç/bitiş register'ları ve net/hücre gecikme oranı.
    - Adım 2: yalnız bundan sonra DA=3 ve DA=1 aynı PNR ayarları ve birden fazla tohumla (ortanca + aralık).
    - Kabul eşiği (değişmedi): PNR fmax ≥ +%8, alan başına hız ≥ +%5, döngü başına enerji ≤ +%5.
-   - Kısıt: PNR ~1,5 saat → laboratuvar Actions'ında çalışmaz (CLAUDE.md "ağır iş"); ücretli sunucu yok. İş
-     savran-virtual-chip reposunda yapılır, laboratuvara yalnız sonuç/hipotez kaydı girer. Önce yalnız sentez sonrası
-     STA (ağsız, hafif) ile başla; PNR gerekirse ücretsiz yol yoksa sahibe tek karar olarak bildir.
    - US10755242 "ertelenmiş A" metni doğrulanamadı (sınıf D); patent metni istek dalıyla alınırsa kontrol et.
 1. Önerilerden (research/proposals/) gerçekten ölçülebilir olanı seç: yeni deney modülü (PR) → ilk `novelty: new` adayı.
    Aday yön (sınıf D): H-virtual-chip-002 — tur + takvim kelimesi başına iş birimi modeliyle Virtual Chip enerji tahmini.
