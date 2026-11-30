@@ -16,7 +16,11 @@
       "Bash(python scripts/security_check.py:*)",
       "mcp__github__create_pull_request",
       "mcp__github__merge_pull_request",
-      "mcp__github__pull_request_read"
+      "mcp__github__pull_request_read",
+      "Bash(gh api -X PUT repos/ramazannsavrann-jpg/savran-autonomous-discovery-lab/pulls/*:*)",
+      "Bash(gh api -X POST repos/ramazannsavrann-jpg/savran-autonomous-discovery-lab/pulls:*)",
+      "Bash(gh api repos/ramazannsavrann-jpg/savran-autonomous-discovery-lab/pulls:*)",
+      "Bash(gh api repos/ramazannsavrann-jpg/savran-autonomous-discovery-lab/actions:*)"
     ],
     "deny": [
       "Bash(git push --force:*)",
