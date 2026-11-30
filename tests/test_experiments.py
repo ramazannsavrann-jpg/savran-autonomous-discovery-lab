@@ -86,17 +86,28 @@ def test_incorrect_result_recorded_as_failure(xlab):
     assert "bilerek yanlış" in md and "DOLDURULACAK" in md
 
 
-def test_duplicate_run_skipped_unless_forced(xlab):
+def test_repeats_until_target_then_skipped_unless_forced(xlab, monkeypatch):
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
     now = dt.datetime(2026, 11, 30, 12, 0, 0, tzinfo=dt.timezone.utc)
-    first = runner.run(xlab, "t_ok", now=now)
+    runs = [runner.run(xlab, "t_ok", now=now) for _ in range(3)]  # repeat_target = 3
+    # Aynı saniyedeki kayıtlar birbirinin üzerine yazmaz.
+    assert [r["id"] for r in runs] == [runs[0]["id"], runs[0]["id"] + "-2", runs[0]["id"] + "-3"]
     again = runner.run(xlab, "t_ok", now=now)
-    assert again["skipped"] and again["id"] == first["id"]
+    assert again["skipped"] and "3 kez" in again["reason"] and again["id"] == runs[-1]["id"]
     forced = runner.run(xlab, "t_ok", force=True, now=now)
-    # Aynı saniyedeki ikinci kayıt öncekinin üzerine yazmaz.
-    assert forced["id"] == first["id"] + "-2"
-    files = sorted(p.name for p in (xlab.root / "research" / "experiments").glob("EXP-*t_ok*.json"))
-    assert len(files) == 2
-    assert len(runner.history(xlab, "t_ok")) == 2
+    assert forced["id"] == runs[0]["id"] + "-4" and not forced.get("skipped")
+    assert len(list((xlab.root / "research" / "experiments").glob("EXP-*t_ok*.json"))) == 4
+    assert len(runner.history(xlab, "t_ok")) == 4
+
+
+def test_repeat_target_is_per_environment(xlab, monkeypatch):
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+    for _ in range(3):
+        runner.run(xlab, "t_ok")
+    assert runner.run(xlab, "t_ok")["skipped"]
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")  # başka ortam: yeniden ölçülür
+    rec = runner.run(xlab, "t_ok")
+    assert not rec.get("skipped") and rec["environment"]["runner"] == "github-actions"
 
 
 def test_comparison_prefers_same_params(xlab):

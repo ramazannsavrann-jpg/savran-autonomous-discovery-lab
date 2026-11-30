@@ -80,7 +80,7 @@ def test_config_violations(repo, old, new, expect):
 def test_scheduled_total_budget(repo):
     p = repo / "config/lab.yaml"
     p.write_text(p.read_text().replace("timeout_seconds: 60", "timeout_seconds: 300"))
-    assert any("süre toplamı" in x for x in violations(repo))
+    assert any("en kötü süresi" in x for x in violations(repo))
 
 
 def test_missing_module(repo):

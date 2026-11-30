@@ -84,6 +84,9 @@ def _validate_config(cfg: dict) -> None:
             raise ConfigError(f"{name}: timeout_seconds 1–600 olmalı")
         if not (0 < e.get("memory_mb", 0) <= 2048):
             raise ConfigError(f"{name}: memory_mb 1–2048 olmalı")
+    rt = cfg["experiments"].get("repeat_target", 3)
+    if not isinstance(rt, int) or not 1 <= rt <= 10:
+        raise ConfigError("experiments.repeat_target 1–10 arası tam sayı olmalı")
     for s in cfg["experiments"].get("scheduled", []):
         if s not in exps:
             raise ConfigError(f"programlı deney izinli listede değil: {s}")

@@ -91,9 +91,14 @@ def run(lab: Lab, name: str, params: dict | None = None, force: bool = False,
     fp = fingerprint(lab, name, params)
     hist = history(lab, name)
     if not force:
-        same = [h for h in hist if h["fingerprint"] == fp and h["status"] == "ok"]
-        if same:
-            return {**same[-1], "skipped": True, "reason": "aynı kod+parametre daha önce başarıyla çalıştı"}
+        # Gereksiz tekrar engellenir, ama istatistik için her ortamda `repeat_target` başarılı ölçüm toplanır.
+        here = "github-actions" if os.environ.get("GITHUB_ACTIONS") else "local"
+        target = int(lab.config["experiments"].get("repeat_target", 3))
+        same = [h for h in hist if h["fingerprint"] == fp and h["status"] == "ok"
+                and (h.get("environment") or {}).get("runner", "local") == here]
+        if len(same) >= target:
+            return {**same[-1], "skipped": True,
+                    "reason": f"aynı kod+parametre bu ortamda {len(same)} kez başarıyla ölçüldü (hedef {target})"}
 
     now = now or dt.datetime.now(dt.timezone.utc)
     exp_id = f"EXP-{now:%Y%m%d-%H%M%S}-{name}"

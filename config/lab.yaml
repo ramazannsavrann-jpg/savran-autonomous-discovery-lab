@@ -61,6 +61,7 @@ experiments:
       timeout_seconds: 60
       memory_mb: 512
       default_params: {start: 1, stop: 3000000}
+  repeat_target: 3      # aynı kod+parametre+ortam için istatistik amaçlı başarılı ölçüm hedefi
   scheduled:            # haftalık programda otomatik çalışanlar (onaylı)
     - sieve_compare
     - sha256d_software

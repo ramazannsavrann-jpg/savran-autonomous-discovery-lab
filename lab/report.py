@@ -15,7 +15,7 @@ from pathlib import Path
 
 import yaml
 
-from lab import competitors, hypothesis
+from lab import competitors, hypothesis, stats
 from lab.config import Lab
 
 WEEK_RE = re.compile(r"^(\d{4})-W(\d{2})$")
@@ -143,7 +143,8 @@ def collect(lab: Lab, week: str) -> dict:
         if inw(_date(str(doc.get("created")))):
             proposals.append(doc)
     return {"week": week, "start": start, "end": end, "records": records, "experiments": experiments,
-            "competitors": comp, "opportunities": opp, "proposals": proposals,
+            "competitors": comp, "opportunities": opp, "proposals": proposals, "stats": stats.all_groups(lab),
+            "discoveries": sorted(p.name for p in (R / "discoveries").glob("*.md")),
             "failed": failed, "scans": scans, "runs": runs, "hypotheses": hyps,
             "hypothesis_errors": hypothesis.validate_all(lab)}
 
@@ -256,6 +257,30 @@ def render(lab: Lab, c: dict, top: int = 10) -> str:
                      f"{_cell(ms) or '-'} | {_cell(deltas) or 'ilk ölçüm'} |")
         L += ["", "> Süre ölçümleri paylaşımlı makinelerde %10–30 oynayabilir; yerel ve Actions ölçümleri "
                   "birbiriyle karşılaştırılmaz.", ""]
+
+    L += ["## Tekrarlı ölçüm istatistiği (tüm zamanlar; aynı kod + parametre + ortam)", ""]
+    sg = c.get("stats") or []
+    if not sg:
+        L += ["_Başarılı ölçüm yok._", ""]
+    else:
+        L += [f"Karar için n ≥ {stats.MIN_N} ve CV < %{int(stats.MAX_CV * 100)} gerekir. Gerileme = son ölçüm önceki "
+              "ortalamadan 2σ'dan fazla kötü.", "",
+              "| Deney | Ortam | Metrik | Ortalama ± sd | n | CV | Durum |", "|---|---|---|---|---|---|---|"]
+        for g in sg:
+            for k, m in g["metrics"].items():
+                if k.endswith("_count") or k in ("largest_record", "records_found", "naive_stop"):
+                    continue
+                status = "yetersiz" if not m["enough"] else ("kararsız" if not m["stable"] else "kararlı")
+                if m.get("regression"):
+                    status += " · **GERİLEME**"
+                sd = f" ± {m['stdev']:.3g}" if m["stdev"] is not None else ""
+                cv = f"{m['cv'] * 100:.1f}%" if m["cv"] is not None else "-"
+                L.append(f"| {g['experiment']} | {g['runner']} | {k} | {m['mean']:.4g}{sd} | {m['n']} | {cv} | {status} |")
+        L.append("")
+    disc = c.get("discoveries") or []
+    L += ["## Doğrulanmış keşifler (research/discoveries/)", "",
+          ("_Henüz yok. Kayıt yalnız kanıt kapısını geçen hipotez için ölçümlerden üretilir._" if not disc
+           else "\n".join(f"- `{d}`" for d in disc)), ""]
 
     L += ["## Başarısız denemeler", ""]
     if not c["failed"]:
