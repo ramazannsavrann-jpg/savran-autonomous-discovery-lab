@@ -14,4 +14,14 @@ queries:
   github:
     - 'lean4 mathlib automation'
     - 'conjecture generation machine learning'
+  openalex:
+    - automated theorem proving
+    - machine learning mathematical conjecture
+  zenodo:
+    - formal proof dataset
+  huggingface:
+    - 'dataset:theorem proving'
+    - 'model:lean'
+  feeds:
+    - 'https://www.quantamagazine.org/feed/'
 keywords: [theorem, proof, lean, conjecture, combinatorics, number theory, prime, formal, mathlib, discovery, search, funsearch, alphaevolve, integer sequence]

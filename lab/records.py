@@ -20,6 +20,7 @@ class Record:
     arxiv_id: str | None = None
     query: str = ""
     projects: dict = field(default_factory=dict)  # proje_id -> puan
+    meta: dict = field(default_factory=dict)      # kaynağa özgü: atıf, indirme, tür, kod adresi…
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -41,6 +42,8 @@ def keys(r: Record) -> list[str]:
         out.append("arxiv:" + re.sub(r"v\d+$", "", r.arxiv_id.lower()))
     if r.source == "github":
         out.append("gh:" + r.url.lower().rstrip("/"))
+    elif r.source in ("huggingface", "feed", "zenodo", "openalex"):
+        out.append("url:" + r.url.lower().rstrip("/"))
     t = norm_title(r.title)
     if len(t) >= 20:  # kısa başlıklar yanlış eşleşme üretir
         out.append("title:" + hashlib.sha1(t.encode()).hexdigest()[:16])

@@ -25,7 +25,7 @@ from pathlib import Path
 
 import yaml
 
-from lab import hypothesis, istek, report, research
+from lab import hypothesis, istek, report, research, sources
 from lab.config import ConfigError, load
 from lab.experiments import runner
 
@@ -250,7 +250,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     s = sub.add_parser("scan", help="Araştırma taraması")
     s.add_argument("--project")
-    s.add_argument("--source", choices=["arxiv", "crossref", "github"])
+    s.add_argument("--source", choices=sorted(sources.ALL))
     s.add_argument("--skip-if-done", action="store_true", help="Bugün hatasız tarama varsa atla")
     s.set_defaults(fn=cmd_scan)
 

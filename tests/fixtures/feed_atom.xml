@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Atom örnek</title>
+<entry><title>Rust 1.99 released</title><link rel="alternate" href="https://blog.rust-lang.org/2026/11/30/x.html"/>
+<updated>2026-11-30T12:00:00+00:00</updated><summary>compiler speedup</summary></entry>
+<entry><title>No rel link</title><link href="https://blog.rust-lang.org/y.html"/><published>2026-11-01T00:00:00Z</published></entry>
+</feed>

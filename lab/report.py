@@ -155,7 +155,8 @@ def render(lab: Lab, c: dict, top: int = 10) -> str:
 
     L += [f"## Yeni kayıtlar (proje başına en iyi {top})", "",
           "> Kayıtlar dış kaynaktır, laboratuvarca doğrulanmamıştır (sınıf E). "
-          "Güvenilirlik: preprint = hakemsiz · indexed-publication = DOI kayıtlı · open-source-code = kod (çalıştırılmadı).", ""]
+          "Güvenilirlik: preprint = hakemsiz · indexed-publication = DOI kayıtlı/indeksli · open-source-code = kod "
+          "(çalıştırılmadı) · open-dataset = açık veri · model-hub = model kaydı · official-doc = resmî kaynak.", ""]
     for pid, recs in c["records"].items():
         p = lab.projects[pid]
         src = Counter(r.get("source") for r in recs)
