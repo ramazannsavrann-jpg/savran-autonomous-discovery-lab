@@ -1,0 +1,39 @@
+id: P-future-technologies-20261201-06
+project: future-technologies
+status: proposed
+evidence_class: E
+created: '2026-12-01'
+source:
+  title: 'FSGen: Agile Fused and Sparse Accelerator Generator with Accurate Power Model for LLM Applications'
+  url: https://arxiv.org/abs/2608.09252v1
+  reliability: preprint
+  published: '2026-08-10'
+  cited_by_count: 0
+claim:
+  text: inds designs with 1.4x better power efficiency or 10x speedup with similar PPA metrics compared to prio
+  value: 10.0
+  unit: x
+  metric: speed
+opportunity_score: 11.0
+score_parts:
+  relevance: 2
+  claims: 9
+  complexity: 0
+  novelty: 0
+  reproducible: 0
+  impact: 0.0
+question: Kaynaktaki iddia (10× (speed)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine uyarlanabilir
+  mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 10× (speed) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile ölçülür
+  (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: 'python -m lab hypothesis new future-technologies "FSGen: Agile Fused and Sparse Accelerator Generator
+  with Acc" --source https://arxiv.org/abs/2608.09252v1'

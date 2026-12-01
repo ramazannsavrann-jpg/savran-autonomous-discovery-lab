@@ -757,5 +757,346 @@
    "downloads": 0,
    "license": "cc-by-4.0"
   }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Representation Inequivalence in Open-Shell ADAPT-VQE: Projected Optimization versus Full-Space Implementation — reproducibility archive",
+  "url": "https://zenodo.org/records/24722576",
+  "published": "2026-12-01",
+  "authors": [
+   "Malíčková, Lucia",
+   "Klenovský, Petr"
+  ],
+  "summary": "This archive contains the computational code, benchmark Hamiltonians, optimized ansatz parameters, numerical results, validation records, and figure source data supporting the manuscript &ldquo;Representation Inequivalence in Open-Shell ADAPT-VQE: Projected Optimization versus Full-Space Implementation&rdquo; by Lucia Mal&iacute;čkov&aacute; and Petr Klenovsk&yacute;. The study investigates representation consistency between projected-space variational optimization and full-space implementations of adaptive variational quantum eigensolvers (ADAPT-VQE). The archive includes: Cu(II) active-space benchmarks with 18 and 24 qubits; Independent NO and OH molecular benchmarks; Hubbard-chain spin and spatial inversion symmetry tests; Representation-preserving positive controls; Constrained full-space reoptimization, optimizer comparisons, and operator-ordering audits; Determinant-truncation diagnostics and fidelity certificates; Suzuki product-formula and quantum circuit validation; Numerical source data, reproducibility scripts, and SHA-256 integrity manifests. Version ES-R3 incorporates the additional computational evidence generated during the revision of the manuscript submitted to Ele",
+  "doi": "10.5281/zenodo.24722576",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Current bushfire incidents and warnings, Queensland, daily snapshot",
+  "url": "https://zenodo.org/records/24731050",
+  "published": "2026-12-02",
+  "authors": [
+   "Queensland Fire Department"
+  ],
+  "summary": "A daily snapshot of every current vegetation fire, permitted burn and fire warning in the Queensland Fire Department feed, with title, warning level, text, area, point and times. This is the 2026-12-02 version of this dataset on publicdata.au, with 15 rows and 21 fields. The same version is kept at https://publicdata.au/d/qld-bushfire-incidents-current/v/2026-12-02/ in 11 formats, with every earlier version and a query API. Each Zenodo version of this record is one publicdata.au version. The data is published by Queensland Fire Department under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . The licence requires this attribution: Queensland Fire Department, Queensland Government, Queensland Fire Department current bushfire incidents, sourced 1 December 2026, https://www.data.qld.gov.au/dataset/queensland-fire-and-rescue-current-bushfire-incidents, licensed under CC BY 4.0. This is an independent republication. The publisher has not endorsed this site. The rows are in data.parquet, data.csv, data.json and data.xlsx. schema.json describes the fields, and publicdata.json names the version, licence, attribution and the SHA-256 of the publisher's file.",
+  "doi": "10.5281/zenodo.24731050",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1413,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Emergency department busyness by day and hour, Queensland",
+  "url": "https://zenodo.org/records/24731046",
+  "published": "2026-12-02",
+  "authors": [
+   "Queensland Health"
+  ],
+  "summary": "How busy each Queensland public emergency department usually is by day of the week and time band, the figures behind Queensland Health&#x27;s busyness charts. This is the 2026-12-02 version of this dataset on publicdata.au, with 6,720 rows and 8 fields. The same version is kept at https://publicdata.au/d/qld-emergency-department-busyness/v/2026-12-02/ in 8 formats, with every earlier version and a query API. Each Zenodo version of this record is one publicdata.au version. The data is published by Queensland Health under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . The licence requires this attribution: Queensland Health, Queensland Government, Hospital Performance, sourced 1 December 2026, https://www.data.qld.gov.au/dataset/hospital-performance, licensed under CC BY 4.0. This is an independent republication. The publisher has not endorsed this site. The rows are in data.parquet, data.csv, data.json and data.xlsx. schema.json describes the fields, and publicdata.json names the version, licence, attribution and the SHA-256 of the publisher's file.",
+  "doi": "10.5281/zenodo.24731046",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 980,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "People waiting and median waits in emergency departments, Queensland, live",
+  "url": "https://zenodo.org/records/24731041",
+  "published": "2026-12-02",
+  "authors": [
+   "Queensland Health"
+  ],
+  "summary": "The number of people waiting and the median wait at each Queensland public emergency department at the time of each daily read, from Queensland Health&#x27;s live data. This is the 2026-12-02 version of this dataset on publicdata.au, with 40 rows and 9 fields. The same version is kept at https://publicdata.au/d/qld-emergency-department-waits-now/v/2026-12-02/ in 8 formats, with every earlier version and a query API. Each Zenodo version of this record is one publicdata.au version. The data is published by Queensland Health under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . The licence requires this attribution: Queensland Health, Queensland Government, Hospital Performance, sourced 1 December 2026, https://www.data.qld.gov.au/dataset/hospital-performance, licensed under CC BY 4.0. This is an independent republication. The publisher has not endorsed this site. The rows are in data.parquet, data.csv, data.json and data.xlsx. schema.json describes the fields, and publicdata.json names the version, licence, attribution and the SHA-256 of the publisher's file.",
+  "doi": "10.5281/zenodo.24731041",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1281,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Public hospital emergency departments and minor injury clinics, Queensland, live list",
+  "url": "https://zenodo.org/records/24731037",
+  "published": "2026-12-02",
+  "authors": [
+   "Queensland Health"
+  ],
+  "summary": "Every public emergency department and minor injury and illness clinic in Queensland Health&#x27;s live wait time data, with address, coordinates, treatment spaces and opening hours. This is the 2026-12-02 version of this dataset on publicdata.au, with 40 rows and 22 fields. The same version is kept at https://publicdata.au/d/qld-emergency-department-facilities/v/2026-12-02/ in 11 formats, with every earlier version and a query API. Each Zenodo version of this record is one publicdata.au version. The data is published by Queensland Health under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . The licence requires this attribution: Queensland Health, Queensland Government, Hospital Performance, sourced 1 December 2026, https://www.data.qld.gov.au/dataset/hospital-performance, licensed under CC BY 4.0. This is an independent republication. The publisher has not endorsed this site. The rows are in data.parquet, data.csv, data.json and data.xlsx. schema.json describes the fields, and publicdata.json names the version, licence, attribution and the SHA-256 of the publisher's file.",
+  "doi": "10.5281/zenodo.24731037",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1253,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CareerTwinX: An Explainable AI Digital Twin Framework With Knowledge Graph DAGs and Constrained Trajectory Optimization for Career Path",
+  "url": "https://zenodo.org/records/24726153",
+  "published": "2026-12-01",
+  "authors": [
+   "WADHWA, ANKIT",
+   "GROVER, PALAK",
+   "GARG, JATIN",
+   "SHARMA, ISHA"
+  ],
+  "summary": "Undergraduate engineering students frequently struggle to identify learning pathways that match the changing demands of technical recruitment. CareerTwinX is an explainable AI digital-twin framework for representing a student's technical competencies, estimating recruitment outcomes and generating a learning trajectory under a finite study budget. The system combines a 28-competency Career Knowledge Graph (CKG), represented as a directed acyclic graph, with a Gradient Boosted Decision Tree (GBDT) predictor for placement probability and expected compensation. TreeSHAP provides local and global feature attributions, while a precedence-aware optimizer selects learning milestones subject to estimated study hours and prerequisite relationships. A Bayesian update mechanism is intended to revise the student state when milestones are verified. The project material reports an ROC-AUC of 0.932 for placement classification, an F1-score of 90.1%, an RMSE of 1.42 LPA for compensation estimation and an average optimizer runtime of 8.4 ms. These results are reported as supplied by the project; their independent reproduction requires fuller documentation of the benchmark data, feature preparation ",
+  "doi": "10.5281/zenodo.24726153",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 3,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "THE DISTRIBUTED FUNCTIONAL COMPLEMENTARITY-BALANCE THEORY",
+  "url": "https://zenodo.org/records/24727031",
+  "published": "2026-12-01",
+  "authors": [
+   "Shan, Shamiul Hoque"
+  ],
+  "summary": "The Distributed Functional Complementarity-Balance Theory (DFCBT) is proposed as a general systems framework for examining how distinct activities, components, and processes can be arranged so that their separate contributions collectively meet the different but connected requirements of a larger system. The theory begins with a day-night urban transportation case. During daytime working hours, passenger mobility and local transportation may place substantial demand on urban roads. During selected off-peak hours, large freight vehicles may use the same road infrastructure under different traffic conditions. These activities serve different urban requirements, yet they share resources and may interfere with one another when their timing, location, or operational arrangements are poorly aligned. The case motivates a broader investigation of functional differentiation, contextual distribution, system-level complementarity, operational compatibility, and interdependency coordination. DFCBT examines two connected questions. First, what distinct outcomes may arise when complementary functional arrangements are absent, insufficient, excessively concentrated, or misaligned? Second, how may",
+  "doi": "10.5281/zenodo.24727031",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DBMS-Benchmarker",
+  "url": "https://zenodo.org/records/24727061",
+  "published": "2026-12-01",
+  "authors": [
+   "Erdelt, Patrick K.",
+   "Jestel, Jascha"
+  ],
+  "summary": "DBMS-Benchmarker is a Python-based application-level blackbox benchmark tool for Database Management Systems (DBMS). It connects to a given list of DBMS via JDBC and runs a given list of parametrized and randomized (SQL) benchmark queries. Evaluations are available via a Python interface, in reports and in an interactive multi-dimensional dashboard. Documentation: dbmsbenchmarker.readthedocs.io",
+  "doi": "10.5281/zenodo.24727061",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 722,
+   "license": "agpl-3.0-or-later"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AI exposure and Minimum Viable Output (MVO) scores for UK occupations (SOC 2020)",
+  "url": "https://zenodo.org/records/24726252",
+  "published": "2026-12-01",
+  "authors": [
+   "Ransom, James",
+   "Whittle, Richard"
+  ],
+  "summary": "Task-level and occupation-level scores for generative-AI exposure (time saved) and Minimum Viable Output (whether generative AI can produce an output the recipient would accept) for the 2,647 tasks and 412 unit groups of the UK Standard Occupational Classification 2020, rated 0-3 by a panel of five large language models, with an Eloundou et al. (2023) benchmark score rated by the same panel. Includes every model rating and written justification for two scoring rounds (March 2026 and November 2026), the prompts, code, and employment counts by region from the ONS Annual Population Survey. Data are licensed CC BY 4.0; code (the code/ folder) is licensed MIT. See the README for details and the source attributions.",
+  "doi": "10.5281/zenodo.24726252",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CodeScape3D state-history benchmark: snapshots, naive and delta-encoded operation logs, and checkpoints",
+  "url": "https://zenodo.org/records/24725804",
+  "published": "2026-12-01",
+  "authors": [
+   "Revueltas Correa, Cristian Camilo"
+  ],
+  "summary": "Code and raw measurements for the article 'Delta-encoded operation logs with checkpoints for step histories in algorithm visualizers: an empirical study'.",
+  "doi": "10.5281/zenodo.24725804",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 2,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Training dataset",
+  "url": "https://zenodo.org/records/24730981",
+  "published": "2026-12-01",
+  "authors": [
+   "Li, Mingyu"
+  ],
+  "summary": "In the dataset (training_set.tgz), each receptor includes peptides provided in the .pdb format.",
+  "doi": "10.5281/zenodo.24730981",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 8,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication data for \"Environmental gradients and phylogenetic history shape variation in blue spot flank coloration in lacertid lizards\"",
+  "url": "https://zenodo.org/records/24730933",
+  "published": "2026-12-01",
+  "authors": [
+   "Anonymous, et al."
+  ],
+  "summary": "This repository contains the data and code used to produce the manuscript \"Environmental gradients and phylogenetic history shape variation in blue spot flank coloration in lacertid lizards\" by xx et al. It contains: \"BlueSpot_Macro_v.01.txt\": ImageJ macro to quantify blue spot coloration \"Lacertid_blue_evo.rmd\": R-script to reproduce our work \"lacertid_data_with_elevation.rds\": R object with elevation data ready to be plugged into the environment&nbsp; \"SquamateTree.tree.\": squamates phylogeny from Title et al. (2024) \"analysis_results.7z\": zip folder with species-level .xlsx files containing the results of the blue spot analyses using our ImageJ macro \"pictures_metadata.xlsx\": dataset containing observation-level metadata for all analyzed records&nbsp;",
+  "doi": "10.5281/zenodo.24730933",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 49,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PREreview of \"Who Funds Open Data Sharing? Analysis of data availability statements in biomedical publications\"",
+  "url": "https://zenodo.org/records/24730967",
+  "published": "2026-12-01",
+  "authors": [
+   "Jennifer Miller",
+   "Rosario Rogel-Salazar",
+   "Dessislava (Dessi) Kirilova",
+   "Nitya Khetarpal",
+   "Ngozi Osadebe",
+   "4 other authors"
+  ],
+  "summary": "This Zenodo record is a permanently preserved version of a PREreview. You can view the complete PREreview at https://prereview.org/reviews/24730967 . This review is the result of a virtual, collaborative live and asynchronous review discussion organized and hosted by the PREreview Club at Future of Research Communication and e-Scholarship (FORCE11) on November 18, 2026. Eleven people participated in the review: the nine Review Authors, additional Discussion Participant Matt Spick, and an additional Listener. The authors of this review have dedicated additional asynchronous time over the course of two weeks to help compose this final report using the notes from the Live Review. We thank all participants who contributed to the discussion and made it possible for us to provide feedback on this preprint. SUMMARY This preprint by Lawrimore and colleagues measures how often open access biomedical research articles include a statement saying that the data are openly shared, and how this rate changes across research funders and journals. The authors analyzed 951,949 articles published between January 2024 and June 2025, most of them from the PubMed Central Open Access (PMC-OA) subset. They",
+  "doi": "10.5281/zenodo.24730967",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Q3 mooring current observations in the eastern Indian Ocean (2017–2018)",
+  "url": "https://zenodo.org/records/24730544",
+  "published": "2026-12-01",
+  "authors": [
+   "Wang, Jinghong"
+  ],
+  "summary": "This dataset contains the 10&ndash;20-day bandpass-filtered ocean currents measured at mooring Q3 (5&deg;N, 90.5&deg;E). The daily eastward and northward velocities cover 115 depths from 39 to 948 m and span 16 March 2017 to 15 February 2018. Figure 3a,b of the accompanying manuscript shows these velocities, and the solid curves in Figure 3e,f show their vertical correlation profiles. The filtered velocities, vertical correlation profiles, and corresponding p values are provided in both NetCDF and MATLAB formats. The NetCDF file can be read without MATLAB and is accompanied by a short README. The MATLAB data file (.mat) and the plotting scripts are bundled in Submit_Mooring_data.rar",
+  "doi": "10.5281/zenodo.24730544",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 12,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Analysis code for: How the choice of wearable sensor configuration changes clinical comparisons of gait in Parkinson's disease: a walkway-referenced comparison of five configurations",
+  "url": "https://zenodo.org/records/24730652",
+  "published": "2026-12-02",
+  "authors": [
+   "Yang, Zhiyuan"
+  ],
+  "summary": "Analysis code for the article \"How the choice of wearable sensor configuration changes clinical comparisons of gait in Parkinson's disease: a walkway-referenced comparison of five configurations\". The code reproduces the analyses, tables and figures from the public WearGait-PD dataset (Synapse, https://doi.org/10.7303/syn52540892) and the Mobilise-D Technical Validation Study dataset (Zenodo, https://doi.org/10.5281/zenodo.13899386). The datasets are not included; they must be obtained from their repositories under their own licences. See README.md in the archive for data placement, software environments and the order in which the scripts are run. Version 1.1.0 (2 December 2026): the change between visits is computed on all output of each configuration within the straight passes, as for the comparisons between participants (script 19, used by scripts 28, 32 and 34); the shank and ankle configurations are labelled bilateral (one sensor on each leg); script 50 adds two sensitivity analyses. Setting BASIS = \"matched\" in script 19 reproduces the change results of version 1.0.0. Details are in the README.",
+  "doi": "10.5281/zenodo.24730652",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 2,
+   "license": "agpl-3.0-or-later"
+  }
  }
 ]

@@ -1,6 +1,6 @@
 # SAVRAN VIRTUAL CHIP — yeni kayıtlar (2026-12-01)
 
-32 yeni kayıt. Puan = proje anahtar kelime eşleşmesi. Güvenilirlik: preprint = hakemsiz ön baskı, indexed-publication = DOI kayıtlı yayın, open-source-code = kod deposu (çalıştırılmadı), open-dataset = açık veri arşivi, model-hub = model/veri seti kaydı, official-doc = resmî duyuru/dokümantasyon.
+47 yeni kayıt. Puan = proje anahtar kelime eşleşmesi. Güvenilirlik: preprint = hakemsiz ön baskı, indexed-publication = DOI kayıtlı yayın, open-source-code = kod deposu (çalıştırılmadı), open-dataset = açık veri arşivi, model-hub = model/veri seti kaydı, official-doc = resmî duyuru/dokümantasyon.
 
 ## [Code, pre-registration protocols, and derived evaluation archives for: Few-date Sentinel-2 forest disturbance detection under residual cloud and snow](https://zenodo.org/records/24719726)
 - Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-01 · puan: 3
@@ -162,3 +162,78 @@
 - Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-01 · puan: 1
 - Yazar: Torstensson, Olga, Prokopovych-Tkachenko, Dmytro
 - Özet: AELAS is the reference software and synthetic scenario dataset for the article "A Simulation Study of Runtime-Assured Multiagent Decision Making for Autonomous Emergency Landing" (Electronics, 2026). The study covers two problems. The first is deciding, from bounded and hypothesis-specific evidence fusion, when control should pass from the crew to onboard automation after crew incapacitation or a …
+
+## [Representation Inequivalence in Open-Shell ADAPT-VQE: Projected Optimization versus Full-Space Implementation — reproducibility archive](https://zenodo.org/records/24722576)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-01 · puan: 2
+- Yazar: Malíčková, Lucia, Klenovský, Petr
+- Özet: This archive contains the computational code, benchmark Hamiltonians, optimized ansatz parameters, numerical results, validation records, and figure source data supporting the manuscript &ldquo;Representation Inequivalence in Open-Shell ADAPT-VQE: Projected Optimization versus Full-Space Implementation&rdquo; by Lucia Mal&iacute;čkov&aacute; and Petr Klenovsk&yacute;. The study investigates repres…
+
+## [Current bushfire incidents and warnings, Queensland, daily snapshot](https://zenodo.org/records/24731050)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-02 · puan: 2
+- Yazar: Queensland Fire Department
+- Özet: A daily snapshot of every current vegetation fire, permitted burn and fire warning in the Queensland Fire Department feed, with title, warning level, text, area, point and times. This is the 2026-12-02 version of this dataset on publicdata.au, with 15 rows and 21 fields. The same version is kept at https://publicdata.au/d/qld-bushfire-incidents-current/v/2026-12-02/ in 11 formats, with every earli…
+
+## [Emergency department busyness by day and hour, Queensland](https://zenodo.org/records/24731046)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-02 · puan: 2
+- Yazar: Queensland Health
+- Özet: How busy each Queensland public emergency department usually is by day of the week and time band, the figures behind Queensland Health&#x27;s busyness charts. This is the 2026-12-02 version of this dataset on publicdata.au, with 6,720 rows and 8 fields. The same version is kept at https://publicdata.au/d/qld-emergency-department-busyness/v/2026-12-02/ in 8 formats, with every earlier version and a…
+
+## [People waiting and median waits in emergency departments, Queensland, live](https://zenodo.org/records/24731041)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-02 · puan: 2
+- Yazar: Queensland Health
+- Özet: The number of people waiting and the median wait at each Queensland public emergency department at the time of each daily read, from Queensland Health&#x27;s live data. This is the 2026-12-02 version of this dataset on publicdata.au, with 40 rows and 9 fields. The same version is kept at https://publicdata.au/d/qld-emergency-department-waits-now/v/2026-12-02/ in 8 formats, with every earlier versi…
+
+## [Public hospital emergency departments and minor injury clinics, Queensland, live list](https://zenodo.org/records/24731037)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-02 · puan: 2
+- Yazar: Queensland Health
+- Özet: Every public emergency department and minor injury and illness clinic in Queensland Health&#x27;s live wait time data, with address, coordinates, treatment spaces and opening hours. This is the 2026-12-02 version of this dataset on publicdata.au, with 40 rows and 22 fields. The same version is kept at https://publicdata.au/d/qld-emergency-department-facilities/v/2026-12-02/ in 11 formats, with eve…
+
+## [CareerTwinX: An Explainable AI Digital Twin Framework With Knowledge Graph DAGs and Constrained Trajectory Optimization for Career Path](https://zenodo.org/records/24726153)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-01 · puan: 1
+- Yazar: WADHWA, ANKIT, GROVER, PALAK, GARG, JATIN, SHARMA, ISHA
+- Özet: Undergraduate engineering students frequently struggle to identify learning pathways that match the changing demands of technical recruitment. CareerTwinX is an explainable AI digital-twin framework for representing a student's technical competencies, estimating recruitment outcomes and generating a learning trajectory under a finite study budget. The system combines a 28-competency Career Knowled…
+
+## [THE DISTRIBUTED FUNCTIONAL COMPLEMENTARITY-BALANCE THEORY](https://zenodo.org/records/24727031)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-01 · puan: 1
+- Yazar: Shan, Shamiul Hoque
+- Özet: The Distributed Functional Complementarity-Balance Theory (DFCBT) is proposed as a general systems framework for examining how distinct activities, components, and processes can be arranged so that their separate contributions collectively meet the different but connected requirements of a larger system. The theory begins with a day-night urban transportation case. During daytime working hours, pa…
+
+## [DBMS-Benchmarker](https://zenodo.org/records/24727061)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-01 · puan: 1
+- Yazar: Erdelt, Patrick K., Jestel, Jascha
+- Özet: DBMS-Benchmarker is a Python-based application-level blackbox benchmark tool for Database Management Systems (DBMS). It connects to a given list of DBMS via JDBC and runs a given list of parametrized and randomized (SQL) benchmark queries. Evaluations are available via a Python interface, in reports and in an interactive multi-dimensional dashboard. Documentation: dbmsbenchmarker.readthedocs.io
+
+## [AI exposure and Minimum Viable Output (MVO) scores for UK occupations (SOC 2020)](https://zenodo.org/records/24726252)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-01 · puan: 1
+- Yazar: Ransom, James, Whittle, Richard
+- Özet: Task-level and occupation-level scores for generative-AI exposure (time saved) and Minimum Viable Output (whether generative AI can produce an output the recipient would accept) for the 2,647 tasks and 412 unit groups of the UK Standard Occupational Classification 2020, rated 0-3 by a panel of five large language models, with an Eloundou et al. (2023) benchmark score rated by the same panel. Inclu…
+
+## [CodeScape3D state-history benchmark: snapshots, naive and delta-encoded operation logs, and checkpoints](https://zenodo.org/records/24725804)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-01 · puan: 1
+- Yazar: Revueltas Correa, Cristian Camilo
+- Özet: Code and raw measurements for the article 'Delta-encoded operation logs with checkpoints for step histories in algorithm visualizers: an empirical study'.
+
+## [Training dataset](https://zenodo.org/records/24730981)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-01 · puan: 1
+- Yazar: Li, Mingyu
+- Özet: In the dataset (training_set.tgz), each receptor includes peptides provided in the .pdb format.
+
+## [Replication data for "Environmental gradients and phylogenetic history shape variation in blue spot flank coloration in lacertid lizards"](https://zenodo.org/records/24730933)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-01 · puan: 1
+- Yazar: Anonymous, et al.
+- Özet: This repository contains the data and code used to produce the manuscript "Environmental gradients and phylogenetic history shape variation in blue spot flank coloration in lacertid lizards" by xx et al. It contains: "BlueSpot_Macro_v.01.txt": ImageJ macro to quantify blue spot coloration "Lacertid_blue_evo.rmd": R-script to reproduce our work "lacertid_data_with_elevation.rds": R object with elev…
+
+## [PREreview of "Who Funds Open Data Sharing? Analysis of data availability statements in biomedical publications"](https://zenodo.org/records/24730967)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-01 · puan: 1
+- Yazar: Jennifer Miller, Rosario Rogel-Salazar, Dessislava (Dessi) Kirilova, Nitya Khetarpal …
+- Özet: This Zenodo record is a permanently preserved version of a PREreview. You can view the complete PREreview at https://prereview.org/reviews/24730967 . This review is the result of a virtual, collaborative live and asynchronous review discussion organized and hosted by the PREreview Club at Future of Research Communication and e-Scholarship (FORCE11) on November 18, 2026. Eleven people participated …
+
+## [Q3 mooring current observations in the eastern Indian Ocean (2017–2018)](https://zenodo.org/records/24730544)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-01 · puan: 1
+- Yazar: Wang, Jinghong
+- Özet: This dataset contains the 10&ndash;20-day bandpass-filtered ocean currents measured at mooring Q3 (5&deg;N, 90.5&deg;E). The daily eastward and northward velocities cover 115 depths from 39 to 948 m and span 16 March 2017 to 15 February 2018. Figure 3a,b of the accompanying manuscript shows these velocities, and the solid curves in Figure 3e,f show their vertical correlation profiles. The filtered…
+
+## [Analysis code for: How the choice of wearable sensor configuration changes clinical comparisons of gait in Parkinson's disease: a walkway-referenced comparison of five configurations](https://zenodo.org/records/24730652)
+- Kaynak: zenodo · güvenilirlik: open-dataset · tarih: 2026-12-02 · puan: 1
+- Yazar: Yang, Zhiyuan
+- Özet: Analysis code for the article "How the choice of wearable sensor configuration changes clinical comparisons of gait in Parkinson's disease: a walkway-referenced comparison of five configurations". The code reproduces the analyses, tables and figures from the public WearGait-PD dataset (Synapse, https://doi.org/10.7303/syn52540892) and the Mobilise-D Technical Validation Study dataset (Zenodo, http…

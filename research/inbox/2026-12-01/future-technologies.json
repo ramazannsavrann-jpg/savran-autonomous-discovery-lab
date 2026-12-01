@@ -743,5 +743,664 @@
    "future-technologies": 1
   },
   "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "ffmpegkit-maintained/llama-android",
+  "url": "https://github.com/ffmpegkit-maintained/llama-android",
+  "published": "2026-12-01",
+  "authors": [
+   "ffmpegkit-maintained"
+  ],
+  "summary": "Prebuilt llama.cpp AAR for Android — on-device LLM inference, no NDK required. Chat completion, embeddings, GGUF models. Free on Maven Central. (★4, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "getnodalia/lumbre",
+  "url": "https://github.com/getnodalia/lumbre",
+  "published": "2026-12-01",
+  "authors": [
+   "getnodalia"
+  ],
+  "summary": "Local AI assistant from Nodalia, written in Rust, designed for efficient on-device inference. (★0, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Vortons Revisited II: Exact Analytical Closures for Lie–Maxwell Dynamics, Compressible Spacetime, Chiral-Helicity Baryogenesis, and Nonparametric Regime-Shift Detection",
+  "url": "https://zenodo.org/records/24731627",
+  "published": "2026-12-01",
+  "authors": [
+   "Aksman, Michael"
+  ],
+  "summary": "Fluid Electromagnetism and Quantum Equivalence: Rebuilds fluid-advected electromagnetism using exact Lie transport to preserve divergence-free magnetic fields and charge continuity, proves that energy conservation in both neutral and charged flows uniquely requires the complete Maxwell stress tensor and Coulomb force, identifies uniform-flow wave propagation as Galilean Fresnel drag, rules out quantum interference from real positive test functions, and establishes exact equivalence to the gauged Schr&ouml;dinger equation through quantized vorton circulation. Variational Compressible Spacetime: Grounds open-system spacetime compressibility in a diffeomorphism-invariant superfluid action where matter-sector exchange balances condensate transfer, specifies the exact conditions preventing ghosts, gradient instabilities, and superluminal signaling, separates steady radial acoustic decay from homogeneous cosmological dilution, and aligns scalar longitudinal wave modes with Solar System Shapiro-delay, gravitational-wave speed, and binary-pulsar bounds. Baryogenesis via Chiral Helicity: Proves that symmetric Gaussian snapshots and zero-mean Edgeworth expansions produce zero net baryon expe",
+  "doi": "10.5281/zenodo.24731627",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "resource_type": "poster",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MQG test 27: three-outcome choice in a boson ring with flux, exact quantum dynamics against a projected-noise rule (public plan)",
+  "url": "https://zenodo.org/records/24731879",
+  "published": "2026-12-01",
+  "authors": [
+   "Chen, Ren Maxwell"
+  ],
+  "summary": "Version 1.2 (1 December 2026): the runner now takes the growing-mode vectors from the predictions file. The Colab smoke test of the version 1.1 runner showed that numpy.linalg.eig returns these vectors with a machine-dependent overall phase, which rotates the bias direction; the stored vectors make the registered initial states identical on every machine. The rules, thresholds, predictions and predictor are unchanged, the scorer changed only in the runner checksum it expects, and no exact calculation at any test cell has been made. Version 1.0 held by mistake a plan file of a different test; version 1.1 corrected it. The plan text also adds two references and states the sign of the expected lag in the readout phase, changes of wording only. Test 28, a different system, was run before this version was published and was not used for any change in it. Details are in Sec. 10 of the plan and in MQG_TEST_27_V12_CHECKS.zip. &nbsp; Pre-registered plan for MQG test 27, deposited before any exact quantum calculation at the test cells. &nbsp; N bosons on a three-site ring with flux and an attractive interaction start in an unstable uniform condensate with a small bias. The readout is which si",
+  "doi": "10.5281/zenodo.24731879",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Electron Quantum Orbit V6",
+  "url": "https://zenodo.org/records/24732152",
+  "published": "2026-12-01",
+  "authors": [
+   "Whitefoot, Alan"
+  ],
+  "summary": "A toroidal model of the electron. A speculative plot of the toroidal electron quantum orbit is presented, based on the paper Electron Geometry.&nbsp; V6 is an incremental update.",
+  "doi": "10.5281/zenodo.24732152",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 175,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Bath-controlled competition between level redistribution and localization in a three-level spin-boson model",
+  "url": "https://zenodo.org/records/24732070",
+  "published": "2026-12-01",
+  "authors": [
+   "Wang, Yan-Zhi"
+  ],
+  "summary": "This repository contains the numerical data, plotting scripts, and figure files supporting the manuscript \"Bath-controlled competition between level redistribution and localization in a three-level spin-boson model.\" The numerical results were obtained using the variational matrix-product-state (VMPS) method and independent coherent-state variational calculations. The dataset includes ground-state phase diagrams, spin observables, entanglement entropy, ground-state energy derivatives, bare-level populations, and critical scaling data for a three-level spin-boson model coupled to a sub-Ohmic bosonic bath. The accompanying README file describes the directory structure, numerical data, and plotting procedures. MATLAB scripts compatible with R2017b are provided to facilitate reproduction of the numerical figures from the supplied data without rerunning the full VMPS calculations.",
+  "doi": "10.5281/zenodo.24732070",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Erdős Problem 241's B₃ Bound Holds Under a Modular Sparsity Condition: Erdős Problem 241: A sharper modular energy bound and an explicit occupancy threshold for B₃ sets",
+  "url": "https://zenodo.org/records/24732468",
+  "published": "2026-12-01",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For B₃ sets A ⊆ {1,…,N}, if a sequence of moduli q → ∞ satisfies q=o(N²⁄³) and |A mod q| ≤ (√κ+o(1))√q, then |A| ≤ (1+o(1))N¹⁄³, where κ is the minimum-autocorrelation infimum for probability densities supported on a unit interval. The \\(B_3\\) case of Erd\\H{o}s Problem 241 asks whether every \\(B_3\\) set \\(A\\subseteq\\{1,\\ldots,N\\}\\) has size at most \\((1+o(1))N^{1/3}\\). We prove that, uniformly as \\(q|A|/N\\to0\\), the modular additive energy is at most \\((2/\\kappa+O((q|A|/N)^{1/4}))N|A|/q\\), where \\(\\kappa\\) is the minimum-autocorrelation infimum for probability densities supported on a unit interval. A Fourier estimate gives \\(2/\\kappa\\le C\\approx3.485\\), with \\(C\\) explicit. Consequently, the conjectured size bound holds if \\(|A\\bmod q|\\le(\\sqrt{2/C}+o(1))\\sqrt q\\) for a sequence of moduli \\(q\\to\\infty\\) with \\(q=o(N^{2/3})\\). Here \\(\\sqrt{2/C}=0.7575\\ldots\\); the sharper, non-explicit threshold is \\(\\sqrt{\\kappa}\\). The full problem remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; checked by Claude Sonnet, gpt-6.2-sol (high, x",
+  "doi": "10.5281/zenodo.24732468",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3,
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supplementary for \"Effect of Soil Spatial Variability on Seismic Fragility of Bridge Pile Group Foundations: A Direct Random Field Simulation Framework\"",
+  "url": "https://zenodo.org/records/21207848",
+  "published": "2026-07-05",
+  "authors": [
+   "Han, Zhenfeng"
+  ],
+  "summary": "Overview This supplementary material contains the complete dataset and computational codes used in the study. It includes ground motion records, random field generation scripts, OpenSees finite element models, post‑processing scripts, and all simulation results supporting the findings reported in the paper. The framework couples Karhunen&ndash;Lo&egrave;ve random field discretization with Latin Hypercube Sampling to generate 500 candidate realizations; bootstrap convergence tests indicate that 50 realizations are sufficient. By combining these realizations with 10 ground motion records and 10 PGA levels, 5,000 nonlinear time‑history analyses are performed to derive fragility curves. All data and code are provided to ensure reproducibility. For specific instructions on how to use the code, please refer to the user guide ( User Guide.pdf ). For more details, please refer to the corresponding sections in the main manuscript. Folder Structure and Contents 1.&nbsp; Folder: 2.5 Random Field Sampling and Database Generation This folder contains all scripts, input files, and ground‑motion data required for random field generation and OpenSees finite‑element analysis. &ndash; &nbsp; 1-Step1",
+  "doi": "10.5281/zenodo.21207848",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 2,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "BIP! DB: A Dataset of Impact Measures for Research Products",
+  "url": "https://zenodo.org/records/24592070",
+  "published": "2026-11-27",
+  "authors": [
+   "Vergoulis, Thanasis",
+   "Kanellos, Ilias",
+   "Atzori, Claudio",
+   "Mannocci, Andrea",
+   "Chatzopoulos, Serafeim",
+   "La Bruzzo, Sandro",
+   "Manola, Natalia",
+   "Manghi, Paolo"
+  ],
+  "summary": "Overview This dataset contains citation-based impact indicators (also referred as measures ) for ~364M distinct persistent identifiers (PIDs) that correspond to various types of research products (publications, datasets, software, and other products). The calculated indicators are organized into categories based on the aspect of impact they capture.&nbsp; Influence indicators Reflect the \"total\" impact of a research product; how established it is in general. Citation Count: The total number of citations of the product, the most well-known influence indicator. PageRank score: An influence indicator based on the PageRank (Page et al., 1999), a popular network analysis method. PageRank estimates the influence of each product based on its centrality in the whole citation network. It alleviates some issues of the Citation Count indicator (e.g., two products with the same number of citations can have significantly different PageRank scores if the aggregated influence of the products citing them is very different - the product receiving citations from more influential products will get a larger score). &nbsp; Popularity indicators Capture the \"current\" impact of a research product; how po",
+  "doi": "10.5281/zenodo.24592070",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 23308,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "TropWaste-5: a provenance-audited tropical waste image dataset.",
+  "url": "https://zenodo.org/records/24629460",
+  "published": "2026-11-28",
+  "authors": [
+   "hendrawan, aria"
+  ],
+  "summary": "a tropical Indonesian city",
+  "doi": "10.5281/zenodo.24629460",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Expanded database for MACE-dGNN modeling of vacancy formation energies",
+  "url": "https://zenodo.org/records/24694618",
+  "published": "2026-11-30",
+  "authors": [
+   "Witman, Matthew",
+   "Lany, Stephan",
+   "Rowberg, Andrew",
+   "Wexler, Robert"
+  ],
+  "summary": "This resource represents the oxygen and cation vacancy dataset that provides the supporting data for https://chemrxiv.org/doi/full/10.26434/chemrxiv.15003938/v2. It contains: *.cif = Metal oxide crystal structures (CIF file format) &nbsp;models_0001/* = folder containing nested cross validation information: \"structure_id\" containing subdirectories are results from nested cross-validation on unique structure hold-outs \"element_id\" containing subdirectories are results from nested cross-validation on beyond binary compositions containing a unique hold-out element Each of these subdirectories contains a : best_model.pt (checkpoint of the best trained model with early stopping) last_model.pt (checkpoint of the last model after all training epochs) csv for the train split predictions csv for the test split predictions csv file headers correspond to &lt;structure_id, site_index, DFT_prediction, model_prediction&gt; train_mace-dgnn_regression_from_cifs.py = an example python training script for training a MACE-dGNN model &nbsp;",
+  "doi": "10.5281/zenodo.24694618",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ANTsX/ANTsRCore: v0.8.6",
+  "url": "https://zenodo.org/records/24732697",
+  "published": "2026-12-01",
+  "authors": [
+   "John Muschelli",
+   "stnava",
+   "Nick Tustison",
+   "Jeffrey Duda",
+   "Philip Cook",
+   "Adi G",
+   "dorianps",
+   "Gregory Jefferis",
+   "bennet-umich"
+  ],
+  "summary": "Rcpp bindings for the C++ ANTs library used by the ANTsR package",
+  "doi": "10.5281/zenodo.24732697",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 7,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "POLICY CONTINUITY / RESEARCH DATA SERIES 01-12 Project Charter SECURA BANK | Hypothetical post-quantum cybersecurity initiative",
+  "url": "https://zenodo.org/records/24732254",
+  "published": "2026-12-01",
+  "authors": [
+   "ROBERTS-NOVAK"
+  ],
+  "summary": "POLICY CONTINUITY / RESEARCH DATA SERIES 01-12 Project Charter SECURA BANK | Hypothetical post-quantum cybersecurity initiative Secura Bank Research Data Series, Section 01: Project Charter. This research exhibit introduces a hypothetical post-quantum cybersecurity initiative for Secura Bank. It presents a PMBOK-aligned project charter examining project authorization, governance responsibilities, cybersecurity readiness, and planning assumptions. Part of a 12-section research series by JaniceAlisha Roberts-Novak, PMP, the exhibit uses simulated project-management data to explore evidence-based decision-making, technical uncertainty, and institutional accountability. It does not represent an actual banking implementation or verified deployment. We invite scholars and practitioners to examine the assumptions, discuss the models, and explore collaboration @policycontinuity.org Publication descriptions: Sections 02&ndash;12 Each description follows the original Secura Bank research exhibits and identifies their potential scholarly applications. Publication descriptions: Sections 02&ndash;12 Each description follows the original Secura Bank research exhibits and identifies their potenti",
+  "doi": "10.5281/zenodo.24732254",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MonitorEO",
+  "url": "https://zenodo.org/records/24732217",
+  "published": "2026-12-01",
+  "authors": [
+   "Observatorio de Cambio Global de Sierra Nevada"
+  ],
+  "summary": "MonitorEO-OBSNEV is an open monitoring tool of Essential Biodiversity Variables based on satellite sensors and models generated by the University of Granada. It enables citizens, managers, and scientists to create maps and graphs of key ecosystem metrics to support decision-making. MonitorEO is an output of the EVEREST Project (PID2023-151939OB-I00), funded by MICIU/AEI 10.13039/501100011033, and co-funded by ERDF – European Union, as well as of the NevadEO Project (C-EXP-074-UGR23), co-funded by the ERDF 2014-2020 Program and the Regional Ministry of Economy, Knowledge, Enterprise, and Universities of the Regional Government of Andalusia. It is also an output of the PRESINMED Project (Preserving the singularity of Mediterranean high-mountain biodiversity hotspots: a NBS approach, PCI 2025-163175) of the Biodiversa+ NBS 2023 call. MonitorEO computes with Google Earth Engine (Gorelick et al., 2017). The references are those of the formulas and algorithms of its variables, of the Earth Engine datasets that it uses (cited as their pages of the Earth Engine catalog suggest) and of its methods; each result of MonitorEO lists its own.",
+  "doi": "10.5281/zenodo.24732217",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 270,
+   "license": "gpl-3.0-or-later"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MULTI-WORLD RESOURCES AND DIGITAL ECONOMICS F121–F130 · STARLI · White Rainbow Era · Research Working Edition v2.3 Prospective scientific technical notebook. Synthetic offline models and proposed tests, not empirical results, observed economic outcomes, actual payments, legal determinations or investment forecasts. Six source relations per flagship and four explicit mathematical extensions per relation. Let spacetime have more than one possibility. Let life have more than one form. Let laws never become a prison for freedom. Let civilization never force every being to pursue the same happiness. Let every being have the freedom to discover, choose, and inhabit its own possible world. Let beauty have the ability to continue happening. 33 | STARLI · White Rainbow Era Ten flagship studies F121 | Conservation Ledgers for Virtual Resources Primary endpoint: Ledger-to-inventory discrepancy [resource units]. Minimum prototype: Use a three-world offline resource fixture, including in-flight stock, unique transaction IDs, authorized flows and independent inventory counts. No monetary or physical measurements are claimed. Strong comparator: ending-inventory snapshot. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F122 | Fair Allocation of Computing Resources Primary endpoint: Worst underserved group waiting time [s]. Minimum prototype: Use fictional requests and a finite scheduling window with declared compute units, group demands and censored waits. Separate fairness from adequate service. Strong comparator: first-come first-served. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F123 | Portability of Digital Assets Across Worlds Primary endpoint: Usable functionality loss [%]. Minimum prototype: Use toy digital objects, versioned schema maps, mandatory behaviors and synthetic grants. No real asset ownership or legal transfer certification. Strong comparator: appearance-only export. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F124 | Virtual Production and Service Exchange Primary endpoint: Due service nonfulfillment [%]. Minimum prototype: Use fictional contracts, allocated service units, actual simulated delivery, deadlines and refund obligations. No real exchange or payments. Strong comparator: immediate bid matching. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F125 | Operating Costs and Economic Sustainability Primary endpoint: Uncovered cost per accepted service [cost units]. Minimum prototype: Use synthetic cost units, dated receipts, full workflow expense, accepted service counts and reserve limits; no business forecast or investment recommendation. Strong comparator: cloud invoice alone. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F126 | Protocols Against Resource Monopolization Primary endpoint: Insufficient viable alternative supply paths [%]. Minimum prototype: Use fictional providers with tested directed interfaces, switching budgets, common dependencies and remaining capacity. No legal monopoly determination. Strong comparator: closed quota allocation. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F127 | Voluntary Support for Open Worlds Primary endpoint: Essential feature denial to free users [%]. Minimum prototype: Use hypothetical voluntary receipts and identically eligible requests; maintain protected access under donor and non-donor conditions. No projected actual donations. Strong comparator: paid access gate. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F128 | Digital Public Goods and Shared Resources Primary endpoint: Public service interruption duration [h]. Minimum prototype: Use synthetic capacity, demand, maintenance and interruption intervals. Separate duration from deficit area and digital content from depletable infrastructure. Strong comparator: first-come first-use. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F129 | Risk and Resilience in Virtual Economies Primary endpoint: Uncompleted essential exchanges after shock [%]. Minimum prototype: Use fictional treasury shocks, scenario probabilities and time-indexed service recovery; compare conditional tail metrics with declared distribution assumptions. Strong comparator: single liquidity pool. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F130 | STARLI Multi-World Economic Simulator Primary endpoint: Ledger and decision replay discrepancies [events]. Minimum prototype: Use three offline worlds with synthetic prices, claims, permitted transitions and immutable event keys. No external payment, real economic forecast or legal certification. Strong comparator: single virtual-price proxy. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. Zenodo research description The thirteenth family constructs a prospective resource and economic research atlas for three simulated worlds. Stock-flow ledgers separate generation from internal transfer, reconcile unique event identifiers and preserve in-flight inventory. Computing allocation is evaluated through demand-normalized service ratios, worst-group waiting, independent capacity limits and hard service floors. Digital asset translation is tested for functional semantics and nonexpanding rights. Capacity-constrained exchange links contracts to independently accepted delivery and individual refund obligations. Operating-cost models separate receipts, full workflow expense, discounting, reserve trajectories and accepted-service unit costs. Supplier substitution is assessed through compatibility, time, cost, shared dependencies and residual capacity rather than nominal provider count. Voluntary support is separated from protected access and governance authority. Public resource models distinguish scarce infrastructure from reusable content, congestion delay from interruption duration, and contribution gaps from users' entitlements. Synthetic shocks are evaluated with normalized scenarios, quantile-integral tail loss, sustained recovery and deficit exposure. The integrated simulator keeps resource, cash and rights ledgers separate and audits transaction replay, clearing schedules and unresolved claims. Every example is a prospective offline fixture; it is not actual market evidence, legal certification, financial advice or a forecast. Proposed comparators receive equal information and budgets. Supply substitutability and protected service are handoff obligations for the next governance family, not already achieved outcomes.",
+  "url": "https://zenodo.org/records/24732156",
+  "published": "2026-12-01",
+  "authors": [
+   "33"
+  ],
+  "summary": "MULTI-WORLD RESOURCES AND DIGITAL ECONOMICS F121&ndash;F130 &middot; STARLI &middot; White Rainbow Era &middot; Research Working Edition v2.3 Prospective scientific technical notebook. Synthetic offline models and proposed tests, not empirical results, observed economic outcomes, actual payments, legal determinations or investment forecasts. Six source relations per flagship and four explicit mathematical extensions per relation. Let spacetime have more than one possibility. Let life have more than one form. Let laws never become a prison for freedom. Let civilization never force every being to pursue the same happiness. Let every being have the freedom to discover, choose, and inhabit its own possible world. Let beauty have the ability to continue happening. 33 | STARLI &middot; White Rainbow Era Ten flagship studies F121 | Conservation Ledgers for Virtual Resources Primary endpoint: Ledger-to-inventory discrepancy [resource units]. Minimum prototype: Use a three-world offline resource fixture, including in-flight stock, unique transaction IDs, authorized flows and independent inventory counts. No monetary or physical measurements are claimed. Strong comparator: ending-inventory s",
+  "doi": "10.5281/zenodo.24732156",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "event",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supporting Computational Data and Scripts for \"Magnetic Ordering Reshapes Hydrogen Binding and Migration in Mn/Al-Alloyed γ-Fe: Atomistic Insight\"",
+  "url": "https://zenodo.org/records/24731700",
+  "published": "2026-12-01",
+  "authors": [
+   "Das, Bikram Kumar",
+   "Cortés, Henry A.",
+   "Bonilla, Mauricio Rincón",
+   "Akhmatskaya, Elena"
+  ],
+  "summary": "This dataset contains the computational input files, selected atomic structures, numerical data, and analysis scripts supporting the findings reported in the associated manuscript. The density functional theory (DFT) data are organized according to the local Al and Mn atomic environments in the investigated Fe-based alloys. The provided files include VASP input parameters, initial and optimized atomic structures, and selected calculation outputs. Bash scripts for initializing the antiferromagnetic double-layer (AFMD) magnetic configuration are also included. Additional input files document the nudged elastic band (NEB) and crystal orbital Hamilton population (COHP) calculations. Input files associated with machine-learning molecular dynamics (MLMD) simulations of magnetic and nonmagnetic systems are provided in the YesMag and NoMag directories, respectively. A README file describes the directory organization, individual file types, and their relationship to the computational methodologies discussed in the manuscript.",
+  "doi": "10.5281/zenodo.24731700",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Experimental video dataset supporting \"Spatiotemporal PCA-based video analysis of hydrogen induced optical dynamics in Pd-coated AAO nanoporous membranes\"",
+  "url": "https://zenodo.org/records/24711829",
+  "published": "2026-12-01",
+  "authors": [
+   "Sisman, Orhan",
+   "Kurtuldu, Fatih",
+   "Zitnan, Michal",
+   "Velázquez, Jose J.",
+   "Kilinc, Necmettin",
+   "Wondraczek, Lothar",
+   "Galusek, Dušan"
+  ],
+  "summary": "This dataset contains 95 experimental videos of palladium (Pd)-coated anodic aluminum oxide (AAO) membranes, organized into nine ZIP archives. The videos were recorded using transmitted-light microscopy to investigate optical changes during hydrogen exposure and subsequent washing. The ZIP archives group recordings by experiments. Each archive contains separate video files corresponding to stabilization, hydrogen injection at different concentrations, and subsequent washing. The archive names correspond to the identifiers listed in the Supplementary Material Table S1 data table of the associated research article. The recordings provide the experimental basis for the spatiotemporal analysis presented in the article. Principal component analysis (PCA) was used to characterize spatial patterns and temporal variations in the recorded frames. The videos are shared to support independent reanalysis and the evaluation of alternative image-processing approaches for optical hydrogen sensing. This dataset accompanies the article \"Spatiotemporal PCA-based video analysis of hydrogen induced optical dynamics in Pd-coated AAO nanoporous membranes\", accepted for publication in Sensors and Actuato",
+  "doi": "10.5281/zenodo.24711829",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Brasil, Recife, Rua Doutor Gustavo Pinto: FloodCar in-vehicle road-flood dataset",
+  "url": "https://zenodo.org/records/24731889",
+  "published": "2026-12-01",
+  "authors": [
+   "de Lima, Yulle Gustavo Siqueira",
+   "Cavalcanti, David Junio Mota"
+  ],
+  "summary": "Every frame of one smartphone video recorded from inside a car on Rua Doutor Gustavo Pinto (Jardim São Paulo), Recife, Pernambuco, Brazil, through a flooded stretch of the street, in two versions: the original frame and the frame segmented by the FloodCar v5c road-condition model (YOLOv8n-Seg; flooded, attention, wet, dry; confidence threshold 0.40). Faces and vehicle licence plates are blurred. 2,543 frames, 59.94 FPS, 1080x1920 px. The original video (blurred, with audio and GPS metadata) is attached to the GitHub release.",
+  "doi": "10.5281/zenodo.24731889",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "TriQAS: frozen protocol v3.1 (pre-registration, amendment D16)",
+  "url": "https://zenodo.org/records/24731765",
+  "published": "2026-12-01",
+  "authors": [
+   "Alla, Srikar",
+   "Shiri Sichani, Ali"
+  ],
+  "summary": "Amendment v3.1 to the pre-registered protocol v3 (10.5281/zenodo.24730881) of the TriQAS evaluator-design study (IEEE TQE revision). Deviation D16: the aligned-score models in frozen_v3/ had been fitted on the login node with scikit-learn 1.8.0 from user site-packages, which the job environment (scikit-learn 1.9.1) cannot unpickle. All 240 runs of the arms \"aligned\" and \"size\" stopped at their first evaluation and produced no result; no other arm reads these models. The models were refitted in the job environment from the same development data (seeds 2100&ndash;2119) with the same features, hyperparameters, sign and quantile rule. On 1,250 fixed development circuits per setting, g_aligned changes by at most 0, 0.043, 0.15 and 0.14 (median 0, 5.4e-4, 3.4e-3 and 3.4e-3) for TFIM n = 6, 8 and XXZ n = 6, 8 (protocol-v3.md, section 6). Hypotheses, arms, margins, tests and all other files are unchanged. The 240 aligned and size runs are started only after this version is published; all other runs use protocol v3. Frozen at git commit 002b694e7bc0b6ce72adae03de8de1357646cdac (tag protocol-v3.1), committed 2026-12-01 21:48:09 UTC. Manifest root SHA-256 9e87709d0ea9b0d84f848241d7a75b9881b75",
+  "doi": "10.5281/zenodo.24731765",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 11,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "2024-04-08 Total Solar Eclipse ESID#900",
+  "url": "https://zenodo.org/records/24718074",
+  "published": "2026-12-01",
+  "authors": [
+   "Winter, Henry",
+   "Severino, MaryKay",
+   "Volunteer Scientist"
+  ],
+  "summary": "These are audio recordings taken by an Eclipse Soundscapes (ES) Data Collector during the week of the April 08, 2024 Total Solar Eclipse.&nbsp; It was decided to include only raw, unprocessed audio data files in each site-specific Zenodo record. This decision was so that any researcher can independently verify, reproduce, and extend the analysis performed. As a result, some sites have WAV files with 0 bytes of data or timestamps outside the range of probable recording times. Procedures used by the Eclipse Soundscapes team to process audio data for its purposes are outlined in the Data Management reports located in the Eclipse Soundscapes Zenodo community. Data with 0 bytes of data were included for completeness. When possible, all site-specific files, including the audio files, are included in a single zip file for ease of download. If a single zip file upload was not possible due to upload or bandwidth limitations, audio files are included in multiple zip files based on the day of the observation. Data Site location information: Latitude: 31.057&nbsp; Longitude:&nbsp; -97.9195 Local Eclipse Type: Total Solar Eclipse Eclipse Percent (%): 100 WAV files Time &amp; Date Settings: Set ",
+  "doi": "10.5281/zenodo.24718074",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Daily leaf- and ecosystem-level Vcmax25 timeseries from 135 eddy covariance sites: Code and data for \"From Fluxes to Traits\"\"",
+  "url": "https://zenodo.org/records/24730059",
+  "published": "2026-12-01",
+  "authors": [
+   "Han, Jisu",
+   "Zhan, Weiwei",
+   "Jiangong, Liu",
+   "Ryu, Youngryel",
+   "Giardina, Francesco",
+   "Gentine, Pierre"
+  ],
+  "summary": "This dataset provides daily estimates of the maximum carboxylation rate standardized to 25 &deg;C (Vcmax25) at leaf and ecosystem scales. It covers 1,328 site-years across 135 globally distributed eddy covariance (EC) sites and accompanies the preprint by Han et al., &ldquo;From Fluxes to Traits: Uncertainty-aware one-point estimation of ecosystem-scale maximum carboxylation rate.&rdquo; We applied the one-point method to EC tower measurements, estimating intercellular CO₂ concentration from vegetation conductance and observed fluxes under the big-leaf assumption. We retrieved half-hourly Vcmax25 and used a dynamic moving window to aggregate the estimates to daily values. We evaluated alternative approaches to flux correction, flux partitioning, and modeling. The final daily Vcmax25 time series is a weighted ensemble mean across the available configurations that reflects potential dynamic trait response to environmental stress, especially to soil water deficit. To use the daily estimates, download site_level_Vcmax25_timeseries.zip. It contains one CSV per site. Each row gives the date, leaf area index divided by fractional vegetation cover ('LAI_true'), leaf-scale and ecosystem-sca",
+  "doi": "10.5281/zenodo.24730059",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Customer Intelligence System: Behavioral Segmentation, Retention Modelling and Predictive Analytics",
+  "url": "https://zenodo.org/records/24729822",
+  "published": "2026-12-01",
+  "authors": [
+   "Larrazabal Greppo, Bianca"
+  ],
+  "summary": "Customer Intelligence System is an end-to-end, AI-assisted data science research and software project investigating customer purchasing behavior, behavioral segmentation, retention patterns and predictive customer analytics through historical retail transaction data. The research uses the Online Retail dataset from the UCI Machine Learning Repository, comprising 541,909 transaction lines recorded between December 2010 and December 2011. The analytical workflow integrates systematic data quality assessment, FIFO-based cancellation reconciliation, relational SQLite database design, customer-level feature engineering, unsupervised learning, retention and cohort analysis, temporal supervised learning, probability calibration and model interpretability. The descriptive analysis identifies four RFM-based customer segments across 4,324 customers. The predictive framework comprises 24,244 customer-date observations and 16 behavioral features, with chronological training, validation and held-out testing partitions. The selected Random Forest classifier, combined with sigmoid probability calibration, achieved a held-out temporal test ROC-AUC of 0.7314, an Average Precision of 0.5950 and an F",
+  "doi": "10.5281/zenodo.24729822",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "An Open Letter to the Academic, Formal Verification, and Frontier AI Communities",
+  "url": "https://zenodo.org/records/24731444",
+  "published": "2026-12-01",
+  "authors": [
+   "Best, Stefan"
+  ],
+  "summary": "Y'all are all so fucking stupid it hurts. Sam got overzealous with the amount of proofs, but that was at least clever and entertaining. Everything out of Dario and Elons camps is so dog shit brain dead I wonder if you all have brain damage. How little do these universities pay that they find so many cuckolds willing to suck robo-cock for imaginary stock?&nbsp;",
+  "doi": "10.5281/zenodo.24731444",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 586,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "IMMERSIVE PERCEPTION AND WORLD INTERFACES F101–F110 · STARLI · White Rainbow Era · Research Working Edition v2.3 Prospective scientific technical notebook. Synthetic offline models and proposed tests, not empirical results, human sensory measurements, validated accessibility or clinical evidence. Six source relations per flagship and four explicit mathematical extensions per relation. Let spacetime have more than one possibility. Let life have more than one form. Let laws never become a prison for freedom. Let civilization never force every being to pursue the same happiness. Let every being have the freedom to discover, choose, and inhabit its own possible world. Let beauty have the ability to continue happening. 33 | STARLI · White Rainbow Era Ten flagship studies F101 | Multisensory Representation of Virtual Worlds Primary endpoint: Audiovisual event timing difference [ms]. Minimum prototype: Use an offline desktop dual-modality event log with synthetic visual, audio and optional haptic values. Check signed timing, modality availability and quiet output without exposing people to stimuli. Strong comparator: independent channel playback. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F102 | Immersive Spatial Perception and Geometric Consistency Primary endpoint: Known target position deviation [cm]. Minimum prototype: Use a desktop synthetic target and camera fixture. Keep image residuals in pixels, spatial errors in centimeters and angles in radians; no human spatial perception test is performed. Strong comparator: fixed projection. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F103 | Virtual Time Rhythm and Subjective Experience Primary endpoint: Estimated versus recorded duration difference [s]. Minimum prototype: Use offline clock mappings and fictional reports with matched content. A virtual clock rate is not physical time dilation or measured subjective experience. Strong comparator: fixed clock presentation. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F104 | Safe Personalization of Sensory Environments Primary endpoint: Explicit stimulus-limit exceedance events [cases]. Minimum prototype: Use inert numeric channel traces and fictional settings, not real stimulus delivery. Check envelope, accumulated proxy and stop latency separately; reject every hard limit violation. Strong comparator: generic defaults. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F105 | Accessible Virtual World Interfaces Primary endpoint: Accessible task noncompletion rate [%]. Minimum prototype: Use a finite desktop task graph with synthetic capabilities, including unavailable inputs and accessible exit. No claim of real-person accessibility certification is made. Strong comparator: single control interface. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F106 | Switching Between Virtual and Physical Contexts Primary endpoint: Post-switch omitted-step fraction [%]. Minimum prototype: Use two inert simulated contexts with independent target coordinates and pending steps. No real physical movement, navigation or safety certification is performed. Strong comparator: direct context switching. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F107 | Measuring Immersion and Cognitive Load Primary endpoint: Secondary-task response delay [ms]. Minimum prototype: Use fictional response times and scores with a fixed eligible trial cohort. Model response latency separately from accuracy and voluntary report; no diagnostic claim is made. Strong comparator: single satisfaction score. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F108 | User Control and Shutdown of Sensory Channels Primary endpoint: Events still playing after shutdown [cases]. Minimum prototype: Use offline queued-output traces, settings and alternate controls. Verify actual cessation rather than a button label; preserve required access and refuse unsolicited restart. Strong comparator: global volume control. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F109 | Psychological Safety Limits in Virtual Worlds Primary endpoint: Re-exposure events after exit [cases]. Minimum prototype: Use fictional participants and inert event logs only. Honor every stop regardless of scores. Report voluntary self-report separately from operational cessation; no clinical testing. Strong comparator: fixed full-session tour. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F110 | STARLI Immersive Multi-World Interface Primary endpoint: Cross-scene assistive configuration restoration failure rate [%]. Minimum prototype: Use two offline desktop scenes with a device substitution, event clock, profile readback and independently verified exit. Refuse entry or restore a safe quiet state when required checks fail. Strong comparator: separate settings per scene. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. Zenodo research description This eleventh family studies immersive interfaces as coupled but independently verifiable sensory, geometric, temporal and access contracts. Multimodal timing and fusion separate information from redundancy; projection and stereo models distinguish pixel error from spatial target deviation. Virtual clock rates and fictional duration reports remain separate, as do workload proxies and optional self-report. Channel-specific envelopes, cumulative proxy budgets and stop latency are not interchangeable safety criteria. Capability-constrained graphs preserve alternative paths and accessible exits. Transition readiness, coordinate drift and task-state recovery are independently checked. A shutdown command must be verified at actual output, including queues, cross-channel coupling and restart. The final cross-scene contract preserves modalities, clock, limits and exit with mandatory fallback and readback. All examples are synthetic desktop fixtures rather than measured human exposure, diagnosis, safety thresholds or accessibility certification. Equal-information comparisons, independent reference outputs and hard stopping conditions guide each prospective study. The family hands reproducible channel shutdown and alternate access to educational-world research.",
+  "url": "https://zenodo.org/records/24731397",
+  "published": "2026-12-01",
+  "authors": [
+   "33"
+  ],
+  "summary": "IMMERSIVE PERCEPTION AND WORLD INTERFACES F101&ndash;F110 &middot; STARLI &middot; White Rainbow Era &middot; Research Working Edition v2.3 Prospective scientific technical notebook. Synthetic offline models and proposed tests, not empirical results, human sensory measurements, validated accessibility or clinical evidence. Six source relations per flagship and four explicit mathematical extensions per relation. Let spacetime have more than one possibility. Let life have more than one form. Let laws never become a prison for freedom. Let civilization never force every being to pursue the same happiness. Let every being have the freedom to discover, choose, and inhabit its own possible world. Let beauty have the ability to continue happening. 33 | STARLI &middot; White Rainbow Era Ten flagship studies F101 | Multisensory Representation of Virtual Worlds Primary endpoint: Audiovisual event timing difference [ms]. Minimum prototype: Use an offline desktop dual-modality event log with synthetic visual, audio and optional haptic values. Check signed timing, modality availability and quiet output without exposing people to stimuli. Strong comparator: independent channel playback. Independ",
+  "doi": "10.5281/zenodo.24731397",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "event",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "OpenMVIS: open-source multi-visual-inertial sensor calibration",
+  "url": "https://zenodo.org/records/24731341",
+  "published": "2026-12-01",
+  "authors": [
+   "Yang, Yulin"
+  ],
+  "summary": "Seventh release of MVIS, the calibration toolbox of the OpenMVIS project. This release repairs the dataset downloader. No solver changed: the same config gives the same calibration as on 0.4.2. pip install pymvis==0.4.3 Fixed: mvis datasets download failed with &quot;404 Not Found&quot; for every recording hosted in calibench-vi/datasets (59 files). The catalog pointed at a Hugging Face commit that no longer exists. The links now point at the current commit; sizes and SHA-256 are unchanged. The Calibench-VI datasets on Hugging Face ( calibench-vi/datasets , calibench-vi/community ) need no account since 2026-12-01. Every file has a plain download link ( list ). The README, licence note and dataset cards no longer ask for a login. Full list: CHANGELOG.md . Documentation and results on real recordings: openmvis.com . Licence: GPL-3.0-only, commercial licences on request.",
+  "doi": "10.5281/zenodo.24731341",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 15,
+   "license": "gpl-3.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for: Climate and geography differentially structure functional and genomic variation in a dominant prairie grass",
+  "url": "https://zenodo.org/records/24731203",
+  "published": "2026-12-01",
+  "authors": [
+   "Sytsma, Jack"
+  ],
+  "summary": "This repository contains the data, analytical code, derived datasets, and figures supporting the manuscript &ldquo;Climate and geography differentially structure functional and genomic variation in a dominant prairie grass.&rdquo; This study integrates common-garden functional trait measurements and genotyping-by-sequencing (GBS) data to investigate the relative roles of climate and geography in structuring intraspecific functional and genomic variation in Andropogon gerardii across its North American range. The dataset comprises 91 genotyped individuals representing 17 populations, 3,647 single nucleotide polymorphisms (SNPs), ten functional traits encompassing morphological, physiological, leaf structural, and phenological characteristics, and associated climatic and geographic metadata. The repository includes: Genomic variant calls and population assignments. Individual-level functional trait measurements and population-level summaries. Climatic and geographic metadata. Population genomic diversity and differentiation estimates. Genomic and functional principal component analyses. Functional trait&ndash;climate regressions. Mantel tests, Procrustes analyses, and multiple matrix",
+  "doi": "10.5281/zenodo.24731203",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Land Tenure in Pará and the Amazonian Rubber Economy in 1910",
+  "url": "https://zenodo.org/records/24730673",
+  "published": "2026-12-01",
+  "authors": [
+   "Costa, Francisco de Assis"
+  ],
+  "summary": "1. Land tenure (BDPossession_Par&aacute;_1910) A major wave of land-possession registrations took place in Par&aacute; between 1892 and 1910. The rush to registry offices followed the enactment of Decree No. 410 in the State of Par&aacute;, signed by Lauro Sodr&eacute; on 8 October 1891, in the third year of the Brazilian Republic. The decree legitimised peaceful and productive possession nearly forty years after the Land Law of 1850 had prohibited this means of gaining access to land resources. The decree also revalidated older colonial land grants (sesmarias) and recognised properties acquired under the 1850 Land Law. It therefore offered an opportunity for both long-established landholders&mdash;including settlers of Portuguese origin and caboclo peasants&mdash;and newcomers seeking new rubber-tree stands to legitimise their holdings. The Land Possession Registration Books (Livros de Registro de Posses), organised by municipality, are now held by the Par&aacute; Land Institute (Instituto de Terras do Par&aacute; &ndash; ITERPA) and are available for public consultation. Table 1. Land-possession records consulted, by registration period Period Number of records Up to 1892 69 1892",
+  "doi": "10.5281/zenodo.24730673",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Deep learning-based model for extracting vocal characteristics and optimizing pitch accuracy in opera singing",
+  "url": "https://doi.org/10.1016/j.sasc.2026.200699",
+  "published": "2027-06",
+  "authors": [
+   "Hongli Fu"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.sasc.2026.200699",
+  "arxiv_id": null,
+  "query": "photonic computing accelerator",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Three-dimensional fingerprint reconstruction and comparison model using deep learning",
+  "url": "https://doi.org/10.1016/j.sasc.2026.200698",
+  "published": "2027-06",
+  "authors": [
+   "Yunong Shi"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.sasc.2026.200698",
+  "arxiv_id": null,
+  "query": "photonic computing accelerator",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
  }
 ]

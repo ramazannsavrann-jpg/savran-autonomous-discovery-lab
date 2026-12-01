@@ -7,9 +7,9 @@
    "kind": "alternative",
    "github": "langchain-ai/langchain",
    "huggingface": null,
-   "stars": 150238,
-   "forks": 25217,
-   "open_issues": 808,
+   "stars": 150254,
+   "forks": 25220,
+   "open_issues": 806,
    "pushed_at": "2026-12-01",
    "license": "MIT",
    "archived": false,
@@ -22,9 +22,9 @@
    "kind": "alternative",
    "github": "run-llama/llama_index",
    "huggingface": null,
-   "stars": 53094,
-   "forks": 8687,
-   "open_issues": 1640,
+   "stars": 53099,
+   "forks": 8690,
+   "open_issues": 1647,
    "pushed_at": "2026-12-01",
    "license": "MIT",
    "archived": false,
@@ -37,9 +37,9 @@
    "kind": "alternative",
    "github": "crewAIInc/crewAI",
    "huggingface": null,
-   "stars": 61407,
-   "forks": 9345,
-   "open_issues": 1433,
+   "stars": 61415,
+   "forks": 9353,
+   "open_issues": 1425,
    "pushed_at": "2026-12-01",
    "license": "MIT",
    "archived": false,
@@ -52,8 +52,8 @@
    "kind": "alternative",
    "github": "microsoft/autogen",
    "huggingface": null,
-   "stars": 61962,
-   "forks": 9436,
+   "stars": 61965,
+   "forks": 9439,
    "open_issues": 1178,
    "pushed_at": "2026-11-12",
    "license": "CC-BY-4.0",
@@ -67,9 +67,9 @@
    "kind": "alternative",
    "github": "n8n-io/n8n",
    "huggingface": null,
-   "stars": 212720,
-   "forks": 61718,
-   "open_issues": 1346,
+   "stars": 212775,
+   "forks": 61720,
+   "open_issues": 1335,
    "pushed_at": "2026-12-01",
    "license": "NOASSERTION",
    "archived": false,
@@ -92,9 +92,9 @@
    "kind": "alternative",
    "github": "ggml-org/llama.cpp",
    "huggingface": null,
-   "stars": 136888,
-   "forks": 26342,
-   "open_issues": 2723,
+   "stars": 136939,
+   "forks": 26359,
+   "open_issues": 2740,
    "pushed_at": "2026-12-01",
    "license": "MIT",
    "archived": false,
@@ -107,9 +107,9 @@
    "kind": "alternative",
    "github": "Qiskit/qiskit",
    "huggingface": null,
-   "stars": 8007,
-   "forks": 3150,
-   "open_issues": 1126,
+   "stars": 8008,
+   "forks": 3151,
+   "open_issues": 1125,
    "pushed_at": "2026-12-01",
    "license": "Apache-2.0",
    "archived": false,
@@ -122,9 +122,9 @@
    "kind": "alternative",
    "github": "quantumlib/Cirq",
    "huggingface": null,
-   "stars": 5105,
+   "stars": 5104,
    "forks": 1303,
-   "open_issues": 122,
+   "open_issues": 134,
    "pushed_at": "2026-12-01",
    "license": "Apache-2.0",
    "archived": false,
@@ -143,8 +143,8 @@
    "pushed_at": "2026-05-13",
    "license": "NOASSERTION",
    "archived": true,
-   "latest_release": "v0.10.0",
-   "release_date": "2024-08-08"
+   "latest_release": null,
+   "release_date": null
   },
   {
    "name": "mathlib4",
@@ -152,14 +152,7 @@
    "kind": "alternative",
    "github": "leanprover-community/mathlib4",
    "huggingface": null,
-   "stars": 4728,
-   "forks": 1983,
-   "open_issues": 3234,
-   "pushed_at": "2026-12-01",
-   "license": "Apache-2.0",
-   "archived": false,
-   "latest_release": "v4.36.0",
-   "release_date": "2026-11-16"
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
   },
   {
    "name": "FunSearch",
@@ -167,14 +160,7 @@
    "kind": "alternative",
    "github": "google-deepmind/funsearch",
    "huggingface": null,
-   "stars": 1162,
-   "forks": 186,
-   "open_issues": 10,
-   "pushed_at": "2024-02-05",
-   "license": "Apache-2.0",
-   "archived": false,
-   "latest_release": null,
-   "release_date": null
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
   },
   {
    "name": "LeanDojo",
@@ -182,14 +168,7 @@
    "kind": "alternative",
    "github": "lean-dojo/LeanDojo",
    "huggingface": null,
-   "stars": 856,
-   "forks": 121,
-   "open_issues": 12,
-   "pushed_at": "2026-01-18",
-   "license": "MIT",
-   "archived": false,
-   "latest_release": "v4.20.0",
-   "release_date": "2025-06-13"
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
   },
   {
    "name": "AlphaGeometry",
@@ -197,14 +176,7 @@
    "kind": "alternative",
    "github": "google-deepmind/alphageometry",
    "huggingface": null,
-   "stars": 4910,
-   "forks": 572,
-   "open_issues": 141,
-   "pushed_at": "2026-01-13",
-   "license": "Apache-2.0",
-   "archived": false,
-   "latest_release": null,
-   "release_date": null
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
   },
   {
    "name": "DeepSeek-Prover-V2",
@@ -222,14 +194,7 @@
    "kind": "alternative",
    "github": "YosysHQ/yosys",
    "huggingface": null,
-   "stars": 4939,
-   "forks": 1216,
-   "open_issues": 601,
-   "pushed_at": "2026-12-01",
-   "license": "ISC",
-   "archived": false,
-   "latest_release": "v0.71",
-   "release_date": "2026-11-12"
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
   },
   {
    "name": "OpenROAD",
@@ -237,14 +202,7 @@
    "kind": "alternative",
    "github": "The-OpenROAD-Project/OpenROAD",
    "huggingface": null,
-   "stars": 3343,
-   "forks": 1106,
-   "open_issues": 290,
-   "pushed_at": "2026-12-01",
-   "license": "BSD-3-Clause",
-   "archived": false,
-   "latest_release": null,
-   "release_date": null
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
   },
   {
    "name": "Verilator",
@@ -252,14 +210,7 @@
    "kind": "alternative",
    "github": "verilator/verilator",
    "huggingface": null,
-   "stars": 4122,
-   "forks": 1001,
-   "open_issues": 291,
-   "pushed_at": "2026-12-01",
-   "license": "NOASSERTION",
-   "archived": false,
-   "latest_release": null,
-   "release_date": null
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
   },
   {
    "name": "cgminer",
@@ -267,16 +218,42 @@
    "kind": "alternative",
    "github": "ckolivas/cgminer",
    "huggingface": null,
-   "stars": 3668,
-   "forks": 1611,
-   "open_issues": 15,
-   "pushed_at": "2020-05-27",
-   "license": "NOASSERTION",
-   "archived": true,
-   "latest_release": null,
-   "release_date": null
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
   }
  ],
- "errors": [],
- "requests": 36
+ "errors": [
+  {
+   "name": "mathlib4",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "FunSearch",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "LeanDojo",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "AlphaGeometry",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "Yosys",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "OpenROAD",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "Verilator",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "cgminer",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  }
+ ],
+ "requests": 28
 }

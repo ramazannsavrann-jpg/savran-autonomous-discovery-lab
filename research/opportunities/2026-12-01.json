@@ -183,6 +183,35 @@
     "evidence_class": "E"
    },
    {
+    "title": "NEOs.jl",
+    "url": "https://zenodo.org/records/24732542",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-01",
+    "score": 7.49,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 1.49
+    },
+    "claims": [
+     {
+      "value": 3.0,
+      "unit": "x",
+      "metric": "speed",
+      "text": "results are the same, closeapproaches runs about 3× faster, and it allocates a small fraction of the"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
     "title": "Act-With-Think: Chunk Auto-Regressive Modeling for Generative Recommendation",
     "url": "https://arxiv.org/abs/2506.23643v1",
     "source": "arxiv",
@@ -307,35 +336,6 @@
     "complexity": [],
     "novelty": [],
     "code_available": true,
-    "cited_by_count": 0,
-    "evidence_class": "E"
-   },
-   {
-    "title": "GEOHunter: Mapping a Generative Engine Optimization Network in the Wild",
-    "url": "https://arxiv.org/abs/2611.26564v1",
-    "source": "arxiv",
-    "reliability": "preprint",
-    "published": "2026-11-19",
-    "score": 5.0,
-    "score_parts": {
-     "relevance": 4,
-     "claims": 1,
-     "complexity": 0,
-     "novelty": 0,
-     "reproducible": 0,
-     "impact": 0.0
-    },
-    "claims": [
-     {
-      "value": 52.0,
-      "unit": "%",
-      "metric": "other",
-      "text": "eight of these engines, its clients are named in 52% of answers, against 68% for category leaders. Our"
-     }
-    ],
-    "complexity": [],
-    "novelty": [],
-    "code_available": false,
     "cited_by_count": 0,
     "evidence_class": "E"
    }
@@ -867,6 +867,32 @@
     "evidence_class": "E"
    },
    {
+    "title": "Linear-time discovery-matrix rows for every fixed product order",
+    "url": "https://zenodo.org/records/24727669",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-01",
+    "score": 8.0,
+    "score_parts": {
+     "relevance": 4,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(K 2 )",
+     "O(K)",
+     "O(nK 2 )"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
     "title": "Agentic Algorithm Design: LLMs that Propose, Formalise, and Prove Runtime Bounds for Evolutionary Algorithms in Lean",
     "url": "https://arxiv.org/abs/2610.35595v2",
     "source": "arxiv",
@@ -888,6 +914,54 @@
     ],
     "novelty": [],
     "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Erdős Problem 241's B₃ Bound Holds Under a Modular Sparsity Condition: Erdős Problem 241: A sharper modular energy bound and an explicit occupancy threshold for B₃ sets",
+    "url": "https://zenodo.org/records/24732468",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-01",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O((q|A|/N)^{1/4})"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Erdős Problem 282: Termination Under an Eventual Ratio Bound of Two and Integral Divergence: Erdős Problem 282: A Cumulative Gap Criterion for Greedy Termination",
+    "url": "https://zenodo.org/records/24732693",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-01",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(\\log\\log x)"
+    ],
+    "novelty": [],
+    "code_available": true,
     "cited_by_count": 0,
     "evidence_class": "E"
    },
