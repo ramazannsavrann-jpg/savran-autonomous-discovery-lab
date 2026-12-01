@@ -161,6 +161,12 @@ OpenSTA/PNR akışında yapılır; bu laboratuvarın deney motoru o araçları �
   Yeni çalıştırma (6 alan): 5 "kardeşlerine göre anlamlı az çalışılmış" aday; en makulü perovskit ↔ organik PV kavramları.
 
 ## Sıradaki işler (sırayla)
+**A. (Sahibin isteği, 2026-12-01) Mobil kontrol paneli:** sahip telefondan laboratuvarın ne üzerinde çalıştığını,
+araştırmaları, hipotezleri, boşlukları, varsayımları, deneyleri, workflow durumunu ve haftalık raporu görebilmeli.
+Sıfır bütçe: GitHub Pages üzerinde statik PWA (ana ekrana eklenebilir); veri `research/` + `reports/` JSON/MD'den,
+Actions'ın ürettiği `dashboard.json` ile (kod `site/` altında, veri commit'i yine bot). Önce B ve C'deki işleri bitir.
+**B.** Formül avını taranmamış uzaylara genişlet (ζ(5), Γ(1/4), karma sabitler; b(n) = s·nᵏ·(n+t)ᵐ) + literatür kontrolü.
+**C.** `gaps` geriye dönük test: 2018'e kadarki veriyle boşluk bul, sonra kapanıp kapanmadığını ölç.
 0. **Önce (sahibin onayı, 30 Kasım 23:22):** Virtual Chip tam çip kritik yol teşhisi. Kaynak: ai-saasavran
    `tartisma` dalı, `tartisma/sonuc/2026-11-28-1048-sha-256d-madenci-pipeline-inda-intel-tur.md` (Gemini hakem kararı).
    Soru: DA=1/DA=3 tur düzleştirmesi 4 aşamalı dilimde gecikmeyi −%22–24 düşürüyor ama tam madencide alan başına hız
