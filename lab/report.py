@@ -202,15 +202,15 @@ def render(lab: Lab, c: dict, top: int = 10) -> str:
         L.append("")
 
     L += ["## Keşif üretimi: küresel boşluklar (sınıf E — test edilmemiş hipotez)", ""]
-    runs = c.get("gaps") or []
-    if not runs:
+    gap_runs = c.get("gaps") or []
+    if not gap_runs:
         L += ["_Bu hafta boşluk madenciliği yok (`python -m lab gaps`)._", ""]
     else:
         L += ["Boşluk oranı = komşu kavramlar üzerinden öngörülen / gerçekte gözlenen birlikte anılma (OpenAlex, dünya). "
               "Yapaylık riski işaretli olanlar elenmiştir.", "",
               "| Kavram A | Kavram C | Öngörülen | Gözlenen | Oran | Ortak bağlantılar |", "|---|---|---|---|---|---|"]
-        for run in runs:
-            for sd in run.get("seeds", []):
+        for gap_run in gap_runs:
+            for sd in gap_run.get("seeds", []):
                 for g in [x for x in sd.get("gaps", []) if not x.get("artifact_risk")][:3]:
                     L.append(f"| {_cell(g['a'])} | {_cell(g['c'])} | {g.get('path_predicted', '-')} | {g['observed']} | "
                              f"×{g.get('gap_ratio', '-')} | {_cell(', '.join(g['via'][:3]))} |")
