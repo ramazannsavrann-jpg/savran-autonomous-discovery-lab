@@ -100,6 +100,27 @@ experiments:
       memory_mb: 512
       default_params: {space: sparse, coef_range: 6, a_degree: 2, b_scale: 8, b_min_degree: 2, b_max_degree: 4,
                        mobius_bound: 6, depth: 200, hp_depth: 3000, max_report: 60}
+      # HANDOFF B (2026-12-01): Ramanujan Machine'in ana taramalarının dışındaki uzaylar. `python -m lab conjectures run`
+      # Her profil yerelde ölçüldü (süre yaklaşık): kontrol formülü zorunlu olanlarda bulunamazsa sonuç "incorrect".
+      profiles:
+        zeta5_mixed:       # a = (2n+1)·Q(n(n+1)), deg Q = 2; b = s·n¹⁰; ζ(5), ζ(3)+ζ(5) karışımı (~110 sn)
+          {space: symmetric, sym_degree: 2, q_lead_max: 8, q_range: 24, b_power: 10, b_scales: "-1,1,-4,4,-16,16",
+           constants: extended, constants_only: "zeta5,zeta3,zeta5/pi^4,zeta5/zeta3", mixed_basis: "zeta3,zeta5",
+           mobius_bound: 12, depth: 60, hp_depth: 2400, max_report: 100}
+        zeta5_wide:        # aynı yapı, daha geniş katsayı; yalnız tek sabitli Möbius (~75 sn)
+          {space: symmetric, sym_degree: 2, q_lead_max: 40, q_range: 30, b_power: 10,
+           b_scales: "-1,1,-4,4,-16,16,-64,64,-256,256,-1024,1024", constants: extended,
+           constants_only: "zeta5,zeta3,zeta5/pi^4,zeta5/zeta3,pi,pi^2,pi^3", mobius_bound: 12, depth: 40,
+           hp_depth: 200, max_report: 100}
+        zeta3_symmetric:   # Apéry kontrolü zorunlu (~7 sn)
+          {space: symmetric, sym_degree: 1, q_lead_max: 60, q_range: 60, b_power: 6,
+           b_scales: "-1,1,-2,2,-4,4,-8,8,-16,16,-32,32,-64,64,-128,128,-256,256,-512,512,-1024,1024",
+           constants: extended, constants_only: "zeta3,zeta3/pi^2,zeta3/pi^3,pi,pi^2,pi^3,zeta5,catalan,ln2",
+           mobius_bound: 12, depth: 40, hp_depth: 300, max_report: 100}
+        shifted_extended:  # b = s·nᵏ·(c·n+t)ᵐ; Γ(1/4), Gauss, lemniskat, karma çarpımlar; 4/π kontrolü zorunlu (~50 sn)
+          {space: shifted, coef_range: 5, a_degree: 2, b_scale: 8, b_max_k: 4, b_max_m: 4, b_lin: 2, b_t_min: 1,
+           b_t_max: 4, b_max_total_degree: 4, constants: extended, mobius_bound: 6, depth: 150, hp_depth: 2000,
+           max_report: 200}
   repeat_target: 3      # aynı kod+parametre+ortam için istatistik amaçlı başarılı ölçüm hedefi
   scheduled:            # haftalık programda otomatik çalışanlar (onaylı)
     - sieve_compare

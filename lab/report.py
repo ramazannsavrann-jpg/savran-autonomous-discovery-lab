@@ -145,6 +145,14 @@ def collect(lab: Lab, week: str) -> dict:
         if e.get("experiment") == "conjecture_search" and e.get("conjectures") is not None:
             conj = e
             break
+    conj_docs = []
+    for f in sorted((R / "conjectures").glob("EXP-*.json")):
+        day = f.stem[4:12]
+        if start.strftime("%Y%m%d") <= day <= end.strftime("%Y%m%d"):
+            try:
+                conj_docs.append(json.loads(f.read_text(encoding="utf-8")))
+            except json.JSONDecodeError:
+                pass
     comp = competitors.compare(lab, end, records)
     opp = None
     for f in sorted((R / "opportunities").glob("*.json"), reverse=True):
@@ -160,7 +168,7 @@ def collect(lab: Lab, week: str) -> dict:
         if inw(_date(str(doc.get("created")))):
             proposals.append(doc)
     return {"week": week, "start": start, "end": end, "records": records, "experiments": experiments,
-            "gaps": gap_runs, "lbd_backtest": backtest, "conjectures": conj,
+            "gaps": gap_runs, "lbd_backtest": backtest, "conjectures": conj, "conjecture_docs": conj_docs,
             "competitors": comp, "opportunities": opp, "proposals": proposals, "stats": stats.all_groups(lab),
             "discoveries": sorted(p.name for p in (R / "discoveries").glob("*.md")),
             "failed": failed, "scans": scans, "runs": runs, "hypotheses": hyps,
@@ -241,6 +249,25 @@ def render(lab: Lab, c: dict, top: int = 10) -> str:
         for x in conj.get("conjectures", [])[:15]:
             L.append(f"| {_cell(x['formula'])} | {_cell(x['value'])} | {x['digits_matched']} | {_cell(x['novelty'])} |")
         L.append("")
+
+    docs = c.get("conjecture_docs") or []
+    if docs:
+        L += ["**Formül avı profilleri ve literatür kontrolü** (Cohen 2026 PCF sözlüğü; \"sözlükte yok\" yenilik kanıtı değildir)", "",
+              "| Profil | Durum | Taranan | Formül | Sözlükte | Aday (bilinmeyen) |", "|---|---|---|---|---|---|"]
+        cands = []
+        for d in docs:
+            conj_l = d.get("conjectures") or []
+            unk = [x for x in conj_l if not (x.get("literature") or {}).get("status", "").startswith("bilinen")
+                   and not x.get("novelty", "").startswith(("büyük olasılıkla", "bilinen formun"))]
+            cands += unk
+            L.append(f"| {d.get('profile') or d['experiment_id']} | {d['status']} | {(d.get('metrics') or {}).get('pcfs_scanned')} | "
+                     f"{len(conj_l)} | {(d.get('literature_check') or {}).get('known_in_dictionary', '-')} | {len(unk)} |")
+        L.append("")
+        if cands:
+            L += ["Bilinmeyen adaylar (sınıf C sayısal; yenilik sınıf E — kontrol edilmedi):", ""]
+            for x in cands[:10]:
+                L.append(f"- {_cell(x['formula'])} → {_cell(x['value'])} ({x['digits_matched']} basamak)")
+            L.append("")
 
     L += ["## Rakip ve alternatif teknolojiler (ölçülen veri)", ""]
     comp = c.get("competitors") or []

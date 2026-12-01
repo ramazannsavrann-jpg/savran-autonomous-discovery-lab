@@ -17,6 +17,7 @@
   stats [<deney>]                             tekrarlı ölçüm istatistiği (n, ortalama, sapma, CV)
   discoveries [--dry-run]                     keşif kapısı: kriteri geçen hipotezleri research/discoveries/'e yaz
   gaps [--seed KAVRAM ...]                    küresel boşluk madenciliği (OpenAlex) → research/gaps/
+  conjectures run|check [--profile P]          formül avı profilleri + literatür kontrolü (Cohen 2026 sözlüğü)
   lbd fetch|backtest|predict                  literatür tabanlı keşif: derlem, geriye dönük test, tahmin
 
 Çıkış kodları: 0 başarılı · 1 iş başarısız (deney/tarama/hipotez) · 2 reddedildi/geçersiz girdi.
@@ -339,6 +340,56 @@ def cmd_gaps(lab, a) -> int:
     return 1 if out["errors"] and not out["seeds"] else 0
 
 
+def cmd_conjectures(lab, a) -> int:
+    from lab import pcf_literature
+    spec = lab.config["experiments"]["allowed"]["conjecture_search"]
+    profiles = spec.get("profiles") or {}
+    out_dir = lab.root / "research" / "conjectures"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    if a.conj_cmd == "run":
+        names = list(profiles) if a.profile in (None, "all") else [a.profile]
+        if any(n not in profiles for n in names):
+            print(f"HATA: profil yok; seçenekler: {', '.join(profiles)}", file=sys.stderr)
+            return 2
+        recs = []
+        for n in names:
+            rec = runner.run(lab, "conjecture_search", {**spec.get("default_params", {}), **profiles[n]}, force=a.force)
+            rec["_profile"] = n
+            recs.append(rec)
+    else:
+        recs = []
+        for f in sorted((lab.root / "research" / "experiments").glob("EXP-*-conjecture_search*.json")):
+            rec = json.loads(f.read_text(encoding="utf-8"))
+            if rec.get("conjectures") is not None:
+                recs.append(rec)
+        if a.id == "all":
+            pass
+        elif a.id:
+            recs = [r for r in recs if r["id"] == a.id]
+        else:
+            recs = recs[-1:]
+    rc = 0
+    for rec in recs:
+        if rec.get("skipped"):
+            print(f"[atlandı] {rec.get('_profile', '')}: {rec['reason']} ({rec['id']})")
+        conj = rec.get("conjectures") or []
+        summ = pcf_literature.annotate(lab.root, conj)
+        prof = rec.get("_profile") or next((k for k, v in profiles.items()
+                                            if all(rec["params"].get(x) == y for x, y in v.items())), None)
+        doc = {"experiment_id": rec["id"], "profile": prof, "status": rec["status"], "params": rec["params"],
+               "metrics": rec.get("metrics"), "controls": rec.get("controls"), "literature_check": summ,
+               "conjectures": conj, "evidence_class": "C (sayısal); yenilik: sözlükte yok ≠ yeni (E)"}
+        (out_dir / f"{rec['id']}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        unknown = [c for c in conj if not c["literature"]["status"].startswith("bilinen")
+                   and not c["novelty"].startswith(("büyük olasılıkla", "bilinen formun"))]
+        print(f"[{rec['status']}] {prof or rec['id']}: {rec.get('metrics', {}).get('pcfs_scanned')} kesir · "
+              f"{len(conj)} formül · sözlükte {summ.get('known_in_dictionary', 0)} · aday {len(unknown)}")
+        for c in unknown[:10]:
+            print(f"    {c['formula']}  →  {c['value']}  ({c['digits_matched']} basamak)")
+        rc |= rec["status"] != "ok"
+    return int(rc)
+
+
 def cmd_lbd(lab, a) -> int:
     cfg = lab.config.get("discovery") or {}
     if a.lbd_cmd == "fetch":
@@ -462,6 +513,12 @@ def build_parser() -> argparse.ArgumentParser:
     gp = sub.add_parser("gaps", help="Küresel boşluk madenciliği")
     gp.add_argument("--seed", action="append", metavar="KAVRAM")
     gp.set_defaults(fn=cmd_gaps)
+    cj = sub.add_parser("conjectures", help="Formül avı profilleri ve literatür kontrolü")
+    cj.add_argument("conj_cmd", choices=["run", "check"])
+    cj.add_argument("--profile", default=None, help="profil adı ya da 'all'")
+    cj.add_argument("--id", default=None, help="check: deney kimliği, 'all' ya da boş (= son)")
+    cj.add_argument("--force", action="store_true")
+    cj.set_defaults(fn=cmd_conjectures)
     lb = sub.add_parser("lbd", help="Literatür tabanlı keşif")
     lb.add_argument("lbd_cmd", choices=["fetch", "backtest", "predict"])
     lb.add_argument("-k", type=int, default=25)
