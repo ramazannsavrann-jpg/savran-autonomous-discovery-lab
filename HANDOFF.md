@@ -201,10 +201,20 @@ Doğrulama: `python -m pytest -q` → 220 passed · `python scripts/security_che
   (#107, #64, #128, #7 → E; #114, #19 → F). Strateji ve dürüst beklenti: `docs/ODULLU.md`. Panelde Keşif → Ödüllü.
   weekly-report kataloğu her hafta yeniler.
 
+## 2026-12-01 (gece) — para ödüllü yön: denetim yarışmaları takipçisi
+- Sahip: "para kazandırmayacaksa yapma". OEIS/"çözülmüş problem" işleri bırakıldı. Ödüllü kaynak araştırması: ARC Prize
+  2026 kapandı, AIMO 3 kapandı, Hutter Prize 50 saat hesap ister (F), Kaggle ücretsiz GPU ama rekabet yüksek, Vesuvius
+  aylık ~20.000 $ ilerleme ödülü (araç katkıları dahil, E), **denetim yarışmaları** (Code4rena, Cantina) en uygun (E).
+- `lab/contests.py`, `python -m lab contests` (günlük) → `research/contests/latest.json`; panelde Keşif → Ödüllü.
+  Girişsiz, anahtarsız. Morpho Midnight Adapter (tek açık yarışma) incelendi → katılmama (F, `docs/ODULLU.md`).
+- Sahip hesapları (Cantina + KYC) sonra açacak. Uygun yarışma (≥ 1–2 hafta, az bulgu) çıkınca ilk gün incelemeye başla;
+  bulgu yalnız doğrulanmış PoC + sahibin onayıyla.
+
 ## Sıradaki işler (sırayla)
 1. ✓ **Panel yayında (2026-12-01 19:28 UTC):** sahip Pages kaynağını "GitHub Actions" yaptı; `pages` çalışması
    46726526438 başarılı, https://ramazannsavrann-jpg.github.io/savran-autonomous-discovery-lab/ 200 döndü.
-2. **Ödüllü problemler:** #64 ve #107 literatür kontrolünde F çıktı (ücretsiz hesapla mümkün değil, `docs/ODULLU.md`). Sıradaki: "çözülmüş ama açık görünen" problemleri OpenAlex ile bulmak ve OEIS bağlantılı dizilere terim hesaplamak. Eski plan: #64 ve #107 küçük durumlarının
+2. **Denetim yarışmaları:** `research/contests/latest.json`'a bak; uygunluk puanı > 1 olan yarışma varsa kapsamı oku,
+   sahibe tek cümleyle bildir. **Ödüllü problemler (Erdős):** #64 ve #107 literatür kontrolünde F çıktı (ücretsiz hesapla mümkün değil, `docs/ODULLU.md`). Sıradaki: "çözülmüş ama açık görünen" problemleri OpenAlex ile bulmak ve OEIS bağlantılı dizilere terim hesaplamak. Eski plan: #64 ve #107 küçük durumlarının
    literatürde hangi boyuta kadar tarandığını kontrol et (tekrar etme); sonra SAT/yerel arama modülü (izinli deney,
    PR) + kesin doğrulayıcı + Lean sertifikası. Ödül iddiası yok; sonuç yalnız doğrulanmış küçük durum/sınır (E→B).
 3. **C devamı:** (a) ✓ genç tohumlar dışlandı. (b) `text_check` tabanlı metin boşluğunu geriye dönük test et (H-C1), (c) grup başına çift sayısını artır.

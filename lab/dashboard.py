@@ -198,6 +198,7 @@ def build(lab: Lab, now: dt.datetime | None = None) -> dict:
                       for r in runs[-25:]][::-1],
         "weekly": _weekly(root),
         "prizes": _prizes(root),
+        "contests": _json(root / "research" / "contests" / "latest.json"),
         "evidence_legend": {"A": "bilimsel olarak kanıtlanmış", "B": "gerçek deneyle doğrulanmış",
                             "C": "simülasyon/sayısal destek", "D": "teorik olarak mümkün hipotez",
                             "E": "test edilmemiş fikir", "F": "mevcut bilgiyle mümkün görünmüyor"},
