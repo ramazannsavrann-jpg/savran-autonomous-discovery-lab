@@ -96,3 +96,16 @@ git pull   # research/istek/<id>/sonuc.json + indirilen dosyalar
   (istek dalı kod/workflow değiştirmek için kullanılamaz).
 - Yalnız https GET; özel/yerel IP'ler (yönlendirmeler dahil) engelli; URL başına 5 MB, istek başına 10 URL / 20 MB.
 - İndirilen içerik **çalıştırılmaz**, yalnız kaydedilir (CLAUDE.md kuralı). İstek dalları `main`'e birleştirilmez.
+
+## 6. (İsteğe bağlı) Ücretsiz OpenAlex anahtarı — telefondan ~3 dk
+
+Ücretsiz anahtar günlük OpenAlex hakkını $0,10'dan $1'a çıkarır (10×). Kredi kartı istenmez; hak dolarsa ücret
+alınmaz, istek 429 ile reddedilir. Laboratuvar anahtarsız da çalışır; anahtar daha büyük keşif taramalarına yer açar.
+
+1. https://openalex.org/signup → hesap aç (e-postadaki bağlantıyı onayla).
+2. https://openalex.org/settings/api-key → anahtarı kopyala.
+3. GitHub (tarayıcı): repo → **Settings → Secrets and variables → Actions → New repository secret**
+   - Name: `OPENALEX_API_KEY` · Secret: kopyaladığın anahtar → **Add secret**.
+
+Anahtar yalnız `daily-research` ve `weekly-report` işlerinde, yalnız api.openalex.org isteklerinde `Authorization`
+başlığıyla kullanılır; URL'e, günlüğe ya da commit'e yazılmaz; deney süreçleri göremez.

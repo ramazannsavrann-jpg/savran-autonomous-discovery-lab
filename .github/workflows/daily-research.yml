@@ -20,6 +20,7 @@ jobs:
     env:
       EVENT: ${{ github.event_name }}
       RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}   # isteğe bağlı ücretsiz anahtar; yoksa anahtarsız
     steps:
       - run: echo "LAB_T0=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
