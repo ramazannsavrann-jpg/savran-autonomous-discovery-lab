@@ -36,14 +36,19 @@ class Budget(Exception):
 class OA:
     """OpenAlex için ince sarmalayıcı (Client ile istek sayısı ve bekleme sınırlı)."""
 
-    def __init__(self, client, mailto: str = ""):
-        self.c, self.mailto = client, mailto
+    def __init__(self, client, mailto: str = "", store=None):
+        self.c, self.mailto, self.store = client, mailto, store
         self.cache: dict[str, object] = {}
 
     def _get(self, url, params):
         key = url + json.dumps(params, sort_keys=True)
         if key not in self.cache:
-            self.cache[key] = self.c.get_json(url, {**params, "mailto": self.mailto})
+            data = self.store.get(url, params) if self.store else None
+            if data is None:
+                data = self.c.get_json(url, {**params, "mailto": self.mailto})
+                if self.store:
+                    self.store.put(url, params, data)
+            self.cache[key] = data
         return self.cache[key]
 
     def resolve(self, term: str) -> dict | None:
@@ -126,9 +131,13 @@ def mine(oa: OA, seed: str, m: int = 10, verify: int = 15, min_n_c: int = 50) ->
             "gaps": gaps}
 
 
-def run(lab: Lab, client, seeds: list[str], m: int = 10, verify: int = 15, today: dt.date | None = None) -> dict:
+def run(lab: Lab, client, seeds: list[str], m: int = 10, verify: int = 15, today: dt.date | None = None,
+        use_store: bool = True) -> dict:
+    from lab.store import Store
     today = today or dt.date.today()
-    oa = OA(client, lab.config["sources"]["openalex"].get("mailto", ""))
+    ttl = int((lab.config.get("discovery") or {}).get("store_ttl_days", 90))
+    store = Store(lab.root, "openalex", ttl_days=ttl, today=today) if use_store else None
+    oa = OA(client, lab.config["sources"]["openalex"].get("mailto", ""), store=store)
     out = {"date": today.isoformat(), "evidence_class": "E", "seeds": [], "errors": []}
     for s in seeds:
         try:
@@ -138,6 +147,8 @@ def run(lab: Lab, client, seeds: list[str], m: int = 10, verify: int = 15, today
             if "sınır" in str(e):
                 break
     out["requests"] = getattr(client, "count", None)
+    if store:
+        out["store"] = {"hits": store.hits, "misses": store.misses, "bytes": store.size_bytes()}
     d = lab.root / GAPS_DIR
     d.mkdir(parents=True, exist_ok=True)
     (d / f"{today.isoformat()}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n",

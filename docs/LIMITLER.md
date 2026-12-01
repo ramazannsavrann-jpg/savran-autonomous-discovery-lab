@@ -79,3 +79,15 @@ Sitelerin kullanım koşulları geçerlidir; toplu kazıma için kullanılmaz.
 - Otomasyonun kendi kendine yeni deney kodu yazıp çalıştırması: yeni deney yalnız PR + onayla.
 - Rust henüz eklenmedi (yalnız ölçülmüş darboğazda). Lean 4 yalnız çekirdek (mathlib yok); mathlib gerektiren
   ispatlar 10 dk CI sınırını zorlayabilir (önbellekli mathlib indirme ~2–4 dk).
+
+## Kendi veri deposumuz (research/store/)
+
+Dış API'den bir kez alınan yanıt `research/store/<kaynak>/` altında gzip olarak saklanır; aynı sorgu `store_ttl_days`
+(90 gün) boyunca yeniden istenmez. API anahtarı dosyaya ya da anahtara girmez. Lisans: OpenAlex ve arXiv üst verisi
+CC0 (yeniden dağıtım serbest). Not: Crossref özetleri yayıncıya ait olabilir; herkese açık repoda kısaltılmış
+(≤1200 karakter) tutuluyor — repo özel değilse bu ileride yalnız başlık/DOI'ye indirilmelidir.
+
+Boyut politikası (sıfır bütçe): repo toplamı < 300 MB → git'te kalır (2026-12-01: 3,9 MB). Aşılırsa aylık
+`.jsonl.gz` arşivleri **GitHub Releases** varlıklarına (dosya başına 2 GB, ücretsiz) taşınır; daha büyük ve kalıcı
+arşiv gerekirse **Zenodo** (kayıt başına 50 GB, ücretsiz, DOI). Tam OpenAlex anlık görüntüsü (yüzlerce GB) bu
+altyapıya sığmaz; seçici önbellek yeterlidir.

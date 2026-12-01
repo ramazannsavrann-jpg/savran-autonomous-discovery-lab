@@ -37,6 +37,7 @@ jobs:
       - name: Keşif üretimi (küresel boşluklar, literatür derlemi ve geriye dönük test)
         if: always()
         run: |
+          python -m lab openalex-status || true
           python -m lab gaps || true
           python -m lab lbd fetch || true
           python -m lab lbd backtest || true
