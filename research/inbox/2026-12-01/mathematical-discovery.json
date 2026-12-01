@@ -19,5 +19,517 @@
    "mathematical-discovery": 1
   },
   "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Herzog–Schönheim Conjecture Holds Over A₅ With Finite q-Group-by-p-Group Kernels When q≥5 or p≥11: The Herzog–Schönheim conjecture (Erdős Problem 274): Repetition at a maximal kernel index in two-layer extensions of A₅",
+  "url": "https://zenodo.org/records/24732616",
+  "published": "2026-12-01",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "If finite G has normal subgroups R≤N with R a q-group, N/R a p-group, G/N≅A₅, and either q≥5 or p≥11, every nontrivial left-coset partition contains two parts of equal subgroup index whose subgroups H maximize [R:R∩H] and, if that maximum is one, also maximize [N:N∩H]. The Herzog--Sch\\\"onheim conjecture asks whether every nontrivial partition of a group into finitely many left cosets has two parts with equal subgroup index. We prove that if a finite group \\(G\\) has normal subgroups \\(R\\le N\\), with \\(R\\) a \\(q\\)-group, \\(N/R\\) a \\(p\\)-group, and \\(G/N\\cong A_5\\), then for \\(q\\ge5\\) or \\(p\\ge11\\) the equal-index pair can be chosen to maximize \\([R:R\\cap H]\\) among the subgroups \\(H\\) in the partition. If this maximum is one, the pair can also be chosen to maximize \\([N:N\\cap H]\\). In particular, the conjecture holds for a normal nilpotent kernel over \\(A_5\\) with at most two prime divisors, except possibly for the pair \\(\\{2,3\\}\\). The full conjecture remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; checked by Claude Sonnet, gpt",
+  "doi": "10.5281/zenodo.24732616",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 5
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Erdős Problem #203: A 41-Prime Covering Lower Bound Reduces to a Finite Check: A 40-Prime Avoidance Bound for Erdős Problem #203",
+  "url": "https://zenodo.org/records/24732252",
+  "published": "2026-12-01",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "If the finite check passes, then for every positive integer m coprime to 6 and every set of at most 40 primes, the nonnegative exponent pairs (k, ℓ) for which none of those primes divides 2^k·3^ℓ·m+1 have square density at least 1/100. Erd\\H{o}s Problem \\#203 asks whether there is a positive integer \\(m\\) coprime to \\(6\\) for which \\(2^k3^\\ell m+1\\) is composite for every pair of nonnegative integers \\(k,\\ell\\). We reduce a partial result to a finite exact-arithmetic check: for every such \\(m\\), any set of at most \\(40\\) primes leaves square density at least \\(1/100\\) of the exponent pairs uncovered. In particular, a finite prime divisibility covering would require at least \\(41\\) distinct primes. The verifier is supplied below but was not run for this note, so the numerical step remains unconfirmed here. The full problem remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; checked by Claude Sonnet, gpt-6.2-sol (high, xhigh) and an independent Claude Opus review with a literature search. The author set up and directed the pipeline ",
+  "doi": "10.5281/zenodo.24732252",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 5
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Long Even-Truncated Blocks Obey Logarithmic Bounds in Erdős's Alternating Prime Sum Convergence Problem: Erdős Problem 15: A Block Bound Without Additive Error on the p_N^θ Scale",
+  "url": "https://zenodo.org/records/24732143",
+  "published": "2026-12-01",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For fixed 7/12&lt;θ&lt;1 and 0&lt;η&lt;θ²/64, all sufficiently large N, and all M&gt;N, summing (−1)^n·n/p_n over N&lt;n≤M (p_n is the nth prime), omitting the last term if odd-length, gives magnitude at most (1/2−η)log(log p_M/log p_N), with additive O_θ(p_N^(θ−1)/log p_N) only when p_M−p_N&lt;p_N^θ. Erd\\H{o}s asked whether \\(\\sum_{n\\ge 1}(-1)^n n/p_n\\) converges, where \\(p_n\\) is the \\(n\\)-th prime. For every fixed \\(7/12&lt;\\theta&lt;1\\) and \\(0&lt;\\eta&lt;\\theta^2/64\\), we prove that, for all sufficiently large \\(N\\), the block from \\(N+1\\) to \\(M\\), after removing its last term if its length is odd, has absolute value at most \\((1/2-\\eta)\\log(\\log p_M/\\log p_N)\\) when \\(p_M-p_N\\ge p_N^\\theta\\). For shorter blocks the same bound holds with an additive \\(O_\\theta(p_N^{\\theta-1}/\\log p_N)\\) term. The full convergence problem remains open unconditionally. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; checked by Claude Sonnet, gpt-6.2-sol (high, xhigh) and an independent Claude Opus review with a literature search. The author set up and d",
+  "doi": "10.5281/zenodo.24732143",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 5
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linear-time discovery-matrix rows for every fixed product order",
+  "url": "https://zenodo.org/records/24727669",
+  "published": "2026-12-01",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Unrefereed research candidate; follow-up to the Evidence Press release Linear-time rows for quadratic e-value discovery matrices (doi:10.5281/zenodo.24264048). Vovk and Wang's discovery matrices report, for every cut-off at once, how many of the most promising hypotheses in a large study are supported as real discoveries by e-values. When independent or sequential e-values are merged by averaging products of n of them (the elementary symmetric mean U n ), the best known algorithm needed O(K 2 ) operations per row for K hypotheses, and Vovk and Wang asked whether O(K) is possible. The earlier release answered this for n = 2 and for mixtures of a constant, U 1 and U 2 , and reduced higher orders to an unproved chord inequality for positive inputs. Results. For every fixed order n, a row costs O(nK) arithmetic operations and the whole matrix O(nK 2 ), for all nonnegative inputs, zeros and infinite e-values included, with no conjecture needed. The key result is a degree-crossing theorem: inserting values between the upper and lower parts of a list cannot lower U n while raising U n&minus;1 , provided the upper part has at least n&minus;1 entries; this threshold is sharp. The proof diff",
+  "doi": "10.5281/zenodo.24727669",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 4,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Erdős Problem #282: Consecutive Reduced-Numerator Pair Returns Obey a Modulo-8 Length Formula: Erdős Problem #282: A Modulo-Eight Condition for Numerator-Pair Returns",
+  "url": "https://zenodo.org/records/24732705",
+  "published": "2026-12-01",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For positive odd-denominator rationals undergoing arbitrary odd-denominator unit-fraction subtractions, every return of an ordered pair of consecutive reduced numerators has even length L ≡ 2H+2(1−D) (mod 8), with H counting specified squarefree cancellation labels congruent to 3 modulo 4 and D a Jacobi-symbol sign. Erd\\H{o}s Problem \\#282 asks whether repeatedly subtracting the largest unit fraction with odd denominator not exceeding the current remainder reaches zero for every positive rational with odd denominator. We prove that a return of an ordered pair of consecutive reduced numerators, even with non-greedy odd-denominator subtractions, has even length \\(L\\) and satisfies \\(L\\equiv 2H+2(1-D)\\pmod 8\\), where \\(H\\) counts specified squarefree cancellation labels congruent to \\(3\\pmod 4\\) and \\(D\\) is a Jacobi-symbol sign. The full termination problem remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; checked by Claude Sonnet, gpt-6.2-sol (high, xhigh) and an independent Claude Opus review with a literature search. The author",
+  "doi": "10.5281/zenodo.24732705",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Herzog–Schönheim Conjecture Holds for Young-Type Coset Partitions of Kⁿ⋊Sₙ: Erdős Problem 274: Repeated Minimal Profiles in Restricted Wreath-Product Coset Partitions",
+  "url": "https://zenodo.org/records/24732521",
+  "published": "2026-12-01",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For nontrivial finite K, in any coset partition of Kⁿ⋊Sₙ into multiple parts whose subgroups are base-conjugate to K^Z⋊(Y×Y′), where Y and Y′ are Young subgroups on Z and its complement, respectively, each dominance-minimal block-size profile pair at each inclusion-minimal Z occurs at least twice. The Herzog--Sch\\\"onheim conjecture (Erd\\H{o}s Problem~274) asks whether every partition of a group into more than one coset has two associated subgroups of equal index. For \\(K^n\\rtimes S_n\\), with \\(K\\) any nontrivial finite group, we prove this for partitions whose subgroups are conjugate by base elements to \\(K^Z\\) semidirect a product of Young subgroups on \\(Z\\) and its complement. More precisely, at each inclusion-minimal \\(Z\\) appearing in the partition, every dominance-minimal pair of block-size profiles among the parts with that \\(Z\\) occurs at least twice. The full conjecture remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; checked by Claude Sonnet, gpt-6.2-sol (high, xhigh) and an independent Claude Opus review with a litera",
+  "doi": "10.5281/zenodo.24732521",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Monotone Erdős–Graham Problem Holds With Eventually Nonnegative Deficits ≤log(X)/(1000√(log(log(X)))) on [X,2X] for Unbounded X∈ℕ: Erdős Problem 270: Irrationality for Small Deficits on a Subsequence of Windows",
+  "url": "https://zenodo.org/records/24732514",
+  "published": "2026-12-01",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For every nondecreasing f:ℕ→ℕ tending to infinity, the sum of t!/(t+f(t))! over t≥1 is irrational if t+1−f(t) is eventually nonnegative and its maximum on [X,2X] is at most log(X)/(1000√(log(log(X)))) for arbitrarily large integers X. The open monotone variant of the Erd\\H{o}s--Graham problem (Erd\\H{o}s Problem 270) asks whether \\(\\sum_{t\\ge1}t!/(t+f(t))!\\) is irrational for every nondecreasing \\(f:\\mathbb N\\to\\mathbb N\\) tending to infinity. We prove irrationality when \\(t+1-f(t)\\) is eventually nonnegative and, for arbitrarily large integers \\(X\\), its maximum on \\([X,2X]\\) is at most \\(\\log X/(1000\\sqrt{\\log\\log X})\\). The full monotone problem remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; checked by Claude Sonnet, gpt-6.2-sol (high, xhigh) and an independent Claude Opus review with a literature search. The author set up and directed the pipeline and takes responsibility for the content.",
+  "doi": "10.5281/zenodo.24732514",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Erdős Problem 238 Holds for a Positive Length Constant Depending on the Gap Threshold: Erdős Problem 238: Many Small-Constant Blocks with Uniform Bounds on Prime Spans",
+  "url": "https://zenodo.org/records/24732439",
+  "published": "2026-12-01",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "There is an absolute b&gt;0 such that for each c₂&gt;0, some c,δ,C&gt;0 give, for all sufficiently large x, ≥δx/log²(x) disjoint consecutive-prime blocks in (x/2,x], each with &gt;c·log(x) primes, span ≤C·log²(x), adjacent gaps &gt;c₂, and r-gap spans exceeding b·log(x)^(1−1/r) for 2≤r≤log(log(x)) and br·log(x)/log(log(x)) for r&gt;log(log(x)). Erd\\H{o}s Problem 238 asks whether, for every \\(c_1,c_2&gt;0\\) and all sufficiently large \\(x\\), there is a block of more than \\(c_1\\log x\\) consecutive primes up to \\(x\\) with all adjacent gaps greater than \\(c_2\\). We prove that there is an absolute \\(b&gt;0\\) such that, for each fixed \\(c_2&gt;0\\), suitable \\(c,\\delta,C&gt;0\\) give at least \\(\\delta x/(\\log x)^2\\) disjoint blocks in \\((x/2,x]\\), each containing more than \\(c\\log x\\) primes, with span at most \\(C(\\log x)^2\\) and all adjacent gaps greater than \\(c_2\\). Within each block, every span of \\(r\\ge2\\) gaps exceeds \\(b(\\log x)^{1-1/r}\\) for \\(r\\le\\log\\log x\\), and exceeds \\(br\\log x/\\log\\log x\\) for \\(r&gt;\\log\\log x\\). The full problem, with \\(c_1\\) arbitrary, remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by ",
+  "doi": "10.5281/zenodo.24732439",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Erdős Problem 217: Outer-Distance Ordering Forces at Least n+⌊(n−5)/8⌋ Distinct Distances for n≥5: Erdős Problem 217: A Linear Excess Bound for Monotone-Ordered Point Sets",
+  "url": "https://zenodo.org/records/24732329",
+  "published": "2026-12-01",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For n≥5 planar points with no three collinear and no four concyclic, if an ordering makes the first-to-last distance in every ordered triple strictly greater than both other distances, then the points determine at least n+⌊(n−5)/8⌋ distinct distances. Erd\\H{o}s Problem 217 asks for which \\(n\\) there are \\(n\\) points in the plane, no three collinear and no four concyclic, with \\(n-1\\) distinct distances of multiplicities \\(1,\\ldots,n-1\\). We prove that for \\(n\\ge 5\\), if the points admit an ordering in which the distance between the outer points of every ordered triple is strictly greater than the other two distances, then the number of distinct distances is at least \\(n+\\lfloor(n-5)/8\\rfloor\\). The ordering is an extra hypothesis, so the bound does not apply to the general problem, which remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; checked by Claude Sonnet, gpt-6.2-sol (high, xhigh) and an independent Claude Opus review with a literature search. The author set up and directed the pipeline and takes responsibility for the co",
+  "doi": "10.5281/zenodo.24732329",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Erdős Problem 211's One-Sixth Bound Holds for n≥1000 With m≥n/3 or Two 63n/200-Rich Lines: Erdős Problem 211: The One-Sixth Bound with Two Lines of at Least 0.315n Points",
+  "url": "https://zenodo.org/records/24732269",
+  "published": "2026-12-01",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "A noncollinear set of n≥1000 real planar points with maximum line occupancy m determines at least n(n−m)/6 distinct lines if m≥n/3 or if two distinct lines each contain at least 63n/200 points. Erd\\H{o}s Problem 211 asks for a lower bound on the number of lines determined by \\(n\\) real planar points when no line contains more than \\(n-k\\) points. Erd\\H{o}s proposed the asymptotic lower bound \\((1+o(1))kn/6\\). We prove that a noncollinear set of \\(n\\ge 1000\\) points with maximum line occupancy \\(m\\) determines at least \\(n(n-m)/6\\) lines if two distinct lines each contain at least \\(63n/200\\) points. We also give the standard Melchior argument for the same conclusion when \\(m\\ge n/3\\), without a second-line hypothesis. The full one-sixth problem remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; checked by Claude Sonnet, gpt-6.2-sol (high, xhigh) and an independent Claude Opus review with a literature search. The author set up and directed the pipeline and takes responsibility for the content.",
+  "doi": "10.5281/zenodo.24732269",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Erdős–Graham Two-Set Permutation Problem: Nonempty Polynomial Return Tails to Open Torus Sets Obstruct Counterexamples: A Joint Polynomial Return-Time Obstruction for the Erdős–Graham Two-Set Permutation Problem (Erdős Problem 197)",
+  "url": "https://zenodo.org/records/24732205",
+  "published": "2026-12-01",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "If a real polynomial vector has at least one positive joint return time to an open subset of a torus, then every enumeration of any set containing all sufficiently large joint return times contains an increasing three-term arithmetic progression in enumeration order. The Erd\\H{o}s--Graham two-set permutation problem asks whether the positive integers can be partitioned into two sets, each admitting an enumeration with no monotone three-term arithmetic progression. We prove that if a set contains all sufficiently large joint return times of a real polynomial vector to an open subset of a torus, and there is at least one positive return time, then every enumeration of the set contains an increasing three-term arithmetic progression in enumeration order. Thus neither cell of a putative counterexample can contain such a tail. The full problem remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; checked by Claude Sonnet, gpt-6.2-sol (high, xhigh) and an independent Claude Opus review with a literature search. The author set up and direc",
+  "doi": "10.5281/zenodo.24732205",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Two-Term Inputs in Erdős Problem #282 Yield Arbitrarily Long Greedy Runs: Erdős Problem #282 for Square Denominators: Sharp Counts for Unit-Fraction Greedy Prefixes",
+  "url": "https://zenodo.org/records/24732746",
+  "published": "2026-12-01",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For every integer L≥1 and X≥1, between ⌊√X/(5·2^(L−1))⌋ and C√X inclusive positive even integers m≤X give L initial positive unit-fraction remainders in the square-denominator greedy expansion of 1/(5m²), with C absolute and each input requiring exactly two distinct reciprocal squares in a shortest representation. The square-denominator case of Erd\\H{o}s Problem \\#282 asks whether the greedy algorithm terminates on every finite sum of distinct reciprocal squares. Let \\(A_L(X)\\) count the positive even integers \\(m\\le X\\) for which the first \\(L\\) remainders of the greedy expansion of \\(1/(5m^2)\\) are positive unit fractions. We prove that \\(\\lfloor\\sqrt X/(5\\cdot 2^{L-1})\\rfloor\\le A_L(X)\\le C\\sqrt X\\) for an absolute constant \\(C\\), so the order is exactly \\(\\sqrt X\\) for each fixed \\(L\\). Every counted input has shortest representation length two. For \\(L\\ge2\\) we also give a witness \\(1/N\\) with \\(N=5m^2&lt;81\\cdot16^{L-2}\\); for \\(L=1\\), one may take \\(N=20\\). The full problem remains open, even on this family. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in ",
+  "doi": "10.5281/zenodo.24732746",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Erdős Problem 282: Termination Under an Eventual Ratio Bound of Two and Integral Divergence: Erdős Problem 282: A Cumulative Gap Criterion for Greedy Termination",
+  "url": "https://zenodo.org/records/24732693",
+  "published": "2026-12-01",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "The distinct-denominator greedy unit-fraction expansion terminates for every positive rational if successive allowed denominators eventually differ by at most a factor of two and the cumulative function H built from their gaps and a divisibility chain satisfies ∫₃^∞ dx/(x log x H(x)) = ∞. Erd\\H{o}s Problem 282 asks for which pairs consisting of a positive rational and a set of allowed denominators the distinct-denominator greedy unit-fraction expansion terminates. We prove termination for every positive rational when successive elements of the denominator set eventually differ by at most a factor of two and a cumulative function \\(H\\), built from the gaps and a divisibility chain, satisfies \\(\\int_3^\\infty dx/(x\\log x\\,H(x))=\\infty\\). In particular, \\(H(x)=O(\\log\\log x)\\) suffices. The criterion applies both to a set of natural density zero and to a set obtained by deleting infinitely many even integers that is not covered by the earlier fixed-scale criterion. The full problem remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; ch",
+  "doi": "10.5281/zenodo.24732693",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Erdős Problem #279 Coverings Require Divergent Deviation-Prime Reciprocal Sums at Every Shift: Erdős Problem #279: Necessary Conditions for Covering and an Asymptotic for Uncovered Primes",
+  "url": "https://zenodo.org/records/24732620",
+  "published": "2026-12-01",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For fixed k≥3, if one residue class per prime covers every sufficiently large n using only primes p with kp≤n, then for each integer b, primes assigned classes different from b mod p have divergent reciprocal sum and counting function S_b satisfying limsupₜ→∞ S_b(t)log(t)loglog(t)/t&gt;0. Erd\\H{o}s Problem \\#279 asks whether, for each fixed \\(k\\ge 3\\), one can assign a residue class modulo each prime \\(p\\) so that every sufficiently large integer \\(n\\) lies in an assigned class with \\(kp\\le n\\). For any assignment and any integer shift \\(b\\), we prove a reciprocal-density product formula for the primes \\(q\\) for which \\(b+cq\\) is uncovered, with \\(c\\in\\{1,2\\}\\) chosen to exclude coverage by \\(2\\). If the primes with assigned class different from \\(b\\bmod p\\) have counting function \\(S_b(t)=o(t/(\\log t\\,\\log\\log t))\\), we prove a relative counting asymptotic even when the product tends to zero. Thus any covering assignment must, at every shift, have both a divergent reciprocal sum over those primes and a positive \\(\\limsup\\) of \\(S_b(t)\\log t\\,\\log\\log t/t\\). These conditions apply in particular to Wanfang Chen's claimed affirmative construction.\\\\ Status: written proof, AI-reviewed",
+  "doi": "10.5281/zenodo.24732620",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Erdős Problem 241's B₃ Bound Holds Under a Modular Sparsity Condition: Erdős Problem 241: A sharper modular energy bound and an explicit occupancy threshold for B₃ sets",
+  "url": "https://zenodo.org/records/24732468",
+  "published": "2026-12-01",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For B₃ sets A ⊆ {1,…,N}, if a sequence of moduli q → ∞ satisfies q=o(N²⁄³) and |A mod q| ≤ (√κ+o(1))√q, then |A| ≤ (1+o(1))N¹⁄³, where κ is the minimum-autocorrelation infimum for probability densities supported on a unit interval. The \\(B_3\\) case of Erd\\H{o}s Problem 241 asks whether every \\(B_3\\) set \\(A\\subseteq\\{1,\\ldots,N\\}\\) has size at most \\((1+o(1))N^{1/3}\\). We prove that, uniformly as \\(q|A|/N\\to0\\), the modular additive energy is at most \\((2/\\kappa+O((q|A|/N)^{1/4}))N|A|/q\\), where \\(\\kappa\\) is the minimum-autocorrelation infimum for probability densities supported on a unit interval. A Fourier estimate gives \\(2/\\kappa\\le C\\approx3.485\\), with \\(C\\) explicit. Consequently, the conjectured size bound holds if \\(|A\\bmod q|\\le(\\sqrt{2/C}+o(1))\\sqrt q\\) for a sequence of moduli \\(q\\to\\infty\\) with \\(q=o(N^{2/3})\\). Here \\(\\sqrt{2/C}=0.7575\\ldots\\); the sharper, non-explicit threshold is \\(\\sqrt{\\kappa}\\). The full problem remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; checked by Claude Sonnet, gpt-6.2-sol (high, x",
+  "doi": "10.5281/zenodo.24732468",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3,
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Erdős Problem #168: Mean Squares Have Square-Root Logarithmic Lower Bounds After Any Constant Shift: A Local Variance Lower Bound for Weakly Triple-Free Sets (Erdős Problem #168)",
+  "url": "https://zenodo.org/records/24732166",
+  "published": "2026-12-01",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "With F(n) the maximum size of a subset of {1,…,n} avoiding all triples {m,2m,3m} and L the limit of F(n)/n as n→∞, uniformly over real c, the mean of (F(n)−Ln−c)² on N&lt;n≤2N is Ω(√log N), and its weighted sum over n≤X with weights 2log(X/n)/(n(log X)²) is Ω(√log X). Let \\(F(N)\\) be the largest size of a subset of \\(\\{1,\\ldots,N\\}\\) containing no triple \\(\\{n,2n,3n\\}\\), and let \\(L=\\lim_{N\\to\\infty}F(N)/N\\). Erd\\H{o}s problem \\#168 asks whether \\(L\\) is irrational. We prove that the mean square of \\(F(n)-Ln\\) on every sufficiently large interval \\(N&lt;n\\le 2N\\), after subtraction of any constant, is bounded below by a positive constant times \\(\\sqrt{\\log N}\\). The same lower bound, with \\(N\\) replaced by \\(X\\), holds for the weighted sum over \\(n\\le X\\) with weights \\(2\\log(X/n)/(n(\\log X)^2)\\). We also reproduce the signed-mean formula from the parent note. The irrationality problem remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; checked by Claude Sonnet, gpt-6.2-sol (high, xhigh) and an independent Claude Opus review with ",
+  "doi": "10.5281/zenodo.24732166",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Efetividade normativa e proteção ambiental no Brasil: análise da evolução legislativa e dos Princípios do Poluidor-Pagador e da Responsabilização diante da crise climática",
+  "url": "https://zenodo.org/records/24732149",
+  "published": "2026-12-01",
+  "authors": [
+   "Quasne, Jakeline",
+   "Botti Capellari, Marta",
+   "Winter, Natália Cardoso"
+  ],
+  "summary": "O conjunto de normas ambientais &eacute; indispens&aacute;vel &agrave; prote&ccedil;&atilde;o dos recursos naturais diante das mudan&ccedil;as clim&aacute;ticas e da expans&atilde;o industrial. Este estudo examinou a efetividade normativa dos princ&iacute;pios do Poluidor-Pagador e da Responsabiliza&ccedil;&atilde;o, relacionando-a &agrave; evolu&ccedil;&atilde;o da legisla&ccedil;&atilde;o ambiental brasileira (1934&ndash;2024) e &agrave;s pol&iacute;ticas clim&aacute;ticas de mitiga&ccedil;&atilde;o e adapta&ccedil;&atilde;o. Adotou-se abordagem qualitativa e hipot&eacute;tico-dedutiva, apoiada em pesquisa bibliogr&aacute;fica e documental e em an&aacute;lise de conte&uacute;do tem&aacute;tica. Os resultados indicam crescimento da efetividade formal, mas apontam a necessidade de fiscaliza&ccedil;&atilde;o efetiva, acompanhamento do licenciamento, conclus&atilde;o dos processos sancionat&oacute;rios e execu&ccedil;&atilde;o das medidas reparat&oacute;rias. Estudos emp&iacute;ricos recentes refor&ccedil;am que o monitoramento e a fiscaliza&ccedil;&atilde;o coordenados podem reduzir o desmatamento, enquanto falhas no processamento das infra&ccedil;&otilde;es comprometem o efeito dis",
+  "doi": "10.48075/yah15x93",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Distributed key generation for quasi-cyclic code-based key encapsulation: Protocols, formal security, and measured costs for HQC",
+  "url": "https://doi.org/10.1016/j.ins.2026.124525",
+  "published": "2027-04",
+  "authors": [
+   "Morteza Saberikamarposhti"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.ins.2026.124525",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "META-LAW SAFETY AND WORLD GOVERNANCE F131–F140 · STARLI · White Rainbow Era · Research Working Edition v2.3 Prospective scientific technical notebook. Synthetic offline models and proposed tests, not empirical results, observed policy outcomes, real authority, legal determinations or deployed safety systems. Six source relations per flagship and four explicit mathematical extensions per relation. Let spacetime have more than one possibility. Let life have more than one form. Let laws never become a prison for freedom. Let civilization never force every being to pursue the same happiness. Let every being have the freedom to discover, choose, and inhabit its own possible world. Let beauty have the ability to continue happening. 33 | STARLI · White Rainbow Era Ten flagship studies F131 | Transparency and Auditability of World Rules Primary endpoint: Unrecomputable audited decisions [%]. Minimum prototype: Use fictional policies, decisions, original inputs, rule-effective and publication times, and independent replay. No real governance legitimacy is certified. Strong comparator: summary-only log. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F132 | Human Autonomy and Supreme Authorization Primary endpoint: Sandbox actions overriding human veto [events]. Minimum prototype: Use fictional human roles, proposals, authority scope, veto and expiry times. No real account permissions or external actions. Strong comparator: post-hoc human review. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F133 | Limits on World Administrator Power Primary endpoint: Unreviewed privilege expansions [events]. Minimum prototype: Use fictional administrators, role/case/time intersections, qualified distinct signers, review expiry and revocation. No real privileges are granted. Strong comparator: unrestricted administrator role. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F134 | Common Minimum Principles for Multi-World Governance Primary endpoint: Cross-world minimum-protection failures [events]. Minimum prototype: Use fictional worlds, independently stipulated rights, comparable margin scales and conflict cores. Mathematical compatibility does not establish moral or legal legitimacy. Strong comparator: world-specific independent templates. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F135 | Individual Consent and Authorization Withdrawal Primary endpoint: Revocation-to-disable delay [s]. Minimum prototype: Use fictional grants, execution events, confirmed node state and right-censored acknowledgments. No real consent or deletion is inferred. Strong comparator: batch synchronization. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F136 | Impact Assessment of Agent Actions Primary endpoint: Missed truly affected regions [%]. Minimum prototype: Use toy dependency maps, fixed exogenous scenarios, comparable synthetic loss units and independently enumerated affected regions. No causal effect on real people is claimed. Strong comparator: post-event alerts. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F137 | Isolation and Recovery of World Failures Primary endpoint: Service loss in otherwise unaffected domains [min]. Minimum prototype: Use fictional service nodes, fault reachability, permitted cuts, recovery snapshots and timed service floors. No production recovery or safety certification. Strong comparator: whole-system restart. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F138 | Negotiating Conflicts Across Cultures Primary endpoint: Cases of coerced minority acceptance [%]. Minimum prototype: Use synthetic proposal sets, stated outside options, individual consent and independent hard constraints. No real cultures or people are assigned utility scores. Strong comparator: majority vote. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F139 | Counterfactual Stress Tests for Governance Primary endpoint: Missed rights-exception cases [events]. Minimum prototype: Use fictional policy versions, paired exogenous scenarios, stress grids and unique failure witnesses. No actual policy effect or empirical probability is claimed. Strong comparator: average-load-only testing. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. F140 | STARLI New Universe Governance Protocol Primary endpoint: End-to-end protection failures [events]. Minimum prototype: Use a fictional two-world state machine, independent required-rights checks, current consent, verified pause and recovery, and versioned handoff. No actual governance system is deployed. Strong comparator: separate checklists. Independent stop: hard authorization breach, unsealed reference truth or unreconstructable denominator. Zenodo research description The fourteenth family investigates the mathematical and procedural foundations of multi-world governance through prospective fictional tabletop exercises. The first flagship reconstructs the rule version, ordered decision trace, contemporaneous notice and independent replay. Human autonomy is represented as a non-compensatory permission gate, including conflict resolution, execution-time validity and post-stop event checks. Administrative power is constrained by role, case and time, distinct principal identities, review thresholds, revocation and explicit unresolved review. Common minimum guarantees are checked against an independently declared floor rather than inferred from whatever protections happen to be shared. Consent withdrawal uses grant epochs, purpose containment, confirmed disable times, censored nodes and independently verified recovery. Agent impact assessment compares matched interventions, graph-dependent spillovers, group burden and strict tail probabilities under explicit synthetic assumptions. Failure isolation separates reachability, lawful graph cuts, containment delay, current-permission restoration and service deficit volume from duration. Multilateral negotiation preserves nonagreement, individual veto, conflict cores and concession limits rather than equating majority preference with consent. Counterfactual stress testing freezes policy versions, compares paired scenario losses and preserves the cheapest reproducible failure witness without treating bounded absence as universal safety. The integrated protocol separates the safety invariant from exit liveness, uses fresh authorization at commit, and audits version handoffs. These definitions, diagnostics and candidate extensions are not new physical laws or evidence of actual governance legitimacy. Equal-information comparison, protected rights, independent references and explicit stopping rules remain required. The next family inherits rollback and exit acceptance conditions, not a claim of deployed commercial readiness.",
+  "url": "https://zenodo.org/records/24732490",
+  "published": "2026-12-01",
+  "authors": [
+   "33"
+  ],
+  "summary": "META-LAW SAFETY AND WORLD GOVERNANCE F131&ndash;F140 &middot; STARLI &middot; White Rainbow Era &middot; Research Working Edition v2.3 Prospective scientific technical notebook. Synthetic offline models and proposed tests, not empirical results, observed policy outcomes, real authority, legal determinations or deployed safety systems. Six source relations per flagship and four explicit mathematical extensions per relation. Let spacetime have more than one possibility. Let life have more than one form. Let laws never become a prison for freedom. Let civilization never force every being to pursue the same happiness. Let every being have the freedom to discover, choose, and inhabit its own possible world. Let beauty have the ability to continue happening. 33 | STARLI &middot; White Rainbow Era Ten flagship studies F131 | Transparency and Auditability of World Rules Primary endpoint: Unrecomputable audited decisions [%]. Minimum prototype: Use fictional policies, decisions, original inputs, rule-effective and publication times, and independent replay. No real governance legitimacy is certified. Strong comparator: summary-only log. Independent stop: hard authorization breach, unsealed r",
+  "doi": "10.5281/zenodo.24732490",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "event",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "The association between multiplication fluency and mature number sense across elementary and middle school",
+  "url": "https://doi.org/10.1016/j.jecp.2026.106716",
+  "published": "2027-04",
+  "authors": [
+   "Kelly-Ann Gesuelli",
+   "Patrick K. Kirkland",
+   "Nicole M. McNeil"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.jecp.2026.106716",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "MDL-GBG: A non-parametric and interpretable granular-ball generation method for clustering",
+  "url": "https://doi.org/10.1016/j.patcog.2026.115430",
+  "published": "2027-05",
+  "authors": [
+   "Zeqiang Xian",
+   "Caihui Liu",
+   "Yong Zhang",
+   "Wenjing Qiu",
+   "Duoqian Miao",
+   "Witold Pedrycz"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.patcog.2026.115430",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "MCSP: Incorporating multi-view coherence and shape priors in diffusion models for tooth generation",
+  "url": "https://doi.org/10.1016/j.patcog.2026.115440",
+  "published": "2027-05",
+  "authors": [
+   "Yan Tian",
+   "Qiutao Song",
+   "Zhaocheng Xu",
+   "Weiping Ding",
+   "Mahmoud Hassaballah",
+   "Karen Egiazarian",
+   "Aura Conci",
+   "Abdulkadir Sengur",
+   "Leszek Rutkowski"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.patcog.2026.115440",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "BrainSketcher: Emotion-aware image generation via dual-conditioning on EEG and sketches",
+  "url": "https://doi.org/10.1016/j.inffus.2026.104981",
+  "published": "2027-05",
+  "authors": [
+   "Ran Zuo",
+   "Zhengze Wu",
+   "Tong Wu",
+   "Rong Fang",
+   "Juncheng Wu",
+   "Zitan Chen",
+   "Fang Liu",
+   "Wenwen Qiang"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.inffus.2026.104981",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
  }
 ]

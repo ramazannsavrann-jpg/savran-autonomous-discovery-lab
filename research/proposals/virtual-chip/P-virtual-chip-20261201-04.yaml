@@ -1,0 +1,39 @@
+id: P-virtual-chip-20261201-04
+project: virtual-chip
+status: proposed
+evidence_class: E
+created: '2026-12-01'
+source:
+  title: 'MFSA: A Multi-Format Systolic Array with Native Micro Scaling Support'
+  url: https://arxiv.org/abs/2610.19645v1
+  reliability: preprint
+  published: '2026-10-14'
+  cited_by_count: 0
+claim:
+  text: t BF16/FP8/FP4 cascaded FMA-PE baselines are 1.5x/2.5x/4.5x larger than the single-format DPA-PE, the ga
+  value: 2.5
+  unit: x
+  metric: quality
+opportunity_score: 14.0
+score_parts:
+  relevance: 3
+  claims: 9
+  complexity: 0
+  novelty: 0
+  reproducible: 2
+  impact: 0.0
+question: Kaynaktaki iddia (2.5× (quality)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine
+  uyarlanabilir mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 2.5× (quality) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile
+  ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: 'python -m lab hypothesis new virtual-chip "MFSA: A Multi-Format Systolic Array with Native Micro Scalin"
+  --source https://arxiv.org/abs/2610.19645v1'

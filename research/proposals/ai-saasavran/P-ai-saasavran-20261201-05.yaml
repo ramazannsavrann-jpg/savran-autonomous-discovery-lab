@@ -1,0 +1,39 @@
+id: P-ai-saasavran-20261201-05
+project: ai-saasavran
+status: proposed
+evidence_class: E
+created: '2026-12-01'
+source:
+  title: What Drives AI Citations? Content, Retrieval and Model Knowledge in Generative Engine Optimization (GEO)
+  url: https://arxiv.org/abs/2610.15033v1
+  reliability: preprint
+  published: '2026-10-10'
+  cited_by_count: 0
+claim:
+  text: s far more of the variation than page properties (32% against 2.8%). Content acts mainly through this s
+  value: 32.0
+  unit: '%'
+  metric: other
+opportunity_score: 10.0
+score_parts:
+  relevance: 9
+  claims: 1
+  complexity: 0
+  novelty: 0
+  reproducible: 0
+  impact: 0.0
+question: Kaynaktaki iddia (32 % (other)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine uyarlanabilir
+  mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 32 % (other) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile ölçülür
+  (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: python -m lab hypothesis new ai-saasavran "What Drives AI Citations? Content, Retrieval and Model Knowl"
+  --source https://arxiv.org/abs/2610.15033v1

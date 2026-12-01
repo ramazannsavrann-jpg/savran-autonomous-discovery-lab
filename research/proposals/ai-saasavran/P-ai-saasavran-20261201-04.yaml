@@ -1,0 +1,40 @@
+id: P-ai-saasavran-20261201-04
+project: ai-saasavran
+status: proposed
+evidence_class: E
+created: '2026-12-01'
+source:
+  title: 'COVE: A Task-Adaptive, Code-Based Ensemble for Proactive Verification of LLM Outputs'
+  url: https://arxiv.org/abs/2611.03111v1
+  reliability: preprint
+  published: '2026-11-02'
+  cited_by_count: 0
+claim:
+  text: text accuracy from a 45.2% unverified baseline to 82.1% (an 81.7% relative improvement), improves image
+    a
+  value: 82.1
+  unit: '%'
+  metric: quality
+opportunity_score: 10.0
+score_parts:
+  relevance: 2
+  claims: 8
+  complexity: 0
+  novelty: 0
+  reproducible: 0
+  impact: 0.0
+question: Kaynaktaki iddia (82.1 % (quality)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine
+  uyarlanabilir mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 82.1 % (quality) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile
+  ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: 'python -m lab hypothesis new ai-saasavran "COVE: A Task-Adaptive, Code-Based Ensemble for Proactive
+  Ver" --source https://arxiv.org/abs/2611.03111v1'

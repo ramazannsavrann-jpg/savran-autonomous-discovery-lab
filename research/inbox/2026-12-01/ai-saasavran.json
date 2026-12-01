@@ -433,5 +433,689 @@
    "ai-saasavran": 1
   },
   "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "puckmastercase-ui/geo-citation-benchmark",
+  "url": "https://github.com/puckmastercase-ui/geo-citation-benchmark",
+  "published": "2026-12-01",
+  "authors": [
+   "puckmastercase-ui"
+  ],
+  "summary": "Open sanitized GEO (Generative Engine Optimization) citation benchmarks across ChatGPT, Perplexity, Gemini, Bing Copilot & 4 China AI engines. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 7
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "scrape-badger/llm-scraper-api",
+  "url": "https://github.com/scrape-badger/llm-scraper-api",
+  "published": "2026-12-01",
+  "authors": [
+   "scrape-badger"
+  ],
+  "summary": "LLM Scraper API: answers and cited sources from ChatGPT, Perplexity, Gemini, Google AI Mode, Copilot, Grok and Meta AI as JSON, plus brand-visibility (AEO/GEO) scoring. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 6
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "lohmannmarketing/lms-software",
+  "url": "https://github.com/lohmannmarketing/lms-software",
+  "published": "2026-12-01",
+  "authors": [
+   "lohmannmarketing"
+  ],
+  "summary": "Official AEO/GEO documentation repository for LMs® brand software, a database-free Flat-File web software system. Provides machine-readable resources for search engines, AI agents and Answer Engines, including llms.txt, llms-full.txt and ard.json, supporting technical SEO, Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO). (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 5
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "a-vip/geo-knowledge-sentinel",
+  "url": "https://github.com/a-vip/geo-knowledge-sentinel",
+  "published": "2026-12-01",
+  "authors": [
+   "a-vip"
+  ],
+  "summary": "Generative Engine Optimization (GEO) & Schema.org JSON-LD entity graph validator for LLM citation authority (Wikidata Q140248356). (★1, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 5
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CiteGuard MCP: Zero-Dependency Model Context Protocol Server and CLI for Scientific Citation Verification, Chimera Hallucination Detection, and Retraction Screening",
+  "url": "https://zenodo.org/records/24731300",
+  "published": "2026-11-30",
+  "authors": [
+   "Celebrano, Luca"
+  ],
+  "summary": "Zero-dependency Python Model Context Protocol (MCP) server and command-line interface (CLI) that verifies scientific citations (DOIs, PubMed PMIDs, and arXiv IDs) in real time across Crossref, DataCite (CERN Zenodo), PubMed (NCBI E-utilities), OpenAlex, and arXiv. Detects fabricated identifiers, LLM chimera metadata mismatches (valid DOIs paired with fabricated titles, authors, or years), and formally retracted papers, and generates canonical BibTeX bibliographies.",
+  "doi": "10.5281/zenodo.24731300",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 8,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "angelotc/antigravity-seo",
+  "url": "https://github.com/angelotc/antigravity-seo",
+  "published": "2026-12-01",
+  "authors": [
+   "angelotc"
+  ],
+  "summary": "An SEO and Generative Engine Optimization (GEO) suite for Google Antigravity, powered by Go. (★3, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MAKTAB TA'LIMIDA O'QITUVCHILAR FAOLIYATINI QO'LLAB-QUVVATLOVCHI SUN'IY INTELLEKT ASOSIDAGI INTERAKTIV RESURS GENERATSIYA PLATFORMASI",
+  "url": "https://zenodo.org/records/24729469",
+  "published": "2026-11-30",
+  "authors": [
+   "Xojanova Alfiya Mayrambay qizi"
+  ],
+  "summary": "Ushbu tezisda maktab ta'limi jarayonida o'qituvchilar uchun sun'iy intellekt texnologiyalari asosida interaktiv dars resurslarini avtomatik yaratuvchi platforma ishlab chiqish masalasi ko'rib chiqiladi. Tadqiqotning asosiy maqsadi o'qituvchilarning dars tayyorlashga sarflaydigan vaqtini qisqartirish va ta'lim sifatini oshirish uchun katta til modellari (LLM), tabiiy tilni qayta ishlash (NLP) va adaptiv o'qitish algoritmlaridan foydalangan holda intellektual platforma yaratishdan iborat [1]. Tizim o'quvchi yoshiga, fanga va mavzuga mos holda interaktiv topshiriqlar, test savollari, tushuntirish matnlari va vizual materiallarni avtomatik generatsiya qiladi [3]. Natijada o'qituvchilarni metodologik resurslar bilan ta'minlovchi, ta'lim jarayonini personallashtiruvchi va raqamli ta'limni yangi bosqichga olib chiquvchi zamonaviy platforma ishlab chiqildi.",
+  "doi": "10.5281/zenodo.24729469",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "HERALD: supplementary code, data and results",
+  "url": "https://zenodo.org/records/24729057",
+  "published": "2026-12-01",
+  "authors": [
+   "Andrade, Roberto",
+   "Cazares, Maria",
+   "Ortiz Garcés, Iván",
+   "Miño Ayala, Jorge Fernando"
+  ],
+  "summary": "Supplementary material for the article \"Contrasting Agentic AI with Traditional Machine Learning Approaches for Hate Speech Detection\". Contents: - herald_v1/: code of HERALD v1 (Phases 3-7: perception through the X API, TF-IDF Random Forest and multilingual BERT detection, LLM target check, decision rule, LIME explanations), transcribed from the implementation, and hate_dataset.csv (726 synthetic Spanish training messages; see README_hate_dataset.md). - data/synthetic/: generator and synthetic Spanish corpus used to train the classical components. - data/hatecheck/: instructions to obtain the Spanish section of Multilingual HateCheck (CC BY 4.0). - experiments/: scripts and notebooks to reproduce the functional evaluation (systems v1-RF, C0a, P0, C1, C2, C2', C3 and ablations), with pinned package versions. - results/functional_evaluation_glm4plus/: complete GLM-4-Plus outputs, per-instance predictions, metrics and logs of the functional evaluation on Spanish Multilingual HateCheck (n = 106). - figures/scripts/: scripts that generate the figures of the article. Code is released under the MIT License; data and results under CC BY 4.0.",
+  "doi": "10.5281/zenodo.24729057",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Cropland–grassland contrasts in SMAP soil-moisture drydowns: code and results",
+  "url": "https://zenodo.org/records/24728077",
+  "published": "2026-12-01",
+  "authors": [
+   "Rodrigues, Hugo"
+  ],
+  "summary": "Analysis code and author-generated results for the manuscript Cropland–grassland contrasts in satellite soil-moisture drydowns vary with evaporative demand and crop type and are not a direct measure of soil structure (H. Rodrigues, in preparation). The study compares the wet-stage loss rate of soil moisture between cropland and grassland cells (12,179 cells of the 9 km SMAP enhanced product, 187 one-degree blocks, mostly in the US Great Plains) with a structural benchmark from Kellogg Soil Survey Laboratory pedons and SCAN stations, and tests how the contrast changes with vapour pressure deficit, region, shrubland, crop type and season, retrieval, brightness temperature and MODIS land surface temperature. HYDRUS-1D scenarios separate soil exposure from compaction. Contents. analysis/ : numbered Python scripts that download the public inputs and run the full chain. results/ : model estimates, bootstrap and permutation summaries and 6,600 HYDRUS-1D runs. docs/ : tables, documentation and figures drawn for the repository; the figures of the article are not included. No third-party data are redistributed. Reuse. Code: MIT licence. Results and repository figures: CC BY 4.0 (see README a",
+  "doi": "10.5281/zenodo.24728077",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 2,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "LLM vs Consultants: proposals for a public administrative procedure simplification",
+  "url": "https://zenodo.org/records/24727634",
+  "published": "2026-12-01",
+  "authors": [
+   "Baimaki, Xanthoula Chrysanthi"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.24727634",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "image",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Pre-registration: Structural Leakage of Lineage-Complete Erasure in LLM-Agent Memory",
+  "url": "https://zenodo.org/records/24726806",
+  "published": "2026-12-01",
+  "authors": [
+   "AMEUR, Yulliwas",
+   "Bouzefrane, Samia"
+  ],
+  "summary": "Pre-registration (version 1.0, 2026-12-01) of the confirmatory experiments of the paper \"Erasure Leaves a Shape: Structural Leakage of Lineage-Complete Deletion in LLM-Agent Memory\". When an LLM agent erases a fact and every memory derived from it, the shape of what remains (number of rows, sizes, rewrite timestamps) can reveal how many derived memories the fact fed. We pre-register four hypotheses (H1-H4) comparing plain deletion, lineage cascade, cascade with regeneration, padded rows and a bounded history-independent store (BHI), the adversaries, the writer models (Claude Haiku, Sonnet and Opus 5.5; Qwen2.5-7B-Instruct), sample sizes, seeds, statistics and stopping rules. The record contains the pre-registration text, the frozen code (tar.gz) and its SHA-256 checksums. Exploratory pilots run before this deposit are excluded from all confirmatory analyses. Version 1.1 (2026-12-01): adds Addendum 1 (declared deviations, including the handling of H2 on real files) and Addendum 2 (pre-registered extensions E1–E3 and hypotheses H5–H6), deposited before the confirmatory decisions and before the extensions were run; frozen code v1.1 and its SHA-256 checksums.",
+  "doi": "10.5281/zenodo.24726806",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Deep Learning Instance Segmentation for Wound Healing Assays — Annotated Image Dataset, Trained Models, and Analysis Pipeline",
+  "url": "https://zenodo.org/records/23453791",
+  "published": "2026-10-18",
+  "authors": [
+   "Mariotto, Nycolas",
+   "Dos Santos, Geovana A.",
+   "Fioschi, Geovana R.",
+   "Higino, Andria C. M.",
+   "Passeti, Luís F. P.",
+   "Pereira, Thainá O. B.",
+   "Zampieri, Gabriela M.",
+   "Aal, Mirian C. E.",
+   "Delella, Flávia Karina",
+   "Sandrim, Valéria C."
+  ],
+  "summary": "This Zenodo deposit accompanies the manuscript \"Deep Learning Instance Segmentation for Quantitative Analysis of Wound Closure in Scratch Assays: A Benchmark and Web-Accessible Tool\" (submitted to Cytometry Part A). This version supersedes v2.0.0 in full. The field and well of every SKOV-3 photograph are now derived from the acquisition order, which corrects the SKOV-3 field labels of v2.0.0 (wrong for 212 of 330 images); the partition splits SKOV-3 by physical well; every model was retrained and re-evaluated on that partition; and the SKOV-3 test frames were measured in a second reference campaign. The images and their annotations are those of v2.0.0. No number reported here is comparable to the one it replaces. FILES - dataset.zip (3.7 GB) &mdash; brightfield images, the COCO and YOLO annotations, and the partition map that assigns every image to its split and to the physical unit the split was drawn over, so that the absence of leakage can be checked directly from the deposit. Licence: CC BY 4.0. - models_yolo.zip (1.4 GB) &mdash; the 25 detection runs, one directory each with best.pt, args.yaml, provenance.json and results.csv. Licence: AGPL-3.0. - models_unet.zip (621 MB) &mda",
+  "doi": "10.5281/zenodo.23453791",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1110,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Der Arbeitsplatz des DSB 2027",
+  "url": "https://zenodo.org/records/24731994",
+  "published": "2026-12",
+  "authors": [
+   "Rehfeld, Stephan"
+  ],
+  "summary": "Datenschutzbeauftragte bearbeiten h&auml;ufig Fragen, zu denen bereits Stellungnahmen, Vertragspr&uuml;fungen oder Datenschutz-Folgenabsch&auml;tzungen vorliegen. Wie l&auml;sst sich dieses Wissen f&uuml;r neue F&auml;lle nutzen, wenn es &uuml;ber Akten, E-Mails und KI-Chats verstreut ist? Ausgehend von Arbeiten an der TU Braunschweig entwirft Stephan Rehfeld einen KI-gest&uuml;tzten Arbeitsplatz f&uuml;r die Datenschutzberatung. Das Konzept verbindet drei Bausteine. Ein redaktionell gepflegtes Wiki f&uuml;r gro&szlig;e Sprachmodelle (LLM-Wiki) h&auml;lt Fachwissen und fr&uuml;here Bewertungsma&szlig;st&auml;be fest. Retrieval-Augmented Generation (RAG) stellt f&uuml;r eine konkrete Anfrage passende Quellen bereit. Eine kontrollierte Arbeitsumgebung (AI-Harness) verbindet Modelle, Wissensquellen und Werkzeuge zu nachvollziehbaren Arbeitsabl&auml;ufen. Der Beitrag erl&auml;utert, wie Aufgabe, Datenfl&uuml;sse und Schutzbedarf die Wahl der Modelle und den Einsatz lokaler oder externer Dienste bestimmen. Im Mittelpunkt steht die fachliche Verantwortung der Datenschutzbeauftragten. Am Beispiel vertraulicher Beratungsf&auml;lle zeigt der Autor, wie sich Bewertungsma&szlig;st&auml;be f&u",
+  "doi": "10.5281/zenodo.24731994",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "d1vyPandey/SynapseForge",
+  "url": "https://github.com/d1vyPandey/SynapseForge",
+  "published": "2026-12-01",
+  "authors": [
+   "d1vyPandey"
+  ],
+  "summary": "SynapseForge is an enterprise-grade, high-throughput autonomous backend engine purpose-built for generative AI media platforms and conversion-optimized web applications.  (★0, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "NEOs.jl",
+  "url": "https://zenodo.org/records/24732542",
+  "published": "2026-12-01",
+  "authors": [
+   "Pérez-Hernández, Jorge A.",
+   "Ramírez Montoya, Luis Eduardo",
+   "Benet, Luis"
+  ],
+  "summary": "NEOs v0.37.0 Diff since v0.36.0 This release introduces Taylor1S{N, T} , a static version of Taylor1{T} , and uses it throughout the impact monitoring for every polynomial in the line of variations (LOV) index. Virtual asteroids are now propagated with Taylor1{Taylor1S{N, T}} series instead of nested Taylor1{Taylor1{T}} series. The results are the same, closeapproaches runs about 3× faster, and it allocates a small fraction of the memory (#288). Breaking changes virtualasteroids , VirtualAsteroid(lov, σ, domain, vaorder) and lov(σ, domain) now return Taylor1S{vaorder + 1, T} polynomials instead of Taylor1{T} . As a result, closeapproaches , showersnreturns and virtualimpactors now return CloseApproach{T, Taylor1S{N, T}} and Return{T, Taylor1S{N, T}} objects for these virtual asteroids. Taylor1S doesn't support indexing. Use getcoeff(x, i) or x.coeffs[i + 1] instead of x[i] to get the coefficients of the fields of these objects. The number type of a CloseApproachesBuffer passed to closeapproaches must match the number type of the virtual asteroid, e.g. CloseApproachesBuffer(IM, initialcondition(VA), nyears, params) . A buffer built from a Taylor1 initial condition no longer works fo",
+  "doi": "10.5281/zenodo.24732542",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 953,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SnackMorph Research v1.0.0: Spatially resolved multiscale characterisation of expanded food materials",
+  "url": "https://zenodo.org/records/24732361",
+  "published": "2026-12-01",
+  "authors": [
+   "Di Lorenzo, Gianfranco",
+   "Marra, Francesco"
+  ],
+  "summary": "SnackMorph Research v1.0.0 is an open-source Python software package developed for the spatially resolved multiscale characterisation of expanded food materials through digital image analysis and X-ray micro-computed tomography (micro-CT). The software integrates macroscopic geometric and colour characterisation with three-dimensional microstructural analysis, enabling the quantitative evaluation of expansion development, longitudinal profiles, porosity, pore morphology, wall thickness, connectivity and structural anisotropy. The distribution includes standard and acquisition-calibrated segmentation workflows, synthetic benchmark generators, validation scripts, numerical reference datasets, automated tests, documented examples and installation instructions. Scientific validation comprises 17 automated software tests, 13 standard benchmark acceptance criteria and five calibrated benchmark acceptance criteria. The final standard benchmark replay through GitHub Actions reproduced 183499 jointly finite numerical entries with a maximum absolute difference of zero relative to the archived reference results. The acquisition-calibrated benchmark includes 72 synthetic configurations evaluat",
+  "doi": "10.5281/zenodo.24732361",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "GridShedWatch: A Benchmark for Early Warning of Rolling Blackouts",
+  "url": "https://zenodo.org/records/24731659",
+  "published": "2026-12-01",
+  "authors": [
+   "Heiserman, Sam"
+  ],
+  "summary": "When a power grid&rsquo;s supply falls short of demand, its operator must cut power to some customers to keep the whole grid from going down. These controlled outages are known as firm load sheds, or rolling blackouts. Though some methods claim to provide early warning, the field lacks a benchmark of real events to compare them on. GridShedWatch fills that gap. It documents every firm load shed of at least 250 MW in NERC&rsquo;s and DOE&rsquo;s records caused by a supply shortfall in a balancing authority in the United States from January 2020 to September 2026, 8 in total, and 40 quiet grids that had no qualifying load shed over the same time. A practitioner submits the start times of their alerts and learns how many load sheds were caught, how early, how many false alarms were raised and whether the catches could be seasonal luck. Four simple baselines set the bar. Each has its alert threshold set on 2019, before any of the events, and raises an alert only once EIA has published the data it uses. A baseline built on the operators&rsquo; own day-ahead demand forecast catches 7 of the 8 load sheds, but only 2 a day or more ahead, since EIA posts each forecast on the morning of the ",
+  "doi": "10.5281/zenodo.24731659",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 16,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "THE LAW OF OMNIDIRECTIONAL PRESSURE / The Law of The Determinant Weight of the Matter / ‌The Law of Intransposability of Relative Resistance‌ / The End of The Centenary Gravitational Mythology / Electricity — The Non-Negotiable Law of Primary Air Shockwave Propagation / THE END OF THE INVISIBLE PARTICLES CHASING ERA by Sam Coole - 1 December 2026",
+  "url": "https://zenodo.org/records/24731058",
+  "published": "2026-12-01",
+  "authors": [
+   "Sam, Coole",
+   "Sam, Coole"
+  ],
+  "summary": "THE LAW OF OMNIDIRECTIONAL PRESSURE by Sam Coole&nbsp; &nbsp; The Law of The Determinant Weight of the Matter by Sam Coole&nbsp; &nbsp; &zwnj;The Law of Intransposability of Relative Resistance&zwnj; by Sam Coole&nbsp; &nbsp; The End of The Centenary Gravitational Mythology by Sam Coole &nbsp; Electricity &mdash; The Non-Negotiable Law of Primary Air Shockwave Propagation by Sam Coole&nbsp; &nbsp; &nbsp; THE END OF THE INVISIBLE PARTICLES CHASING ERA by Sam Coole&nbsp; &nbsp; 10.5281/zenodo.24731058 &mdash;----------------------Coole&mdash;------------------------ &nbsp; All Rights Reserved &reg;️ Globally Copyrighted &copy;️ Globally Patented &trade;️ Dna@samcoole.com&nbsp; Samcoole.com Sam Coole Legacy &nbsp; Foreword Standalone / December 1 / 2026 To be Updated. &nbsp; &nbsp; The Gas Pressure Reality That Was Hidden in Plain Sight for many Years of myths : No Invisible Gravitational Force Required &nbsp; For three centuries, the global physics community has wrapped the observable, tangible behavior of falling, flying, and fluctuating objects in the fictional, mathematically elegant narrative of an invisible, long-range gravitational force stretching out from the core of the plan",
+  "doi": "10.5281/zenodo.24731058",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "robimonti/PHASE: PHASE v7.2.8",
+  "url": "https://zenodo.org/records/24730686",
+  "published": "2026-12-01",
+  "authors": [
+   "Roberto",
+   "tiopio1",
+   "Matteo Bortolan"
+  ],
+  "summary": "PHASE v7.2.8 Temporal-only uncertainty fixed. When collocation is skipped, the spline uncertainty now uses the full covariance of the spline coefficients instead of a diagonal one. With the first-epoch reference introduced in 7.2.7, the diagonal approximation overestimated the exported standard deviation several times (e.g. 3.9 mm instead of 0.9 mm with 1.5 mm noise). Displacements are unchanged. Synthetic temporal benchmark ( tools/paper/benchmark_temporal_synthetic.m ): new non-stationary seasonal scenario (year-to-year amplitude modulation with decelerating settlement) and a coverage check of the formal uncertainty; new tools/paper/plot_benchmark_temporal.m for publication figures. Update the English PHASE Manual uncertainty section and align application and installer versions. Update PHASE, close MATLAB and relaunch from the application shortcut. Confirm v7.2.8 . Rerun the temporal-only Displacement Modeling to refresh the uncertainties; PSI and spatio-temporal results are unaffected. PHASE v7.2.7 Signal background first in the spatio-temporal models. STC and DET (1D and 2D) now always estimate the polynomial background first and keep it as deformation. With Estimate residual p",
+  "doi": "10.5281/zenodo.24730686",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 242,
+   "license": "gpl-3.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reproducibility package for When Precision Is Not Portable: Finite-Sample Release Certificates under Class-Conditional Scenario Mixtures",
+  "url": "https://zenodo.org/records/24730340",
+  "published": "2026-12-01",
+  "authors": [
+   "Oktenli, Burak"
+  ],
+  "summary": "Executable reproducibility package supporting the manuscript \"When Precision Is Not Portable: Finite-Sample Release Certificates under Class-Conditional Scenario Mixtures.\" The package contains Python source code, two controlled synthetic benchmarks, a retrospective analysis of 13,910 public laboratory chemical sensor measurements, finite-sample release certificates, class-conditional scenario mixture analyses, intersection–union and fixed-sequence testing procedures, self-normalized importance-weighted comparison methods, source-file-order block and stride sensitivity analyses, machine-readable numerical results, five scientific figures, and 222 automated verification assertions. The synthetic experiments evaluate 42 candidate decision rules across seven calibration scenarios and include 6,000 independent calibration repetitions in the second benchmark. The retrospective sensor benchmark uses the publicly available UCI Gas Sensor Array Drift Dataset. No new physical measurements or operational field experiments were conducted. The R3.1 numerical inversion procedure encloses the entire non-rejection set of the specified ratio-bound calculation. Formal finite-sample guarantees remai",
+  "doi": "10.5281/zenodo.24730340",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code, records and container images for: Not All Data Leaks Are Equal: Quantifying, Detecting and Repairing Evaluation Errors in EEG Machine Learning Pipelines.",
+  "url": "https://zenodo.org/records/24439257",
+  "published": "2026-12-01",
+  "authors": [
+   "Jovic, Alan",
+   "Kendjel, Saša"
+  ],
+  "summary": "Code, container images and stored records for the article \"Not All Data Leaks Are Equal: Quantifying, Detecting and Repairing Evaluation Errors in EEG Machine Learning Pipelines\" (S. Kendjel, M. Končar, A. Krstačić, A. Jović; submitted to IEEE Transactions on Biomedical Engineering). The archive contains the audit and repair code, the runtime tracer, the methodological phantom, the container recipe and lockfile, the detection benchmark, the pipelines generated by large language models with their seals, and the content-addressed records behind every value reported in the article and its supplement. Each record can be recomputed with one command (see README). The two EEG datasets used (OpenNeuro ds003478 v1.1.0 and the Mumtaz MDD dataset on figshare) are not redistributed and must be obtained from their original sources.",
+  "doi": "10.5281/zenodo.24439257",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Missing Diacritics in User-Generated Text: code, split identifiers and results",
+  "url": "https://zenodo.org/records/24730444",
+  "published": "2026-12-01",
+  "authors": [
+   "Albayrak, Ümit"
+  ],
+  "summary": "Code, hashed split identifiers and text-free results (scores and per-item predictions) for the article (submitted to IEEE Access) 'Missing Diacritics in User-Generated Text: A Cross-Lingual Robustness Study of Multilingual Sentiment Classifiers and Low-Cost Remedies'. The analysis scripts rebuild every table, figure and number of the article and its supplement from the stored predictions. No corpus text is redistributed; the benchmark corpora are obtained from their original sources. Code: MIT License; derived results: CC BY 4.0 (see README).",
+  "doi": "10.5281/zenodo.24730444",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 2,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "RefCMOP: reference fronts and decision vectors for real-world and realistic constrained multi-objective optimization problems",
+  "url": "https://zenodo.org/records/24729736",
+  "published": "2026-12-01",
+  "authors": [
+   "R. Uribe, Nicolás",
+   "Molina Pérez, Daniel",
+   "Nebro, Antonio J.",
+   "Del Ser, Javier",
+   "Coello Coello, Carlos A"
+  ],
+  "summary": "Reference front approximations for 105 constrained multi-objective benchmark problems: the eight problems of the CRE suite, 49 of the 50 problems of the real-world constrained suite of the CEC 2021 competition (RCM01&ndash;RCM50 without RCM17) and 48 constrained problems of the human-powered aircraft design benchmark HPA. For each problem, the record gives its reference front, a sample of up to 100 points of the front with their decision variables, the union of all the feasible non-dominated solutions found, a sample of random solutions and a row of metadata: dimensions, ideal and nadir points, normalized hypervolume, stability across seeds, feasible rate, constraint-violation normalization and constraint descriptors. The fronts were computed with VAMOS, and independent implementations of the reference code of each suite re-evaluate every sample point. README.md describes every file; the folders are zip archives that unpack into the files listed in MANIFEST.sha256.",
+  "doi": "10.5281/zenodo.24729736",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 36,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Synthetic versus Physical Non-IID Benchmark Fidelity in Federated Energy Forecasting — Reproducibility Package",
+  "url": "https://zenodo.org/records/24729688",
+  "published": "2026-12-01",
+  "authors": [
+   "dpereira-silvas"
+  ],
+  "summary": "Initial publication release accompanying the article &quot;Synthetic versus Physical Non-IID Benchmark Fidelity in Federated Energy Forecasting&quot;. Includes the experimental benchmark implementation, configurations, analysis scripts, and reproducibility package.",
+  "doi": "10.5281/zenodo.24729688",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and Data for Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth",
+  "url": "https://zenodo.org/records/24729533",
+  "published": "2026-12-01",
+  "authors": [
+   "Mikhaiel, Anthony",
+   "Ghadafi, Essam"
+  ],
+  "summary": "Code, benchmark data, scaling calculations and SQL queries accompanying the paper &quot;Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth&quot; by Anthony Mikhaiel and Essam Ghadafi (arXiv:2611.34229).",
+  "doi": "10.5281/zenodo.24729533",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Geopolitical and Macro-Financial Risk Repricing in Credit Default Swap Markets in 2026: A Descriptive Comparison of Sovereign, Banking and Corporate Segments",
+  "url": "https://zenodo.org/records/24728954",
+  "published": "2026-12-01",
+  "authors": [
+   "NADIR, OUMAYMA"
+  ],
+  "summary": "R&eacute;sum&eacute; Les recherches sur le risque g&eacute;opolitique expliquent des composantes importantes du prix du cr&eacute;dit souverain, bancaire et des entreprises. Toutefois, l&rsquo;h&eacute;t&eacute;rog&eacute;n&eacute;it&eacute; des rapports de march&eacute; complique la comparaison des observations entre segments. Cet article examine comment les observations publi&eacute;es en 2026 sur les contrats d&rsquo;&eacute;change sur risque de cr&eacute;dit (CDS) diff&egrave;rent entre certains &eacute;metteurs souverains du Moyen-Orient, des indices bancaires europ&eacute;ens et des entreprises li&eacute;es aux technologies, et quelles conclusions demeurent fond&eacute;es lorsque les diff&eacute;rences de dates, de contrats et de qualit&eacute; de mesure sont prises en compte. Trois propositions descriptives portent sur la dispersion souveraine, la s&eacute;niorit&eacute; bancaire et l&rsquo;&eacute;largissement des spreads d&rsquo;entreprises relativement &agrave; un indice de r&eacute;f&eacute;rence. La m&eacute;thode consiste en une analyse comparative descriptive multi-sources, sans &eacute;tude &eacute;v&eacute;nementielle &eacute;conom&eacute;trique. Elle distingue l&rs",
+  "doi": "10.5281/zenodo.24728954",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "lshpaner/svdynamics: svdynamics v0.0.1a5",
+  "url": "https://zenodo.org/records/24729074",
+  "published": "2026-12-01",
+  "authors": [
+   "Leon Shpaner"
+  ],
+  "summary": "&lt;html&gt; &lt;body&gt; &lt;!--StartFragment--&gt;&lt;h2&gt;&lt;span&gt;What's New&lt;/span&gt;&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;Introduced native feature-group kernel support through the optional &lt;/span&gt;&lt;code&gt;&lt;span&gt;features&lt;/span&gt;&lt;/code&gt;&lt;span&gt; parameter.&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;Enabled feature-specific kernel composition across &lt;/span&gt;&lt;code&gt;&lt;span&gt;CompositeKernel&lt;/span&gt;&lt;/code&gt;&lt;span&gt;, &lt;/span&gt;&lt;code&gt;&lt;span&gt;AdaptiveCompositeKernel&lt;/span&gt;&lt;/code&gt;&lt;span&gt;, and &lt;/span&gt;&lt;code&gt;&lt;span&gt;DomainAdaptiveCompositeKernel&lt;/span&gt;&lt;/code&gt;&lt;span&gt;.&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;Preserved backward compatibility with existing kernel specifications.&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;Added validation for feature indices and overlapping feature groups.&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;&lt;span&gt;Experimental Benchmark&lt;/span&gt;&lt;/h2&gt;&lt;p&gt;&lt;span&gt;Added a reproducible synthetic domain-generalization benchmark across 2",
+  "doi": "10.5281/zenodo.24729074",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 27,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linear-time discovery-matrix rows for every fixed product order",
+  "url": "https://zenodo.org/records/24727669",
+  "published": "2026-12-01",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Unrefereed research candidate; follow-up to the Evidence Press release Linear-time rows for quadratic e-value discovery matrices (doi:10.5281/zenodo.24264048). Vovk and Wang's discovery matrices report, for every cut-off at once, how many of the most promising hypotheses in a large study are supported as real discoveries by e-values. When independent or sequential e-values are merged by averaging products of n of them (the elementary symmetric mean U n ), the best known algorithm needed O(K 2 ) operations per row for K hypotheses, and Vovk and Wang asked whether O(K) is possible. The earlier release answered this for n = 2 and for mixtures of a constant, U 1 and U 2 , and reduced higher orders to an unproved chord inequality for positive inputs. Results. For every fixed order n, a row costs O(nK) arithmetic operations and the whole matrix O(nK 2 ), for all nonnegative inputs, zeros and infinite e-values included, with no conjecture needed. The key result is a degree-crossing theorem: inserting values between the upper and lower parts of a list cannot lower U n while raising U n&minus;1 , provided the upper part has at least n&minus;1 entries; this threshold is sharp. The proof diff",
+  "doi": "10.5281/zenodo.24727669",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 4,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "🔥Le plafond n'est pas celui de l'intelligence, mais celui de son architecture🔥",
+  "url": "https://zenodo.org/records/24727851",
+  "published": "2026-12-01",
+  "authors": [
+   "FRADIER, Kevin"
+  ],
+  "summary": "Le plafond n'est pas celui de l'intelligence, mais celui de son architecture Authors/Creators FRADIER, Kevin ** Description 🔥🎄🔥Le plafond n'est pas celui de l'intelligence, mais celui de son architecture R&eacute;ponse &agrave; &laquo; Une intelligence infinie : pourquoi le grand r&ecirc;ve de la Silicon Valley de superintelligence artificielle se heurte aux lois de la physique &raquo; (Jean-Claude Heudin, Futura Sciences, 29 novembre 2026) La th&egrave;se que je d&eacute;fends L'article pose une conclusion juste sur une question mal pos&eacute;e. Il est vrai qu'aucune machine n'&eacute;chappera aux lois de la physique : la calculabilit&eacute; a ses ind&eacute;cidables, l'&eacute;nergie a son co&ucirc;t, la mati&egrave;re a ses limites. Sur ce point, il n'y a rien &agrave; n&eacute;gocier, et je ne tenterai pas de le faire. Mais de ces limites l&eacute;gitimes, l'article tire une conclusion g&eacute;n&eacute;rale sur l'intelligence elle-m&ecirc;me. C'est l&agrave; que se trouve l'erreur. Ce que l'article mesure, ce sont les limites d'une famille d'architectures : des syst&egrave;mes qui produisent du raisonnement en effectuant toujours plus d'op&eacute;rations, sur toujours plus d",
+  "doi": "10.5281/zenodo.24727851",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "event",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sub-cell eigenmode descriptors for metamaterial homogenisation surrogates: code, descriptors, results and preprint",
+  "url": "https://zenodo.org/records/24727384",
+  "published": "2026-12-01",
+  "authors": [
+   "Mashiah, David"
+  ],
+  "summary": "Version 2.0.0. A substantial revision: recomputing every number on duplicate-free data removed the central claim of version 1. Please read this before citing either version. WHAT CHANGED. Version 1 was computed on a dataset later found to be 61.6% duplicated (and 92.3% duplicated at the 24x24 resolution at which the descriptors were computed). It reported that a three-number physical descriptor broadly outperformed a 2304-pixel surrogate, by +0.364 with a 100% win rate. On the corrected benchmark (MetaXFam-D, doi 10.5281/zenodo.22167146) that advantage is +0.045 under a random forest and absent on C11: the pixel baseline recovers from -0.008 to +0.37 on C22 once duplicates are removed. Duplication does not only inflate in-distribution scores, it depresses high-dimensional baselines on cross-family evaluation and so flatters low-dimensional competitors. WHAT VERSION 2 REPORTS. First, the evaluation protocol matters more than the model: the same surrogate at the same training size scores R2 between 0.90 and 0.96 under a random split and between -0.73 and +0.14 when whole topology families are held out, a gap of 0.58 to 1.63 across four stiffness components. Second, the descriptor's a",
+  "doi": "10.5281/zenodo.24727384",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 52,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Perfect In-Distribution Accuracy Does Not Imply Learned Physics: Measuring Cross-Family Generalization of Metamaterial Homogenization Surrogates",
+  "url": "https://zenodo.org/records/24727186",
+  "published": "2026-12-01",
+  "authors": [
+   "Mashiah, David"
+  ],
+  "summary": "Machine-learning surrogates for the effective elastic properties of mechanical metamaterials are almost always trained and evaluated within a single parametric family of unit-cell geometries, with the test set drawn from the same generator as the training set. Under this protocol reported accuracies are excellent and are frequently described as evidence of generalization. This work measures what that protocol does not: transfer to unit-cell topologies the surrogate has never seen. Using a homogenization engine written from scratch and validated against exact analytical results to 1e-15, six parametric design families are constructed - circular, square, elliptical and cross-shaped perforations, re-entrant honeycombs, and random strut lattices - and all are rejection-sampled into a common solid-fraction band [0.45, 0.75] so that cross-family comparison is not confounded by density. Effective stiffness is dominated by volume fraction, so without this control any failure would reflect density extrapolation, not topology. RESULTS (target C11, 48x48 grid, 750 cells per family, 4,500 total) &nbsp; Volume fraction only : R2 +0.559 in-distribution -&gt; -1.350 across families; 2.4x MAE incr",
+  "doi": "10.5281/zenodo.24727186",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 49,
+   "license": "cc-by-4.0"
+  }
  }
 ]
