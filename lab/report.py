@@ -140,6 +140,11 @@ def collect(lab: Lab, week: str) -> dict:
         if f.stem.removeprefix("backtest-") <= end.isoformat():
             backtest = json.loads(f.read_text(encoding="utf-8"))
             break
+    conj = None
+    for e in reversed(experiments):
+        if e.get("experiment") == "conjecture_search" and e.get("conjectures") is not None:
+            conj = e
+            break
     comp = competitors.compare(lab, end, records)
     opp = None
     for f in sorted((R / "opportunities").glob("*.json"), reverse=True):
@@ -155,7 +160,7 @@ def collect(lab: Lab, week: str) -> dict:
         if inw(_date(str(doc.get("created")))):
             proposals.append(doc)
     return {"week": week, "start": start, "end": end, "records": records, "experiments": experiments,
-            "gaps": gap_runs, "lbd_backtest": backtest,
+            "gaps": gap_runs, "lbd_backtest": backtest, "conjectures": conj,
             "competitors": comp, "opportunities": opp, "proposals": proposals, "stats": stats.all_groups(lab),
             "discoveries": sorted(p.name for p in (R / "discoveries").glob("*.md")),
             "failed": failed, "scans": scans, "runs": runs, "hypotheses": hyps,
@@ -222,6 +227,16 @@ def render(lab: Lab, c: dict, top: int = 10) -> str:
               "| Kesim | Taban | " + " | ".join(names) + " |", "|---|---|" + "---|" * len(names)]
         for r in bt:
             L.append(f"| {r['cutoff']} | {r['base_rate']:.4f} | " + " | ".join(f"{r['methods'].get(n, 0):.2f}" for n in names) + " |")
+        L.append("")
+
+    conj = c.get("conjectures")
+    if conj:
+        L += [f"## Sayısal varsayımlar (sınıf C) — {conj['id']}", "",
+              f"Taranan kesir: {conj['metrics'].get('pcfs_scanned')} · ≥30 basamak doğrulanan: "
+              f"{conj['metrics'].get('confirmed_30_digits')} · yeniliği bilinmeyen: {conj['metrics'].get('unknown_novelty', '-')}", "",
+              "| Kesir | Değer | Basamak | Bilinenlik |", "|---|---|---|---|"]
+        for x in conj.get("conjectures", [])[:15]:
+            L.append(f"| {_cell(x['formula'])} | {_cell(x['value'])} | {x['digits_matched']} | {_cell(x['novelty'])} |")
         L.append("")
 
     L += ["## Rakip ve alternatif teknolojiler (ölçülen veri)", ""]

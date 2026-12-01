@@ -143,6 +143,14 @@ OpenSTA/PNR akışında yapılır; bu laboratuvarın deney motoru o araçları �
   raporda "Keşif üretimi" bölümü. Strateji ve ölçütler: `docs/KESIF.md`.
 - OpenAlex kullanım bazlı fiyatlandırmaya geçti; anahtarsız → ücret mümkün değil (LIMITLER.md).
 
+## 2026-12-01 — Mekanizma 2 (sayısal varsayım) ve OpenAlex anahtarı
+
+- `conjecture_search` izinli deney (mathematical-discovery): 52.752 kesir / ~6 sn; 8 formül ≥ 70 basamak; hepsi büyük
+  olasılıkla bilinen (π, ln 2, ln 3 klasik; Catalan 3n²+3n+1 / −2n⁴ → 1/(2G), Ramanujan Machine 2021 ailesi). Mekanizma
+  doğrulandı, yeni varsayım yok. Periyodik kesir → ikinci derece irrasyonel (Euler/Lagrange) ve (c·a, c²·b) eşdeğerleri
+  otomatik elenir. Raporda "Sayısal varsayımlar" bölümü.
+- OpenAlex: isteğe bağlı ücretsiz anahtar (`OPENALEX_API_KEY` secret) desteği; sahibe kurulum adımları KURULUM §6.
+
 ## Sıradaki işler (sırayla)
 0. **Önce (sahibin onayı, 30 Kasım 23:22):** Virtual Chip tam çip kritik yol teşhisi. Kaynak: ai-saasavran
    `tartisma` dalı, `tartisma/sonuc/2026-11-28-1048-sha-256d-madenci-pipeline-inda-intel-tur.md` (Gemini hakem kararı).
@@ -155,7 +163,7 @@ OpenSTA/PNR akışında yapılır; bu laboratuvarın deney motoru o araçları �
    - US10755242 "ertelenmiş A" metni doğrulanamadı (sınıf D); patent metni istek dalıyla alınırsa kontrol et.
 1. **Keşif motoru:** (a) H-future-technologies-001 için gözlenen 5 eseri istek dalıyla al, eş anlamlılarla (ör. "lithium-sulfur
    capacitor") yeniden say → boşluk gerçek mi? (b) `gaps` için geriye dönük test: `publication_year` sınırlı `group_by` ile
-   2018'e kadar boşluk say, sonra kapanıp kapanmadığını ölç (yöntemin keşif gücü). (c) Mekanizma 2: sayısal varsayım arama.
+   2018'e kadar boşluk say, sonra kapanıp kapanmadığını ölç (yöntemin keşif gücü). (c) Mekanizma 2'yi Ramanujan Machine'in taramadığı uzaylara genişlet (ζ(5), Γ(1/4), karma sabitler; b(n) = s·nᵏ·(n+t)ᵐ) ve bulunanları literatürde kontrol et (istek dalı).
 2. Önerilerden (research/proposals/) gerçekten ölçülebilir olanı seç: yeni deney modülü (PR) → ilk `novelty: new` adayı.
    Aday yön (sınıf D): H-virtual-chip-002 — tur + takvim kelimesi başına iş birimi modeliyle Virtual Chip enerji tahmini.
 3. Pay (share) hedefi için erken red: `H7 < T` koşulunda 61. turda karar (elde/taşma analizi) — önce Lean'de ifade et.

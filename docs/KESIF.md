@@ -18,7 +18,7 @@ Projeler (`projects/*.yaml`) yalnızca hangi literatürün izleneceğini ve sonu
 | # | Mekanizma | Ne üretir | Doğrulama | Durum |
 |---|---|---|---|---|
 | 1 | **Literatür tabanlı keşif (Swanson ABC)**: A–B ve B–C birlikte anılıyor ama A–C hiç anılmıyorsa A–C bağlantısı önerilir | Alanlar arası yeni bağlantı hipotezleri (sınıf E) | **Geriye dönük test**: belirli bir tarihe kadarki kayıtlarla tahmin et, sonraki kayıtlarda gerçekleşme oranını rastgele tahminle karşılaştır | `lab/lbd.py` (yöntem karşılaştırması) + **`lab/gaps.py` (küresel boşluk madenciliği)** — ilk sonuçlar aşağıda |
-| 2 | **Sayısal varsayım arama** (Ramanujan Machine yaklaşımı): tam sayı katsayılı sürekli kesirleri tarayıp sınırlarını bilinen sabitlerle eşleştirmek | Matematiksel varsayımlar (sınıf C: sayısal kanıt) | 50+ basamak hassasiyet, rastlantı olasılığı hesabı; ispatlanabilenler Lean'e | sırada |
+| 2 | **Sayısal varsayım arama** (Ramanujan Machine yaklaşımı): tam sayı katsayılı sürekli kesirleri tarayıp sınırlarını bilinen sabitlerle eşleştirmek | Matematiksel varsayımlar (sınıf C: sayısal kanıt) | 50+ basamak hassasiyet, rastlantı olasılığı hesabı; ispatlanabilenler Lean'e | **`conjecture_search` deneyi** (izinli) |
 | 3 | Program/algoritma arama (FunSearch benzeri, LLM'siz): kesin değerlendiricisi olan problemlerde evrimsel arama | Yeni sezgisel yöntemler / sınırlar | Bilinen en iyi değerle karşılaştırma | sırada |
 | 4 | Çelişki tespiti: aynı yöntem için literatürde birbiriyle çelişen nicel iddialar | "Hangisi doğru?" deney önerileri | Bağımsız ölçüm | sırada |
 | 5 | Projeler arası aktarım: bir projedeki tekniğin diğerinin probleminde hiç denenmemiş olması | Aktarım hipotezleri | Deney önerisi → ölçüm | sırada |
@@ -46,3 +46,11 @@ Bu koşullar sağlanmadan hiçbir sonuç keşif olarak raporlanmaz.
   `research/hypotheses/future-technologies/H-future-technologies-001-*.yaml` (taslak, sınıf E).
 - Bu laboratuvar kimyasal deney yapamaz: bu tür hipotezlerde rolü **hipotezi bulmak, gerekçelendirmek ve
   yapaylık kontrolünü yapmaktır**; ölçülebilir olanlar (algoritma, matematik) burada denenir.
+
+## Mekanizma 2 — ilk ölçüm (2026-12-01)
+
+`conjecture_search` (saf Python, ~6 sn): 52.752 polinom sürekli kesir; 8 formül ≥ 70 basamakla doğrulandı.
+Hepsi **büyük olasılıkla bilinen**: π, ln 2, ln 3 için klasik Euler/Gauss tipi kesirler ve Catalan sabiti için
+a(n) = 3n² + 3n + 1, b(n) = −2n⁴ → 1/(2G) (Ramanujan Machine, Nature 2021 ailesi). Yöntem doğrulandı (2021'de
+"yeni" sayılan türden bir sonucu sıfır bütçeyle yeniden buldu); **yeni varsayım henüz yok.** Sıradaki: Ramanujan
+Machine'in taramadığı uzaylar (ör. ζ(5), Γ(1/4), log(2)·π birleşimleri, b(n) = s·nᵏ·(n+t)ᵐ), literatür kontrolü.
