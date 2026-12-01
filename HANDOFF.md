@@ -160,13 +160,48 @@ OpenSTA/PNR akışında yapılır; bu laboratuvarın deney motoru o araçları �
   p ≈ 0,05–0,09). `gaps.text_check`: kardeş tabanı + Poisson. Analiz: `research/failed-attempts/ANALIZ-20261201-gaps-*`.
   Yeni çalıştırma (6 alan): 5 "kardeşlerine göre anlamlı az çalışılmış" aday; en makulü perovskit ↔ organik PV kavramları.
 
+## 2026-12-01 — HANDOFF B, C, A tamamlandı (Claude Code, dal `ccr-116527bf-cgc70i`)
+
+**B. Formül avı genişletmesi (PR #21, birleşti).** `conjecture_search`: 32 sabit (ζ(5), Γ(1/4), Gauss G, lemniskat ϖ,
+karma çarpım/oranlar), yeni uzaylar `shifted` b(n) = s·nᵏ·(c·n+t)ᵐ ve `symmetric` a(n) = (2n+1)·Q(n(n+1)); iki sabitli
+karma eşleşme (LLL); eşdeğerlik indirgemesi; uzay başına zorunlu kontrol formülü (4/π, Apéry, RM ζ(5)).
+**Otomatik literatür kontrolü:** `lab/pcf_literature.py` — H. Cohen, *Continued Fractions of Polynomial Type*
+(arXiv:2607.06581, 2026) sözlüğünden 1669 girdi (`research/literature/cohen-2026-pcf-index.json`, metin çalıştırılmaz).
+`python -m lab conjectures run --profile all|<ad>` / `conjectures check --id all`. 4 profil, 2,74 milyon kesir:
+- ζ(5) için yeni formül yok (B, olumsuz). Tek eşleşme RM'nin bilinen 64/v = 64ζ(5)+176ζ(3)−273 formülü.
+- 101 formülün 96'sı sözlükte ya da klasik, 3'ü eşdeğerlik dönüşümü; **2 aday** (e ile; sınıf C sayısal 70 basamak,
+  yenilik E) sözlükte yok. Lemniskat adayı geniş ızgarada ₂F₁ ailesinin özel hali çıktı (bilinen).
+- Analiz: `research/failed-attempts/ANALIZ-20261201-conjecture-zeta5-genis-uzay.md`.
+
+**C. Boşluk motoru geriye dönük testi.** `python -m lab gaps --backtest` (`lab/gaps.py: backtest_seed`): ağ yalnız
+≤2018 verisiyle, 2019–2025'te ölçüm; 5 grup (boşluk, yol, rastgele, popüler, başlangıç sayısı eşleştirilmiş).
+18 tohum × 8 çift: boşluk çiftleri rastgeleden biraz hızlı büyüdü (ln +0,23, p = 0,068; eşleştirilmiş tabana göre
+p = 0,088; ivmelenme %23,6 vs %16,7) ama **anlamlı değil**, kalibre öngörüye ulaşma oranı rastgeleden düşük.
+Sınıf B: zayıf sinyal → boşluklar keşif kanıtı değil, araştırma sorusu (E). `research/gaps/backtest-2018-all.json`
+(birikimli; `weekly-report` haftada 1 tohum ekler). Analiz: `research/failed-attempts/ANALIZ-20261201-gaps-geriye-donuk-test.md`.
+
+**A. Mobil kontrol paneli.** `site/` (statik PWA: manifest, servis çalışanı, simgeler; ana ekrana eklenir),
+`lab/dashboard.py` → `dashboard.json` (`python -m lab dashboard`), `.github/workflows/pages.yml` (main'e push ve
+daily-research/weekly-report/experiment-runner/istek bittiğinde; repoya commit atmaz, Pages yapıtı yükler).
+Adres: https://ramazannsavrann-jpg.github.io/savran-autonomous-discovery-lab/ — sekmeler: Özet (şu an çalışan iş
+canlı GitHub API'den, sıradaki işler bu dosyadan), Tarama, Keşif (hipotez/boşluk/formül), Deney, İşler, Rapor.
+Güvenlik: `security_check.py`'ye **tek dar istisna** — yalnız `pages.yml`, yalnız `pages: write` + `id-token: write`
+(contents read), yalnız resmî Pages action'ları; testlerle sınırları denetleniyor. Playwright (Pixel 7) ile yerelde
+denendi: taşma yok, JS hatası yok, manifest + servis çalışanı kayıtlı.
+
+Doğrulama: `python -m pytest -q` → 220 passed · `python scripts/security_check.py` temiz.
+
 ## Sıradaki işler (sırayla)
-**A. (Sahibin isteği, 2026-12-01) Mobil kontrol paneli:** sahip telefondan laboratuvarın ne üzerinde çalıştığını,
-araştırmaları, hipotezleri, boşlukları, varsayımları, deneyleri, workflow durumunu ve haftalık raporu görebilmeli.
-Sıfır bütçe: GitHub Pages üzerinde statik PWA (ana ekrana eklenebilir); veri `research/` + `reports/` JSON/MD'den,
-Actions'ın ürettiği `dashboard.json` ile (kod `site/` altında, veri commit'i yine bot). Önce B ve C'deki işleri bitir.
-**B.** Formül avını taranmamış uzaylara genişlet (ζ(5), Γ(1/4), karma sabitler; b(n) = s·nᵏ·(n+t)ᵐ) + literatür kontrolü.
-**C.** `gaps` geriye dönük test: 2018'e kadarki veriyle boşluk bul, sonra kapanıp kapanmadığını ölç.
+1. **Panelin canlı olduğunu doğrula:** `pages` workflow'u main'de çalıştı mı, adres açılıyor mu? Pages ilk kez
+   `configure-pages enablement` ile açılır; GITHUB_TOKEN yetmezse tek engel "Settings → Pages → Source: GitHub Actions"
+   (sahibin tek dokunuşu). Sonucu buraya yaz.
+2. **C devamı:** boşluk motorunu iyileştir ve aynı çerçeveyle yeniden test et: (a) genç tohumları dışla (2018'de
+   < 5 yaş), (b) `text_check` tabanlı metin boşluğunu geriye dönük test et (H-C1), (c) grup başına çift sayısını artır.
+   Ölçüt: eşleştirilmiş tabana göre p < 0,01 olmadan boşluklar "öngörü" diye sunulmaz.
+3. **B devamı:** yavaş yakınsayan kesirler için Richardson/Bauer–Muir hızlandırma (Γ(1/4), Γ(1/3) uzaylarına giriş);
+   karma tabanı {1, ζ(3), ζ(5), π², π⁴}'e genişlet; 2 e-adayını Bauer–Muir ile ₁F₁'e indirmeyi dene.
+
+Önceki liste (sürüyor; madde 1 tamamlandı):
 0. **Önce (sahibin onayı, 30 Kasım 23:22):** Virtual Chip tam çip kritik yol teşhisi. Kaynak: ai-saasavran
    `tartisma` dalı, `tartisma/sonuc/2026-11-28-1048-sha-256d-madenci-pipeline-inda-intel-tur.md` (Gemini hakem kararı).
    Soru: DA=1/DA=3 tur düzleştirmesi 4 aşamalı dilimde gecikmeyi −%22–24 düşürüyor ama tam madencide alan başına hız
@@ -176,8 +211,7 @@ Actions'ın ürettiği `dashboard.json` ile (kod `site/` altında, veri commit'i
    - Adım 2: yalnız bundan sonra DA=3 ve DA=1 aynı PNR ayarları ve birden fazla tohumla (ortanca + aralık).
    - Kabul eşiği (değişmedi): PNR fmax ≥ +%8, alan başına hız ≥ +%5, döngü başına enerji ≤ +%5.
    - US10755242 "ertelenmiş A" metni doğrulanamadı (sınıf D); patent metni istek dalıyla alınırsa kontrol et.
-1. **Keşif motoru:** (a) ✓ yapıldı (çürütüldü). (b) `gaps` için geriye dönük test: `publication_year` sınırlı `group_by` ile
-   2018'e kadar boşluk say, sonra kapanıp kapanmadığını ölç (yöntemin keşif gücü). (c) Mekanizma 2'yi Ramanujan Machine'in taramadığı uzaylara genişlet (ζ(5), Γ(1/4), karma sabitler; b(n) = s·nᵏ·(n+t)ᵐ) ve bulunanları literatürde kontrol et (istek dalı).
+1. ✓ **Keşif motoru:** (a) çürütüldü, (b) geriye dönük test ve (c) formül avı genişletmesi 2026-12-01 yapıldı (yukarıda).
 2. Önerilerden (research/proposals/) gerçekten ölçülebilir olanı seç: yeni deney modülü (PR) → ilk `novelty: new` adayı.
    Aday yön (sınıf D): H-virtual-chip-002 — tur + takvim kelimesi başına iş birimi modeliyle Virtual Chip enerji tahmini.
 3. Pay (share) hedefi için erken red: `H7 < T` koşulunda 61. turda karar (elde/taşma analizi) — önce Lean'de ifade et.

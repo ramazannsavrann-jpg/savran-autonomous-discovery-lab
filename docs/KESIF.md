@@ -61,6 +61,6 @@ Machine'in taramadığı uzaylar (ör. ζ(5), Γ(1/4), log(2)·π birleşimleri,
 Yeni: ζ(5), Γ(1/4), Gauss/lemniskat ve karma çarpım sabitleri; b(n) = s·nᵏ·(c·n+t)ᵐ ve Apéry tipi simetrik uzay;
 iki sabitli karma eşleşme (LLL); eşdeğerlik indirgemesi; **Cohen 2026 PCF sözlüğüyle otomatik kuyruk karşılaştırması**
 (`lab/pcf_literature.py`, `python -m lab conjectures check`).
-Sonuç: ζ(5) için yeni formül yok (olumsuz, ölçülmüş); 101 doğrulanmış formülün 95'i sözlükte ya da açıkça klasik,
-3'ü bilinen formun eşdeğerlik dönüşümü, **3 aday** sözlükte bulunamadı (sınıf C sayısal, yenilik E; büyük olasılıkla
-₁F₁/₂F₁ ailelerinin özel halleri). Ayrıntı: `research/failed-attempts/ANALIZ-20261201-conjecture-zeta5-genis-uzay.md`.
+Sonuç: ζ(5) için yeni formül yok (olumsuz, ölçülmüş); 101 doğrulanmış formülün 96'sı sözlükte ya da açıkça klasik,
+3'ü bilinen formun eşdeğerlik dönüşümü, **2 aday** (e ile ilgili) sözlükte bulunamadı (sınıf C sayısal, yenilik E;
+büyük olasılıkla ₁F₁ ailesinin dönüşümleri). Ayrıntı: `research/failed-attempts/ANALIZ-20261201-conjecture-zeta5-genis-uzay.md`.

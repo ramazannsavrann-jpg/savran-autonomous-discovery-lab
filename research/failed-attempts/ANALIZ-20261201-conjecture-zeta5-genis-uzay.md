@@ -21,7 +21,7 @@ Deneyler: `EXP-20261201-182945` (zeta5_mixed), `-183130` (zeta5_wide), `-183245`
 | zeta5_mixed | 115.248 | 1 | 1 | 0 | RM ζ(5) formülü yeniden bulundu ✓ |
 | zeta5_wide | 1.786.080 | 0 | 0 | 0 | — (kontrol yok) |
 | zeta3_symmetric | 159.720 | 3 | 3 | 0 | Apéry yeniden bulundu ✓ |
-| shifted_extended | 681.984 | 97 | 83 | 3 | 4/π ✓ |
+| shifted_extended | 681.984 | 97 | 84 | 2 | 4/π ✓ |
 
 - **ζ(5): yeni formül yok (B — gerçek deneyle ölçülmüş olumsuz sonuç).** Taranan uzayda (a = (2n+1)Q(n(n+1)),
   deg Q = 2, b = s·n¹⁰) tek eşleşme Ramanujan Machine'in bilinen
@@ -30,13 +30,15 @@ Deneyler: `EXP-20261201-182945` (zeta5_mixed), `-183130` (zeta5_wide), `-183245`
 - **ζ(3)**: 3 formül (Apéry 6/ζ(3), 8/(7ζ(3)), 12/(7ζ(3))) — üçü de sözlükte, bilinen.
 - **Γ(1/4) / Gauss / lemniskat**: a = 4n+3, b = −n(2n+1) → 2G/(2G−1) sözlükte (Γ(3/4)²/√(2π) girdisi), bilinen.
   a = 2n+5, b = 3n² → 3/(6 − π√3): sözlükte (π/√3 ailesi), bilinen.
-- **3 bilinmeyen aday (sınıf C: 68–70 basamak sayısal eşleşme; yenilik sınıf E: sözlükte yok ≠ yeni):**
+- **Lemniskat adayı bilinen çıktı:** a(n) = 4n + 5, b(n) = −n(2n+3) → 6/(4 − ϖ) ilk taramada "sözlükte yok"
+  görünüyordu; ızgara genişletilince Cohen'in c·₂F₁(a, a−½; c; z)/₂F₁(a, a+½; c+1; z) ailesinin z = ½,
+  (a, c) = (½, 5/4) özel hali olarak tanındı (3 değişkenli girdilerde ızgara artık tam).
+- **2 bilinmeyen aday (sınıf C: 70 basamak sayısal eşleşme; yenilik sınıf E: sözlükte yok ≠ yeni):**
   1. a(n) = n² + 4n + 3, b(n) = −n²(n+3) → 3e/(2e − 2)
-  2. a(n) = 4n + 5, b(n) = −n(2n+3) → 6/(4 − ϖ)  (ϖ lemniskat sabiti)
-  3. a(n) = n² + 4n + 5, b(n) = 2n(n+2)² → 1 − e²
-  Değerlendirme (D): deg(a)=1, deg(b)=2 kesirler kuramsal olarak ₂F₁ oranıdır; (2) büyük olasılıkla Gauss
-  ₂F₁ kesrinin sözlük ızgarasında olmayan bir parametre değeridir. (1) ve (3) e'nin ₁F₁ ailesine çok yakın
-  (aynı uzaydaki 4 komşusu sözlükte ₁F₁(a;b;z) olarak eşleşti). Yeni matematik iddiası **yapılmaz**.
+  2. a(n) = n² + 4n + 5, b(n) = 2n(n+2)² → 1 − e²
+  Değerlendirme (D): ikisi de e'nin ₁F₁ ailesine çok yakın (aynı uzaydaki 4 komşusu sözlükte ₁F₁(a;b;z) olarak
+  eşleşti; geniş ₁F₁/₂F₁ ızgarasında da eşleşmedi) — büyük olasılıkla bir Bauer–Muir dönüşümü. Yeni matematik
+  iddiası **yapılmaz**.
 
 ## Başarısızlıklar ve kör noktalar (öğrenilen)
 1. **İlk sürüm karma sabitleri göremiyordu**: RM ζ(5) formülü uzayda vardı ama tek sabitli Möbius eşleştirici

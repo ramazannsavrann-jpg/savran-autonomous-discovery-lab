@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="SAVRAN Autonomous Discovery Lab — mobil kontrol paneli">
+<meta name="robots" content="noindex">
+<title>SAVRAN Lab</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <img src="icons/icon-192.png" alt="" width="28" height="28">
+    <div><strong>SAVRAN Lab</strong><span id="updated" class="muted">yükleniyor…</span></div>
+  </div>
+  <button id="refresh" class="icon-btn" aria-label="Yenile">⟳</button>
+</header>
+
+<main id="view" tabindex="-1"><p class="muted pad">Veriler yükleniyor…</p></main>
+
+<nav class="tabs" id="tabs" aria-label="Bölümler">
+  <button data-tab="ozet" class="on"><span>◉</span>Özet</button>
+  <button data-tab="arastirma"><span>⌕</span>Tarama</button>
+  <button data-tab="kesif"><span>✦</span>Keşif</button>
+  <button data-tab="deney"><span>⚗</span>Deney</button>
+  <button data-tab="is"><span>⚙</span>İşler</button>
+  <button data-tab="rapor"><span>☰</span>Rapor</button>
+</nav>
+
+<div id="install" class="install" hidden>
+  <span>Ana ekrana ekle</span>
+  <button id="install-btn">Ekle</button>
+  <button id="install-x" class="icon-btn" aria-label="Kapat">×</button>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

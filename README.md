@@ -5,6 +5,7 @@ hizmet eden sıfır bütçeli araştırma, hipotez ve deney laboratuvarı.
 
 - Kurallar: `CLAUDE.md` · Devir / sıradaki işler: `HANDOFF.md`
 - Projeler: `projects/*.yaml` · Ayarlar, bütçe ve izinli deneyler: `config/lab.yaml`
+- **Mobil panel:** https://ramazannsavrann-jpg.github.io/savran-autonomous-discovery-lab/ (`site/`, `python -m lab dashboard`)
 - Araştırma hafızası: `research/` (inbox, hypotheses, experiments, results, discoveries, failed-attempts)
 
 **Amaç:** belirli bir alana bağlı olmadan **yeni hipotez ve keşif üretmek**: literatürde birbirine hiç
@@ -22,6 +23,9 @@ python -m lab projects                      # ayarları doğrula
 python -m lab scan                          # araştırma taraması
 python -m lab experiment run --scheduled    # izinli deneyler
 python -m lab report --previous             # haftalık rapor
+python -m lab conjectures run --profile all # formül avı + literatür kontrolü (Cohen 2026 sözlüğü)
+python -m lab gaps --backtest               # boşluk motorunun geriye dönük testi (kesim 2018)
+python -m lab dashboard --out _site/dashboard.json   # mobil panel verisi
 python scripts/security_check.py && python -m pytest -q
 ```
 

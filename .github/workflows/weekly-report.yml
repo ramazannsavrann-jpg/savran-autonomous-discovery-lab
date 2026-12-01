@@ -42,6 +42,7 @@ jobs:
           python -m lab lbd fetch || true
           python -m lab lbd backtest || true
           python -m lab conjectures check || true
+          timeout 180 python -m lab gaps --backtest || true   # haftada 1 tohum, kesim 2018 (birikimli)
       - name: Keşif kapısı
         run: python -m lab discoveries
       - name: Haftalık rapor

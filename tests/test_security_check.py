@@ -129,3 +129,24 @@ def test_main_exit_codes(repo, capsys):
     edit(repo / "config/lab.yaml", "paid_apis_allowed: false", "paid_apis_allowed: true")
     assert sc.main(["--root", str(repo)]) == 1
     assert "İHLAL" in capsys.readouterr().out
+
+
+PG = ".github/workflows/pages.yml"
+
+
+@pytest.mark.parametrize("f, old, new, expect", [
+    (PG, "  contents: read\n  pages: write", "  contents: write\n  pages: write", "geniş yetki"),
+    (PG, "  id-token: write\n", "  id-token: write\n  actions: write\n", "geniş yetki"),
+    (PG, "      - uses: actions/configure-pages@v5", "      - uses: someone/deploy@v1\n      - uses: actions/configure-pages@v5", "izinsiz action"),
+    (PG, "timeout-minutes: 5", "timeout-minutes: 20", "timeout-minutes"),
+])
+def test_pages_exception_is_narrow(repo, f, old, new, expect):
+    edit(repo / f, old, new)
+    v = violations(repo)
+    assert any(expect in x for x in v), v
+
+
+def test_pages_permissions_not_allowed_elsewhere(repo):
+    edit(repo / CI, "permissions:\n  contents: read\n", "permissions:\n  contents: read\n  pages: write\n  id-token: write\n")
+    v = violations(repo)
+    assert any("geniş yetki" in x for x in v), v

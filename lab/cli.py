@@ -325,6 +325,22 @@ def cmd_gaps(lab, a) -> int:
         print("HATA: tohum kavram yok (config discovery.gap_seeds)", file=sys.stderr)
         return 2
     client = Client(cfg.get("gap_max_requests", 150), 1.0, lab.budget["http_timeout_seconds"])
+    if a.backtest:
+        cut = a.cutoff or int(cfg.get("gap_backtest_cutoff", 2018))
+        bseeds = a.seed or _rotation(cfg.get("gap_seeds", []), cfg.get("gap_backtest_seeds_per_run", 1), dt.date.today())
+        out = gaps.run_backtest(lab, Client(cfg.get("gap_backtest_max_requests", 200), 1.0,
+                                            lab.budget["http_timeout_seconds"]), bseeds, cutoff=cut)
+        for e in out["errors"]:
+            print(f"HATA {e['seed']}: {e['error']}", file=sys.stderr)
+        print(f"Geriye dönük test (kesim {cut}, sonrası {cut + 1}–{out['post_end']}) · {out['requests']} istek · "
+              f"birikimli {out['cumulative_seeds']} tohum (sınıf B):")
+        for g, r in out["cumulative"].items():
+            print(f"  {g:8} çift {r['pairs']:3} · kapandı {r['closed']:3} ({r['closed_rate']}) · ivmelendi "
+                  f"{r['accelerated']:3} ({r['accelerated_rate']}) · ort. ln büyüme {r['mean_log_growth']} · "
+                  f"p(rastgeleden iyi: kapanma/ivme/büyüme) {r.get('p_vs_random_closed', '-')}/"
+                  f"{r.get('p_vs_random_accelerated', '-')}/{r.get('p_vs_random_growth', '-')}"
+                  + (f" · p(eşleştirilmiş tabandan iyi) {r['p_vs_matched_growth']}" if "p_vs_matched_growth" in r else ""))
+        return 1 if out["errors"] and not out["seeds"] else 0
     out = gaps.run(lab, client, seeds)
     for s in out["seeds"]:
         if "error" in s:
@@ -338,6 +354,15 @@ def cmd_gaps(lab, a) -> int:
         print(f"HATA {e['seed']}: {e['error']}", file=sys.stderr)
     print(f"{out['requests']} istek")
     return 1 if out["errors"] and not out["seeds"] else 0
+
+
+def cmd_dashboard(lab, a) -> int:
+    from lab import dashboard
+    out = Path(a.out) if a.out else lab.root / "_site" / "dashboard.json"
+    d = dashboard.write(lab, out)
+    print(f"{out} · {out.stat().st_size // 1024} KB · kayıt {d['totals']['records']} · deney {d['totals']['experiments']} · "
+          f"hipotez {d['totals']['hypotheses']}")
+    return 0
 
 
 def cmd_conjectures(lab, a) -> int:
@@ -512,7 +537,12 @@ def build_parser() -> argparse.ArgumentParser:
     sub.add_parser("openalex-status", help="OpenAlex anahtarı ve günlük bakiye").set_defaults(fn=cmd_openalex_status)
     gp = sub.add_parser("gaps", help="Küresel boşluk madenciliği")
     gp.add_argument("--seed", action="append", metavar="KAVRAM")
+    gp.add_argument("--backtest", action="store_true", help="geriye dönük test: kesime kadarki veriyle boşluk, sonra kapanma")
+    gp.add_argument("--cutoff", type=int, default=None, help="kesim yılı (varsayılan config: 2018)")
     gp.set_defaults(fn=cmd_gaps)
+    db = sub.add_parser("dashboard", help="Mobil panel verisi (dashboard.json)")
+    db.add_argument("--out", default=None, help="çıktı yolu (varsayılan _site/dashboard.json)")
+    db.set_defaults(fn=cmd_dashboard)
     cj = sub.add_parser("conjectures", help="Formül avı profilleri ve literatür kontrolü")
     cj.add_argument("conj_cmd", choices=["run", "check"])
     cj.add_argument("--profile", default=None, help="profil adı ya da 'all'")

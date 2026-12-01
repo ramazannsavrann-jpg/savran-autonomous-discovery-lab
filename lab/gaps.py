@@ -237,3 +237,167 @@ def run(lab: Lab, client, seeds: list[str], m: int = 10, verify: int = 15, today
     (d / f"{today.isoformat()}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n",
                                                  encoding="utf-8")
     return out
+
+
+# --- Geriye dönük test (HANDOFF C): kesim yılına kadarki veriyle boşluk bul, sonra kapanıp kapanmadığını ölç -------
+def fisher_greater(a: int, b: int, c: int, d: int) -> float:
+    """Tek yönlü Fisher kesin testi: [[a, b], [c, d]] tablosunda a'nın bu kadar büyük olma olasılığı."""
+    n1, n2, k = a + b, c + d, a + c
+    tot = math.comb(n1 + n2, k)
+    return min(1.0, sum(math.comb(n1, i) * math.comb(n2, k - i) for i in range(a, min(n1, k) + 1)) / tot) if tot else 1.0
+
+
+def backtest_seed(oa: OA, seed: str, cutoff: int = 2018, post_end: int = 2025, m: int = 10, pool: int = 40,
+                  k: int = 8, rng_seed: int = 0) -> dict:
+    """Kesim yılına (dahil) kadarki ağla aday C'leri puanla; dört grubu (boşluk oranı, yol puanı, rastgele,
+    popülerlik) aynı ölçütle karşılaştır: kesimden SONRAKİ yıllarda A–C birlikte geçme oranı, kesim öncesi
+    öngörülen orana ulaştı mı ("kapandı")? Ayrıca kendi geçmiş hızına göre ivmelenme (≥3×) ölçülür.
+    Sızıntı önlemi: aday seçimi ve puanlar yalnız publication_year ≤ cutoff verisiyle yapılır."""
+    import random
+    a = oa.resolve(seed)
+    if not a:
+        return {"seed": seed, "error": "kavram bulunamadı"}
+    pre_f, post_f = f"publication_year:<{cutoff + 1}", f"publication_year:{cutoff + 1}-{post_end}"
+    n_a, nb_a = oa.neighbors(a["id"], until_year=cutoff)
+    if not n_a or not nb_a:
+        return {"seed": seed, "error": "kesim öncesi komşu yok"}
+    n_a_post = oa.count(f"keywords.id:keywords/{a['id']},{post_f}")
+    bs = sorted(nb_a, key=lambda b: -nb_a[b]["co"])[:m]
+    walk: dict[str, dict] = {}
+    for b in bs:
+        n_b, nb_b = oa.neighbors(b, until_year=cutoff)
+        if not n_b:
+            continue
+        p_ba = nb_a[b]["co"] / n_a
+        for c, v in nb_b.items():
+            if c == a["id"] or c in nb_a:
+                continue
+            e = walk.setdefault(c, {"name": v["name"], "score": 0.0, "pop": 0})
+            e["score"] += p_ba * v["co"] / n_b
+            e["pop"] += v["co"]
+    cand = sorted(walk, key=lambda c: -walk[c]["score"])[:pool]
+    for c in cand:
+        e = walk[c]
+        e["pre"] = oa.count(f"keywords.id:keywords/{a['id']},keywords.id:keywords/{c},{pre_f}")
+        e["pred"] = n_a * e["score"]
+        e["gap_ratio"] = (e["pred"] + 1) / (e["pre"] + 1)
+    # Kalibrasyon (yalnız kesim öncesi veriyle): yol öngörüsü gerçek oranları sistematik abartır (ölçüldü ~30×).
+    ratios = sorted((walk[c]["pre"] / n_a) / walk[c]["score"] for c in cand if walk[c]["score"] > 0)
+    kappa = ratios[len(ratios) // 2] if ratios else 1.0
+    rnd = random.Random(f"{seed}:{cutoff}:{rng_seed}")
+    groups = {
+        "gap": sorted(cand, key=lambda c: -walk[c]["gap_ratio"])[:k],
+        "path": cand[:k],
+        "random": rnd.sample(cand, min(k, len(cand))),
+        "popular": sorted(cand, key=lambda c: -walk[c]["pop"])[:k],
+    }
+    # Eşleştirilmiş taban: her boşluk çiftine kesim öncesi sayısı (pre) en yakın, boşluk grubunda olmayan aday
+    # (düşük başlangıç sayısının "ortalamaya dönüş" büyümesini ayırmak için)
+    rest = [c for c in cand if c not in groups["gap"]]
+    rnd.shuffle(rest)
+    matched = []
+    for c in groups["gap"]:
+        if not rest:
+            break
+        best = min(rest, key=lambda x: abs(math.log(walk[x]["pre"] + 1) - math.log(walk[c]["pre"] + 1)))
+        matched.append(best)
+        rest.remove(best)
+    groups["matched"] = matched
+    rows = {}
+    for c in {c for g in groups.values() for c in g}:
+        e = walk[c]
+        post = oa.count(f"keywords.id:keywords/{a['id']},keywords.id:keywords/{c},{post_f}")
+        pred_rate = e["score"] * kappa                  # kalibre öngörülen birlikte anılma oranı (A eseri başına)
+        post_rate = post / n_a_post if n_a_post else 0.0
+        own_rate = e["pre"] / n_a                       # kendi geçmiş hızı
+        log_growth = math.log((post + 1) / max(n_a_post, 1)) - math.log((e["pre"] + 1) / n_a)
+        rows[c] = {"c": e["name"], "pre": e["pre"], "post": post, "pred_pre": round(e["pred"], 1),
+                   "gap_ratio": round(e["gap_ratio"], 2), "path_score": round(e["score"], 5), "pop": e["pop"],
+                   "post_rate": round(post_rate, 6), "pred_rate": round(pred_rate, 6),
+                   "log_growth": round(log_growth, 4),
+                   "closed": bool(post_rate >= 0.5 * pred_rate and post >= 5 and pred_rate > own_rate),
+                   "accelerated": bool(post >= 5 and log_growth >= math.log(2))}
+    return {"seed": seed, "a": a, "cutoff": cutoff, "post_end": post_end, "n_a_pre": n_a, "n_a_post": n_a_post,
+            "kappa": round(kappa, 5),
+            "pool": len(cand), "groups": {g: [rows[c] for c in ids] for g, ids in groups.items()}}
+
+
+def perm_test_mean(x: list[float], y: list[float], n: int = 5000, seed: int = 0) -> float:
+    """Tek yönlü permütasyon testi: ort(x) − ort(y) bu kadar büyük mü? (kütüphanesiz)"""
+    import random
+    if not x or not y:
+        return 1.0
+    obs = sum(x) / len(x) - sum(y) / len(y)
+    allv, nx, r, hit = x + y, len(x), random.Random(seed), 0
+    for _ in range(n):
+        r.shuffle(allv)
+        if sum(allv[:nx]) / nx - sum(allv[nx:]) / (len(allv) - nx) >= obs - 1e-12:
+            hit += 1
+    return (hit + 1) / (n + 1)
+
+
+def summarize_backtest(results: list[dict]) -> dict:
+    out = {}
+    for g in ("gap", "path", "random", "popular", "matched"):
+        rows = [r for s in results if "groups" in s for r in s["groups"].get(g, [])]
+        n = len(rows)
+        closed = sum(r["closed"] for r in rows)
+        acc = sum(r["accelerated"] for r in rows)
+        out[g] = {"pairs": n, "closed": closed, "closed_rate": round(closed / n, 3) if n else None,
+                  "accelerated": acc, "accelerated_rate": round(acc / n, 3) if n else None,
+                  "median_post": sorted(r["post"] for r in rows)[n // 2] if n else None,
+                  "mean_log_growth": round(sum(r.get("log_growth", 0) for r in rows) / n, 4) if n else None}
+    rand = [r.get("log_growth", 0) for s in results if "groups" in s for r in s["groups"].get("random", [])]
+    matched = [r.get("log_growth", 0) for s in results if "groups" in s for r in s["groups"].get("matched", [])]
+    for g in ("gap", "path", "popular"):
+        a, b = out[g]["closed"], out[g]["pairs"] - out[g]["closed"]
+        c, d = out["random"]["closed"], out["random"]["pairs"] - out["random"]["closed"]
+        out[g]["p_vs_random_closed"] = round(fisher_greater(a, b, c, d), 4) if out[g]["pairs"] else None
+        a, b = out[g]["accelerated"], out[g]["pairs"] - out[g]["accelerated"]
+        c, d = out["random"]["accelerated"], out["random"]["pairs"] - out["random"]["accelerated"]
+        out[g]["p_vs_random_accelerated"] = round(fisher_greater(a, b, c, d), 4) if out[g]["pairs"] else None
+        xs = [r.get("log_growth", 0) for s in results if "groups" in s for r in s["groups"].get(g, [])]
+        out[g]["p_vs_random_growth"] = round(perm_test_mean(xs, rand), 4) if xs else None
+    gx = [r.get("log_growth", 0) for s in results if "groups" in s for r in s["groups"].get("gap", [])]
+    if out.get("matched", {}).get("pairs"):
+        out["gap"]["p_vs_matched_growth"] = round(perm_test_mean(gx, matched), 4)
+    return out
+
+
+def run_backtest(lab: Lab, client, seeds: list[str], cutoff: int = 2018, post_end: int = 2025,
+                 today: dt.date | None = None, **kw) -> dict:
+    from lab.store import Store
+    today = today or dt.date.today()
+    ttl = int((lab.config.get("discovery") or {}).get("store_ttl_days", 90))
+    oa = OA(client, lab.config["sources"]["openalex"].get("mailto", ""),
+            store=Store(lab.root, "openalex", ttl_days=ttl, today=today))
+    res, errors = [], []
+    for s in seeds:
+        try:
+            res.append(backtest_seed(oa, s, cutoff=cutoff, post_end=post_end, **kw))
+        except Exception as e:  # bütçe ya da ağ
+            errors.append({"seed": s, "error": f"{type(e).__name__}: {e}"[:200]})
+            if "sınır" in str(e):
+                break
+    out = {"date": today.isoformat(), "cutoff": cutoff, "post_end": post_end, "evidence_class": "B",
+           "method": "kesim ≤ yıl verisiyle aday seçimi; öngörü havuz ortancasıyla kalibre (κ, yalnız kesim öncesi); "
+                     "kapanma = sonraki oran ≥ 0,5 × kalibre öngörü, ≥ 5 eser ve öngörü geçmiş hızdan büyük; "
+                     "ivmelenme = ≥ 5 eser ve A'ya göre payı ≥ 2×; büyüme = ln(sonraki pay / önceki pay); "
+                     "taban: aynı havuzdan rastgele; testler: Fisher (oran), permütasyon (ortalama büyüme)",
+           "seeds": res, "errors": errors, "summary": summarize_backtest(res),
+           "requests": getattr(client, "count", None)}
+    # Birikimli: aynı kesim için önceki tohumlarla birleştirilmiş özet (tohumlar haftalık döner)
+    d = lab.root / GAPS_DIR
+    d.mkdir(parents=True, exist_ok=True)
+    allp = d / f"backtest-{cutoff}-all.json"
+    prev = json.loads(allp.read_text(encoding="utf-8")) if allp.exists() else {"seeds": []}
+    merged = {s["seed"]: s for s in prev.get("seeds", []) if "groups" in s}
+    merged.update({s["seed"]: s for s in res if "groups" in s})
+    cum = {"cutoff": cutoff, "post_end": post_end, "updated": today.isoformat(), "evidence_class": "B",
+           "method": out["method"], "seeds": list(merged.values()), "summary": summarize_backtest(list(merged.values()))}
+    allp.write_text(json.dumps(cum, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (d / f"backtest-{cutoff}-{today.isoformat()}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n",
+                                                                    encoding="utf-8")
+    out["cumulative"] = cum["summary"]
+    out["cumulative_seeds"] = len(merged)
+    return out
