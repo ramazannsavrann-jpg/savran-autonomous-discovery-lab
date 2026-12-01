@@ -140,10 +140,10 @@ function backtestTable(sm) {
   if (!sm) return "";
   const names = { gap: "boşluk oranı", path: "yol puanı", random: "rastgele", popular: "popüler", matched: "eşleştirilmiş taban" };
   return `<div class="scroll"><table><tr><th>Grup</th><th class="n">çift</th><th class="n">kapandı</th><th class="n">ort. ln büyüme</th><th class="n">p (rastgele)</th></tr>
-    ${Object.entries(sm).map(([g, r]) => `<tr><td>${esc(names[g] || g)}</td><td class="n">${num(r.pairs)}</td>
+    ${Object.entries(sm).filter(([g]) => !g.startsWith("_")).map(([g, r]) => `<tr><td>${esc(names[g] || g)}</td><td class="n">${num(r.pairs)}</td>
       <td class="n">${num(r.closed)} (${num((r.closed_rate || 0) * 100)}%)</td><td class="n">${num(r.mean_log_growth, 3)}</td>
       <td class="n">${r.p_vs_random_growth == null ? "–" : num(r.p_vs_random_growth, 3)}${r.p_vs_matched_growth != null ? ` / eşl. ${num(r.p_vs_matched_growth, 3)}` : ""}</td></tr>`).join("")}
-  </table></div>`;
+  </table></div>${sm._excluded && sm._excluded.length ? `<p class="small muted">Dışlanan genç tohumlar: ${esc(sm._excluded.join(", "))}</p>` : ""}`;
 }
 
 function viewArastirma(d) {
@@ -162,7 +162,7 @@ function seg(name, opts) {
 }
 
 function viewKesif(d) {
-  const [cur, bar] = seg("kesif", [["hip", "Hipotezler"], ["bos", "Boşluklar"], ["for", "Formüller"]]);
+  const [cur, bar] = seg("kesif", [["hip", "Hipotezler"], ["bos", "Boşluklar"], ["for", "Formüller"], ["odul", "Ödüllü"]]);
   let body = "";
   if (cur === "hip") {
     body = (d.hypotheses || []).map((h) => `<div class="card"><div class="row"><h3>${esc(h.id)}</h3><span>${badge(h.status)} ${ev(h.evidence_class)}</span></div>
@@ -176,6 +176,14 @@ function viewKesif(d) {
         <p class="small">${x.verdict ? badge(x.verdict, /doğrulandı/.test(x.verdict) ? "ok" : /yapaylık/.test(x.verdict) ? "fail" : "") + (x.p != null ? ` p = ${num(x.p, 3)}` : "") : '<span class="muted">metin kontrolü yok</span>'}
         ${x.artifact_risk ? `<br><span class="muted">${esc(x.artifact_risk)}</span>` : ""}</p></div>`).join("") +
       (g.backtest ? `<h2>Geriye dönük test</h2><div class="card small">${esc(g.backtest.method || "")}${backtestTable(g.backtest.summary)}</div>` : "");
+  } else if (cur === "odul") {
+    const z = d.prizes;
+    body = !z ? `<p class="muted pad">Katalog henüz yok (python -m lab prizes).</p>` :
+      `<p class="small muted">${esc(z.source)} · ${esc(z.date)}<br>Açık ödüllü ${num(z.totals.open_prized)} problem, toplam ${num(z.totals.open_prize_usd)} $. ${esc(z.note)}</p>` +
+      z.problems.map((p) => `<div class="card"><div class="row"><h3><a href="${esc(p.url)}" target="_blank" rel="noopener">#${esc(p.number)}</a> · ${num(p.prize_usd)} $</h3>
+        <span>${badge(p.status)} ${p.assessment ? ev(p.assessment.class) : ""}</span></div>
+        <p class="small muted">${esc((p.tags || []).join(", "))} · saldırılabilirlik puanı ${num(p.attack_score, 2)}</p>
+        ${p.assessment ? `<p class="small">${esc(p.assessment.note)}</p>` : ""}</div>`).join("");
   } else {
     const f = d.formulas || {};
     body = `<h2>Profiller</h2><div class="card scroll"><table><tr><th>Profil</th><th class="n">taranan</th><th class="n">formül</th><th class="n">sözlükte</th><th class="n">aday</th></tr>

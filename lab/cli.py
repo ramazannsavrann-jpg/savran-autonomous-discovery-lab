@@ -334,7 +334,11 @@ def cmd_gaps(lab, a) -> int:
             print(f"HATA {e['seed']}: {e['error']}", file=sys.stderr)
         print(f"Geriye dönük test (kesim {cut}, sonrası {cut + 1}–{out['post_end']}) · {out['requests']} istek · "
               f"birikimli {out['cumulative_seeds']} tohum (sınıf B):")
+        if out["cumulative"].get("_excluded"):
+            print(f"  dışlanan genç tohumlar: {', '.join(out['cumulative']['_excluded'])}")
         for g, r in out["cumulative"].items():
+            if g.startswith("_"):
+                continue
             print(f"  {g:8} çift {r['pairs']:3} · kapandı {r['closed']:3} ({r['closed_rate']}) · ivmelendi "
                   f"{r['accelerated']:3} ({r['accelerated_rate']}) · ort. ln büyüme {r['mean_log_growth']} · "
                   f"p(rastgeleden iyi: kapanma/ivme/büyüme) {r.get('p_vs_random_closed', '-')}/"
@@ -354,6 +358,23 @@ def cmd_gaps(lab, a) -> int:
         print(f"HATA {e['seed']}: {e['error']}", file=sys.stderr)
     print(f"{out['requests']} istek")
     return 1 if out["errors"] and not out["seeds"] else 0
+
+
+def cmd_prizes(lab, a) -> int:
+    from lab import prizes
+    if a.file:
+        text = Path(a.file).read_text(encoding="utf-8")
+    else:
+        text = Client(2, 1.0, lab.budget["http_timeout_seconds"]).get(prizes.SOURCE_URL).decode("utf-8")
+    cat = prizes.run(lab.root, text)
+    t = cat["totals"]
+    print(f"Erdős problemleri: {t['problems']} · ödüllü {t['prized']} · açık ödüllü {t['open_prized']} "
+          f"(toplam {t['open_prize_usd']} $) · ödülsüz hesaplanabilir {t['computational_unprized']} (sınıf E sıralama)")
+    for r in cat["problems"][:a.top]:
+        note = (r.get("assessment") or {}).get("class", "")
+        print(f"  #{r['number']:>5} {r['prize_usd']:>6} $  puan {r['attack_score']:>5}  {r['status']:<14} "
+              f"{', '.join(r['tags'])[:50]} {('[' + note + ']') if note else ''}")
+    return 0
 
 
 def cmd_dashboard(lab, a) -> int:
@@ -540,6 +561,10 @@ def build_parser() -> argparse.ArgumentParser:
     gp.add_argument("--backtest", action="store_true", help="geriye dönük test: kesime kadarki veriyle boşluk, sonra kapanma")
     gp.add_argument("--cutoff", type=int, default=None, help="kesim yılı (varsayılan config: 2018)")
     gp.set_defaults(fn=cmd_gaps)
+    pz = sub.add_parser("prizes", help="Ödüllü problem kataloğu (Erdős veritabanı)")
+    pz.add_argument("--file", default=None, help="yerel problems.yaml (boş = indir)")
+    pz.add_argument("--top", type=int, default=15)
+    pz.set_defaults(fn=cmd_prizes)
     db = sub.add_parser("dashboard", help="Mobil panel verisi (dashboard.json)")
     db.add_argument("--out", default=None, help="çıktı yolu (varsayılan _site/dashboard.json)")
     db.set_defaults(fn=cmd_dashboard)
