@@ -1,0 +1,39 @@
+id: P-ai-saasavran-20261201-01
+project: ai-saasavran
+status: proposed
+evidence_class: E
+created: '2026-12-01'
+source:
+  title: 'Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning'
+  url: https://doi.org/10.48550/arxiv.2503.09516
+  reliability: indexed-publication
+  published: '2025-03-12'
+  cited_by_count: 1986
+claim:
+  text: asets show that Search-R1 improves performance by 41% (Qwen2.5-7B) and 20% (Qwen2.5-3B) over various RA
+  value: 41.0
+  unit: '%'
+  metric: quality
+opportunity_score: 20.96
+score_parts:
+  relevance: 4
+  claims: 4
+  complexity: 0
+  novelty: 0
+  reproducible: 2
+  impact: 10.96
+question: Kaynaktaki iddia (41 % (quality)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine
+  uyarlanabilir mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 41 % (quality) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile
+  ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: 'python -m lab hypothesis new ai-saasavran "Search-R1: Training LLMs to Reason and Leverage Search Engin"
+  --source https://doi.org/10.48550/arxiv.2503.09516'

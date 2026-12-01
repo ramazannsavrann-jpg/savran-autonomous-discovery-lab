@@ -1,0 +1,39 @@
+id: P-virtual-chip-20261201-01
+project: virtual-chip
+status: proposed
+evidence_class: E
+created: '2026-12-01'
+source:
+  title: 'HBQ: Hierarchical Scaling Block Quantization with Hardware-Efficiency-Aware Design for Accurate LLM Inference'
+  url: https://arxiv.org/abs/2609.00450v2
+  reliability: preprint
+  published: '2026-08-31'
+  cited_by_count: 0
+claim:
+  text: energy. At comparable accuracy, HBQ achieves 2.3x/4.6x higher area/energy efficiency than state-of-the-a
+  value: 4.6
+  unit: x
+  metric: energy
+opportunity_score: 16.0
+score_parts:
+  relevance: 5
+  claims: 9
+  complexity: 0
+  novelty: 2
+  reproducible: 0
+  impact: 0.0
+question: Kaynaktaki iddia (4.6× (energy)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine uyarlanabilir
+  mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 4.6× (energy) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile
+  ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: 'python -m lab hypothesis new virtual-chip "HBQ: Hierarchical Scaling Block Quantization with Hardware-E"
+  --source https://arxiv.org/abs/2609.00450v2'

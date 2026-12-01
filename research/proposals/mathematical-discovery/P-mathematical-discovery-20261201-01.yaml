@@ -1,0 +1,39 @@
+id: P-mathematical-discovery-20261201-01
+project: mathematical-discovery
+status: proposed
+evidence_class: E
+created: '2026-12-01'
+source:
+  title: Reinforcement Learning for Reasoning in Large Language Models with One Training Example
+  url: https://doi.org/10.52202/085713-4093
+  reliability: indexed-publication
+  published: '2025-01-01'
+  cited_by_count: 405
+claim:
+  text: evates model performance on MATH500 from 36.0% to 73.6% (8.6% improvement beyond format correction), and
+  value: 73.6
+  unit: '%'
+  metric: quality
+opportunity_score: 17.67
+score_parts:
+  relevance: 1
+  claims: 8
+  complexity: 0
+  novelty: 0
+  reproducible: 0
+  impact: 8.67
+question: Kaynaktaki iddia (73.6 % (quality)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine
+  uyarlanabilir mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 73.6 % (quality) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile
+  ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: python -m lab hypothesis new mathematical-discovery "Reinforcement Learning for Reasoning in Large Language
+  Model" --source https://doi.org/10.52202/085713-4093
