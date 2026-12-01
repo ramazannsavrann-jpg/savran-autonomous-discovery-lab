@@ -7,8 +7,14 @@ hizmet eden sıfır bütçeli araştırma, hipotez ve deney laboratuvarı.
 - Projeler: `projects/*.yaml` · Ayarlar, bütçe ve izinli deneyler: `config/lab.yaml`
 - Araştırma hafızası: `research/` (inbox, hypotheses, experiments, results, discoveries, failed-attempts)
 
-Durum (2026-11-30): v0.1 çekirdek + CLI, haftalık rapor, 100 ağsız test, güvenlik denetimi ve
-4 GitHub Actions workflow'u (bkz. `HANDOFF.md`). Workflow'lar GitHub'da henüz çalıştırılmadı.
+**Amaç:** belirli bir alana bağlı olmadan **yeni hipotez ve keşif üretmek**: literatürde birbirine hiç
+bağlanmamış fikirleri bulmak, bilgisayarla varsayım aramak, yapılmamış deneyleri tasarlayıp ölçmek. Çip, yapay
+zekâ, matematik ve gelecek teknolojileri bu altyapıyı kullanan projelerdir; laboratuvarın kendisi bunlardan
+birine ait değildir. Her sonuç A–F kanıt sınıfıyla yazılır; keşif uydurulmaz (bkz. `docs/KESIF.md`).
+
+Durum (2026-12-01): 7 kaynaklı günlük tarama, rakip takibi, fırsat ve deney önerisi üretimi, tekrarlı ölçüm,
+keşif kapısı, Lean 4 denetimi; 4 veri workflow'u + CI + formal GitHub Actions'ta çalışıyor (kayıtlar
+`research/actions-log.jsonl`). Ayrıntı ve sıradaki işler: `HANDOFF.md`.
 
 ```bash
 pip install -r requirements-dev.txt

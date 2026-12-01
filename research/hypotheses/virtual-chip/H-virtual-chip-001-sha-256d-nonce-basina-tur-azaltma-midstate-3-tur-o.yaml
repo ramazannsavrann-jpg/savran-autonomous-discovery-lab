@@ -22,13 +22,16 @@ failure_modes:
   içinde kaldı (1,04 ± 0,10); GitHub Actions''ta n=3 ile 1,068 ± 0,004 ölçüldü. Donanım kazancı ayrı hipotezdir.'
 - Hedef 'H7 = 0'dan gevşekse (havuz payı) erken red koşulu farklıdır; burada yalnız H7 = 0 incelendi.
 - Bilinen teknikler (midstate, erken red) — yenilik iddiası yok; doğrulanmış referans olarak kullanılır.
+- 'Erken red yalnız gerekli ön koşulu (H7 = 0) denetler; tam PoW kabulü ayrıca 256 bit hedefle kontrol edilir (deneyde
+  full_target_hits). Sonuç madencilik performansı ya da ASIC kazancı değildir: yazılım prototipidir.'
 algorithm:
   definition: 'pre = (S3 = tur_0..2(midstate, W0..W2), W16, W17). Her nonce n için: W3 = bswap32(n); W18..63 hesapla;
     S = midstate + tur_3..63(S3); ikinci hash: W''0..7 = S, sabit dolgu; tur_0..60; e61 ≠ 2^32 − 0x5be0cd19 ise
     red; değilse tur_61..63 ve tam hedef kontrolü.'
   pseudocode: "for n in nonces:\n  W[3] = bswap32(n); W[18..63] = schedule(W)\n  S = MID + rounds(S3, W, 3..63)\n\
     \  W2 = pad(S); X = rounds(IV, W2, 0..60)\n  if X.e != (-IV7 mod 2^32): continue   # 61 turda red\n  X = rounds(X,\
-    \ W2, 61..63)\n  if IV7 + X.h == 0 and full_target_ok(IV + X): found(n)"
+    \ W2, 61..63)\n  if IV7 + X.h == 0:                     # gerekli ön koşul (H7 = 0)\n    if full_target_ok(IV\
+    \ + X): found(n)   # tam 256 bit hedef (bits 0x1d00ffff)"
   prototype: sha256d_rounds
 sources:
 - https://en.bitcoin.it/wiki/Block_hashing_algorithm
@@ -65,3 +68,6 @@ formal_proof:
   evidence_class: A
   statement: 'Erken red kuralı (e61 ≠ 2^32 − IV7 ⇒ red) hiçbir geçerli (H7 = 0) nonce''u atmaz; Lean 4.36.0 ile
     GitHub Actions''ta denetlendi (formal workflow). Negatif deneme: yanlış teorem reddedildi.'
+  scope: 'DAR KAPSAMLI LEMMA: yalnız kaydırma yazmacı ilişkisi (h64 = e61) ve 32 bit son kelime koşulu kanıtlandı.
+    Tur fonksiyonları (Σ, Ch, Maj, W) soyut; tam SHA-256''nın, Python prototipinin ya da bir RTL/ASIC tasarımının
+    doğruluk ispatı DEĞİLDİR.'

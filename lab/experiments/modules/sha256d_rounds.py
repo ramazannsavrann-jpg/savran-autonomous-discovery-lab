@@ -4,8 +4,10 @@ Saf Python SHA-256 sıkıştırması ile dört yöntem, aynı nonce aralığınd
   naive      : SHA256(SHA256(başlık)) — 3 sıkıştırma × 64 tur = 192 tur/nonce
   midstate   : ilk 64 bayt sabit → bir kez; 2 × 64 = 128 tur/nonce
   pre3       : midstate + ikinci bloğun ilk 3 turu (W0..W2 nonce'tan bağımsız) ve W16, W17 önceden → 125
-  early      : pre3 + erken red: hedef "son kelime H7 = 0" ise h64 = e61 olduğundan karar 61. turda verilir
-               (H7 = IV7 + e61 mod 2^32); reddedilen nonce'ta ikinci hash 61 tur → 122 tur/nonce
+  early      : pre3 + erken red. Zorluk ≥ 1 olan her Bitcoin hedefinde geçerli hash'in son kelimesi H7 = 0
+               olmak zorundadır (gerekli ön koşul). h64 = e61 olduğundan bu ön koşul 61. turda denetlenir
+               (H7 = IV7 + e61 mod 2^32); reddedilen nonce'ta ikinci hash 61 tur → 122 tur/nonce.
+               Ön koşulu geçenler için tam 256 bit hedef (bits 0x1d00ffff) ayrıca denetlenir.
 Doğruluk: (1) her yöntemin kabul ettiği nonce kümesi naive ile aynı; (2) örnek nonce'larda son hash
 hashlib ile bit bit aynı; (3) Bitcoin genesis bloğu (nonce 2083236893) pencere içindeyse bulunur.
 Etiket SW: saf Python göreli süre; donanım tasarrufu ayrı hipotezdir (tur sayısı modeli = sınıf C).
@@ -32,6 +34,13 @@ GENESIS_HEADER = (
     + bytes.fromhex("4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b")[::-1]
     + struct.pack("<III", 1231006505, 0x1D00FFFF, 2083236893))
 GENESIS_NONCE = 2083236893
+BITS = 0x1D00FFFF  # genesis zorluğu
+TARGET = (BITS & 0xFFFFFF) << (8 * ((BITS >> 24) - 3))  # tam 256 bit hedef
+
+
+def meets_full_target(state) -> bool:
+    """Bitcoin kuralı: gösterilen hash (ters bayt sıralı özet) ≤ hedef. H7 = 0 yalnız gerekli ön koşuldur."""
+    return int.from_bytes(struct.pack(">8I", *state)[::-1], "big") <= TARGET
 
 
 def _rotr(x, n):
@@ -128,7 +137,7 @@ def run(params):
     mid = make_midstate(prefix)
     pre = make_pre3(mid, prefix)
     nonces = range(start, start + n)
-    found, times, round_counts = {}, {}, {}
+    found, full_found, times, round_counts = {}, {}, {}, {}
     methods = {
         "naive": lambda x, c: naive(prefix, x, c),
         "midstate": lambda x, c: midstate_hash(mid, prefix, x, c),
@@ -137,25 +146,29 @@ def run(params):
     }
     for name, fn in methods.items():
         counter = [0]
-        hits = []
+        hits, full = [], []
         t = time.perf_counter()
         for x in nonces:
             st = fn(x, counter)
-            if st is not None and st[7] == 0:
+            if st is not None and st[7] == 0:      # ön koşul (erken redin denetlediği)
                 hits.append(x)
+                if meets_full_target(st):          # tam 256 bit hedef
+                    full.append(x)
         times[name] = time.perf_counter() - t
         found[name] = hits
+        full_found[name] = full
         round_counts[name] = counter[0] / n
 
     # Doğruluk 1: kabul kümeleri aynı.  2: hashlib ile bit bit aynı (örnekler).  3: genesis bulunur.
-    same_sets = all(found[k] == found["naive"] for k in found)
+    same_sets = all(found[k] == found["naive"] for k in found) and \
+        all(full_found[k] == full_found["naive"] for k in full_found)
     ok_hashlib = True
     for x in list(nonces)[:: max(1, n // 25)] + found["naive"]:
         ref = hashlib.sha256(hashlib.sha256(prefix + struct.pack("<I", x)).digest()).digest()
         mine = struct.pack(">8I", *pre3_hash(mid, pre, x, [0]))
         ok_hashlib &= (ref == mine)
     genesis_in = start <= GENESIS_NONCE < start + n
-    genesis_ok = (GENESIS_NONCE in found["early"]) if genesis_in else True
+    genesis_ok = (GENESIS_NONCE in full_found["early"]) if genesis_in else True
 
     base_r, base_t = round_counts["naive"], times["naive"]
     metrics = {f"{k}_rounds_per_nonce": round(v, 3) for k, v in round_counts.items()}
@@ -165,7 +178,8 @@ def run(params):
         "early_round_reduction_vs_midstate_pct": round((1 - round_counts["early"] / round_counts["midstate"]) * 100, 3),
         "early_speedup_vs_naive": round(base_t / times["early"], 3),
         "early_speedup_vs_midstate": round(times["midstate"] / times["early"], 3),
-        "hits": len(found["naive"]), "label": "SW-pure-python"})
+        "h7_zero_hits": len(found["naive"]), "full_target_hits": len(full_found["naive"]),
+        "label": "SW-pure-python"})
     return {"metrics": metrics, "correct": same_sets and ok_hashlib and genesis_ok,
             "notes": f"kabul kümeleri aynı={same_sets}, hashlib eşleşmesi={ok_hashlib}, "
                      f"genesis bulundu={genesis_ok if genesis_in else 'pencere dışında'}"}
