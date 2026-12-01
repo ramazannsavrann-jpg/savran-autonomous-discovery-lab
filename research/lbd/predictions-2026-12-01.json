@@ -1,0 +1,475 @@
+{
+ "date": "2026-12-01",
+ "method": "hybrid_aa_pop",
+ "docs": 4033,
+ "vocab": 3676,
+ "evidence_class": "E",
+ "note": "A ile C literatür derleminde hiç birlikte anılmadı; ortak ara kavramlar (B) üzerinden önerildi. Test edilmemiş hipotezdir; derlemin dışında zaten bilinen bir bağlantı olabilir.",
+ "hypotheses": [
+  {
+   "a": "energy efficiency",
+   "c": "fpga implementation",
+   "score": 57.4124,
+   "df_a": 89,
+   "df_c": 20,
+   "common_neighbors": 25,
+   "via": [
+    {
+     "b": "process variation",
+     "strength": 0.448
+    },
+    {
+     "b": "matrix multiplication",
+     "strength": 0.448
+    },
+    {
+     "b": "throughput",
+     "strength": 0.389
+    },
+    {
+     "b": "signal reconstruction",
+     "strength": 0.376
+    },
+    {
+     "b": "circuit design",
+     "strength": 0.376
+    }
+   ],
+   "question": "'energy efficiency' ile 'fpga implementation' bu derlemde hiç birlikte anılmadı; ortak kavramlar (process variation, matrix multiplication, throughput) üzerinden ilişkili olabilir mi?"
+  },
+  {
+   "a": "data privacy",
+   "c": "edge computing",
+   "score": 34.6333,
+   "df_a": 15,
+   "df_c": 31,
+   "common_neighbors": 21,
+   "via": [
+    {
+     "b": "latency reduction",
+     "strength": 0.507
+    },
+    {
+     "b": "industrial internet of things",
+     "strength": 0.507
+    },
+    {
+     "b": "machine learning inference",
+     "strength": 0.503
+    },
+    {
+     "b": "internet of vehicles",
+     "strength": 0.48
+    },
+    {
+     "b": "intelligent transportation systems",
+     "strength": 0.454
+    }
+   ],
+   "question": "'data privacy' ile 'edge computing' bu derlemde hiç birlikte anılmadı; ortak kavramlar (latency reduction, industrial internet of things, machine learning inference) üzerinden ilişkili olabilir mi?"
+  },
+  {
+   "a": "ferroelectric memory",
+   "c": "neuromorphic computing",
+   "score": 33.7406,
+   "df_a": 5,
+   "df_c": 96,
+   "common_neighbors": 17,
+   "via": [
+    {
+     "b": "non-volatile memory",
+     "strength": 0.458
+    },
+    {
+     "b": "on-chip learning",
+     "strength": 0.423
+    },
+    {
+     "b": "handwritten digit recognition",
+     "strength": 0.401
+    },
+    {
+     "b": "endurance",
+     "strength": 0.4
+    },
+    {
+     "b": "hafnium oxide",
+     "strength": 0.383
+    }
+   ],
+   "question": "'ferroelectric memory' ile 'neuromorphic computing' bu derlemde hiç birlikte anılmadı; ortak kavramlar (non-volatile memory, on-chip learning, handwritten digit recognition) üzerinden ilişkili olabilir mi?"
+  },
+  {
+   "a": "data privacy",
+   "c": "energy efficiency",
+   "score": 33.2576,
+   "df_a": 15,
+   "df_c": 89,
+   "common_neighbors": 17,
+   "via": [
+    {
+     "b": "reconfigurable accelerators",
+     "strength": 0.376
+    },
+    {
+     "b": "medical data analysis",
+     "strength": 0.376
+    },
+    {
+     "b": "resource-constrained devices",
+     "strength": 0.306
+    },
+    {
+     "b": "latency reduction",
+     "strength": 0.292
+    },
+    {
+     "b": "symmetric encryption",
+     "strength": 0.265
+    }
+   ],
+   "question": "'data privacy' ile 'energy efficiency' bu derlemde hiç birlikte anılmadı; ortak kavramlar (reconfigurable accelerators, medical data analysis, resource-constrained devices) üzerinden ilişkili olabilir mi?"
+  },
+  {
+   "a": "image classification",
+   "c": "neuromorphic computing",
+   "score": 31.3076,
+   "df_a": 12,
+   "df_c": 96,
+   "common_neighbors": 15,
+   "via": [
+    {
+     "b": "energy-efficient computing",
+     "strength": 0.512
+    },
+    {
+     "b": "spiking neural networks",
+     "strength": 0.435
+    },
+    {
+     "b": "handwritten digit recognition",
+     "strength": 0.401
+    },
+    {
+     "b": "spike-timing-dependent plasticity",
+     "strength": 0.367
+    },
+    {
+     "b": "resistive random access memory",
+     "strength": 0.367
+    }
+   ],
+   "question": "'image classification' ile 'neuromorphic computing' bu derlemde hiç birlikte anılmadı; ortak kavramlar (energy-efficient computing, spiking neural networks, handwritten digit recognition) üzerinden ilişkili olabilir mi?"
+  },
+  {
+   "a": "resistive switching",
+   "c": "spiking neural networks",
+   "score": 30.6883,
+   "df_a": 25,
+   "df_c": 44,
+   "common_neighbors": 17,
+   "via": [
+    {
+     "b": "memristive synapses",
+     "strength": 0.461
+    },
+    {
+     "b": "neuromorphic computing",
+     "strength": 0.458
+    },
+    {
+     "b": "randomness",
+     "strength": 0.412
+    },
+    {
+     "b": "neuromorphic hardware",
+     "strength": 0.365
+    },
+    {
+     "b": "synaptic plasticity",
+     "strength": 0.357
+    }
+   ],
+   "question": "'resistive switching' ile 'spiking neural networks' bu derlemde hiç birlikte anılmadı; ortak kavramlar (memristive synapses, neuromorphic computing, randomness) üzerinden ilişkili olabilir mi?"
+  },
+  {
+   "a": "energy efficiency",
+   "c": "image classification",
+   "score": 30.5885,
+   "df_a": 89,
+   "df_c": 12,
+   "common_neighbors": 15,
+   "via": [
+    {
+     "b": "spiking neural networks",
+     "strength": 0.435
+    },
+    {
+     "b": "event-driven computing",
+     "strength": 0.381
+    },
+    {
+     "b": "in-memory computing",
+     "strength": 0.337
+    },
+    {
+     "b": "network-on-chip",
+     "strength": 0.327
+    },
+    {
+     "b": "energy-delay product",
+     "strength": 0.327
+    }
+   ],
+   "question": "'energy efficiency' ile 'image classification' bu derlemde hiç birlikte anılmadı; ortak kavramlar (spiking neural networks, event-driven computing, in-memory computing) üzerinden ilişkili olabilir mi?"
+  },
+  {
+   "a": "in-memory computing",
+   "c": "neuromorphic hardware",
+   "score": 30.3199,
+   "df_a": 12,
+   "df_c": 35,
+   "common_neighbors": 18,
+   "via": [
+    {
+     "b": "memristors",
+     "strength": 0.578
+    },
+    {
+     "b": "pattern classification",
+     "strength": 0.488
+    },
+    {
+     "b": "crossbar architecture",
+     "strength": 0.488
+    },
+    {
+     "b": "hafnium oxide",
+     "strength": 0.442
+    },
+    {
+     "b": "von neumann bottleneck",
+     "strength": 0.439
+    }
+   ],
+   "question": "'in-memory computing' ile 'neuromorphic hardware' bu derlemde hiç birlikte anılmadı; ortak kavramlar (memristors, pattern classification, crossbar architecture) üzerinden ilişkili olabilir mi?"
+  },
+  {
+   "a": "energy efficiency",
+   "c": "non-volatile memory",
+   "score": 28.7161,
+   "df_a": 89,
+   "df_c": 18,
+   "common_neighbors": 15,
+   "via": [
+    {
+     "b": "on-chip learning",
+     "strength": 0.357
+    },
+    {
+     "b": "in-memory computing",
+     "strength": 0.337
+    },
+    {
+     "b": "neuromorphic computing",
+     "strength": 0.316
+    },
+    {
+     "b": "endurance",
+     "strength": 0.292
+    },
+    {
+     "b": "high-performance computing",
+     "strength": 0.277
+    }
+   ],
+   "question": "'energy efficiency' ile 'non-volatile memory' bu derlemde hiç birlikte anılmadı; ortak kavramlar (on-chip learning, in-memory computing, neuromorphic computing) üzerinden ilişkili olabilir mi?"
+  },
+  {
+   "a": "non-volatile memory",
+   "c": "synaptic plasticity",
+   "score": 28.5678,
+   "df_a": 18,
+   "df_c": 21,
+   "common_neighbors": 17,
+   "via": [
+    {
+     "b": "cognitive computing",
+     "strength": 0.55
+    },
+    {
+     "b": "resistive switching",
+     "strength": 0.495
+    },
+    {
+     "b": "neuromorphic computing",
+     "strength": 0.47
+    },
+    {
+     "b": "synaptic weights",
+     "strength": 0.466
+    },
+    {
+     "b": "negative differential resistance",
+     "strength": 0.466
+    }
+   ],
+   "question": "'non-volatile memory' ile 'synaptic plasticity' bu derlemde hiç birlikte anılmadı; ortak kavramlar (cognitive computing, resistive switching, neuromorphic computing) üzerinden ilişkili olabilir mi?"
+  },
+  {
+   "a": "internet of things",
+   "c": "resource allocation",
+   "score": 27.4293,
+   "df_a": 47,
+   "df_c": 12,
+   "common_neighbors": 15,
+   "via": [
+    {
+     "b": "big data",
+     "strength": 0.45
+    },
+    {
+     "b": "manufacturing industry",
+     "strength": 0.441
+    },
+    {
+     "b": "industry 4.0",
+     "strength": 0.42
+    },
+    {
+     "b": "real-time scheduling",
+     "strength": 0.404
+    },
+    {
+     "b": "digital twin",
+     "strength": 0.387
+    }
+   ],
+   "question": "'internet of things' ile 'resource allocation' bu derlemde hiç birlikte anılmadı; ortak kavramlar (big data, manufacturing industry, industry 4.0) üzerinden ilişkili olabilir mi?"
+  },
+  {
+   "a": "computational efficiency",
+   "c": "convolutional neural networks",
+   "score": 25.8859,
+   "df_a": 11,
+   "df_c": 31,
+   "common_neighbors": 14,
+   "via": [
+    {
+     "b": "magnetic resonance imaging",
+     "strength": 0.517
+    },
+    {
+     "b": "brain tumor classification",
+     "strength": 0.517
+    },
+    {
+     "b": "pituitary tumors",
+     "strength": 0.503
+    },
+    {
+     "b": "medical image classification",
+     "strength": 0.503
+    },
+    {
+     "b": "glioma",
+     "strength": 0.503
+    }
+   ],
+   "question": "'computational efficiency' ile 'convolutional neural networks' bu derlemde hiç birlikte anılmadı; ortak kavramlar (magnetic resonance imaging, brain tumor classification, pituitary tumors) üzerinden ilişkili olabilir mi?"
+  },
+  {
+   "a": "cloud security",
+   "c": "network security",
+   "score": 25.0971,
+   "df_a": 17,
+   "df_c": 19,
+   "common_neighbors": 13,
+   "via": [
+    {
+     "b": "security threats",
+     "strength": 0.562
+    },
+    {
+     "b": "real-time threat detection",
+     "strength": 0.562
+    },
+    {
+     "b": "dna cryptography",
+     "strength": 0.562
+    },
+    {
+     "b": "machine learning security",
+     "strength": 0.513
+    },
+    {
+     "b": "security analysis",
+     "strength": 0.478
+    }
+   ],
+   "question": "'cloud security' ile 'network security' bu derlemde hiç birlikte anılmadı; ortak kavramlar (security threats, real-time threat detection, dna cryptography) üzerinden ilişkili olabilir mi?"
+  },
+  {
+   "a": "blockchain",
+   "c": "neuromorphic computing",
+   "score": 24.6727,
+   "df_a": 33,
+   "df_c": 96,
+   "common_neighbors": 12,
+   "via": [
+    {
+     "b": "technology convergence",
+     "strength": 0.318
+    },
+    {
+     "b": "industry 5.0",
+     "strength": 0.283
+    },
+    {
+     "b": "edge computing",
+     "strength": 0.271
+    },
+    {
+     "b": "edge devices",
+     "strength": 0.256
+    },
+    {
+     "b": "federated learning",
+     "strength": 0.245
+    }
+   ],
+   "question": "'blockchain' ile 'neuromorphic computing' bu derlemde hiç birlikte anılmadı; ortak kavramlar (technology convergence, industry 5.0, edge computing) üzerinden ilişkili olabilir mi?"
+  },
+  {
+   "a": "artificial neural networks",
+   "c": "spike-timing-dependent plasticity",
+   "score": 24.2494,
+   "df_a": 28,
+   "df_c": 16,
+   "common_neighbors": 15,
+   "via": [
+    {
+     "b": "bio-inspired computing",
+     "strength": 0.515
+    },
+    {
+     "b": "handwritten digit recognition",
+     "strength": 0.489
+    },
+    {
+     "b": "on/off current ratio",
+     "strength": 0.405
+    },
+    {
+     "b": "event-driven computing",
+     "strength": 0.405
+    },
+    {
+     "b": "paired-pulse facilitation",
+     "strength": 0.383
+    }
+   ],
+   "question": "'artificial neural networks' ile 'spike-timing-dependent plasticity' bu derlemde hiç birlikte anılmadı; ortak kavramlar (bio-inspired computing, handwritten digit recognition, on/off current ratio) üzerinden ilişkili olabilir mi?"
+  }
+ ]
+}

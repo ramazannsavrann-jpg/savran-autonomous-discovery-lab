@@ -1,0 +1,48 @@
+id: H-future-technologies-001
+project: future-technologies
+title: Li-S katot tasarim ilkelerinin asimetrik superkapasitor elektrotlarina aktarimi
+status: draft
+evidence_class: E
+problem: Lityum-kükürt (Li-S) batarya araştırması ile asimetrik süperkapasitör araştırması aynı ara kavramlarda
+  (döngü kararlılığı, hız kapasitesi, katot malzemeleri) yoğunlaşıyor; ancak iki alan dünya literatüründe neredeyse
+  hiç kesişmiyor.
+current_method: Asimetrik süperkapasitör elektrotları çoğunlukla geçiş metali oksitleri/hidroksitleri ve karbon;
+  Li-S'te geliştirilen polisülfit tutma ve kükürt konak (host) mimarileri bu alana sistematik olarak aktarılmamış
+  görünüyor.
+proposed_method: Li-S katotlarında kullanılan tasarım ilkelerinin (polar konak yüzeyleri, kükürt/redoks türlerini
+  tutan gözenekli karbon mimarileri, katalitik dönüşüm bölgeleri) asimetrik süperkapasitör pozitif elektroduna aktarılmasının
+  literatür ve hesaplamalı tarama ile değerlendirilmesi.
+rationale: 'OpenAlex (~298 milyon eser): ''lithium-sulfur batteries'' n=22.001; komşu kavramlar üzerinden iki adımlı
+  yol modeli A–C birlikte anılmasını ≈614 öngörüyor, gözlenen 5 (boşluk oranı ×102). Ara kavramlar: cycling stability,
+  rate capability, cathode materials. Simetrik süperkapasitör için de benzer boşluk (×69, gözlenen 3).'
+expected_advantage: 'Ölçülmedi. Hipotez: redoks aktif kükürt türleriyle sözde-kapasitif katkı ve döngü kararlılığı
+  aktarımı.'
+success_criterion: 'Aşama 1 (bu laboratuvar): 5 kesişen çalışmanın okunup (istek dalı) boşluğun gerçek mi etiketleme
+  yapaylığı mı olduğunun belirlenmesi. Aşama 2 (dış): deneysel doğrulama laboratuvar gerektirir — bu laboratuvarın
+  kapsamı dışı.'
+experiment_method: Gözlenen 5 eserin özetleri istek dalıyla alınıp incelenir; 'lithium-sulfur capacitor' / 'sulfur
+  cathode supercapacitor' eş anlamlılarıyla sayım tekrarlanır (etiketleme yapaylığı kontrolü).
+failure_modes:
+- Boşluk anahtar kelime etiketlemesinden kaynaklanıyor olabilir (alan farklı terim kullanıyorsa).
+- Kükürt redoks kinetiği süperkapasitörün yüksek güç gereksinimine uymayabilir (fiziksel sınır).
+- Konu çalışılmış ama farklı adlandırılmış olabilir (ör. 'Li-S hybrid capacitor').
+algorithm:
+  definition: DOLDURULACAK
+  pseudocode: DOLDURULACAK
+  prototype: null
+sources:
+- research/gaps/2026-12-01.json
+- https://api.openalex.org (group_by=keywords.id)
+created: '2026-12-01'
+novelty: candidate
+origin: 'lab/gaps.py küresel boşluk madenciliği (2026-12-01): ilk otomatik üretilmiş alanlar arası hipotez'
+measurements:
+  openalex_2026_12_01:
+    n_a: 22001
+    n_c: 12564
+    observed: 5
+    path_predicted: 614
+    gap_ratio: 102.4
+critic_notes:
+- 'Aynı çalışmada ''automated theorem proving ↔ quantum foundations'' (gözlenen 0, ×22) adayı hipoteze dönüştürülmedi:
+  SAT çözücülerle Kochen–Specker kümesi arayan çalışmalar bilindiğinden boşluk büyük olasılıkla etiketleme düzeyinde.'

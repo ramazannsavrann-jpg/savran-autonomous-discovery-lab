@@ -131,6 +131,18 @@ Lean ispatı "dar kapsamlı lemma" olarak etiketlendi. Doğru olmayanlar: "169 t
 Strateji: `docs/KESIF.md` (5 keşif mekanizması). Madde 0 (kritik yol teşhisi) `savran-virtual-chip` reposunun
 OpenSTA/PNR akışında yapılır; bu laboratuvarın deney motoru o araçları çalıştırmaz.
 
+## 2026-12-01 — Genel keşif motoru (sahibin yönü: çip değil, yeni hipotez üretimi)
+
+- `lab/lbd.py`: literatür tabanlı keşif; 5 yöntemin geriye dönük testi. İki bağımsız derlemde melez yöntem önde
+  (bağımsız: 0,153 vs popülerlik 0,110, p ≈ 0,11). **Olumsuz sonuç:** örneklemde yeni görünen 40/40 çift dünyada
+  biliniyordu → `research/failed-attempts/ANALIZ-20261201-lbd-yerel-derlem.md`.
+- `lab/gaps.py`: küresel boşluk madenciliği (OpenAlex `group_by`, ~$0,0001/istek). İlk çalıştırma 4 alan / 169 istek:
+  Li-S ↔ asimetrik süperkapasitör ×102 (öngörülen 614, gözlenen 5) → **H-future-technologies-001** (taslak, E).
+  Yapaylık uyarısı (kardeş kavram / özel isim) otomatik.
+- Haftalık: `weekly-report` artık `gaps` (18 alanlı tohum rotasyonu, 3/hafta), `lbd fetch`, `lbd backtest` çalıştırır;
+  raporda "Keşif üretimi" bölümü. Strateji ve ölçütler: `docs/KESIF.md`.
+- OpenAlex kullanım bazlı fiyatlandırmaya geçti; anahtarsız → ücret mümkün değil (LIMITLER.md).
+
 ## Sıradaki işler (sırayla)
 0. **Önce (sahibin onayı, 30 Kasım 23:22):** Virtual Chip tam çip kritik yol teşhisi. Kaynak: ai-saasavran
    `tartisma` dalı, `tartisma/sonuc/2026-11-28-1048-sha-256d-madenci-pipeline-inda-intel-tur.md` (Gemini hakem kararı).
@@ -141,9 +153,12 @@ OpenSTA/PNR akışında yapılır; bu laboratuvarın deney motoru o araçları �
    - Adım 2: yalnız bundan sonra DA=3 ve DA=1 aynı PNR ayarları ve birden fazla tohumla (ortanca + aralık).
    - Kabul eşiği (değişmedi): PNR fmax ≥ +%8, alan başına hız ≥ +%5, döngü başına enerji ≤ +%5.
    - US10755242 "ertelenmiş A" metni doğrulanamadı (sınıf D); patent metni istek dalıyla alınırsa kontrol et.
-1. Önerilerden (research/proposals/) gerçekten ölçülebilir olanı seç: yeni deney modülü (PR) → ilk `novelty: new` adayı.
+1. **Keşif motoru:** (a) H-future-technologies-001 için gözlenen 5 eseri istek dalıyla al, eş anlamlılarla (ör. "lithium-sulfur
+   capacitor") yeniden say → boşluk gerçek mi? (b) `gaps` için geriye dönük test: `publication_year` sınırlı `group_by` ile
+   2018'e kadar boşluk say, sonra kapanıp kapanmadığını ölç (yöntemin keşif gücü). (c) Mekanizma 2: sayısal varsayım arama.
+2. Önerilerden (research/proposals/) gerçekten ölçülebilir olanı seç: yeni deney modülü (PR) → ilk `novelty: new` adayı.
    Aday yön (sınıf D): H-virtual-chip-002 — tur + takvim kelimesi başına iş birimi modeliyle Virtual Chip enerji tahmini.
-2. Pay (share) hedefi için erken red: `H7 < T` koşulunda 61. turda karar (elde/taşma analizi) — önce Lean'de ifade et.
-3. Mathematical Discovery için ilk hipotez (ör. Collatz rekor aramasında önbellek/budama) + Lean'de küçük bir lemma.
-4. Zamanlı tetiklerin kendiliğinden çalıştığını doğrula (yarın 04:17 UTC daily-research); 60 gün kuralı için aylık kontrol.
-5. Rust: yalnız ölçülmüş darboğazda (ör. saf Python SHA-256 → Rust ile tur başına süre), sınıf B karşılaştırma.
+3. Pay (share) hedefi için erken red: `H7 < T` koşulunda 61. turda karar (elde/taşma analizi) — önce Lean'de ifade et.
+4. Mathematical Discovery için ilk hipotez (ör. Collatz rekor aramasında önbellek/budama) + Lean'de küçük bir lemma.
+5. Zamanlı tetiklerin kendiliğinden çalıştığını doğrula (yarın 04:17 UTC daily-research); 60 gün kuralı için aylık kontrol.
+6. Rust: yalnız ölçülmüş darboğazda (ör. saf Python SHA-256 → Rust ile tur başına süre), sınıf B karşılaştırma.

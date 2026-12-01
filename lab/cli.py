@@ -16,6 +16,8 @@
   opportunities [--days 7] [--top 10] [--per-project 3]   algoritma fırsatları + deney önerileri
   stats [<deney>]                             tekrarlı ölçüm istatistiği (n, ortalama, sapma, CV)
   discoveries [--dry-run]                     keşif kapısı: kriteri geçen hipotezleri research/discoveries/'e yaz
+  gaps [--seed KAVRAM ...]                    küresel boşluk madenciliği (OpenAlex) → research/gaps/
+  lbd fetch|backtest|predict                  literatür tabanlı keşif: derlem, geriye dönük test, tahmin
 
 Çıkış kodları: 0 başarılı · 1 iş başarısız (deney/tarama/hipotez) · 2 reddedildi/geçersiz girdi.
 """
@@ -29,7 +31,9 @@ from pathlib import Path
 
 import yaml
 
-from lab import competitors, discoveries, hypothesis, istek, opportunities, report, research, sources, stats
+from lab import (competitors, discoveries, gaps, hypothesis, istek, lbd, opportunities, report, research,
+                 sources, stats)
+from lab.http import Client
 from lab.config import ConfigError, load
 from lab.experiments import runner
 
@@ -306,6 +310,60 @@ def cmd_discoveries(lab, a) -> int:
     return 0
 
 
+def _rotation(items: list, per_run: int, today: dt.date) -> list:
+    if not items:
+        return []
+    start = (today.isocalendar()[1] * per_run) % len(items)
+    return [items[(start + i) % len(items)] for i in range(min(per_run, len(items)))]
+
+
+def cmd_gaps(lab, a) -> int:
+    cfg = lab.config.get("discovery") or {}
+    seeds = a.seed or _rotation(cfg.get("gap_seeds", []), cfg.get("gap_seeds_per_run", 3), dt.date.today())
+    if not seeds:
+        print("HATA: tohum kavram yok (config discovery.gap_seeds)", file=sys.stderr)
+        return 2
+    client = Client(cfg.get("gap_max_requests", 150), 1.0, lab.budget["http_timeout_seconds"])
+    out = gaps.run(lab, client, seeds)
+    for s in out["seeds"]:
+        if "error" in s:
+            print(f"[{s['seed']}] HATA: {s['error']}", file=sys.stderr)
+            continue
+        print(f"[{s['a']['name']}] n={s['n_a']} · {s['candidates']} aday · ilk boşluklar (sınıf E):")
+        for g in s["gaps"][:5]:
+            print(f"  ×{g['gap_ratio']:<7} öngörülen {g['path_predicted']:>7} / gözlenen {g['observed']:>5} → {g['c']}"
+                  f"{'  [' + g['artifact_risk'] + ']' if g['artifact_risk'] else ''}")
+    for e in out["errors"]:
+        print(f"HATA {e['seed']}: {e['error']}", file=sys.stderr)
+    print(f"{out['requests']} istek")
+    return 1 if out["errors"] and not out["seeds"] else 0
+
+
+def cmd_lbd(lab, a) -> int:
+    cfg = lab.config.get("discovery") or {}
+    if a.lbd_cmd == "fetch":
+        seeds = _rotation(cfg.get("gap_seeds", []), cfg.get("lbd_seeds_per_run", 2), dt.date.today())
+        res = lbd.fetch(lab, Client(10, 1.0, lab.budget["http_timeout_seconds"]), seeds, "2012-2025",
+                        seed=dt.date.today().toordinal() % 10000)
+        print(f"derlem: +{res['added']} → {res['total']} eser · {res['errors'] or 'hata yok'}")
+        return 0
+    if a.lbd_cmd == "backtest":
+        res = lbd.run_backtests(lab, cfg.get("lbd_cutoffs", [2020, 2021, 2022]))
+        if not res or not res[0].get("methods"):
+            print("Derlem yetersiz.")
+            return 0
+        names = list(res[0]["methods"])
+        print("kesim  taban   " + "  ".join(f"{n:>16}" for n in names))
+        for r in res:
+            print(f"{r['cutoff']}  {r['base_rate']:.4f}  " + "  ".join(f"{r['methods'].get(n, 0):16.2f}" for n in names))
+        return 0
+    out = lbd.predict(lab, k=a.k)
+    for h in out["hypotheses"][:10]:
+        print(f"{h['score']:8.3f}  {h['a']} ↔ {h['c']}  via {[v['b'] for v in h['via'][:3]]}")
+    print("Not: yerel derlemde yeni olan çiftlerin çoğu dünyada bilinir; gerçek boşluk için `gaps` kullanın.")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     ap = argparse.ArgumentParser(prog="python -m lab", description="SAVRAN Autonomous Discovery Lab")
     ap.add_argument("--root", help="Laboratuvar kökü (varsayılan: config/lab.yaml bulunan üst klasör)")
@@ -370,6 +428,13 @@ def build_parser() -> argparse.ArgumentParser:
     dc = sub.add_parser("discoveries", help="Keşif kapısı")
     dc.add_argument("--dry-run", action="store_true")
     dc.set_defaults(fn=cmd_discoveries)
+    gp = sub.add_parser("gaps", help="Küresel boşluk madenciliği")
+    gp.add_argument("--seed", action="append", metavar="KAVRAM")
+    gp.set_defaults(fn=cmd_gaps)
+    lb = sub.add_parser("lbd", help="Literatür tabanlı keşif")
+    lb.add_argument("lbd_cmd", choices=["fetch", "backtest", "predict"])
+    lb.add_argument("-k", type=int, default=25)
+    lb.set_defaults(fn=cmd_lbd)
     op = sub.add_parser("opportunities", help="Algoritma fırsatları ve deney önerileri")
     op.add_argument("--days", type=int, default=7)
     op.add_argument("--top", type=int, default=10)

@@ -128,6 +128,18 @@ def collect(lab: Lab, week: str) -> dict:
         hyps.append({"id": doc.get("id", f.stem), "project": doc.get("project", "?"),
                      "status": doc.get("status", "?"), "evidence": doc.get("evidence_class", "?"),
                      "title": doc.get("title", "")})
+    gap_runs = []
+    for f in sorted((R / "gaps").glob("*.json")):
+        if start.isoformat() <= f.stem <= end.isoformat():
+            try:
+                gap_runs.append(json.loads(f.read_text(encoding="utf-8")))
+            except json.JSONDecodeError:
+                pass
+    backtest = None
+    for f in sorted((R / "lbd").glob("backtest-*.json"), reverse=True):
+        if f.stem.removeprefix("backtest-") <= end.isoformat():
+            backtest = json.loads(f.read_text(encoding="utf-8"))
+            break
     comp = competitors.compare(lab, end, records)
     opp = None
     for f in sorted((R / "opportunities").glob("*.json"), reverse=True):
@@ -143,6 +155,7 @@ def collect(lab: Lab, week: str) -> dict:
         if inw(_date(str(doc.get("created")))):
             proposals.append(doc)
     return {"week": week, "start": start, "end": end, "records": records, "experiments": experiments,
+            "gaps": gap_runs, "lbd_backtest": backtest,
             "competitors": comp, "opportunities": opp, "proposals": proposals, "stats": stats.all_groups(lab),
             "discoveries": sorted(p.name for p in (R / "discoveries").glob("*.md")),
             "failed": failed, "scans": scans, "runs": runs, "hypotheses": hyps,
@@ -186,6 +199,29 @@ def render(lab: Lab, c: dict, top: int = 10) -> str:
             L.append(f"- [{_cell(r.get('title', '?'))}]({r.get('url', '')}) — {r.get('source')}, "
                      f"{r.get('reliability')}, {r.get('published') or 'tarih yok'}, "
                      f"puan {(r.get('projects') or {}).get(pid, 0)}")
+        L.append("")
+
+    L += ["## Keşif üretimi: küresel boşluklar (sınıf E — test edilmemiş hipotez)", ""]
+    runs = c.get("gaps") or []
+    if not runs:
+        L += ["_Bu hafta boşluk madenciliği yok (`python -m lab gaps`)._", ""]
+    else:
+        L += ["Boşluk oranı = komşu kavramlar üzerinden öngörülen / gerçekte gözlenen birlikte anılma (OpenAlex, dünya). "
+              "Yapaylık riski işaretli olanlar elenmiştir.", "",
+              "| Kavram A | Kavram C | Öngörülen | Gözlenen | Oran | Ortak bağlantılar |", "|---|---|---|---|---|---|"]
+        for run in runs:
+            for sd in run.get("seeds", []):
+                for g in [x for x in sd.get("gaps", []) if not x.get("artifact_risk")][:3]:
+                    L.append(f"| {_cell(g['a'])} | {_cell(g['c'])} | {g.get('path_predicted', '-')} | {g['observed']} | "
+                             f"×{g.get('gap_ratio', '-')} | {_cell(', '.join(g['via'][:3]))} |")
+        L.append("")
+    bt = c.get("lbd_backtest")
+    if bt:
+        names = list((bt[0].get("methods") or {}).keys())
+        L += ["**Literatür tabanlı keşif — geriye dönük test (P@50; sonraki yıllarda gerçekleşen yeni bağlantı oranı)**", "",
+              "| Kesim | Taban | " + " | ".join(names) + " |", "|---|---|" + "---|" * len(names)]
+        for r in bt:
+            L.append(f"| {r['cutoff']} | {r['base_rate']:.4f} | " + " | ".join(f"{r['methods'].get(n, 0):.2f}" for n in names) + " |")
         L.append("")
 
     L += ["## Rakip ve alternatif teknolojiler (ölçülen veri)", ""]

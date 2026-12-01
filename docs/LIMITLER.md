@@ -43,6 +43,12 @@ Son kontrol: 2026-11-30. Ücret ve limitler değişebilir; karar öncesi resmi s
 | Hugging Face Hub | anahtarsız; model/veri seti kayıtları (indirme, beğeni, lisans) | `model-hub` — model indirilmez |
 | Resmî akışlar (RSS/Atom) | RISC-V, NIST, GitHub changelog, RFC Editor, HF/OpenAI/DeepMind/Google Research blogları, MIT News, Quanta | `official-doc` — yalnız proje anahtar kelimesiyle eşleşenler |
 
+**OpenAlex fiyatlandırması (2026):** OpenAlex kullanım bazlı fiyatlandırmaya geçti; anahtarsız kullanımda küçük günlük
+ücretsiz hak var, ücretsiz API anahtarıyla 10 katı ([fiyatlandırma](https://help.openalex.org/access/pricing/)).
+Bu laboratuvarda anahtar/hesap/ödeme yöntemi olmadığı için **ücret çıkması mümkün değildir**; hak dolarsa istek
+reddedilir ve hata kaydedilir. Ölçülen maliyet: arama ≈ $0,001, `group_by` ≈ $0,0001 / istek. Haftalık boşluk
+madenciliği ≤ 150 istek (config `discovery.gap_max_requests`).
+
 Denenip eklenmeyenler (2026-11-30): Semantic Scholar (anahtarsız 429), NIST CSRC yayın akışı (404),
 PyTorch ve Lean blog akışları (404). Tam tarama 60 istek ≈ 3–4 dk (sınır 80).
 
