@@ -28,7 +28,7 @@ def test_catalog_selects_open_prized_and_scores():
                              "computational_unprized": 1}
     nums = [r["number"] for r in cat["problems"]]
     assert nums == ["64", "30"]                     # karşı örnekle çürütülebilir olan önce
-    assert cat["problems"][0]["assessment"]["class"] == "E" and cat["problems"][1]["oeis"] == ["A143824"]
+    assert cat["problems"][0]["assessment"]["class"] == "F" and cat["problems"][1]["oeis"] == ["A143824"]
 
 
 def test_amount_parsing():

@@ -17,8 +17,8 @@ Elle okunan, hesapla saldırılabilir 6 ödüllü problem:
 
 | # | Ödül | Tür | Bizim şansımız | Not |
 |---|---|---|---|---|
-| 107 | 500 $ ispat / 100 $ çürütme | karşı örnek | E | Mutlu Son; f(7) = 33 doğrulaması açık (SAT, çok zor) |
-| 64 | 1000 $ | karşı örnek | E | Erdős–Gyárfás, min. derece 3; büyük derecede ispatlı |
+| 107 | 500 $ ispat / 100 $ çürütme | karşı örnek | F (literatür kontrolü) | Mutlu Son; f(7) = 33 doğrulaması açık (SAT, çok zor) |
+| 64 | 1000 $ | karşı örnek | F (literatür kontrolü) | Erdős–Gyárfás, min. derece 3; büyük derecede ispatlı |
 | 128 | 250 $ | karşı örnek | E | Üçgen yoğunluğu; Razborov flag cebiri sınırı |
 | 7 | 25 $ (Selfridge: açık örnek 2000 $) | açık örnek | E | Tek modüllü örtü sistemi; ekok 9 ya da 15'e bölünür |
 | 114 | 250 $ | karşı örnek | F | Tao 2025 büyük n'yi çözdü |
@@ -37,6 +37,19 @@ Hutter Prize (veri sıkıştırma), Kaggle yarışmaları (makine öğrenmesi; h
 (dev hesap gerekir), Beal varsayımı (1 M$, ispat ister). Her biri katalog eklenmeden önce resmî sayfasından
 doğrulanacak.
 
+## Literatür kontrolü — ilk iki aday (2026-12-01, web araması; ön baskılar hakemsiz)
+- **#64 Erdős–Gyárfás:** tüm graflar 15 düğüme, kübik graflar 29 düğüme kadar doğrulanmış (Royle, Markström);
+  karşı örnek en az 17 düğüm, kübikse en az 30 düğüm. 2026'da "minimal karşı örnek ağırlıkla kübiktir" ve "daha
+  yapılandırılmış karşı örnek araması" ön baskıları var. 30+ düğümlü kübik grafların sayısı 10¹¹–10¹² düzeyinde →
+  ücretsiz Actions'la (iş başına 10 dk) tam tarama **mümkün değil (F)**. Ancak yapılandırılmış alt ailelerde (ör.
+  yüksek simetrili / Cayley grafları) hedefli arama E olarak kalır.
+- **#107 ES(7) = 33:** hâlâ açık. Aralık 2025 ön baskısı (Dumitru) ~16,7 milyon yan tümceli SAT kodlamasıyla kısmi
+  UNSAT sertifikaları üretiyor; tam çözüm büyük hesap ister → sıfır bütçeyle **F**.
+- Sonuç: bu iki problem şu an bizim kaynaklarımızla saldırılabilir değil. Bunu ölçmeden önce tespit etmek, boşa
+  hesap harcamayı önledi.
+
 ## Sıradaki adım
-Mekanizma 3 için ilk hedef: #64 (min. derece 3, 2^k döngüsüz graf araması) ya da #107'nin küçük durumları —
-önce literatürde hangi boyutlara kadar tarandığı kontrol edilecek (aynı aramayı tekrarlamamak için).
+1. Kataloğun geri kalanında "açık görünen ama literatürde çözülmüş" problemleri bulmak (OpenAlex araması; ucuz).
+2. OEIS bağlantılı açık problemlerde dizinin yeni terimlerini hesaplamak (küçük hesap, doğrulanabilir, yayınlanabilir).
+3. Ağır hesap gerektiren adaylar için (#64 alt aileleri, #107) yalnız sahibin onayıyla sunucu — bütçe sıfır kuralı
+   değişmedikçe yapılmaz.

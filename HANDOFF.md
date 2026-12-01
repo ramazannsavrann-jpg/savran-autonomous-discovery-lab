@@ -204,7 +204,7 @@ Doğrulama: `python -m pytest -q` → 220 passed · `python scripts/security_che
 ## Sıradaki işler (sırayla)
 1. ✓ **Panel yayında (2026-12-01 19:28 UTC):** sahip Pages kaynağını "GitHub Actions" yaptı; `pages` çalışması
    46726526438 başarılı, https://ramazannsavrann-jpg.github.io/savran-autonomous-discovery-lab/ 200 döndü.
-2. **Ödüllü problemler — Mekanizma 3 (karşı örnek/konstrüksiyon araması):** önce #64 ve #107 küçük durumlarının
+2. **Ödüllü problemler:** #64 ve #107 literatür kontrolünde F çıktı (ücretsiz hesapla mümkün değil, `docs/ODULLU.md`). Sıradaki: "çözülmüş ama açık görünen" problemleri OpenAlex ile bulmak ve OEIS bağlantılı dizilere terim hesaplamak. Eski plan: #64 ve #107 küçük durumlarının
    literatürde hangi boyuta kadar tarandığını kontrol et (tekrar etme); sonra SAT/yerel arama modülü (izinli deney,
    PR) + kesin doğrulayıcı + Lean sertifikası. Ödül iddiası yok; sonuç yalnız doğrulanmış küçük durum/sınır (E→B).
 3. **C devamı:** (a) ✓ genç tohumlar dışlandı. (b) `text_check` tabanlı metin boşluğunu geriye dönük test et (H-C1), (c) grup başına çift sayısını artır.

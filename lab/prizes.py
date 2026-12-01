@@ -36,10 +36,10 @@ NOTES = {
                                  "Örneğin varsa ekok'u 9 ya da 15'e bölünür (BBMST22). Çok taranmış arama alanı."},
     "19": {"class": "F", "note": "Erdős–Faber–Lovász: büyük n için ispatlandı (KKKMO21), n < 10 Hindman. Kalan sonlu aralık "
                                   "hesapla bitirilemeyecek kadar büyük."},
-    "64": {"class": "E", "note": "Erdős–Gyárfás: büyük min. derecede doğru (Liu–Montgomery). Min. derece 3 için karşı örnek "
-                                  "araması (2^k uzunluklu döngüsüz graf) yapılabilir; birçok aile için doğrulanmış."},
-    "107": {"class": "E", "note": "Mutlu Son (Happy Ending): 500 $ ispat, 100 $ çürütme. f(6) = 17 bilgisayarla (2006); "
-                                   "f(7) = 33 doğrulaması açık, ödülsüz ama yayınlanabilir; SAT ile çok zor."},
+    "64": {"class": "F", "note": "Literatür (2026-12-01): tüm graflar ≤15 düğüm, kübik ≤29 düğüm doğrulanmış; kübik karşı örnek "
+                                  "≥30 düğüm. Tam tarama ücretsiz hesapla mümkün değil; yalnız yapılandırılmış alt aileler (E)."},
+    "107": {"class": "F", "note": "ES(7)=33 açık; Dumitru (2025 ön baskı) ~16,7 M yan tümceli SAT ile kısmi UNSAT. Sıfır "
+                                   "bütçeyle tam çözüm mümkün değil."},
     "114": {"class": "F", "note": "Lemniskat uzunluğu: Tao (2025) büyük n için çözdü; küçük n için sayısal karşı örnek "
                                    "araması mümkün ama z^n − 1'in yerel maksimum olduğu biliniyor (FrNa09)."},
     "128": {"class": "E", "note": "Erdős–Rousseau üçgen yoğunluğu (sabit 50): Razborov 27/1024'e kadar ispatladı; küçük "

@@ -27,8 +27,8 @@
    "forum_posts": 2,
    "attack_score": 3.9,
    "assessment": {
-    "class": "E",
-    "note": "Mutlu Son (Happy Ending): 500 $ ispat, 100 $ çürütme. f(6) = 17 bilgisayarla (2006); f(7) = 33 doğrulaması açık, ödülsüz ama yayınlanabilir; SAT ile çok zor."
+    "class": "F",
+    "note": "ES(7)=33 açık; Dumitru (2025 ön baskı) ~16,7 M yan tümceli SAT ile kısmi UNSAT. Sıfır bütçeyle tam çözüm mümkün değil."
    }
   },
   {
@@ -63,8 +63,8 @@
    "forum_posts": 3,
    "attack_score": 3.35,
    "assessment": {
-    "class": "E",
-    "note": "Erdős–Gyárfás: büyük min. derecede doğru (Liu–Montgomery). Min. derece 3 için karşı örnek araması (2^k uzunluklu döngüsüz graf) yapılabilir; birçok aile için doğrulanmış."
+    "class": "F",
+    "note": "Literatür (2026-12-01): tüm graflar ≤15 düğüm, kübik ≤29 düğüm doğrulanmış; kübik karşı örnek ≥30 düğüm. Tam tarama ücretsiz hesapla mümkün değil; yalnız yapılandırılmış alt aileler (E)."
    }
   },
   {
