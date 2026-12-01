@@ -1,0 +1,254 @@
+{
+ "id": "EXP-20261201-134729-conjecture_search",
+ "experiment": "conjecture_search",
+ "project": "mathematical-discovery",
+ "params": {
+  "space": "sparse",
+  "coef_range": 6,
+  "a_degree": 2,
+  "b_scale": 8,
+  "b_min_degree": 2,
+  "b_max_degree": 4,
+  "mobius_bound": 6,
+  "depth": 200,
+  "hp_depth": 3000,
+  "max_report": 60
+ },
+ "fingerprint": "79d262adea06c7d4",
+ "started": "2026-12-01T13:47:29+00:00",
+ "limits": {
+  "timeout_seconds": 240,
+  "memory_mb": 512
+ },
+ "environment": {
+  "python": "3.12.16",
+  "machine": "x86_64",
+  "system": "Linux",
+  "cpus": 4,
+  "runner": "github-actions"
+ },
+ "status": "ok",
+ "metrics": {
+  "pcfs_scanned": 52752,
+  "convergent": 45098,
+  "irrational_candidates": 44867,
+  "float_matches": 10,
+  "confirmed_30_digits": 8,
+  "trivial_periodic_excluded": 0,
+  "scan_seconds": 5.34,
+  "mobius_table_size": 135520,
+  "unknown_novelty": 0,
+  "constants_verified": true,
+  "rediscovered_4_over_pi": true
+ },
+ "by_constant": {
+  "pi": 1,
+  "ln2": 3,
+  "ln3": 3,
+  "catalan": 1
+ },
+ "conjectures": [
+  {
+   "formula": "a(n) = 1 + 2n,  b(n) = n²",
+   "a": [
+    1,
+    2,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    1
+   ],
+   "value": "(4 + 0·pi) / (0 + 1·pi)",
+   "digits_matched": 73,
+   "convergence_digits": 70,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: klasik (Euler/Gauss tipi düşük dereceli sürekli kesir) — sezgisel etiket"
+  },
+  {
+   "formula": "a(n) = 2 + 3n,  b(n) = -2n²",
+   "a": [
+    2,
+    3,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    -2
+   ],
+   "value": "(1 + 0·ln2) / (0 + 1·ln2)",
+   "digits_matched": 70,
+   "convergence_digits": 70,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: klasik (Euler/Gauss tipi düşük dereceli sürekli kesir) — sezgisel etiket"
+  },
+  {
+   "formula": "a(n) = 2 + 4n,  b(n) = -1n²",
+   "a": [
+    2,
+    4,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    -1
+   ],
+   "value": "(2 + 0·ln3) / (0 + 1·ln3)",
+   "digits_matched": 70,
+   "convergence_digits": 70,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: klasik (Euler/Gauss tipi düşük dereceli sürekli kesir) — sezgisel etiket"
+  },
+  {
+   "formula": "a(n) = 3 + 3n,  b(n) = -2n²",
+   "a": [
+    3,
+    3,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    -2
+   ],
+   "value": "(1 + 0·ln2) / (-1 + 2·ln2)",
+   "digits_matched": 74,
+   "convergence_digits": 70,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: klasik (Euler/Gauss tipi düşük dereceli sürekli kesir) — sezgisel etiket"
+  },
+  {
+   "formula": "a(n) = 1 + 3n + 3n²,  b(n) = -2n⁴",
+   "a": [
+    1,
+    3,
+    3
+   ],
+   "b": [
+    0,
+    0,
+    0,
+    0,
+    -2
+   ],
+   "value": "(1 + 0·catalan) / (0 + 2·catalan)",
+   "digits_matched": 75,
+   "convergence_digits": 70,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: Ramanujan Machine (Raayoni ve ark., Nature 2021) Catalan ailesi — kaynakta doğrulanmalı"
+  },
+  {
+   "formula": "a(n) = 3 + 6n,  b(n) = -1n²",
+   "a": [
+    3,
+    6,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    -1
+   ],
+   "value": "(2 + 0·ln2) / (0 + 1·ln2)",
+   "digits_matched": 70,
+   "convergence_digits": 70,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: klasik (Euler/Gauss tipi düşük dereceli sürekli kesir) — sezgisel etiket"
+  },
+  {
+   "formula": "a(n) = 3 + 5n,  b(n) = -6n²",
+   "a": [
+    3,
+    5,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    -6
+   ],
+   "value": "(2 + 0·ln3) / (0 + 1·ln3)",
+   "digits_matched": 70,
+   "convergence_digits": 70,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: klasik (Euler/Gauss tipi düşük dereceli sürekli kesir) — sezgisel etiket"
+  },
+  {
+   "formula": "a(n) = 4 + 5n,  b(n) = -6n²",
+   "a": [
+    4,
+    5,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    -6
+   ],
+   "value": "(4 + 0·ln3) / (-2 + 3·ln3)",
+   "digits_matched": 74,
+   "convergence_digits": 70,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: klasik (Euler/Gauss tipi düşük dereceli sürekli kesir) — sezgisel etiket"
+  }
+ ],
+ "correct": true,
+ "notes": "sabitler 20 basamak doğrulandı=True; 4/π yeniden bulundu=True; sınıf C, yenilik kontrolü yapılmadı",
+ "wall_seconds": 5.5983,
+ "peak_rss_mb": 40.8,
+ "comparison": {
+  "previous_id": "EXP-20261201-134518-conjecture_search",
+  "same_params": true,
+  "same_fingerprint": true,
+  "delta": {
+   "pcfs_scanned": {
+    "previous": 52752,
+    "current": 52752,
+    "change_pct": 0.0
+   },
+   "convergent": {
+    "previous": 45098,
+    "current": 45098,
+    "change_pct": 0.0
+   },
+   "irrational_candidates": {
+    "previous": 44867,
+    "current": 44867,
+    "change_pct": 0.0
+   },
+   "float_matches": {
+    "previous": 10,
+    "current": 10,
+    "change_pct": 0.0
+   },
+   "confirmed_30_digits": {
+    "previous": 8,
+    "current": 8,
+    "change_pct": 0.0
+   },
+   "scan_seconds": {
+    "previous": 5.71,
+    "current": 5.34,
+    "change_pct": -6.48
+   },
+   "mobius_table_size": {
+    "previous": 135520,
+    "current": 135520,
+    "change_pct": 0.0
+   },
+   "constants_verified": {
+    "previous": true,
+    "current": true,
+    "change_pct": 0.0
+   },
+   "rediscovered_4_over_pi": {
+    "previous": true,
+    "current": true,
+    "change_pct": 0.0
+   }
+  }
+ }
+}
