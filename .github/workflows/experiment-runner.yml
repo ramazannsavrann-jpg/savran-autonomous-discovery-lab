@@ -15,6 +15,7 @@ on:
           - sha256d_software
           - collatz_records
           - sha256d_rounds
+          - conjecture_search
       force:
         description: "Aynı kod+parametre daha önce çalıştıysa bile yeniden ölç"
         type: boolean

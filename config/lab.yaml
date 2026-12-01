@@ -93,6 +93,12 @@ experiments:
       timeout_seconds: 30        # ölçülen süre ~2–3 sn (1500 nonce, saf Python)
       memory_mb: 256
       default_params: {nonces: 1500, start: 2083235893}   # genesis nonce'unu (2083236893) içeren pencere
+    conjecture_search:           # keşif mekanizması 2: sayısal varsayım arama (Ramanujan Machine yaklaşımı)
+      project: mathematical-discovery
+      timeout_seconds: 240       # yerel ölçüm ~6 sn (52.752 kesir); geniş uzaylar için pay
+      memory_mb: 512
+      default_params: {space: sparse, coef_range: 6, a_degree: 2, b_scale: 8, b_min_degree: 2, b_max_degree: 4,
+                       mobius_bound: 6, depth: 200, hp_depth: 3000, max_report: 60}
   repeat_target: 3      # aynı kod+parametre+ortam için istatistik amaçlı başarılı ölçüm hedefi
   scheduled:            # haftalık programda otomatik çalışanlar (onaylı)
     - sieve_compare
