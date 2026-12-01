@@ -94,3 +94,59 @@ def test_openalex_key_goes_to_header_only(monkeypatch):
     monkeypatch.delenv("OPENALEX_API_KEY")
     Client(5, 3, 2).get("https://api.openalex.org/works")
     assert seen["auth"] is None
+
+
+def test_client_retries_transient_errors(monkeypatch):
+    import urllib.error
+
+    import lab.http as h
+    calls, sleeps = [], []
+
+    class Resp:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def read(self, n):
+            return b"ok"
+
+    seq = [urllib.error.HTTPError("u", 429, "Too Many", {"Retry-After": "7"}, None), TimeoutError("yavaş"), Resp()]
+
+    def fake(req, timeout):
+        calls.append(1)
+        x = seq.pop(0)
+        if isinstance(x, Exception):
+            raise x
+        return x
+
+    monkeypatch.setattr(h.urllib.request, "urlopen", fake)
+    c = Client(10, 3, 2, sleep=sleeps.append)
+    assert c.get("https://export.arxiv.org/api/query") == b"ok"
+    assert len(calls) == 3 and c.count == 3 and c.retried == 2
+    assert 7.0 in sleeps and 30.0 in sleeps  # Retry-After'a uyuldu, sonra geri çekilme
+
+
+def test_client_does_not_retry_404_and_respects_budget(monkeypatch):
+    import urllib.error
+
+    import lab.http as h
+
+    def fake(req, timeout):
+        raise urllib.error.HTTPError("u", 404, "Not Found", {}, None)
+
+    monkeypatch.setattr(h.urllib.request, "urlopen", fake)
+    c = Client(10, 3, 2, sleep=lambda s: None)
+    with pytest.raises(urllib.error.HTTPError):
+        c.get("https://export.arxiv.org/api/query")
+    assert c.count == 1
+
+    def fake429(req, timeout):
+        raise urllib.error.HTTPError("u", 429, "x", {}, None)
+
+    monkeypatch.setattr(h.urllib.request, "urlopen", fake429)
+    c = Client(2, 3, 2, sleep=lambda s: None)
+    with pytest.raises(BudgetExceeded):
+        c.get("https://export.arxiv.org/api/query")
+    assert c.count == 2
