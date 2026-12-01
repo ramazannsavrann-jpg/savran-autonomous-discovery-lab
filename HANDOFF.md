@@ -192,9 +192,11 @@ denendi: taşma yok, JS hatası yok, manifest + servis çalışanı kayıtlı.
 Doğrulama: `python -m pytest -q` → 220 passed · `python scripts/security_check.py` temiz.
 
 ## Sıradaki işler (sırayla)
-1. **Panelin canlı olduğunu doğrula:** `pages` workflow'u main'de çalıştı mı, adres açılıyor mu? Pages ilk kez
-   `configure-pages enablement` ile açılır; GITHUB_TOKEN yetmezse tek engel "Settings → Pages → Source: GitHub Actions"
-   (sahibin tek dokunuşu). Sonucu buraya yaz.
+1. **Panel yayını — sahibin tek ayarı bekleniyor.** PR #22 birleşti; `pages` çalışması 46724547745'te
+   `configure-pages` "Resource not accessible by integration" verdi: GITHUB_TOKEN Pages'i ilk kez açamıyor, bu
+   ortamın vekil sunucusu da `/pages` API'sini engelliyor. Sahip bir kez: repo → Settings → Pages → Source:
+   **GitHub Actions**. Sonraki veri workflow'unda (ya da main'e ilk push'ta) panel kendiliğinden yayınlanır.
+   Sonra adresin açıldığını doğrula ve buraya yaz.
 2. **C devamı:** boşluk motorunu iyileştir ve aynı çerçeveyle yeniden test et: (a) genç tohumları dışla (2018'de
    < 5 yaş), (b) `text_check` tabanlı metin boşluğunu geriye dönük test et (H-C1), (c) grup başına çift sayısını artır.
    Ölçüt: eşleştirilmiş tabana göre p < 0,01 olmadan boşluklar "öngörü" diye sunulmaz.
