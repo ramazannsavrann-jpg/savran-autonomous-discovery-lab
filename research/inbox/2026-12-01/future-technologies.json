@@ -1,0 +1,747 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "fblissjr/heylookitsanllm",
+  "url": "https://github.com/fblissjr/heylookitsanllm",
+  "published": "2026-11-30",
+  "authors": [
+   "fblissjr"
+  ],
+  "summary": "unified on-device / edge multimodal LLM inference endpoints and applets using MLX on apple silicon (★6, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Ab-initio modeling of the electronic and structural properties of Mn-doped Mg₂TiO₄ spinel",
+  "url": "https://zenodo.org/records/24713596",
+  "published": "2026-05-25",
+  "authors": [
+   "Kashirina, Nataliia",
+   "Borkovska, Lyudmila",
+   "Kashyrinа, Yaroslavna",
+   "Muratov, Oleksii",
+   "Roik, Oleksandr"
+  ],
+  "summary": "Mg₂TiO₄ (MTO) doped with Mn is a classic example of a refractory phosphor, which, thanks to its unique optical properties, has found wide application in lighting engineering and materials science. The Mn⁴⁺ ion in Mg₂TiO₄ is a source of intense red emission, making MTO attractive as a red phosphor. Distribution of impurities among possible positions can be tested using ab initio calculations using the VASP software package with HSE06 functional. Trial calculations were also performed with ABINIT and Quantum ESPRESSO, but the VASP package was the most effective for this problem. We calculated the energies of a MTO crystal with Mn in the tetrahedral (A) and octahedral (B) sites of Mg, as well as in the position of Ti. The unit cell of cubic MTO consists of 56 atoms. One of these atoms was replaced by a manganese impurity. This manganese concentration in the crystal is significant. However, the purpose of our work was not to study the influence of impurity concentration on the crystal&rsquo;s properties at large, but to determine the most favorable energy position of manganese in the lattice. The most energetically favorable crystal lattice was found to be one in which the Mn&sup2;⁺ im",
+  "doi": "10.5281/zenodo.24713596",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "llamatik/Llamatik",
+  "url": "https://github.com/llamatik/Llamatik",
+  "published": "2026-12-01",
+  "authors": [
+   "llamatik"
+  ],
+  "summary": "True on-device AI SDK for Kotlin Multiplatform (Android, iOS, Desktop, JVM, WASM). LLM inference, Speech-to-Text, Image Generation, Agent Framework and RAG — powered by llama.cpp, whisper.cpp and stable-diffusion.cpp. (★229, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "AIAnytime/On-device-LLM-Inference-using-Mediapipe",
+  "url": "https://github.com/AIAnytime/On-device-LLM-Inference-using-Mediapipe",
+  "published": "2026-12-01",
+  "authors": [
+   "AIAnytime"
+  ],
+  "summary": "On-device LLM Inference using Mediapipe LLM Inference API. (★23, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "D1.9 Policy Recommendation Report",
+  "url": "https://zenodo.org/records/24716357",
+  "published": "2026-04-30",
+  "authors": [
+   "Zhou, Li",
+   "Nguyen, Truong Van",
+   "Duong, James Quang Huy",
+   "Xu, Mao (Maggie)",
+   "Sun, Wenxian Hetty",
+   "Ieromonachou, Petros"
+  ],
+  "summary": "Context and Objective This report identifies the regulatory bottlenecks hindering the market implementation of Battery-as-a-Service (BaaS) &ndash; an umbrella business model developed within this project to enable the repurposing and reuse of second-life electric vehicle batteries. While the 2023 EU Battery Regulation was a massive leap forward for battery circularity and digital tracking, widespread commercialisation remains constrained by administrative delays, a lack of transparent data regarding asset health, and fragmented safety protocols. Methodology This study analyses a 20-year dataset to evaluate the regulatory readiness of 34 European economies for the second-life battery market. By benchmarking each nation's framework against the EU standards and clustering economies with shared legislative gaps, we develop high-yield roadmaps for the EU and laggard nations to address top-priority bottlenecks. Key Findings The analysis demonstrates that a generic, one-size-fits-all European law is insufficient. The market is currently stalled by two primary tiers of policy gaps: &middot; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The Supranational Gap: The EU achieves an aggregate policy matu",
+  "doi": "10.5281/zenodo.24716357",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "presentation",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
+  "url": "https://arxiv.org/abs/2611.41807v1",
+  "published": "2026-11-30",
+  "authors": [
+   "Dimitrios Andreakis",
+   "Robert E. Blackwell",
+   "Anthony G. Cohn",
+   "Manolis Koubarakis"
+  ],
+  "summary": "Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. This capability gap poses a substantial barrier to deploying spatially-aware autonomous agents on resource-constrained edge devices (e.g., real-time embodied robotics and local navigation agents). In this paper, we investigate whether small language models can be fine-tuned to reliably perform cardinal direction reasoning. Through a controlled, 11-part diagnostic ablation study on the benchmark of Cohn and Blackwell (2024) (hereafter referred to as the COSIT-CD benchmark), we evaluate a 1-billion-parameter model (gemma-3-1b-it) to reverse-engineer its spatial learning mechanics. We discover that text-based small language models do not possess an inherent capacity for cardinal direction reasoning; rather, their spatial deduction relies heavily on discrete syntactic pattern matching. We demonstrate that while In-Context Learning and generic spatial datasets (StepGame) fail to bridge this reasoning gap, targeted weight updates can teach the model to correctly apply conflicting spatial rules and ignore irrelevant vocabul",
+  "doi": null,
+  "arxiv_id": "2611.41807v1",
+  "query": "abs:\"small language model\" AND abs:\"on-device\"",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "ranjithrajv/awesome-cpu-first-ai",
+  "url": "https://github.com/ranjithrajv/awesome-cpu-first-ai",
+  "published": "2026-11-30",
+  "authors": [
+   "ranjithrajv"
+  ],
+  "summary": "Curated, evidence-backed list of runtimes, formats & tools for running AI inference on CPU — start with CPU, justify the GPU. (★7, lisans: CC0-1.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and data for \"Certified Worst-Case Fidelity Bounds for Quantum Gates under Structured Uncertainty\"",
+  "url": "https://zenodo.org/records/24719866",
+  "published": "2026-12-01",
+  "authors": [
+   "Liu, Jiaxin"
+  ],
+  "summary": "Python code and data for the paper by J. Liu, F. Li, Z. Wang and M. Zhang. The code computes the semidefinite certificate S* for the worst-case average gate infidelity of a cross-resonance gate under bounded error parameters, the exact vertex maximum by enumeration, lower bounds and sampling baselines, and reproduces all figures and tables of the paper. The folder certificates/ gives, for each model, the matrix Q, the semidefinite witness d and a maximizing vertex, so that every bound can be checked with one eigenvalue computation.",
+  "doi": "10.5281/zenodo.24719866",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 28,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Penty LLM (q16r45) · the reassembled archive and its gallery: a quantum-inspired language model, an agent and a family of in-browser LLMs from 0.8 to 9 billion parameters, all on the user's own device",
+  "url": "https://zenodo.org/records/24719812",
+  "published": "2026-12-01",
+  "authors": [
+   "Pavesi, Luca Eliseo"
+  ],
+  "summary": "✦ ━━━━━━━━━━━━━━━━━━━━ PENTY LLM · q16r45 ━━━━━━━━━━━━━━━━━━━━ ✦ Penty LLM is a personal research software project by Luca Eliseo Pavesi: a quantum-inspired language model , an agent and a family of large language models from 0.8 to 9 billion parameters that run on the user's own device, inside the web browser. When more strength is needed, Penty LLM Pro reaches DeepSeek V4 Pro through the owner's private server. «Tutto sul tuo dispositivo.» Everything on your device: the questions, the documents, the photos and the memory never leave it. This is an independent deposit of version q16r45. It contains the project archive penty-llm-q16r45.zip , reassembled from the nine parts of a split archive ( .z01 – .z08 and .zip ) and verified byte for byte, together with its OpenTimestamps proof, a gallery of seven photographs of the real application and the SHA-256 fingerprint of every file. ✦ The four pillars Component What it does ⚛️ QLM A simulated quantum language model: four quantum circuits of 16 qubits and 88 layers each, computed in full in the browser (exact state vector, 65,536 amplitudes), draft, rewrite and choose the answer, while a reasoning engine performs exact calculations and ",
+  "doi": "10.5281/zenodo.24719812",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "other-closed"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ptpipe: an agentic thermoplasmonics pipeline, verified from near field to device temperature",
+  "url": "https://zenodo.org/records/24719364",
+  "published": "2026-12-01",
+  "authors": [
+   "Lio, Giuseppe Emanuele"
+  ],
+  "summary": "Version used in the revised manuscript Optical-to-Thermal Pipeline for Multifunctional Plasmonic Metasurfaces: An AI-Agent Workflow from Multilayers to Three-Dimensional Nanoparticle Clusters (G. E. Lio, Photonics, revision 1). New Substrates in PT_Particle : particles, clusters and disks on a planar substrate, with the exact Fresnel background field and the substrate included in the thermal problem. Exact checks: an index- and conductivity-matched substrate reproduces Mie theory (σ_abs 0.28 %, σ_ext 0.26 %, ΔT 0.06 %). A sphere centered on a water/glass interface matches ΔT = P/[2π(κ₁+κ₂)R] within 0.15 %. PT_Cell : new template for 3D periodic metasurface cells (sub-diffractive lattices, resonators and films on a substrate). Without inclusions it reproduces the transfer matrix (ΔR 1.3e-5, ΔT 1.6e-6). Energy closure &lt; 1e-6; exact 1D temperature within 0.04 %. Case-file checks, validate.py and the agent instructions (AGENTS.md) extended to the new templates; data-set selection rules for refractiveindex.info. docs/outputs/ : text outputs (spectra, temperatures, particle-resolved values, logs) of every COMSOL run used in the paper. Cases added for the revision Substrate validation:",
+  "doi": "10.5281/zenodo.24719364",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 7,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "From a Mathematical Perspective, Religions are Updated Versions of One Another, and the Latest Version is Undoubtedly the Most Optimised Software Version, Just Like Different Versions of Linux and Windows. (6).",
+  "url": "https://zenodo.org/records/24718738",
+  "published": "2026-12-01",
+  "authors": [
+   "HAMZAH, SEYED RASOUL"
+  ],
+  "summary": "مقاله ۵۱ از ۱۰۰: فیزیک اطلاعات، ثبت دقیق اعمال ( كِتَابٌ لَّا يُغَادِرُ صَغِيرَةً وَلَا كَبِيرَةً إِلَّا أَحْصَاهَا ) و حافظه هولوگرافیک کیهان در قرآن و نظریه اطلاعات کوانتومی ۱. مقدمه: کیهان به&zwnj;مثابه رایانه کوانتومی و اصل پایستگی اطلاعات (Conservation of Quantum Information) در فیزیک نظری مدرن و نظریه اطلاعات کوانتومی &mdash; از جمله اصل پایستگی اطلاعات، قضیه عدم حذف کوانتومی و اصل هولوگرافیک &mdash; اطلاعات هیچ&zwnj;گاه در سامانه بسته کیهان به طور مطلق نابود نمی&zwnj;شوند؛ بلکه در تحولات واحد (Unitary Evolution) و همبستگی&zwnj;های غیرموضعی حفظ می&zwnj;شوند و ردپای فیزیکی هر رویداد، کنش یا برهم&zwnj;کنش در ساختار فضایی-اطلاعاتی ثبت می&zwnj;گردد. قرآن کریم به عنوان نسخه نهایی، ۱۴۰۰ سال پیش از نظام ثبت جامع و بدون خطای اعمال و رویدادها سخن گفت که نه کوچک&zwnj;ترین و نه بزرگ&zwnj;ترین امر را فرو نمی&zwnj;گذارد و آن را با دقتی کامل به شمارش و ثبت درمی&zwnj;آورد ( لَّا يُغَادِرُ صَغِيرَةً وَلَا كَبِيرَةً إِلَّا أَحْصَاهَا &mdash; کهف ۴۹)، و در آیاتی دیگر از ثبت گفتار توسط مراقبان آماده ( رَقِيبٌ عَتِيدٌ &mdash; ق ۱۸) و بازگویی اخبار زمین ( يَوْمَئِذٍ تُحَدِّثُ أَخْبَارَهَا &mdash; زلزال ۴) یاد می&zwnj;کند. در چارچوب منیفلد ۱۱۵۵ بعدی ( HIP-1155 )، این مضمون به ثبت پایدار و تغییرناپ",
+  "doi": "10.5281/zenodo.24718738",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data for a publication \"Experimental Study of the Effect of Surface Texture in Sliding Contacts Using Infrared Thermography\"",
+  "url": "https://zenodo.org/records/17814593",
+  "published": "2025-12-04",
+  "authors": [
+   "Omasta, Milan",
+   "Knoth, Tomáš",
+   "Šperka, Petr",
+   "Hajžman, Michal",
+   "Křupka, Ivan",
+   "Polach, Pavel",
+   "Hartl, Martin"
+  ],
+  "summary": "This dataset contains numerical data associated with the experimental results presented in the article &ldquo;Experimental Study of the Effect of Surface Texture in Sliding Contacts Using Infrared Thermography&rdquo;, published in Lubricants 2026, 14(2), 64. The dataset includes processed experimental data on friction, contact temperature, lubricant viscosity correction and film thickness in parallel and inclined lubricated sliding contacts with textured and non-textured surfaces. Individual CSV files correspond to the published figures. Accompanying metadata describe the data structure, physical quantities, units and relevant limitations.",
+  "doi": "10.5281/zenodo.17814593",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for publication \"Data-Driven State-of-Charge Estimation for Rechargeable Zinc-Air Batteries Using LSTM with EIS-Based Feature Engineering\"",
+  "url": "https://zenodo.org/records/24200091",
+  "published": "2026-11-13",
+  "authors": [
+   "Thranow, Jan-Ole"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.24200091",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Pose logs and scene descriptors: Stability of Localization and Tracking on Meta Quest Devices outdoors",
+  "url": "https://zenodo.org/records/24279840",
+  "published": "2026-11-16",
+  "authors": [
+   "Šopák, Petr",
+   "Chromy, Adam"
+  ],
+  "summary": "Data accompanying the article &ldquo;Stability of Localization and Tracking on Meta Quest Devices: Statistics, Sources of Failures and VR App for Identification&rdquo;. Three standalone headsets (Meta Quest 2, Quest 3 and Quest Pro) were carried simultaneously along one outdoor route on two winter days, from daylight into darkness. The dataset contains the pose logs of the headset and both controllers as delivered to the application (position, orientation and tracking status, logged at about 36 Hz) for every recording, the per-frame scene descriptors extracted from the passthrough video, and the logs of a supplementary repeatability measurement. The videos themselves are not included. The analysis code is available at https://github.com/xOrryx/reliability-analysis (version v2.1-revision).",
+  "doi": "10.5281/zenodo.24279840",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "R/V Hakuhou-Maru Cruise KH-19-4 Data used in the manuscript \"Mesoscale Cyclonic Eddies Supply Nutrients in Donut-shape from the Kuroshio Nutrient Stream to the Recirculation Gyre\"",
+  "url": "https://zenodo.org/records/24621206",
+  "published": "2026-11-28",
+  "authors": [
+   "Nagai, Takeyoshi",
+   "Kitamura, Minoru",
+   "Honda, Makio",
+   "Sukigara, Chiho",
+   "Miyazaki, Naho"
+  ],
+  "summary": "This dataset includes data obtained during the R/V Hakuho-Maru ceuise KH-19-4 in July 2019.&nbsp; &nbsp;",
+  "doi": "10.5281/zenodo.24621206",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Enhancing sLLM Translation for the Construction Domain via Fine-tuning and Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/abs/2611.40458v1",
+  "published": "2026-11-30",
+  "authors": [
+   "Min-Young Yu",
+   "Hanul Kim"
+  ],
+  "summary": "Communication barriers between site managers and a growing foreign workforce are a serious safety risk on construction sites. General-purpose translation applications misread construction-specific terminology, including Japanese-derived site slang, and such errors can become a latent cause of serious accidents. We propose a real-time, domain-specific translation system that combines a small language model (sLLM) with retrieval-augmented generation (RAG). Using LLM-based synthetic data generation, we build a Korean-English parallel corpus of 750 sentences centered on 50 key construction terms, and compare six configurations: a multilingual NMT baseline (M2M100 1.2B), its LoRA fine-tuned variant, a general-purpose sLLM (Gemma 3 4B), a fine-tuned Gemma 3 4B, the fine-tuned model with RAG, and the proposed Gemma 3 4B with RAG, which retrieves exact term translations from an external knowledge base. On 250 held-out sentences, the proposed model attains the highest semantic accuracy (COMET 0.846, against 0.833 for the fine-tuned sLLM and 0.770 for the zero-shot sLLM) without any parameter update, while fine-tuning yields the highest lexical overlap (BLEU 23.35, chrF 59.20). Adding RAG to",
+  "doi": null,
+  "arxiv_id": "2611.40458v1",
+  "query": "abs:\"small language model\" AND abs:\"on-device\"",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MHRC: A Multimodal Human-Robot Collaboration Dataset for Human Motion Behavior estimation",
+  "url": "https://zenodo.org/records/24680632",
+  "published": "2026-11-30",
+  "authors": [
+   "hossain, sakif"
+  ],
+  "summary": "Here, we present a multimodal, simple task-based HRC dataset. This dataset provides RGB, depth, and 3D skeleton data from 10 participants (5 repetitions each) performing a block arrangement task in collaboration with a Franka Emika Panda robot. The dataset contains a total of 2190 samples, each containing up to 40 frames for each data modality. This dataset aims to support human motion behavior estimation/modelling in a human-robot collaboration setup. Refer to https://github.com/sakifhossain/MHRCdataset for more details. If you use our dataset, please cite our work. @inproceedings{hossain2026mhrc, &nbsp; title={MHRC: A Multimodal Human-Robot Collaboration Dataset for Human Motion Estimation}, &nbsp; author={Hossain, Sakif and M{\\\"u}ller, J{\\\"o}rg P and Kesavan, Madhumitha}, &nbsp; booktitle={2026 12th International Conference on Automation, Robotics and Applications (ICARA)}, &nbsp; pages={48--52}, &nbsp; year={2026}, &nbsp; organization={IEEE}, &nbsp; url={https://doi.org/10.1109/ICARA69401.2026.11480370} }",
+  "doi": "10.5281/zenodo.24680632",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 388,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MicroSim: A Web-Based Tool for Pore-Scale Flow Simulations in Microfluidic Systems",
+  "url": "https://zenodo.org/records/24716619",
+  "published": "2026-12-01",
+  "authors": [
+   "Weinhardt, Felix"
+  ],
+  "summary": "MicroSim is an open-source, web-based tool for image-based flow simulations in microfluidic systems and other quasi-two-dimensional geometries with spatially varying apertures. It provides an accessible interface to a DuMuX-based pseudo-3D Stokes flow model through the Galaxy platform. Free and accessible computing: MicroSim is freely available through the European Galaxy platform and can be accessed directly through a web browser without requiring user registration or local software installation. The computational resources required to perform the simulations are provided free of charge by the Galaxy infrastructure, eliminating the need for dedicated local computing resources. Access MicroSim: usegalaxy.eu &ndash; MicroSim The tool takes an 8-bit grayscale PGM image representing the spatially varying aperture of a microfluidic cell, together with the physical pixel dimensions and the channel height, as input. It computes the flow field driven by a prescribed pressure difference between the inlet and outlet and returns spatially resolved pressure and velocity fields in VTU format. MicroSim is intended to bridge the gap between experimental investigations and numerical modeling by m",
+  "doi": "10.5281/zenodo.24716619",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Measuring the carbon and water footprint of multi-agent ai systems: a per-agent attribution methodology",
+  "url": "https://zenodo.org/records/24719842",
+  "published": "2026-12-01",
+  "authors": [
+   "Jain, Eshaan"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.24719842",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MULTIMEDIA ALOQA TARMOQLARIDA MA'LUMOTLARNI UZATISH SAMARADORLIGINI OSHIRISH USULLARI",
+  "url": "https://zenodo.org/records/24720038",
+  "published": "2026-12-01",
+  "authors": [
+   "Joraboyeva, Bibifotima",
+   "Joraboyeva, Hurixon",
+   "Dalibekov, Lochinbek"
+  ],
+  "summary": "Mazkur maqolada multimedia aloqa tarmoqlarida ma'lumotlarni uzatish samaradorligini oshirishning zamonaviy usullari, texnologiyalari va algoritmlari tadqiq etilgan. Multimedia ma'lumotlarini uzatishda tarmoqning o'tkazuvchanlik qobiliyati, paketlarning kechikishi, paketlar yo'qotilishi hamda xizmat ko'rsatish sifati kabi asosiy ko'rsatkichlar tahlil qilingan. Shuningdek, ma'lumotlarni siqish, adaptiv uzatish, trafikni optimallashtirish, dasturiy boshqariladigan tarmoqlar, bulutli texnologiyalar va sun'iy intellekt imkoniyatlaridan foydalanish masalalari yoritilgan. Multimedia aloqa tarmoqlarining barqarorligini ta'minlash, mavjud tarmoq resurslaridan oqilona foydalanish hamda foydalanuvchilarga yuqori sifatli xizmat ko'rsatish bo'yicha ilmiy-amaliy takliflar ishlab chiqilgan.",
+  "doi": "10.5281/zenodo.24720038",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Access metadata of 20 scientific dataset records in Redape (Embrapa) and Arca Dados (Fiocruz): record-level data and reproducibility package",
+  "url": "https://zenodo.org/records/24719534",
+  "published": "2026-12-01",
+  "authors": [
+   "Couto Corrêa da Silva, Fabiano"
+  ],
+  "summary": "Record-level data and reproducibility package supporting the article \"Access boundaries in scientific data repositories: a record-level analysis of access metadata in two Brazilian Dataverse installations\". The corpus comprises 20 public dataset records, 10 from Redape (Embrapa) and 10 from Arca Dados (Fiocruz), both Dataverse installations, inspected on 24 September 2026. For each repository the complete first results page was taken for an empty query, object type = datasets, descending dateSort ordering, page 1. File-access metadata were checked through the native Dataverse API on the same date. Each record is fixed by DOI and inspected version. Contents: corpus provenance and record-level access table (S1); record-level dossier with documentary observations, analytical roles and interpretive limits (S2); analytical CSV with data dictionary; selection protocol; expected results; Python 3 reproduction script (standard library only) with saved output; SHA-256 checksums. The script regenerates the access-class table, the restricted-record indicators and the post hoc sensitivity check reported in the article. Restricted-file contents, contact addresses and complete raw repository des",
+  "doi": "10.5281/zenodo.24719534",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "D2.3 - Dataset Profiling Services",
+  "url": "https://zenodo.org/records/24719259",
+  "published": "2026-12-01",
+  "authors": [
+   "Fürst, Jonathan",
+   "Zhang, Yi",
+   "Stockinger, Kurt",
+   "Amico, Beatrice",
+   "Qi, Yanlin"
+  ],
+  "summary": "This document describes the implementation of the dataset profiling services which extract important information from structured and unstructured data to enhance the discovery, management and exploration of dataset within the project ecosystem. The design and the architecture of the data profiling services are described in Deliverable D2.1, which should be read before this document.",
+  "doi": "10.5281/zenodo.24719259",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Angular Current and Gravitational Rotation: The Whole Body and Its Coupled Invariant",
+  "url": "https://zenodo.org/records/24719668",
+  "published": "2026-12-01",
+  "authors": [
+   "STORM, Jeremy"
+  ],
+  "summary": "EXTENDED ABSTRACT: A proposed field theory of angular current and gravitational rotation. I mathematically show that the signed angular current in the matched cylinder determines the rotation of its material observers. Two oppositely directed light paths read that rotation. Their time sum measures the circumference; their time difference measures the metric shift. I then derive the forward and inverse relations in the same material frame: D&Omega;)&prime;&nbsp;= c&kappa;j j=&minus;T&circ;&circ;0ϕ s&minus;&minus;s+ = 4&pi;a/c. ADDITIONALLY: Proposed completion theorems for the body and worldline",
+  "doi": "10.5281/zenodo.24719668",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code, pre-registration protocols, and derived evaluation archives for: Few-date Sentinel-2 forest disturbance detection under residual cloud and snow",
+  "url": "https://zenodo.org/records/24719726",
+  "published": "2026-12-01",
+  "authors": [
+   "Zhao, Hang"
+  ],
+  "summary": "Reproducible analysis code, hash-pinned pre-registration criteria, derived summary tables, publication figures, and automated verification scripts accompanying the manuscript \"Few-date Sentinel-2 forest disturbance detection under residual cloud and snow: a benchmark, a strict-clear reversal, and a two-date confirmation lever\". Contents include the sixteen-arm few-date Sentinel-2 benchmark pipeline, paired cluster-bootstrap routines, two generations of analytic criteria evaluations, three pre-registered single-change experiments (spectral clustering, SWIR-protected projection, and two-date confirmation), post-hoc sensitivity diagnostics (common-target intersection DiD, business low-prevalence re-weighting, spatial K-means blocks, and unbiased covariance scaling), all manuscript and supplementary tables (CSV/Markdown/LaTeX), 300-dpi PNG and vector PDF figures, a machine-readable numeric provenance ledger (1,446 entries), and SHA-256 checksums (MANIFEST_ZENODO.sha256). This version additionally archives the pre-registered contamination-injection and reduced external-check records behind Supplementary Tables S7-S8 and Figures S2-S5: U1/U1.5/U2.3 PREREG documents, result CSV/JSON files",
+  "doi": "10.5281/zenodo.24719726",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "virtual-chip": 3,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 10,
+   "license": "eupl-1.2"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "D2.1 Dataset Profiling Design Report",
+  "url": "https://zenodo.org/records/24714406",
+  "published": "2026-12-01",
+  "authors": [
+   "Stockinger, Kurt",
+   "Nooralahzadeh, Farhad",
+   "Amico, Beatrice",
+   "Combi, Carlo",
+   "Xydas, Mike",
+   "Qi, Yanlin",
+   "Zhang, Yi"
+  ],
+  "summary": "This document describes the dataset profiling services which extract important information from structured and unstructured data. Specifically, structured dataset profiling extracts information from database tables such as number of tables, columns, rows, and primary/foreign keys. The unstructured dataset profiling service extracts information from documents such as key words or summary information. All this information can either be used by end-users to get better insights into datasets or also by the dataset discovery services to automatically query data.",
+  "doi": "10.5281/zenodo.24714406",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "GEONEAT 2D Heterogeneous Fracture Aperture and Reynolds-Based Flow Fields Run 01",
+  "url": "https://zenodo.org/records/24717653",
+  "published": "2026-12-01",
+  "authors": [
+   "Lenci, Alessandro"
+  ],
+  "summary": "This dataset contains 100 Monte Carlo realizations of steady flow in rough-walled fractures, generated as part of the GEONEAT project (Horizon Europe, grant agreement No. 101111216). The data were used to investigate how spatial variations in fracture aperture affect hydrodynamic transport. For each realization, a synthetic aperture field was generated using a fast Fourier transform (FFT) method. The two-dimensional Reynolds equation, obtained under the lubrication approximation, was then solved using a custom Newton-based solver. The HDF5 file contains the aperture field, the pressure field, and the longitudinal and transverse velocity components for each realization. The dataset follows the GEONEAT Data Management Plan. The HDF5 file can be opened in HDFView or read using h5read in MATLAB or h5py in Python. The accompanying README documents the file structure, parameter values, and licensing terms. Related publication Lenci, A., M&eacute;heust, Y., Dentz, M., &amp; Di Federico, V. (2026). Stochastic modelling and upscaling of hydrodynamic transport in geological fractures. Journal of Fluid Mechanics , 1039 , A28. https://doi.org/10.1017/jfm.2026.11831",
+  "doi": "10.5281/zenodo.24717653",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 302,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exchange spin-wave propagation in gallium-substituted yttrium iron garnet nanowaveguides",
+  "url": "https://zenodo.org/records/24716693",
+  "published": "2026-12-01",
+  "authors": [
+   "Voronov, Andrey",
+   "Levchenko, Khrystyna",
+   "Verba, Roman",
+   "Davídková, Kristýna",
+   "Dubs, Carsten",
+   "Urbánek, Michal",
+   "Wang, Qi",
+   "Suess, Dieter",
+   "Abert, Claas",
+   "Chumak, Andrii"
+  ],
+  "summary": "Spin-wave-based computing has emerged as a promising approach to overcome the fundamental limitations of complementary metal-oxide-semiconductor technologies. However, the increasing demand for device miniaturization down to a 100 nm scale presents significant challenges for long-distance spin-wave transport. Gallium-substituted yttrium iron garnet (Ga:YIG) offers a potential solution to these challenges due to its unique magnetic properties. The reduced saturation magnetization in Ga:YIG enables efficient excitation of exchange-dominated spin waves, which exhibit enhanced transport characteristics compared with dipolar-dominated modes in conventional materials. Here, we present the first comprehensive study combining experimental, analytical, and numerical investigations of spin-wave propagation in Ga:YIG waveguides down to 145 nm width and 73 nm thickness. Using microfocused Brillouin light scattering spectroscopy, TetraX simulations, and analytical dispersion calculations, we demonstrate that Ga:YIG waveguides support spin waves with significantly higher group velocities up to 600&thinsp;&thinsp;m/s. This value remains constant for structures with different widths, leading to lo",
+  "doi": "10.1103/w648-z6zq",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Wind Farm Wake Benchmark Metadata (IEA Wind Task 57 AWAKEN)",
+  "url": "https://zenodo.org/records/24574380",
+  "published": "2026-12-01",
+  "authors": [
+   "Marykovskiy, Yuriy"
+  ],
+  "summary": "A ready-to-use benchmark for wind farm wake models: the observations of one diurnal cycle at the King Plains wind farm, Oklahoma, on 24 August 2023 (a nocturnal low-level jet, a stable night and an unstable afternoon) as released to the 16 participating groups of the AWAKEN benchmark of IEA Wind TCP Task 57 (JAM), over three phases of progressively richer observations: turbine SCADA at 1 min, profiling and scanning lidar wind profiles, nacelle-lidar wake scans, sonic anemometers, thermodynamic profiles and air density, with the turbine layout of King Plains and Armadillo Flats and the terrain. The observations are published as 52 netCDF files of the three phase archives of the benchmark inputs record: 10.5281/zenodo.15623845 (see Related works). This record holds machine readble sidecar metadata for those files in&nbsp; croissant.json (mlcroissant 1.0). Additionally this record supplies a derived awaken.derived.terrain.parquet file with processed terrain data. The metdata file describes the three archives and every file used from them, each with its SHA-256, and the observation tables built from those files: every column with its type, its QUDT unit, its meaning, the netCDF variabl",
+  "doi": "10.5281/zenodo.24574380",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reducing Material Consumption and Enhancing Cost Performance Through VSM-DMAIC Integration in Automotive Painting Operations at PT XYZ Karawang",
+  "url": "https://zenodo.org/records/24719001",
+  "published": "2026-12-01",
+  "authors": [
+   "Yulianto, Hubertus Davy"
+  ],
+  "summary": "The automotive painting process requires effective material control to reduce operational costs while maintaining product quality. At PT XYZ Karawang, material consumption exceeded established standards, resulting in material waste and additional production costs. Based on the 2025 baseline (n&thinsp;=&thinsp;12 monthly observations per material), the three largest sources of material loss were Neo Amilac 300 ARC White overspray, Phosphate PB-L3020RG overconsumption, and Sealtop DS550 loss during flushing, with a total loss cost of IDR 20.612 per unit; one-sample t-tests confirmed that baseline consumption of all three materials significantly exceeded the standard (p&thinsp;&lt;&thinsp;0.001). This study integrates Value Stream Mapping (VSM) and DMAIC to reduce material consumption and improve cost performance. VSM visualized material and information flows and located waste across the painting process, while DMAIC measured material loss, analyzed root causes using Pareto and Fishbone analysis, and implemented and controlled improvement solutions. Improvements included installing an electrostatic gun for the Neo Amilac process, adjusting the Phosphate dosing cycle, and installing a ",
+  "doi": "10.5281/zenodo.24719001",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset: Sphagnum communities along a gradient of drainage effects in Norway",
+  "url": "https://zenodo.org/records/24718781",
+  "published": "2026-12-01",
+  "authors": [
+   "Fandrem, Marte",
+   "Kolstad, Anders Lorentzen"
+  ],
+  "summary": "This is a dataset of moss growth measuremnts from a drained raised bog in central Norway. See the associated data paper for details.",
+  "doi": "10.5281/zenodo.24718781",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 2,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for: Drucker-Prager micro-modelling of masonry shear walls with standard finite element tools: calibrated continuum versus uncalibrated cohesive-interface models",
+  "url": "https://zenodo.org/records/24718732",
+  "published": "2026-12-01",
+  "authors": [
+   "Çambay, Ertuğrul",
+   "Karaton, Muhammet"
+  ],
+  "summary": "This dataset accompanies the article \"Drucker-Prager micro-modelling of masonry shear walls with standard finite element tools: calibrated continuum versus uncalibrated cohesive-interface models\" by E. Çambay and M. Karaton (submitted to Structures ). The study examines whether a masonry micro-model built only from standard features of a general-purpose finite element code (ANSYS Mechanical APDL) can reproduce the Eindhoven shear walls JD4, JD6 and JD7 (vertical pre-loads of 30, 120 and 210 kN) with the material properties measured on the same masonry. Two models are compared: (i) a continuum micro-model in which the bricks and the mortar joints are Drucker-Prager regions, analysed both with wall-by-wall calibrated parameters and with the measured properties; and (ii) an interface micro-model in which Drucker-Prager units are connected by cohesive–frictional contact (bilinear cohesive zone model) at all joints, so that the joints can open, close and slide. The archive Cambay_Karaton_Eindhoven_DP_models.rar contains: ANSYS APDL input files of the continuum and interface finite element models of walls JD4, JD6 and JD7; the scripts used to generate, run and post-process the analyses; ",
+  "doi": "10.5281/zenodo.24718732",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Multilingualism and working memory: The role of formal vs. informal language learning",
+  "url": "https://doi.org/10.1016/j.jneuroling.2026.101385",
+  "published": "2027-05",
+  "authors": [
+   "Amin Mohammed",
+   "Alessandra Rampinini",
+   "Irene Balboni",
+   "Raphael Berthele",
+   "Narly Golestani",
+   "Olga Kepinska"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.jneuroling.2026.101385",
+  "arxiv_id": null,
+  "query": "analog in-memory computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "12 Memory Wars",
+  "url": "https://doi.org/10.1515/9781531514747-014",
+  "published": "2027-12-31",
+  "authors": [],
+  "summary": "",
+  "doi": "10.1515/9781531514747-014",
+  "arxiv_id": null,
+  "query": "analog in-memory computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ }
+]

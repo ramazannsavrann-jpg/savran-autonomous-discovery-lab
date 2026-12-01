@@ -1,0 +1,761 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code, pre-registration protocols, and derived evaluation archives for: Few-date Sentinel-2 forest disturbance detection under residual cloud and snow",
+  "url": "https://zenodo.org/records/24719726",
+  "published": "2026-12-01",
+  "authors": [
+   "Zhao, Hang"
+  ],
+  "summary": "Reproducible analysis code, hash-pinned pre-registration criteria, derived summary tables, publication figures, and automated verification scripts accompanying the manuscript \"Few-date Sentinel-2 forest disturbance detection under residual cloud and snow: a benchmark, a strict-clear reversal, and a two-date confirmation lever\". Contents include the sixteen-arm few-date Sentinel-2 benchmark pipeline, paired cluster-bootstrap routines, two generations of analytic criteria evaluations, three pre-registered single-change experiments (spectral clustering, SWIR-protected projection, and two-date confirmation), post-hoc sensitivity diagnostics (common-target intersection DiD, business low-prevalence re-weighting, spatial K-means blocks, and unbiased covariance scaling), all manuscript and supplementary tables (CSV/Markdown/LaTeX), 300-dpi PNG and vector PDF figures, a machine-readable numeric provenance ledger (1,446 entries), and SHA-256 checksums (MANIFEST_ZENODO.sha256). This version additionally archives the pre-registered contamination-injection and reduced external-check records behind Supplementary Tables S7-S8 and Figures S2-S5: U1/U1.5/U2.3 PREREG documents, result CSV/JSON files",
+  "doi": "10.5281/zenodo.24719726",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "virtual-chip": 3,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 10,
+   "license": "eupl-1.2"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Verification granularity for authenticated medical-image archives: code and measurements",
+  "url": "https://zenodo.org/records/24719179",
+  "published": "2026-12-01",
+  "authors": [
+   "Alfarajat, Mua'ad"
+  ],
+  "summary": "Code, specification and measurement outputs for the manuscript \"Where Should the Tag Go? Verification Granularity for Authenticated Medical-Image Archives\" (Mua'ad Alfarajat, Malik Al-Essa, Ismail Altaharwa and Abeer Al-Hyari). The study compares one tag over a whole object with one tag per segment while each AEAD is held fixed (AES-256-GCM, ChaCha20-Poly1305, AES-256-GCM-SIV and Ascon-AEAD128), measures archive reads from a file, and tests the receivers that the timings go through. One script runs every experiment and writes every number in the manuscript as a LaTeX macro; a second script checks each statement the text makes about those numbers. Contents: the specification of the experimental construction CLX-Duplex and of the per-segment AEAD wrapper, reference and vectorised implementations, a reimplementation of IDMM-SIV-H, the benchmark and receiver harnesses, the conformance suite (vectors, fuzzing corpora, regression inputs), the script that fetches and builds pinned third-party libraries, the outputs of the published run (exp/published) and MANIFEST.json, which gives the SHA-256 of every file and traces every reported value to the experiment that produced it. See README.md ",
+  "doi": "10.5281/zenodo.24719179",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 3,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Leakage-Audited Volatility Forecasting Benchmark for Six ASEAN Equity Markets: Code and Results",
+  "url": "https://zenodo.org/records/24719313",
+  "published": "2026-12-01",
+  "authors": [
+   "Wareesri, Prapassorn",
+   "Ieamvijarn, Subunn"
+  ],
+  "summary": "Code, out-of-sample forecasts and result tables accompanying the article \"Do Hybrid GARCH&ndash;Deep Learning Models Really Beat HAR? A Leakage-Audited Benchmark with Explainability and Conformal Risk Calibration on Six ASEAN Equity Markets\" by Prapassorn Wareesri and Subunn Ieamvijarn, submitted to Machine Learning and Knowledge Extraction (MDPI). The study compares ten one-day-ahead volatility forecasting models (HAR, HAR-X, GARCH, EGARCH, random forest, XGBoost with three input sets, LSTM and LSTM-GARCH) on six ASEAN equity indices (SET, JKSE, KLCI, PSEi, STI and VN-Index) over 2016&ndash;2025. All 14,731 forecasts are strictly out-of-sample: models are re-estimated annually on an expanding window, all tuning uses training data only, and US predictors such as the VIX enter only from the last US session before the Asian close. The package also includes SHAP explanations for the hybrid model and Value-at-Risk backtests comparing a Normal VaR with adaptive conformal calibration. Contents: - code/: the full Python pipeline (data download, feature construction, models, rolling forecasts, evaluation), a converter and data-quality audit for Investing.com files, and a script that rebuil",
+  "doi": "10.5281/zenodo.24719313",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data Characteristics Over Model Choice: A Six-Dataset Benchmark of Tree Ensembles, Imbalance Handling, Calibration and the Prevalence Trap in Financial Fraud Detection",
+  "url": "https://zenodo.org/records/24717351",
+  "published": "2026-12-01",
+  "authors": [
+   "Maleki, Narges",
+   "Dinh, Thi Hong Nhung"
+  ],
+  "summary": "Machine-learning studies of payment fraud detection usually report results on a single benchmark, often after rebalancing the classes, which makes it hard to know whether reported gains come from the method or from the data and the evaluation protocol. We evaluate one consistent pipeline (logistic regression and five tree-based learners, class weighting, SMOTE and ADASYN, probability calibration with decision-threshold selection, and soft-voting, weighted-voting and stacking ensembles) on six public fraud datasets that together span 0.13%&ndash;3.5% fraud prevalence, 10&ndash;433 features and 0.28&ndash;6.4 million records. Three findings stand out. First, the dataset explains far more of the variation in performance than the learner does: across tree models, 92.5% of the variance in PR-AUC lies between datasets, and the best PR-AUC ranges from 0.18 (Bank Account Fraud) to 0.96 (PaySim). Second, the largest and most reliable gains came from how the probabilities are turned into decisions, not from resampling or ensembling. Isotonic calibration of a cost-sensitive XGBoost model, fitted on a separate calibration split, raised test F1 at the default threshold from 0.38 to 0.60 on IEEE",
+  "doi": "10.5281/zenodo.24717351",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for Data-Efficient Correction of Neural Density Functionals for Coupled-Cluster Atomization Energies",
+  "url": "https://zenodo.org/records/24716634",
+  "published": "2026-12-01",
+  "authors": [
+   "Feng, Guohao",
+   "Shen, Wei",
+   "Sun, Hongqi",
+   "Wang, Xiaokun",
+   "Hang, Tao"
+  ],
+  "summary": "Companion data and code for a study of data-efficient corrections to molecular atomization energies. The original ZIP contains compact MSR-ACC/TAE25 analysis tables and split identifiers, primary and descriptor-ablation results, analysis and verification scripts, historical exploratory outputs, and W4-17 benchmark and reconstruction files. Download the repository snapshot and extract the original Feng_NeuralDFTCorrection_Data.zip inside it. The snapshot includes the README, rights notice, and GNU GPL v3 text. The original ZIP has SHA-256 72e6085a29f86f646b4c4952a29acc7744ea22013bacadecf323c5833ec48ab1. Component-specific reuse terms apply. The MSR-ACC/TAE25 source data are under CDLA-Permissive-2.0. The W4-17 geometries and reference table are supplied under the GNU GPL v3 terms of the ACCDB distribution. The rights holders reserve their rights in the study's original code and materials. The archive is publicly downloadable.",
+  "doi": "10.5281/zenodo.24716634",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "other-closed"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Edge and Cloud Computing in Smart Cities",
+  "url": "https://doi.org/10.3390/fi17030118",
+  "published": "2025-03-06",
+  "authors": [
+   "Μαρία Τρίγκα",
+   "Elias Dritsas"
+  ],
+  "summary": "The evolution of smart cities is intrinsically linked to advancements in computing paradigms that support real-time data processing, intelligent decision-making, and efficient resource utilization. Edge and cloud computing have emerged as fundamental pillars that enable scalable, distributed, and latency-aware services in urban environments. Cloud computing provides extensive computational capabilities and centralized data storage, whereas edge computing ensures localized processing to mitigate network congestion and latency. This survey presents an in-depth analysis of the integration of edge and cloud computing in smart cities, highlighting architectural frameworks, enabling technologies, application domains, and key research challenges. The study examines resource allocation strategies, real-time analytics, and security considerations, emphasizing the synergies and trade-offs between cloud and edge computing paradigms. The present survey also notes future directions that address critical challenges, paving the way for sustainable and intelligent urban development.",
+  "doi": "10.3390/fi17030118",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 201,
+   "type": "article",
+   "venue": "Future Internet",
+   "oa_url": "https://www.mdpi.com/1999-5903/17/3/118/pdf?version=1741267603",
+   "openalex_id": "https://openalex.org/W4408188742"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "xxrjun/verilog-eval",
+  "url": "https://huggingface.co/datasets/xxrjun/verilog-eval",
+  "published": "2026-01-28",
+  "authors": [
+   "xxrjun"
+  ],
+  "summary": "dataset · - · indirme 79 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 79,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "METU Archaeogenomics Dataset - Imputed (Odd Numbered)",
+  "url": "https://zenodo.org/records/24503700",
+  "published": "2026-11-24",
+  "authors": [
+   "CompEvo Research Group"
+  ],
+  "summary": "English &nbsp; METU Archaeogenomics Dataset - Imputed (Odd numbered autosomal chromosomes) This repository contains the autosomal imputed dataset comprising 2,536 ancient individuals, in vcf format, generated for the project \"A worldwide archaeogenomic study of changing kinship- and gender-related traditions and mobility patterns over the last 12,000 years\" (TUBITAK 1001, Project No: 124Z297). &nbsp; Genomes are aligned to the hg37 reference genome. Imputation is performed by following GLIMPSE2 (Rubinacci et al., 2023) tutorial (https://odelaneau.github.io/GLIMPSE/). &nbsp; For sample information, please refer to the annotation file `kinship2026.anno` (this anno file contains information for both imputed and pseudohaploid data). For the imputed dataset of even numbered autosomal chromosomes, please refer to 10.5281/zenodo.24558082 , and for pseudohaploid datatset 10.5281/zenodo.24549841 repositories. &nbsp; T&uuml;rk&ccedil;e &nbsp; ODT&Uuml; Arkeogenomik Veriseti - İmp&uuml;te (Tek numaralı otozomal kromozomlar) Bu arşiv, \"Soybağı, Toplumsal Cinsiyet ve İnsan Hareketliliğiyle İlgili Son 12 Bin Yıl İ&ccedil;inde D&uuml;nya &Ccedil;apında Değişen Geleneklerin Arkeogenomik Veriyle İn",
+  "doi": "10.5281/zenodo.24503700",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "METU Archaeogenomics Dataset - Imputed (Even Numbered)",
+  "url": "https://zenodo.org/records/24558082",
+  "published": "2026-11-26",
+  "authors": [
+   "CompEvo Research Group"
+  ],
+  "summary": "English METU Archaeogenomics Dataset - Imputed (Even numbered autosomal chromosomes) This repository contains the autosomal imputed dataset comprising 2,536 ancient individuals, in vcf format, generated for the project \"A worldwide archaeogenomic study of changing kinship- and gender-related traditions and mobility patterns over the last 12,000 years\" (TUBITAK 1001, Project No: 124Z297). Genomes are aligned to the hg37 reference genome. Imputation is performed by following GLIMPSE2 (Rubinacci et al., 2023) tutorial (https://odelaneau.github.io/GLIMPSE/). For sample information, please refer to the annotation file `kinship2026.anno` (this anno file contains information for both imputed and pseudohaploid data). For the imputed dataset of odd numbered autosomal chromosomes, please refer to 10.5281/zenodo.24503700 , and for pseudohaploid datatset 10.5281/zenodo.24549841 repositories. T&uuml;rk&ccedil;e ODT&Uuml; Arkeogenomik Veriseti - İmp&uuml;te (&Ccedil;ift numaralı otozomal kromozomlar) Bu arşiv, \"Soybağı, Toplumsal Cinsiyet ve İnsan Hareketliliğiyle İlgili Son 12 Bin Yıl İ&ccedil;inde D&uuml;nya &Ccedil;apında Değişen Geleneklerin Arkeogenomik Veriyle İncelenmesi\" (T&Uuml;BİTAK 10",
+  "doi": "10.5281/zenodo.24558082",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "METU Archaeogenomics Dataset - Pseudohaploid",
+  "url": "https://zenodo.org/records/24549841",
+  "published": "2026-11-26",
+  "authors": [
+   "CompEvo Research Group"
+  ],
+  "summary": "English &nbsp; METU Archaeogenomics Dataset - Pseudohaploid This repository contains the pseudohaploid dataset comprising 8,131 ancient individuals, in eigenstrat format, generated for the project&nbsp; \"A worldwide archaeogenomic study of changing kinship- and gender-related traditions and mobility patterns over the last 12,000 years\" (TUBITAK 1001, Project No: 124Z297). &nbsp; Genomes are aligned to the hg37 reference genome. The reference SNP panel was obtained from The 1000 Genomes v3 (1KGv3) dataset (1000 Genomes Project Consortium, 2015) and filtered, first for a range of quality attributes following Koptekin et al. (2023) and subsequently for variants present at a frequency of at least 1% in any of the global populations found in the 1KGv3 dataset. After filtering, 12,217,411 SNPs remained for autosomes (kinship2026.nov.1000Gv3.*) and 636,258 SNPs remained for the X chromosome (kinship2026.nov.1000Gv3.X.*). &nbsp; For sample information, please refer to the annotation file `kinship2026.nov.1000Gv3.anno`. For the imputed dataset, please refer to&nbsp; 10.5281/zenodo.24503700 and 10.5281/zenodo.24558082 repositories. &nbsp; T&uuml;rk&ccedil;e &nbsp; ODT&Uuml; Arkeogenomik Veri",
+  "doi": "10.5281/zenodo.24549841",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Shape of Intelligence: From data and classical models to Transformers, generative systems, and trustworthy deployment",
+  "url": "https://zenodo.org/records/24718068",
+  "published": "2026-11-30",
+  "authors": [
+   "Hami, Mohsen"
+  ],
+  "summary": "The Shape of Intelligence is a 142-page visual introduction to modern artificial intelligence and machine learning. Rather than relying on heavy equations or framework-specific code, the book explains one concept per page through plain language, a dedicated architectural diagram, a short thought experiment, and a matching interactive browser lab. &nbsp; The book is organized into 10 parts (100 single-page chapters) that follow the full path from raw data to deployed AI systems: &nbsp; - Part I (Ch. 1&ndash;10) &mdash; Before the Model: Problem framing, train/test splits, data leakage, class imbalance, scaling, and augmentation. - Part II (Ch. 11&ndash;20) &mdash; A Prediction Has a Price: KNN, linear and logistic regression, loss geometry, decision thresholds, ROC/PR curves, and calibration. - Part III (Ch. 21&ndash;30) &mdash; Will It Work Tomorrow?: Overfitting, the bias&ndash;variance trade-off, regularisation, decision trees, ensembles, PCA, and anomaly detection. - Part IV (Ch. 31&ndash;40) &mdash; Learning Inside the Network: Neurons, activation functions, backpropagation, Adam, dropout, residual connections, and embeddings. - Part V (Ch. 41&ndash;50) &mdash; A Picture Become",
+  "doi": "10.5281/zenodo.24718068",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "bsm1-sensor-design: Bayesian and Kalman-filter sensor network design for the Benchmark Simulation Model No. 1 (code)",
+  "url": "https://zenodo.org/records/24694654",
+  "published": "2026-11-30",
+  "authors": [
+   "Gil, Daiana",
+   "Fernández, Cecilia",
+   "Cedeño, Marco",
+   "Pantano, Nadia",
+   "Scaglia, Gustavo",
+   "Rodriguez, Leandro"
+  ],
+  "summary": "Python code (NumPy/SciPy only) that reproduces the results of the article \"Beyond Gramian Rank in Activated Sludge Plants: Bayesian and Kalman-Filter Criteria for the Design of Sensor Networks with Unreliable Sensors\" (submitted to Industrial &amp; Engineering Chemistry Research): open-loop BSM1 model (ASM1 + Tak&aacute;cs settler, 145 states), linearization at weather-dependent operating points, noise- and availability-weighted observability Gramians, Bayesian A-optimal and steady-state Kalman-filter design criteria, certified lower bounds, NSGA-II, exhaustive verification, Monte Carlo failure analysis, and extended Kalman filter validation. The BSM1 influent files are not included (see data/README.md).",
+  "doi": "10.5281/zenodo.24694654",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "REALISE Milestone 3.1: A protocol for a systematic online living evidence summary of research assessment reform methods (REALISE-SOLES) Version 1.0",
+  "url": "https://zenodo.org/records/24718079",
+  "published": "2026-11-30",
+  "authors": [
+   "Smith, Sean",
+   "Ross-Hellauer, Tony",
+   "Kaltenbrunner, Wolfgang",
+   "Weissgerber, Tracey",
+   "Tinsdeall, Francesca",
+   "Macleod, Malcolm Robert",
+   "Sena, Emily S"
+  ],
+  "summary": "To curate an accessible evidence base on methods of research assessment reform, we will develop a Systematic Online Living Evidence Summary (SOLES; &lsquo;REALISE-SOLES&rsquo;). This online platform will provide a comprehensive and continuously updated summary of the evidence on research assessment reform. This will enable us to map the existing evidence on research assessment practices and determine which methods have been formally evaluated for their effectiveness. &nbsp; The SOLES approach has advantages over traditional scoping review methodology , in the volume of information which can be summarised, the reduced time taken to do so, and how easily this summary can be updated. The SOLES methodology involves automating key systematic review processes to identify and annotate relevant literature , using state-of-the-art approaches such as machine learning, natural language processing (NLP ) and large language models (LLMs) . The SOLES database is displayed as an interactive web application that will provide an up-to-date overview of all included literature . Users will be able to interact with a visual summary of the curated information, interrogate the dataset, and download rele",
+  "doi": "10.5281/zenodo.24718079",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 3,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "An Amplitude-Restricted Correlation Bound for Two SU(3) Plaquette Conjugacy Classes at Separation 129",
+  "url": "https://zenodo.org/records/24719930",
+  "published": "2026-12-01",
+  "authors": [
+   "Umeno, Ken"
+  ],
+  "summary": "We estimate the equal-time correlation between the conjugacy classes of two unit plaquettes separated by 129 lattice spacings in an isolated open SU(3) cube with 769 vertices per axis. We use the ground-state probability law of the Wilson Hamiltonian at &epsilon; = 2&minus;128. If a centered, unit-variance class function of one plaquette has essential supremum at most 250, its absolute correlation with every finite-variance class function of the other is below 2.794 &times; 10&minus;9. The absolute covariance of any two class events is below 1.29 &times; 10&minus;19. The calculation uses the absence of a linear color-singlet Hermite component, an enclosure of the open-cube covariance kernel, and an earlier finite-volume trial-vacuum estimate. We identify the localized operator norm still needed to meet the same benchmark for unrestricted normalized observables.",
+  "doi": "10.5281/zenodo.24719930",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "composite-minply: validated open-source toolchain and campaign records for stacking-sequence design with guaranteed manufacturability",
+  "url": "https://zenodo.org/records/24718607",
+  "published": "2026-12-01",
+  "authors": [
+   "Langiu, Alessio",
+   "Rubino, Felice",
+   "Canale, Giacomo"
+  ],
+  "summary": "Artefact of the article Stacking-sequence design of aero-engine laminates with guaranteed manufacturability (A. Langiu, F. Rubino, G. Canale; accepted in Solids , MDPI, 2026). It holds the validated CalculiX finite-element toolchain (evaluator, validation against Abaqus and against measured buckling loads, verification layer, min-ply sweep), as released in v1.0.x, and, new in v1.1.0, the folder solids/ : scripts, records and pre-registrations of the guided-heuristic campaigns of the article (closed-form benchmark, pilot FE campaign, campaigns B to E, lamination-parameter bound, thick laminates) and the analysis scripts that regenerate its tables from the records. The toolchain and its validation were first prepared for an earlier design study by the same authors (versions 1.0.x of this record), and are now part of the Solids article. New in v1.2.0, solids/revision_2026-11/ and the scripts next to it: campaigns B, D and E repeated with the verification layer (scale invariant) inside the objective, the best admissible laminates of every run screened against every constraint, the delamination index on five solid meshes and three averaging bands, and the first frequency under mesh refi",
+  "doi": "10.5281/zenodo.24718607",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 43,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code, detection scores and result tables for \"Do time-series foundation models help process fault detection? A rigorous zero-shot benchmark on the Tennessee Eastman process\"",
+  "url": "https://zenodo.org/records/24716641",
+  "published": "2026-12-01",
+  "authors": [
+   "Raszka, Lukáš",
+   "Grycz, Ondřej"
+  ],
+  "summary": "This archive contains the code, the result tables and the per-sample detection scores of the study \"Do time-series foundation models help process fault detection? A rigorous zero-shot benchmark on the Tennessee Eastman process\" (L. Raszka, O. Grycz; manuscript submitted to Computers &amp; Chemical Engineering). The study compares pretrained time-series foundation models (Chronos-Bolt, Chronos-2, TimesFM-3, TiRex-2 and MOMENT; eleven checkpoints) with classical multivariate monitors (PCA, dynamic PCA, Mahalanobis distance), two model-free references (a naive temporal difference and a moving-window centering) and a linear forecaster trained on normal data, using the extended Tennessee Eastman dataset. All detectors are thresholded by the same conformal procedure at a nominal false-alarm rate of 1%, with calibration and test runs kept disjoint. A counterfactual analysis based on paired faulty and fault-free simulation runs quantifies how much of a fault a forecast or a reconstruction absorbs. Contents of tsfm-tep-fault-detection-v1.0.0.zip: - src/ : scoring of all detectors, conformal thresholds, evaluation, counterfactual (twin-run) analysis, data-scarcity experiment, fine-tuning and",
+  "doi": "10.5281/zenodo.24716641",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication code and summary covariance matrix for: Dual Filial Piety, Relational Interdependence, and Bidimensional Resilience in Japanese Adolescents",
+  "url": "https://zenodo.org/records/24718580",
+  "published": "2026-12-01",
+  "authors": [
+   "Xu, Ziwei"
+  ],
+  "summary": "Self-contained Python 3.12.11 analysis code and summary-moment verification package accompanying the manuscript Dual Filial Piety, Relational Interdependence, and Bidimensional Resilience in Japanese Adolescents: A Three-Wave Multi-Informant RI-CLPM and Latent Discrepancy Study . Included files: cfa_invariance.py : Over-identified item-level CFA (Yuan&ndash;Bentler MLR, Satorra&ndash;Bentler scaled chi-square difference tests), five-axis measurement invariance, Asparouhov &amp; Muth&eacute;n fixed alignment optimization, and quadratic polynomial response surface analysis (RSA). riclpm_lds_lms.py : Observation-level FIML and summary-moment ML three-wave Croon-corrected RI-CLPM, reliability-corrected single-indicator latent difference score (LDS) models, 15-point Gauss&ndash;Hermite LMS and 4-chain Bayesian Gibbs MCMC cross-level buffering, four-stratum household moderation Wald tests, and falsification checks (FC1&ndash;FC5). reproduce_model_a1_from_moments.py &amp; pooled_covariance_matrix.csv : Standalone reproduction of the stationary 7-variable Croon-corrected Model A1 RI-CLPM and naive CLPM benchmark (FC2) directly from the 21-variable FIML pooled mean and covariance matrix (ze",
+  "doi": "10.5281/zenodo.24718580",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Integrating Vevox, Padlet and Formative Feedback to enhance student contribution in a Level 7 module (REFERENCES)",
+  "url": "https://zenodo.org/records/24718090",
+  "published": "2026-12-01",
+  "authors": [
+   "Rajab, Ramadhan Mohamed",
+   "Comerio, Giovanna",
+   "Carol, Wood"
+  ],
+  "summary": "References (University of South Wales) Integrating Vevox, Padlet and Formative Feedback to enhance student contribution in a Level 7 module Dr Ramadhan M. Rajab, University of South Wales. PGCertHE Practitioner Inquiry poster. Referencing style: University of South Wales Harvard (University of South Wales, 2023 guide). Advance HE (2023) Professional Standards Framework for teaching and supporting learning in higher education 2023. York: Advance HE. Available at: https://www.advance-he.ac.uk/teaching-learning/professional-standards-framework (Accessed: 29 November 2026). Braun, V. and Clarke, V. (2021) Thematic analysis: A practical guide. London: Sage. Fuchs, B. (2014) &lsquo;The writing is on the wall: Using Padlet for whole-class engagement&rsquo;, LOEX Quarterly, 40(4), pp. 7-9. Available at: https://commons.emich.edu/loexquarterly/vol40/iss4/4 (Accessed: 29 November 2026). Hattie, J. and Timperley, H. (2007) &lsquo;The power of feedback&rsquo;, Review of Educational Research, 77(1), pp. 81-112. Available at: doi:10.3102/003465430298487 (Accessed: 29 November 2026). Kahu, E.R. (2013) &lsquo;Framing student engagement in higher education&rsquo;, Studies in Higher Education, 38(5)",
+  "doi": "10.5281/zenodo.24718090",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "poster",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Extended data and results for study: Learnings from Knowledge-Driven Gene Selection with Large Language Models for Cancer Research",
+  "url": "https://zenodo.org/records/24717673",
+  "published": "2026-12-01",
+  "authors": [
+   "Ewald, Jan",
+   "Hofer, Marvin",
+   "Fröhlich, Moritz"
+  ],
+  "summary": "# Data and results: Learnings from Knowledge-Driven Gene Selection with Large Language Models for Cancer Research Moritz Fr&ouml;hlich, Marvin Hofer, Alessandra Franceschi, Chiara Molinari, Markus Kreuz, Paola Ulivi, Maria Bencivenga, Jan Ewald Code: https://github.com/ScaDS/LLM-based-FeatSel-on-Omics ## Content We asked nine large language models (LLMs) to name the k most predictive genes for a cancer type and a clinical outcome, without access to any data. Four of the models were additionally given passages from cancer research publications (retrieval-augmented generation, RAG). The selected genes were evaluated on TCGA gene expression data against random genes, data-driven forward selection and the gene lists of five cancer research experts. This record holds the inputs and all results of that benchmark, in particular all LLM responses, which cannot be regenerated exactly. ``` data.zip &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; about 4.6 GB unpacked &nbsp; data/tcga/ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;TCGA PanCancer Atlas RNA-seq (via cBioPortal), one parquet file per &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &n",
+  "doi": "10.5281/zenodo.24717673",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Region-masked neural surrogates for multi-objective optimization of planar antennas",
+  "url": "https://zenodo.org/records/24708739",
+  "published": "2026-12-01",
+  "authors": [
+   "Bednarsky, Vojtech",
+   "Kadlec, Petr",
+   "Koziel, Slawomir",
+   "Pedersen, Gert Frølund",
+   "Shen, Ming"
+  ],
+  "summary": "MATLAB code of the surrogate-assisted NSGA-II loop with the region-masked surrogate (RMS), of the one-shot benchmark, of the direct EM-driven NSGA-II and of the tolerance study used in the article \"Region-masked neural surrogates for multi-objective optimization of planar antennas\", submitted to Scientific Reports. The deposit also contains the protocol file that fixes every setting, the 500 Sobol designs of the UWB monopole and of the slot antenna with their CST-simulated responses, the processed results behind the tables and figures, and the Python and MATLAB scripts that compute them. The run logs and the CST project files are not part of the deposit and are available from the corresponding author on request. The code is licensed under the MIT License (file LICENSE). The data, that is the designs with their simulated responses and the result files, are licensed under CC BY 4.0 (file LICENSE-DATA).",
+  "doi": "10.5281/zenodo.24708739",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "HabGeo v1.0.0: Visual microhabitat verification workflow, code, and benchmark raw model outputs",
+  "url": "https://zenodo.org/records/24717299",
+  "published": "2026-12-01",
+  "authors": [
+   "He, Jian",
+   "Chen, Jingjing",
+   "Xiao, Jiamin",
+   "Xie, Lei"
+  ],
+  "summary": "Source code (v1.0.0), AI assistant workflow skill, landform presets, benchmark raw model outputs, Supporting Information Tables S1&ndash;S12, and reproduction scripts for \"Visual microhabitat verification resolves ecological bias in automated plant georeferencing\" (He et al., submitted to New Phytologist). All benchmark VLM queries were executed between 22 and 27 November 2026 across Gemini 4 (gemini-4-neon-low) and open-weight Qwen3-VL (qwen/qwen3-vl-235b-a22b-instruct) at temperature = 0. To protect poaching-sensitive taxa, verified field GPS coordinates for the 13 specialist species are publicly rounded to 0.1 degrees; exact coordinates are available from the corresponding authors upon reasonable non-commercial request. Live repository: https://github.com/Jhe1004/HabGeo. Funding: National Natural Science Foundation of China (grant no. 32270223).",
+  "doi": "10.5281/zenodo.24717299",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "robimonti/PHASE: PHASE v7.2.6",
+  "url": "https://zenodo.org/records/24717754",
+  "published": "2026-12-01",
+  "authors": [
+   "Roberto",
+   "tiopio1",
+   "Matteo Bortolan"
+  ],
+  "summary": "PHASE v7.2.6 COSMO-SkyMed master selection based on expected coherence. PHASE now computes the perpendicular baseline of every CSK acquisition from the orbit state vectors and the Doppler centroid, and ranks each one by the mean coherence it would give as master (temporal, perpendicular and Doppler decorrelation; Hooper et al., 2007). The critical baseline is derived from the sensor's wavelength, range bandwidth and the AOI geometry. Weather screening over the AOI. Automatic master selection takes the five best-ranked acquisitions and picks the first without rain in the 24 h before acquisition and without snow cover, using the Open-Meteo archive (ERA5 precipitation, ERA5-Land snow depth) on every cell that touches the AOI. The previous rule (temporal centre, late summer, daily rain at the AOI centre) remains as fallback when orbit metadata are unavailable. Baselines and weather panel in the CSK master step: baseline plot coloured by expected coherence, candidate ranking with weather status, and a map of the weather cells. It fills automatically during the run; with a manual master, Show baselines computes it on demand and a click on a date sets it as master. Stack geometry check. C",
+  "doi": "10.5281/zenodo.24717754",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 240,
+   "license": "gpl-3.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Acacia koa individual-tree growth and yield data and prediction functions (Hawaii, 1949-2025)",
+  "url": "https://zenodo.org/records/24717223",
+  "published": "2026-12-01",
+  "authors": [
+   "Weiskittel, Aaron R.",
+   "Sprecher, Irene",
+   "Gottesman, Aviva",
+   "Rice, Ben"
+  ],
+  "summary": "Version 1.15.4 (2026-12-01) carries supplement v137 and scripts 89 and 90 (figure redrawn, two referee checks); equations, coefficients and data are those of 1.15.1. GitHub commit 2bcfd371de32be1164984eb1f0528dc6287e020e. Version 1.15.3 (2026-11-30) carries the shortened supplement (v136) and states the Biomass Yield Index as an index of site productivity; equations, coefficients and data are those of 1.15.1. GitHub commit 40acb53614d54a44bb1b76f59dc151a2ae9c0371. Version 1.15.2 (2026-11-22) is a documentation and provenance release with the equations of 1.15.1: the README names the current files, documents of earlier engines carry a status notice, and the folder archive carries the rewritten system README, a full data dictionary and the corrected FVS-HI input builder. GitHub commit 2922491186b6578c13ef447c28cdebaedd9e078d. Version 1.15.1 (2026-11-22) recomputes the Biomass Yield Index with out-of-bag predictions at the FIA plots that trained its random forests and without 474 duplicate rows of the Eq. 1 frame, and refits maximum SDI, height, height increment, diameter increment and mortality with forms unchanged (crown base and ingrowth unchanged). It adds held-out band coverage, ",
+  "doi": "10.5281/zenodo.24717223",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 8088,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data set for: Small language models on a commodity smartphone: an empirical study of on-device detection of hybrid cyber threats under tight resource constraints",
+  "url": "https://zenodo.org/records/24716224",
+  "published": "2026-12-01",
+  "authors": [
+   "Sierszen, Artur",
+   "Juwaied, Abdulla"
+  ],
+  "summary": "This repository contains the synthetic datasets, evaluation pipelines, and raw experimental logs accompanying the study \"Small language models on a commodity smartphone: an empirical study of on-device detection of hybrid cyber threats under tight resource constraints\". &nbsp; &nbsp; The benchmark evaluates the feasibility of detecting multimodal digital threats&mdash;including SMS phishing (smishing), voice scams (vishing), AI-generated disinformation images, and deepfake videos&mdash;entirely offline on a consumer Android smartphone (via Termux, llama.cpp, and whisper.cpp). Dataset &amp; Benchmark Modules (2,000 samples total): Text Modality &mdash; SMS Smishing Detection (tests_sms): 500 synthetic SMS messages (250 SAFE, 250 THREAT) in Polish (dataset_sms_pl.json) and English (dataset_sms_en.json). Evaluates Zero-Shot vs. Few-Shot in-context learning across quantized Small Language Models (Bielik-1.5B, Qwen2.5-3B, Llama-3.2-1B, Bonsai-8B). Audio Modality &mdash; Voice Scam &amp; Vishing Detection / VOICE-500 (tests_voice): 500 synthesized Polish voice recordings (16 kHz, mono, 16-bit PCM WAV; 250 safe, 250 threat) generated from curated social-engineering scenarios (BLIK fraud, ",
+  "doi": "10.5281/zenodo.24716224",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data for the article Toward Accessible Radiographic Assessment of Knee Osteoarthritis: Automated Grading and Uncertainty",
+  "url": "https://zenodo.org/records/24715952",
+  "published": "2026-12-01",
+  "authors": [
+   "Santos, Guilherme de Souza",
+   "Araújo, Hugo Puertas de",
+   "Gazziro, Mario"
+  ],
+  "summary": "Grading knee osteoarthritis on radiographs requires distinguishing adjacent severity categories&nbsp;and quantifying uncertainty when multiple grades are plausible. We compared DenseNet-121, DenseNet-169, and the base Global Context Vision Transformer using cross-entropy and conditional ordinal regression&nbsp;on 908 held-out radiograph crops from one archived image-level benchmark. DenseNet-169 with cross-entropy achieved the highest accuracy (78.85%) and macro F1 score (0.8061). DenseNet-121 with cross-entropy achieved the highest quadratic weighted kappa (0.8878), followed by the transformer with cross-entropy (0.8832). The transformer required more parameters and recorded higher batch-derived times. In the&nbsp;four DenseNet confusion matrices, conditional ordinal regression reduced errors of two or more grades, while&nbsp;lowering exact accuracy and increasing one-grade disagreements. At the boundary for definite radiographic&nbsp;disease, it decreased sensitivity and increased specificity for both convolutional variants. Cross-entropy&nbsp;prediction sets covered 99.89&ndash;100.00% of test crops and contained 3.15&ndash;3.27 grades on average. The ordinal&nbsp;procedure retu",
+  "doi": "10.5281/zenodo.24715952",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Retention–strain reciprocity in bedded unsaturated soils: code and data",
+  "url": "https://zenodo.org/records/24713310",
+  "published": "2026-12-01",
+  "authors": [
+   "Göktepe, A. Burak",
+   "Altun, Selim"
+  ],
+  "summary": "Code and data that accompany the paper \"Retention&ndash;strain reciprocity in bedded unsaturated soils\" by A. Burak G&ouml;ktepe and Selim Altun. The archive contains: (1) the series extracted from two open retention data sets (pyroclastic sandy silt, Dias et al. 2020, doi:10.5281/zenodo.3930429; compacted London Clay, Dias 2023, doi:10.15128/r2jm214p22c), with provenance notes; (2) a three-dimensional Python implementation of the coupled hydromechanical model with its verification, data-analysis and benchmark scripts and their stored results; (3) a second, scalar implementation (C#, run from Windows PowerShell) that produces every number and figure of the paper, including the energetic coupling, the wetting&ndash;drying cycles, the shear probes at constant water content and the simulated paired tests; (4) the supplementary material of the paper (derivations, verification, data analyses). All scripts are deterministic.",
+  "doi": "10.5281/zenodo.24713310",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Conformal Prediction for Time-Series Forecasting: A Large-Scale Empirical Study",
+  "url": "https://zenodo.org/records/24715782",
+  "published": "2026-12-01",
+  "authors": [
+   "Lichen, Liang",
+   "Bek-Myrza, Nurmatov",
+   "Prajwal, Sreenivas"
+  ],
+  "summary": "Conformal prediction has become the most successful way to put prediction intervals around time-series forecasts. Many conformal methods for time series have appeared since 2021, but each was tested on a few datasets, against a few rivals, under its own protocol. We report the first large-scale study of them: 33 published methods in 58 configurations, plus eight non-conformal baselines, 66 configurations in all, run on 50,143 series from 158 public datasets at eleven interval levels under one rolling-origin protocol. Methods that wrap a point forecaster share the same one, so their differences come from the conformal layer. We introduce a metric for the comparison, the relative conformal weighted interval score (rcWIS). Like RMSSE in the M5 competition, it divides a method&rsquo;s error by that of a simple reference on the same series; here the reference is split conformal prediction on the same point forecasts. Its complement, the probabilistic forecast value added (PFVA = 1&minus;rcWIS), is the share by which a method improves on split conformal prediction. Missing, infinite or inverted forecasts and declined levels are scored as failures, not dropped. We find, first, that many m",
+  "doi": "10.5281/zenodo.24715782",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for \"Molecular Descriptor Augmentation for ADMET Prediction: From Fingerprints to Foundation Models\"",
+  "url": "https://zenodo.org/records/24714309",
+  "published": "2026-12-01",
+  "authors": [
+   "Huang, Jianxiang"
+  ],
+  "summary": "This repository contains the data, code and results for &ldquo;Molecular Descriptor Augmentation for ADMET Prediction: From Fingerprints to Foundation Models.&rdquo; The study tests when adding 217 RDKit descriptors improves prediction across 27 ADMET endpoints from Therapeutics Data Commons (TDC). It compares ECFP4 fingerprints, frozen molecular representations from a randomly initialized D-MPNN, MoLFormer-XL and CheMeleon, and Chemprop models trained from random or CheMeleon weights. It also examines how readily descriptors can be recovered from molecular representations and evaluates six model configurations on the official TDC ADMET Benchmark Group. This release adds 720 training runs on eight endpoints to test whether descriptor gains persist across three scaffold partitions and after filtering near-constant and highly correlated descriptors. A separate analysis uses archived predictions from all 27 endpoints to compare averaging model predictions with appending descriptors to the model inputs. The release also includes confidence intervals for performance and probe summaries, the source data for Tables S15&ndash;S19, and the materials needed to reproduce both panels of Fig. S",
+  "doi": "10.5281/zenodo.24714309",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 53,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Does Primal-Dual Continual Learning Help Across Antibody Design Rounds?",
+  "url": "https://zenodo.org/records/24715658",
+  "published": "2026-12-01",
+  "authors": [
+   "Tayeb, Islam",
+   "NaderiAlizadeh, Navid"
+  ],
+  "summary": "Surrogate models in antibody design are retrained after each design round, i.e. the rounds arrive sequentially and a model trained on the newest round can forget the earlier ones. Antibody DomainBed, the benchmark for this task, trains on all rounds jointly and selects checkpoints by validation accuracy on the training rounds. For joint ERM this rule misses overfitting: held-out accuracy drops from 66.7% to 63.3% over 15k steps and validation accuracy moves at most 1 point. Selection by validation loss gives ERM 66.3-66.6% at all lengths of 1.5k steps or more; V-REx, GroupDRO and CORAL, 0.7-0.9 points above ERM with the benchmark's rule, are then within 0.2. With this rule we train on the four rounds in sequence and test primal-dual continual learning (PDCL), i.e. replay weighted by dual variables that grow only while the loss on an earlier round is above a bound. PDCL is within 0.2 accuracy points of fine-tuning without memory (FT) at 6 training lengths (10 seeds, 5 at 30k), since FT forgets only 3-4 points on these rounds and the mean dual variable is 0.009 at 3k steps. On regroupings of the same data with more forgetting, PDCL is more than 2 standard errors above FT in 103 of 17",
+  "doi": "10.5281/zenodo.24715658",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AI Anthropomorphism in Human–AI Interaction: Study-Level Coding Dataset",
+  "url": "https://zenodo.org/records/24718516",
+  "published": "2026-12-01",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "This dataset accompanies the systematic literature review entitled &ldquo;AI Anthropomorphism in Human&ndash;AI Interaction: Evolution, Mechanisms, and Boundaries&rdquo;. It contains Supplementary Table S1, which presents the characteristics and study-level coding of 118 included studies. Raw records obtained from subscription-based databases are not included due to licensing restrictions.",
+  "doi": "10.5281/zenodo.24718516",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset of \"Hopf bifurcation landscape and noise-induced spiking in memristive p-bit oscillators\".",
+  "url": "https://zenodo.org/records/24717394",
+  "published": "2026-12-01",
+  "authors": [
+   "Fenollosa, Roberto",
+   "Bisquert, Juan",
+   "Kim, Jihyun",
+   "Moon, Jaehyun",
+   "Kang, Seung-Youl",
+   "Woo, Jiyong"
+  ],
+  "summary": "This dataset contains the raw data supporting the article \"Hopf bifurcation landscape and noise-induced spiking in memristive p-bit oscillators\" . For a detailed description of files and methods, see the accompanying Readme.txt. &nbsp;",
+  "doi": "10.5281/zenodo.24717394",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AELAS: Agentic Emergency Landing Autonomy System, reference software and synthetic scenario dataset (version 1.1.0)",
+  "url": "https://zenodo.org/records/24717383",
+  "published": "2026-12-01",
+  "authors": [
+   "Torstensson, Olga",
+   "Prokopovych-Tkachenko, Dmytro"
+  ],
+  "summary": "AELAS is the reference software and synthetic scenario dataset for the article \"A Simulation Study of Runtime-Assured Multiagent Decision Making for Autonomous Emergency Landing\" (Electronics, 2026). The study covers two problems. The first is deciding, from bounded and hypothesis-specific evidence fusion, when control should pass from the crew to onboard automation after crew incapacitation or a cockpit takeover. The second is planning the diversion and landing with a five-agent planner supervised by deterministic runtime assurance. Research status: all quantitative results are simulations on synthetic episodes (is_synthetic = true). Nothing in this archive describes what happened on board flydubai FZ1073. The aircraft model, terrain, runway data, approach aids and channel statistics are documented assumptions and are not validated against a certified model or real data. This software is not avionics and must not be used for any operational purpose. Contents AELAS_software_and_dataset_1_of_2.zip and _2_of_2.zip: the complete version 1.0.0 project. It contains the source code (aircraft model, guidance, navigation, world model, agents A1&ndash;A5, RTA monitor and envelope guard, evi",
+  "doi": "10.5281/zenodo.24717383",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

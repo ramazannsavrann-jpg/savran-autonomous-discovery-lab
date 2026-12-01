@@ -1,0 +1,39 @@
+id: P-future-technologies-20261201-01
+project: future-technologies
+status: proposed
+evidence_class: E
+created: '2026-12-01'
+source:
+  title: 'SAM 2: Segment Anything in Images and Videos'
+  url: https://doi.org/10.48550/arxiv.2408.00714
+  reliability: indexed-publication
+  published: '2025-05-01'
+  cited_by_count: 6862
+claim:
+  text: mage segmentation, our model is more accurate and 6x faster than the Segment Anything Model (SAM). We
+  value: 6.0
+  unit: x
+  metric: speed
+opportunity_score: 19.74
+score_parts:
+  relevance: 1
+  claims: 6
+  complexity: 0
+  novelty: 0
+  reproducible: 0
+  impact: 12.74
+question: Kaynaktaki iddia (6× (speed)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine uyarlanabilir
+  mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 6× (speed) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile ölçülür
+  (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: 'python -m lab hypothesis new future-technologies "SAM 2: Segment Anything in Images and Videos" --source
+  https://doi.org/10.48550/arxiv.2408.00714'
