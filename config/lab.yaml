@@ -47,6 +47,10 @@ discovery:
   # Küresel boşluk madenciliği (lab/gaps.py): her hafta sıradaki 3 tohum kavram (alanlar arası, çip dışı dahil)
   gap_seeds_per_run: 3
   gap_max_requests: 150        # OpenAlex ~$0,0001/istek; anahtarsız kullanımda ücret çıkmaz
+  # Geriye dönük test (HANDOFF C): kesime kadarki veriyle boşluk → sonraki yıllarda kapandı mı? Haftada 1 tohum.
+  gap_backtest_cutoff: 2018
+  gap_backtest_seeds_per_run: 1
+  gap_backtest_max_requests: 200
   store_ttl_days: 90           # research/store/: bir kez alınan OpenAlex yanıtı 90 gün yeniden istenmez
   gap_seeds:
     - lithium-sulfur batteries

@@ -162,3 +162,44 @@ def test_siblings_share_head_noun():
     assert gaps.siblings("CRISPR", names) == []
     sub = {"fully homomorphic encryption": 9.0, "attribute-based encryption": 2.0}
     assert gaps.siblings("homomorphic encryption", sub) == ["attribute-based encryption"]  # alt tür hariç
+
+
+class FakeOABacktest:
+    """Kesim öncesi: A–B güçlü, B–C1..C6 değişik; A–Cx az. Kesim sonrası: yalnız C1 ve C2 patlar."""
+    PRE = {"C1": 0, "C2": 1, "C3": 5, "C4": 8, "C5": 2, "C6": 0}
+    POST = {"C1": 40, "C2": 30, "C3": 5, "C4": 9, "C5": 2, "C6": 0}
+
+    def resolve(self, term):
+        return {"id": "A", "name": term, "n": 1000}
+
+    def neighbors(self, kid, until_year=None):
+        assert until_year == 2018  # sızıntı yok: aday seçimi kesim verisiyle
+        if kid == "A":
+            return 500, {"B1": {"name": "b1", "co": 200}, "B2": {"name": "b2", "co": 100}}
+        return 1000, {c: {"name": c, "co": 50 * (i + 1)} for i, c in enumerate(self.PRE)}
+
+    def count(self, filt):
+        if "publication_year:2019-2025" in filt and "keywords/C" not in filt:
+            return 1000  # A'nın kesim sonrası eser sayısı
+        c = filt.split("keywords/")[-1].split(",")[0]
+        return (self.POST if "2019-2025" in filt else self.PRE)[c]
+
+
+def test_backtest_seed_groups_and_closure():
+    from lab import gaps
+    r = gaps.backtest_seed(FakeOABacktest(), "alpha", cutoff=2018, post_end=2025, pool=6, k=2)
+    assert set(r["groups"]) == {"gap", "path", "random", "popular", "matched"}
+    rows = {x["c"]: x for g in r["groups"].values() for x in g}
+    assert rows["C1"]["post"] == 40 and rows["C1"]["accelerated"]
+    assert not rows.get("C6", {"accelerated": False})["accelerated"]
+    assert all(len(v) == 2 for v in r["groups"].values())
+    s = gaps.summarize_backtest([r])
+    assert s["gap"]["pairs"] == 2 and "p_vs_random_growth" in s["gap"]
+
+
+def test_backtest_statistics_helpers():
+    from lab import gaps
+    assert gaps.fisher_greater(5, 0, 0, 5) < 0.01
+    assert gaps.fisher_greater(0, 5, 5, 0) == 1.0
+    assert gaps.perm_test_mean([3.0, 3.1, 2.9, 3.2], [0.0, 0.1, -0.1, 0.2], n=500) < 0.05
+    assert gaps.perm_test_mean([0.0, 0.1], [3.0, 3.1], n=500) > 0.5

@@ -191,7 +191,7 @@ def _envs(expr: str, fvars: list[str] | None = None):
     names = [c for c in PARAMS if re.search(rf"(?<![a-z]){c}(?![a-z])", expr)]
     fvars = [v for v in (fvars or []) if v not in names]
     grids = [[str(i) for i in range(4)] for _ in names]
-    small = len(fvars) > 2
+    small = len(fvars) > 3
     for v in fvars:
         grids.append(GRID_Z if v == "z" else (GRID_P[:5] if small else GRID_P))
     for vals in itertools.product(*grids):

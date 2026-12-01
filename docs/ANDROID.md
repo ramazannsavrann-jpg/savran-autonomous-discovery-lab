@@ -7,6 +7,18 @@ işlem için `github.com`'u tarayıcıda açın (gerekirse menü → "Masaüstü
 > Not: Bu adımlar belgelere göre yazıldı; bu oturumda telefonda denenmedi. Bir adım uygulamada
 > farklı görünüyorsa tarayıcı yolu her zaman çalışır.
 
+## Mobil kontrol paneli (en kolay yol)
+
+Adres: **https://ramazannsavrann-jpg.github.io/savran-autonomous-discovery-lab/**
+
+- Chrome'da açın → menü (⋮) → **Ana ekrana ekle** (ya da sayfanın altındaki "Ekle" düğmesi). Uygulama gibi açılır.
+- Sekmeler: **Özet** (şu an çalışan iş, sıradaki işler, sayılar), **Tarama**, **Keşif** (hipotezler / boşluklar /
+  formüller), **Deney** (sonuçlar, tekrarlı ölçüm istatistiği, başarısızlıklar), **İşler** (workflow durumu, canlı),
+  **Rapor** (son haftalık rapor).
+- Veri: her Actions çalışmasından sonra `pages` workflow'u `dashboard.json`'u yeniden üretir ve yayınlar (repoya
+  commit atmaz). "İşler" sekmesindeki canlı durum doğrudan GitHub'dan gelir (anahtarsız; saatte 60 istek sınırı).
+- Ücretsiz: repo herkese açık, GitHub Pages ve Actions herkese açık repolarda ücretsizdir.
+
 ## Ne nerede?
 
 | İstek | Yol |

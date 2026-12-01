@@ -169,6 +169,8 @@ def collect(lab: Lab, week: str) -> dict:
             proposals.append(doc)
     return {"week": week, "start": start, "end": end, "records": records, "experiments": experiments,
             "gaps": gap_runs, "lbd_backtest": backtest, "conjectures": conj, "conjecture_docs": conj_docs,
+            "gap_backtest": next((json.loads(f.read_text(encoding="utf-8"))
+                                  for f in sorted((R / "gaps").glob("backtest-*-all.json"))[-1:]), None),
             "competitors": comp, "opportunities": opp, "proposals": proposals, "stats": stats.all_groups(lab),
             "discoveries": sorted(p.name for p in (R / "discoveries").glob("*.md")),
             "failed": failed, "scans": scans, "runs": runs, "hypotheses": hyps,
@@ -250,6 +252,15 @@ def render(lab: Lab, c: dict, top: int = 10) -> str:
             L.append(f"| {_cell(x['formula'])} | {_cell(x['value'])} | {x['digits_matched']} | {_cell(x['novelty'])} |")
         L.append("")
 
+    gb = c.get("gap_backtest")
+    if gb:
+        L += [f"**Boşluk motoru — geriye dönük test (kesim {gb['cutoff']}, sonrası {gb['cutoff'] + 1}–{gb['post_end']}, "
+              f"{len(gb.get('seeds', []))} tohum, sınıf B)**", "", f"_{gb.get('method', '')}_", "",
+              "| Grup | Çift | Kapandı | İvmelendi | Ort. ln büyüme | p (rastgele, büyüme) |", "|---|---|---|---|---|---|"]
+        for g, r in (gb.get("summary") or {}).items():
+            L.append(f"| {g} | {r['pairs']} | {r['closed']} | {r['accelerated']} | {r['mean_log_growth']} | "
+                     f"{r.get('p_vs_random_growth', '-')}{' (eşl. ' + str(r['p_vs_matched_growth']) + ')' if 'p_vs_matched_growth' in r else ''} |")
+        L.append("")
     docs = c.get("conjecture_docs") or []
     if docs:
         L += ["**Formül avı profilleri ve literatür kontrolü** (Cohen 2026 PCF sözlüğü; \"sözlükte yok\" yenilik kanıtı değildir)", "",

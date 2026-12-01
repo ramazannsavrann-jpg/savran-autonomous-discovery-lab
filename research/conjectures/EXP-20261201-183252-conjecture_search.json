@@ -53,7 +53,7 @@
  },
  "literature_check": {
   "checked": 97,
-  "known_in_dictionary": 83,
+  "known_in_dictionary": 84,
   "entries": 1669
  },
  "conjectures": [
@@ -89,6 +89,17 @@
       "shift": -2
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "-1"
+      },
+      "shift": -2
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -97,16 +108,6 @@
        "z": "-1"
       },
       "shift": -2
-     },
-     {
-      "value": "(k,z)->exp(z)-sum(j=0,k-1,z^j/j!)",
-      "A": "n+z+k-1",
-      "B": "-(n+k-1)*z",
-      "params": {
-       "k": "0",
-       "z": "-1"
-      },
-      "shift": -1
      }
     ]
    }
@@ -247,6 +248,17 @@
       "shift": -2
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "-1"
+      },
+      "shift": -2
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -255,15 +267,6 @@
        "z": "-1"
       },
       "shift": -2
-     },
-     {
-      "value": "(z)->exp(z)",
-      "A": "n+z",
-      "B": "-n*z",
-      "params": {
-       "z": "-1"
-      },
-      "shift": 0
      }
     ]
    }
@@ -300,6 +303,17 @@
       "shift": -3
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "-1"
+      },
+      "shift": -3
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -308,16 +322,6 @@
        "z": "-1"
       },
       "shift": -3
-     },
-     {
-      "value": "(k,z)->exp(z)-sum(j=0,k-1,z^j/j!)",
-      "A": "n+z+k-1",
-      "B": "-(n+k-1)*z",
-      "params": {
-       "k": "0",
-       "z": "-1"
-      },
-      "shift": -2
      }
     ]
    }
@@ -354,6 +358,17 @@
       "shift": -2
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "1"
+      },
+      "shift": -2
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -362,16 +377,6 @@
        "z": "1"
       },
       "shift": -2
-     },
-     {
-      "value": "(k,z)->exp(z)-sum(j=0,k-1,z^j/j!)",
-      "A": "n+z+k-1",
-      "B": "-(n+k-1)*z",
-      "params": {
-       "k": "0",
-       "z": "1"
-      },
-      "shift": -1
      }
     ]
    }
@@ -458,6 +463,17 @@
       "shift": -2
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "-2"
+      },
+      "shift": -2
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -466,16 +482,6 @@
        "z": "-2"
       },
       "shift": -2
-     },
-     {
-      "value": "(k,z)->exp(z)-sum(j=0,k-1,z^j/j!)",
-      "A": "n+z+k-1",
-      "B": "-(n+k-1)*z",
-      "params": {
-       "k": "0",
-       "z": "-2"
-      },
-      "shift": -1
      }
     ]
    }
@@ -522,14 +528,13 @@
       "shift": 0
      },
      {
-      "value": "(a,b,c,d)->(b+c/a)*F11(d/c-1,b/a+c/a^2,c/a^2)/F11(d/c,b/a+c/a^2+1,c/a^2)",
-      "A": "a*n+b",
-      "B": "c*n+d",
+      "value": "(a,b,z)->b*F11(a,b,z)/F11(a+1,b+1,z)",
+      "A": "n+b-z",
+      "B": "(n+a+1)*z",
       "params": {
-       "a": "1",
-       "b": "0",
-       "c": "2",
-       "d": "0"
+       "a": "-1",
+       "b": "2",
+       "z": "2"
       },
       "shift": 0
      }
@@ -599,11 +604,15 @@
       "shift": 0
      },
      {
-      "value": "Pi",
-      "A": "2*n+1",
-      "B": "(n+1)^2",
-      "params": {},
-      "shift": 1
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
+      "params": {
+       "a": "0",
+       "c": "-1/2",
+       "z": "-1"
+      },
+      "shift": 0
      }
     ]
    }
@@ -744,6 +753,17 @@
       "shift": -3
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "-2"
+      },
+      "shift": -3
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -752,16 +772,6 @@
        "z": "-2"
       },
       "shift": -3
-     },
-     {
-      "value": "(k,z)->exp(z)-sum(j=0,k-1,z^j/j!)",
-      "A": "n+z+k-1",
-      "B": "-(n+k-1)*z",
-      "params": {
-       "k": "0",
-       "z": "-2"
-      },
-      "shift": -2
      }
     ]
    }
@@ -853,6 +863,17 @@
       "shift": -4
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "-1"
+      },
+      "shift": -4
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -861,16 +882,6 @@
        "z": "-1"
       },
       "shift": -4
-     },
-     {
-      "value": "(k,z)->exp(z)-sum(j=0,k-1,z^j/j!)",
-      "A": "n+z+k-1",
-      "B": "-(n+k-1)*z",
-      "params": {
-       "k": "0",
-       "z": "-1"
-      },
-      "shift": -3
      }
     ]
    }
@@ -907,6 +918,17 @@
       "shift": -3
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "1"
+      },
+      "shift": -3
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -915,16 +937,6 @@
        "z": "1"
       },
       "shift": -3
-     },
-     {
-      "value": "(k,z)->exp(z)-sum(j=0,k-1,z^j/j!)",
-      "A": "n+z+k-1",
-      "B": "-(n+k-1)*z",
-      "params": {
-       "k": "0",
-       "z": "1"
-      },
-      "shift": -2
      }
     ]
    }
@@ -1058,34 +1070,37 @@
     "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2",
     "matches": [
      {
-      "value": "(k,l)->(exp(2*k/l)-1)/(exp(2*k/l)+1)",
-      "A": "(2*n-1)*l",
-      "B": "k^2",
+      "value": "(a,b,c)->sqrt(c)*besseli(b/a+1,2*sqrt(c)/a)/besseli(b/a,2*sqrt(c)/a)",
+      "A": "a*n+b",
+      "B": "c",
       "params": {
-       "k": "1",
-       "l": "1"
+       "a": "-1",
+       "b": "3/2",
+       "c": "1/4"
       },
-      "shift": 1
+      "shift": 0
      },
      {
-      "value": "(k,l)->(exp(2*k/l)-1)/(exp(2*k/l)+1)",
-      "A": "(2*n-1)*l",
-      "B": "k^2",
+      "value": "(a,b,c)->b*F01(b/a,c/a^2)/F01(b/a+1,c/a^2)",
+      "A": "a*n+b",
+      "B": "c",
       "params": {
-       "k": "1",
-       "l": "-1"
+       "a": "-1",
+       "b": "3/2",
+       "c": "1/4"
       },
-      "shift": 1
+      "shift": 0
      },
      {
-      "value": "(k,l)->(exp(2*k/l)-1)/(exp(2*k/l)+1)",
-      "A": "(2*n-1)*l",
-      "B": "k^2",
+      "value": "(a,b,c)->b+sqrt(c)*besseli(b/a+1,2*sqrt(c)/a)/besseli(b/a,2*sqrt(c)/a)",
+      "A": "a*n+b",
+      "B": "c",
       "params": {
-       "k": "2",
-       "l": "2"
+       "a": "-1",
+       "b": "3/2",
+       "c": "1/4"
       },
-      "shift": 1
+      "shift": 0
      }
     ]
    }
@@ -1124,6 +1139,17 @@
       "shift": -2
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "-2"
+      },
+      "shift": -2
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -1132,15 +1158,6 @@
        "z": "-2"
       },
       "shift": -2
-     },
-     {
-      "value": "(z)->exp(z)",
-      "A": "n+z",
-      "B": "-n*z",
-      "params": {
-       "z": "-2"
-      },
-      "shift": 0
      }
     ]
    }
@@ -1228,6 +1245,17 @@
       "shift": -2
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "2"
+      },
+      "shift": -2
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -1236,16 +1264,6 @@
        "z": "2"
       },
       "shift": -2
-     },
-     {
-      "value": "(k,z)->exp(z)-sum(j=0,k-1,z^j/j!)",
-      "A": "n+z+k-1",
-      "B": "-(n+k-1)*z",
-      "params": {
-       "k": "0",
-       "z": "2"
-      },
-      "shift": -1
      }
     ]
    }
@@ -1278,28 +1296,29 @@
       "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
        "a": "0",
-       "c": "0",
+       "c": "-1",
        "z": "-1"
       },
-      "shift": 0
+      "shift": -1
      },
      {
       "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
       "A": "2*(n+c)",
       "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
-       "a": "1/2",
-       "c": "0",
+       "a": "-1/2",
+       "c": "-1",
        "z": "-1"
       },
-      "shift": 0
+      "shift": -1
      },
      {
-      "value": "(a,z)->(1-z)*derivnum(x=z,F21(a,a+1/2,1,x))/F21(a,a+1/2,1,z)",
-      "A": "2*n",
-      "B": "-z*(n+2*a)*(n-2*a+1)",
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
        "a": "0",
+       "c": "0",
        "z": "-1"
       },
       "shift": 0
@@ -1392,21 +1411,22 @@
       "shift": 0
      },
      {
-      "value": "(b,z)->F11(1,b+1,z)",
-      "A": "b-1+n-z",
-      "B": "n*z",
+      "value": "(a,b,z)->b*F11(a,b,z)/F11(a+1,b+1,z)",
+      "A": "n+b-z",
+      "B": "(n+a+1)*z",
       "params": {
-       "b": "4",
+       "a": "-1",
+       "b": "3",
        "z": "-1"
       },
       "shift": 0
      },
      {
-      "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
-      "A": "n+(-z+(a-1))",
-      "B": "z*n",
+      "value": "(b,z)->F11(1,b+1,z)",
+      "A": "b-1+n-z",
+      "B": "n*z",
       "params": {
-       "a": "4",
+       "b": "4",
        "z": "-1"
       },
       "shift": 0
@@ -1456,11 +1476,12 @@
       "shift": 0
      },
      {
-      "value": "(b,z)->F11(1,b+1,z)",
-      "A": "b-1+n-z",
-      "B": "n*z",
+      "value": "(a,b,z)->b*F11(a,b,z)/F11(a+1,b+1,z)",
+      "A": "n+b-z",
+      "B": "(n+a+1)*z",
       "params": {
-       "b": "2",
+       "a": "-1",
+       "b": "1",
        "z": "-2"
       },
       "shift": 0
@@ -1653,6 +1674,17 @@
       "shift": -3
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "-1"
+      },
+      "shift": -3
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -1661,16 +1693,6 @@
        "z": "-1"
       },
       "shift": -3
-     },
-     {
-      "value": "(k,z)->exp(z)-sum(j=0,k-1,z^j/j!)",
-      "A": "n+z+k-1",
-      "B": "-(n+k-1)*z",
-      "params": {
-       "k": "0",
-       "z": "-1"
-      },
-      "shift": -2
      }
     ]
    }
@@ -1746,6 +1768,17 @@
       "shift": -2
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "1"
+      },
+      "shift": -2
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -1754,13 +1787,6 @@
        "z": "1"
       },
       "shift": -2
-     },
-     {
-      "value": "exp(1)",
-      "A": "n+1",
-      "B": "-n",
-      "params": {},
-      "shift": 0
      }
     ]
    }
@@ -1904,6 +1930,17 @@
       "shift": -4
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "1"
+      },
+      "shift": -4
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -1912,16 +1949,6 @@
        "z": "1"
       },
       "shift": -4
-     },
-     {
-      "value": "(k,z)->exp(z)-sum(j=0,k-1,z^j/j!)",
-      "A": "n+z+k-1",
-      "B": "-(n+k-1)*z",
-      "params": {
-       "k": "0",
-       "z": "1"
-      },
-      "shift": -3
      }
     ]
    }
@@ -1958,6 +1985,17 @@
       "shift": -4
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "-2"
+      },
+      "shift": -4
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -1966,16 +2004,6 @@
        "z": "-2"
       },
       "shift": -4
-     },
-     {
-      "value": "(k,z)->exp(z)-sum(j=0,k-1,z^j/j!)",
-      "A": "n+z+k-1",
-      "B": "-(n+k-1)*z",
-      "params": {
-       "k": "0",
-       "z": "-2"
-      },
-      "shift": -3
      }
     ]
    }
@@ -2024,14 +2052,13 @@
       "shift": 0
      },
      {
-      "value": "(a,b,c,d)->(b+c/a)*F11(d/c-1,b/a+c/a^2,c/a^2)/F11(d/c,b/a+c/a^2+1,c/a^2)",
-      "A": "a*n+b",
-      "B": "c*n+d",
+      "value": "(a,b,z)->b*F11(a,b,z)/F11(a+1,b+1,z)",
+      "A": "n+b-z",
+      "B": "(n+a+1)*z",
       "params": {
-       "a": "1",
-       "b": "0",
-       "c": "2",
-       "d": "0"
+       "a": "-1",
+       "b": "2",
+       "z": "2"
       },
       "shift": 0
      }
@@ -2061,34 +2088,37 @@
     "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2",
     "matches": [
      {
-      "value": "(k,l)->(exp(2*k/l)-1)/(exp(2*k/l)+1)",
-      "A": "(2*n-1)*l",
-      "B": "k^2",
+      "value": "(a,b,c)->sqrt(c)*besseli(b/a+1,2*sqrt(c)/a)/besseli(b/a,2*sqrt(c)/a)",
+      "A": "a*n+b",
+      "B": "c",
       "params": {
-       "k": "1",
-       "l": "1"
+       "a": "-1",
+       "b": "5/2",
+       "c": "1/4"
       },
-      "shift": 0
+      "shift": -2
      },
      {
-      "value": "(k,l)->(exp(2*k/l)-1)/(exp(2*k/l)+1)",
-      "A": "(2*n-1)*l",
-      "B": "k^2",
+      "value": "(a,b,c)->b*F01(b/a,c/a^2)/F01(b/a+1,c/a^2)",
+      "A": "a*n+b",
+      "B": "c",
       "params": {
-       "k": "1",
-       "l": "-1"
+       "a": "-1",
+       "b": "5/2",
+       "c": "1/4"
       },
-      "shift": 0
+      "shift": -2
      },
      {
-      "value": "(k,l)->(exp(2*k/l)-1)/(exp(2*k/l)+1)",
-      "A": "(2*n-1)*l",
-      "B": "k^2",
+      "value": "(a,b,c)->b+sqrt(c)*besseli(b/a+1,2*sqrt(c)/a)/besseli(b/a,2*sqrt(c)/a)",
+      "A": "a*n+b",
+      "B": "c",
       "params": {
-       "k": "2",
-       "l": "2"
+       "a": "-1",
+       "b": "5/2",
+       "c": "1/4"
       },
-      "shift": 0
+      "shift": -2
      }
     ]
    }
@@ -2135,11 +2165,12 @@
       "shift": 0
      },
      {
-      "value": "(b,z)->F11(1,b+1,z)",
-      "A": "b-1+n-z",
-      "B": "n*z",
+      "value": "(a,b,z)->b*F11(a,b,z)/F11(a+1,b+1,z)",
+      "A": "n+b-z",
+      "B": "(n+a+1)*z",
       "params": {
-       "b": "3",
+       "a": "-1",
+       "b": "2",
        "z": "-2"
       },
       "shift": 0
@@ -2298,11 +2329,15 @@
       "shift": 0
      },
      {
-      "value": "Pi",
-      "A": "2*n+1",
-      "B": "(n+1)^2",
-      "params": {},
-      "shift": 1
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
+      "params": {
+       "a": "0",
+       "c": "-1/2",
+       "z": "-1"
+      },
+      "shift": 0
      }
     ]
    }
@@ -2330,6 +2365,28 @@
     "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2",
     "matches": [
      {
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
+      "params": {
+       "a": "1/2",
+       "c": "-1/2",
+       "z": "-1"
+      },
+      "shift": -1
+     },
+     {
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
+      "params": {
+       "a": "-1/2",
+       "c": "-1/2",
+       "z": "-1"
+      },
+      "shift": -1
+     },
+     {
       "value": "(c,z)->F21(1/2,1,c,z)",
       "A": "2*n+2*c-2",
       "B": "-(n+1)*(n+2*c-2)*z",
@@ -2338,27 +2395,6 @@
        "z": "-1"
       },
       "shift": -1
-     },
-     {
-      "value": "Pi",
-      "A": "2*n+2*u+2*v-1",
-      "B": "(n+u)*(n+u+2*v)",
-      "params": {
-       "u": "0",
-       "v": "1"
-      },
-      "shift": 0
-     },
-     {
-      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
-      "A": "2*(n+c)",
-      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
-      "params": {
-       "a": "0",
-       "c": "1/2",
-       "z": "-1"
-      },
-      "shift": 0
      }
     ]
    }
@@ -2391,28 +2427,29 @@
       "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
        "a": "0",
-       "c": "0",
+       "c": "-1",
        "z": "-2"
       },
-      "shift": 0
+      "shift": -1
      },
      {
       "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
       "A": "2*(n+c)",
       "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
-       "a": "1/2",
-       "c": "0",
+       "a": "-1/2",
+       "c": "-1",
        "z": "-2"
       },
-      "shift": 0
+      "shift": -1
      },
      {
-      "value": "(a,z)->(1-z)*derivnum(x=z,F21(a,a+1/2,1,x))/F21(a,a+1/2,1,z)",
-      "A": "2*n",
-      "B": "-z*(n+2*a)*(n-2*a+1)",
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
        "a": "0",
+       "c": "0",
        "z": "-2"
       },
       "shift": 0
@@ -2486,6 +2523,17 @@
       "shift": -3
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "2"
+      },
+      "shift": -3
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -2494,16 +2542,6 @@
        "z": "2"
       },
       "shift": -3
-     },
-     {
-      "value": "(k,z)->exp(z)-sum(j=0,k-1,z^j/j!)",
-      "A": "n+z+k-1",
-      "B": "-(n+k-1)*z",
-      "params": {
-       "k": "0",
-       "z": "2"
-      },
-      "shift": -2
      }
     ]
    }
@@ -2548,11 +2586,15 @@
       "shift": -1
      },
      {
-      "value": "Pi",
-      "A": "2*n+1",
-      "B": "(n+1)^2",
-      "params": {},
-      "shift": 0
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
+      "params": {
+       "a": "0",
+       "c": "-1/2",
+       "z": "-1"
+      },
+      "shift": -1
      }
     ]
    }
@@ -2821,6 +2863,17 @@
       "shift": -3
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "-2"
+      },
+      "shift": -3
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -2829,16 +2882,6 @@
        "z": "-2"
       },
       "shift": -3
-     },
-     {
-      "value": "(k,z)->exp(z)-sum(j=0,k-1,z^j/j!)",
-      "A": "n+z+k-1",
-      "B": "-(n+k-1)*z",
-      "params": {
-       "k": "0",
-       "z": "-2"
-      },
-      "shift": -2
      }
     ]
    }
@@ -2922,11 +2965,12 @@
       "shift": -1
      },
      {
-      "value": "(b,z)->F11(1,b+1,z)",
-      "A": "b-1+n-z",
-      "B": "n*z",
+      "value": "(a,b,z)->b*F11(a,b,z)/F11(a+1,b+1,z)",
+      "A": "n+b-z",
+      "B": "(n+a+1)*z",
       "params": {
-       "b": "2",
+       "a": "-1",
+       "b": "1",
        "z": "-2"
       },
       "shift": -1
@@ -2962,6 +3006,28 @@
       "B": "-n*(2*n+1)",
       "params": {},
       "shift": 0
+     },
+     {
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
+      "params": {
+       "a": "1/2",
+       "c": "3/4",
+       "z": "1/2"
+      },
+      "shift": 1
+     },
+     {
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
+      "params": {
+       "a": "3/4",
+       "c": "3/4",
+       "z": "1/2"
+      },
+      "shift": 1
      }
     ]
    }
@@ -2994,28 +3060,29 @@
       "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
        "a": "0",
-       "c": "0",
+       "c": "-1",
        "z": "-1/4"
       },
-      "shift": 0
+      "shift": -1
      },
      {
       "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
       "A": "2*(n+c)",
       "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
-       "a": "1/2",
-       "c": "0",
+       "a": "-1/2",
+       "c": "-1",
        "z": "-1/4"
       },
-      "shift": 0
+      "shift": -1
      },
      {
-      "value": "(a,z)->(1-z)*derivnum(x=z,F21(a,a+1/2,1,x))/F21(a,a+1/2,1,z)",
-      "A": "2*n",
-      "B": "-z*(n+2*a)*(n-2*a+1)",
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
        "a": "0",
+       "c": "0",
        "z": "-1/4"
       },
       "shift": 0
@@ -3102,11 +3169,12 @@
     "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2",
     "matches": [
      {
-      "value": "(c,z)->F21(1/2,1,c,z)",
-      "A": "2*n+2*c-2",
-      "B": "-(n+1)*(n+2*c-2)*z",
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
-       "c": "0",
+       "a": "1/2",
+       "c": "-1",
        "z": "-1"
       },
       "shift": -2
@@ -3116,21 +3184,21 @@
       "A": "2*(n+c)",
       "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
-       "a": "1",
+       "a": "-1",
+       "c": "-1",
+       "z": "-1"
+      },
+      "shift": -2
+     },
+     {
+      "value": "(c,z)->F21(1/2,1,c,z)",
+      "A": "2*n+2*c-2",
+      "B": "-(n+1)*(n+2*c-2)*z",
+      "params": {
        "c": "0",
        "z": "-1"
       },
-      "shift": -1
-     },
-     {
-      "value": "(a,z)->(1-z)*derivnum(x=z,F21(a,a+1/2,1,x))/F21(a,a+1/2,1,z)",
-      "A": "2*n",
-      "B": "-z*(n+2*a)*(n-2*a+1)",
-      "params": {
-       "a": "1",
-       "z": "-1"
-      },
-      "shift": -1
+      "shift": -2
      }
     ]
    }
@@ -3163,28 +3231,29 @@
       "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
        "a": "0",
-       "c": "0",
+       "c": "-1",
        "z": "1/4"
       },
-      "shift": 0
+      "shift": -1
      },
      {
       "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
       "A": "2*(n+c)",
       "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
-       "a": "1/2",
-       "c": "0",
+       "a": "-1/2",
+       "c": "-1",
        "z": "1/4"
       },
-      "shift": 0
+      "shift": -1
      },
      {
-      "value": "(a,z)->(1-z)*derivnum(x=z,F21(a,a+1/2,1,x))/F21(a,a+1/2,1,z)",
-      "A": "2*n",
-      "B": "-z*(n+2*a)*(n-2*a+1)",
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
        "a": "0",
+       "c": "0",
        "z": "1/4"
       },
       "shift": 0
@@ -3362,6 +3431,17 @@
       "shift": -3
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "1"
+      },
+      "shift": -3
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -3370,16 +3450,6 @@
        "z": "1"
       },
       "shift": -3
-     },
-     {
-      "value": "(k,z)->exp(z)-sum(j=0,k-1,z^j/j!)",
-      "A": "n+z+k-1",
-      "B": "-(n+k-1)*z",
-      "params": {
-       "k": "0",
-       "z": "1"
-      },
-      "shift": -2
      }
     ]
    }
@@ -3550,6 +3620,17 @@
       "shift": -2
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "2"
+      },
+      "shift": -2
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -3558,13 +3639,6 @@
        "z": "2"
       },
       "shift": -2
-     },
-     {
-      "value": "exp(2)",
-      "A": "n+2",
-      "B": "-2*n",
-      "params": {},
-      "shift": 0
      }
     ]
    }
@@ -3592,34 +3666,37 @@
     "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2",
     "matches": [
      {
-      "value": "(nu,z)->besseli(nu+1,z)/besseli(nu,z)",
-      "A": "2*(nu+n)",
-      "B": "z^2",
+      "value": "(a,b,c)->sqrt(c)*besseli(b/a+1,2*sqrt(c)/a)/besseli(b/a,2*sqrt(c)/a)",
+      "A": "a*n+b",
+      "B": "c",
       "params": {
-       "nu": "1/2",
-       "z": "1"
+       "a": "-1",
+       "b": "5/2",
+       "c": "1/4"
       },
-      "shift": 0
+      "shift": -3
      },
      {
-      "value": "(nu,z)->besseli(nu+1,z)/besseli(nu,z)",
-      "A": "2*(nu+n)",
-      "B": "z^2",
+      "value": "(a,b,c)->b*F01(b/a,c/a^2)/F01(b/a+1,c/a^2)",
+      "A": "a*n+b",
+      "B": "c",
       "params": {
-       "nu": "1/2",
-       "z": "-1"
+       "a": "-1",
+       "b": "5/2",
+       "c": "1/4"
       },
-      "shift": 0
+      "shift": -3
      },
      {
-      "value": "(nu,z)->besseli(nu+2,z)/besseli(nu,z)",
-      "A": "2*(nu+n)",
-      "B": "z^2",
+      "value": "(a,b,c)->b+sqrt(c)*besseli(b/a+1,2*sqrt(c)/a)/besseli(b/a,2*sqrt(c)/a)",
+      "A": "a*n+b",
+      "B": "c",
       "params": {
-       "nu": "1/2",
-       "z": "1"
+       "a": "-1",
+       "b": "5/2",
+       "c": "1/4"
       },
-      "shift": 0
+      "shift": -3
      }
     ]
    }
@@ -3656,6 +3733,17 @@
       "shift": -4
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "2"
+      },
+      "shift": -4
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -3664,16 +3752,6 @@
        "z": "2"
       },
       "shift": -4
-     },
-     {
-      "value": "(k,z)->exp(z)-sum(j=0,k-1,z^j/j!)",
-      "A": "n+z+k-1",
-      "B": "-(n+k-1)*z",
-      "params": {
-       "k": "0",
-       "z": "2"
-      },
-      "shift": -3
      }
     ]
    }
@@ -3792,28 +3870,29 @@
       "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
        "a": "0",
-       "c": "0",
+       "c": "-1",
        "z": "1/2"
       },
-      "shift": 0
+      "shift": -1
      },
      {
       "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
       "A": "2*(n+c)",
       "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
-       "a": "1/2",
-       "c": "0",
+       "a": "-1/2",
+       "c": "-1",
        "z": "1/2"
       },
-      "shift": 0
+      "shift": -1
      },
      {
-      "value": "(a,z)->(1-z)*derivnum(x=z,F21(a,a+1/2,1,x))/F21(a,a+1/2,1,z)",
-      "A": "2*n",
-      "B": "-z*(n+2*a)*(n-2*a+1)",
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
        "a": "0",
+       "c": "0",
        "z": "1/2"
       },
       "shift": 0
@@ -3845,6 +3924,17 @@
     "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2",
     "matches": [
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "-1",
+       "b": "1",
+       "z": "1"
+      },
+      "shift": -1
+     },
+     {
       "value": "exp(1)",
       "A": "n+3",
       "B": "-(n+1)",
@@ -3857,16 +3947,6 @@
       "B": "-z*(n+z)",
       "params": {
        "z": "1"
-      },
-      "shift": 0
-     },
-     {
-      "value": "(nu,z)->besseli(nu+1,z)/besseli(nu,z)",
-      "A": "2*nu+n+1+2*z",
-      "B": "-(2*nu+2*n+1)*z",
-      "params": {
-       "nu": "1/2",
-       "z": "1/2"
       },
       "shift": 0
      }
@@ -3969,11 +4049,12 @@
       "shift": 0
      },
      {
-      "value": "(b,z)->F11(1,b+1,z)",
-      "A": "b-1+n-z",
-      "B": "n*z",
+      "value": "(a,b,z)->b*F11(a,b,z)/F11(a+1,b+1,z)",
+      "A": "n+b-z",
+      "B": "(n+a+1)*z",
       "params": {
-       "b": "2",
+       "a": "-1",
+       "b": "1",
        "z": "-2"
       },
       "shift": 0
@@ -4037,8 +4118,32 @@
    "evidence_class": "C",
    "novelty": "bilinmiyor (literatür kontrolü gerekli)",
    "literature": {
-    "status": "sözlükte yok (yenilik kanıtı değil)",
-    "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2"
+    "status": "bilinen (sözlükte kuyruk eşleşmesi)",
+    "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2",
+    "matches": [
+     {
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
+      "params": {
+       "a": "0",
+       "c": "1/4",
+       "z": "1/2"
+      },
+      "shift": 0
+     },
+     {
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
+      "params": {
+       "a": "3/4",
+       "c": "1/4",
+       "z": "1/2"
+      },
+      "shift": 0
+     }
+    ]
    }
   },
   {
@@ -4192,11 +4297,12 @@
     "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2",
     "matches": [
      {
-      "value": "(c,z)->F21(1/2,1,c,z)",
-      "A": "2*n+2*c-2",
-      "B": "-(n+1)*(n+2*c-2)*z",
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
-       "c": "0",
+       "a": "1/2",
+       "c": "-1",
        "z": "-2"
       },
       "shift": -2
@@ -4206,21 +4312,21 @@
       "A": "2*(n+c)",
       "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
       "params": {
-       "a": "1",
+       "a": "-1",
+       "c": "-1",
+       "z": "-2"
+      },
+      "shift": -2
+     },
+     {
+      "value": "(c,z)->F21(1/2,1,c,z)",
+      "A": "2*n+2*c-2",
+      "B": "-(n+1)*(n+2*c-2)*z",
+      "params": {
        "c": "0",
        "z": "-2"
       },
-      "shift": -1
-     },
-     {
-      "value": "(a,z)->(1-z)*derivnum(x=z,F21(a,a+1/2,1,x))/F21(a,a+1/2,1,z)",
-      "A": "2*n",
-      "B": "-z*(n+2*a)*(n-2*a+1)",
-      "params": {
-       "a": "1",
-       "z": "-2"
-      },
-      "shift": -1
+      "shift": -2
      }
     ]
    }
@@ -4391,11 +4497,15 @@
       "shift": -2
      },
      {
-      "value": "Pi",
-      "A": "2*n+1",
-      "B": "(n+1)^2",
-      "params": {},
-      "shift": -1
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
+      "params": {
+       "a": "0",
+       "c": "-1/2",
+       "z": "-1"
+      },
+      "shift": -2
      }
     ]
    }
@@ -4459,6 +4569,17 @@
       "shift": -3
      },
      {
+      "value": "(a,b,z)->F11(a,b,z)",
+      "A": "n^2+(z+b-1)*n+(a-1)*z",
+      "B": "-n*(n+a)*(n+b-1)*z",
+      "params": {
+       "a": "1",
+       "b": "-1",
+       "z": "2"
+      },
+      "shift": -3
+     },
+     {
       "value": "(a,z)->incgamc(a,z)/(z^a*exp(-z))",
       "A": "n+(z+(a-1))",
       "B": "-z*n+(-a+1)*z",
@@ -4467,16 +4588,6 @@
        "z": "2"
       },
       "shift": -3
-     },
-     {
-      "value": "(k,z)->exp(z)-sum(j=0,k-1,z^j/j!)",
-      "A": "n+z+k-1",
-      "B": "-(n+k-1)*z",
-      "params": {
-       "k": "0",
-       "z": "2"
-      },
-      "shift": -2
      }
     ]
    }

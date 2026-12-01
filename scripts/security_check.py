@@ -31,6 +31,9 @@ import yaml
 MAX_JOB_MINUTES = 10
 MAX_EXPERIMENT_BUDGET_SECONDS = 480   # 10 dk'lık işte kurulum + commit için pay bırakır
 RUNNER = "ubuntu-latest"
+PAGES_PERMS = {"contents": "read", "pages": "write", "id-token": "write"}
+PAGES_ACTIONS = {"actions/checkout", "actions/setup-python", "actions/configure-pages",
+                 "actions/upload-pages-artifact", "actions/deploy-pages"}
 BOT_PATHS = ("research/", "reports/")
 
 SKIP_DIRS = {".git", "__pycache__", ".pytest_cache", ".venv", "node_modules", "target"}
@@ -209,6 +212,15 @@ def check_workflows(root: Path, rep: Report, cfg: dict) -> None:
         if "concurrency" not in wf:
             rep.fail(rel, "üst düzey concurrency eksik")
         perms = wf.get("permissions")
+        # Tek dar istisna (sahibin isteği, 2026-12-01: GitHub Pages mobil paneli): yalnız pages.yml, yalnız Pages
+        # dağıtımı için resmî yetkiler; repo içeriğine yazma YOK. Başka dosyada ya da başka yetkiyle reddedilir.
+        if f.stem == "pages" and perms == PAGES_PERMS:
+            perms = {"contents": "read"}
+            bad = [s.get("uses") for j in (wf.get("jobs") or {}).values() if isinstance(j, dict)
+                   for s in (j.get("steps") or []) if isinstance(s, dict) and s.get("uses")
+                   and str(s.get("uses")).split("@")[0] not in PAGES_ACTIONS]
+            if bad:
+                rep.fail(rel, f"Pages workflow'unda izinsiz action: {bad}")
         if perms is None:
             rep.fail(rel, "üst düzey permissions eksik (en az yetki)")
         elif perms == "write-all" or (isinstance(perms, dict) and any(
