@@ -364,6 +364,36 @@ def cmd_lbd(lab, a) -> int:
     return 0
 
 
+def _numeric_budget(d, prefix=""):
+    """Bakiye yanıtından yalnız sayısal sınır/kalan alanlarını çıkarır (anahtar ya da kimlik YAZDIRILMAZ)."""
+    out = {}
+    if isinstance(d, dict):
+        for k, v in d.items():
+            if any(w in k.lower() for w in ("key", "token", "email", "user", "id")):
+                continue
+            out.update(_numeric_budget(v, f"{prefix}{k}."))
+    elif isinstance(d, (int, float)) and not isinstance(d, bool):
+        out[prefix.rstrip(".")] = d
+    return out
+
+
+def cmd_openalex_status(lab, a) -> int:
+    import os
+    if not os.environ.get("OPENALEX_API_KEY", "").strip():
+        print("OPENALEX_API_KEY tanımlı değil: anahtarsız çalışılıyor (günlük $0,10).")
+        return 0
+    try:
+        d = Client(1, 0, lab.budget["http_timeout_seconds"]).get_json("https://api.openalex.org/rate-limit")
+    except Exception as e:
+        msg = str(e).replace(os.environ.get("OPENALEX_API_KEY", "@@"), "***")
+        print(f"HATA: anahtar doğrulanamadı ({type(e).__name__}: {msg[:120]})", file=sys.stderr)
+        return 1
+    print("OpenAlex anahtarı GEÇERLİ. Bakiye:")
+    for k, v in sorted(_numeric_budget(d).items()):
+        print(f"  {k}: {v}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     ap = argparse.ArgumentParser(prog="python -m lab", description="SAVRAN Autonomous Discovery Lab")
     ap.add_argument("--root", help="Laboratuvar kökü (varsayılan: config/lab.yaml bulunan üst klasör)")
@@ -428,6 +458,7 @@ def build_parser() -> argparse.ArgumentParser:
     dc = sub.add_parser("discoveries", help="Keşif kapısı")
     dc.add_argument("--dry-run", action="store_true")
     dc.set_defaults(fn=cmd_discoveries)
+    sub.add_parser("openalex-status", help="OpenAlex anahtarı ve günlük bakiye").set_defaults(fn=cmd_openalex_status)
     gp = sub.add_parser("gaps", help="Küresel boşluk madenciliği")
     gp.add_argument("--seed", action="append", metavar="KAVRAM")
     gp.set_defaults(fn=cmd_gaps)
