@@ -360,6 +360,22 @@ def cmd_gaps(lab, a) -> int:
     return 1 if out["errors"] and not out["seeds"] else 0
 
 
+def cmd_contests(lab, a) -> int:
+    from lab import contests
+    out = contests.run(lab.root, Client(3, 1.0, lab.budget["http_timeout_seconds"]))
+    for e in out["errors"]:
+        print(f"HATA {e['source']}: {e['error']}", file=sys.stderr)
+    print(f"Açık denetim yarışması: {len(out['active'])} (uygunluk puanı sezgisel, E)")
+    for r in out["active"]:
+        print(f"  [{r['platform']}] {r['name']} · {r['reward_text']} · {r['days_left']} gün kaldı · "
+              f"bulgu {r['findings'] if r['findings'] is not None else '-'} · ücret {r['entry_fee_usd']} $ · "
+              f"KYC {r['kyc']} · puan {r['fit_score']}")
+    print(f"Süresiz hata ödülü programı: {len(out['bounties'])} (tutar = kritik açık için azami ödül)")
+    for r in out["bounties"][:5]:
+        print(f"  [{r['platform']}] {r['name']} · azami {r['reward_text']} · bulgu {r['findings']}")
+    return 1 if len(out["errors"]) == 2 else 0
+
+
 def cmd_prizes(lab, a) -> int:
     from lab import prizes
     if a.file:
@@ -561,6 +577,7 @@ def build_parser() -> argparse.ArgumentParser:
     gp.add_argument("--backtest", action="store_true", help="geriye dönük test: kesime kadarki veriyle boşluk, sonra kapanma")
     gp.add_argument("--cutoff", type=int, default=None, help="kesim yılı (varsayılan config: 2018)")
     gp.set_defaults(fn=cmd_gaps)
+    sub.add_parser("contests", help="Ödüllü denetim yarışmaları takipçisi (Code4rena, Cantina)").set_defaults(fn=cmd_contests)
     pz = sub.add_parser("prizes", help="Ödüllü problem kataloğu (Erdős veritabanı)")
     pz.add_argument("--file", default=None, help="yerel problems.yaml (boş = indir)")
     pz.add_argument("--top", type=int, default=15)

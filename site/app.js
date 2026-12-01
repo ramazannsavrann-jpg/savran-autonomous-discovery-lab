@@ -177,13 +177,18 @@ function viewKesif(d) {
         ${x.artifact_risk ? `<br><span class="muted">${esc(x.artifact_risk)}</span>` : ""}</p></div>`).join("") +
       (g.backtest ? `<h2>Geriye dönük test</h2><div class="card small">${esc(g.backtest.method || "")}${backtestTable(g.backtest.summary)}</div>` : "");
   } else if (cur === "odul") {
-    const z = d.prizes;
-    body = !z ? `<p class="muted pad">Katalog henüz yok (python -m lab prizes).</p>` :
+    const z = d.prizes, k = d.contests;
+    const contest = (r) => `<div class="card"><div class="row"><h3>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a>` : esc(r.name)}</h3>${badge(r.platform)}</div>
+      <p class="small">${r.days_left == null ? "en çok " : ""}${esc(r.reward_text)} · ${r.days_left == null ? "süresiz" : num(r.days_left, 1) + " gün kaldı"} · bulgu ${num(r.findings)} · ücret ${num(r.entry_fee_usd)} $ · KYC ${r.kyc ? "gerekli" : r.kyc === false ? "yok" : "–"}${r.fit_score != null && r.days_left != null ? " · uygunluk " + num(r.fit_score, 1) : ""}</p></div>`;
+    const kbody = !k ? "" : `<h2>Denetim yarışmaları (para ödüllü)</h2><p class="small muted">Son kontrol: ${ago(k.checked_at)} · ${esc(k.note)}</p>` +
+      ((k.active || []).map(contest).join("") || `<p class="muted pad">Şu an açık yarışma yok.</p>`) +
+      `<h2>Süresiz hata ödülü programları</h2>` + (k.bounties || []).slice(0, 8).map(contest).join("") + `<h2>Erdős problemleri</h2>`;
+    body = kbody + (!z ? `<p class="muted pad">Katalog henüz yok (python -m lab prizes).</p>` :
       `<p class="small muted">${esc(z.source)} · ${esc(z.date)}<br>Açık ödüllü ${num(z.totals.open_prized)} problem, toplam ${num(z.totals.open_prize_usd)} $. ${esc(z.note)}</p>` +
       z.problems.map((p) => `<div class="card"><div class="row"><h3><a href="${esc(p.url)}" target="_blank" rel="noopener">#${esc(p.number)}</a> · ${num(p.prize_usd)} $</h3>
         <span>${badge(p.status)} ${p.assessment ? ev(p.assessment.class) : ""}</span></div>
         <p class="small muted">${esc((p.tags || []).join(", "))} · saldırılabilirlik puanı ${num(p.attack_score, 2)}</p>
-        ${p.assessment ? `<p class="small">${esc(p.assessment.note)}</p>` : ""}</div>`).join("");
+        ${p.assessment ? `<p class="small">${esc(p.assessment.note)}</p>` : ""}</div>`).join(""));
   } else {
     const f = d.formulas || {};
     body = `<h2>Profiller</h2><div class="card scroll"><table><tr><th>Profil</th><th class="n">taranan</th><th class="n">formül</th><th class="n">sözlükte</th><th class="n">aday</th></tr>

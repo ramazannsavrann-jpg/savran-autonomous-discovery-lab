@@ -53,3 +53,11 @@ doğrulanacak.
 2. OEIS bağlantılı açık problemlerde dizinin yeni terimlerini hesaplamak (küçük hesap, doğrulanabilir, yayınlanabilir).
 3. Ağır hesap gerektiren adaylar için (#64 alt aileleri, #107) yalnız sahibin onayıyla sunucu — bütçe sıfır kuralı
    değişmedikçe yapılmaz.
+
+## Denetim yarışmaları takipçisi (2026-12-01, sahibin onayı)
+`python -m lab contests` (her gün `daily-research` içinde) → `research/contests/latest.json`; panelde Keşif → Ödüllü.
+Kaynaklar herkese açık ve girişsiz: Code4rena yarışma API'si, Cantina yarışma sayfası. Süreli yarışmalar ile süresiz hata
+ödülü programları ayrı listelenir. Uygunluk puanı (E): kalan süre, ödül, gönderilmiş bulgu sayısı, giriş ücreti.
+İlk kontrol: tek açık yarışma Morpho Midnight Adapter (400.000 $, 1,5 gün, 707 bulgu, 30 $ ücret, KYC) — katılmama
+kararı: süre çok kısa, kod çok iyi denetlenmiş (F). Code4rena'da Nisan 2026'dan beri yeni yarışma yok.
+Katılım: sahip hesap + KYC açtıktan sonra; bulgu yalnız doğrulanmış PoC ile ve sahibin onayıyla gönderilir.
