@@ -336,8 +336,17 @@ def perm_test_mean(x: list[float], y: list[float], n: int = 5000, seed: int = 0)
     return (hit + 1) / (n + 1)
 
 
+MIN_PRE_WORKS = 500  # kesimde bu kadar eseri olmayan "genç" kavram adil test edilemez (κ ≈ 0; ör. LLM 2018'de yok)
+
+
+def eligible(seed_result: dict) -> bool:
+    return ("groups" in seed_result and seed_result.get("n_a_pre", 0) >= MIN_PRE_WORKS
+            and seed_result.get("kappa", 0) > 0)
+
+
 def summarize_backtest(results: list[dict]) -> dict:
-    out = {}
+    out = {"_excluded": sorted(s["seed"] for s in results if "groups" in s and not eligible(s))}
+    results = [s for s in results if eligible(s)]
     for g in ("gap", "path", "random", "popular", "matched"):
         rows = [r for s in results if "groups" in s for r in s["groups"].get(g, [])]
         n = len(rows)

@@ -3,7 +3,7 @@
  "post_end": 2025,
  "updated": "2026-12-01",
  "evidence_class": "B",
- "method": "kesim ≤ yıl verisiyle aday seçimi; öngörü havuz ortancasıyla kalibre (κ, yalnız kesim öncesi); kapanma = sonraki oran ≥ 0,5 × kalibre öngörü, ≥ 5 eser ve öngörü geçmiş hızdan büyük; ivmelenme = ≥ 5 eser ve A'ya göre payı ≥ 2×; büyüme = ln(sonraki pay / önceki pay); taban: aynı havuzdan rastgele; testler: Fisher (oran), permütasyon (ortalama büyüme)",
+ "method": "kesim ≤ yıl verisiyle aday seçimi; öngörü havuz ortancasıyla kalibre (κ, yalnız kesim öncesi); kapanma = sonraki oran ≥ 0,5 × kalibre öngörü, ≥ 5 eser ve öngörü geçmiş hızdan büyük; ivmelenme = ≥ 5 eser ve A'ya göre payı ≥ 2×; büyüme = ln(sonraki pay / önceki pay); taban: aynı havuzdan rastgele; testler: Fisher (oran), permütasyon (ortalama büyüme); kesimde < 500 eseri olan ya da κ = 0 olan genç tohumlar dışlanır",
  "seeds": [
   {
    "seed": "lithium-sulfur batteries",
@@ -10555,60 +10555,64 @@
   }
  ],
  "summary": {
+  "_excluded": [
+   "federated learning",
+   "large language models"
+  ],
   "gap": {
-   "pairs": 144,
+   "pairs": 128,
    "closed": 37,
-   "closed_rate": 0.257,
+   "closed_rate": 0.289,
    "accelerated": 34,
-   "accelerated_rate": 0.236,
-   "median_post": 7,
-   "mean_log_growth": -0.1272,
-   "p_vs_random_closed": 0.8528,
-   "p_vs_random_accelerated": 0.0929,
-   "p_vs_random_growth": 0.0676,
-   "p_vs_matched_growth": 0.0884
+   "accelerated_rate": 0.266,
+   "median_post": 5,
+   "mean_log_growth": 0.0276,
+   "p_vs_random_closed": 0.8589,
+   "p_vs_random_accelerated": 0.0663,
+   "p_vs_random_growth": 0.1006,
+   "p_vs_matched_growth": 0.0668
   },
   "path": {
-   "pairs": 144,
+   "pairs": 128,
    "closed": 50,
-   "closed_rate": 0.347,
+   "closed_rate": 0.391,
    "accelerated": 23,
-   "accelerated_rate": 0.16,
-   "median_post": 23,
-   "mean_log_growth": -0.254,
-   "p_vs_random_closed": 0.2649,
-   "p_vs_random_accelerated": 0.625,
-   "p_vs_random_growth": 0.2372
+   "accelerated_rate": 0.18,
+   "median_post": 20,
+   "mean_log_growth": -0.0852,
+   "p_vs_random_closed": 0.2585,
+   "p_vs_random_accelerated": 0.5646,
+   "p_vs_random_growth": 0.2825
   },
   "random": {
-   "pairs": 144,
+   "pairs": 128,
    "closed": 44,
-   "closed_rate": 0.306,
-   "accelerated": 24,
-   "accelerated_rate": 0.167,
-   "median_post": 16,
-   "mean_log_growth": -0.3598
+   "closed_rate": 0.344,
+   "accelerated": 23,
+   "accelerated_rate": 0.18,
+   "median_post": 15,
+   "mean_log_growth": -0.1571
   },
   "popular": {
-   "pairs": 144,
+   "pairs": 128,
    "closed": 31,
-   "closed_rate": 0.215,
+   "closed_rate": 0.242,
    "accelerated": 16,
-   "accelerated_rate": 0.111,
-   "median_post": 17,
-   "mean_log_growth": -0.3673,
-   "p_vs_random_closed": 0.9701,
-   "p_vs_random_accelerated": 0.9378,
-   "p_vs_random_growth": 0.5109
+   "accelerated_rate": 0.125,
+   "median_post": 15,
+   "mean_log_growth": -0.1995,
+   "p_vs_random_closed": 0.9729,
+   "p_vs_random_accelerated": 0.9182,
+   "p_vs_random_growth": 0.6289
   },
   "matched": {
-   "pairs": 144,
+   "pairs": 128,
    "closed": 70,
-   "closed_rate": 0.486,
+   "closed_rate": 0.547,
    "accelerated": 15,
-   "accelerated_rate": 0.104,
-   "median_post": 14,
-   "mean_log_growth": -0.32
+   "accelerated_rate": 0.117,
+   "median_post": 13,
+   "mean_log_growth": -0.182
   }
  }
 }

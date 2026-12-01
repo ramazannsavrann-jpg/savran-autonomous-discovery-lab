@@ -1,0 +1,780 @@
+{
+ "date": "2026-12-01",
+ "source": "Erdős problem database (github.com/teorth/erdosproblems, Apache-2.0); erdosproblems.com",
+ "source_url": "https://raw.githubusercontent.com/teorth/erdosproblems/main/data/problems.yaml",
+ "evidence_class": "E",
+ "totals": {
+  "problems": 1221,
+  "prized": 109,
+  "open_prized": 52,
+  "open_prize_usd": 32970,
+  "computational_unprized": 40
+ },
+ "note": "Puan sezgiseldir (saldırılabilirlik, başarı olasılığı değil). Ödül uzman doğrulaması ve yayınla kazanılır.",
+ "problems": [
+  {
+   "number": "107",
+   "url": "https://www.erdosproblems.com/107",
+   "prize_usd": 500,
+   "status": "falsifiable",
+   "tags": [
+    "geometry",
+    "convex"
+   ],
+   "oeis": [
+    "A000051"
+   ],
+   "forum_posts": 2,
+   "attack_score": 3.9,
+   "assessment": {
+    "class": "E",
+    "note": "Mutlu Son (Happy Ending): 500 $ ispat, 100 $ çürütme. f(6) = 17 bilgisayarla (2006); f(7) = 33 doğrulaması açık, ödülsüz ama yayınlanabilir; SAT ile çok zor."
+   }
+  },
+  {
+   "number": "7",
+   "url": "https://www.erdosproblems.com/7",
+   "prize_usd": 25,
+   "status": "verifiable",
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "oeis": [
+    "A399152"
+   ],
+   "forum_posts": 23,
+   "attack_score": 3.5,
+   "assessment": {
+    "class": "E",
+    "note": "Tek modüllü örtü sistemi: açık örnek için Selfridge 2000 $ (Erdős yokluk ispatına 25 $). Örneğin varsa ekok'u 9 ya da 15'e bölünür (BBMST22). Çok taranmış arama alanı."
+   }
+  },
+  {
+   "number": "64",
+   "url": "https://www.erdosproblems.com/64",
+   "prize_usd": 1000,
+   "status": "falsifiable",
+   "tags": [
+    "graph theory",
+    "cycles"
+   ],
+   "oeis": [],
+   "forum_posts": 3,
+   "attack_score": 3.35,
+   "assessment": {
+    "class": "E",
+    "note": "Erdős–Gyárfás: büyük min. derecede doğru (Liu–Montgomery). Min. derece 3 için karşı örnek araması (2^k uzunluklu döngüsüz graf) yapılabilir; birçok aile için doğrulanmış."
+   }
+  },
+  {
+   "number": "128",
+   "url": "https://www.erdosproblems.com/128",
+   "prize_usd": 250,
+   "status": "falsifiable",
+   "tags": [
+    "graph theory"
+   ],
+   "oeis": [],
+   "forum_posts": 6,
+   "attack_score": 3.2,
+   "assessment": {
+    "class": "E",
+    "note": "Erdős–Rousseau üçgen yoğunluğu (sabit 50): Razborov 27/1024'e kadar ispatladı; küçük graflarda karşı örnek araması mümkün, flag cebiri ile yarışılır."
+   }
+  },
+  {
+   "number": "114",
+   "url": "https://www.erdosproblems.com/114",
+   "prize_usd": 250,
+   "status": "falsifiable",
+   "tags": [
+    "polynomials",
+    "analysis"
+   ],
+   "oeis": [],
+   "forum_posts": 9,
+   "attack_score": 2.55,
+   "assessment": {
+    "class": "F",
+    "note": "Lemniskat uzunluğu: Tao (2025) büyük n için çözdü; küçük n için sayısal karşı örnek araması mümkün ama z^n − 1'in yerel maksimum olduğu biliniyor (FrNa09)."
+   }
+  },
+  {
+   "number": "552",
+   "url": "https://www.erdosproblems.com/552",
+   "prize_usd": 100,
+   "status": "open",
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "oeis": [
+    "A006672"
+   ],
+   "forum_posts": 1,
+   "attack_score": 2.45
+  },
+  {
+   "number": "1029",
+   "url": "https://www.erdosproblems.com/1029",
+   "prize_usd": 100,
+   "status": "open",
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "oeis": [
+    "A059442"
+   ],
+   "forum_posts": 1,
+   "attack_score": 2.45
+  },
+  {
+   "number": "77",
+   "url": "https://www.erdosproblems.com/77",
+   "prize_usd": 250,
+   "status": "open",
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "oeis": [
+    "A059442"
+   ],
+   "forum_posts": 3,
+   "attack_score": 2.35
+  },
+  {
+   "number": "241",
+   "url": "https://www.erdosproblems.com/241",
+   "prize_usd": 100,
+   "status": "open",
+   "tags": [
+    "additive combinatorics",
+    "sidon sets"
+   ],
+   "oeis": [
+    "A387704"
+   ],
+   "forum_posts": 3,
+   "attack_score": 2.35
+  },
+  {
+   "number": "165",
+   "url": "https://www.erdosproblems.com/165",
+   "prize_usd": 250,
+   "status": "open",
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "oeis": [
+    "A000791"
+   ],
+   "forum_posts": 5,
+   "attack_score": 2.25
+  },
+  {
+   "number": "78",
+   "url": "https://www.erdosproblems.com/78",
+   "prize_usd": 100,
+   "status": "open",
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "oeis": [
+    "A059442"
+   ],
+   "forum_posts": 5,
+   "attack_score": 2.25
+  },
+  {
+   "number": "19",
+   "url": "https://www.erdosproblems.com/19",
+   "prize_usd": 500,
+   "status": "decidable",
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "oeis": [],
+   "forum_posts": 8,
+   "attack_score": 2.1,
+   "assessment": {
+    "class": "F",
+    "note": "Erdős–Faber–Lovász: büyük n için ispatlandı (KKKMO21), n < 10 Hindman. Kalan sonlu aralık hesapla bitirilemeyecek kadar büyük."
+   }
+  },
+  {
+   "number": "30",
+   "url": "https://www.erdosproblems.com/30",
+   "prize_usd": 1000,
+   "status": "open",
+   "tags": [
+    "number theory",
+    "sidon sets",
+    "additive combinatorics"
+   ],
+   "oeis": [
+    "A143824",
+    "A227590",
+    "A003022"
+   ],
+   "forum_posts": 9,
+   "attack_score": 2.05
+  },
+  {
+   "number": "1191",
+   "url": "https://www.erdosproblems.com/1191",
+   "prize_usd": 1000,
+   "status": "open",
+   "tags": [
+    "additive combinatorics",
+    "sidon sets"
+   ],
+   "oeis": [],
+   "forum_posts": 0,
+   "attack_score": 2.0
+  },
+  {
+   "number": "39",
+   "url": "https://www.erdosproblems.com/39",
+   "prize_usd": 500,
+   "status": "open",
+   "tags": [
+    "number theory",
+    "sidon sets",
+    "additive combinatorics"
+   ],
+   "oeis": [],
+   "forum_posts": 0,
+   "attack_score": 2.0
+  },
+  {
+   "number": "41",
+   "url": "https://www.erdosproblems.com/41",
+   "prize_usd": 500,
+   "status": "open",
+   "tags": [
+    "number theory",
+    "sidon sets",
+    "additive combinatorics"
+   ],
+   "oeis": [],
+   "forum_posts": 0,
+   "attack_score": 2.0
+  },
+  {
+   "number": "89",
+   "url": "https://www.erdosproblems.com/89",
+   "prize_usd": 500,
+   "status": "open",
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "oeis": [
+    "A186704",
+    "A131628"
+   ],
+   "forum_posts": 0,
+   "attack_score": 2.0
+  },
+  {
+   "number": "564",
+   "url": "https://www.erdosproblems.com/564",
+   "prize_usd": 500,
+   "status": "open",
+   "tags": [
+    "graph theory",
+    "ramsey theory",
+    "hypergraphs"
+   ],
+   "oeis": [],
+   "forum_posts": 0,
+   "attack_score": 2.0
+  },
+  {
+   "number": "101",
+   "url": "https://www.erdosproblems.com/101",
+   "prize_usd": 100,
+   "status": "open",
+   "tags": [
+    "geometry"
+   ],
+   "oeis": [
+    "A006065"
+   ],
+   "forum_posts": 0,
+   "attack_score": 2.0
+  },
+  {
+   "number": "159",
+   "url": "https://www.erdosproblems.com/159",
+   "prize_usd": 100,
+   "status": "open",
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "oeis": [],
+   "forum_posts": 0,
+   "attack_score": 2.0
+  },
+  {
+   "number": "588",
+   "url": "https://www.erdosproblems.com/588",
+   "prize_usd": 100,
+   "status": "open",
+   "tags": [
+    "geometry"
+   ],
+   "oeis": [
+    "A006065",
+    "A008997"
+   ],
+   "forum_posts": 0,
+   "attack_score": 2.0
+  },
+  {
+   "number": "634",
+   "url": "https://www.erdosproblems.com/634",
+   "prize_usd": 25,
+   "status": "open",
+   "tags": [
+    "geometry"
+   ],
+   "oeis": [
+    "A005792"
+   ],
+   "forum_posts": 0,
+   "attack_score": 2.0
+  },
+  {
+   "number": "592",
+   "url": "https://www.erdosproblems.com/592",
+   "prize_usd": 1000,
+   "status": "open",
+   "tags": [
+    "set theory",
+    "ramsey theory"
+   ],
+   "oeis": [],
+   "forum_posts": 1,
+   "attack_score": 1.95
+  },
+  {
+   "number": "661",
+   "url": "https://www.erdosproblems.com/661",
+   "prize_usd": 50,
+   "status": "open",
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "oeis": [
+    "A186704"
+   ],
+   "forum_posts": 1,
+   "attack_score": 1.95
+  },
+  {
+   "number": "500",
+   "url": "https://www.erdosproblems.com/500",
+   "prize_usd": 500,
+   "status": "open",
+   "tags": [
+    "graph theory",
+    "hypergraphs",
+    "turan number"
+   ],
+   "oeis": [
+    "A140462"
+   ],
+   "forum_posts": 2,
+   "attack_score": 1.9
+  },
+  {
+   "number": "470",
+   "url": "https://www.erdosproblems.com/470",
+   "prize_usd": 10,
+   "status": "open",
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "oeis": [
+    "A006037",
+    "A002975"
+   ],
+   "forum_posts": 2,
+   "attack_score": 1.9
+  },
+  {
+   "number": "161",
+   "url": "https://www.erdosproblems.com/161",
+   "prize_usd": 500,
+   "status": "open",
+   "tags": [
+    "combinatorics",
+    "ramsey theory",
+    "discrepancy",
+    "hypergraphs"
+   ],
+   "oeis": [],
+   "forum_posts": 3,
+   "attack_score": 1.85
+  },
+  {
+   "number": "86",
+   "url": "https://www.erdosproblems.com/86",
+   "prize_usd": 100,
+   "status": "open",
+   "tags": [
+    "graph theory"
+   ],
+   "oeis": [
+    "A245762"
+   ],
+   "forum_posts": 3,
+   "attack_score": 1.85
+  },
+  {
+   "number": "104",
+   "url": "https://www.erdosproblems.com/104",
+   "prize_usd": 100,
+   "status": "open",
+   "tags": [
+    "geometry"
+   ],
+   "oeis": [
+    "A003829"
+   ],
+   "forum_posts": 4,
+   "attack_score": 1.8
+  },
+  {
+   "number": "1135",
+   "url": "https://www.erdosproblems.com/1135",
+   "prize_usd": 500,
+   "status": "open",
+   "tags": [
+    "number theory",
+    "iterated functions"
+   ],
+   "oeis": [
+    "A006370",
+    "A008908"
+   ],
+   "forum_posts": 6,
+   "attack_score": 1.7
+  },
+  {
+   "number": "18",
+   "url": "https://www.erdosproblems.com/18",
+   "prize_usd": 250,
+   "status": "open",
+   "tags": [
+    "number theory",
+    "divisors",
+    "factorials"
+   ],
+   "oeis": [
+    "A005153"
+   ],
+   "forum_posts": 7,
+   "attack_score": 1.65
+  },
+  {
+   "number": "40",
+   "url": "https://www.erdosproblems.com/40",
+   "prize_usd": 500,
+   "status": "open",
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "oeis": [],
+   "forum_posts": 0,
+   "attack_score": 1.5
+  },
+  {
+   "number": "712",
+   "url": "https://www.erdosproblems.com/712",
+   "prize_usd": 500,
+   "status": "open",
+   "tags": [
+    "graph theory",
+    "turan number",
+    "hypergraphs"
+   ],
+   "oeis": [],
+   "forum_posts": 0,
+   "attack_score": 1.5
+  },
+  {
+   "number": "99",
+   "url": "https://www.erdosproblems.com/99",
+   "prize_usd": 100,
+   "status": "open",
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "oeis": [],
+   "forum_posts": 0,
+   "attack_score": 1.5
+  },
+  {
+   "number": "1052",
+   "url": "https://www.erdosproblems.com/1052",
+   "prize_usd": 10,
+   "status": "open",
+   "tags": [
+    "number theory"
+   ],
+   "oeis": [
+    "A002827"
+   ],
+   "forum_posts": 0,
+   "attack_score": 1.5
+  },
+  {
+   "number": "142",
+   "url": "https://www.erdosproblems.com/142",
+   "prize_usd": 10000,
+   "status": "open",
+   "tags": [
+    "additive combinatorics",
+    "arithmetic progressions"
+   ],
+   "oeis": [
+    "A003002",
+    "A003003",
+    "A003004",
+    "A003005"
+   ],
+   "forum_posts": 1,
+   "attack_score": 1.45
+  },
+  {
+   "number": "687",
+   "url": "https://www.erdosproblems.com/687",
+   "prize_usd": 1000,
+   "status": "open",
+   "tags": [
+    "number theory"
+   ],
+   "oeis": [
+    "A048670",
+    "A058989"
+   ],
+   "forum_posts": 1,
+   "attack_score": 1.45
+  },
+  {
+   "number": "593",
+   "url": "https://www.erdosproblems.com/593",
+   "prize_usd": 500,
+   "status": "open",
+   "tags": [
+    "set theory",
+    "graph theory",
+    "hypergraphs",
+    "chromatic number"
+   ],
+   "oeis": [],
+   "forum_posts": 1,
+   "attack_score": 1.45
+  },
+  {
+   "number": "604",
+   "url": "https://www.erdosproblems.com/604",
+   "prize_usd": 500,
+   "status": "open (Lean)",
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "oeis": [],
+   "forum_posts": 1,
+   "attack_score": 1.45
+  },
+  {
+   "number": "32",
+   "url": "https://www.erdosproblems.com/32",
+   "prize_usd": 50,
+   "status": "open",
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "oeis": [],
+   "forum_posts": 1,
+   "attack_score": 1.45
+  },
+  {
+   "number": "3",
+   "url": "https://www.erdosproblems.com/3",
+   "prize_usd": 5000,
+   "status": "open (Lean)",
+   "tags": [
+    "number theory",
+    "additive combinatorics",
+    "arithmetic progressions"
+   ],
+   "oeis": [
+    "A003002",
+    "A003003",
+    "A003004",
+    "A003005"
+   ],
+   "forum_posts": 2,
+   "attack_score": 1.4
+  },
+  {
+   "number": "66",
+   "url": "https://www.erdosproblems.com/66",
+   "prize_usd": 500,
+   "status": "open",
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "oeis": [],
+   "forum_posts": 2,
+   "attack_score": 1.4
+  },
+  {
+   "number": "713",
+   "url": "https://www.erdosproblems.com/713",
+   "prize_usd": 500,
+   "status": "open",
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "oeis": [],
+   "forum_posts": 3,
+   "attack_score": 1.35
+  },
+  {
+   "number": "28",
+   "url": "https://www.erdosproblems.com/28",
+   "prize_usd": 500,
+   "status": "open",
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "oeis": [],
+   "forum_posts": 5,
+   "attack_score": 1.25
+  },
+  {
+   "number": "132",
+   "url": "https://www.erdosproblems.com/132",
+   "prize_usd": 100,
+   "status": "open",
+   "tags": [
+    "distances"
+   ],
+   "oeis": [],
+   "forum_posts": 6,
+   "attack_score": 1.2
+  },
+  {
+   "number": "138",
+   "url": "https://www.erdosproblems.com/138",
+   "prize_usd": 500,
+   "status": "open (Lean)",
+   "tags": [
+    "additive combinatorics"
+   ],
+   "oeis": [
+    "A005346"
+   ],
+   "forum_posts": 8,
+   "attack_score": 1.1
+  },
+  {
+   "number": "50",
+   "url": "https://www.erdosproblems.com/50",
+   "prize_usd": 250,
+   "status": "open",
+   "tags": [
+    "number theory"
+   ],
+   "oeis": [],
+   "forum_posts": 0,
+   "attack_score": 1.0
+  },
+  {
+   "number": "708",
+   "url": "https://www.erdosproblems.com/708",
+   "prize_usd": 100,
+   "status": "open",
+   "tags": [
+    "number theory"
+   ],
+   "oeis": [],
+   "forum_posts": 1,
+   "attack_score": 0.95
+  },
+  {
+   "number": "20",
+   "url": "https://www.erdosproblems.com/20",
+   "prize_usd": 1000,
+   "status": "open",
+   "tags": [
+    "combinatorics"
+   ],
+   "oeis": [
+    "A332077"
+   ],
+   "forum_posts": 13,
+   "attack_score": 0.85
+  },
+  {
+   "number": "120",
+   "url": "https://www.erdosproblems.com/120",
+   "prize_usd": 100,
+   "status": "open",
+   "tags": [
+    "combinatorics"
+   ],
+   "oeis": [],
+   "forum_posts": 3,
+   "attack_score": 0.85
+  },
+  {
+   "number": "671",
+   "url": "https://www.erdosproblems.com/671",
+   "prize_usd": 250,
+   "status": "open",
+   "tags": [
+    "analysis"
+   ],
+   "oeis": [],
+   "forum_posts": 5,
+   "attack_score": 0.75
+  },
+  {
+   "number": "52",
+   "url": "https://www.erdosproblems.com/52",
+   "prize_usd": 250,
+   "status": "open",
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "oeis": [
+    "A263996"
+   ],
+   "forum_posts": 23,
+   "attack_score": 0.5
+  }
+ ]
+}

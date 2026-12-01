@@ -191,13 +191,25 @@ denendi: taşma yok, JS hatası yok, manifest + servis çalışanı kayıtlı.
 
 Doğrulama: `python -m pytest -q` → 220 passed · `python scripts/security_check.py` temiz.
 
+## 2026-12-01 (akşam) — C devamı + yeni alan: ödüllü problemler
+
+- **C devamı:** genç tohumlar geriye dönük testten dışlanıyor (`gaps.eligible`: kesimde ≥ 500 eser, κ > 0). 16 tohum:
+  boşluk grubu eşleştirilmiş tabana göre p = 0,067 — yine anlamlı değil (B). Panel/rapor dışlananları gösterir.
+- **Yeni alan (sahibin isteği): ödüllü araştırma problemleri.** `lab/prizes.py`, `python -m lab prizes` →
+  `research/prizes/erdos-catalog.json` (Tao'nun Erdős veritabanı, Apache-2.0; yalnız veri olarak okunur). 1221 problem,
+  109 ödüllü, 52 açık ödüllü (~33.000 $). Saldırılabilirlik puanı sezgisel (E). Elle okunan 6 problemin notu var
+  (#107, #64, #128, #7 → E; #114, #19 → F). Strateji ve dürüst beklenti: `docs/ODULLU.md`. Panelde Keşif → Ödüllü.
+  weekly-report kataloğu her hafta yeniler.
+
 ## Sıradaki işler (sırayla)
 1. ✓ **Panel yayında (2026-12-01 19:28 UTC):** sahip Pages kaynağını "GitHub Actions" yaptı; `pages` çalışması
    46726526438 başarılı, https://ramazannsavrann-jpg.github.io/savran-autonomous-discovery-lab/ 200 döndü.
-2. **C devamı:** boşluk motorunu iyileştir ve aynı çerçeveyle yeniden test et: (a) genç tohumları dışla (2018'de
-   < 5 yaş), (b) `text_check` tabanlı metin boşluğunu geriye dönük test et (H-C1), (c) grup başına çift sayısını artır.
+2. **Ödüllü problemler — Mekanizma 3 (karşı örnek/konstrüksiyon araması):** önce #64 ve #107 küçük durumlarının
+   literatürde hangi boyuta kadar tarandığını kontrol et (tekrar etme); sonra SAT/yerel arama modülü (izinli deney,
+   PR) + kesin doğrulayıcı + Lean sertifikası. Ödül iddiası yok; sonuç yalnız doğrulanmış küçük durum/sınır (E→B).
+3. **C devamı:** (a) ✓ genç tohumlar dışlandı. (b) `text_check` tabanlı metin boşluğunu geriye dönük test et (H-C1), (c) grup başına çift sayısını artır.
    Ölçüt: eşleştirilmiş tabana göre p < 0,01 olmadan boşluklar "öngörü" diye sunulmaz.
-3. **B devamı:** yavaş yakınsayan kesirler için Richardson/Bauer–Muir hızlandırma (Γ(1/4), Γ(1/3) uzaylarına giriş);
+4. **B devamı:** yavaş yakınsayan kesirler için Richardson/Bauer–Muir hızlandırma (Γ(1/4), Γ(1/3) uzaylarına giriş);
    karma tabanı {1, ζ(3), ζ(5), π², π⁴}'e genişlet; 2 e-adayını Bauer–Muir ile ₁F₁'e indirmeyi dene.
 
 Önceki liste (sürüyor; madde 1 tamamlandı):

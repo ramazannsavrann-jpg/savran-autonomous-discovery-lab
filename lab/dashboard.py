@@ -138,6 +138,14 @@ def _stats(lab: Lab) -> list[dict]:
     return out
 
 
+def _prizes(root: Path) -> dict | None:
+    cat = _json(root / "research" / "prizes" / "erdos-catalog.json")
+    if not cat:
+        return None
+    return {"date": cat.get("date"), "source": cat.get("source"), "totals": cat.get("totals"), "note": cat.get("note"),
+            "problems": (cat.get("problems") or [])[:20]}
+
+
 def _weekly(root: Path) -> dict | None:
     reps = sorted((root / "reports" / "weekly").glob("*.md"))
     if not reps:
@@ -189,6 +197,7 @@ def build(lab: Lab, now: dt.datetime | None = None) -> dict:
         "workflows": [{k: r.get(k) for k in ("ts", "workflow", "status", "seconds", "billed_minutes", "url")}
                       for r in runs[-25:]][::-1],
         "weekly": _weekly(root),
+        "prizes": _prizes(root),
         "evidence_legend": {"A": "bilimsel olarak kanıtlanmış", "B": "gerçek deneyle doğrulanmış",
                             "C": "simülasyon/sayısal destek", "D": "teorik olarak mümkün hipotez",
                             "E": "test edilmemiş fikir", "F": "mevcut bilgiyle mümkün görünmüyor"},

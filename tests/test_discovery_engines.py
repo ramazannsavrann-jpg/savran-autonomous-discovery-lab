@@ -203,3 +203,12 @@ def test_backtest_statistics_helpers():
     assert gaps.fisher_greater(0, 5, 5, 0) == 1.0
     assert gaps.perm_test_mean([3.0, 3.1, 2.9, 3.2], [0.0, 0.1, -0.1, 0.2], n=500) < 0.05
     assert gaps.perm_test_mean([0.0, 0.1], [3.0, 3.1], n=500) > 0.5
+
+
+def test_backtest_summary_excludes_young_seeds():
+    from lab import gaps
+    row = {"c": "x", "pre": 0, "post": 9, "closed": True, "accelerated": True, "log_growth": 1.0}
+    young = {"seed": "llm", "n_a_pre": 40, "kappa": 0.0, "groups": {g: [row] for g in ("gap", "random")}}
+    old = {"seed": "ok", "n_a_pre": 5000, "kappa": 0.3, "groups": {g: [row] for g in ("gap", "random")}}
+    s = gaps.summarize_backtest([young, old])
+    assert s["_excluded"] == ["llm"] and s["gap"]["pairs"] == 1

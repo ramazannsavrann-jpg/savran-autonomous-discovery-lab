@@ -43,6 +43,7 @@ jobs:
           python -m lab lbd backtest || true
           python -m lab conjectures check || true
           timeout 180 python -m lab gaps --backtest || true   # haftada 1 tohum, kesim 2018 (birikimli)
+          python -m lab prizes --top 5 || true                  # ödüllü problem kataloğu (Erdős veritabanı)
       - name: Keşif kapısı
         run: python -m lab discoveries
       - name: Haftalık rapor

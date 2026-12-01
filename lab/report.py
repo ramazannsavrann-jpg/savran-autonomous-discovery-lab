@@ -258,6 +258,8 @@ def render(lab: Lab, c: dict, top: int = 10) -> str:
               f"{len(gb.get('seeds', []))} tohum, sınıf B)**", "", f"_{gb.get('method', '')}_", "",
               "| Grup | Çift | Kapandı | İvmelendi | Ort. ln büyüme | p (rastgele, büyüme) |", "|---|---|---|---|---|---|"]
         for g, r in (gb.get("summary") or {}).items():
+            if g.startswith("_"):
+                continue
             L.append(f"| {g} | {r['pairs']} | {r['closed']} | {r['accelerated']} | {r['mean_log_growth']} | "
                      f"{r.get('p_vs_random_growth', '-')}{' (eşl. ' + str(r['p_vs_matched_growth']) + ')' if 'p_vs_matched_growth' in r else ''} |")
         L.append("")

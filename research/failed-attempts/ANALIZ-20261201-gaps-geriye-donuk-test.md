@@ -42,3 +42,9 @@ Komut: `python -m lab gaps --backtest [--seed …] [--cutoff 2018]`. Kanıt sın
 - H-C1 (D): Boşluk oranı yerine "kardeş kavram tabanlı metin boşluğu" (`text_check`) geleceği daha iyi öngörür —
   aynı geriye dönük çerçeveyle test edilmeli (metin sayımı publication_year filtresiyle).
 - H-C2 (E): Büyüme tahmini için tohumun yaşı ve alanın genel büyümesiyle normalize edilmiş model (Poisson GLM).
+
+## Güncelleme (aynı gün): genç tohumlar dışlandı
+Kesimde < 500 eseri olan ya da κ = 0 olan tohumlar (federated learning, large language models) adil test edilemez;
+özetten çıkarıldı (`gaps.eligible`). 16 tohum, 128 çift/grup: boşluk ort. ln büyüme +0,028, rastgele −0,157
+(p = 0,10), eşleştirilmiş taban −0,182 (p = 0,067); ivmelenme %26,6 vs %18,0 (p = 0,066). **Sonuç değişmedi:
+zayıf sinyal, %5 düzeyinde anlamlı değil (B).**
