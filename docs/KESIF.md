@@ -17,8 +17,8 @@ Projeler (`projects/*.yaml`) yalnızca hangi literatürün izleneceğini ve sonu
 
 | # | Mekanizma | Ne üretir | Doğrulama | Durum |
 |---|---|---|---|---|
-| 1 | **Literatür tabanlı keşif (Swanson ABC)**: A–B ve B–C birlikte anılıyor ama A–C hiç anılmıyorsa A–C bağlantısı önerilir | Alanlar arası yeni bağlantı hipotezleri (sınıf E) | **Geriye dönük test**: belirli bir tarihe kadarki kayıtlarla tahmin et, sonraki kayıtlarda gerçekleşme oranını rastgele tahminle karşılaştır | yazılıyor |
-| 2 | **Sayısal varsayım arama** (Ramanujan Machine yaklaşımı): tam sayı katsayılı sürekli kesirleri tarayıp sınırlarını bilinen sabitlerle eşleştirmek | Matematiksel varsayımlar (sınıf C: sayısal kanıt) | 50+ basamak hassasiyet, rastlantı olasılığı hesabı; ispatlanabilenler Lean'e | yazılıyor |
+| 1 | **Literatür tabanlı keşif (Swanson ABC)**: A–B ve B–C birlikte anılıyor ama A–C hiç anılmıyorsa A–C bağlantısı önerilir | Alanlar arası yeni bağlantı hipotezleri (sınıf E) | **Geriye dönük test**: belirli bir tarihe kadarki kayıtlarla tahmin et, sonraki kayıtlarda gerçekleşme oranını rastgele tahminle karşılaştır | `lab/lbd.py` (yöntem karşılaştırması) + **`lab/gaps.py` (küresel boşluk madenciliği)** — ilk sonuçlar aşağıda |
+| 2 | **Sayısal varsayım arama** (Ramanujan Machine yaklaşımı): tam sayı katsayılı sürekli kesirleri tarayıp sınırlarını bilinen sabitlerle eşleştirmek | Matematiksel varsayımlar (sınıf C: sayısal kanıt) | 50+ basamak hassasiyet, rastlantı olasılığı hesabı; ispatlanabilenler Lean'e | sırada |
 | 3 | Program/algoritma arama (FunSearch benzeri, LLM'siz): kesin değerlendiricisi olan problemlerde evrimsel arama | Yeni sezgisel yöntemler / sınırlar | Bilinen en iyi değerle karşılaştırma | sırada |
 | 4 | Çelişki tespiti: aynı yöntem için literatürde birbiriyle çelişen nicel iddialar | "Hangisi doğru?" deney önerileri | Bağımsız ölçüm | sırada |
 | 5 | Projeler arası aktarım: bir projedeki tekniğin diğerinin probleminde hiç denenmemiş olması | Aktarım hipotezleri | Deney önerisi → ölçüm | sırada |
@@ -33,3 +33,16 @@ Projeler (`projects/*.yaml`) yalnızca hangi literatürün izleneceğini ve sonu
 4. Mümkünse formal ispat (Lean) ya da bağımsız yeniden üretim.
 
 Bu koşullar sağlanmadan hiçbir sonuç keşif olarak raporlanmaz.
+
+## İlk ölçümler (2026-12-01)
+
+- **Yöntem karşılaştırması** (iki bağımsız örneklem derlem, geriye dönük test): melez Adamic-Adar × popülerlik en
+  iyi; bağımsız derlemde P@50 = 0,153 ± 0,043, popülerlik tabanı 0,110, rastgele ≈ 0,002 (5/6 kesimde önde,
+  istatistiksel olarak henüz anlamlı değil). Swanson tarzı NPMI-ABC en zayıf (0,070).
+- **Önemli olumsuz sonuç:** küçük örneklemde "yeni" görünen 40/40 çift dünyada zaten biliniyordu
+  (`research/failed-attempts/ANALIZ-20261201-lbd-yerel-derlem.md`). Bu yüzden keşif dünyadan kurulan ağla yapılır.
+- **Küresel boşluklar** (`research/gaps/2026-12-01.json`, 4 alan, 169 istek): en güçlü aday
+  *Li-S batarya ↔ asimetrik süperkapasitör* (öngörülen 614, gözlenen 5, ×102) →
+  `research/hypotheses/future-technologies/H-future-technologies-001-*.yaml` (taslak, sınıf E).
+- Bu laboratuvar kimyasal deney yapamaz: bu tür hipotezlerde rolü **hipotezi bulmak, gerekçelendirmek ve
+  yapaylık kontrolünü yapmaktır**; ölçülebilir olanlar (algoritma, matematik) burada denenir.

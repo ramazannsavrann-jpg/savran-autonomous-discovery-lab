@@ -43,6 +43,33 @@ sources:
     require_keyword_match: true        # yalnız proje anahtar kelimesiyle eşleşen girdiler
   # semantic_scholar: anahtarsız erişim 429 veriyor (denendi 2026-11-30); eklenmedi.
 
+discovery:
+  # Küresel boşluk madenciliği (lab/gaps.py): her hafta sıradaki 3 tohum kavram (alanlar arası, çip dışı dahil)
+  gap_seeds_per_run: 3
+  gap_max_requests: 150        # OpenAlex ~$0,0001/istek; anahtarsız kullanımda ücret çıkmaz
+  gap_seeds:
+    - lithium-sulfur batteries
+    - automated theorem proving
+    - quantum error correction
+    - federated learning
+    - perovskite solar cells
+    - spiking neural networks
+    - CRISPR
+    - graph neural networks
+    - homomorphic encryption
+    - protein folding
+    - topological insulators
+    - reinforcement learning
+    - solid-state batteries
+    - post-quantum cryptography
+    - metamaterials
+    - large language models
+    - combinatorial optimization
+    - in-memory computing
+  # Literatür tabanlı keşif (lab/lbd.py): örneklem derlemi, geriye dönük test
+  lbd_seeds_per_run: 2
+  lbd_cutoffs: [2018, 2019, 2020, 2021, 2022, 2023]
+
 experiments:
   # Yalnız bu listedeki modüller çalışır. Yeni modül = PR + sahibin onayı.
   allowed:

@@ -1,0 +1,469 @@
+[
+ {
+  "cutoff": 2018,
+  "train_docs": 1212,
+  "test_docs": 2821,
+  "vocab": 655,
+  "candidates": 4007,
+  "pool_pairs": 212892,
+  "true_new_pairs": 588,
+  "base_rate": 0.0027619638126373937,
+  "random_precision": 0.001,
+  "popularity_precision_at_k": 0.2,
+  "k": 50,
+  "methods": {
+   "npmi_abc": 0.06,
+   "common_neighbors": 0.24,
+   "adamic_adar": 0.18,
+   "popularity": 0.2,
+   "hybrid_aa_pop": 0.32
+  },
+  "lbd_precision_at_10": 0.1,
+  "lbd_precision_at_25": 0.08,
+  "lbd_precision_at_50": 0.06,
+  "lift_vs_random": 21.723673469387755,
+  "lift_vs_popularity": 0.3,
+  "hits_at_k": [
+   {
+    "a": "non-volatile memory",
+    "c": "spike-timing-dependent plasticity",
+    "via": [
+     "resistive random access memory",
+     "cognitive computing",
+     "neuromorphic hardware"
+    ]
+   },
+   {
+    "a": "neuromorphic computing",
+    "c": "resistive random access memory",
+    "via": [
+     "artificial synapses",
+     "memristors",
+     "spike-timing-dependent plasticity"
+    ]
+   },
+   {
+    "a": "artificial synapses",
+    "c": "non-volatile memory",
+    "via": [
+     "resistive random access memory",
+     "resistive switching",
+     "memristors"
+    ]
+   }
+  ]
+ },
+ {
+  "cutoff": 2019,
+  "train_docs": 1457,
+  "test_docs": 2576,
+  "vocab": 843,
+  "candidates": 6468,
+  "pool_pairs": 353025,
+  "true_new_pairs": 784,
+  "base_rate": 0.002220805891933999,
+  "random_precision": 0.004,
+  "popularity_precision_at_k": 0.2,
+  "k": 50,
+  "methods": {
+   "npmi_abc": 0.04,
+   "common_neighbors": 0.24,
+   "adamic_adar": 0.2,
+   "popularity": 0.2,
+   "hybrid_aa_pop": 0.42
+  },
+  "lbd_precision_at_10": 0.0,
+  "lbd_precision_at_25": 0.0,
+  "lbd_precision_at_50": 0.04,
+  "lift_vs_random": 18.011479591836736,
+  "lift_vs_popularity": 0.19999999999999998,
+  "hits_at_k": [
+   {
+    "a": "non-volatile memory",
+    "c": "spike-timing-dependent plasticity",
+    "via": [
+     "cognitive computing",
+     "resistive random access memory",
+     "neuromorphic hardware"
+    ]
+   },
+   {
+    "a": "neuromorphic computing",
+    "c": "resistive random access memory",
+    "via": [
+     "artificial synapses",
+     "memristors",
+     "spike-timing-dependent plasticity"
+    ]
+   }
+  ]
+ },
+ {
+  "cutoff": 2020,
+  "train_docs": 1773,
+  "test_docs": 2260,
+  "vocab": 1119,
+  "candidates": 12212,
+  "pool_pairs": 622592,
+  "true_new_pairs": 968,
+  "base_rate": 0.0015547902960526315,
+  "random_precision": 0.0,
+  "popularity_precision_at_k": 0.32,
+  "k": 50,
+  "methods": {
+   "npmi_abc": 0.14,
+   "common_neighbors": 0.36,
+   "adamic_adar": 0.24,
+   "popularity": 0.32,
+   "hybrid_aa_pop": 0.5
+  },
+  "lbd_precision_at_10": 0.1,
+  "lbd_precision_at_25": 0.12,
+  "lbd_precision_at_50": 0.14,
+  "lift_vs_random": 90.04429752066117,
+  "lift_vs_popularity": 0.43750000000000006,
+  "hits_at_k": [
+   {
+    "a": "resistive switching",
+    "c": "spike-timing-dependent plasticity",
+    "via": [
+     "potentiation and depression",
+     "resistive random access memory",
+     "artificial synapses"
+    ]
+   },
+   {
+    "a": "pattern recognition",
+    "c": "spike-timing-dependent plasticity",
+    "via": [
+     "potentiation and depression",
+     "synaptic plasticity",
+     "artificial synapses"
+    ]
+   },
+   {
+    "a": "artificial synapses",
+    "c": "conductive filaments",
+    "via": [
+     "resistive switching",
+     "pattern recognition",
+     "flexible electronics"
+    ]
+   },
+   {
+    "a": "neuromorphic hardware",
+    "c": "resistive random access memory",
+    "via": [
+     "potentiation and depression",
+     "artificial synapses",
+     "non-volatile memory"
+    ]
+   },
+   {
+    "a": "cognitive impairment",
+    "c": "depression",
+    "via": [
+     "depressive symptoms",
+     "dementia",
+     "older adults"
+    ]
+   },
+   {
+    "a": "energy-efficient computing",
+    "c": "synaptic plasticity",
+    "via": [
+     "flexible electronics",
+     "neuromorphic computing",
+     "artificial synapses"
+    ]
+   },
+   {
+    "a": "memristors",
+    "c": "resistive switching devices",
+    "via": [
+     "resistive switching",
+     "non-volatile memory",
+     "resistive switching materials"
+    ]
+   }
+  ]
+ },
+ {
+  "cutoff": 2021,
+  "train_docs": 2112,
+  "test_docs": 1921,
+  "vocab": 1445,
+  "candidates": 20388,
+  "pool_pairs": 1039003,
+  "true_new_pairs": 1178,
+  "base_rate": 0.0011337792094921766,
+  "random_precision": 0.0,
+  "popularity_precision_at_k": 0.24,
+  "k": 50,
+  "methods": {
+   "npmi_abc": 0.14,
+   "common_neighbors": 0.32,
+   "adamic_adar": 0.24,
+   "popularity": 0.24,
+   "hybrid_aa_pop": 0.44
+  },
+  "lbd_precision_at_10": 0.2,
+  "lbd_precision_at_25": 0.2,
+  "lbd_precision_at_50": 0.14,
+  "lift_vs_random": 123.48083191850597,
+  "lift_vs_popularity": 0.5833333333333334,
+  "hits_at_k": [
+   {
+    "a": "neuromorphic hardware",
+    "c": "resistive random access memory",
+    "via": [
+     "potentiation and depression",
+     "artificial synapses",
+     "memory devices"
+    ]
+   },
+   {
+    "a": "conductive filaments",
+    "c": "non-volatile memory",
+    "via": [
+     "resistive switching devices",
+     "resistive switching",
+     "pattern recognition"
+    ]
+   },
+   {
+    "a": "conductive filaments",
+    "c": "resistive random access memory",
+    "via": [
+     "resistive switching",
+     "resistive switching devices",
+     "potentiation and depression"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "hardware acceleration",
+    "via": [
+     "neuromorphic chips",
+     "fpga accelerator",
+     "phase-change memory"
+    ]
+   },
+   {
+    "a": "apoptosis",
+    "c": "cytotoxicity",
+    "via": [
+     "antiproliferative activity",
+     "hela cells",
+     "anticancer natural products"
+    ]
+   },
+   {
+    "a": "blockchain",
+    "c": "edge computing",
+    "via": [
+     "iot sensors",
+     "fog computing",
+     "electronic health records"
+    ]
+   },
+   {
+    "a": "cognitive impairment",
+    "c": "depression",
+    "via": [
+     "older adults",
+     "loneliness",
+     "depressive symptoms"
+    ]
+   }
+  ]
+ },
+ {
+  "cutoff": 2022,
+  "train_docs": 2512,
+  "test_docs": 1521,
+  "vocab": 1847,
+  "candidates": 34325,
+  "pool_pairs": 1698599,
+  "true_new_pairs": 1414,
+  "base_rate": 0.0008324507432301561,
+  "random_precision": 0.001,
+  "popularity_precision_at_k": 0.24,
+  "k": 50,
+  "methods": {
+   "npmi_abc": 0.14,
+   "common_neighbors": 0.26,
+   "adamic_adar": 0.3,
+   "popularity": 0.24,
+   "hybrid_aa_pop": 0.36
+  },
+  "lbd_precision_at_10": 0.2,
+  "lbd_precision_at_25": 0.16,
+  "lbd_precision_at_50": 0.14,
+  "lift_vs_random": 168.1781188118812,
+  "lift_vs_popularity": 0.5833333333333334,
+  "hits_at_k": [
+   {
+    "a": "energy efficiency",
+    "c": "hardware acceleration",
+    "via": [
+     "neuromorphic chips",
+     "fpga accelerator",
+     "phase-change memory"
+    ]
+   },
+   {
+    "a": "mnist",
+    "c": "spiking neural networks",
+    "via": [
+     "crossbar arrays",
+     "neuromorphic chips",
+     "approximate computing"
+    ]
+   },
+   {
+    "a": "conductive filaments",
+    "c": "non-volatile memory",
+    "via": [
+     "resistive switching",
+     "resistive switching devices",
+     "pattern recognition"
+    ]
+   },
+   {
+    "a": "cognitive impairment",
+    "c": "depression",
+    "via": [
+     "dementia screening",
+     "loneliness",
+     "depressive symptoms"
+    ]
+   },
+   {
+    "a": "antiproliferative activity",
+    "c": "oxidative stress",
+    "via": [
+     "polyphenols",
+     "p53",
+     "flavonoids"
+    ]
+   },
+   {
+    "a": "apoptosis",
+    "c": "cytotoxicity",
+    "via": [
+     "antiproliferative activity",
+     "hela cells",
+     "anticancer natural products"
+    ]
+   },
+   {
+    "a": "blockchain",
+    "c": "cloud security",
+    "via": [
+     "secure data storage",
+     "ddos attacks",
+     "data privacy"
+    ]
+   }
+  ]
+ },
+ {
+  "cutoff": 2023,
+  "train_docs": 2921,
+  "test_docs": 1112,
+  "vocab": 2317,
+  "candidates": 55863,
+  "pool_pairs": 2674186,
+  "true_new_pairs": 1399,
+  "base_rate": 0.0005231498482154944,
+  "random_precision": 0.0005231498482154944,
+  "popularity_precision_at_k": null,
+  "k": 50,
+  "methods": {
+   "npmi_abc": 0.16,
+   "common_neighbors": 0.24,
+   "adamic_adar": 0.28,
+   "hybrid_aa_pop": 0.26
+  },
+  "lbd_precision_at_10": 0.5,
+  "lbd_precision_at_25": 0.24,
+  "lbd_precision_at_50": 0.16,
+  "lift_vs_random": 305.83971408148676,
+  "lift_vs_popularity": null,
+  "hits_at_k": [
+   {
+    "a": "resistive switching",
+    "c": "spike-timing-dependent plasticity",
+    "via": [
+     "memristive synapses",
+     "electrochemical metallization",
+     "bipolar switching"
+    ]
+   },
+   {
+    "a": "leaky integrate-and-fire neurons",
+    "c": "neuromorphic computing",
+    "via": [
+     "spiking neural networks",
+     "synaptic plasticity",
+     "spike-timing-dependent plasticity"
+    ]
+   },
+   {
+    "a": "blockchain",
+    "c": "edge computing",
+    "via": [
+     "iot sensors",
+     "internet of vehicles",
+     "industrial internet of things"
+    ]
+   },
+   {
+    "a": "autonomous vehicles",
+    "c": "reinforcement learning",
+    "via": [
+     "vehicle safety",
+     "lidar",
+     "federated learning"
+    ]
+   },
+   {
+    "a": "apoptosis",
+    "c": "cytotoxicity",
+    "via": [
+     "antiproliferative activity",
+     "caspase-3",
+     "hela cells"
+    ]
+   },
+   {
+    "a": "neuromorphic computing",
+    "c": "neuromorphic systems",
+    "via": [
+     "spike-timing-dependent plasticity",
+     "paired-pulse facilitation",
+     "pattern recognition"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "synaptic plasticity",
+    "via": [
+     "spiking neural networks",
+     "leaky integrate-and-fire neurons",
+     "neuromorphic computing"
+    ]
+   },
+   {
+    "a": "cognitive impairment",
+    "c": "depression",
+    "via": [
+     "dementia screening",
+     "loneliness",
+     "depressive symptoms"
+    ]
+   }
+  ]
+ }
+]

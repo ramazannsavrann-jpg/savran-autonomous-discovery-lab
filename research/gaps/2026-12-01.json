@@ -1,0 +1,1288 @@
+{
+ "date": "2026-12-01",
+ "evidence_class": "E",
+ "seeds": [
+  {
+   "seed": "quantum error correction",
+   "a": {
+    "id": "quantum-error-correction",
+    "name": "quantum error correction",
+    "n": 12303
+   },
+   "n_a": 10703,
+   "b": [
+    "quantum computing",
+    "fault-tolerant quantum computing",
+    "surface code",
+    "decoherence",
+    "fault tolerance",
+    "stabilizer codes",
+    "superconducting qubits",
+    "quantum error-correcting codes",
+    "quantum memory",
+    "quantum algorithms"
+   ],
+   "candidates": 902,
+   "gaps": [
+    {
+     "a": "quantum error correction",
+     "c": "blockchain",
+     "n_a": 10703,
+     "n_c": 177257,
+     "observed": 6,
+     "expected": 6.37,
+     "surprise": 1.053,
+     "path_score": 0.00384,
+     "via": [
+      "quantum computing",
+      "fault tolerance"
+     ],
+     "question": "'quantum error correction' ile 'blockchain' dünya literatüründe yalnız 6 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 41 beklenirdi. Ortak bağlantılar: quantum computing, fault tolerance.",
+     "path_predicted": 41.1,
+     "gap_ratio": 6.01,
+     "artifact_risk": null
+    },
+    {
+     "a": "quantum error correction",
+     "c": "measurement problem",
+     "n_a": 10703,
+     "n_c": 12332,
+     "observed": 14,
+     "expected": 0.44,
+     "surprise": 0.096,
+     "path_score": 0.00483,
+     "via": [
+      "decoherence"
+     ],
+     "question": "'quantum error correction' ile 'measurement problem' dünya literatüründe yalnız 14 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 52 beklenirdi. Ortak bağlantılar: decoherence.",
+     "path_predicted": 51.7,
+     "gap_ratio": 3.51,
+     "artifact_risk": null
+    },
+    {
+     "a": "quantum error correction",
+     "c": "Josephson junctions",
+     "n_a": 10703,
+     "n_c": 18043,
+     "observed": 33,
+     "expected": 0.65,
+     "surprise": 0.048,
+     "path_score": 0.00914,
+     "via": [
+      "quantum computing",
+      "fault-tolerant quantum computing",
+      "decoherence",
+      "superconducting qubits"
+     ],
+     "question": "'quantum error correction' ile 'Josephson junctions' dünya literatüründe yalnız 33 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 98 beklenirdi. Ortak bağlantılar: quantum computing, fault-tolerant quantum computing, decoherence.",
+     "path_predicted": 97.8,
+     "gap_ratio": 2.91,
+     "artifact_risk": null
+    },
+    {
+     "a": "quantum error correction",
+     "c": "self-orthogonal codes",
+     "n_a": 10703,
+     "n_c": 712,
+     "observed": 17,
+     "expected": 0.03,
+     "surprise": 0.057,
+     "path_score": 0.00347,
+     "via": [
+      "stabilizer codes",
+      "quantum error-correcting codes"
+     ],
+     "question": "'quantum error correction' ile 'self-orthogonal codes' dünya literatüründe yalnız 17 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 37 beklenirdi. Ortak bağlantılar: stabilizer codes, quantum error-correcting codes.",
+     "path_predicted": 37.1,
+     "gap_ratio": 2.12,
+     "artifact_risk": null
+    },
+    {
+     "a": "quantum error correction",
+     "c": "two-level system",
+     "n_a": 10703,
+     "n_c": 10434,
+     "observed": 20,
+     "expected": 0.38,
+     "surprise": 0.065,
+     "path_score": 0.00402,
+     "via": [
+      "quantum computing",
+      "decoherence",
+      "superconducting qubits",
+      "quantum memory"
+     ],
+     "question": "'quantum error correction' ile 'two-level system' dünya literatüründe yalnız 20 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 43 beklenirdi. Ortak bağlantılar: quantum computing, decoherence, superconducting qubits.",
+     "path_predicted": 43.0,
+     "gap_ratio": 2.1,
+     "artifact_risk": null
+    },
+    {
+     "a": "quantum error correction",
+     "c": "code parameters",
+     "n_a": 10703,
+     "n_c": 1108,
+     "observed": 21,
+     "expected": 0.04,
+     "surprise": 0.047,
+     "path_score": 0.00415,
+     "via": [
+      "stabilizer codes",
+      "quantum error-correcting codes"
+     ],
+     "question": "'quantum error correction' ile 'code parameters' dünya literatüründe yalnız 21 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 44 beklenirdi. Ortak bağlantılar: stabilizer codes, quantum error-correcting codes.",
+     "path_predicted": 44.4,
+     "gap_ratio": 2.06,
+     "artifact_risk": null
+    },
+    {
+     "a": "quantum error correction",
+     "c": "machine learning",
+     "n_a": 10703,
+     "n_c": 311343,
+     "observed": 21,
+     "expected": 11.19,
+     "surprise": 0.554,
+     "path_score": 0.00343,
+     "via": [
+      "quantum computing",
+      "quantum algorithms"
+     ],
+     "question": "'quantum error correction' ile 'machine learning' dünya literatüründe yalnız 21 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 37 beklenirdi. Ortak bağlantılar: quantum computing, quantum algorithms.",
+     "path_predicted": 36.7,
+     "gap_ratio": 1.71,
+     "artifact_risk": null
+    },
+    {
+     "a": "quantum error correction",
+     "c": "diamond",
+     "n_a": 10703,
+     "n_c": 28297,
+     "observed": 23,
+     "expected": 1.02,
+     "surprise": 0.084,
+     "path_score": 0.00352,
+     "via": [
+      "quantum computing",
+      "decoherence",
+      "quantum memory"
+     ],
+     "question": "'quantum error correction' ile 'diamond' dünya literatüründe yalnız 23 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 38 beklenirdi. Ortak bağlantılar: quantum computing, decoherence, quantum memory.",
+     "path_predicted": 37.7,
+     "gap_ratio": 1.61,
+     "artifact_risk": null
+    },
+    {
+     "a": "quantum error correction",
+     "c": "nitrogen-vacancy centers",
+     "n_a": 10703,
+     "n_c": 11474,
+     "observed": 39,
+     "expected": 0.41,
+     "surprise": 0.035,
+     "path_score": 0.00554,
+     "via": [
+      "quantum computing",
+      "fault-tolerant quantum computing",
+      "decoherence",
+      "superconducting qubits",
+      "quantum memory"
+     ],
+     "question": "'quantum error correction' ile 'nitrogen-vacancy centers' dünya literatüründe yalnız 39 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 59 beklenirdi. Ortak bağlantılar: quantum computing, fault-tolerant quantum computing, decoherence.",
+     "path_predicted": 59.3,
+     "gap_ratio": 1.51,
+     "artifact_risk": null
+    },
+    {
+     "a": "quantum error correction",
+     "c": "Berry phase",
+     "n_a": 10703,
+     "n_c": 13549,
+     "observed": 35,
+     "expected": 0.49,
+     "surprise": 0.041,
+     "path_score": 0.00389,
+     "via": [
+      "quantum computing",
+      "fault-tolerant quantum computing",
+      "decoherence",
+      "superconducting qubits",
+      "quantum memory"
+     ],
+     "question": "'quantum error correction' ile 'Berry phase' dünya literatüründe yalnız 35 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 42 beklenirdi. Ortak bağlantılar: quantum computing, fault-tolerant quantum computing, decoherence.",
+     "path_predicted": 41.6,
+     "gap_ratio": 1.18,
+     "artifact_risk": null
+    },
+    {
+     "a": "quantum error correction",
+     "c": "combinatorial optimization",
+     "n_a": 10703,
+     "n_c": 83625,
+     "observed": 33,
+     "expected": 3.01,
+     "surprise": 0.118,
+     "path_score": 0.00361,
+     "via": [
+      "quantum computing",
+      "fault-tolerant quantum computing",
+      "quantum algorithms"
+     ],
+     "question": "'quantum error correction' ile 'combinatorial optimization' dünya literatüründe yalnız 33 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 39 beklenirdi. Ortak bağlantılar: quantum computing, fault-tolerant quantum computing, quantum algorithms.",
+     "path_predicted": 38.6,
+     "gap_ratio": 1.17,
+     "artifact_risk": null
+    },
+    {
+     "a": "quantum error correction",
+     "c": "topological quantum error correction",
+     "n_a": 10703,
+     "n_c": 617,
+     "observed": 40,
+     "expected": 0.02,
+     "surprise": 0.025,
+     "path_score": 0.00899,
+     "via": [
+      "fault-tolerant quantum computing",
+      "surface code",
+      "stabilizer codes",
+      "quantum error-correcting codes"
+     ],
+     "question": "'quantum error correction' ile 'topological quantum error correction' dünya literatüründe yalnız 40 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 96 beklenirdi. Ortak bağlantılar: fault-tolerant quantum computing, surface code, stabilizer codes.",
+     "path_predicted": 96.2,
+     "gap_ratio": 2.37,
+     "artifact_risk": "ortak kök (correction, error, quantum): kardeş/eş anlamlı kavram olabilir"
+    },
+    {
+     "a": "quantum error correction",
+     "c": "quantum-to-classical transition",
+     "n_a": 10703,
+     "n_c": 5465,
+     "observed": 25,
+     "expected": 0.2,
+     "surprise": 0.046,
+     "path_score": 0.00456,
+     "via": [
+      "decoherence",
+      "superconducting qubits"
+     ],
+     "question": "'quantum error correction' ile 'quantum-to-classical transition' dünya literatüründe yalnız 25 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 49 beklenirdi. Ortak bağlantılar: decoherence, superconducting qubits.",
+     "path_predicted": 48.8,
+     "gap_ratio": 1.92,
+     "artifact_risk": "ortak kök (quantum): kardeş/eş anlamlı kavram olabilir"
+    },
+    {
+     "a": "quantum error correction",
+     "c": "quantum dots",
+     "n_a": 10703,
+     "n_c": 59821,
+     "observed": 39,
+     "expected": 2.15,
+     "surprise": 0.079,
+     "path_score": 0.00529,
+     "via": [
+      "quantum computing",
+      "fault-tolerant quantum computing",
+      "surface code",
+      "decoherence",
+      "superconducting qubits"
+     ],
+     "question": "'quantum error correction' ile 'quantum dots' dünya literatüründe yalnız 39 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 57 beklenirdi. Ortak bağlantılar: quantum computing, fault-tolerant quantum computing, surface code.",
+     "path_predicted": 56.6,
+     "gap_ratio": 1.44,
+     "artifact_risk": "ortak kök (quantum): kardeş/eş anlamlı kavram olabilir"
+    },
+    {
+     "a": "quantum error correction",
+     "c": "quantum chemistry",
+     "n_a": 10703,
+     "n_c": 10748,
+     "observed": 36,
+     "expected": 0.39,
+     "surprise": 0.037,
+     "path_score": 0.00461,
+     "via": [
+      "quantum computing",
+      "fault-tolerant quantum computing",
+      "surface code",
+      "quantum algorithms"
+     ],
+     "question": "'quantum error correction' ile 'quantum chemistry' dünya literatüründe yalnız 36 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 49 beklenirdi. Ortak bağlantılar: quantum computing, fault-tolerant quantum computing, surface code.",
+     "path_predicted": 49.3,
+     "gap_ratio": 1.36,
+     "artifact_risk": "ortak kök (quantum): kardeş/eş anlamlı kavram olabilir"
+    }
+   ]
+  },
+  {
+   "seed": "automated theorem proving",
+   "a": {
+    "id": "automated-theorem-proving",
+    "name": "automated theorem proving",
+    "n": 9440
+   },
+   "n_a": 7409,
+   "b": [
+    "first-order logic",
+    "formal verification",
+    "proof search",
+    "logic programming",
+    "automated reasoning",
+    "higher-order logic",
+    "proof assistants",
+    "program verification",
+    "theorem proving",
+    "symbolic computation"
+   ],
+   "candidates": 870,
+   "gaps": [
+    {
+     "a": "automated theorem proving",
+     "c": "quantum foundations",
+     "n_a": 7409,
+     "n_c": 17660,
+     "observed": 0,
+     "expected": 0.44,
+     "surprise": 1.44,
+     "path_score": 0.00289,
+     "via": [
+      "formal verification",
+      "theorem proving"
+     ],
+     "question": "'automated theorem proving' ile 'quantum foundations' dünya literatüründe yalnız 0 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 21 beklenirdi. Ortak bağlantılar: formal verification, theorem proving.",
+     "path_predicted": 21.4,
+     "gap_ratio": 22.41,
+     "artifact_risk": null
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "model theory",
+     "n_a": 7409,
+     "n_c": 10956,
+     "observed": 8,
+     "expected": 0.27,
+     "surprise": 0.141,
+     "path_score": 0.00957,
+     "via": [
+      "first-order logic",
+      "higher-order logic"
+     ],
+     "question": "'automated theorem proving' ile 'model theory' dünya literatüründe yalnız 8 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 71 beklenirdi. Ortak bağlantılar: first-order logic, higher-order logic.",
+     "path_predicted": 70.9,
+     "gap_ratio": 7.99,
+     "artifact_risk": null
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "quantifiers",
+     "n_a": 7409,
+     "n_c": 97035,
+     "observed": 6,
+     "expected": 2.42,
+     "surprise": 0.488,
+     "path_score": 0.0035,
+     "via": [
+      "first-order logic",
+      "higher-order logic"
+     ],
+     "question": "'automated theorem proving' ile 'quantifiers' dünya literatüründe yalnız 6 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 26 beklenirdi. Ortak bağlantılar: first-order logic, higher-order logic.",
+     "path_predicted": 25.9,
+     "gap_ratio": 3.85,
+     "artifact_risk": null
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "dependent types",
+     "n_a": 7409,
+     "n_c": 2247,
+     "observed": 14,
+     "expected": 0.06,
+     "surprise": 0.07,
+     "path_score": 0.00349,
+     "via": [
+      "formal verification",
+      "proof search",
+      "higher-order logic",
+      "proof assistants",
+      "program verification"
+     ],
+     "question": "'automated theorem proving' ile 'dependent types' dünya literatüründe yalnız 14 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 26 beklenirdi. Ortak bağlantılar: formal verification, proof search, higher-order logic.",
+     "path_predicted": 25.9,
+     "gap_ratio": 1.79,
+     "artifact_risk": null
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "formal semantics",
+     "n_a": 7409,
+     "n_c": 16110,
+     "observed": 21,
+     "expected": 0.4,
+     "surprise": 0.064,
+     "path_score": 0.00509,
+     "via": [
+      "first-order logic",
+      "formal verification",
+      "logic programming",
+      "automated reasoning",
+      "higher-order logic"
+     ],
+     "question": "'automated theorem proving' ile 'formal semantics' dünya literatüründe yalnız 21 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 38 beklenirdi. Ortak bağlantılar: first-order logic, formal verification, logic programming.",
+     "path_predicted": 37.7,
+     "gap_ratio": 1.76,
+     "artifact_risk": null
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "programming languages",
+     "n_a": 7409,
+     "n_c": 27136,
+     "observed": 13,
+     "expected": 0.68,
+     "surprise": 0.12,
+     "path_score": 0.00306,
+     "via": [
+      "logic programming",
+      "proof assistants",
+      "program verification",
+      "theorem proving",
+      "symbolic computation"
+     ],
+     "question": "'automated theorem proving' ile 'programming languages' dünya literatüründe yalnız 13 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 23 beklenirdi. Ortak bağlantılar: logic programming, proof assistants, program verification.",
+     "path_predicted": 22.7,
+     "gap_ratio": 1.69,
+     "artifact_risk": null
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "program semantics",
+     "n_a": 7409,
+     "n_c": 8087,
+     "observed": 16,
+     "expected": 0.2,
+     "surprise": 0.071,
+     "path_score": 0.00352,
+     "via": [
+      "first-order logic",
+      "formal verification",
+      "logic programming",
+      "higher-order logic",
+      "proof assistants"
+     ],
+     "question": "'automated theorem proving' ile 'program semantics' dünya literatüründe yalnız 16 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 26 beklenirdi. Ortak bağlantılar: first-order logic, formal verification, logic programming.",
+     "path_predicted": 26.1,
+     "gap_ratio": 1.59,
+     "artifact_risk": null
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "lambda calculus",
+     "n_a": 7409,
+     "n_c": 6252,
+     "observed": 16,
+     "expected": 0.16,
+     "surprise": 0.068,
+     "path_score": 0.00328,
+     "via": [
+      "first-order logic",
+      "proof search",
+      "logic programming",
+      "higher-order logic",
+      "proof assistants"
+     ],
+     "question": "'automated theorem proving' ile 'lambda calculus' dünya literatüründe yalnız 16 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 24 beklenirdi. Ortak bağlantılar: first-order logic, proof search, logic programming.",
+     "path_predicted": 24.3,
+     "gap_ratio": 1.49,
+     "artifact_risk": null
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "functional programming",
+     "n_a": 7409,
+     "n_c": 11803,
+     "observed": 21,
+     "expected": 0.29,
+     "surprise": 0.059,
+     "path_score": 0.00423,
+     "via": [
+      "proof search",
+      "logic programming",
+      "higher-order logic",
+      "proof assistants",
+      "program verification"
+     ],
+     "question": "'automated theorem proving' ile 'functional programming' dünya literatüründe yalnız 21 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 31 beklenirdi. Ortak bağlantılar: proof search, logic programming, higher-order logic.",
+     "path_predicted": 31.3,
+     "gap_ratio": 1.47,
+     "artifact_risk": null
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "safety-critical systems",
+     "n_a": 7409,
+     "n_c": 25912,
+     "observed": 23,
+     "expected": 0.64,
+     "surprise": 0.069,
+     "path_score": 0.00451,
+     "via": [
+      "formal verification",
+      "automated reasoning",
+      "higher-order logic",
+      "program verification",
+      "theorem proving"
+     ],
+     "question": "'automated theorem proving' ile 'safety-critical systems' dünya literatüründe yalnız 23 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 33 beklenirdi. Ortak bağlantılar: formal verification, automated reasoning, higher-order logic.",
+     "path_predicted": 33.4,
+     "gap_ratio": 1.43,
+     "artifact_risk": null
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "operational semantics",
+     "n_a": 7409,
+     "n_c": 7945,
+     "observed": 23,
+     "expected": 0.2,
+     "surprise": 0.05,
+     "path_score": 0.00327,
+     "via": [
+      "formal verification",
+      "proof search",
+      "logic programming",
+      "higher-order logic",
+      "proof assistants"
+     ],
+     "question": "'automated theorem proving' ile 'operational semantics' dünya literatüründe yalnız 23 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 24 beklenirdi. Ortak bağlantılar: formal verification, proof search, logic programming.",
+     "path_predicted": 24.2,
+     "gap_ratio": 1.05,
+     "artifact_risk": null
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "abstract interpretation",
+     "n_a": 7409,
+     "n_c": 6199,
+     "observed": 24,
+     "expected": 0.15,
+     "surprise": 0.046,
+     "path_score": 0.00296,
+     "via": [
+      "formal verification",
+      "logic programming",
+      "proof assistants",
+      "program verification",
+      "theorem proving"
+     ],
+     "question": "'automated theorem proving' ile 'abstract interpretation' dünya literatüründe yalnız 24 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 22 beklenirdi. Ortak bağlantılar: formal verification, logic programming, proof assistants.",
+     "path_predicted": 21.9,
+     "gap_ratio": 0.92,
+     "artifact_risk": null
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "seL4",
+     "n_a": 7409,
+     "n_c": 2484,
+     "observed": 0,
+     "expected": 0.06,
+     "surprise": 1.062,
+     "path_score": 0.00967,
+     "via": [
+      "formal verification",
+      "theorem proving"
+     ],
+     "question": "'automated theorem proving' ile 'seL4' dünya literatüründe yalnız 0 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 72 beklenirdi. Ortak bağlantılar: formal verification, theorem proving.",
+     "path_predicted": 71.6,
+     "gap_ratio": 72.65,
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir"
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "SV-COMP",
+     "n_a": 7409,
+     "n_c": 1316,
+     "observed": 1,
+     "expected": 0.03,
+     "surprise": 0.516,
+     "path_score": 0.00455,
+     "via": [
+      "formal verification",
+      "theorem proving"
+     ],
+     "question": "'automated theorem proving' ile 'SV-COMP' dünya literatüründe yalnız 1 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 34 beklenirdi. Ortak bağlantılar: formal verification, theorem proving.",
+     "path_predicted": 33.7,
+     "gap_ratio": 17.36,
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir"
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "CompCert",
+     "n_a": 7409,
+     "n_c": 2635,
+     "observed": 5,
+     "expected": 0.07,
+     "surprise": 0.178,
+     "path_score": 0.00986,
+     "via": [
+      "formal verification",
+      "proof assistants",
+      "theorem proving"
+     ],
+     "question": "'automated theorem proving' ile 'CompCert' dünya literatüründe yalnız 5 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 73 beklenirdi. Ortak bağlantılar: formal verification, proof assistants, theorem proving.",
+     "path_predicted": 73.1,
+     "gap_ratio": 12.34,
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir"
+    }
+   ]
+  },
+  {
+   "seed": "lithium-sulfur batteries",
+   "a": {
+    "id": "lithium-sulfur-batteries",
+    "name": "lithium-sulfur batteries",
+    "n": 23010
+   },
+   "n_a": 22001,
+   "b": [
+    "sulfur cathode",
+    "cycling stability",
+    "polysulfide shuttle effect",
+    "polysulfide shuttle suppression",
+    "polysulfide adsorption",
+    "rate capability",
+    "high sulfur loading",
+    "cathode materials",
+    "lithium metal anode",
+    "energy density"
+   ],
+   "candidates": 424,
+   "gaps": [
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "asymmetric supercapacitor",
+     "n_a": 22001,
+     "n_c": 12564,
+     "observed": 5,
+     "expected": 0.93,
+     "surprise": 0.321,
+     "path_score": 0.02789,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "question": "'lithium-sulfur batteries' ile 'asymmetric supercapacitor' dünya literatüründe yalnız 5 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 614 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, cathode materials.",
+     "path_predicted": 613.6,
+     "gap_ratio": 102.43,
+     "artifact_risk": null
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "symmetric supercapacitor",
+     "n_a": 22001,
+     "n_c": 6327,
+     "observed": 3,
+     "expected": 0.47,
+     "surprise": 0.367,
+     "path_score": 0.01254,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "energy density"
+     ],
+     "question": "'lithium-sulfur batteries' ile 'symmetric supercapacitor' dünya literatüründe yalnız 3 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 276 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, energy density.",
+     "path_predicted": 275.9,
+     "gap_ratio": 69.22,
+     "artifact_risk": null
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "specific capacitance",
+     "n_a": 22001,
+     "n_c": 52607,
+     "observed": 30,
+     "expected": 3.89,
+     "surprise": 0.158,
+     "path_score": 0.08466,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "question": "'lithium-sulfur batteries' ile 'specific capacitance' dünya literatüründe yalnız 30 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 1863 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, cathode materials.",
+     "path_predicted": 1862.6,
+     "gap_ratio": 60.12,
+     "artifact_risk": null
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "supercapacitor electrodes",
+     "n_a": 22001,
+     "n_c": 30499,
+     "observed": 21,
+     "expected": 2.25,
+     "surprise": 0.148,
+     "path_score": 0.04316,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "energy density"
+     ],
+     "question": "'lithium-sulfur batteries' ile 'supercapacitor electrodes' dünya literatüründe yalnız 21 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 950 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, energy density.",
+     "path_predicted": 949.6,
+     "gap_ratio": 43.21,
+     "artifact_risk": null
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "pseudocapacitance",
+     "n_a": 22001,
+     "n_c": 13719,
+     "observed": 19,
+     "expected": 1.01,
+     "surprise": 0.101,
+     "path_score": 0.02073,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "question": "'lithium-sulfur batteries' ile 'pseudocapacitance' dünya literatüründe yalnız 19 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 456 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, cathode materials.",
+     "path_predicted": 456.1,
+     "gap_ratio": 22.85,
+     "artifact_risk": null
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "power density",
+     "n_a": 22001,
+     "n_c": 60597,
+     "observed": 62,
+     "expected": 4.48,
+     "surprise": 0.087,
+     "path_score": 0.0215,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "question": "'lithium-sulfur batteries' ile 'power density' dünya literatüründe yalnız 62 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 473 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, cathode materials.",
+     "path_predicted": 473.0,
+     "gap_ratio": 7.52,
+     "artifact_risk": null
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "sol-gel synthesis",
+     "n_a": 22001,
+     "n_c": 96696,
+     "observed": 44,
+     "expected": 7.15,
+     "surprise": 0.181,
+     "path_score": 0.01086,
+     "via": [
+      "cycling stability",
+      "polysulfide adsorption",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "question": "'lithium-sulfur batteries' ile 'sol-gel synthesis' dünya literatüründe yalnız 44 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 239 beklenirdi. Ortak bağlantılar: cycling stability, polysulfide adsorption, rate capability.",
+     "path_predicted": 238.9,
+     "gap_ratio": 5.33,
+     "artifact_risk": null
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "structural stability",
+     "n_a": 22001,
+     "n_c": 56183,
+     "observed": 52,
+     "expected": 4.15,
+     "surprise": 0.097,
+     "path_score": 0.0108,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "question": "'lithium-sulfur batteries' ile 'structural stability' dünya literatüründe yalnız 52 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 238 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, cathode materials.",
+     "path_predicted": 237.6,
+     "gap_ratio": 4.5,
+     "artifact_risk": null
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "carbon coating",
+     "n_a": 22001,
+     "n_c": 11894,
+     "observed": 87,
+     "expected": 0.88,
+     "surprise": 0.021,
+     "path_score": 0.01776,
+     "via": [
+      "cycling stability",
+      "polysulfide shuttle suppression",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "question": "'lithium-sulfur batteries' ile 'carbon coating' dünya literatüründe yalnız 87 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 391 beklenirdi. Ortak bağlantılar: cycling stability, polysulfide shuttle suppression, rate capability.",
+     "path_predicted": 390.7,
+     "gap_ratio": 4.45,
+     "artifact_risk": null
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "solvothermal synthesis",
+     "n_a": 22001,
+     "n_c": 36237,
+     "observed": 76,
+     "expected": 2.68,
+     "surprise": 0.048,
+     "path_score": 0.01191,
+     "via": [
+      "cycling stability",
+      "polysulfide shuttle suppression",
+      "polysulfide adsorption",
+      "rate capability",
+      "cathode materials"
+     ],
+     "question": "'lithium-sulfur batteries' ile 'solvothermal synthesis' dünya literatüründe yalnız 76 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 262 beklenirdi. Ortak bağlantılar: cycling stability, polysulfide shuttle suppression, polysulfide adsorption.",
+     "path_predicted": 262.0,
+     "gap_ratio": 3.42,
+     "artifact_risk": null
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "volume expansion buffering",
+     "n_a": 22001,
+     "n_c": 2332,
+     "observed": 108,
+     "expected": 0.17,
+     "surprise": 0.011,
+     "path_score": 0.01243,
+     "via": [
+      "sulfur cathode",
+      "cycling stability",
+      "polysulfide shuttle effect",
+      "polysulfide shuttle suppression",
+      "polysulfide adsorption"
+     ],
+     "question": "'lithium-sulfur batteries' ile 'volume expansion buffering' dünya literatüründe yalnız 108 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 273 beklenirdi. Ortak bağlantılar: sulfur cathode, cycling stability, polysulfide shuttle effect.",
+     "path_predicted": 273.5,
+     "gap_ratio": 2.52,
+     "artifact_risk": null
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "room-temperature sodium-sulfur batteries",
+     "n_a": 22001,
+     "n_c": 282,
+     "observed": 3,
+     "expected": 0.02,
+     "surprise": 0.255,
+     "path_score": 0.01183,
+     "via": [
+      "sulfur cathode",
+      "polysulfide shuttle effect",
+      "polysulfide shuttle suppression",
+      "polysulfide adsorption",
+      "high sulfur loading"
+     ],
+     "question": "'lithium-sulfur batteries' ile 'room-temperature sodium-sulfur batteries' dünya literatüründe yalnız 3 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 260 beklenirdi. Ortak bağlantılar: sulfur cathode, polysulfide shuttle effect, polysulfide shuttle suppression.",
+     "path_predicted": 260.3,
+     "gap_ratio": 65.32,
+     "artifact_risk": "ortak kök (batteries, sulfur): kardeş/eş anlamlı kavram olabilir"
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "lithium-ion battery cathodes",
+     "n_a": 22001,
+     "n_c": 29650,
+     "observed": 18,
+     "expected": 2.19,
+     "surprise": 0.168,
+     "path_score": 0.02392,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "question": "'lithium-sulfur batteries' ile 'lithium-ion battery cathodes' dünya literatüründe yalnız 18 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 526 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, cathode materials.",
+     "path_predicted": 526.3,
+     "gap_ratio": 27.75,
+     "artifact_risk": "ortak kök (lithium): kardeş/eş anlamlı kavram olabilir"
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "aqueous zinc-ion batteries",
+     "n_a": 22001,
+     "n_c": 10692,
+     "observed": 14,
+     "expected": 0.79,
+     "surprise": 0.119,
+     "path_score": 0.01603,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "question": "'lithium-sulfur batteries' ile 'aqueous zinc-ion batteries' dünya literatüründe yalnız 14 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 353 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, cathode materials.",
+     "path_predicted": 352.7,
+     "gap_ratio": 23.58,
+     "artifact_risk": "ortak kök (batteries): kardeş/eş anlamlı kavram olabilir"
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "lithium-ion battery anodes",
+     "n_a": 22001,
+     "n_c": 38525,
+     "observed": 67,
+     "expected": 2.85,
+     "surprise": 0.057,
+     "path_score": 0.06446,
+     "via": [
+      "cycling stability",
+      "polysulfide shuttle suppression",
+      "rate capability",
+      "lithium metal anode",
+      "energy density"
+     ],
+     "question": "'lithium-sulfur batteries' ile 'lithium-ion battery anodes' dünya literatüründe yalnız 67 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 1418 beklenirdi. Ortak bağlantılar: cycling stability, polysulfide shuttle suppression, rate capability.",
+     "path_predicted": 1418.2,
+     "gap_ratio": 20.87,
+     "artifact_risk": "ortak kök (lithium): kardeş/eş anlamlı kavram olabilir"
+    }
+   ]
+  },
+  {
+   "seed": "federated learning",
+   "a": {
+    "id": "federated-learning",
+    "name": "federated learning",
+    "n": 59329
+   },
+   "n_a": 55154,
+   "b": [
+    "data privacy",
+    "privacy-preserving machine learning",
+    "privacy preservation",
+    "non-IID data",
+    "differential privacy",
+    "edge computing",
+    "explainable AI",
+    "data heterogeneity",
+    "blockchain",
+    "communication efficiency"
+   ],
+   "candidates": 717,
+   "gaps": [
+    {
+     "a": "federated learning",
+     "c": "artificial intelligence in education",
+     "n_a": 55154,
+     "n_c": 119871,
+     "observed": 59,
+     "expected": 22.21,
+     "surprise": 0.387,
+     "path_score": 0.00844,
+     "via": [
+      "data privacy"
+     ],
+     "question": "'federated learning' ile 'artificial intelligence in education' dünya literatüründe yalnız 59 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 465 beklenirdi. Ortak bağlantılar: data privacy.",
+     "path_predicted": 465.5,
+     "gap_ratio": 7.77,
+     "artifact_risk": null
+    },
+    {
+     "a": "federated learning",
+     "c": "personal data protection",
+     "n_a": 55154,
+     "n_c": 74928,
+     "observed": 101,
+     "expected": 13.88,
+     "surprise": 0.146,
+     "path_score": 0.01075,
+     "via": [
+      "data privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation",
+      "differential privacy",
+      "blockchain"
+     ],
+     "question": "'federated learning' ile 'personal data protection' dünya literatüründe yalnız 101 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 593 beklenirdi. Ortak bağlantılar: data privacy, privacy-preserving machine learning, privacy preservation.",
+     "path_predicted": 592.9,
+     "gap_ratio": 5.82,
+     "artifact_risk": null
+    },
+    {
+     "a": "federated learning",
+     "c": "digital transformation",
+     "n_a": 55154,
+     "n_c": 255662,
+     "observed": 73,
+     "expected": 47.37,
+     "surprise": 0.654,
+     "path_score": 0.00691,
+     "via": [
+      "data privacy",
+      "edge computing",
+      "blockchain"
+     ],
+     "question": "'federated learning' ile 'digital transformation' dünya literatüründe yalnız 73 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 381 beklenirdi. Ortak bağlantılar: data privacy, edge computing, blockchain.",
+     "path_predicted": 381.1,
+     "gap_ratio": 5.16,
+     "artifact_risk": null
+    },
+    {
+     "a": "federated learning",
+     "c": "big data",
+     "n_a": 55154,
+     "n_c": 158019,
+     "observed": 193,
+     "expected": 29.28,
+     "surprise": 0.156,
+     "path_score": 0.01381,
+     "via": [
+      "data privacy",
+      "privacy preservation",
+      "differential privacy",
+      "edge computing",
+      "data heterogeneity"
+     ],
+     "question": "'federated learning' ile 'big data' dünya literatüründe yalnız 193 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 762 beklenirdi. Ortak bağlantılar: data privacy, privacy preservation, differential privacy.",
+     "path_predicted": 761.7,
+     "gap_ratio": 3.93,
+     "artifact_risk": null
+    },
+    {
+     "a": "federated learning",
+     "c": "transparency",
+     "n_a": 55154,
+     "n_c": 186098,
+     "observed": 154,
+     "expected": 34.48,
+     "surprise": 0.229,
+     "path_score": 0.00954,
+     "via": [
+      "data privacy",
+      "privacy preservation",
+      "explainable AI",
+      "blockchain"
+     ],
+     "question": "'federated learning' ile 'transparency' dünya literatüründe yalnız 154 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 526 beklenirdi. Ortak bağlantılar: data privacy, privacy preservation, explainable AI.",
+     "path_predicted": 526.2,
+     "gap_ratio": 3.4,
+     "artifact_risk": null
+    },
+    {
+     "a": "federated learning",
+     "c": "data integration",
+     "n_a": 55154,
+     "n_c": 68400,
+     "observed": 94,
+     "expected": 12.67,
+     "surprise": 0.144,
+     "path_score": 0.0053,
+     "via": [
+      "data privacy",
+      "data heterogeneity"
+     ],
+     "question": "'federated learning' ile 'data integration' dünya literatüründe yalnız 94 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 292 beklenirdi. Ortak bağlantılar: data privacy, data heterogeneity.",
+     "path_predicted": 292.3,
+     "gap_ratio": 3.09,
+     "artifact_risk": null
+    },
+    {
+     "a": "federated learning",
+     "c": "distributed ledger technology",
+     "n_a": 55154,
+     "n_c": 22072,
+     "observed": 160,
+     "expected": 4.09,
+     "surprise": 0.032,
+     "path_score": 0.00823,
+     "via": [
+      "data privacy",
+      "privacy preservation",
+      "blockchain"
+     ],
+     "question": "'federated learning' ile 'distributed ledger technology' dünya literatüründe yalnız 160 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 454 beklenirdi. Ortak bağlantılar: data privacy, privacy preservation, blockchain.",
+     "path_predicted": 453.9,
+     "gap_ratio": 2.83,
+     "artifact_risk": null
+    },
+    {
+     "a": "federated learning",
+     "c": "data anonymization",
+     "n_a": 55154,
+     "n_c": 13015,
+     "observed": 250,
+     "expected": 2.41,
+     "surprise": 0.014,
+     "path_score": 0.01126,
+     "via": [
+      "data privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation",
+      "differential privacy"
+     ],
+     "question": "'federated learning' ile 'data anonymization' dünya literatüründe yalnız 250 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 621 beklenirdi. Ortak bağlantılar: data privacy, privacy-preserving machine learning, privacy preservation.",
+     "path_predicted": 621.0,
+     "gap_ratio": 2.48,
+     "artifact_risk": null
+    },
+    {
+     "a": "federated learning",
+     "c": "data protection",
+     "n_a": 55154,
+     "n_c": 88519,
+     "observed": 216,
+     "expected": 16.4,
+     "surprise": 0.08,
+     "path_score": 0.0079,
+     "via": [
+      "data privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation",
+      "differential privacy",
+      "blockchain"
+     ],
+     "question": "'federated learning' ile 'data protection' dünya literatüründe yalnız 216 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 436 beklenirdi. Ortak bağlantılar: data privacy, privacy-preserving machine learning, privacy preservation.",
+     "path_predicted": 435.7,
+     "gap_ratio": 2.01,
+     "artifact_risk": null
+    },
+    {
+     "a": "federated learning",
+     "c": "cloud security",
+     "n_a": 55154,
+     "n_c": 39194,
+     "observed": 283,
+     "expected": 7.26,
+     "surprise": 0.029,
+     "path_score": 0.0085,
+     "via": [
+      "data privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation",
+      "edge computing",
+      "blockchain"
+     ],
+     "question": "'federated learning' ile 'cloud security' dünya literatüründe yalnız 283 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 469 beklenirdi. Ortak bağlantılar: data privacy, privacy-preserving machine learning, privacy preservation.",
+     "path_predicted": 468.8,
+     "gap_ratio": 1.65,
+     "artifact_risk": null
+    },
+    {
+     "a": "federated learning",
+     "c": "big data analytics",
+     "n_a": 55154,
+     "n_c": 49884,
+     "observed": 221,
+     "expected": 9.24,
+     "surprise": 0.046,
+     "path_score": 0.00619,
+     "via": [
+      "data privacy",
+      "edge computing",
+      "data heterogeneity",
+      "blockchain"
+     ],
+     "question": "'federated learning' ile 'big data analytics' dünya literatüründe yalnız 221 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 341 beklenirdi. Ortak bağlantılar: data privacy, edge computing, data heterogeneity.",
+     "path_predicted": 341.4,
+     "gap_ratio": 1.54,
+     "artifact_risk": null
+    },
+    {
+     "a": "federated learning",
+     "c": "personalized learning",
+     "n_a": 55154,
+     "n_c": 112804,
+     "observed": 183,
+     "expected": 20.9,
+     "surprise": 0.119,
+     "path_score": 0.00828,
+     "via": [
+      "data privacy",
+      "non-IID data"
+     ],
+     "question": "'federated learning' ile 'personalized learning' dünya literatüründe yalnız 183 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 457 beklenirdi. Ortak bağlantılar: data privacy, non-IID data.",
+     "path_predicted": 456.7,
+     "gap_ratio": 2.49,
+     "artifact_risk": "ortak kök (learning): kardeş/eş anlamlı kavram olabilir"
+    },
+    {
+     "a": "federated learning",
+     "c": "privacy-preserving federated learning",
+     "n_a": 55154,
+     "n_c": 1758,
+     "observed": 153,
+     "expected": 0.33,
+     "surprise": 0.009,
+     "path_score": 0.00634,
+     "via": [
+      "non-IID data",
+      "differential privacy",
+      "data heterogeneity",
+      "communication efficiency"
+     ],
+     "question": "'federated learning' ile 'privacy-preserving federated learning' dünya literatüründe yalnız 153 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 350 beklenirdi. Ortak bağlantılar: non-IID data, differential privacy, data heterogeneity.",
+     "path_predicted": 349.7,
+     "gap_ratio": 2.28,
+     "artifact_risk": "ortak kök (federated, learning): kardeş/eş anlamlı kavram olabilir"
+    },
+    {
+     "a": "federated learning",
+     "c": "decentralized federated learning",
+     "n_a": 55154,
+     "n_c": 1099,
+     "observed": 161,
+     "expected": 0.2,
+     "surprise": 0.007,
+     "path_score": 0.00497,
+     "via": [
+      "privacy-preserving machine learning",
+      "non-IID data",
+      "data heterogeneity",
+      "communication efficiency"
+     ],
+     "question": "'federated learning' ile 'decentralized federated learning' dünya literatüründe yalnız 161 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 274 beklenirdi. Ortak bağlantılar: privacy-preserving machine learning, non-IID data, data heterogeneity.",
+     "path_predicted": 274.1,
+     "gap_ratio": 1.7,
+     "artifact_risk": "ortak kök (federated, learning): kardeş/eş anlamlı kavram olabilir"
+    },
+    {
+     "a": "federated learning",
+     "c": "Grad-CAM",
+     "n_a": 55154,
+     "n_c": 15125,
+     "observed": 243,
+     "expected": 2.8,
+     "surprise": 0.016,
+     "path_score": 0.00662,
+     "via": [
+      "non-IID data",
+      "explainable AI"
+     ],
+     "question": "'federated learning' ile 'Grad-CAM' dünya literatüründe yalnız 243 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 365 beklenirdi. Ortak bağlantılar: non-IID data, explainable AI.",
+     "path_predicted": 365.1,
+     "gap_ratio": 1.5,
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir"
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "requests": 169,
+ "note": "2026-12-01 yerel çalışma (169 istek); alanlar sonradan eklenen ölçütle aynı veriden yeniden hesaplandı."
+}
