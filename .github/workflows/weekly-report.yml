@@ -41,6 +41,7 @@ jobs:
           python -m lab gaps || true
           python -m lab lbd fetch || true
           python -m lab lbd backtest || true
+          python -m lab conjectures check || true
       - name: Keşif kapısı
         run: python -m lab discoveries
       - name: Haftalık rapor

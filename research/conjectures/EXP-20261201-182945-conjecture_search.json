@@ -1,0 +1,113 @@
+{
+ "experiment_id": "EXP-20261201-182945-conjecture_search",
+ "profile": "zeta5_mixed",
+ "status": "ok",
+ "params": {
+  "space": "symmetric",
+  "coef_range": 6,
+  "a_degree": 2,
+  "b_scale": 8,
+  "b_min_degree": 2,
+  "b_max_degree": 4,
+  "mobius_bound": 12,
+  "depth": 60,
+  "hp_depth": 2400,
+  "max_report": 100,
+  "sym_degree": 2,
+  "q_lead_max": 8,
+  "q_range": 24,
+  "b_power": 10,
+  "b_scales": "-1,1,-4,4,-16,16",
+  "constants": "extended",
+  "constants_only": "zeta5,zeta3,zeta5/pi^4,zeta5/zeta3",
+  "mixed_basis": "zeta3,zeta5"
+ },
+ "metrics": {
+  "pcfs_scanned": 115248,
+  "convergent": 98549,
+  "irrational_candidates": 98522,
+  "float_matches": 8,
+  "confirmed_30_digits": 1,
+  "trivial_periodic_excluded": 0,
+  "scan_seconds": 100.71,
+  "mobius_table_size": 702912,
+  "unknown_novelty": 0,
+  "constants_verified": true,
+  "rediscovered_4_over_pi": false,
+  "constants_count": 32,
+  "mixed_prefilter": 17,
+  "mixed_confirmed": 1
+ },
+ "controls": {
+  "4/pi": {
+   "required": false,
+   "found": false
+  },
+  "apery_zeta3": {
+   "required": false,
+   "found": false
+  },
+  "rm_zeta5_mixed": {
+   "required": true,
+   "found": true
+  }
+ },
+ "literature_check": {
+  "checked": 1,
+  "known_in_dictionary": 1,
+  "entries": 1669
+ },
+ "conjectures": [
+  {
+   "formula": "a(n) = 13 + 45n + 58n² + 42n³ + 5n⁴ + 2n⁵,  b(n) = -1n¹⁰",
+   "a": [
+    13,
+    45,
+    58,
+    42,
+    5,
+    2
+   ],
+   "b": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "const": "zeta3+zeta5",
+   "value": "64·(1/v) = -273 + 176·zeta3 + 64·zeta5",
+   "relation": {
+    "y": 64,
+    "1": 273,
+    "zeta3": -176,
+    "zeta5": -64
+   },
+   "form": "1/v",
+   "digits_matched": 36,
+   "convergence_digits": 36,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: Ramanujan Machine ζ(5) ailesi (ζ(3)+ζ(5) karışımı; Gao 2026 genel teoremi kapsamında olabilir) — kaynakta doğrulanmalı",
+   "literature": {
+    "status": "bilinen (sözlükte kuyruk eşleşmesi)",
+    "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2",
+    "matches": [
+     {
+      "value": "4*zeta(5)+11*zeta(3)",
+      "A": "n^5+(n-1)^5+16*(n^3+(n-1)^3)-4*(2*n-1)",
+      "B": "-n^10",
+      "params": {},
+      "shift": 0
+     }
+    ]
+   }
+  }
+ ],
+ "evidence_class": "C (sayısal); yenilik: sözlükte yok ≠ yeni (E)"
+}

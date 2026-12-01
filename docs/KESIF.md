@@ -54,3 +54,13 @@ Hepsi **büyük olasılıkla bilinen**: π, ln 2, ln 3 için klasik Euler/Gauss 
 a(n) = 3n² + 3n + 1, b(n) = −2n⁴ → 1/(2G) (Ramanujan Machine, Nature 2021 ailesi). Yöntem doğrulandı (2021'de
 "yeni" sayılan türden bir sonucu sıfır bütçeyle yeniden buldu); **yeni varsayım henüz yok.** Sıradaki: Ramanujan
 Machine'in taramadığı uzaylar (ör. ζ(5), Γ(1/4), log(2)·π birleşimleri, b(n) = s·nᵏ·(n+t)ᵐ), literatür kontrolü.
+
+## Mekanizma 2 — genişletilmiş uzaylar ve otomatik literatür kontrolü (2026-12-01, HANDOFF B)
+
+`python -m lab conjectures run --profile all` → 4 profil, toplam ~2,74 milyon kesir (yerel ~4 dk).
+Yeni: ζ(5), Γ(1/4), Gauss/lemniskat ve karma çarpım sabitleri; b(n) = s·nᵏ·(c·n+t)ᵐ ve Apéry tipi simetrik uzay;
+iki sabitli karma eşleşme (LLL); eşdeğerlik indirgemesi; **Cohen 2026 PCF sözlüğüyle otomatik kuyruk karşılaştırması**
+(`lab/pcf_literature.py`, `python -m lab conjectures check`).
+Sonuç: ζ(5) için yeni formül yok (olumsuz, ölçülmüş); 101 doğrulanmış formülün 95'i sözlükte ya da açıkça klasik,
+3'ü bilinen formun eşdeğerlik dönüşümü, **3 aday** sözlükte bulunamadı (sınıf C sayısal, yenilik E; büyük olasılıkla
+₁F₁/₂F₁ ailelerinin özel halleri). Ayrıntı: `research/failed-attempts/ANALIZ-20261201-conjecture-zeta5-genis-uzay.md`.

@@ -1,0 +1,466 @@
+{
+ "experiment_id": "EXP-20261201-134729-conjecture_search",
+ "profile": null,
+ "status": "ok",
+ "params": {
+  "space": "sparse",
+  "coef_range": 6,
+  "a_degree": 2,
+  "b_scale": 8,
+  "b_min_degree": 2,
+  "b_max_degree": 4,
+  "mobius_bound": 6,
+  "depth": 200,
+  "hp_depth": 3000,
+  "max_report": 60
+ },
+ "metrics": {
+  "pcfs_scanned": 52752,
+  "convergent": 45098,
+  "irrational_candidates": 44867,
+  "float_matches": 10,
+  "confirmed_30_digits": 8,
+  "trivial_periodic_excluded": 0,
+  "scan_seconds": 5.34,
+  "mobius_table_size": 135520,
+  "unknown_novelty": 0,
+  "constants_verified": true,
+  "rediscovered_4_over_pi": true
+ },
+ "controls": null,
+ "literature_check": {
+  "checked": 8,
+  "known_in_dictionary": 8,
+  "entries": 1669
+ },
+ "conjectures": [
+  {
+   "formula": "a(n) = 1 + 2n,  b(n) = n²",
+   "a": [
+    1,
+    2,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    1
+   ],
+   "value": "(4 + 0·pi) / (0 + 1·pi)",
+   "digits_matched": 73,
+   "convergence_digits": 70,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: klasik (Euler/Gauss tipi düşük dereceli sürekli kesir) — sezgisel etiket",
+   "literature": {
+    "status": "bilinen (sözlükte kuyruk eşleşmesi)",
+    "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2",
+    "matches": [
+     {
+      "value": "Pi",
+      "A": "2*n-1",
+      "B": "n^2",
+      "params": {},
+      "shift": 0
+     },
+     {
+      "value": "Pi",
+      "A": "2*n+2*u+2*v-1",
+      "B": "(n+u)*(n+u+2*v)",
+      "params": {
+       "u": "0",
+       "v": "0"
+      },
+      "shift": 0
+     },
+     {
+      "value": "Pi",
+      "A": "2*n+1",
+      "B": "(n+1)^2",
+      "params": {},
+      "shift": 1
+     }
+    ]
+   }
+  },
+  {
+   "formula": "a(n) = 2 + 3n,  b(n) = -2n²",
+   "a": [
+    2,
+    3,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    -2
+   ],
+   "value": "(1 + 0·ln2) / (0 + 1·ln2)",
+   "digits_matched": 70,
+   "convergence_digits": 70,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: klasik (Euler/Gauss tipi düşük dereceli sürekli kesir) — sezgisel etiket",
+   "literature": {
+    "status": "bilinen (sözlükte kuyruk eşleşmesi)",
+    "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2",
+    "matches": [
+     {
+      "value": "(a,b,c,z)->F21(a,b,c,z)/F21(a,b+1,c,z)",
+      "A": "(a+b-2*c-1+2*n)*z-n+c+1",
+      "B": "(z-z^2)*(n+a-c)*(n+b-c)",
+      "params": {
+       "a": "0",
+       "b": "0",
+       "c": "3",
+       "z": "2"
+      },
+      "shift": -3
+     },
+     {
+      "value": "(a,b,c,z)->F21(a,b,c,z)/F21(a,b+1,c,z)",
+      "A": "(a+b-2*c-1+2*n)*z-n+c+1-k",
+      "B": "(z-z^2)*(n+a-c)*(n+b-c)",
+      "params": {
+       "k": "0",
+       "a": "0",
+       "b": "0",
+       "c": "3",
+       "z": "2"
+      },
+      "shift": -3
+     },
+     {
+      "value": "(a,b,c,z)->F21(a,b,c,z)/F21(a,b+1,c,z)",
+      "A": "(a+b-2*c-1+2*n)*z-n+c+1-k",
+      "B": "(z-z^2)*(n+a-c)*(n+b-c)",
+      "params": {
+       "k": "1",
+       "a": "0",
+       "b": "0",
+       "c": "3",
+       "z": "-1"
+      },
+      "shift": -3
+     }
+    ]
+   }
+  },
+  {
+   "formula": "a(n) = 2 + 4n,  b(n) = -1n²",
+   "a": [
+    2,
+    4,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    -1
+   ],
+   "value": "(2 + 0·ln3) / (0 + 1·ln3)",
+   "digits_matched": 70,
+   "convergence_digits": 70,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: klasik (Euler/Gauss tipi düşük dereceli sürekli kesir) — sezgisel etiket",
+   "literature": {
+    "status": "bilinen (sözlükte kuyruk eşleşmesi)",
+    "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2",
+    "matches": [
+     {
+      "value": "(z)->log(1+z)",
+      "A": "(2+z)*(2*n-1)",
+      "B": "-n^2*z^2",
+      "params": {
+       "z": "2"
+      },
+      "shift": 0
+     },
+     {
+      "value": "(z)->log(1+z)",
+      "A": "(2+z)*(2*n+2*u-1)",
+      "B": "-z^2*n*(n+2*u)",
+      "params": {
+       "u": "0",
+       "z": "2"
+      },
+      "shift": 0
+     },
+     {
+      "value": "(a,z)->(1+z)^a",
+      "A": "(z+2)*(2*n-1)",
+      "B": "z^2*(a^2-n^2)",
+      "params": {
+       "a": "0",
+       "z": "2"
+      },
+      "shift": 0
+     }
+    ]
+   }
+  },
+  {
+   "formula": "a(n) = 3 + 3n,  b(n) = -2n²",
+   "a": [
+    3,
+    3,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    -2
+   ],
+   "value": "(1 + 0·ln2) / (-1 + 2·ln2)",
+   "digits_matched": 74,
+   "convergence_digits": 70,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: klasik (Euler/Gauss tipi düşük dereceli sürekli kesir) — sezgisel etiket",
+   "literature": {
+    "status": "bilinen (sözlükte kuyruk eşleşmesi)",
+    "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2",
+    "matches": [
+     {
+      "value": "(a,b,c,z)->F21(a,b,c,z)/F21(a,b+1,c,z)",
+      "A": "(a+b-2*c-1+2*n)*z-n+c+1-k",
+      "B": "(z-z^2)*(n+a-c)*(n+b-c)",
+      "params": {
+       "k": "2",
+       "a": "0",
+       "b": "0",
+       "c": "3",
+       "z": "-1"
+      },
+      "shift": -3
+     },
+     {
+      "value": "(a,z)->suminf(k=0,z^k/(k+a))",
+      "A": "(z+1)*(n+a)-(2*z+1)+k*(1-z)",
+      "B": "-z*(n+a-1)^2",
+      "params": {
+       "k": "1",
+       "a": "-1",
+       "z": "1/2"
+      },
+      "shift": -2
+     },
+     {
+      "value": "(a,b,c,z)->F21(a,b,c,z)/F21(a,b+1,c,z)",
+      "A": "(a+b-2*c-1+2*n)*z-n+c+1",
+      "B": "(z-z^2)*(n+a-c)*(n+b-c)",
+      "params": {
+       "a": "1",
+       "b": "1",
+       "c": "3",
+       "z": "2"
+      },
+      "shift": -2
+     }
+    ]
+   }
+  },
+  {
+   "formula": "a(n) = 1 + 3n + 3n²,  b(n) = -2n⁴",
+   "a": [
+    1,
+    3,
+    3
+   ],
+   "b": [
+    0,
+    0,
+    0,
+    0,
+    -2
+   ],
+   "value": "(1 + 0·catalan) / (0 + 2·catalan)",
+   "digits_matched": 75,
+   "convergence_digits": 70,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: Ramanujan Machine (Raayoni ve ark., Nature 2021) Catalan ailesi — kaynakta doğrulanmalı",
+   "literature": {
+    "status": "bilinen (sözlükte kuyruk eşleşmesi)",
+    "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2",
+    "matches": [
+     {
+      "value": "Catalan",
+      "A": "3*n^2-3*n+1",
+      "B": "-2*n^4",
+      "params": {},
+      "shift": 0
+     }
+    ]
+   }
+  },
+  {
+   "formula": "a(n) = 3 + 6n,  b(n) = -1n²",
+   "a": [
+    3,
+    6,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    -1
+   ],
+   "value": "(2 + 0·ln2) / (0 + 1·ln2)",
+   "digits_matched": 70,
+   "convergence_digits": 70,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: klasik (Euler/Gauss tipi düşük dereceli sürekli kesir) — sezgisel etiket",
+   "literature": {
+    "status": "bilinen (sözlükte kuyruk eşleşmesi)",
+    "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2",
+    "matches": [
+     {
+      "value": "log(2)",
+      "A": "6*n-3",
+      "B": "-n^2",
+      "params": {},
+      "shift": 0
+     },
+     {
+      "value": "log(2)",
+      "A": "6*n-3",
+      "B": "-n^2",
+      "params": {},
+      "shift": 0
+     },
+     {
+      "value": "2^(1/3)",
+      "A": "9*(2*n-1)",
+      "B": "-(9*n^2-u^2)",
+      "params": {
+       "u": "0"
+      },
+      "shift": 0
+     }
+    ]
+   }
+  },
+  {
+   "formula": "a(n) = 3 + 5n,  b(n) = -6n²",
+   "a": [
+    3,
+    5,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    -6
+   ],
+   "value": "(2 + 0·ln3) / (0 + 1·ln3)",
+   "digits_matched": 70,
+   "convergence_digits": 70,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: klasik (Euler/Gauss tipi düşük dereceli sürekli kesir) — sezgisel etiket",
+   "literature": {
+    "status": "bilinen (sözlükte kuyruk eşleşmesi)",
+    "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2",
+    "matches": [
+     {
+      "value": "(a,b,c,z)->F21(a,b,c,z)/F21(a,b+1,c,z)",
+      "A": "(a+b-2*c-1+2*n)*z-n+c+1",
+      "B": "(z-z^2)*(n+a-c)*(n+b-c)",
+      "params": {
+       "a": "0",
+       "b": "0",
+       "c": "3",
+       "z": "3"
+      },
+      "shift": -3
+     },
+     {
+      "value": "(a,b,c,z)->F21(a,b,c,z)/F21(a,b+1,c,z)",
+      "A": "(a+b-2*c-1+2*n)*z-n+c+1-k",
+      "B": "(z-z^2)*(n+a-c)*(n+b-c)",
+      "params": {
+       "k": "0",
+       "a": "0",
+       "b": "0",
+       "c": "3",
+       "z": "3"
+      },
+      "shift": -3
+     },
+     {
+      "value": "(a,b,c,z)->F21(a,b,c,z)/F21(a,b+1,c,z)",
+      "A": "(a+b-2*c-1+2*n)*z-n+c+1-k",
+      "B": "(z-z^2)*(n+a-c)*(n+b-c)",
+      "params": {
+       "k": "1",
+       "a": "0",
+       "b": "0",
+       "c": "3",
+       "z": "-2"
+      },
+      "shift": -3
+     }
+    ]
+   }
+  },
+  {
+   "formula": "a(n) = 4 + 5n,  b(n) = -6n²",
+   "a": [
+    4,
+    5,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    -6
+   ],
+   "value": "(4 + 0·ln3) / (-2 + 3·ln3)",
+   "digits_matched": 74,
+   "convergence_digits": 70,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: klasik (Euler/Gauss tipi düşük dereceli sürekli kesir) — sezgisel etiket",
+   "literature": {
+    "status": "bilinen (sözlükte kuyruk eşleşmesi)",
+    "source": "H. Cohen, Continued Fractions of Polynomial Type: Theory and Encyclopedic Dictionary, arXiv:2607.06581v2",
+    "matches": [
+     {
+      "value": "(a,b,c,z)->F21(a,b,c,z)/F21(a,b+1,c,z)",
+      "A": "(a+b-2*c-1+2*n)*z-n+c+1-k",
+      "B": "(z-z^2)*(n+a-c)*(n+b-c)",
+      "params": {
+       "k": "2",
+       "a": "0",
+       "b": "0",
+       "c": "3",
+       "z": "-2"
+      },
+      "shift": -3
+     },
+     {
+      "value": "(a,b,c,z)->F21(a,b,c,z)/F21(a,b+1,c,z)",
+      "A": "(a+b-2*c-1+2*n)*z-n+c+1",
+      "B": "(z-z^2)*(n+a-c)*(n+b-c)",
+      "params": {
+       "a": "1",
+       "b": "1",
+       "c": "3",
+       "z": "3"
+      },
+      "shift": -2
+     },
+     {
+      "value": "(a,b,c,z)->F21(a,b,c,z)/F21(a,b+1,c,z)",
+      "A": "(a+b-2*c-1+2*n)*z-n+c+1-k",
+      "B": "(z-z^2)*(n+a-c)*(n+b-c)",
+      "params": {
+       "k": "0",
+       "a": "1",
+       "b": "1",
+       "c": "3",
+       "z": "3"
+      },
+      "shift": -2
+     }
+    ]
+   }
+  }
+ ],
+ "evidence_class": "C (sayısal); yenilik: sözlükte yok ≠ yeni (E)"
+}

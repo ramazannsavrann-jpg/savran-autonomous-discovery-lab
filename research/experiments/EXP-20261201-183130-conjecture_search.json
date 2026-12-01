@@ -1,0 +1,136 @@
+{
+ "id": "EXP-20261201-183130-conjecture_search",
+ "experiment": "conjecture_search",
+ "project": "mathematical-discovery",
+ "params": {
+  "space": "symmetric",
+  "coef_range": 6,
+  "a_degree": 2,
+  "b_scale": 8,
+  "b_min_degree": 2,
+  "b_max_degree": 4,
+  "mobius_bound": 12,
+  "depth": 40,
+  "hp_depth": 200,
+  "max_report": 100,
+  "sym_degree": 2,
+  "q_lead_max": 40,
+  "q_range": 30,
+  "b_power": 10,
+  "b_scales": "-1,1,-4,4,-16,16,-64,64,-256,256,-1024,1024",
+  "constants": "extended",
+  "constants_only": "zeta5,zeta3,zeta5/pi^4,zeta5/zeta3,pi,pi^2,pi^3"
+ },
+ "fingerprint": "ebd3ff8bcf42af2b",
+ "started": "2026-12-01T18:31:30+00:00",
+ "limits": {
+  "timeout_seconds": 240,
+  "memory_mb": 512
+ },
+ "environment": {
+  "python": "3.13.18",
+  "machine": "x86_64",
+  "system": "Linux",
+  "cpus": 4,
+  "runner": "local"
+ },
+ "status": "ok",
+ "metrics": {
+  "pcfs_scanned": 1786080,
+  "convergent": 1417272,
+  "irrational_candidates": 1416827,
+  "float_matches": 140,
+  "confirmed_30_digits": 0,
+  "trivial_periodic_excluded": 0,
+  "scan_seconds": 74.72,
+  "mobius_table_size": 1230096,
+  "unknown_novelty": 0,
+  "constants_verified": true,
+  "rediscovered_4_over_pi": false,
+  "constants_count": 32,
+  "mixed_prefilter": 0,
+  "mixed_confirmed": 0
+ },
+ "controls": {
+  "4/pi": {
+   "required": false,
+   "found": false
+  },
+  "apery_zeta3": {
+   "required": false,
+   "found": false
+  },
+  "rm_zeta5_mixed": {
+   "required": false,
+   "found": false
+  }
+ },
+ "by_constant": {},
+ "conjectures": [],
+ "correct": true,
+ "notes": "sabitler 20 basamak doğrulandı=True; kontroller={}; sınıf C, yenilik kontrolü yapılmadı",
+ "wall_seconds": 75.1296,
+ "peak_rss_mb": 272.1,
+ "comparison": {
+  "previous_id": "EXP-20261201-182945-conjecture_search",
+  "same_params": false,
+  "same_fingerprint": false,
+  "delta": {
+   "pcfs_scanned": {
+    "previous": 115248,
+    "current": 1786080,
+    "change_pct": 1449.77
+   },
+   "convergent": {
+    "previous": 98549,
+    "current": 1417272,
+    "change_pct": 1338.14
+   },
+   "irrational_candidates": {
+    "previous": 98522,
+    "current": 1416827,
+    "change_pct": 1338.08
+   },
+   "float_matches": {
+    "previous": 8,
+    "current": 140,
+    "change_pct": 1650.0
+   },
+   "confirmed_30_digits": {
+    "previous": 1,
+    "current": 0,
+    "change_pct": -100.0
+   },
+   "scan_seconds": {
+    "previous": 100.71,
+    "current": 74.72,
+    "change_pct": -25.81
+   },
+   "mobius_table_size": {
+    "previous": 702912,
+    "current": 1230096,
+    "change_pct": 75.0
+   },
+   "constants_verified": {
+    "previous": true,
+    "current": true,
+    "change_pct": 0.0
+   },
+   "constants_count": {
+    "previous": 32,
+    "current": 32,
+    "change_pct": 0.0
+   },
+   "mixed_prefilter": {
+    "previous": 17,
+    "current": 0,
+    "change_pct": -100.0
+   },
+   "mixed_confirmed": {
+    "previous": 1,
+    "current": 0,
+    "change_pct": -100.0
+   }
+  }
+ }
+}

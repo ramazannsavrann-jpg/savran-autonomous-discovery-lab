@@ -1,0 +1,167 @@
+{
+ "id": "EXP-20261201-182945-conjecture_search",
+ "experiment": "conjecture_search",
+ "project": "mathematical-discovery",
+ "params": {
+  "space": "symmetric",
+  "coef_range": 6,
+  "a_degree": 2,
+  "b_scale": 8,
+  "b_min_degree": 2,
+  "b_max_degree": 4,
+  "mobius_bound": 12,
+  "depth": 60,
+  "hp_depth": 2400,
+  "max_report": 100,
+  "sym_degree": 2,
+  "q_lead_max": 8,
+  "q_range": 24,
+  "b_power": 10,
+  "b_scales": "-1,1,-4,4,-16,16",
+  "constants": "extended",
+  "constants_only": "zeta5,zeta3,zeta5/pi^4,zeta5/zeta3",
+  "mixed_basis": "zeta3,zeta5"
+ },
+ "fingerprint": "355c4280d2a41ac6",
+ "started": "2026-12-01T18:29:45+00:00",
+ "limits": {
+  "timeout_seconds": 240,
+  "memory_mb": 512
+ },
+ "environment": {
+  "python": "3.13.18",
+  "machine": "x86_64",
+  "system": "Linux",
+  "cpus": 4,
+  "runner": "local"
+ },
+ "status": "ok",
+ "metrics": {
+  "pcfs_scanned": 115248,
+  "convergent": 98549,
+  "irrational_candidates": 98522,
+  "float_matches": 8,
+  "confirmed_30_digits": 1,
+  "trivial_periodic_excluded": 0,
+  "scan_seconds": 100.71,
+  "mobius_table_size": 702912,
+  "unknown_novelty": 0,
+  "constants_verified": true,
+  "rediscovered_4_over_pi": false,
+  "constants_count": 32,
+  "mixed_prefilter": 17,
+  "mixed_confirmed": 1
+ },
+ "controls": {
+  "4/pi": {
+   "required": false,
+   "found": false
+  },
+  "apery_zeta3": {
+   "required": false,
+   "found": false
+  },
+  "rm_zeta5_mixed": {
+   "required": true,
+   "found": true
+  }
+ },
+ "by_constant": {
+  "zeta3+zeta5": 1
+ },
+ "conjectures": [
+  {
+   "formula": "a(n) = 13 + 45n + 58n² + 42n³ + 5n⁴ + 2n⁵,  b(n) = -1n¹⁰",
+   "a": [
+    13,
+    45,
+    58,
+    42,
+    5,
+    2
+   ],
+   "b": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "const": "zeta3+zeta5",
+   "value": "64·(1/v) = -273 + 176·zeta3 + 64·zeta5",
+   "relation": {
+    "y": 64,
+    "1": 273,
+    "zeta3": -176,
+    "zeta5": -64
+   },
+   "form": "1/v",
+   "digits_matched": 36,
+   "convergence_digits": 36,
+   "evidence_class": "C",
+   "novelty": "büyük olasılıkla bilinen: Ramanujan Machine ζ(5) ailesi (ζ(3)+ζ(5) karışımı; Gao 2026 genel teoremi kapsamında olabilir) — kaynakta doğrulanmalı"
+  }
+ ],
+ "correct": true,
+ "notes": "sabitler 20 basamak doğrulandı=True; kontroller={'rm_zeta5_mixed': True}; sınıf C, yenilik kontrolü yapılmadı",
+ "wall_seconds": 105.1362,
+ "peak_rss_mb": 155.7,
+ "comparison": {
+  "previous_id": "EXP-20261201-134729-conjecture_search",
+  "same_params": false,
+  "same_fingerprint": false,
+  "delta": {
+   "pcfs_scanned": {
+    "previous": 52752,
+    "current": 115248,
+    "change_pct": 118.47
+   },
+   "convergent": {
+    "previous": 45098,
+    "current": 98549,
+    "change_pct": 118.52
+   },
+   "irrational_candidates": {
+    "previous": 44867,
+    "current": 98522,
+    "change_pct": 119.59
+   },
+   "float_matches": {
+    "previous": 10,
+    "current": 8,
+    "change_pct": -20.0
+   },
+   "confirmed_30_digits": {
+    "previous": 8,
+    "current": 1,
+    "change_pct": -87.5
+   },
+   "scan_seconds": {
+    "previous": 5.34,
+    "current": 100.71,
+    "change_pct": 1785.96
+   },
+   "mobius_table_size": {
+    "previous": 135520,
+    "current": 702912,
+    "change_pct": 418.68
+   },
+   "constants_verified": {
+    "previous": true,
+    "current": true,
+    "change_pct": 0.0
+   },
+   "rediscovered_4_over_pi": {
+    "previous": true,
+    "current": false,
+    "change_pct": -100.0
+   }
+  }
+ }
+}
