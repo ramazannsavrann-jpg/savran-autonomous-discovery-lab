@@ -2,11 +2,13 @@
 from __future__ import annotations
 
 import json
+import os
 import time
 import urllib.parse
 import urllib.request
 
 UA = "SAVRAN-Discovery-Lab/0.1 (+mailto:info@aisaasavran.com)"
+OPENALEX = "https://api.openalex.org/"
 
 
 class BudgetExceeded(Exception):
@@ -32,7 +34,12 @@ class Client:
             self._sleep(wait)
         if params:
             url = f"{url}?{urllib.parse.urlencode(params)}"
-        req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
+        hdrs = {"User-Agent": UA, **(headers or {})}
+        key = os.environ.get("OPENALEX_API_KEY", "").strip()
+        if key and url.startswith(OPENALEX):
+            # Ücretsiz OpenAlex anahtarı (günlük hak 10×). URL'e değil başlığa konur: günlüğe/commit'e sızmaz.
+            hdrs["Authorization"] = f"Bearer {key}"
+        req = urllib.request.Request(url, headers=hdrs)
         self.count += 1
         try:
             with urllib.request.urlopen(req, timeout=self.timeout) as r:  # noqa: S310 (https zorunlu)

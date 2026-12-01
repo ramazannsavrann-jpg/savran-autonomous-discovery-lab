@@ -65,3 +65,32 @@ def test_http_client_cannot_reach_network_in_tests():
     from conftest import NetworkBlocked
     with pytest.raises(NetworkBlocked):
         Client(5, 3, 2).get("https://export.arxiv.org/api/query", {"search_query": "x"})
+
+
+def test_openalex_key_goes_to_header_only(monkeypatch):
+    seen = {}
+
+    class Resp:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def read(self, n):
+            return b"{}"
+
+    def fake_urlopen(req, timeout):
+        seen["url"], seen["auth"] = req.full_url, req.get_header("Authorization")
+        return Resp()
+
+    import lab.http as h
+    monkeypatch.setattr(h.urllib.request, "urlopen", fake_urlopen)
+    monkeypatch.setenv("OPENALEX_API_KEY", "gizli123")
+    Client(5, 3, 2).get("https://api.openalex.org/works", {"search": "x"})
+    assert seen["auth"] == "Bearer gizli123" and "gizli123" not in seen["url"]
+    Client(5, 3, 2).get("https://export.arxiv.org/api/query", {"q": "x"})
+    assert seen["auth"] is None  # anahtar yalnız OpenAlex'e gider
+    monkeypatch.delenv("OPENALEX_API_KEY")
+    Client(5, 3, 2).get("https://api.openalex.org/works")
+    assert seen["auth"] is None

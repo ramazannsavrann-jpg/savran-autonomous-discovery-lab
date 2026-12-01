@@ -46,7 +46,7 @@ Son kontrol: 2026-11-30. Ücret ve limitler değişebilir; karar öncesi resmi s
 **OpenAlex fiyatlandırması (2026):** OpenAlex kullanım bazlı fiyatlandırmaya geçti; anahtarsız kullanımda küçük günlük
 ücretsiz hak var, ücretsiz API anahtarıyla 10 katı ([fiyatlandırma](https://help.openalex.org/access/pricing/)).
 Bu laboratuvarda anahtar/hesap/ödeme yöntemi olmadığı için **ücret çıkması mümkün değildir**; hak dolarsa istek
-reddedilir ve hata kaydedilir. Ölçülen maliyet: arama ≈ $0,001, `group_by` ≈ $0,0001 / istek. Haftalık boşluk
+reddedilir ve hata kaydedilir. Resmî maliyet (1.000 istek başına): arama $1, filtre/liste $0,10, `group_by` (liste) $0,10, tek kayıt ücretsiz. Günlük hak: anahtarsız $0,10, ücretsiz anahtarla $1 (kart gerekmez; bitince 429, ücret yok). Bizim kullanım: günlük tarama ≈ $0,008, haftalık boşluk madenciliği ≈ $0,02–0,04. Ücretli planlar ($5.000+/yıl) gerekmez. Haftalık boşluk
 madenciliği ≤ 150 istek (config `discovery.gap_max_requests`).
 
 Denenip eklenmeyenler (2026-11-30): Semantic Scholar (anahtarsız 429), NIST CSRC yayın akışı (404),
