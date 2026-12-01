@@ -12,7 +12,7 @@ Son kontrol: 2026-11-30. Ücret ve limitler değişebilir; karar öncesi resmi s
 | Her workflow'da `concurrency` ve üst düzey en az `permissions` | `security_check.py` |
 | Bot yalnız `research/` ve `reports/` commit'ler | `scripts/commit_data.sh` + `security_check.py --bot-diff` |
 | Yalnız izinli deney; tek deney ≤ 480 sn, programlıların toplamı ≤ 480 sn | `lab/experiments/runner.py`, `lab/config.py`, `security_check.py` |
-| Tarama başına en çok 40 dış istek, istekler arası ≥ 3 sn | `config/lab.yaml` + `lab/http.py` |
+| Tarama başına en çok 80 dış istek (şu an 60 sorgu), istekler arası ≥ 3 sn; rakip ölçümü en çok 50 istek | `config/lab.yaml` + `lab/http.py` |
 
 ## GitHub Actions
 

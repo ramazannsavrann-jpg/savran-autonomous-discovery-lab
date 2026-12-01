@@ -58,7 +58,7 @@ def test_e61_identity():
 def test_run_small_window_correct():
     r = s.run({"nonces": 60, "start": s.GENESIS_NONCE - 30})
     m = r["metrics"]
-    assert r["correct"] and m["hits"] == 1
+    assert r["correct"] and m["h7_zero_hits"] == 1 and m["full_target_hits"] == 1
     assert m["naive_rounds_per_nonce"] == 192 and m["midstate_rounds_per_nonce"] == 128
     assert m["pre3_rounds_per_nonce"] == 125 and 122 < m["early_rounds_per_nonce"] < 122.1
     assert abs(m["early_round_reduction_vs_naive_pct"] - 36.4) < 0.2
@@ -76,3 +76,10 @@ def test_python_constant_matches_lean_proof():
     lean = (ROOT / "formal" / "SHA256EarlyReject.lean").read_text(encoding="utf-8")
     assert "def NEED : Nat := 2753508071" in lean and "def IV7 : Nat := 1541459225" in lean
     assert s.NEED_E61 == 2753508071 and s.IV[7] == 1541459225
+
+
+def test_h7_zero_is_only_a_precondition():
+    # Son kelimesi 0 ama üst kelimeleri büyük bir durum: ön koşulu geçer, tam hedefi geçmez.
+    st = [0xFFFFFFFF] * 7 + [0]
+    assert st[7] == 0 and not s.meets_full_target(st)
+    assert s.TARGET == 0x00FFFF * 2 ** (8 * (0x1D - 3))

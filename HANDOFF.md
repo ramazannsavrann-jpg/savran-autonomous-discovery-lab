@@ -121,6 +121,16 @@ Doğrulama:
 - Semantic Scholar (429), NIST CSRC yayın akışı (404) denendi, eklenmedi. Bu ortamdan GitHub ve Lean indirmesi 403:
   GitHub verisi istek dalıyla, Lean denetimi Actions'ta yapılır.
 
+## 2026-12-01 — Dış değerlendirme (ChatGPT, Perplexity) ve yön
+
+Doğrulanıp düzeltilenler: README güncel değildi; LIMITLER'de tarama sınırı 40 yazıyordu (doğrusu 80);
+`sha256d_rounds` yalnız H7 = 0 ön koşulunu sayıyordu → tam 256 bit hedef kontrolü eklendi (`full_target_hits`);
+Lean ispatı "dar kapsamlı lemma" olarak etiketlendi. Doğru olmayanlar: "169 test doğrulanamadı" (main CI günlüğü:
+169 passed); "1,068× naive'e göre" (midstate'e göre; naive'e göre 1,606×).
+**Sahibin yönü:** laboratuvar çipe değil, genel keşfe odaklanır — yeni hipotez üretmek, yapılmamışı denemek.
+Strateji: `docs/KESIF.md` (5 keşif mekanizması). Madde 0 (kritik yol teşhisi) `savran-virtual-chip` reposunun
+OpenSTA/PNR akışında yapılır; bu laboratuvarın deney motoru o araçları çalıştırmaz.
+
 ## Sıradaki işler (sırayla)
 0. **Önce (sahibin onayı, 30 Kasım 23:22):** Virtual Chip tam çip kritik yol teşhisi. Kaynak: ai-saasavran
    `tartisma` dalı, `tartisma/sonuc/2026-11-28-1048-sha-256d-madenci-pipeline-inda-intel-tur.md` (Gemini hakem kararı).
