@@ -213,12 +213,15 @@ def render(lab: Lab, c: dict, top: int = 10) -> str:
     else:
         L += ["Boşluk oranı = komşu kavramlar üzerinden öngörülen / gerçekte gözlenen birlikte anılma (OpenAlex, dünya). "
               "Yapaylık riski işaretli olanlar elenmiştir.", "",
-              "| Kavram A | Kavram C | Öngörülen | Gözlenen | Oran | Ortak bağlantılar |", "|---|---|---|---|---|---|"]
+              "| Kavram A | Kavram C | Öngörülen | Gözlenen | Oran | Metin kontrolü | Ortak bağlantılar |",
+              "|---|---|---|---|---|---|---|"]
         for gap_run in gap_runs:
             for sd in gap_run.get("seeds", []):
                 for g in [x for x in sd.get("gaps", []) if not x.get("artifact_risk")][:3]:
+                    tc = g.get("text_check") or {}
+                    tcs = f"{tc['verdict']} (p={tc.get('p_value', '-')})" if tc else "yapılmadı"
                     L.append(f"| {_cell(g['a'])} | {_cell(g['c'])} | {g.get('path_predicted', '-')} | {g['observed']} | "
-                             f"×{g.get('gap_ratio', '-')} | {_cell(', '.join(g['via'][:3]))} |")
+                             f"×{g.get('gap_ratio', '-')} | {_cell(tcs)} | {_cell(', '.join(g['via'][:3]))} |")
         L.append("")
     bt = c.get("lbd_backtest")
     if bt:

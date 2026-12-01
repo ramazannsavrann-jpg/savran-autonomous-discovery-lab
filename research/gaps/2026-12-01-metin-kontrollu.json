@@ -1,0 +1,2456 @@
+{
+ "date": "2026-12-01",
+ "evidence_class": "E",
+ "seeds": [
+  {
+   "seed": "lithium-sulfur batteries",
+   "a": {
+    "id": "lithium-sulfur-batteries",
+    "name": "lithium-sulfur batteries",
+    "n": 23010
+   },
+   "n_a": 22001,
+   "b": [
+    "sulfur cathode",
+    "cycling stability",
+    "polysulfide shuttle effect",
+    "polysulfide shuttle suppression",
+    "polysulfide adsorption",
+    "rate capability",
+    "high sulfur loading",
+    "cathode materials",
+    "lithium metal anode",
+    "energy density"
+   ],
+   "siblings": [
+    "sodium-sulfur batteries",
+    "room-temperature sodium-sulfur batteries",
+    "magnesium-sulfur batteries"
+   ],
+   "candidates": 424,
+   "gaps": [
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "asymmetric supercapacitor",
+     "n_a": 22001,
+     "n_c": 12564,
+     "observed": 5,
+     "path_predicted": 613.7,
+     "gap_ratio": 102.45,
+     "expected": 0.93,
+     "surprise": 0.321,
+     "path_score": 0.02789,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "artifact_risk": null,
+     "question": "'lithium-sulfur batteries' ile 'asymmetric supercapacitor' dünya literatüründe yalnız 5 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 614 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, cathode materials. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "sodium-sulfur batteries",
+       "room-temperature sodium-sulfur batteries",
+       "magnesium-sulfur batteries"
+      ],
+      "n_text_a": 14947,
+      "co_text": 5,
+      "baseline_rate": 0.0,
+      "rate_a": 0.00033,
+      "expected_text": 0.0,
+      "text_ratio": 0.17,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "symmetric supercapacitor",
+     "n_a": 22001,
+     "n_c": 6327,
+     "observed": 3,
+     "path_predicted": 276.0,
+     "gap_ratio": 69.25,
+     "expected": 0.47,
+     "surprise": 0.367,
+     "path_score": 0.01254,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "energy density"
+     ],
+     "artifact_risk": null,
+     "question": "'lithium-sulfur batteries' ile 'symmetric supercapacitor' dünya literatüründe yalnız 3 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 276 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, energy density. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "sodium-sulfur batteries",
+       "room-temperature sodium-sulfur batteries",
+       "magnesium-sulfur batteries"
+      ],
+      "n_text_a": 14947,
+      "co_text": 2,
+      "baseline_rate": 0.0,
+      "rate_a": 0.00013,
+      "expected_text": 0.0,
+      "text_ratio": 0.33,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "specific capacitance",
+     "n_a": 22001,
+     "n_c": 52607,
+     "observed": 30,
+     "path_predicted": 1862.6,
+     "gap_ratio": 60.12,
+     "expected": 3.89,
+     "surprise": 0.158,
+     "path_score": 0.08466,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "artifact_risk": null,
+     "question": "'lithium-sulfur batteries' ile 'specific capacitance' dünya literatüründe yalnız 30 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 1863 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, cathode materials. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "sodium-sulfur batteries",
+       "room-temperature sodium-sulfur batteries",
+       "magnesium-sulfur batteries"
+      ],
+      "n_text_a": 14947,
+      "co_text": 32,
+      "baseline_rate": 0.0,
+      "rate_a": 0.00214,
+      "expected_text": 0.0,
+      "text_ratio": 0.03,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "supercapacitor electrodes",
+     "n_a": 22001,
+     "n_c": 30499,
+     "observed": 21,
+     "path_predicted": 949.6,
+     "gap_ratio": 43.21,
+     "expected": 2.25,
+     "surprise": 0.148,
+     "path_score": 0.04316,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "energy density"
+     ],
+     "artifact_risk": null,
+     "question": "'lithium-sulfur batteries' ile 'supercapacitor electrodes' dünya literatüründe yalnız 21 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 950 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, energy density. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "sodium-sulfur batteries",
+       "room-temperature sodium-sulfur batteries",
+       "magnesium-sulfur batteries"
+      ],
+      "n_text_a": 14947,
+      "co_text": 5,
+      "baseline_rate": 0.0,
+      "rate_a": 0.00033,
+      "expected_text": 0.0,
+      "text_ratio": 0.17,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "pseudocapacitance",
+     "n_a": 22001,
+     "n_c": 13719,
+     "observed": 19,
+     "path_predicted": 456.0,
+     "gap_ratio": 22.85,
+     "expected": 1.01,
+     "surprise": 0.101,
+     "path_score": 0.02073,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "artifact_risk": null,
+     "question": "'lithium-sulfur batteries' ile 'pseudocapacitance' dünya literatüründe yalnız 19 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 456 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, cathode materials. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "sodium-sulfur batteries",
+       "room-temperature sodium-sulfur batteries",
+       "magnesium-sulfur batteries"
+      ],
+      "n_text_a": 14947,
+      "co_text": 4,
+      "baseline_rate": 0.0,
+      "rate_a": 0.00027,
+      "expected_text": 0.0,
+      "text_ratio": 0.2,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "power density",
+     "n_a": 22001,
+     "n_c": 60597,
+     "observed": 62,
+     "path_predicted": 473.0,
+     "gap_ratio": 7.52,
+     "expected": 4.48,
+     "surprise": 0.087,
+     "path_score": 0.0215,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "artifact_risk": null,
+     "question": "'lithium-sulfur batteries' ile 'power density' dünya literatüründe yalnız 62 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 473 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, cathode materials. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "sol-gel synthesis",
+     "n_a": 22001,
+     "n_c": 96696,
+     "observed": 44,
+     "path_predicted": 238.9,
+     "gap_ratio": 5.33,
+     "expected": 7.15,
+     "surprise": 0.181,
+     "path_score": 0.01086,
+     "via": [
+      "cycling stability",
+      "polysulfide adsorption",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "artifact_risk": null,
+     "question": "'lithium-sulfur batteries' ile 'sol-gel synthesis' dünya literatüründe yalnız 44 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 239 beklenirdi. Ortak bağlantılar: cycling stability, polysulfide adsorption, rate capability. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "structural stability",
+     "n_a": 22001,
+     "n_c": 56183,
+     "observed": 52,
+     "path_predicted": 237.6,
+     "gap_ratio": 4.5,
+     "expected": 4.15,
+     "surprise": 0.097,
+     "path_score": 0.0108,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "artifact_risk": null,
+     "question": "'lithium-sulfur batteries' ile 'structural stability' dünya literatüründe yalnız 52 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 238 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, cathode materials. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "carbon coating",
+     "n_a": 22001,
+     "n_c": 11894,
+     "observed": 87,
+     "path_predicted": 390.6,
+     "gap_ratio": 4.45,
+     "expected": 0.88,
+     "surprise": 0.021,
+     "path_score": 0.01776,
+     "via": [
+      "cycling stability",
+      "polysulfide shuttle suppression",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "artifact_risk": null,
+     "question": "'lithium-sulfur batteries' ile 'carbon coating' dünya literatüründe yalnız 87 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 391 beklenirdi. Ortak bağlantılar: cycling stability, polysulfide shuttle suppression, rate capability. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "solvothermal synthesis",
+     "n_a": 22001,
+     "n_c": 36237,
+     "observed": 76,
+     "path_predicted": 262.0,
+     "gap_ratio": 3.42,
+     "expected": 2.68,
+     "surprise": 0.048,
+     "path_score": 0.01191,
+     "via": [
+      "cycling stability",
+      "polysulfide shuttle suppression",
+      "polysulfide adsorption",
+      "rate capability",
+      "cathode materials"
+     ],
+     "artifact_risk": null,
+     "question": "'lithium-sulfur batteries' ile 'solvothermal synthesis' dünya literatüründe yalnız 76 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 262 beklenirdi. Ortak bağlantılar: cycling stability, polysulfide shuttle suppression, polysulfide adsorption. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "volume expansion buffering",
+     "n_a": 22001,
+     "n_c": 2332,
+     "observed": 108,
+     "path_predicted": 273.4,
+     "gap_ratio": 2.52,
+     "expected": 0.17,
+     "surprise": 0.011,
+     "path_score": 0.01243,
+     "via": [
+      "sulfur cathode",
+      "cycling stability",
+      "polysulfide shuttle effect",
+      "polysulfide shuttle suppression",
+      "polysulfide adsorption"
+     ],
+     "artifact_risk": null,
+     "question": "'lithium-sulfur batteries' ile 'volume expansion buffering' dünya literatüründe yalnız 108 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 273 beklenirdi. Ortak bağlantılar: sulfur cathode, cycling stability, polysulfide shuttle effect. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "room-temperature sodium-sulfur batteries",
+     "n_a": 22001,
+     "n_c": 282,
+     "observed": 3,
+     "path_predicted": 260.2,
+     "gap_ratio": 65.29,
+     "expected": 0.02,
+     "surprise": 0.255,
+     "path_score": 0.01183,
+     "via": [
+      "sulfur cathode",
+      "polysulfide shuttle effect",
+      "polysulfide shuttle suppression",
+      "polysulfide adsorption",
+      "high sulfur loading"
+     ],
+     "artifact_risk": "ortak kök (batteries, sulfur): kardeş/eş anlamlı kavram olabilir",
+     "question": "'lithium-sulfur batteries' ile 'room-temperature sodium-sulfur batteries' dünya literatüründe yalnız 3 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 260 beklenirdi. Ortak bağlantılar: sulfur cathode, polysulfide shuttle effect, polysulfide shuttle suppression. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "lithium-ion battery cathodes",
+     "n_a": 22001,
+     "n_c": 29650,
+     "observed": 18,
+     "path_predicted": 526.2,
+     "gap_ratio": 27.75,
+     "expected": 2.19,
+     "surprise": 0.168,
+     "path_score": 0.02392,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "artifact_risk": "ortak kök (lithium): kardeş/eş anlamlı kavram olabilir",
+     "question": "'lithium-sulfur batteries' ile 'lithium-ion battery cathodes' dünya literatüründe yalnız 18 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 526 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, cathode materials. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "aqueous zinc-ion batteries",
+     "n_a": 22001,
+     "n_c": 10692,
+     "observed": 14,
+     "path_predicted": 352.6,
+     "gap_ratio": 23.58,
+     "expected": 0.79,
+     "surprise": 0.119,
+     "path_score": 0.01603,
+     "via": [
+      "cycling stability",
+      "rate capability",
+      "cathode materials",
+      "energy density"
+     ],
+     "artifact_risk": "ortak kök (batteries): kardeş/eş anlamlı kavram olabilir",
+     "question": "'lithium-sulfur batteries' ile 'aqueous zinc-ion batteries' dünya literatüründe yalnız 14 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 353 beklenirdi. Ortak bağlantılar: cycling stability, rate capability, cathode materials. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "lithium-sulfur batteries",
+     "c": "lithium-ion battery anodes",
+     "n_a": 22001,
+     "n_c": 38525,
+     "observed": 67,
+     "path_predicted": 1418.2,
+     "gap_ratio": 20.87,
+     "expected": 2.85,
+     "surprise": 0.057,
+     "path_score": 0.06446,
+     "via": [
+      "cycling stability",
+      "polysulfide shuttle suppression",
+      "rate capability",
+      "lithium metal anode",
+      "energy density"
+     ],
+     "artifact_risk": "ortak kök (lithium): kardeş/eş anlamlı kavram olabilir",
+     "question": "'lithium-sulfur batteries' ile 'lithium-ion battery anodes' dünya literatüründe yalnız 67 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 1418 beklenirdi. Ortak bağlantılar: cycling stability, polysulfide shuttle suppression, rate capability. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    }
+   ]
+  },
+  {
+   "seed": "automated theorem proving",
+   "a": {
+    "id": "automated-theorem-proving",
+    "name": "automated theorem proving",
+    "n": 9440
+   },
+   "n_a": 7409,
+   "b": [
+    "first-order logic",
+    "formal verification",
+    "proof search",
+    "logic programming",
+    "automated reasoning",
+    "higher-order logic",
+    "proof assistants",
+    "program verification",
+    "theorem proving",
+    "symbolic computation"
+   ],
+   "siblings": [
+    "interactive theorem proving",
+    "resolution theorem proving",
+    "first-order theorem proving"
+   ],
+   "candidates": 870,
+   "gaps": [
+    {
+     "a": "automated theorem proving",
+     "c": "quantifiers",
+     "n_a": 7409,
+     "n_c": 97035,
+     "observed": 6,
+     "path_predicted": 25.9,
+     "gap_ratio": 3.85,
+     "expected": 2.42,
+     "surprise": 0.488,
+     "path_score": 0.0035,
+     "via": [
+      "first-order logic",
+      "higher-order logic"
+     ],
+     "artifact_risk": null,
+     "question": "'automated theorem proving' ile 'quantifiers' dünya literatüründe yalnız 6 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 26 beklenirdi. Ortak bağlantılar: first-order logic, higher-order logic. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "zayıf (anlamlı değil)",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "interactive theorem proving",
+       "resolution theorem proving",
+       "first-order theorem proving"
+      ],
+      "n_text_a": 2466,
+      "co_text": 118,
+      "baseline_rate": 0.05804,
+      "rate_a": 0.04785,
+      "expected_text": 143.1,
+      "text_ratio": 1.21,
+      "p_value": 0.0176
+     }
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "dependent types",
+     "n_a": 7409,
+     "n_c": 2247,
+     "observed": 14,
+     "path_predicted": 25.8,
+     "gap_ratio": 1.79,
+     "expected": 0.06,
+     "surprise": 0.07,
+     "path_score": 0.00349,
+     "via": [
+      "formal verification",
+      "proof search",
+      "higher-order logic",
+      "proof assistants",
+      "program verification"
+     ],
+     "artifact_risk": null,
+     "question": "'automated theorem proving' ile 'dependent types' dünya literatüründe yalnız 14 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 26 beklenirdi. Ortak bağlantılar: formal verification, proof search, higher-order logic. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "zayıf (anlamlı değil)",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "interactive theorem proving",
+       "resolution theorem proving",
+       "first-order theorem proving"
+      ],
+      "n_text_a": 2466,
+      "co_text": 23,
+      "baseline_rate": 0.01549,
+      "rate_a": 0.00933,
+      "expected_text": 38.2,
+      "text_ratio": 1.63,
+      "p_value": 0.0056
+     }
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "formal semantics",
+     "n_a": 7409,
+     "n_c": 16110,
+     "observed": 21,
+     "path_predicted": 37.7,
+     "gap_ratio": 1.76,
+     "expected": 0.4,
+     "surprise": 0.064,
+     "path_score": 0.00509,
+     "via": [
+      "first-order logic",
+      "formal verification",
+      "logic programming",
+      "automated reasoning",
+      "higher-order logic"
+     ],
+     "artifact_risk": null,
+     "question": "'automated theorem proving' ile 'formal semantics' dünya literatüründe yalnız 21 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 38 beklenirdi. Ortak bağlantılar: first-order logic, formal verification, logic programming. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "zayıf (anlamlı değil)",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "interactive theorem proving",
+       "resolution theorem proving",
+       "first-order theorem proving"
+      ],
+      "n_text_a": 2466,
+      "co_text": 14,
+      "baseline_rate": 0.00934,
+      "rate_a": 0.00568,
+      "expected_text": 23.0,
+      "text_ratio": 1.6,
+      "p_value": 0.0307
+     }
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "quantum foundations",
+     "n_a": 7409,
+     "n_c": 17660,
+     "observed": 0,
+     "path_predicted": 21.4,
+     "gap_ratio": 22.4,
+     "expected": 0.44,
+     "surprise": 1.44,
+     "path_score": 0.00289,
+     "via": [
+      "formal verification",
+      "theorem proving"
+     ],
+     "artifact_risk": null,
+     "question": "'automated theorem proving' ile 'quantum foundations' dünya literatüründe yalnız 0 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 21 beklenirdi. Ortak bağlantılar: formal verification, theorem proving. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "interactive theorem proving",
+       "resolution theorem proving",
+       "first-order theorem proving"
+      ],
+      "n_text_a": 2466,
+      "co_text": 0,
+      "baseline_rate": 0.0,
+      "rate_a": 0.0,
+      "expected_text": 0.0,
+      "text_ratio": 1.0,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "model theory",
+     "n_a": 7409,
+     "n_c": 10956,
+     "observed": 8,
+     "path_predicted": 70.9,
+     "gap_ratio": 7.99,
+     "expected": 0.27,
+     "surprise": 0.141,
+     "path_score": 0.00957,
+     "via": [
+      "first-order logic",
+      "higher-order logic"
+     ],
+     "artifact_risk": null,
+     "question": "'automated theorem proving' ile 'model theory' dünya literatüründe yalnız 8 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 71 beklenirdi. Ortak bağlantılar: first-order logic, higher-order logic. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "interactive theorem proving",
+       "resolution theorem proving",
+       "first-order theorem proving"
+      ],
+      "n_text_a": 2466,
+      "co_text": 6,
+      "baseline_rate": 0.00306,
+      "rate_a": 0.00243,
+      "expected_text": 7.5,
+      "text_ratio": 1.22,
+      "p_value": 0.3733
+     }
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "programming languages",
+     "n_a": 7409,
+     "n_c": 27136,
+     "observed": 13,
+     "path_predicted": 22.6,
+     "gap_ratio": 1.69,
+     "expected": 0.68,
+     "surprise": 0.12,
+     "path_score": 0.00306,
+     "via": [
+      "logic programming",
+      "proof assistants",
+      "program verification",
+      "theorem proving",
+      "symbolic computation"
+     ],
+     "artifact_risk": null,
+     "question": "'automated theorem proving' ile 'programming languages' dünya literatüründe yalnız 13 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 23 beklenirdi. Ortak bağlantılar: logic programming, proof assistants, program verification. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "program semantics",
+     "n_a": 7409,
+     "n_c": 8087,
+     "observed": 16,
+     "path_predicted": 26.1,
+     "gap_ratio": 1.59,
+     "expected": 0.2,
+     "surprise": 0.071,
+     "path_score": 0.00352,
+     "via": [
+      "first-order logic",
+      "formal verification",
+      "logic programming",
+      "higher-order logic",
+      "proof assistants"
+     ],
+     "artifact_risk": null,
+     "question": "'automated theorem proving' ile 'program semantics' dünya literatüründe yalnız 16 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 26 beklenirdi. Ortak bağlantılar: first-order logic, formal verification, logic programming. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "lambda calculus",
+     "n_a": 7409,
+     "n_c": 6252,
+     "observed": 16,
+     "path_predicted": 24.3,
+     "gap_ratio": 1.49,
+     "expected": 0.16,
+     "surprise": 0.068,
+     "path_score": 0.00328,
+     "via": [
+      "first-order logic",
+      "proof search",
+      "logic programming",
+      "higher-order logic",
+      "proof assistants"
+     ],
+     "artifact_risk": null,
+     "question": "'automated theorem proving' ile 'lambda calculus' dünya literatüründe yalnız 16 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 24 beklenirdi. Ortak bağlantılar: first-order logic, proof search, logic programming. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "functional programming",
+     "n_a": 7409,
+     "n_c": 11803,
+     "observed": 21,
+     "path_predicted": 31.3,
+     "gap_ratio": 1.47,
+     "expected": 0.29,
+     "surprise": 0.059,
+     "path_score": 0.00423,
+     "via": [
+      "proof search",
+      "logic programming",
+      "higher-order logic",
+      "proof assistants",
+      "program verification"
+     ],
+     "artifact_risk": null,
+     "question": "'automated theorem proving' ile 'functional programming' dünya literatüründe yalnız 21 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 31 beklenirdi. Ortak bağlantılar: proof search, logic programming, higher-order logic. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "safety-critical systems",
+     "n_a": 7409,
+     "n_c": 25912,
+     "observed": 23,
+     "path_predicted": 33.4,
+     "gap_ratio": 1.43,
+     "expected": 0.64,
+     "surprise": 0.069,
+     "path_score": 0.00451,
+     "via": [
+      "formal verification",
+      "automated reasoning",
+      "higher-order logic",
+      "program verification",
+      "theorem proving"
+     ],
+     "artifact_risk": null,
+     "question": "'automated theorem proving' ile 'safety-critical systems' dünya literatüründe yalnız 23 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 33 beklenirdi. Ortak bağlantılar: formal verification, automated reasoning, higher-order logic. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "operational semantics",
+     "n_a": 7409,
+     "n_c": 7945,
+     "observed": 23,
+     "path_predicted": 24.2,
+     "gap_ratio": 1.05,
+     "expected": 0.2,
+     "surprise": 0.05,
+     "path_score": 0.00327,
+     "via": [
+      "formal verification",
+      "proof search",
+      "logic programming",
+      "higher-order logic",
+      "proof assistants"
+     ],
+     "artifact_risk": null,
+     "question": "'automated theorem proving' ile 'operational semantics' dünya literatüründe yalnız 23 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 24 beklenirdi. Ortak bağlantılar: formal verification, proof search, logic programming. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "abstract interpretation",
+     "n_a": 7409,
+     "n_c": 6199,
+     "observed": 24,
+     "path_predicted": 21.9,
+     "gap_ratio": 0.92,
+     "expected": 0.15,
+     "surprise": 0.046,
+     "path_score": 0.00296,
+     "via": [
+      "formal verification",
+      "logic programming",
+      "proof assistants",
+      "program verification",
+      "theorem proving"
+     ],
+     "artifact_risk": null,
+     "question": "'automated theorem proving' ile 'abstract interpretation' dünya literatüründe yalnız 24 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 22 beklenirdi. Ortak bağlantılar: formal verification, logic programming, proof assistants. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "seL4",
+     "n_a": 7409,
+     "n_c": 2484,
+     "observed": 0,
+     "path_predicted": 71.6,
+     "gap_ratio": 72.63,
+     "expected": 0.06,
+     "surprise": 1.062,
+     "path_score": 0.00967,
+     "via": [
+      "formal verification",
+      "theorem proving"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'automated theorem proving' ile 'seL4' dünya literatüründe yalnız 0 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 72 beklenirdi. Ortak bağlantılar: formal verification, theorem proving. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "SV-COMP",
+     "n_a": 7409,
+     "n_c": 1316,
+     "observed": 1,
+     "path_predicted": 33.7,
+     "gap_ratio": 17.37,
+     "expected": 0.03,
+     "surprise": 0.516,
+     "path_score": 0.00455,
+     "via": [
+      "formal verification",
+      "theorem proving"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'automated theorem proving' ile 'SV-COMP' dünya literatüründe yalnız 1 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 34 beklenirdi. Ortak bağlantılar: formal verification, theorem proving. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "automated theorem proving",
+     "c": "CompCert",
+     "n_a": 7409,
+     "n_c": 2635,
+     "observed": 5,
+     "path_predicted": 73.1,
+     "gap_ratio": 12.34,
+     "expected": 0.07,
+     "surprise": 0.178,
+     "path_score": 0.00986,
+     "via": [
+      "formal verification",
+      "proof assistants",
+      "theorem proving"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'automated theorem proving' ile 'CompCert' dünya literatüründe yalnız 5 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 73 beklenirdi. Ortak bağlantılar: formal verification, proof assistants, theorem proving. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    }
+   ]
+  },
+  {
+   "seed": "quantum error correction",
+   "a": {
+    "id": "quantum-error-correction",
+    "name": "quantum error correction",
+    "n": 12303
+   },
+   "n_a": 10703,
+   "b": [
+    "quantum computing",
+    "fault-tolerant quantum computing",
+    "surface code",
+    "decoherence",
+    "fault tolerance",
+    "stabilizer codes",
+    "superconducting qubits",
+    "quantum error-correcting codes",
+    "quantum memory",
+    "quantum algorithms"
+   ],
+   "siblings": [
+    "topological error correction"
+   ],
+   "candidates": 902,
+   "gaps": [
+    {
+     "a": "quantum error correction",
+     "c": "blockchain",
+     "n_a": 10703,
+     "n_c": 177257,
+     "observed": 6,
+     "path_predicted": 41.1,
+     "gap_ratio": 6.02,
+     "expected": 6.37,
+     "surprise": 1.053,
+     "path_score": 0.00384,
+     "via": [
+      "quantum computing",
+      "fault tolerance"
+     ],
+     "artifact_risk": null,
+     "question": "'quantum error correction' ile 'blockchain' dünya literatüründe yalnız 6 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 41 beklenirdi. Ortak bağlantılar: quantum computing, fault tolerance. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "metinde doğrulandı",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "topological error correction"
+      ],
+      "n_text_a": 6637,
+      "co_text": 8,
+      "baseline_rate": 0.00694,
+      "rate_a": 0.00121,
+      "expected_text": 46.1,
+      "text_ratio": 5.23,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "quantum error correction",
+     "c": "measurement problem",
+     "n_a": 10703,
+     "n_c": 12332,
+     "observed": 14,
+     "path_predicted": 51.7,
+     "gap_ratio": 3.51,
+     "expected": 0.44,
+     "surprise": 0.096,
+     "path_score": 0.00483,
+     "via": [
+      "decoherence"
+     ],
+     "artifact_risk": null,
+     "question": "'quantum error correction' ile 'measurement problem' dünya literatüründe yalnız 14 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 52 beklenirdi. Ortak bağlantılar: decoherence. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "topological error correction"
+      ],
+      "n_text_a": 6637,
+      "co_text": 10,
+      "baseline_rate": 0.0,
+      "rate_a": 0.00151,
+      "expected_text": 0.0,
+      "text_ratio": 0.09,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "quantum error correction",
+     "c": "Josephson junctions",
+     "n_a": 10703,
+     "n_c": 18043,
+     "observed": 33,
+     "path_predicted": 97.8,
+     "gap_ratio": 2.91,
+     "expected": 0.65,
+     "surprise": 0.048,
+     "path_score": 0.00914,
+     "via": [
+      "quantum computing",
+      "fault-tolerant quantum computing",
+      "decoherence",
+      "superconducting qubits"
+     ],
+     "artifact_risk": null,
+     "question": "'quantum error correction' ile 'Josephson junctions' dünya literatüründe yalnız 33 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 98 beklenirdi. Ortak bağlantılar: quantum computing, fault-tolerant quantum computing, decoherence. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "topological error correction"
+      ],
+      "n_text_a": 6637,
+      "co_text": 47,
+      "baseline_rate": 0.0,
+      "rate_a": 0.00708,
+      "expected_text": 0.0,
+      "text_ratio": 0.02,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "quantum error correction",
+     "c": "self-orthogonal codes",
+     "n_a": 10703,
+     "n_c": 712,
+     "observed": 17,
+     "path_predicted": 37.1,
+     "gap_ratio": 2.12,
+     "expected": 0.03,
+     "surprise": 0.057,
+     "path_score": 0.00347,
+     "via": [
+      "stabilizer codes",
+      "quantum error-correcting codes"
+     ],
+     "artifact_risk": null,
+     "question": "'quantum error correction' ile 'self-orthogonal codes' dünya literatüründe yalnız 17 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 37 beklenirdi. Ortak bağlantılar: stabilizer codes, quantum error-correcting codes. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "topological error correction"
+      ],
+      "n_text_a": 6637,
+      "co_text": 10,
+      "baseline_rate": 0.0,
+      "rate_a": 0.00151,
+      "expected_text": 0.0,
+      "text_ratio": 0.09,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "quantum error correction",
+     "c": "two-level system",
+     "n_a": 10703,
+     "n_c": 10434,
+     "observed": 20,
+     "path_predicted": 43.0,
+     "gap_ratio": 2.1,
+     "expected": 0.38,
+     "surprise": 0.065,
+     "path_score": 0.00402,
+     "via": [
+      "quantum computing",
+      "decoherence",
+      "superconducting qubits",
+      "quantum memory"
+     ],
+     "artifact_risk": null,
+     "question": "'quantum error correction' ile 'two-level system' dünya literatüründe yalnız 20 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 43 beklenirdi. Ortak bağlantılar: quantum computing, decoherence, superconducting qubits. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "topological error correction"
+      ],
+      "n_text_a": 6637,
+      "co_text": 29,
+      "baseline_rate": 0.0,
+      "rate_a": 0.00437,
+      "expected_text": 0.0,
+      "text_ratio": 0.03,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "quantum error correction",
+     "c": "code parameters",
+     "n_a": 10703,
+     "n_c": 1108,
+     "observed": 21,
+     "path_predicted": 44.4,
+     "gap_ratio": 2.06,
+     "expected": 0.04,
+     "surprise": 0.047,
+     "path_score": 0.00415,
+     "via": [
+      "stabilizer codes",
+      "quantum error-correcting codes"
+     ],
+     "artifact_risk": null,
+     "question": "'quantum error correction' ile 'code parameters' dünya literatüründe yalnız 21 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 44 beklenirdi. Ortak bağlantılar: stabilizer codes, quantum error-correcting codes. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "quantum error correction",
+     "c": "machine learning",
+     "n_a": 10703,
+     "n_c": 311343,
+     "observed": 21,
+     "path_predicted": 36.8,
+     "gap_ratio": 1.72,
+     "expected": 11.19,
+     "surprise": 0.554,
+     "path_score": 0.00343,
+     "via": [
+      "quantum computing",
+      "quantum algorithms"
+     ],
+     "artifact_risk": null,
+     "question": "'quantum error correction' ile 'machine learning' dünya literatüründe yalnız 21 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 37 beklenirdi. Ortak bağlantılar: quantum computing, quantum algorithms. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "quantum error correction",
+     "c": "diamond",
+     "n_a": 10703,
+     "n_c": 28297,
+     "observed": 23,
+     "path_predicted": 37.7,
+     "gap_ratio": 1.61,
+     "expected": 1.02,
+     "surprise": 0.084,
+     "path_score": 0.00352,
+     "via": [
+      "quantum computing",
+      "decoherence",
+      "quantum memory"
+     ],
+     "artifact_risk": null,
+     "question": "'quantum error correction' ile 'diamond' dünya literatüründe yalnız 23 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 38 beklenirdi. Ortak bağlantılar: quantum computing, decoherence, quantum memory. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "quantum error correction",
+     "c": "nitrogen-vacancy centers",
+     "n_a": 10703,
+     "n_c": 11474,
+     "observed": 39,
+     "path_predicted": 59.3,
+     "gap_ratio": 1.51,
+     "expected": 0.41,
+     "surprise": 0.035,
+     "path_score": 0.00554,
+     "via": [
+      "quantum computing",
+      "fault-tolerant quantum computing",
+      "decoherence",
+      "superconducting qubits",
+      "quantum memory"
+     ],
+     "artifact_risk": null,
+     "question": "'quantum error correction' ile 'nitrogen-vacancy centers' dünya literatüründe yalnız 39 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 59 beklenirdi. Ortak bağlantılar: quantum computing, fault-tolerant quantum computing, decoherence. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "quantum error correction",
+     "c": "Berry phase",
+     "n_a": 10703,
+     "n_c": 13549,
+     "observed": 35,
+     "path_predicted": 41.6,
+     "gap_ratio": 1.18,
+     "expected": 0.49,
+     "surprise": 0.041,
+     "path_score": 0.00389,
+     "via": [
+      "quantum computing",
+      "fault-tolerant quantum computing",
+      "decoherence",
+      "superconducting qubits",
+      "quantum memory"
+     ],
+     "artifact_risk": null,
+     "question": "'quantum error correction' ile 'Berry phase' dünya literatüründe yalnız 35 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 42 beklenirdi. Ortak bağlantılar: quantum computing, fault-tolerant quantum computing, decoherence. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "quantum error correction",
+     "c": "combinatorial optimization",
+     "n_a": 10703,
+     "n_c": 83625,
+     "observed": 33,
+     "path_predicted": 38.6,
+     "gap_ratio": 1.17,
+     "expected": 3.01,
+     "surprise": 0.118,
+     "path_score": 0.00361,
+     "via": [
+      "quantum computing",
+      "fault-tolerant quantum computing",
+      "quantum algorithms"
+     ],
+     "artifact_risk": null,
+     "question": "'quantum error correction' ile 'combinatorial optimization' dünya literatüründe yalnız 33 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 39 beklenirdi. Ortak bağlantılar: quantum computing, fault-tolerant quantum computing, quantum algorithms. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "quantum error correction",
+     "c": "topological quantum error correction",
+     "n_a": 10703,
+     "n_c": 617,
+     "observed": 40,
+     "path_predicted": 96.3,
+     "gap_ratio": 2.37,
+     "expected": 0.02,
+     "surprise": 0.025,
+     "path_score": 0.00899,
+     "via": [
+      "fault-tolerant quantum computing",
+      "surface code",
+      "stabilizer codes",
+      "quantum error-correcting codes"
+     ],
+     "artifact_risk": "ortak kök (correction, error, quantum): kardeş/eş anlamlı kavram olabilir",
+     "question": "'quantum error correction' ile 'topological quantum error correction' dünya literatüründe yalnız 40 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 96 beklenirdi. Ortak bağlantılar: fault-tolerant quantum computing, surface code, stabilizer codes. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "quantum error correction",
+     "c": "quantum-to-classical transition",
+     "n_a": 10703,
+     "n_c": 5465,
+     "observed": 25,
+     "path_predicted": 48.8,
+     "gap_ratio": 1.92,
+     "expected": 0.2,
+     "surprise": 0.046,
+     "path_score": 0.00456,
+     "via": [
+      "decoherence",
+      "superconducting qubits"
+     ],
+     "artifact_risk": "ortak kök (quantum): kardeş/eş anlamlı kavram olabilir",
+     "question": "'quantum error correction' ile 'quantum-to-classical transition' dünya literatüründe yalnız 25 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 49 beklenirdi. Ortak bağlantılar: decoherence, superconducting qubits. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "quantum error correction",
+     "c": "quantum dots",
+     "n_a": 10703,
+     "n_c": 59821,
+     "observed": 39,
+     "path_predicted": 56.6,
+     "gap_ratio": 1.44,
+     "expected": 2.15,
+     "surprise": 0.079,
+     "path_score": 0.00529,
+     "via": [
+      "quantum computing",
+      "fault-tolerant quantum computing",
+      "surface code",
+      "decoherence",
+      "superconducting qubits"
+     ],
+     "artifact_risk": "ortak kök (quantum): kardeş/eş anlamlı kavram olabilir",
+     "question": "'quantum error correction' ile 'quantum dots' dünya literatüründe yalnız 39 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 57 beklenirdi. Ortak bağlantılar: quantum computing, fault-tolerant quantum computing, surface code. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "quantum error correction",
+     "c": "quantum chemistry",
+     "n_a": 10703,
+     "n_c": 10748,
+     "observed": 36,
+     "path_predicted": 49.4,
+     "gap_ratio": 1.36,
+     "expected": 0.39,
+     "surprise": 0.037,
+     "path_score": 0.00461,
+     "via": [
+      "quantum computing",
+      "fault-tolerant quantum computing",
+      "surface code",
+      "quantum algorithms"
+     ],
+     "artifact_risk": "ortak kök (quantum): kardeş/eş anlamlı kavram olabilir",
+     "question": "'quantum error correction' ile 'quantum chemistry' dünya literatüründe yalnız 36 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 49 beklenirdi. Ortak bağlantılar: quantum computing, fault-tolerant quantum computing, surface code. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    }
+   ]
+  },
+  {
+   "seed": "CRISPR",
+   "a": {
+    "id": "crispr",
+    "name": "CRISPR",
+    "n": 5922
+   },
+   "n_a": 5145,
+   "b": [
+    "genome editing",
+    "gene therapy",
+    "bioethics",
+    "TALEN",
+    "genetic engineering",
+    "RNA interference",
+    "synthetic biology",
+    "artificial intelligence",
+    "zinc finger nucleases",
+    "germline editing"
+   ],
+   "siblings": [],
+   "candidates": 998,
+   "gaps": [
+    {
+     "a": "CRISPR",
+     "c": "non-homologous end joining",
+     "n_a": 5145,
+     "n_c": 12112,
+     "observed": 21,
+     "path_predicted": 60.1,
+     "gap_ratio": 2.78,
+     "expected": 0.21,
+     "surprise": 0.055,
+     "path_score": 0.01167,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "zinc finger nucleases",
+      "germline editing"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'non-homologous end joining' dünya literatüründe yalnız 21 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 60 beklenirdi. Ortak bağlantılar: genome editing, TALEN, zinc finger nucleases. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "aday (yalnız ara-kavram tabanı)",
+      "basis": "ara kavramlar (iyimser)",
+      "baseline_terms": [
+       "genome editing",
+       "TALEN",
+       "zinc finger nucleases"
+      ],
+      "n_text_a": 125187,
+      "co_text": 1318,
+      "baseline_rate": 0.033,
+      "rate_a": 0.01053,
+      "expected_text": 4130.8,
+      "text_ratio": 3.13,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "CRISPR",
+     "c": "targeted mutagenesis",
+     "n_a": 5145,
+     "n_c": 1902,
+     "observed": 14,
+     "path_predicted": 35.3,
+     "gap_ratio": 2.42,
+     "expected": 0.03,
+     "surprise": 0.069,
+     "path_score": 0.00686,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "zinc finger nucleases"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'targeted mutagenesis' dünya literatüründe yalnız 14 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 35 beklenirdi. Ortak bağlantılar: genome editing, TALEN, zinc finger nucleases. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "aday (yalnız ara-kavram tabanı)",
+      "basis": "ara kavramlar (iyimser)",
+      "baseline_terms": [
+       "genome editing",
+       "TALEN",
+       "zinc finger nucleases"
+      ],
+      "n_text_a": 125187,
+      "co_text": 1043,
+      "baseline_rate": 0.0251,
+      "rate_a": 0.00833,
+      "expected_text": 3142.1,
+      "text_ratio": 3.01,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "CRISPR",
+     "c": "wheat",
+     "n_a": 5145,
+     "n_c": 474180,
+     "observed": 10,
+     "path_predicted": 29.8,
+     "gap_ratio": 2.8,
+     "expected": 8.2,
+     "surprise": 0.836,
+     "path_score": 0.00579,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "genetic engineering",
+      "RNA interference",
+      "zinc finger nucleases"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'wheat' dünya literatüründe yalnız 10 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 30 beklenirdi. Ortak bağlantılar: genome editing, TALEN, genetic engineering. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "zayıf (anlamlı değil)",
+      "basis": "ara kavramlar (iyimser)",
+      "baseline_terms": [
+       "genome editing",
+       "TALEN",
+       "genetic engineering"
+      ],
+      "n_text_a": 125187,
+      "co_text": 1287,
+      "baseline_rate": 0.01806,
+      "rate_a": 0.01028,
+      "expected_text": 2260.5,
+      "text_ratio": 1.76,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "CRISPR",
+     "c": "rice",
+     "n_a": 5145,
+     "n_c": 416708,
+     "observed": 20,
+     "path_predicted": 45.9,
+     "gap_ratio": 2.23,
+     "expected": 7.2,
+     "surprise": 0.391,
+     "path_score": 0.00892,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "genetic engineering",
+      "RNA interference",
+      "zinc finger nucleases"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'rice' dünya literatüründe yalnız 20 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 46 beklenirdi. Ortak bağlantılar: genome editing, TALEN, genetic engineering. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "zayıf (anlamlı değil)",
+      "basis": "ara kavramlar (iyimser)",
+      "baseline_terms": [
+       "genome editing",
+       "TALEN",
+       "genetic engineering"
+      ],
+      "n_text_a": 125187,
+      "co_text": 3202,
+      "baseline_rate": 0.03303,
+      "rate_a": 0.02558,
+      "expected_text": 4135.2,
+      "text_ratio": 1.29,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "CRISPR",
+     "c": "hematopoietic stem cells",
+     "n_a": 5145,
+     "n_c": 55117,
+     "observed": 14,
+     "path_predicted": 30.4,
+     "gap_ratio": 2.1,
+     "expected": 0.95,
+     "surprise": 0.13,
+     "path_score": 0.00592,
+     "via": [
+      "genome editing",
+      "gene therapy",
+      "TALEN",
+      "zinc finger nucleases"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'hematopoietic stem cells' dünya literatüründe yalnız 14 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 30 beklenirdi. Ortak bağlantılar: genome editing, gene therapy, TALEN. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "zayıf (anlamlı değil)",
+      "basis": "ara kavramlar (iyimser)",
+      "baseline_terms": [
+       "genome editing",
+       "gene therapy",
+       "TALEN"
+      ],
+      "n_text_a": 125187,
+      "co_text": 1336,
+      "baseline_rate": 0.02066,
+      "rate_a": 0.01067,
+      "expected_text": 2586.7,
+      "text_ratio": 1.94,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "CRISPR",
+     "c": "lentiviral vectors",
+     "n_a": 5145,
+     "n_c": 13830,
+     "observed": 15,
+     "path_predicted": 32.1,
+     "gap_ratio": 2.07,
+     "expected": 0.24,
+     "surprise": 0.077,
+     "path_score": 0.00624,
+     "via": [
+      "genome editing",
+      "gene therapy",
+      "TALEN",
+      "RNA interference",
+      "zinc finger nucleases"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'lentiviral vectors' dünya literatüründe yalnız 15 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 32 beklenirdi. Ortak bağlantılar: genome editing, gene therapy, TALEN. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "human dignity",
+     "n_a": 5145,
+     "n_c": 139587,
+     "observed": 16,
+     "path_predicted": 31.6,
+     "gap_ratio": 1.92,
+     "expected": 2.41,
+     "surprise": 0.201,
+     "path_score": 0.00614,
+     "via": [
+      "bioethics",
+      "genetic engineering",
+      "artificial intelligence",
+      "germline editing"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'human dignity' dünya literatüründe yalnız 16 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 32 beklenirdi. Ortak bağlantılar: bioethics, genetic engineering, artificial intelligence. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "meganucleases",
+     "n_a": 5145,
+     "n_c": 437,
+     "observed": 20,
+     "path_predicted": 38.6,
+     "gap_ratio": 1.89,
+     "expected": 0.01,
+     "surprise": 0.048,
+     "path_score": 0.0075,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "zinc finger nucleases"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'meganucleases' dünya literatüründe yalnız 20 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 39 beklenirdi. Ortak bağlantılar: genome editing, TALEN, zinc finger nucleases. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "transgenic plants",
+     "n_a": 5145,
+     "n_c": 38342,
+     "observed": 21,
+     "path_predicted": 39.7,
+     "gap_ratio": 1.85,
+     "expected": 0.66,
+     "surprise": 0.076,
+     "path_score": 0.00772,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "genetic engineering",
+      "RNA interference",
+      "zinc finger nucleases"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'transgenic plants' dünya literatüründe yalnız 21 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 40 beklenirdi. Ortak bağlantılar: genome editing, TALEN, genetic engineering. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "assisted reproduction",
+     "n_a": 5145,
+     "n_c": 106358,
+     "observed": 17,
+     "path_predicted": 26.1,
+     "gap_ratio": 1.51,
+     "expected": 1.84,
+     "surprise": 0.158,
+     "path_score": 0.00507,
+     "via": [
+      "bioethics",
+      "genetic engineering",
+      "germline editing"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'assisted reproduction' dünya literatüründe yalnız 17 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 26 beklenirdi. Ortak bağlantılar: bioethics, genetic engineering, germline editing. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "beta-thalassemia",
+     "n_a": 5145,
+     "n_c": 17682,
+     "observed": 17,
+     "path_predicted": 26.0,
+     "gap_ratio": 1.5,
+     "expected": 0.31,
+     "surprise": 0.073,
+     "path_score": 0.00505,
+     "via": [
+      "genome editing",
+      "gene therapy",
+      "TALEN",
+      "zinc finger nucleases",
+      "germline editing"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'beta-thalassemia' dünya literatüründe yalnız 17 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 26 beklenirdi. Ortak bağlantılar: genome editing, gene therapy, TALEN. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "zebrafish",
+     "n_a": 5145,
+     "n_c": 56117,
+     "observed": 19,
+     "path_predicted": 27.1,
+     "gap_ratio": 1.4,
+     "expected": 0.97,
+     "surprise": 0.098,
+     "path_score": 0.00526,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "zinc finger nucleases",
+      "germline editing"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'zebrafish' dünya literatüründe yalnız 19 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 27 beklenirdi. Ortak bağlantılar: genome editing, TALEN, zinc finger nucleases. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "cystic fibrosis",
+     "n_a": 5145,
+     "n_c": 94632,
+     "observed": 19,
+     "path_predicted": 25.8,
+     "gap_ratio": 1.34,
+     "expected": 1.64,
+     "surprise": 0.132,
+     "path_score": 0.00501,
+     "via": [
+      "genome editing",
+      "gene therapy",
+      "TALEN",
+      "zinc finger nucleases",
+      "germline editing"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'cystic fibrosis' dünya literatüründe yalnız 19 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 26 beklenirdi. Ortak bağlantılar: genome editing, gene therapy, TALEN. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "DNA double-strand breaks",
+     "n_a": 5145,
+     "n_c": 24868,
+     "observed": 15,
+     "path_predicted": 56.3,
+     "gap_ratio": 3.58,
+     "expected": 0.43,
+     "surprise": 0.089,
+     "path_score": 0.01095,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "zinc finger nucleases",
+      "germline editing"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'CRISPR' ile 'DNA double-strand breaks' dünya literatüründe yalnız 15 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 56 beklenirdi. Ortak bağlantılar: genome editing, TALEN, zinc finger nucleases. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "CRISPR/Cas12a",
+     "n_a": 5145,
+     "n_c": 5742,
+     "observed": 18,
+     "path_predicted": 36.8,
+     "gap_ratio": 1.99,
+     "expected": 0.1,
+     "surprise": 0.058,
+     "path_score": 0.00715,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "zinc finger nucleases",
+      "germline editing"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'CRISPR' ile 'CRISPR/Cas12a' dünya literatüründe yalnız 18 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 37 beklenirdi. Ortak bağlantılar: genome editing, TALEN, zinc finger nucleases. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    }
+   ]
+  },
+  {
+   "seed": "perovskite solar cells",
+   "a": {
+    "id": "perovskite-solar-cells",
+    "name": "perovskite solar cells",
+    "n": 45446
+   },
+   "n_a": 42103,
+   "b": [
+    "power conversion efficiency",
+    "device stability",
+    "methylammonium lead iodide",
+    "electron transport layer",
+    "hole transport layer",
+    "defect passivation",
+    "open-circuit voltage",
+    "hole transport materials",
+    "organic-inorganic hybrid perovskites",
+    "nonradiative recombination"
+   ],
+   "siblings": [
+    "organic solar cells",
+    "dye-sensitized solar cells",
+    "tandem solar cells"
+   ],
+   "candidates": 531,
+   "gaps": [
+    {
+     "a": "perovskite solar cells",
+     "c": "non-fullerene acceptors",
+     "n_a": 42103,
+     "n_c": 6156,
+     "observed": 64,
+     "path_predicted": 881.9,
+     "gap_ratio": 13.58,
+     "expected": 0.87,
+     "surprise": 0.029,
+     "path_score": 0.02095,
+     "via": [
+      "power conversion efficiency",
+      "device stability",
+      "electron transport layer",
+      "hole transport layer",
+      "open-circuit voltage"
+     ],
+     "artifact_risk": null,
+     "question": "'perovskite solar cells' ile 'non-fullerene acceptors' dünya literatüründe yalnız 64 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 882 beklenirdi. Ortak bağlantılar: power conversion efficiency, device stability, electron transport layer. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "metinde doğrulandı",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "organic solar cells",
+       "dye-sensitized solar cells",
+       "tandem solar cells"
+      ],
+      "n_text_a": 46566,
+      "co_text": 103,
+      "baseline_rate": 0.02829,
+      "rate_a": 0.00221,
+      "expected_text": 1317.2,
+      "text_ratio": 12.67,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "perovskite solar cells",
+     "c": "organic light-emitting diodes",
+     "n_a": 42103,
+     "n_c": 40211,
+     "observed": 114,
+     "path_predicted": 1322.7,
+     "gap_ratio": 11.51,
+     "expected": 5.69,
+     "surprise": 0.058,
+     "path_score": 0.03141,
+     "via": [
+      "device stability",
+      "electron transport layer",
+      "hole transport layer",
+      "hole transport materials"
+     ],
+     "artifact_risk": null,
+     "question": "'perovskite solar cells' ile 'organic light-emitting diodes' dünya literatüründe yalnız 114 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 1323 beklenirdi. Ortak bağlantılar: device stability, electron transport layer, hole transport layer. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "metinde doğrulandı",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "organic solar cells",
+       "dye-sensitized solar cells",
+       "tandem solar cells"
+      ],
+      "n_text_a": 46566,
+      "co_text": 93,
+      "baseline_rate": 0.0091,
+      "rate_a": 0.002,
+      "expected_text": 423.7,
+      "text_ratio": 4.52,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "perovskite solar cells",
+     "c": "bulk heterojunction",
+     "n_a": 42103,
+     "n_c": 8182,
+     "observed": 109,
+     "path_predicted": 971.5,
+     "gap_ratio": 8.84,
+     "expected": 1.16,
+     "surprise": 0.02,
+     "path_score": 0.02307,
+     "via": [
+      "power conversion efficiency",
+      "device stability",
+      "electron transport layer",
+      "hole transport layer",
+      "open-circuit voltage"
+     ],
+     "artifact_risk": null,
+     "question": "'perovskite solar cells' ile 'bulk heterojunction' dünya literatüründe yalnız 109 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 971 beklenirdi. Ortak bağlantılar: power conversion efficiency, device stability, electron transport layer. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "metinde doğrulandı",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "organic solar cells",
+       "dye-sensitized solar cells",
+       "tandem solar cells"
+      ],
+      "n_text_a": 46566,
+      "co_text": 262,
+      "baseline_rate": 0.06884,
+      "rate_a": 0.00563,
+      "expected_text": 3205.6,
+      "text_ratio": 12.19,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "perovskite solar cells",
+     "c": "conjugated polymers",
+     "n_a": 42103,
+     "n_c": 34810,
+     "observed": 103,
+     "path_predicted": 418.4,
+     "gap_ratio": 4.03,
+     "expected": 4.92,
+     "surprise": 0.057,
+     "path_score": 0.00994,
+     "via": [
+      "power conversion efficiency",
+      "device stability",
+      "electron transport layer",
+      "hole transport layer",
+      "open-circuit voltage"
+     ],
+     "artifact_risk": null,
+     "question": "'perovskite solar cells' ile 'conjugated polymers' dünya literatüründe yalnız 103 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 418 beklenirdi. Ortak bağlantılar: power conversion efficiency, device stability, electron transport layer. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "metinde doğrulandı",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "organic solar cells",
+       "dye-sensitized solar cells",
+       "tandem solar cells"
+      ],
+      "n_text_a": 46566,
+      "co_text": 243,
+      "baseline_rate": 0.02235,
+      "rate_a": 0.00522,
+      "expected_text": 1040.7,
+      "text_ratio": 4.27,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "perovskite solar cells",
+     "c": "electroluminescence",
+     "n_a": 42103,
+     "n_c": 22078,
+     "observed": 104,
+     "path_predicted": 340.0,
+     "gap_ratio": 3.25,
+     "expected": 3.12,
+     "surprise": 0.039,
+     "path_score": 0.00808,
+     "via": [
+      "device stability",
+      "electron transport layer",
+      "hole transport layer",
+      "hole transport materials",
+      "organic-inorganic hybrid perovskites"
+     ],
+     "artifact_risk": null,
+     "question": "'perovskite solar cells' ile 'electroluminescence' dünya literatüründe yalnız 104 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 340 beklenirdi. Ortak bağlantılar: device stability, electron transport layer, hole transport layer. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "zayıf (anlamlı değil)",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "organic solar cells",
+       "dye-sensitized solar cells",
+       "tandem solar cells"
+      ],
+      "n_text_a": 46566,
+      "co_text": 203,
+      "baseline_rate": 0.00579,
+      "rate_a": 0.00436,
+      "expected_text": 269.8,
+      "text_ratio": 1.33,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "perovskite solar cells",
+     "c": "exciton dissociation",
+     "n_a": 42103,
+     "n_c": 5844,
+     "observed": 121,
+     "path_predicted": 384.3,
+     "gap_ratio": 3.16,
+     "expected": 0.83,
+     "surprise": 0.015,
+     "path_score": 0.00913,
+     "via": [
+      "power conversion efficiency",
+      "device stability",
+      "open-circuit voltage",
+      "nonradiative recombination"
+     ],
+     "artifact_risk": null,
+     "question": "'perovskite solar cells' ile 'exciton dissociation' dünya literatüründe yalnız 121 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 384 beklenirdi. Ortak bağlantılar: power conversion efficiency, device stability, open-circuit voltage. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "perovskite solar cells",
+     "c": "phase separation",
+     "n_a": 42103,
+     "n_c": 79500,
+     "observed": 107,
+     "path_predicted": 335.7,
+     "gap_ratio": 3.12,
+     "expected": 11.24,
+     "surprise": 0.113,
+     "path_score": 0.00797,
+     "via": [
+      "power conversion efficiency",
+      "device stability",
+      "open-circuit voltage"
+     ],
+     "artifact_risk": null,
+     "question": "'perovskite solar cells' ile 'phase separation' dünya literatüründe yalnız 107 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 336 beklenirdi. Ortak bağlantılar: power conversion efficiency, device stability, open-circuit voltage. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "perovskite solar cells",
+     "c": "short-circuit current",
+     "n_a": 42103,
+     "n_c": 22995,
+     "observed": 209,
+     "path_predicted": 644.8,
+     "gap_ratio": 3.08,
+     "expected": 3.25,
+     "surprise": 0.02,
+     "path_score": 0.01531,
+     "via": [
+      "power conversion efficiency",
+      "hole transport layer",
+      "open-circuit voltage"
+     ],
+     "artifact_risk": null,
+     "question": "'perovskite solar cells' ile 'short-circuit current' dünya literatüründe yalnız 209 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 645 beklenirdi. Ortak bağlantılar: power conversion efficiency, hole transport layer, open-circuit voltage. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "perovskite solar cells",
+     "c": "electron mobility",
+     "n_a": 42103,
+     "n_c": 21943,
+     "observed": 213,
+     "path_predicted": 349.3,
+     "gap_ratio": 1.64,
+     "expected": 3.1,
+     "surprise": 0.019,
+     "path_score": 0.0083,
+     "via": [
+      "power conversion efficiency",
+      "device stability",
+      "electron transport layer",
+      "defect passivation"
+     ],
+     "artifact_risk": null,
+     "question": "'perovskite solar cells' ile 'electron mobility' dünya literatüründe yalnız 213 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 349 beklenirdi. Ortak bağlantılar: power conversion efficiency, device stability, electron transport layer. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "perovskite solar cells",
+     "c": "P3HT:PCBM",
+     "n_a": 42103,
+     "n_c": 3219,
+     "observed": 9,
+     "path_predicted": 448.0,
+     "gap_ratio": 44.9,
+     "expected": 0.46,
+     "surprise": 0.146,
+     "path_score": 0.01064,
+     "via": [
+      "power conversion efficiency",
+      "device stability",
+      "electron transport layer",
+      "hole transport layer",
+      "open-circuit voltage"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'perovskite solar cells' ile 'P3HT:PCBM' dünya literatüründe yalnız 9 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 448 beklenirdi. Ortak bağlantılar: power conversion efficiency, device stability, electron transport layer. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "perovskite solar cells",
+     "c": "all-inorganic perovskite solar cells",
+     "n_a": 42103,
+     "n_c": 1205,
+     "observed": 22,
+     "path_predicted": 415.8,
+     "gap_ratio": 18.12,
+     "expected": 0.17,
+     "surprise": 0.051,
+     "path_score": 0.00988,
+     "via": [
+      "power conversion efficiency",
+      "device stability",
+      "electron transport layer",
+      "hole transport layer",
+      "defect passivation"
+     ],
+     "artifact_risk": "ortak kök (cells, perovskite, solar): kardeş/eş anlamlı kavram olabilir",
+     "question": "'perovskite solar cells' ile 'all-inorganic perovskite solar cells' dünya literatüründe yalnız 22 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 416 beklenirdi. Ortak bağlantılar: power conversion efficiency, device stability, electron transport layer. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "perovskite solar cells",
+     "c": "lead-free perovskite solar cells",
+     "n_a": 42103,
+     "n_c": 1604,
+     "observed": 46,
+     "path_predicted": 539.4,
+     "gap_ratio": 11.5,
+     "expected": 0.23,
+     "surprise": 0.026,
+     "path_score": 0.01281,
+     "via": [
+      "power conversion efficiency",
+      "device stability",
+      "electron transport layer",
+      "hole transport layer",
+      "open-circuit voltage"
+     ],
+     "artifact_risk": "ortak kök (cells, perovskite, solar): kardeş/eş anlamlı kavram olabilir",
+     "question": "'perovskite solar cells' ile 'lead-free perovskite solar cells' dünya literatüründe yalnız 46 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 539 beklenirdi. Ortak bağlantılar: power conversion efficiency, device stability, electron transport layer. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "perovskite solar cells",
+     "c": "PC71BM",
+     "n_a": 42103,
+     "n_c": 2820,
+     "observed": 36,
+     "path_predicted": 400.9,
+     "gap_ratio": 10.86,
+     "expected": 0.4,
+     "surprise": 0.038,
+     "path_score": 0.00952,
+     "via": [
+      "power conversion efficiency",
+      "electron transport layer",
+      "open-circuit voltage"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'perovskite solar cells' ile 'PC71BM' dünya literatüründe yalnız 36 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 401 beklenirdi. Ortak bağlantılar: power conversion efficiency, electron transport layer, open-circuit voltage. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "perovskite solar cells",
+     "c": "polymer solar cells",
+     "n_a": 42103,
+     "n_c": 8779,
+     "observed": 112,
+     "path_predicted": 1212.6,
+     "gap_ratio": 10.74,
+     "expected": 1.24,
+     "surprise": 0.02,
+     "path_score": 0.0288,
+     "via": [
+      "power conversion efficiency",
+      "device stability",
+      "electron transport layer",
+      "hole transport layer",
+      "open-circuit voltage"
+     ],
+     "artifact_risk": "ortak kök (cells, solar): kardeş/eş anlamlı kavram olabilir",
+     "question": "'perovskite solar cells' ile 'polymer solar cells' dünya literatüründe yalnız 112 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 1213 beklenirdi. Ortak bağlantılar: power conversion efficiency, device stability, electron transport layer. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "perovskite solar cells",
+     "c": "HOMO energy level",
+     "n_a": 42103,
+     "n_c": 3860,
+     "observed": 178,
+     "path_predicted": 332.8,
+     "gap_ratio": 1.86,
+     "expected": 0.55,
+     "surprise": 0.009,
+     "path_score": 0.0079,
+     "via": [
+      "power conversion efficiency",
+      "hole transport layer",
+      "open-circuit voltage",
+      "hole transport materials"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'perovskite solar cells' ile 'HOMO energy level' dünya literatüründe yalnız 178 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 333 beklenirdi. Ortak bağlantılar: power conversion efficiency, hole transport layer, open-circuit voltage. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    }
+   ]
+  },
+  {
+   "seed": "homomorphic encryption",
+   "a": {
+    "id": "homomorphic-encryption",
+    "name": "homomorphic encryption",
+    "n": 12285
+   },
+   "n_a": 11235,
+   "b": [
+    "federated learning",
+    "differential privacy",
+    "secure multi-party computation",
+    "data privacy",
+    "privacy-preserving machine learning",
+    "privacy preservation",
+    "blockchain",
+    "cloud security",
+    "Paillier cryptosystem",
+    "privacy-preserving computation"
+   ],
+   "siblings": [
+    "data encryption",
+    "hybrid encryption",
+    "ElGamal encryption"
+   ],
+   "candidates": 696,
+   "gaps": [
+    {
+     "a": "homomorphic encryption",
+     "c": "artificial intelligence",
+     "n_a": 11235,
+     "n_c": 572825,
+     "observed": 42,
+     "path_predicted": 306.4,
+     "gap_ratio": 7.15,
+     "expected": 21.62,
+     "surprise": 0.526,
+     "path_score": 0.02727,
+     "via": [
+      "federated learning",
+      "data privacy",
+      "privacy preservation",
+      "blockchain",
+      "cloud security"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'artificial intelligence' dünya literatüründe yalnız 42 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 306 beklenirdi. Ortak bağlantılar: federated learning, data privacy, privacy preservation. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "data encryption",
+       "hybrid encryption",
+       "ElGamal encryption"
+      ],
+      "n_text_a": 15997,
+      "co_text": 812,
+      "baseline_rate": 0.01828,
+      "rate_a": 0.05076,
+      "expected_text": 292.4,
+      "text_ratio": 0.36,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "algorithmic bias",
+     "n_a": 11235,
+     "n_c": 61424,
+     "observed": 36,
+     "path_predicted": 228.7,
+     "gap_ratio": 6.21,
+     "expected": 2.32,
+     "surprise": 0.09,
+     "path_score": 0.02035,
+     "via": [
+      "federated learning",
+      "differential privacy",
+      "data privacy",
+      "privacy preservation"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'algorithmic bias' dünya literatüründe yalnız 36 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 229 beklenirdi. Ortak bağlantılar: federated learning, differential privacy, data privacy. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "data encryption",
+       "hybrid encryption",
+       "ElGamal encryption"
+      ],
+      "n_text_a": 15997,
+      "co_text": 20,
+      "baseline_rate": 0.00025,
+      "rate_a": 0.00125,
+      "expected_text": 3.9,
+      "text_ratio": 0.24,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "transparency",
+     "n_a": 11235,
+     "n_c": 186098,
+     "observed": 13,
+     "path_predicted": 84.5,
+     "gap_ratio": 6.11,
+     "expected": 7.02,
+     "surprise": 0.573,
+     "path_score": 0.00752,
+     "via": [
+      "data privacy",
+      "privacy preservation",
+      "blockchain"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'transparency' dünya literatüründe yalnız 13 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 85 beklenirdi. Ortak bağlantılar: data privacy, privacy preservation, blockchain. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "data encryption",
+       "hybrid encryption",
+       "ElGamal encryption"
+      ],
+      "n_text_a": 15997,
+      "co_text": 416,
+      "baseline_rate": 0.01573,
+      "rate_a": 0.026,
+      "expected_text": 251.6,
+      "text_ratio": 0.61,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "machine learning",
+     "n_a": 11235,
+     "n_c": 311343,
+     "observed": 30,
+     "path_predicted": 155.9,
+     "gap_ratio": 5.06,
+     "expected": 11.75,
+     "surprise": 0.411,
+     "path_score": 0.01387,
+     "via": [
+      "federated learning",
+      "data privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation",
+      "blockchain"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'machine learning' dünya literatüründe yalnız 30 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 156 beklenirdi. Ortak bağlantılar: federated learning, data privacy, privacy-preserving machine learning. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "data encryption",
+       "hybrid encryption",
+       "ElGamal encryption"
+      ],
+      "n_text_a": 15997,
+      "co_text": 2407,
+      "baseline_rate": 0.02844,
+      "rate_a": 0.15047,
+      "expected_text": 455.0,
+      "text_ratio": 0.19,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "predictive analytics",
+     "n_a": 11235,
+     "n_c": 41341,
+     "observed": 17,
+     "path_predicted": 81.5,
+     "gap_ratio": 4.58,
+     "expected": 1.56,
+     "surprise": 0.142,
+     "path_score": 0.00725,
+     "via": [
+      "federated learning",
+      "data privacy",
+      "blockchain"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'predictive analytics' dünya literatüründe yalnız 17 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 81 beklenirdi. Ortak bağlantılar: federated learning, data privacy, blockchain. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "data encryption",
+       "hybrid encryption",
+       "ElGamal encryption"
+      ],
+      "n_text_a": 15997,
+      "co_text": 59,
+      "baseline_rate": 0.00142,
+      "rate_a": 0.00369,
+      "expected_text": 22.8,
+      "text_ratio": 0.4,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "class imbalance",
+     "n_a": 11235,
+     "n_c": 105464,
+     "observed": 32,
+     "path_predicted": 134.3,
+     "gap_ratio": 4.1,
+     "expected": 3.98,
+     "surprise": 0.151,
+     "path_score": 0.01195,
+     "via": [
+      "federated learning",
+      "differential privacy",
+      "data privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'class imbalance' dünya literatüründe yalnız 32 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 134 beklenirdi. Ortak bağlantılar: federated learning, differential privacy, data privacy. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "deep learning",
+     "n_a": 11235,
+     "n_c": 231571,
+     "observed": 40,
+     "path_predicted": 141.4,
+     "gap_ratio": 3.47,
+     "expected": 8.74,
+     "surprise": 0.238,
+     "path_score": 0.01258,
+     "via": [
+      "federated learning",
+      "data privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation",
+      "blockchain"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'deep learning' dünya literatüründe yalnız 40 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 141 beklenirdi. Ortak bağlantılar: federated learning, data privacy, privacy-preserving machine learning. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "digital twin",
+     "n_a": 11235,
+     "n_c": 100199,
+     "observed": 32,
+     "path_predicted": 106.8,
+     "gap_ratio": 3.27,
+     "expected": 3.78,
+     "surprise": 0.145,
+     "path_score": 0.00951,
+     "via": [
+      "federated learning",
+      "differential privacy",
+      "data privacy",
+      "privacy-preserving machine learning",
+      "blockchain"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'digital twin' dünya literatüründe yalnız 32 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 107 beklenirdi. Ortak bağlantılar: federated learning, differential privacy, data privacy. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "synthetic data generation",
+     "n_a": 11235,
+     "n_c": 21514,
+     "observed": 37,
+     "path_predicted": 92.0,
+     "gap_ratio": 2.45,
+     "expected": 0.81,
+     "surprise": 0.048,
+     "path_score": 0.00819,
+     "via": [
+      "federated learning",
+      "differential privacy",
+      "data privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'synthetic data generation' dünya literatüründe yalnız 37 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 92 beklenirdi. Ortak bağlantılar: federated learning, differential privacy, data privacy. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "knowledge distillation",
+     "n_a": 11235,
+     "n_c": 29265,
+     "observed": 34,
+     "path_predicted": 81.4,
+     "gap_ratio": 2.35,
+     "expected": 1.1,
+     "surprise": 0.06,
+     "path_score": 0.00724,
+     "via": [
+      "federated learning",
+      "differential privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'knowledge distillation' dünya literatüründe yalnız 34 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 81 beklenirdi. Ortak bağlantılar: federated learning, differential privacy, privacy-preserving machine learning. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "graph neural networks",
+     "n_a": 11235,
+     "n_c": 64716,
+     "observed": 45,
+     "path_predicted": 97.9,
+     "gap_ratio": 2.15,
+     "expected": 2.44,
+     "surprise": 0.075,
+     "path_score": 0.00871,
+     "via": [
+      "federated learning",
+      "differential privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation",
+      "privacy-preserving computation"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'graph neural networks' dünya literatüründe yalnız 45 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 98 beklenirdi. Ortak bağlantılar: federated learning, differential privacy, privacy-preserving machine learning. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "big data",
+     "n_a": 11235,
+     "n_c": 158019,
+     "observed": 54,
+     "path_predicted": 115.9,
+     "gap_ratio": 2.13,
+     "expected": 5.96,
+     "surprise": 0.127,
+     "path_score": 0.01032,
+     "via": [
+      "differential privacy",
+      "data privacy",
+      "privacy preservation",
+      "blockchain",
+      "cloud security"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'big data' dünya literatüründe yalnız 54 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 116 beklenirdi. Ortak bağlantılar: differential privacy, data privacy, privacy preservation. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "generative adversarial networks",
+     "n_a": 11235,
+     "n_c": 63386,
+     "observed": 46,
+     "path_predicted": 88.4,
+     "gap_ratio": 1.9,
+     "expected": 2.39,
+     "surprise": 0.072,
+     "path_score": 0.00787,
+     "via": [
+      "federated learning",
+      "differential privacy",
+      "data privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'generative adversarial networks' dünya literatüründe yalnız 46 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 88 beklenirdi. Ortak bağlantılar: federated learning, differential privacy, data privacy. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "AI ethics",
+     "n_a": 11235,
+     "n_c": 91077,
+     "observed": 21,
+     "path_predicted": 138.1,
+     "gap_ratio": 6.32,
+     "expected": 3.44,
+     "surprise": 0.202,
+     "path_score": 0.01229,
+     "via": [
+      "federated learning",
+      "data privacy",
+      "privacy preservation"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'homomorphic encryption' ile 'AI ethics' dünya literatüründe yalnız 21 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 138 beklenirdi. Ortak bağlantılar: federated learning, data privacy, privacy preservation. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "edge AI",
+     "n_a": 11235,
+     "n_c": 11792,
+     "observed": 51,
+     "path_predicted": 92.8,
+     "gap_ratio": 1.8,
+     "expected": 0.45,
+     "surprise": 0.028,
+     "path_score": 0.00826,
+     "via": [
+      "federated learning",
+      "differential privacy",
+      "data privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'homomorphic encryption' ile 'edge AI' dünya literatüründe yalnız 51 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 93 beklenirdi. Ortak bağlantılar: federated learning, differential privacy, data privacy. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "requests": 18,
+ "store": {
+  "hits": 368,
+  "misses": 18,
+  "bytes": 534422
+ }
+}

@@ -14,6 +14,10 @@ class FakeOA:
     CO = {("alpha", "beta"): 400, ("beta", "gamma"): 600, ("alpha", "delta"): 50, ("beta", "delta"): 100,
           ("beta", "Sel4X"): 90, ("alpha", "gamma"): 0, ("alpha", "Sel4X"): 0}
 
+    # Başlık+özet sayımları: alpha–gamma metinde de seyrek (gerçek boşluk); B=beta için gamma oranı yüksek
+    TEXT = {("alpha",): 1000, ("beta",): 2000, ("alpha", "gamma"): 1, ("beta", "gamma"): 300,
+            ("Sel4X",): 0}
+
     def __init__(self):
         self.count = 0
 
@@ -35,6 +39,9 @@ class FakeOA:
                 for o in self.KW if o != k and self.co(k, o) > 0]}
         if not f:
             return {"meta": {"count": self.N}}
+        if "title_and_abstract.search" in f:
+            ts = tuple(sorted(x.split(":", 1)[1].strip('"') for x in f.split(",")))
+            return {"meta": {"count": self.TEXT.get(ts, 0)}}
         ks = [x.split("keywords/")[1] for x in f.split(",")]
         return {"meta": {"count": self.co(ks[0], ks[1])}}
 
@@ -119,3 +126,39 @@ def test_cli_gaps(lab_root, capsys, monkeypatch):
     assert cli.main(["--root", str(lab_root), "gaps", "--seed", "alpha"]) == 0
     out = capsys.readouterr().out
     assert "gamma" in out and "özel isim" in out
+
+
+def test_text_check_confirms_real_gap_and_rejects_artifact():
+    oa = gaps.OA(FakeOA())
+    # yalnız ara-kavram tabanı: güçlü olsa bile en fazla "aday"
+    only_b = gaps.text_check(oa, "alpha", "gamma", ["beta"])
+    assert only_b["verdict"] == "aday (yalnız ara-kavram tabanı)" and only_b["expected_text"] == 150.0
+    real = gaps.text_check(oa, "alpha", "gamma", ["x"], sibs=["beta"])  # kardeş tabanı → doğrulanabilir
+    assert real["verdict"] == "metinde doğrulandı" and real["basis"] == "kardeş kavramlar" and real["p_value"] < 0.01
+
+    class Artifact(FakeOA):
+        TEXT = {**FakeOA.TEXT, ("alpha", "gamma"): 140}  # metinde beklenen kadar geçiyor → etiket yapaylığı
+    art = gaps.text_check(gaps.OA(Artifact()), "alpha", "gamma", ["x"], sibs=["beta"])
+    assert art["verdict"] == "yapaylık: metinde boşluk yok"
+
+
+def test_mine_runs_text_check_on_top_gaps():
+    res = gaps.mine(gaps.OA(FakeOA()), "alpha", m=5, verify=5, min_n_c=10)
+    top = res["gaps"][0]
+    assert top["c"] == "gamma" and top["text_check"]["verdict"] == "aday (yalnız ara-kavram tabanı)"
+
+
+def test_poisson_cdf():
+    assert gaps.poisson_cdf(0, 10) == pytest.approx(4.54e-5, rel=1e-2)
+    assert gaps.poisson_cdf(5, 0) == 1.0
+    assert 0.04 < gaps.poisson_cdf(6, 11.85) < 0.06
+
+
+def test_siblings_share_head_noun():
+    names = {"lithium-ion batteries": 5.0, "sodium-ion batteries": 3.0, "cycling stability": 9.0,
+             "perovskite solar cells": 1.0, "zinc-ion batteries": 2.0, "lithium-sulfur batteries": 9.0}
+    assert gaps.siblings("lithium-sulfur batteries", names) == ["lithium-ion batteries", "sodium-ion batteries",
+                                                                 "zinc-ion batteries"]
+    assert gaps.siblings("CRISPR", names) == []
+    sub = {"fully homomorphic encryption": 9.0, "attribute-based encryption": 2.0}
+    assert gaps.siblings("homomorphic encryption", sub) == ["attribute-based encryption"]  # alt tür hariç

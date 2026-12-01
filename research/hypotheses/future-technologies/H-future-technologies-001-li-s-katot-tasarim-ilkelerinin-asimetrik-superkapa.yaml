@@ -1,8 +1,8 @@
 id: H-future-technologies-001
 project: future-technologies
 title: Li-S katot tasarim ilkelerinin asimetrik superkapasitor elektrotlarina aktarimi
-status: draft
-evidence_class: E
+status: rejected
+evidence_class: B
 problem: Lityum-kükürt (Li-S) batarya araştırması ile asimetrik süperkapasitör araştırması aynı ara kavramlarda
   (döngü kararlılığı, hız kapasitesi, katot malzemeleri) yoğunlaşıyor; ancak iki alan dünya literatüründe neredeyse
   hiç kesişmiyor.
@@ -23,12 +23,16 @@ success_criterion: 'Aşama 1 (bu laboratuvar): 5 kesişen çalışmanın okunup 
 experiment_method: Gözlenen 5 eserin özetleri istek dalıyla alınıp incelenir; 'lithium-sulfur capacitor' / 'sulfur
   cathode supercapacitor' eş anlamlılarıyla sayım tekrarlanır (etiketleme yapaylığı kontrolü).
 failure_modes:
+- 'GERÇEKLEŞTİ: etiket düzeyindeki boşluk metin düzeyinde yok — OpenAlex her esere az sayıda anahtar kelime atar.'
 - Boşluk anahtar kelime etiketlemesinden kaynaklanıyor olabilir (alan farklı terim kullanıyorsa).
 - Kükürt redoks kinetiği süperkapasitörün yüksek güç gereksinimine uymayabilir (fiziksel sınır).
 - Konu çalışılmış ama farklı adlandırılmış olabilir (ör. 'Li-S hybrid capacitor').
 algorithm:
-  definition: DOLDURULACAK
-  pseudocode: DOLDURULACAK
+  definition: 'Küresel boşluk: yol öngörüsü / gözlenen etiket birlikte-anılması; doğrulama: başlık+özet birlikte
+    geçme oranı kardeş kavramlarla Poisson testi.'
+  pseudocode: 'obs = count(title_abstract: A ∧ C); base = mean_S count(S ∧ C)/count(S), S ∈ kardeş(A)
+
+    exp = count(A)·base; p = PoissonCDF(obs, exp); doğrulandı ⇔ p<0.01 ∧ (exp+1)/(obs+1) ≥ 3'
   prototype: null
 sources:
 - research/gaps/2026-12-01.json
@@ -43,6 +47,14 @@ measurements:
     observed: 5
     path_predicted: 614
     gap_ratio: 102.4
+  text_check_2026_12_01:
+    title_abstract_li_s_supercapacitor: 382 / 18.234 = %2,09 (Li-ion %2,49, Na-ion %2,12, Zn-ion %4,20) → genel
+      boşluk yok
+    title_abstract_li_s_asymmetric_sc: 6 / 18.234 = %0,03 (Li-ion %0,06, Na-ion %0,07, Zn-ion %0,11); beklenen ≈11,
+      Poisson p ≈ 0,05–0,09 → anlamlı değil
+    fulltext_li_s_and_supercapacitor: 8.153 eser (tam metin; geçen sözler dahil)
+    keyword_label_intersection: 5 eser (2014–2026; ikisi aynı çalışmada iki uygulamayı birlikte inceliyor)
 critic_notes:
 - 'Aynı çalışmada ''automated theorem proving ↔ quantum foundations'' (gözlenen 0, ×22) adayı hipoteze dönüştürülmedi:
   SAT çözücülerle Kochen–Specker kümesi arayan çalışmalar bilindiğinden boşluk büyük olasılıkla etiketleme düzeyinde.'
+result_summary: 'ÇÜRÜTÜLDÜ: ×102''lik boşluk büyük ölçüde OpenAlex anahtar kelime etiketlemesinin yapaylığı.'
