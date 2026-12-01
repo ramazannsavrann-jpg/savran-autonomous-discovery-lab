@@ -151,6 +151,15 @@ OpenSTA/PNR akışında yapılır; bu laboratuvarın deney motoru o araçları �
   otomatik elenir. Raporda "Sayısal varsayımlar" bölümü.
 - OpenAlex: isteğe bağlı ücretsiz anahtar (`OPENALEX_API_KEY` secret) desteği; sahibe kurulum adımları KURULUM §6.
 
+## 2026-12-01 — OpenAlex anahtarı, kalıcı depo, boşlukların metin kontrolü
+
+- OpenAlex anahtarı (sahip ekledi) Actions'ta doğrulandı: günlük bütçe $1, kredi 10.000. `openalex-status` anahtarı yazdırmaz.
+- `research/store/`: OpenAlex yanıtları gzip, 90 gün yeniden istenmez (yeniden çalıştırmada 368 isabet / 18 yeni istek).
+- http: 429/5xx/zaman aşımında yeniden deneme (ilk anahtarlı taramada arXiv 429 ile 12 sorgu kaybolmuştu).
+- **H-future-technologies-001 çürütüldü:** ×102 boşluk etiketleme yapaylığıydı (metin düzeyinde kardeşlerle aynı oran,
+  p ≈ 0,05–0,09). `gaps.text_check`: kardeş tabanı + Poisson. Analiz: `research/failed-attempts/ANALIZ-20261201-gaps-*`.
+  Yeni çalıştırma (6 alan): 5 "kardeşlerine göre anlamlı az çalışılmış" aday; en makulü perovskit ↔ organik PV kavramları.
+
 ## Sıradaki işler (sırayla)
 0. **Önce (sahibin onayı, 30 Kasım 23:22):** Virtual Chip tam çip kritik yol teşhisi. Kaynak: ai-saasavran
    `tartisma` dalı, `tartisma/sonuc/2026-11-28-1048-sha-256d-madenci-pipeline-inda-intel-tur.md` (Gemini hakem kararı).
@@ -161,8 +170,7 @@ OpenSTA/PNR akışında yapılır; bu laboratuvarın deney motoru o araçları �
    - Adım 2: yalnız bundan sonra DA=3 ve DA=1 aynı PNR ayarları ve birden fazla tohumla (ortanca + aralık).
    - Kabul eşiği (değişmedi): PNR fmax ≥ +%8, alan başına hız ≥ +%5, döngü başına enerji ≤ +%5.
    - US10755242 "ertelenmiş A" metni doğrulanamadı (sınıf D); patent metni istek dalıyla alınırsa kontrol et.
-1. **Keşif motoru:** (a) H-future-technologies-001 için gözlenen 5 eseri istek dalıyla al, eş anlamlılarla (ör. "lithium-sulfur
-   capacitor") yeniden say → boşluk gerçek mi? (b) `gaps` için geriye dönük test: `publication_year` sınırlı `group_by` ile
+1. **Keşif motoru:** (a) ✓ yapıldı (çürütüldü). (b) `gaps` için geriye dönük test: `publication_year` sınırlı `group_by` ile
    2018'e kadar boşluk say, sonra kapanıp kapanmadığını ölç (yöntemin keşif gücü). (c) Mekanizma 2'yi Ramanujan Machine'in taramadığı uzaylara genişlet (ζ(5), Γ(1/4), karma sabitler; b(n) = s·nᵏ·(n+t)ᵐ) ve bulunanları literatürde kontrol et (istek dalı).
 2. Önerilerden (research/proposals/) gerçekten ölçülebilir olanı seç: yeni deney modülü (PR) → ilk `novelty: new` adayı.
    Aday yön (sınıf D): H-virtual-chip-002 — tur + takvim kelimesi başına iş birimi modeliyle Virtual Chip enerji tahmini.
