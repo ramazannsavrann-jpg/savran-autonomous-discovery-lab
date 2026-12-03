@@ -1,0 +1,121 @@
+{
+ "id": "EXP-20261203-025811-sha256d_rounds",
+ "experiment": "sha256d_rounds",
+ "project": "virtual-chip",
+ "params": {
+  "nonces": 1500,
+  "start": 2083235893
+ },
+ "fingerprint": "eb1ed7f4aa276804",
+ "started": "2026-12-03T02:58:11+00:00",
+ "limits": {
+  "timeout_seconds": 30,
+  "memory_mb": 256
+ },
+ "environment": {
+  "python": "3.12.16",
+  "machine": "x86_64",
+  "system": "Linux",
+  "cpus": 4,
+  "runner": "github-actions"
+ },
+ "status": "ok",
+ "metrics": {
+  "naive_rounds_per_nonce": 192.0,
+  "midstate_rounds_per_nonce": 128.0,
+  "pre3_rounds_per_nonce": 125.0,
+  "early_rounds_per_nonce": 122.002,
+  "naive_us_per_nonce": 537.12,
+  "midstate_us_per_nonce": 365.4,
+  "pre3_us_per_nonce": 356.01,
+  "early_us_per_nonce": 346.99,
+  "early_round_reduction_vs_naive_pct": 36.457,
+  "early_round_reduction_vs_midstate_pct": 4.686,
+  "early_speedup_vs_naive": 1.548,
+  "early_speedup_vs_midstate": 1.053,
+  "h7_zero_hits": 1,
+  "full_target_hits": 1,
+  "label": "SW-pure-python"
+ },
+ "correct": true,
+ "notes": "kabul kümeleri aynı=True, hashlib eşleşmesi=True, genesis bulundu=True",
+ "wall_seconds": 2.4181,
+ "peak_rss_mb": 22.0,
+ "comparison": {
+  "previous_id": "EXP-20261203-025808-sha256d_rounds",
+  "same_params": true,
+  "same_fingerprint": true,
+  "delta": {
+   "naive_rounds_per_nonce": {
+    "previous": 192.0,
+    "current": 192.0,
+    "change_pct": 0.0
+   },
+   "midstate_rounds_per_nonce": {
+    "previous": 128.0,
+    "current": 128.0,
+    "change_pct": 0.0
+   },
+   "pre3_rounds_per_nonce": {
+    "previous": 125.0,
+    "current": 125.0,
+    "change_pct": 0.0
+   },
+   "early_rounds_per_nonce": {
+    "previous": 122.002,
+    "current": 122.002,
+    "change_pct": 0.0
+   },
+   "naive_us_per_nonce": {
+    "previous": 540.68,
+    "current": 537.12,
+    "change_pct": -0.66
+   },
+   "midstate_us_per_nonce": {
+    "previous": 362.9,
+    "current": 365.4,
+    "change_pct": 0.69
+   },
+   "pre3_us_per_nonce": {
+    "previous": 354.79,
+    "current": 356.01,
+    "change_pct": 0.34
+   },
+   "early_us_per_nonce": {
+    "previous": 344.06,
+    "current": 346.99,
+    "change_pct": 0.85
+   },
+   "early_round_reduction_vs_naive_pct": {
+    "previous": 36.457,
+    "current": 36.457,
+    "change_pct": 0.0
+   },
+   "early_round_reduction_vs_midstate_pct": {
+    "previous": 4.686,
+    "current": 4.686,
+    "change_pct": 0.0
+   },
+   "early_speedup_vs_naive": {
+    "previous": 1.571,
+    "current": 1.548,
+    "change_pct": -1.46
+   },
+   "early_speedup_vs_midstate": {
+    "previous": 1.055,
+    "current": 1.053,
+    "change_pct": -0.19
+   },
+   "h7_zero_hits": {
+    "previous": 1,
+    "current": 1,
+    "change_pct": 0.0
+   },
+   "full_target_hits": {
+    "previous": 1,
+    "current": 1,
+    "change_pct": 0.0
+   }
+  }
+ }
+}
