@@ -210,6 +210,39 @@ Doğrulama: `python -m pytest -q` → 220 passed · `python scripts/security_che
 - Sahip hesapları (Cantina + KYC) sonra açacak. Uygun yarışma (≥ 1–2 hafta, az bulgu) çıkınca ilk gün incelemeye başla;
   bulgu yalnız doğrulanmış PoC + sahibin onayıyla.
 
+## 2026-12-03 — B, C, A kontrolü + formüllerin otomatik ispatı (YARIM, dal `ccr-ccefcc85-674dtw`)
+
+Sahip B, C, A'yı tekrar istedi: üçü de 2026-12-01'de bitmişti, bugün doğrulandı: panel 200, `dashboard.json`
+2026-12-03 04:00 UTC'de üretildi, son workflow'lar başarılı, 227 test geçti, `security_check.py` temiz.
+
+**Yeni: `lab/pcf_proof.py` (Euler tipi indirgeme ile otomatik ispat).** Adımlar:
+1. `find_factorial_solution`: p_n + β·q_n = zⁿ·(n+i)!…·H(n) çözümü (tam kesirli doğrusal cebir) + sembolik rekürans kontrolü.
+2. Casorati: q_n/D_n = q_0/D_0 + Σ t_k (hipergeometrik seri) → kesir = seri (ispatlı).
+3a. exp ailesi: q_n/D_n = μ·Σ z^k/k! + ν + artık; tümevarım adımı sembolik doğrulanır.
+3b. rasyonel terimli seri: kısmi kesir → polylog/ζ; indirgenemez paydalı parçalar teleskop olarak sembolik denetlenir.
+
+**Sonuçlar (gerçek çalıştırma, 102 benzersiz kayıtlı formül, ~18 sn):**
+- 1 Aralık'ın **2 "sözlükte yok" adayı ispatlandı (A) ve yeni değil**: ikisi de Euler tipi (bilinen serinin kesir hali).
+  - a = n²+4n+3, b = −n²(n+3): 2p_n − 3q_n = (n+3)((n+1)!)², q_n/D_n = (Σ_{k≤n+1}1/k! − 1)/3 → v = 3e/(2e−2).
+  - a = n²+4n+5, b = 2n(n+2)²: p_n + q_n = (n+1)!(n+2)!(n+3)(n²+9n+16)/16,
+    q_n/D_n = Σ_{k≤n+1}(−2)^k/k! + (−2)ⁿ(4n³+40n²+116n+112)/((n+3)!(n²+9n+16)) → v = e²−1.
+- e/e² ailesinde 47 formül, ln2/ln3 ailesinde 7 formül tam ispatlandı (A). √3 ailesinde 3 formül: kesir = seri ispatlı,
+  serinin kapalı formu yok (t_k rasyonel değil, binom içeriyor).
+- Ramanujan Machine ζ(5) formülü: araç kapalı formu tam olarak türetti: S = −273/64 + ζ(5) + 11ζ(3)/4 →
+  64/v = 64ζ(5) + 176ζ(3) − 273 (bilinen RM formülü). Ama durum "sayısal tutmadı" yazıyor: **hata değil**, kontrol
+  serisi 400 terimde yalnız ~30 basamak doğru (terimler ~n⁻¹³).
+
+**Yarım kalan (yeni hesap buradan devam etsin):**
+1. `euler_series`: hata tahmini döndür (|son terim|·k); `prove` içindeki 50 basamak eşiğini min(50, güvenilir basamak − 2)
+   yap (ya da ζ(5) için daha çok terim/Richardson). Sonra RM ζ(5) formülü "ispatlandı" olmalı.
+2. `tests/test_pcf_proof.py` yaz: iki e-adayı ispatlanır; ln2 formülü; bozulmuş H / μ ile sembolik kontrol **düşmeli**
+   (negatif test); Apéry ζ(3) (a=(2n+1)(17n²+17n+5), b=−n⁶) → "faktöriyel çözüm bulunamadı".
+3. CLI: `python -m lab conjectures check` içinde `pcf_proof.prove` çağır, sonucu her formüle `proof` alanı olarak yaz;
+   `research/conjectures/*.json` yeniden üret; panel (`lab/dashboard.py` `_formulas`) ve rapor "ispatlı/Euler tipi" göstersin.
+4. `research/failed-attempts/ANALIZ-20261201-conjecture-zeta5-genis-uzay.md`'ye 2 adayın sonucunu ekle (A, yeni değil).
+5. Ardından C devamı (madde 3 aşağıda): `text_check` tabanlı boşluk geriye dönük testi (H-C1).
+Not: `requirements.txt`'e `sympy` eklendi (ücretsiz; CI'da kuruluyor mu kontrol et).
+
 ## Sıradaki işler (sırayla)
 1. ✓ **Panel yayında (2026-12-01 19:28 UTC):** sahip Pages kaynağını "GitHub Actions" yaptı; `pages` çalışması
    46726526438 başarılı, https://ramazannsavrann-jpg.github.io/savran-autonomous-discovery-lab/ 200 döndü.

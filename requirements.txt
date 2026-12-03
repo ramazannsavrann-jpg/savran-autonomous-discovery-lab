@@ -1,1 +1,2 @@
 PyYAML>=6.0,<7
+sympy>=1.12,<2  # lab/pcf_proof.py sembolik doğrulama (mpmath ile gelir)
