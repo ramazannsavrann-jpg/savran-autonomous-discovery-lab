@@ -2,6 +2,20 @@
 
 Her oturum işe başlamadan bunu okur, iş bitince günceller.
 
+## Yeni hesap / yeni oturum: buradan başla
+
+- Repo: `ramazannsavrann-jpg/savran-autonomous-discovery-lab` (herkese açık). Yeni Claude hesabının GitHub'a bağlı
+  olması ve Claude GitHub uygulamasının bu repoya erişmesi gerekir (claude.ai → GitHub bağlantısı).
+- Sırlar repoda kalıcıdır, hesaba bağlı değildir: `OPENALEX_API_KEY` (Actions secret, günlük $1) tanımlı.
+- Çalışma düzeni: ayrı dal → PR → testler + `scripts/security_check.py` geçince **squash** ile birleştir
+  (`gh api -X PUT repos/…/pulls/<n>/merge -f merge_method=squash`; izin `.claude/settings.json`'da). Squash sonrası dalı
+  `origin/main`'den yeniden başlat (aksi halde sonraki PR çakışır).
+- Bu ortamdan GitHub ve bazı siteler 403 olabilir: veri gerekiyorsa **istek dalı yöntemi** (KURULUM §5).
+- Mobil panel: https://ramazannsavrann-jpg.github.io/savran-autonomous-discovery-lab/
+- 2026-12-03 doğrulandı: zamanlı işler kendiliğinden çalışıyor (`experiment-runner` 02:57, `daily-research` 03:50 UTC,
+  ardından `pages` — hepsi başarılı).
+- Önce bu dosyanın "Sıradaki işler" bölümünü, sonra `docs/KESIF.md` ve `docs/ODULLU.md`'yi oku.
+
 ## Sahibin hedefi
 `docs/GOREV.md` dosyasındaki tam görev metni (sahibin yazdığı). Kısaca: dört SAVRAN projesine hizmet eden,
 güvenli en yüksek otonomiyle çalışan araştırma + hipotez + deney laboratuvarı; **bütçe sıfır**; Android'den yönetilecek.
@@ -237,5 +251,5 @@ Doğrulama: `python -m pytest -q` → 220 passed · `python scripts/security_che
    Aday yön (sınıf D): H-virtual-chip-002 — tur + takvim kelimesi başına iş birimi modeliyle Virtual Chip enerji tahmini.
 3. Pay (share) hedefi için erken red: `H7 < T` koşulunda 61. turda karar (elde/taşma analizi) — önce Lean'de ifade et.
 4. Mathematical Discovery için ilk hipotez (ör. Collatz rekor aramasında önbellek/budama) + Lean'de küçük bir lemma.
-5. Zamanlı tetiklerin kendiliğinden çalıştığını doğrula (yarın 04:17 UTC daily-research); 60 gün kuralı için aylık kontrol.
+5. ✓ Zamanlı tetikler kendiliğinden çalışıyor (2026-12-03). Kalan: 60 gün kuralı için aylık kontrol.
 6. Rust: yalnız ölçülmüş darboğazda (ör. saf Python SHA-256 → Rust ile tur başına süre), sınıf B karşılaştırma.
