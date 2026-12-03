@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01T23:52:40+00:00",
+ "checked_at": "2026-12-03T03:59:53+00:00",
  "evidence_class": "E",
  "note": "Uygunluk puanı sezgiseldir; kazanç olasılığı değildir. Katılım için hesap + KYC + (varsa) giriş ücreti sahibin kararıdır. Bulgu yalnız doğrulanmış kanıtla (PoC) ve sahibin onayıyla gönderilir.",
  "sources": {
@@ -21,14 +21,14 @@
    "code_access": null,
    "repo": null,
    "url": "https://cantina.xyz/competitions/78a6e652-de09-435f-918d-471243508009",
-   "findings": 707,
+   "findings": 995,
    "entry_fee_usd": 30.0,
    "kyc": true,
    "poc_required": null,
    "open": true,
    "upcoming": false,
-   "days_left": 1.5,
-   "fit_score": -1.2
+   "days_left": 0.4,
+   "fit_score": -1.93
   }
  ],
  "bounties": [
@@ -45,7 +45,7 @@
    "code_access": null,
    "repo": null,
    "url": "https://cantina.xyz/bounties/f9df94db-c7b1-434b-bb06-d1360abdd1be",
-   "findings": 1187,
+   "findings": 1188,
    "entry_fee_usd": 0.0,
    "kyc": true,
    "poc_required": null,
@@ -67,7 +67,7 @@
    "code_access": null,
    "repo": null,
    "url": "https://cantina.xyz/bounties/3709ca85-4050-407e-9b36-51f5d5ea9b00",
-   "findings": 258,
+   "findings": 259,
    "entry_fee_usd": 0.0,
    "kyc": true,
    "poc_required": null,
@@ -89,7 +89,7 @@
    "code_access": null,
    "repo": null,
    "url": "https://cantina.xyz/bounties/ff945ca2-2a6e-4b83-b1b6-7a0cd3b94bea",
-   "findings": 1137,
+   "findings": 1140,
    "entry_fee_usd": 0.0,
    "kyc": true,
    "poc_required": null,
@@ -111,7 +111,7 @@
    "code_access": null,
    "repo": null,
    "url": "https://cantina.xyz/bounties/55316f42-3c5e-4746-9bd0-0f18dcbc344b",
-   "findings": 2174,
+   "findings": 2183,
    "entry_fee_usd": 0.0,
    "kyc": true,
    "poc_required": null,
@@ -177,7 +177,7 @@
    "code_access": null,
    "repo": null,
    "url": "https://cantina.xyz/bounties/5ffa2a58-2121-4986-b318-43f8ba9a559e",
-   "findings": 124,
+   "findings": 125,
    "entry_fee_usd": 0.0,
    "kyc": true,
    "poc_required": null,
@@ -199,7 +199,7 @@
    "code_access": null,
    "repo": null,
    "url": "https://cantina.xyz/bounties/4d285eee-602e-440a-845e-25e155cec26a",
-   "findings": 645,
+   "findings": 646,
    "entry_fee_usd": 0.0,
    "kyc": true,
    "poc_required": null,
@@ -243,7 +243,7 @@
    "code_access": null,
    "repo": null,
    "url": "https://cantina.xyz/bounties/83b38645-7554-43c3-88d4-cac2910650b7",
-   "findings": 1359,
+   "findings": 1363,
    "entry_fee_usd": 0.0,
    "kyc": true,
    "poc_required": null,
@@ -273,7 +273,7 @@
    "poc_required": null,
    "open": false,
    "upcoming": false,
-   "days_left": -28.2,
+   "days_left": -29.4,
    "fit_score": 0.0
   },
   {
@@ -295,7 +295,7 @@
    "poc_required": true,
    "open": false,
    "upcoming": false,
-   "days_left": -188.2,
+   "days_left": -189.3,
    "fit_score": 0.0
   },
   {
@@ -317,7 +317,7 @@
    "poc_required": true,
    "open": false,
    "upcoming": false,
-   "days_left": -211.2,
+   "days_left": -212.3,
    "fit_score": 0.0
   },
   {
@@ -339,7 +339,7 @@
    "poc_required": false,
    "open": false,
    "upcoming": false,
-   "days_left": -231.2,
+   "days_left": -232.3,
    "fit_score": 0.0
   },
   {
@@ -361,7 +361,7 @@
    "poc_required": false,
    "open": false,
    "upcoming": false,
-   "days_left": -239.2,
+   "days_left": -240.3,
    "fit_score": 0.0
   },
   {
@@ -383,7 +383,7 @@
    "poc_required": false,
    "open": false,
    "upcoming": false,
-   "days_left": -244.2,
+   "days_left": -245.3,
    "fit_score": 0.0
   },
   {
@@ -405,7 +405,7 @@
    "poc_required": true,
    "open": false,
    "upcoming": false,
-   "days_left": -249.2,
+   "days_left": -250.3,
    "fit_score": 0.0
   },
   {
@@ -427,7 +427,7 @@
    "poc_required": false,
    "open": false,
    "upcoming": false,
-   "days_left": -252.2,
+   "days_left": -253.3,
    "fit_score": 0.0
   },
   {
@@ -449,7 +449,7 @@
    "poc_required": false,
    "open": false,
    "upcoming": false,
-   "days_left": -259.2,
+   "days_left": -260.3,
    "fit_score": 0.0
   },
   {
@@ -471,7 +471,7 @@
    "poc_required": false,
    "open": false,
    "upcoming": false,
-   "days_left": -263.2,
+   "days_left": -264.3,
    "fit_score": 0.0
   }
  ]

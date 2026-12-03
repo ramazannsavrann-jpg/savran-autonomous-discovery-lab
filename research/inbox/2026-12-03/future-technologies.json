@@ -1,0 +1,853 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "alexeyw/knotwork",
+  "url": "https://github.com/alexeyw/knotwork",
+  "published": "2026-12-01",
+  "authors": [
+   "alexeyw"
+  ],
+  "summary": "An AI agent you build, not just prompt. Local-first Android agent with on-device inference (LiteRT-LM), pipelines you assemble yourself, MCP tool calling, and your confirmation before any risky action. (★64, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "minillama-dev/minillama-py",
+  "url": "https://github.com/minillama-dev/minillama-py",
+  "published": "2026-12-02",
+  "authors": [
+   "minillama-dev"
+  ],
+  "summary": "Private local-first AI workspace for GGUF LLMs (llama.cpp), ComfyUI Image/Video/Music studios, and on-device Android inference. (★1, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "synheart-ai/syni-flutter",
+  "url": "https://github.com/synheart-ai/syni-flutter",
+  "published": "2026-12-02",
+  "authors": [
+   "synheart-ai"
+  ],
+  "summary": "Flutter SDK for Syni — adaptive on-device LLM inference with hybrid local/cloud chat, structured persona conditioning, and a streaming chat API designed for the UI thread. (★0, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "AdamBien/zsmith",
+  "url": "https://github.com/AdamBien/zsmith",
+  "published": "2026-12-02",
+  "authors": [
+   "AdamBien"
+  ],
+  "summary": "Zero-dependency AI agent harness for Java 25: agentic loop, tool execution, subagents and SKILL.md support in a single ~300 KB jar, using only the JDK. Works with Anthropic, Amazon Bedrock, OpenAI-compatible endpoints (Ollama, LM Studio, llama.cpp, vLLM) and on-device GGUF inference via LightMetal. (★19, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "tensai-app/tensai",
+  "url": "https://github.com/tensai-app/tensai",
+  "published": "2026-12-02",
+  "authors": [
+   "tensai-app"
+  ],
+  "summary": "天才, your phone, your AI. Local AI agent for Android: on-device GGUF inference, chat, tools with confirmation, phone actions. (★1, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "tibatechapp-ship-it/GpTMax",
+  "url": "https://github.com/tibatechapp-ship-it/GpTMax",
+  "published": "2026-12-03",
+  "authors": [
+   "tibatechapp-ship-it"
+  ],
+  "summary": "Advanced Android-native AI model quantization and inference engine, inspired by LookAtMyQuant, built for efficient on-device LLM execution. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Protein Motion May Alter Excitonic Coupling Between Chlorophylls",
+  "url": "https://zenodo.org/records/24767094",
+  "published": "2026-12-03",
+  "authors": [
+   "inquantio"
+  ],
+  "summary": "Researchers combined quasielastic neutron scattering experiments with 600-nanosecond molecular dynamics simulations to investigate picosecond-scale motions in the water-soluble chlorophyll-binding protein (WSCP). In a simulated aqueous environment at 300 K, the most probable distance between neighboring chlorophyll centers was approximately 9 Å, while the transition dipole angles of the two chlorophyll pairs were centered near 27.5° and 25°, differing from the static crystal structure. Model calculations suggested that these structural fluctuations can influence excitonic coupling and optical absorption. However, the researchers did not directly measure instantaneous changes in excitonic coupling or demonstrate changes in photosynthetic energy-transfer efficiency. [Quantum Biology Society] Chlorophyll molecules do not act independently when capturing sunlight during photosynthesis. They interact electronically with neighboring pigments, while surrounding proteins help determine their positions and orientations. Traditionally, high-resolution crystal structures have provided an important starting point for understanding these interactions. However, proteins and chlorophyll molecules",
+  "doi": "10.5281/zenodo.24767094",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Machine‐Learning‐Aided Advanced Electrochemical Biosensors",
+  "url": "https://doi.org/10.1002/adma.202417520",
+  "published": "2025-06-09",
+  "authors": [
+   "Andrei Bocan",
+   "Roozbeh Siavash Moakhar",
+   "Carolina del Real Mata",
+   "Max Petkun",
+   "Tristan De Iure‐Grimmel",
+   "Sripadh Guptha Yedire",
+   "Hamed Shieh",
+   "Arash Khorrami Jahromi",
+   "Sara Mahshid",
+   "Sara Mahshid"
+  ],
+  "summary": "Electrochemical biosensors offer numerous advantages, including high sensitivity, specificity, portability, ease of use, rapid response times, versatility, and multiplexing capability. Advanced materials and nanomaterials enhance electrochemical biosensors by improving sensitivity, response, and portability. Machine learning (ML) integration with electrochemical biosensors is also gaining traction, being particularly promising for addressing challenges such as electrode fouling, interference from non-target analytes, variability in testing conditions, and inconsistencies across samples. ML enhances data processing and analysis efficiency, generating actionable results with minimal information loss. Additionally, ML is well-suited for handling large, noisy datasets often generated in continuous monitoring applications. Beyond data analysis, ML can also help optimize biosensor design and function. While extensive research has expanded applications of advanced and nanomaterials-enhanced electrochemical biosensors and ML in their respective fields, fewer studies explore their combined potential in diagnostics; their synergy holds immense promise for advancing diagnostics and screening.",
+  "doi": "10.1002/adma.202417520",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 214,
+   "type": "review",
+   "venue": "Advanced Materials",
+   "oa_url": "https://doi.org/10.1002/adma.202417520",
+   "openalex_id": "https://openalex.org/W4411135314"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory",
+  "url": "https://arxiv.org/abs/2611.40538v1",
+  "published": "2026-11-30",
+  "authors": [
+   "Arkapravo Ghosh",
+   "XinXin Wang",
+   "Shuhan Liu",
+   "Varun Manjunath",
+   "H. -S. Philip Wong",
+   "Priyadarshini Panda"
+  ],
+  "summary": "As computation and memory demands for AI workloads grow, 2.5D accelerators offer a scalable alternative to low-yield monolithic dies. While prior work has focused on reducing data communication, on-chip SRAM dominates energy and area costs during LLM inference. 2T GainCell (GC) memories are a promising alternative due to higher density and lower-leakage than SRAM. However, their limited retention and read bandwidth have prevented their use as general-purpose cache. No prior work has explored LLM inference mapping on 2.5D accelerators while replacing the SRAM cache hierarchy with such energy-efficient but short-retention, slower memories. We present Let2Gain, an end-to-end framework evaluating 2T GainCells as on-chip cache in 2.5D LLM accelerators. Using a GainCell-aware scheduler/mapper along with data-lifetime and thermal simulation-guided refresh energy evaluation, Let2Gain shows that SRAM can be fully replaced by GainCells if occasional throughput loss is acceptable. Across diverse LLMs and serving workloads, we find that for moderately sized caches, nearly all data tiles fit within retention limits, yielding <1% refresh energy overhead. A pure GainCell cache hierarchy reduces i",
+  "doi": null,
+  "arxiv_id": "2611.40538v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Characterizing Energy Consumption in Large Language Models through Design Space Exploration on CPU--GPU Platforms for AI Infrastructure Co-Design",
+  "url": "https://arxiv.org/abs/2611.40182v1",
+  "published": "2026-11-30",
+  "authors": [
+   "Angel Phillips-Ortega",
+   "Luis G. Leon-Vega",
+   "Niccolo Tosato"
+  ],
+  "summary": "Large Language Models (LLMs) increase the computational and energy requirements of artificial-intelligence infrastructure. This work presents a Design Space Exploration (DSE) methodology to characterize energy consumption, generation throughput, and microarchitectural behavior of LLM inference on CPU and GPU platforms. Four models and five GGUF quantizations are evaluated using \\texttt{llama.cpp} on a CPU-only node and NVIDIA V100, A100, and H100 nodes. The dataset combines whole-node power monitoring, CPU cache counters, and GPU kernel profiling. Reduced precision improves generation throughput to different extents across GPU generations, while the measured GPU kernel mix remains dominated by matrix operations. Importantly, short accelerator runs and differences in node power envelopes constrain cross-platform energy comparisons. These findings provide a measured baseline for energy-aware AI infrastructure co-design, while distinguishing observed system responses from architectural explanations requiring further validation.",
+  "doi": null,
+  "arxiv_id": "2611.40182v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "virtual-chip": 3,
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+  "url": "https://arxiv.org/abs/2612.02758v1",
+  "published": "2026-12-01",
+  "authors": [
+   "Samreen Anjum",
+   "Muhammad Saad",
+   "Ibrahim AbuAlhaol",
+   "Gwenael Poitau"
+  ],
+  "summary": "Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding per-token cloud costs. Standard pass/fail benchmarks, measured on datacenter GPUs, say little about whether such agents can actually run on client hardware. We characterize the UI-TARS CUA family on OSWorld across two hardware tiers, from H100 servers to a workstation PC, using a telemetry harness that logs per-step latency, token growth, VRAM composition, and GPU utilization. Three bottlenecks emerge. Under long-context serving engines, non-weight serving state exceeds static model weights in VRAM. Re-encoding full-frame screenshots can rapidly inflate prompts, consuming a substantial portion of the context window within only a few steps. Compute is duty-cycled, with brief saturation bursts separated by multi-second idle gaps. We also derive a trace-level taxonomy of agent failure modes. Motivated by these findings, we build AgOS, an OS-integrated system pairing a 2B CUA with NPU intent routing and vector task memory, and evaluate it on a separate 30-task suite (300 trials) on a consumer AI PC. AgOS raises task success rate from 57$\\%$ ",
+  "doi": null,
+  "arxiv_id": "2612.02758v1",
+  "query": "abs:\"small language model\" AND abs:\"on-device\"",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Neural Architecture Search for In-memory Computing-based Deep Learning Accelerators",
+  "url": "https://arxiv.org/abs/2612.03598v1",
+  "published": "2026-12-02",
+  "authors": [
+   "Olga Krestinskaya",
+   "Mohammed E. Fouda",
+   "Kaoutar El Maghraoui",
+   "Abu Sebastian",
+   "Hadjer Benmeziane",
+   "Wei D. Lu",
+   "Mario Lanza",
+   "Hai Li",
+   "Fadi Kurdahi",
+   "Suhaib A. Fahmy"
+  ],
+  "summary": "The rapid growth of Artificial Intelligence (AI) and the increasing complexity of neural network models are driving demand for efficient hardware architectures that can address power- and resource-constrained deployments. In this context, the emergence of in-memory Computing (IMC) stands out as a promising technology. IMC devices, circuits, and architectures have seen significant development recently. However, the intricate nature of designing, implementing and deploying on such architectures necessitates a well-orchestrated hardware-software co-design toolchain. This toolchain must facilitate IMC-aware optimizations across the entire stack encompassing devices, circuits, chips, compilers, software, and neural network design. The complexity and sheer size of the design space involved renders manual optimizations impractical and challenging. To mitigate these challenges, Hardware-Aware Neural Architecture Search (HW-NAS) has emerged as a promising approach to accelerate the design of streamlined neural networks tailored for efficient deployment on IMC hardware. This paper presents an in-depth and comprehensive review of HW-NAS techniques with a special focus on IMC architectures. It",
+  "doi": null,
+  "arxiv_id": "2612.03598v1",
+  "query": "abs:\"in-memory computing\"",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code, artifacts and records for \"What a 124-cell benchmark can establish: cell-level resolution limits for early prediction of lithium-ion battery lifetime\"",
+  "url": "https://zenodo.org/records/24766971",
+  "published": "2026-12-03",
+  "authors": [
+   "Tran, Thanh Trang",
+   "Tran, Nhut Tam"
+  ],
+  "summary": "This archive accompanies the manuscript \"What a 124-cell benchmark can establish: cell-level resolution limits for early prediction of lithium-ion battery lifetime\" (Tran Thanh Trang, Tran Nhut Tam). It contains the code that computes the cell-level resolution limit of a model comparison (02_code/resolution_limit.py, which runs on any table of per-cell errors), the stored per-cell errors and result files from which every reported number is generated, the analysis plan and its thirteen amendments, each committed before the run it governs, the coding sheets of the literature sample and the record of its seal, the numbers ledger (NUMBERS.tsv) that links each reported value to the file it came from, and a SHA-256 manifest of all files. README_DEPOSIT.md explains how to reproduce the results from a clean folder. The raw cycling data are not redistributed; they are the public dataset of Severson et al. (Nature Energy 2019, doi:10.1038/s41560-019-0356-8), distributed by its publishers under CC BY 4.0. The manuscript text is not included and will be added in a later version after acceptance. Version 1.1 adds amendments 9 and 10: one outlier convention for every published table, the limits ",
+  "doi": "10.5281/zenodo.24766971",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 13,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Tailored Illumination Enables Spin Readout from 135 Nanodiamonds",
+  "url": "https://zenodo.org/records/24767776",
+  "published": "2026-12-03",
+  "authors": [
+   "inquantio"
+  ],
+  "summary": "By changing the illumination method for 139 nanodiamonds, researchers increased the number of sensors with resolvable electron-spin resonance signals from 43 to 135. Using fluorescence feedback to redistribute excitation light among individual sensors, the researchers reduced the relative root-mean-square variation in fluorescence from 97.6% to 1.3%. The number of available sensor pairs increased from 903 to 9,045, while the median sensitivity to differences in resonance frequency improved by approximately 3.5-fold. The method has not yet been tested for intracellular temperature measurements in living cells. [Quantum Biology Society] To understand how temperature or magnetic conditions vary between different locations inside a cell, researchers need to observe changes at multiple sites simultaneously. Quantum sensors based on electron spins in diamond are well suited for measuring such local physical environments. However, placing multiple sensors at different positions does not guarantee that all of them will produce signals of equal quality. Individual nanodiamonds differ in how they respond to excitation light and how much fluorescence they emit. As a result, strongly emitting ",
+  "doi": "10.5281/zenodo.24767776",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "How should the repeated levels of the de Sitter static-patch spectrum be counted?",
+  "url": "https://zenodo.org/records/24767291",
+  "published": "2026-12-03",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Unrefereed research candidate. Contour weights, height regulators and reciprocal time in three-dimensional de Sitter gravity. Context. A de Sitter universe (one with a positive cosmological constant) gives every observer a horizon, and the horizon has an entropy. A long-standing idea is that this entropy counts the quantum states of the region the observer can see, the static patch, but there is no agreed list of those states. For pure gravity in three spacetime dimensions, Chakravarty, Maloney, Namjou and Ross (JHEP 2025) proposed that a known torus wavefunction is exactly such a count over time and read off a spectrum: integer degeneracies, a dense spectrum, and negative contributions argued to cancel in any smooth observable. In one part of the spectrum infinitely many labels (n, m) land on the same level n/m, the sum over them diverges, and they left open how to sum it. Results. (a) Contour rule: following the integral the spectrum came from gives no discrete levels in this sector, only a continuous weight W(x) dx, with W &lt; -0.44 certified on [0.29, 0.68] (W(1/2) &lt; -0.5302) and negative stretches at arbitrarily large x. (b) Physical coupling: half of the sector is an abso",
+  "doi": "10.5281/zenodo.24767291",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Qubit–Qutrit CQC: Reduction to a 15-Parameter Gibbs Family, Positivity on a Product Tube and a Gibbs Box, and Two Hessian Bounds (Full Inequality Open)",
+  "url": "https://zenodo.org/records/24766974",
+  "published": "2026-12-03",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "Partial results on the complementary quantum correlation (CQC) conjecture of Schneeloch, Broadbent and Howell, I(Z_A:Z_B) + I(X_A:X_B) &le; I(A:B), for a qubit and a qutrit. We prove a maximum-entropy reduction (Proposition R): the inequality follows if a function G is nonnegative on a 15-parameter Gibbs family. We certify G &ge; 0 on an explicit product tube around product states and G &gt; 0.00322 nats on a full-dimensional Gibbs box, certify the pure-qutrit boundary block bound &Phi; &lt; 3/4 on its whole domain, and prove two Hessian bounds, including the spectral-band bound q5 &lt; 0.691. Each certified region is checked by two independent programs; the analytic q5 proof was independently re-checked by a final review. The full qubit&ndash;qutrit CQC inequality remains open. This version also corrects an auxiliary interval checker of the earlier deposit (its rounding error was not used in any proof). Status: written proof with computer-assisted certificates, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra); checked by independent checker programs, AI referees and a Claude Opus final re",
+  "doi": "10.5281/zenodo.24766974",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 3,
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 9,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exact cycle-size recovery distinguishes stationary lattice and complete-graph histories",
+  "url": "https://zenodo.org/records/24767238",
+  "published": "2026-12-03",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Exact cycle-size recovery distinguishes stationary lattice and complete-graph histories Can one tell which graph supplied the transpositions by observing only the integer cycle lengths after every step? Fix a dimension \\(d\\ge 3\\) and let \\(n=L^d\\). Compare the nearest-neighbour box on \\(\\{0,\\ldots,L-1\\}^d\\) with the complete graph on the same vertices. In each walk, start from a uniform permutation independent of the edge draws. At each discrete step, draw one edge independently and uniformly from the chosen graph and right-compose the current permutation with its transposition. Write \\(P_{G,T}\\) for the law of the path of integer cycle partitions at times \\(0,\\ldots,T\\) under graph \\(G\\), with \\(G=F\\) for the box and \\(G=E\\) for the complete graph. For \\(T_n=\\lfloor n/\\log n\\rfloor\\), there is a constant \\(\\delta_d&gt;0\\) such that \\[\\liminf_{L\\to\\infty} d_{\\mathrm{TV}}(P_{F,T_n},P_{E,T_n})\\ge \\delta_d.\\] The same conclusion holds for nearest-neighbour boxes in each fixed dimension \\(d=1,2\\). The graph comparison and time bound concern the full path of exact integer partitions, including time zero. The test counts recoveries of exact sizes. The signed change in the multiplicity of",
+  "doi": "10.5281/zenodo.24767238",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sign of the odd Cartan map on the two-tensor weight",
+  "url": "https://zenodo.org/records/24767020",
+  "published": "2026-12-03",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Du, Gu, Li and Wan asked whether two constructions of the quantum queer action give the same operators on tensor space under their specified Hecke–Clifford module identification. The proposed equality fails for \\(n=r=2\\). On the weight where both tensor factors have colour 2, the two constructions send the same vector to opposite nonzero values for the odd Cartan generator \\(K_{\\bar 2}\\). Section 8, Remark 8.5, p. 47 of Du–Gu–Li–Wan, arXiv:2411.14764v1 . The question is posed over \\(\\mathbb Q(v)\\), with \\(v\\) indeterminate and Hecke parameter \\(q=v^2\\), for \\(n\\ge2\\) and \\(r\\ge1\\). Olshanski's map \\(\\Phi_r\\) acts on \\(V(n\\mid n)^{\\otimes r}\\), where \\(V(n\\mid n)\\) has even and odd dimension \\(n\\). The map \\(\\xi_{n,r}\\) takes the specified quantum queer generators to their standardised images in the signed queer Schur superalgebra. The map \\(\\omega_r\\) transports those operators to tensor space by conjugation with the specified right \\(\\mathcal H_r^c\\)-supermodule isomorphism from the direct sum of Schur weight modules. For the comparison, take \\(\\lambda=2\\varepsilon_2\\), where \\(\\varepsilon_2\\) is the second coordinate vector. The Schur weight module is \\(x\\mathcal H_2^c\\), with \\(",
+  "doi": "10.5281/zenodo.24767020",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Symmetric-Side-Channel Assisted Capacity: Positive for the Uniform {I,X,Z} Two-Qubit Pauli Channel up to x = 136785800/240357129, Zero Without Antidegradability at 46 Rational Points, and Positive for Depolarizing at t = 2003/3000",
+  "url": "https://zenodo.org/records/24766963",
+  "published": "2026-12-03",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "We give three finite-certificate results for quantum capacity assisted by symmetric side channels. For the two-qubit Pauli family with identity probability 1-x and equal weights on the eight nonidentity elements of {I,X,Z} tensor {I,X,Z}, we show positivity throughout 0 &lt;= x &lt;= 136785800/240357129 = 0.569094000120... We exhibit zero assisted capacity without antidegradability at rational points in 43 distinct two-qubit Pauli support classes and three distinct qutrit Weyl support classes. For the qubit depolarizing channel at shrinkage t = 2003/3000, two binary ensembles with a 24-dimensional conditioning system give certified positive information differences, the larger yielding an assisted rate greater than 1.08e-58 qubits per use. Each finite claim is checked by two separate implementations. The results do not locate the exact two-qubit Pauli threshold, classify all supports, or yield a near-edge asymptotic rate, and these questions remain open. Status: written proof with computer-assisted certificates, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra); checked by independent checke",
+  "doi": "10.5281/zenodo.24766963",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Scientific survey catch data: Bentho-demersal assemblages in Mediterranean sea (Corsica and Sardinia) in 1963",
+  "url": "https://zenodo.org/records/24768023",
+  "published": "2024-05-02",
+  "authors": [
+   "MARBEC Montpellier"
+  ],
+  "summary": "This dataset contains an inventory of bentho-demersal fauna captured by bottom trawling in Corsica and in the north of Sardinia. There are also counts, measurements of weight, length and sexe determination of individuals. This exploratory bottom trawl survey aimed at evaluating the fishing possibilities in the region. Unfortunatly the exact location of each station could not be recovered. According to the institute 1964 activity report, this survey carried out in November and December 1963 enabled to locate trawlable areas in deep waters off Eastern Corsica, in particular off Bastia, Aleria and Solenzara. It also permitted to locate high yield deep shrimps' areas off the coasts of Sardinia, in particular the south coast between the capes Spartivento and Sperone, the west coast between the cape Sperone and the gulf d'Oristano and between the capes Mannu and Argenteria and the north-east coast off cape Ferro. Important Note: This submission has been initially submitted to SEA scieNtific Open data Edition (SEANOE) publication service and received the recorded DOI. The metadata elements have been further processed (refined) in EMODnet Ingestion Service in order to conform with the Data",
+  "doi": "10.5281/zenodo.24768023",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "E-NeuroNet: An Efficient 3D Convolutional Neural Network for Fast and Accurate Segmentation of Neuroimages",
+  "url": "https://arxiv.org/abs/2612.01606v1",
+  "published": "2026-12-01",
+  "authors": [
+   "Gaurav Oberoi",
+   "Uma S. Ranjan",
+   "Phaneendra K. Yalavarthy",
+   "Alzheimer's Disease Neuroimaging Initiative"
+  ],
+  "summary": "Brain image parcellation is a key pre-requisite for volumetric analysis of brain structures in both diagnostic and therapeutic investigations. Manual parcellation is tedious and time-consuming, which motivated the development of automated methods. The most widely used tool, FreeSurfer, is computationally intensive and relies on a single atlas. Deep learning alternatives have been successful in segmentation, but most use Convolutional Neural Networks (CNNs) on two-dimensional (2D) slices or three-dimensional (3D) patches. Fully 3D CNNs are limited by memory, compute, and the need for large annotated datasets. In this work, we propose E-NeuroNet, a novel fully 3D CNN with reduced memory, computational, and annotation requirements. The architecture extends the 2D ResNeXt encoder into a 3D encoder-decoder with deep residual learning, and uses summation-based skip connections (rather than concatenation or max-pooling) to significantly reduce trainable parameters while preserving contextual information along all three image dimensions. The network requires only 17.2 GB of memory and produces a parcellation in under 1 second on a standard GPU and under 1 minute on a standard CPU. We furth",
+  "doi": null,
+  "arxiv_id": "2612.01606v1",
+  "query": "abs:\"in-memory computing\"",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Help Is Not Always a Cost: Difficulty-Aware RL for Efficient Hybrid Intelligence",
+  "url": "https://arxiv.org/abs/2612.01473v1",
+  "published": "2026-12-01",
+  "authors": [
+   "Hanning Zhang",
+   "Huizi Mao",
+   "Shizhe Diao",
+   "Jindong Jiang",
+   "Hao Zhang",
+   "Zhen Dong",
+   "Song Han",
+   "Pavlo Molchanov"
+  ],
+  "summary": "Recent advances in local computing hardware and small language models (SLMs) are making it increasingly practical to run capable language agents directly on personal devices. As these local models become strong enough to solve an increasing fraction of complex tasks, an appealing paradigm is to handle most computation locally while selectively delegating only the most difficult cases to a more capable cloud model. However, realizing this paradigm requires the local model to recognize its own capability boundary: it must determine when it can solve a task itself and when external assistance is necessary. Existing methods that train such behavior treat every expert call as a cost, which can only lower the reward, even on problems the local model cannot solve alone. We argue that help is not always a cost. In this work, we train a self-orchestrating local model using reinforcement learning alone. The orchestrator can invoke a cloud expert as a tool at any point during its reasoning, incorporate the expert's response, and continue to produce the final answer. We extend GRPO with difficulty-aware reward shaping, which penalizes expert calls on problems the orchestrator can already solve",
+  "doi": null,
+  "arxiv_id": "2612.01473v1",
+  "query": "abs:\"small language model\" AND abs:\"on-device\"",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Multimodal images, physical properties and expert grading labels for 2,200 spruce guitar soundboards",
+  "url": "https://zenodo.org/records/24704488",
+  "published": "2026-12-01",
+  "authors": [
+   "Cui, Yunqi",
+   "Guan, Yanran",
+   "Zhang, Liangping",
+   "Zhang, Minqing",
+   "Qiu, Hongru",
+   "Quan, Dongyuan"
+  ],
+  "summary": "This dataset contains complete camera images and corresponding 1,000 &times; 1,000 image crops for 2,200 spruce guitar soundboards, paired with physical measurements, four image-derived grain descriptors and expert-assigned reference labels. Five material categories are represented: Sitka, European, Moon, Adirondack and Sikkim. The 11 complete-label classes contain 200 boards each. Moon is treated as an ungraded material category. Original workbooks, a board-level CSV index, fixed five-fold training/validation/test partitions, inner screening splits, fold-specific property scalers and image checksums are included. Physical reporting units and legacy model-input scales are documented separately. The data support multimodal material classification and expert-label grading within the study cohort.",
+  "doi": "10.5281/zenodo.24704488",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "waveweaver/on-device-llm",
+  "url": "https://github.com/waveweaver/on-device-llm",
+  "published": "2026-12-02",
+  "authors": [
+   "waveweaver"
+  ],
+  "summary": "Small LLM on a laptop CPU with llama.cpp: 18 quantizations of Qwen2.5-0.5B scored by KL divergence, throughput, time to first token and memory (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Political Economy of Artificial Intelligence: Human Substitution, the Erosion of Agency, and the Purpose of Technological Progress",
+  "url": "https://zenodo.org/records/24766411",
+  "published": "2026-12-02",
+  "authors": [
+   "Ayuk, Junior"
+  ],
+  "summary": "Artificial intelligence can expand scientific discovery and help people perform valuable work. It can also replace activities through which they earn income, develop expertise, and exercise judgment. This theoretical paper argues that replacing people is an inadequate objective for technological progress. Drawing on political economy, research on automation and learning, and company disclosures, I examine how investment incentives influence AI development and its consequences for human participation. The analysis engages closely related accounts of the Turing trap, shadow learning, and the AI substitution paradox, treating the conflict between present output and future agency as an existing scholarly concern. The proposed contribution is an integrated procedure for evaluating development choices through competence, autonomy, economic independence, and decision authority. A capability preservation principle favors arrangements that retain these freedoms when service quality, access, and total costs are comparable; competing objectives require explicit justification of who benefits, who bears costs, and which alternatives are feasible. A hypothetical software procurement decision dem",
+  "doi": "10.5281/zenodo.24766411",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Research Data for Eight Sides, Many Faces: Multimodal Athlete Branding among Chinese UFC Fighters on Douyin",
+  "url": "https://zenodo.org/records/24768383",
+  "published": "2026-12-03",
+  "authors": [
+   "Chen, Shaowei",
+   "Wang, Fang",
+   "Jiang, Qianxun",
+   "Huang, Yazhou"
+  ],
+  "summary": "This dataset supports the two-phase mixed-methods study entitled Eight Sides, Many Faces: Multimodal Athlete Branding among Chinese UFC Fighters on Douyin. Phase 1: Multimodal Content Analysis. The dataset comprises 3,484 publicly available Douyin posts published by Li Jingliang, Song Yadong, Zhang Weili, and Yan Xiaonan between June 2017 and June 2026. The Excel file contains athlete brand meaning codes, multimodal realization codes, and platform engagement data, including likes, comments, favorites, shares, and total engagement. Phase 2: Audience Interviews and Thematic Analysis. The qualitative dataset comprises 21 de-identified semi-structured interview transcripts, totaling 792 minutes. The interviews examine audience interpretation, embodied experience, national identity, and selective engagement with athlete brand representations. Access to the datasets is restricted. Requests for access are subject to ethical requirements, participant consent, privacy protection, and applicable data use requirements.",
+  "doi": "10.5281/zenodo.24768383",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset and code from: Where to search next for the Sinú Parakeet Pyrrhura subandina? Developing Ecological Niche Models from closely related taxa to guide rediscovery efforts for lost species",
+  "url": "https://zenodo.org/records/24764692",
+  "published": "2026-12-03",
+  "authors": [
+   "Botero-Delgadillo, Esteban",
+   "Plazas-Cardona, Dennys",
+   "Carrillo-Polo, Nasly",
+   "Navarro Gandía, Yulisa María",
+   "Hugo, Herrera",
+   "Vides Avilez, Hugo Alberto",
+   "Mittermeier, John"
+  ],
+  "summary": "Description for \"Dataset &amp; code 1&ndash;5\" files. Dataset and code from: Where to search next for the Sin&uacute; Parakeet Pyrrhura subandina? Developing Ecological Niche Models from closely related taxa to guide rediscovery efforts for lost species MS Reference Number: Pending Article DOI: Pending Please address questions to: Esteban Botero D. Director of Conservation Science SELVA: Research for Conservation in the Neotropics ( https://www.selva.org.co ) e-mail: eboterod@gmail.com; esteban.botero@selva.org.co ===================================================================================== ===================================================================================== This repository contains the occurrence data, code, and spatial outputs supporting the ecological niche analyses conducted to identify potential priority areas for the rediscovery of the Sin&uacute; Parakeet ( Pyrrhura subandina ). The study evaluated climatic niche similarity among P. subandina , the Perij&aacute; Parakeet ( P. caeruleiceps ), and the Azuero Parakeet ( P. eisenmanni ), and used the latter two species as ecological surrogates to model and project climatic suitability across the historic",
+  "doi": "10.5281/zenodo.24764692",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A finite-energy consistency test for the Lorentzian graviton propagator",
+  "url": "https://zenodo.org/records/24767903",
+  "published": "2026-12-03",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Unrefereed research candidate. An inverse spectral sum rule applied to a graviton flow at zero cutoff. Context. A positive spectrum describes the states to which a field can couple. Recent renormalisation-group calculations in Lorentzian signature integrate a flow for the inverse graviton propagator and then reconstruct a positive graviton spectrum from the timelike discontinuity of its reciprocal. In a consistent calculation, integrating that spectrum must give back the propagator obtained from the inverse. This paper tests that agreement for one printed approximation: the gauge-fixed, on-shell transverse-traceless truncation of Assant, Litim and Reichert (arXiv:2606.19321v1, scheme (iii)). Results. (a) A classical representation theorem turns the massless pole residue R and total spectral weight M of a positive propagator into a bound 1/R - 1/M on the inverse propagator's weighted absorption (Proposition 1). (b) For prescribed finite total weight, the smallest weighted change on a finite band that restores this constraint is max(C0 - (1/R - 1/M), 0), and it is attained (Proposition 2). (c) For the printed flow integrated to zero cutoff, the band from one to three unreduced Planck",
+  "doi": "10.5281/zenodo.24767903",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supporting Data for the Analysis of Intron Retention Associated with Gemcitabine Resistance in Bladder Cancer",
+  "url": "https://zenodo.org/records/24767060",
+  "published": "2026-12-03",
+  "authors": [
+   "Wu, Xin",
+   "Liu, Bosheng",
+   "Gong, Lianghao",
+   "Luo, Lianmin"
+  ],
+  "summary": "This dataset provides supporting research data for a study investigating intron retention (IR) and other RNA splicing alterations associated with gemcitabine resistance in bladder cancer. The archive contains processed event-level and sample-level data, statistical summaries, sample and dataset provenance information, supporting junction and coverage evidence, transcript annotation records, and methodological audit documentation associated with the analyses presented in the manuscript. The files are organized into Data, Metadata, Evidence_Notes, and Methods documentation. Tab-delimited files are provided in TSV format, with selected large files compressed using gzip. These materials are intended to support transparency, interpretation, and reproducibility of the reported computational analyses. They do not constitute raw sequencing data or independent experimental validation. The original sequencing datasets are publicly available through their respective repositories, as identified in the accompanying metadata and source documentation.",
+  "doi": "10.5281/zenodo.24767060",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and supporting materials for \"Is there a place for air quality sensors in atmospheric chemistry science?\"",
+  "url": "https://zenodo.org/records/22044953",
+  "published": "2026-12-03",
+  "authors": [
+   "Diez, Sebastian"
+  ],
+  "summary": "Data and supporting materials for the article \"Is there a place for air quality sensors in atmospheric chemistry science?\" (Elementa: Science of the Anthropocene, in review). The study analyzes two anonymous, repeated cross-sectional surveys of attendees at the 2022 IGAC Science Conference in Manchester (Man22, n = 106) and the 2024 iCACGP-IGAC conference in Kuala Lumpur (KL24, n = 114). Both surveys used the same questionnaire, which is published as Supplementary File 1 of the article. The record contains: (1) an analytical dataset with one row per respondent (220 rows) holding the closed-ended answers and the final adjudicated codes for the open-ended answers, with a data dictionary; (2) the codebooks and coding procedures used to code the open-ended answers; (3) inter-coder agreement and adjudication workbooks for each coded item (Cohen's kappa on primary codes, coding comparison, disagreements, final codes and confusion matrices), also provided as CSV files in a zip archive; and (4) a README describing the files, variable conventions and data handling. Raw open-text responses are not included, consistent with the terms of participant consent and because some responses may conta",
+  "doi": "10.5281/zenodo.22044953",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Blind computational reproduction of published statistical analyses with MerQur, R and SAS: 20 articles in 10 analysis families (Study 5, preregistration)",
+  "url": "https://zenodo.org/records/24767566",
+  "published": "2026-12-03",
+  "authors": [
+   "Örücü, Ömer K."
+  ],
+  "summary": "Preregistration of Study 5 of a series of blinded computational reproduction studies of MerQur 2.9.1 with R and SAS as independent arms (fifth package of a programme of 104 articles). Twenty articles with openly licensed raw data in ten analysis families (multiple imputation, two-way fixed-effects panel regression, probit dose-response, latent profile analysis, positive continuous GLMs, relative risk, tolerance intervals, generalised additive models, crossed random-effects mixed models, competing risks) will be re-analysed by blinded AI analyst roles and classified by a comparator with a predefined decision tree. The record contains the preregistration, the hashes of the frozen English analyst inputs and of the selection sources, the frozen protocol, classification rules, role instructions and item schema, the tools including the measures script, the computing environment recorded before registration, the edits made to the inputs before registration and the investigator's decisions before registration. No analysis had been run at the time of registration.",
+  "doi": "10.5281/zenodo.24767566",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "other",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Computation Is Not Authority to Act: A Pre-Execution Authorization Layer for AI Agents, Cloud, Telecom, Payments, and Critical Infrastructure",
+  "url": "https://zenodo.org/records/24767451",
+  "published": "2026-12-03",
+  "authors": [
+   "Das, Sangam"
+  ],
+  "summary": "[ Readers are requested to download all files includinfg the files in ZIP folder for proper evaluation and create a project in any efficient AI Models for proper initial evaluation ]&nbsp; Companion publication ALF-PCT - https://zenodo.org/records/24438881 &nbsp; Abstract Today&rsquo;s internet standards each solve one part of trust. TCP/IP delivers data, TLS and HTTPS protect the connection, OAuth delegates access, EMV validates payment credentials, and ledgers record what happened. None of them answers a more basic question: was this specific machine-generated action actually authorized to take effect? The gap matters more as AI agents and automated systems act in milliseconds. An AI agent can call APIs, export data, initiate payments, change databases, reconfigure networks, or send commands to physical equipment long before anyone reads a log. Monitoring and audit trails record what happened; they do not stop it from happening. This disclosure describes a pre-execution authorization layer that sits between computation and its real-world effect, complementing existing protocols rather than replacing them. Any proposed operation, whether an AI output, tool call, API request, file ",
+  "doi": "10.5281/zenodo.24767451",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 1254,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "When a Frobenius ball represents the chance epigraph",
+  "url": "https://zenodo.org/records/24767381",
+  "published": "2026-12-03",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "A symmetric Frobenius ball around a fixed nominal matrix reproduces a quadratic chance constraint exactly when the matrix that sets the chance threshold differs from the nominal matrix by a nonnegative multiple of the identity. Bomze and de Vicente asked whether the ball representation for Gaussian orthogonal ensemble perturbations extends to shifted Wishart matrices and, more generally, to their location–scale model. For shifted Wishart matrices, a ball centred at the deterministic shift exists exactly when the covariance is isotropic. The shift cancels from the criterion. Bomze and de Vicente, §3.3, immediately after Theorem 9 Let \\(n\\ge 1\\), let \\(e\\) be the vector of ones, and let \\(\\Delta=\\{x\\in\\mathbb R^n:e^\\top x=1,\\ x\\ge0\\}\\). For a confidence level \\(\\alpha\\in(0,1)\\), the chance epigraph consists of the pairs \\((x,t)\\) with \\(x\\in\\Delta\\) and \\(\\Pr[x^\\top\\widetilde Qx\\le t]\\ge\\alpha\\), where \\(\\widetilde Q\\) is the random matrix. Under Property 5, the distribution at every \\(x\\in\\Delta\\) is \\[ \\Pr[x^\\top\\widetilde Qx\\le t]=F\\!\\left(\\frac{t-x^\\top Mx}{x^\\top Sx}\\right),\\qquad t\\in\\mathbb R, \\] where \\(M,S\\) are real symmetric matrices, \\(x^\\top Sx&gt;0\\) on \\(\\Delta\\), and ",
+  "doi": "10.5281/zenodo.24767381",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Vacuum Polarization in Quantum-Corrected and Effective Black Hole Geometries: a High Performance Approach",
+  "url": "https://zenodo.org/records/24766424",
+  "published": "2026-12-03",
+  "authors": [
+   "Flachi, Antonino"
+  ],
+  "summary": "Data behind the figures of \"Vacuum polarization in quantum-corrected and effective black hole geometries: A high performance approach\" (A. Flachi, arXiv:2608.17670v1 [gr-qc]) The data matches the version to appear in the Physical Review D and contains slight numerical improvements with respect to the previous repository with the same data. ============================================================================= One folder per figure, numbered as in the paper (Fig01 ... Fig15). Every file is a comma-separated text file (.csv). Lines starting with # are comments; the first line after them holds the column names.&nbsp; Each figure folder is self-contained: the figure can be redrawn from its files alone. geometries.csv lists the metric functions of the seven geometries. CONVENTIONS ----------- &nbsp; vp &nbsp; &nbsp; = 16 pi^2 M^2 &lt;phi^2&gt;, renormalized, massive scalar field in the &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Hartle-Hawking state &nbsp; r_s &nbsp; &nbsp;= 2M = 1; &nbsp;x = r/r_s; &nbsp;x_+ = r_+/r_s (outer horizon) &nbsp; m &nbsp; &nbsp; &nbsp;= field mass in units of 1/r_s; &nbsp;mu = m M = m/2 &nbsp; xi &nbsp; &nbsp; = curvature coupling (1/6 is written 0.16666",
+  "doi": "10.5281/zenodo.24766424",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A promotion-equivariant orbit-rank bijection for Ahlbach's Open Problem 9.7",
+  "url": "https://zenodo.org/records/24767174",
+  "published": "2026-12-03",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Ahlbach's Open Problem 9.7 asks for a bijection between two sets of standard Young tableaux that preserves the action of ordinary promotion. One set consists of the tableaux of a rectangle of width \\(ar\\) and height \\(b\\) fixed by \\(br\\) applications of promotion. The other consists of the standard tableaux of the anti-diagonally placed \\(a\\)-quotient of that rectangle. The original question takes \\(b,r\\geq1\\) and \\(3\\leq a\\leq2b-2\\). Pairing cycles by their lengths and ranks gives such a bijection for every positive integer \\(a,b,r\\). Both the map and its inverse commute with ordinary promotion. Ahlbach, preprint v2, Open Problem 9.7, p. 57 · Ahlbach, thesis Open Problem 5.9.7, PDF p. 196 Put \\(d=br\\) and \\(\\lambda=(ar)^b\\). Write \\(Q_q(\\mu)\\) for the anti-diagonal placement of the ordered \\(q\\)-quotient components of a partition \\(\\mu\\). The two sets and their promotion actions are \\[ X=\\{T\\in\\operatorname{SYT}(\\lambda):p^d(T)=T\\}, \\qquad Y=\\operatorname{SYT}(Q_a(\\lambda)), \\] with \\(p_X,p_Y\\) the respective actions of ordinary promotion. A standard tableau labels the boxes with consecutive integers from 1, increasing along rows and columns. In the promotion direction used here, ",
+  "doi": "10.5281/zenodo.24767174",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Gaussian fluctuations of transported empirical profiles",
+  "url": "https://zenodo.org/records/24767168",
+  "published": "2026-12-03",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Attali's empirical transport law gives \\(\\nu P_t\\) as the macroscopic profile at time \\(t\\), where \\(\\nu\\) is the limiting initial empirical law and \\(P_t\\) is the Markov semigroup. Attali asked how the spatial empirical profile fluctuates around that law of large numbers. In the continuous-time finite-range single-site model, along finite Følner windows, subtracting the exact finite-window mean and multiplying by the square root of the window size gives a continuous Gaussian path limit. Its covariance is an explicit spatial sum of fixed-start covariances averaged over \\(\\nu\\). Centring at \\(\\nu P_t\\) can leave a deterministic bias larger than the fluctuations even when the initial empirical law converges. Attali, §8, final paragraph, second direction, following the transport law in Theorem 9 Let \\(d\\ge1\\) be an integer, \\(E\\) a finite spin set and \\(\\Omega=E^{\\mathbb Z^d}\\) with the product topology. At each update only one site changes, the rates are translation covariant, their total at a site is uniformly bounded, and they depend on spins in a fixed finite neighbourhood of that site. Write \\((\\tau_x\\omega)_y=\\omega_{x+y}\\), and \\(P_t f(\\omega)=\\mathbb E_\\omega f(\\eta_t)\\), wher",
+  "doi": "10.5281/zenodo.24767168",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The predicted winding-cubic windows are empty on a legal sequence",
+  "url": "https://zenodo.org/records/24767058",
+  "published": "2026-12-03",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "The large-angular-momentum windows predicted for the twice-wound imaginary cubic oscillator are empty along the allowed sequence \\(\\ell=m+1/4\\), with \\(m\\) a sufficiently large positive integer. This excludes complex as well as real eigenvalues. Along the same sequence, the exact oscillator has real levels in different, explicitly calculable windows. Znojil's question asks whether exact real eigenvalues exist in the windows of Eq. (20) as \\(\\ell\\to\\infty\\) for each fixed level index, starting with one winding. The counterexample settles the existence claim for two windings along this sequence. The one-winding case remains unanswered here. Znojil's ESF 2010 problem 14 · Original winding calculation, §§3 and 5, Eqs. (5), (6), (17) and (20) The eigenvalue problem is \\(-\\psi''(z)+[b/z^2+iz^3]\\psi(z)=E\\psi(z)\\), with \\(b=\\ell(\\ell+1)\\). The wavefunction must decay at both ends of the contour \\(z(s)=-i(\\varepsilon+is)^{2N+1}\\), where \\(s\\in\\mathbb R\\), \\(N\\) is the winding number and \\(\\varepsilon&gt;0\\), including the choice in Eq. (17). For even \\(N\\), the contour approaches the same two decay sectors as the nonwinding line \\(z=x-iT\\), \\(x\\in\\mathbb R\\), \\(T&gt;0\\), with \\(N\\) extra ci",
+  "doi": "10.5281/zenodo.24767058",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Adapting single-modal EEG foundation models to multimodal affective computing via spectral cross-modal prompting",
+  "url": "https://doi.org/10.1016/j.inffus.2026.105022",
+  "published": "2027-05",
+  "authors": [
+   "Meiyan Xu",
+   "Chuancheng Lin",
+   "Chenyu Liu",
+   "Xun Zhang",
+   "Xinliang Zhou",
+   "Peiliang Gong",
+   "Ziyu Jia",
+   "Yijie Pan",
+   "Yi Ding"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.inffus.2026.105022",
+  "arxiv_id": null,
+  "query": "photonic computing accelerator",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ }
+]

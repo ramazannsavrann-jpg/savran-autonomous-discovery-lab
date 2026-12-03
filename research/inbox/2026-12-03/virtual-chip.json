@@ -1,0 +1,670 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Cost-Aware cHBM-Array Accelerator for LLM Decoding",
+  "url": "https://arxiv.org/abs/2611.40808v1",
+  "published": "2026-11-30",
+  "authors": [
+   "Daegun Yoon",
+   "Yunki Han",
+   "Jinlin Wu",
+   "Soohong Ahn",
+   "Jiwan Kim",
+   "Nameun Kang",
+   "Myunghyun Rhee",
+   "Donghyeon Yi",
+   "Mingoo Kang",
+   "Joohyung Kim"
+  ],
+  "summary": "Autoregressive decoding of mixture-of-experts (MoE) large language models is predominantly memory-bound due to low arithmetic intensity of attention and MoE layers. Conventional GPU$\\unicode{x2013}$HBM architectures face a GPU shoreline bottleneck limiting aggregate memory bandwidth scaling with more HBM stacks. While 3D-stacked near-memory architectures can overcome this bottleneck by vertically integrating compute logic with DRAM, existing designs often incur prohibitive area, power, and packaging overheads from overprovisioning compute and die-to-die (D2D) resources. Resolving these tradeoffs requires an architecture that jointly optimizes performance, physical feasibility, and manufacturing cost. We propose CASCADE, a cost-aware memory-centric accelerator that executes the entire decode phase on an array of low-power, compute-enabled custom HBM (cHBM) chiplets. Through workload-driven design space exploration (DSE), CASCADE co-optimizes compute throughput, D2D bandwidth, and HBM stack height against physical layout and cost constraints, enabling low-cost standard organic-substrate packaging. To efficiently utilize its distributed resources, CASCADE employs two-dimensional paral",
+  "doi": null,
+  "arxiv_id": "2611.40808v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "virtual-chip": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Characterizing Energy Consumption in Large Language Models through Design Space Exploration on CPU--GPU Platforms for AI Infrastructure Co-Design",
+  "url": "https://arxiv.org/abs/2611.40182v1",
+  "published": "2026-11-30",
+  "authors": [
+   "Angel Phillips-Ortega",
+   "Luis G. Leon-Vega",
+   "Niccolo Tosato"
+  ],
+  "summary": "Large Language Models (LLMs) increase the computational and energy requirements of artificial-intelligence infrastructure. This work presents a Design Space Exploration (DSE) methodology to characterize energy consumption, generation throughput, and microarchitectural behavior of LLM inference on CPU and GPU platforms. Four models and five GGUF quantizations are evaluated using \\texttt{llama.cpp} on a CPU-only node and NVIDIA V100, A100, and H100 nodes. The dataset combines whole-node power monitoring, CPU cache counters, and GPU kernel profiling. Reduced precision improves generation throughput to different extents across GPU generations, while the measured GPU kernel mix remains dominated by matrix operations. Importantly, short accelerator runs and differences in node power envelopes constrain cross-platform energy comparisons. These findings provide a measured baseline for energy-aware AI infrastructure co-design, while distinguishing observed system responses from architectural explanations requiring further validation.",
+  "doi": null,
+  "arxiv_id": "2611.40182v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "virtual-chip": 3,
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "New Number Formats for DSP: A Case Study on FFT IP Cores in Optical OFDM Transceivers",
+  "url": "https://arxiv.org/abs/2612.02616v1",
+  "published": "2026-12-01",
+  "authors": [
+   "Lukas Krupp",
+   "Gustavo Magalhães Gomes De Souza",
+   "Sani Nassif",
+   "Norbert Wehn"
+  ],
+  "summary": "State-of-the-art digital signal processing (DSP) hardware is commonly optimized around fixed-point arithmetic. However, the success of reduced-precision floating-point arithmetic in deep learning accelerators motivates investigating whether similar benefits can be achieved for DSP. A number format cannot be assessed from arithmetic units alone, since its impact depends on architecture and application-level error tolerance. Therefore, this work presents a design space exploration methodology for DSP kernels that jointly evaluates number format, arithmetic-unit implementation, architecture, and application-level metrics. As a case study, we focus on fast Fourier transform (FFT) cores for a 128 Gbit/s optical orthogonal frequency-division multiplexing (OFDM) transceiver. We evaluate custom 11- and 12-bit floating-point formats in partially and fully parallel architectures, combining post-layout area, power, and throughput results with OFDM bit error rate (BER) curves over a range of Eb/N0. In 12 nm FinFET, the floating-point cores draw up to 43.4% less power than fixed-point cores with comparable BER at their respective maximum clock frequencies, at the cost of larger cell area. The f",
+  "doi": null,
+  "arxiv_id": "2612.02616v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "virtual-chip": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Resource-efficient Algorithms and Systems of Foundation Models: A Survey",
+  "url": "https://doi.org/10.1145/3706418",
+  "published": "2025-01-09",
+  "authors": [
+   "Mengwei Xu",
+   "Dongqi Cai",
+   "Wangsong Yin",
+   "Shangguang Wang",
+   "Xin Jin",
+   "Xuanzhe Liu"
+  ],
+  "summary": "Large foundation models, including large language models, vision transformers, diffusion, and large language model based multimodal models, are revolutionizing the entire machine learning lifecycle, from training to deployment. However, the substantial advancements in versatility and performance these models offer come at a significant cost in terms of hardware resources. To support the growth of these large models in a scalable and environmentally sustainable way, there has been a considerable focus on developing resource-efficient strategies. This survey delves into the critical importance of such research, examining both algorithmic and systemic aspects. It offers a comprehensive analysis and valuable insights gleaned from existing literature, encompassing a broad array of topics from cutting-edge model architectures and training/serving algorithms to practical system designs and implementations. The goal of this survey is to provide an overarching understanding of how current approaches are tackling the resource challenges posed by large foundation models and to potentially inspire future breakthroughs in this field.",
+  "doi": "10.1145/3706418",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 286,
+   "type": "article",
+   "venue": "ACM Computing Surveys",
+   "oa_url": "https://arxiv.org/pdf/2401.08092",
+   "openalex_id": "https://openalex.org/W4404862388"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "μODE — FMT engraftment & C. difficile colonization-resistance: reproducibility archive",
+  "url": "https://zenodo.org/records/24764520",
+  "published": "2026-12-02",
+  "authors": [
+   "Cumbo, Fabio",
+   "Joshi, Jayadev",
+   "Raubenolt, Bryan",
+   "Katzenmeyer, Natalie",
+   "Claesen, Jan",
+   "Blankenberg, Daniel"
+  ],
+  "summary": "This archive contains all analysis code, derived data, run outputs, and the figure pipeline needed to reproduce the figures, tables, and quantitative results of the manuscript: Mechanistic prediction of fecal microbiota transplant engraftment and Clostridioides difficile colonization resistance with &mu;ODE Fabio Cumbo, Jayadev Joshi, Bryan Raubenolt, Natalie Katzenmeyer, Jan Claesen, Daniel Blankenberg &mu;ODE is an automated, open-source framework that converts metagenome-assembled genomes (MAGs) into dynamic flux-balance (dFBA) simulations of community metabolism, coupled to a composable ecology layer (pH/short-chain-fatty-acid inhibition, bile-acid transformation, spore dormancy, and time-varying antibiotic pharmacokinetics). The framework itself is released separately at https://github.com/cumbof/muODE (MIT license). This archive holds the paper-specific analyses only; the &mu;ODE package and its genome-scale models are referenced rather than duplicated here (see Data not included below). The figure scripts are standalone R (ggplot2) and read only from this archive. prepare_data.R documents how each tidy figures/data/*.csv was aggregated from the raw run outputs in results/ . ",
+  "doi": "10.5281/zenodo.24764520",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "model",
+   "downloads": 8,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SurtGIS: a high-performance raster geospatial analysis library, CLI and dynamic tile server in Rust",
+  "url": "https://zenodo.org/records/24764488",
+  "published": "2026-12-02",
+  "authors": [
+   "Parra, Francisco"
+  ],
+  "summary": "High-performance geospatial analysis library, CLI and dynamic tile server in Rust: 221 algorithms (a subset also runs in the browser through 58 WebAssembly functions), streaming I/O for arbitrarily large DEMs, native CRS reprojection, windowed GeoTIFF and Cloud Optimized GeoTIFF reads (including ZSTD, band-interleaved, bottom-up and BigTIFF files such as the AlphaEarth Foundations embedding tiles), a native ECW decoder, an end-to-end satellite composite pipeline, foundation-model embeddings as first-class rasters (similarity maps, PCA false colour), embedded verifiable provenance in every output with a bit-exact determinism contract, and SurtGIS Server (`surtgis serve`), an analysis-first XYZ tile server with materialisation jobs where terrain operators, spectral formulas and embedding operators are tile-URL parameters. Covers terrain analysis, hydrology and remote sensing from a single dependency-free binary. This record archives the source of release v1.10.2.",
+  "doi": "10.5281/zenodo.24764488",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 29,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Seafloor pressure data from two SBE53 pressure gauges on EMSO-Azores observatory, 2016-2017",
+  "url": "https://zenodo.org/records/24764567",
+  "published": "2021-05-12",
+  "authors": [
+   "La Rochelle University, Littoral Environment and Societies"
+  ],
+  "summary": "This dataset contains seafloor pressure data acquired in the framework of EMSO-Azores observatory between September 2016 and July 2017 using a SBE53 pressure gauges deployed on two sites. West site : The sensor was deployed on an existing benchmark installed with the submersible Nautile in August 2006 during the GRAVILUCK cruise (https://doi.org/10.17600/6010110). The benchmark sits on hard substratum with light hydrothermal sedimentation, on the North-West border of the Lucky Strike lava lake, next to a hydrothermal site. East site : The sensor was deployed on an existing benchmark installed by freefall in July 2007 during the MOMARDREAM cruise (https://doi.org/10.17600/7030060). The benchmark sits in the axial valley, East of the LuckyStrike volcano in a lightly sedimented area, with apparent pillow lavas. Instrument location bathymetric map Image Reference: https://www.seanoe.org/data/00694/80587/illustrations/illustration-121.gif. Important Note: This submission has been initially submitted to SEA scieNtific Open data Edition (SEANOE) publication service and received the recorded DOI. The metadata elements have been further processed (refined) in EMODnet Ingestion Service in or",
+  "doi": "10.5281/zenodo.24764567",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Seafloor pressure data from two SBE53 pressure gauges on EMSO-Azores observatory, 2018-2019",
+  "url": "https://zenodo.org/records/24764411",
+  "published": "2021-05-12",
+  "authors": [
+   "La Rochelle University, Littoral Environment and Societies"
+  ],
+  "summary": "This dataset contains seafloor pressure data acquired in the framework of EMSO-Azores observatory between August 2018 and June 2019 using a SBE53 pressure gauges deployed on two sites. West site : The sensor was deployed on an existing benchmark installed with the submersible Nautile in August 2006 during the GRAVILUCK cruise (https://doi.org/10.17600/6010110). The benchmark sits on hard substratum with light hydrothermal sedimentation, on the North-West border of the Lucky Strike lava lake, next to a hydrothermal site. East site : The sensor was deployed on an existing benchmark installed by freefall in July 2007 during the MOMARDREAM cruise (https://doi.org/10.17600/7030060). The benchmark sits in the axial valley, East of the LuckyStrike volcano in a lightly sedimented area, with apparent pillow lavas. Instrument location bathymetric map Image Reference: https://www.seanoe.org/data/00654/76598/illustrations/illustration-96.gif. Important Note: This submission has been initially submitted to SEA scieNtific Open data Edition (SEANOE) publication service and received the recorded DOI. The metadata elements have been further processed (refined) in EMODnet Ingestion Service in order ",
+  "doi": "10.5281/zenodo.24764411",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Winter distribution of zooplankton and ichthyoplankton assemblages in the North Sea and the English Channel",
+  "url": "https://zenodo.org/records/24766223",
+  "published": "2022-01-01",
+  "authors": [
+   "IFREMER, Fisheries English Channel North sea (Boulogne-sur-mer)"
+  ],
+  "summary": "Although zooplankton was extensively studied in the North Sea, knowledge about winter zooplankton assemblages is still scarce, despite potential influence of zooplankton overwintering stocks on seasonal plankton succession and productivity. Furthermore, several economically and ecologically important fish species reproduce during winter contributing to the zooplankton community as passive members (eggs) or predators (larvae). To shed some light on winter zooplankton distribution, abundance and composition in the Southern North Sea and Eastern English Channel, we defined assemblages based on mesozoo- and ichthyoplankton data sampled between January and February 2008 using fuzzy-clustering and indicator species. Mesozoo- and ichthyoplankton (eggs+larvae) were integrated in a common analysis by using a spatial grid adapted to the datasets and defined by means of a geostatistical method developed in agronomics. Potential environmental drivers of assemblage distribution were evaluated by means of GLMM and comparison with data from 2022 facilitated insight about the inter-annual representativeness of the assemblages. Five zooplankton assemblages were found varying with regard to total zo",
+  "doi": "10.5281/zenodo.24766223",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MARLEY seafloor observing system, environmental data for 2021-2022",
+  "url": "https://zenodo.org/records/24766221",
+  "published": "2022-01-01",
+  "authors": [
+   "Ifremer, Department of Physical Resources and Sea-Bed Ecosystems"
+  ],
+  "summary": "MARLEY (Monitoring deep-seA coRaL EcosYstems) is a deep seafloor observing system dedicated to the monitoring of cold-water coral habitats. The system is deployed in the Lampaul canyon off Brittany, France since August 2021 and maintained each year during the ChEReef-Obs cruises. The study site is a coral garden dominated by Madrepora oculata, located on a sedimented platform at 780 m depth. MARLEY is equipped with a CTD SBE 37-SIP, an oxygen optode Aanderaa (4330 or 4831), an ADCP Teledyne RDI Workhorse 300kHz, a turbidity sensor Wetlabs ECO NTU (sensitivity: 0-1000 NTU), a sediment trap Technicap PPS 4/3 – 24 bottles and a camera module. The camera module, which can be moved from up to 30 m from the main station, is equipped with a camera AXIS Q1786, two flash lights and a fluorometer &amp; scattering meter SEA-BIRD ECO FLNTU. All sensors are controlled and synchronised by the Communication and Storage Front-end - 2nd generation (COSTOF2), which is also managing data storage. Optical sensors are protected from fouling by electrochlorination (20 seconds, each 6 hours). The oxygen optode is calibrated each year prior to deployment. These datasets provide raw data from the oxygen op",
+  "doi": "10.5281/zenodo.24766221",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data from IOPD cruise Part 2 Water sample analysis and plankton identifications",
+  "url": "https://zenodo.org/records/24766536",
+  "published": "2022-06-28",
+  "authors": [
+   "Flanders Marine Institute"
+  ],
+  "summary": "The Eurofleets+ IOPD research cruise took place from 28/06/2022 till 10/07/2022 in the Uummannaq region in West Greenland where a total of five fjords and the connecting shelf area were sampled. This data upload \"Data from IOPD cruise Part 2 Water sample analysis and plankton identifications\" contains: -Nutrient data of NH4, NO2, NO3, NOX, PO4 and DSi. -Chlorophyll a data. -Fatty acid profiles (in relative abundance) of the microzooplankton and mesozooplankton community. At certain stations the dominant species was picked out to have a separate fatty acid profile. -Phytoplankton identifications and counts by a FlowCam. - Zooplankton identifications of MultiNet samples by microscopy. A maximum of 10 specimen per species, per net, per sampling station were measured. - Zooplankton identifications of the Video Plankton Recorder data, accompanied with depth, temperature, salinity, turbidity, and fluorescence data from the CTD and FLNTU sensors mounted on the VPR. Important Note: This submission has been initially submitted to SEA scieNtific Open data Edition (SEANOE) publication service and received the recorded DOI. The metadata elements have been further processed (refined) in EMODnet",
+  "doi": "10.5281/zenodo.24766536",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Chlorophyl-a datasets collected at the Rabnabad channel, upstream area of BoB (Bangladesh) from March 3rd to 6th 2022",
+  "url": "https://zenodo.org/records/24766546",
+  "published": "2022-09-17",
+  "authors": [
+   "Bangabandhu Sheikh Mujibur Rahman Maritime University"
+  ],
+  "summary": "These datasets were derived from the water samples obtained at the Rabnabad channel, which is located in the Bay of Bengal's upstream region. From March 3rd to 6th 2022, a detailed field survey was conducted. Chlorophyll – a (chl-a) measurements were taken from 32 water samples collected from eight different locations. The sampling was carried out with the help of the Payra Port's vessel 'SAGOR JATRA-1.' Water samples were collected from various depths using a Niskin sampler of HYDRO-BIOS with a non-metallic interior. To obtain in-situ data, water samples were tested in the laboratory according to conventional procedures. In this channel, a large community relies on fishing as a means of their livelihood. Understanding the chlorophyll status in this region is crucial because it forms the basis of the food web and serves as an indicator of primary production, which in turn influences secondary output. In order to isolate the pigments from this murky upstream location, a trustworthy extraction technique need to be identified. Important Note: This submission has been initially submitted to SEA scieNtific Open data Edition (SEANOE) publication service and received the recorded DOI. The",
+  "doi": "10.5281/zenodo.24766546",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Transit shipboard bathymetry from the ODEMAR cruise (Pourquoi Pas?, 2013)",
+  "url": "https://zenodo.org/records/24766625",
+  "published": "2023-11-20",
+  "authors": [
+   "LABORATOIRE DE GEOLOGIE – ENS"
+  ],
+  "summary": "Multibeam bathymetry data, gridded at ~100m, acquired around during the transit towards the Mid-Atlantic ridge axis (13°20'N and 13°30'N oceanic detachments area) during the ODEMAR cruise (2013). Bathymetric data was acquired by the PourQUoi Pas? multibeam system (RESON SEABAT 7150). Data is provided as geotiffs (WGS84) ODM_transit_16Nov.tif Extent -27.8375538800000015,16.3530121699999995 : -26.3755538800000018,16.6860121699999979 Width 1463 Height 334 Data type Float32 - Thirty two bit floating point GDAL Driver Description GTiff GDAL Driver Metadata GeoTIFF Dataset Description /Users/jescartin/WORK/Proyectos/ODEMAR/DATA/Bathygrids/Transit/ODM_transit_16Nov.tif Compression PACKBITS Band 1 STATISTICS_MAXIMUM=-4139.5639648438 STATISTICS_MEAN=-4612.4823849892 STATISTICS_MINIMUM=-4866.7373046875 STATISTICS_STDDEV=121.40234041923 STATISTICS_VALID_PERCENT=29.85 Scale: 1 Offset: 0 More information AREA_OR_POINT=Area TIFFTAG_SOFTWARE=MATLAB 9.14, Mapping Toolbox 5.5 Dimensions X: 1463 Y: 334 Bands: 1 Origin -27.8375538800000015,16.6860121699999979 Pixel Size 0.0009993164730006834189,-0.0009970059880239474058 ODM_transit_17Nov.tif Extent -32.4955601099999996,15.5934151199999995 : -27.81956",
+  "doi": "10.5281/zenodo.24766625",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Composition and abundance of fish assemblages across Yonge Reef, northern Great Barrier Reef, Australia, in 1990",
+  "url": "https://zenodo.org/records/24766627",
+  "published": "2024-03-01",
+  "authors": [
+   "Mediterranean Institute of Oceanography (Marseille)"
+  ],
+  "summary": "This dataset gathers the names of 325 species of fish as well as their trophic category (8), habitat (9), abundance category (6) and minimum abundance (minimum number of individuals recorded per species and replicate), observed in 1990 across Yonge Reef (14°35'S latitude and 145°37'E longitude), an outer-shelf reef located in the northern part of the Great Barrier Reef, Australia. Underwater visual censuses (45 to 60 min) were performed in the nine habitats distinguished from the windward outer side to the leeward lagoon side, between 0.5 and 30 m deep. This dataset is a witness of the specific and trophic structure of fish assemblages across Yonge Reef in 1990 and will serve as a baseline for studies on the impacts of climate change on coral reef fish composition and functioning. Fig : Map of the study reef, Yonge Reef, in outer-shelf position on the northern Great Barrier Reef Image Reference: https://www.seanoe.org/data/00884/99632/illustrations/illustration-216.gif. List of variables Country = Name of country Reef = Name of the reef studied on the Great Barrier Reef Date = Date of observation Zone = Name of the geomophological zone of the reef (Outer slope, Reef flat, Inner slo",
+  "doi": "10.5281/zenodo.24766627",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Marine exploration dataset of the 2015 RAMOGE Exploration: description of observations made during Remotely Operated Vehicle Dives in the RAMOGE agreement area",
+  "url": "https://zenodo.org/records/24766623",
+  "published": "2024-06-01",
+  "authors": [
+   "Universite de la Mediterrannee (U2), GIS Posidonie"
+  ],
+  "summary": "This dataset provides information on the first expedition conducted by the RAMOGE agreement in 2015. Established in 1976, the RAMOGE Agreement enables the 3 member countries (France, Italy and the Principality of Monaco) to implement joint and coordinated actions to limit marine pollution and preserve the coastline and marine environment between Marseille (France) and La Spezia (Italy), fully including the Southern region (France) and Ligurian regions (Italy), as well as the Principality of Monaco. This Agreement is part of the Barcelona Convention. With over forty years of existence, it is a symbol of sub-regional cooperation and solidarity for the preservation of the Mediterranean. This exploration was organized using Italy's maritime resources in 2015, with R/V ASTREA and ROV Polluce III. Fifteen dives were conducted to explore Arma di Taggia and Bordighera canyons in Italy, Dramont canyon and the Nioulargues shoal in France and several deep rock formations in Monaco. All these explorations covered approximately 21 km , recorded 22 h 24 min of video and documented 1791 events at depths ranging from 49 m to 462 m. Metadatas : Events : ID unique of the observations Dive name : nam",
+  "doi": "10.5281/zenodo.24766623",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Underwater visual census around anchored FAD in Mayotte",
+  "url": "https://zenodo.org/records/24766540",
+  "published": "2024-06-04",
+  "authors": [
+   "Marine Natural Park Of Mayotte"
+  ],
+  "summary": "To improve our knowledge of the aggregation of species around anchored FADs in Mayotte, diving surveys are carried out every 3 months on 3 FADs. Various environmental parameters are also collected in order to establish links between them and aggregations. Important Note: This submission has been initially submitted to SEA scieNtific Open data Edition (SEANOE) publication service and received the recorded DOI. The metadata elements have been further processed (refined) in EMODnet Ingestion Service in order to conform with the Data Submission Service specifications. - Country of Origin: Belgium - Data Volume: N/A MB - Dataset Identifier: a53ad03f-3130-1303-3030-000000100437 - Metadata Creation: 2024-06-27 00:00:00 - EMODnet Theme: Biology",
+  "doi": "10.5281/zenodo.24766540",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "smolify/smolified-verilog-krackhack",
+  "url": "https://huggingface.co/smolify/smolified-verilog-krackhack",
+  "published": "2026-02-15",
+  "authors": [
+   "smolify"
+  ],
+  "summary": "model · text-generation · indirme 90 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 90,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MovingShip Preview Subset: An event-level underwater acoustic dataset of vessel passages with linked trajectories",
+  "url": "https://zenodo.org/records/24652482",
+  "published": "2026-11-29",
+  "authors": [
+   "Ling, Chen",
+   "Ma, Shuqing",
+   "Zhang, Lilun",
+   "Lan, Qiang"
+  ],
+  "summary": "MovingShip pairs underwater acoustic recordings with vessel trajectories reconstructed from Automatic Identification System (AIS) records. Each event captures the approach, closest point of approach (CPA), and departure of a vessel relative to a fixed hydrophone. This preview subset contains 10 quality-controlled ship passage events recorded at Strait of Georgia Central (SCVIP), British Columbia, Canada, in May 2020, representing 10 distinct Maritime Mobile Service Identities (MMSIs). The complete dataset will be made publicly available upon publication of the associated data descriptor.",
+  "doi": "10.5281/zenodo.24652482",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory",
+  "url": "https://arxiv.org/abs/2611.40538v1",
+  "published": "2026-11-30",
+  "authors": [
+   "Arkapravo Ghosh",
+   "XinXin Wang",
+   "Shuhan Liu",
+   "Varun Manjunath",
+   "H. -S. Philip Wong",
+   "Priyadarshini Panda"
+  ],
+  "summary": "As computation and memory demands for AI workloads grow, 2.5D accelerators offer a scalable alternative to low-yield monolithic dies. While prior work has focused on reducing data communication, on-chip SRAM dominates energy and area costs during LLM inference. 2T GainCell (GC) memories are a promising alternative due to higher density and lower-leakage than SRAM. However, their limited retention and read bandwidth have prevented their use as general-purpose cache. No prior work has explored LLM inference mapping on 2.5D accelerators while replacing the SRAM cache hierarchy with such energy-efficient but short-retention, slower memories. We present Let2Gain, an end-to-end framework evaluating 2T GainCells as on-chip cache in 2.5D LLM accelerators. Using a GainCell-aware scheduler/mapper along with data-lifetime and thermal simulation-guided refresh energy evaluation, Let2Gain shows that SRAM can be fully replaced by GainCells if occasional throughput loss is acceptable. Across diverse LLMs and serving workloads, we find that for moderately sized caches, nearly all data tiles fit within retention limits, yielding <1% refresh energy overhead. A pure GainCell cache hierarchy reduces i",
+  "doi": null,
+  "arxiv_id": "2611.40538v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Analisis Data Bioekologi Sumber Daya Perairan Menggunakan PAST 5.4",
+  "url": "https://zenodo.org/records/24763917",
+  "published": "2026-12-02",
+  "authors": [
+   "Joudy R.R. Sangari"
+  ],
+  "summary": "Riset bioekologi sumber daya perairan di Indonesia menghadapi paradoks metodologis yang kian nyata. Ketersediaan data lapangan sensus visual ikan karang, makrozoobentos estuaria dan sungai, pemantauan kualitas air&nbsp;kontinu, citra morfometrik spesimen, hingga data environmental DNA (eDNA) - meningkat pesat. Namun, praktik analisis data masih kerap terjebak pada pendekatan berbasis menu (menu‑driven), yaitu memilih uji statistika&nbsp;hanya karena tombolnya mudah diakses tanpa mengaudit kebebasan pseudoreplikasi, asumsi geometris matriks, atau kesesuaian hipotesis ekologisnya. Buku referensi ini membalik paradigma tersebut melalui filosofi rekayasa terbalik berbasis masalah dan ekosistem (problem &amp; ecosystem driven reverse engineering). Setiap bab selalu beranjak dari persoalan bioekologi nyata - kendala jumlah tetap (constant‑sum constraint) pada tutupan bentik 100%, compression effect dominansi taksa toleran polutan, tumpang tindih kohort panjang ikan estuaria, pemisahan pengaruh gradien lingkungan terhadap jarak geograϐis, hingga pergeseran rezim eutroϐikasi waduk. Dari hulu masalah itulah pembaca menelusuri mekanika internal PAST 5.4 (Hammer et al., 2001; Hammer, 2026), m",
+  "doi": "10.5281/zenodo.24763917",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Compound surge–wave joint return periods along the Pacific coast of North America: code and node-level results",
+  "url": "https://zenodo.org/records/24766275",
+  "published": "2026-12-02",
+  "authors": [
+   "Taleghani, Yasaman",
+   "Najafi, Mohammad Reza",
+   "Casas-Prat, Mercè",
+   "Cousineau, Julien"
+  ],
+  "summary": "MATLAB and Python code and node-level results supporting Taleghani et al., 'Evolving dependence and spatial footprints reshape compound surge&ndash;wave extremes along the Pacific coast of North America' (Scientific Reports). Includes event identification, GPD margins, copula fitting and selection, joint return periods, bootstrap significance, attribution experiments, spatial-span (DBSCAN) analysis, figure scripts and the values plotted in all figures and supplementary tables. The folder attribution/ contains the attribution experiments of the revised manuscript (Fig. 5, Supplementary Figs. S6&ndash;S7 and Supplementary Table S5). Following Bevacqua et al. (2019), the complete daily series are quantile-mapped and the complete analysis (thresholds, declustering, pairing, all-event and paired-event GPDs, &mu;, pseudo-observations and the fits of all copula families) is repeated independently on every modified dataset. The folder contains the code, the node-level results, the regional summaries and the validation reports.",
+  "doi": "10.5281/zenodo.24766275",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Downstream Equatorial Basins Pace the Interannual Abyssal Throughflow into the Western Pacific",
+  "url": "https://zenodo.org/records/24740804",
+  "published": "2026-12-02",
+  "authors": [
+   "Hu, Junya"
+  ],
+  "summary": "This dataset contains velocity, temperature, and derived volume transport observed by the mooring at the Yap-Mariana Junction. It is supplementary to the paper \" Downstream Equatorial Basins Pace the Interannual Abyssal Throughflow into the Western Pacific \" submitted to Geophysical Research Letters . Please let me know if you need any more information.",
+  "doi": "10.5281/zenodo.24740804",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exact Single-Determinant Quantum Mechanics in Curved Phase-Space Coordinates: Canonical Absorption of Electron-Electron Interactions into a Deformation Generator",
+  "url": "https://zenodo.org/records/24764425",
+  "published": "2026-12-03",
+  "authors": [
+   "Dananić, Vladimir"
+  ],
+  "summary": "This repository contains the manuscript and 16-core OpenMP Fortran 90/2008 source code for a unified variational formulation of many-electron quantum mechanics in the doubled phase-space Hilbert space, extending our previous operator DFT framework (DOI: 10.5281/zenodo.24755357). Key highlights include: 1. Joint Variational Functional E[&Psi;, F]: Derivation of coupled Euler&ndash;Lagrange equations yielding a deformed Bopp&ndash;Schr&ouml;dinger equation and a stationary phase-space Liouville&ndash;Ehrenfest balance equation. 2. Exact Single-Determinant Theorem: Demonstration that electron-electron Coulomb interactions can be absorbed into a generator F via curved coordinates, allowing a single Slater determinant to act as an exact ground-state eigenfunction. 3. Reproducible Benchmarks: Validation across 1D quartic oscillators, the 6D helium atom, and the 12D D4h square H4 molecule using 16 OpenMP cores. Included files: - Manuscript (PDF) with full derivations and benchmark tables. - Self-contained Fortran 90/2008 source code (`canonical_full_F_h4_16.f90`) with compilation instructions.",
+  "doi": "10.5281/zenodo.24764425",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for Mining ASEAN Tourism Performance Data",
+  "url": "https://zenodo.org/records/24766680",
+  "published": "2026-12-03",
+  "authors": [
+   "Heripracoyo, Sulistyo",
+   "Labregas, Robby Ervito"
+  ],
+  "summary": "Data available: This study is a simulation-based methodological proof of concept and uses no observed platform, review, or official monthly data. The 24-month, six-destination panel (144 destination-months, 140 open) and the 8,640-document synthetic corpus were generated programmatically with the data-generating process",
+  "doi": "10.5281/zenodo.24766680",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Simulated campus group-buying dataset and generator for the Sensitivity-Gated Evaluation Protocol (SGEP) diagnostic case",
+  "url": "https://zenodo.org/records/24766644",
+  "published": "2026-12-03",
+  "authors": [
+   "Peng, Shuhong",
+   "Qian, Jing",
+   "Wang, Jing",
+   "Xiao, Wenxi"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.24766644",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "De-identified dataset for perceived river quality and depressive symptoms",
+  "url": "https://zenodo.org/records/24766385",
+  "published": "2026-12-03",
+  "authors": [
+   "Wu, Shunlong"
+  ],
+  "summary": "De-identified individual-level data; access via request under a signed data use agreement (DUA), contact the Data researcher, Email: 203058@hospital.cqmu.edu.cn. Access is granted solely for non-commercial academic research. The recipient must not attempt to re-identify any participant, must not redistribute the data or share access credentials with any third party, and must not use the data for commercial purposes without prior written permission from the corresponding author. Any publication using the data must cite the dataset DOI. Access may be revoked for breach of these conditions.",
+  "doi": "10.5281/zenodo.24766385",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ustai-quality-audit: replication package for :Label Construction and Source Leakage in Automated User-Story Quality Prediction: An Empirical Audit on UStAI",
+  "url": "https://zenodo.org/records/24766242",
+  "published": "2026-12-03",
+  "authors": [
+   "Butt, Ayesha",
+   "Mustafa, Ahmad",
+   "Badshah, Afzal",
+   "Kamal, Shahid",
+   "Alobaedy, Mustafa Muwafak"
+  ],
+  "summary": "Replication package for an empirical audit of automated user-story quality prediction on the UStAI dataset (Yamani, Baslyman &amp; Ahmed, PROMISE 2025, doi:10.1145/3727582.3728689). The package reproduces the label audit (the as-implemented thesis label L0 evaluates only two of eight intended Quality User Story criteria and assigns the best class to 173 stories whose criteria were never evaluated), builds corrected label variants (L0, L1T5, L1, L2, L1U, L1I and per-criterion targets L3), and evaluates classical text classifiers under a row-level split (S0) and three source-grouped splits (S1 grouped by source abstract, S2 leave-one-generator-out, S3 leave-domain-cluster-out) with nested tuning, cluster-bootstrap confidence intervals, McNemar and Wilcoxon tests and Holm correction. Contents: analysis source (src/, scripts/, configs/), 18 unit tests, derived labels and split assignments, row-level out-of-fold predictions for every model, label, split, fold and seed, all result tables and figures, the methods change log, a data card, the large-language-model annotator condition with its per-item verdicts and provenance check, and the materials prepared for a human validation study tha",
+  "doi": "10.5281/zenodo.24766242",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Data driven intelligent fault location and self-healing control strategy for distribution networks",
+  "url": "https://doi.org/10.1504/ijetp.2028.10082705",
+  "published": "2028",
+  "authors": [
+   "Chuanpu Zhu",
+   "Chaona Yin",
+   "Cong Li",
+   "Gaobao Li",
+   "Zeying Yao"
+  ],
+  "summary": "",
+  "doi": "10.1504/ijetp.2028.10082705",
+  "arxiv_id": null,
+  "query": "SHA-256 ASIC energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Composite funnel control: a simple algorithm for prescribed performance tracking of arbitrary relative degree systems",
+  "url": "https://doi.org/10.1504/ijaac.2028.10082697",
+  "published": "2028",
+  "authors": [
+   "Fahad Wallam",
+   "Attaullah Y. Memon"
+  ],
+  "summary": "",
+  "doi": "10.1504/ijaac.2028.10082697",
+  "arxiv_id": null,
+  "query": "LLM hardware design automation RTL generation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {}
+ }
+]

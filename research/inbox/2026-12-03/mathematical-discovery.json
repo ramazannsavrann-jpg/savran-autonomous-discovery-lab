@@ -1,0 +1,682 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
+  "url": "https://arxiv.org/abs/2611.40707v2",
+  "published": "2026-11-30",
+  "authors": [
+   "Chengwu Liu",
+   "Zijin Feng",
+   "Ye Yuan",
+   "Yifang Qin",
+   "Botao Li",
+   "Jiaxuan Xie",
+   "Siqi Li",
+   "Pu Suo",
+   "Haoli Bai",
+   "Yichun Yin"
+  ],
+  "summary": "Driven by rapid progress in autoformalization and automated theorem proving, formal mathematics is scaling up: mathematicians, often with AI assistance, advance large formalization projects around Lean blueprints, which tightly link a LaTeX proof plan to the Lean codebase. As mathlib and proof automation evolve, finished proofs accumulate optimization opportunities. Yet even in the mature mathlib library, 41% of commits add no new mathematics but improve existing proofs (shortening, deduplication, faster compilation), and 62% of these span multiple files, beyond the reach of theorem-level methods. We introduce OPAL, the first repository-level, metric-driven proof-optimization task, where an agent freely refactors a blueprint repository toward repository-level objectives. We instantiate OPAL with six metrics grounded in empirically mined human maintenance tendencies, including proof length, import closure, mathlib duplication, and elaboration cost. Optimizing these metrics freely, however, invites reward hacking, such as deleting a theorem to shorten the code, so evaluation needs a contract on what must stay intact. Our key observation is that blueprint structure itself supplies thi",
+  "doi": null,
+  "arxiv_id": "2611.40707v2",
+  "query": "abs:\"automated theorem proving\" AND abs:Lean",
+  "projects": {
+   "mathematical-discovery": 6
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Breaking the d^{3/2}√n barrier in stochastic bandit convex optimisation",
+  "url": "https://zenodo.org/records/24766210",
+  "published": "2026-12-03",
+  "authors": [
+   "mt0-svg"
+  ],
+  "summary": "This is AI-generated research: the results, proofs and code were found and written by AI. Credit goes to all the humans whose work it builds on. We prove that the minimax expected regret of stochastic bandit convex optimisation on the unit ball of $\\mathbb R^d$ over $n$ rounds is at most $d^{22/15}\\sqrt n$ up to logarithmic factors, for convex $1$-Lipschitz losses observed through independent centred $1$-subgaussian noise of unknown laws. This contradicts Conjecture 4.4 of Rajaraman and Han, a refinement of a conjecture of Bubeck, Eldan and Lee, which predicts the order $d^{3/2}\\sqrt n$ for $n\\ge d^4$. The bound also puts the dimension exponent of the stochastic problem strictly below $\\frac32$, its value against an adaptive adversary. The proof is formalized in Lean 4 with Mathlib, with only the standard axioms. The conjecture is Conjecture 4.4 of Rajaraman and Han, arXiv:2607.18652 . The exponent 3/2 against an adaptive adversary comes from the upper bound of Bakhtiari, Jamieson, Lattimore and Ratliff, arXiv:2611.33531 , and the lower bound of adversarial-bco . Theorem 1.1 is proved in Lean 4 with Mathlib, with no hypothesis and only the standard axioms, and Comparator checks its",
+  "doi": "10.5281/zenodo.24766210",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 6
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Generator counts for Bunth, Pitrik, Titkos and Virosztek's cost-cone conjecture: beyond the anonymous proof",
+  "url": "https://zenodo.org/records/24768016",
+  "published": "2026-12-03",
+  "authors": [
+   "Ma, Haobo",
+   "Zhang, Wenlin"
+  ],
+  "summary": "We give an alternative to the anonymous proof of exponent monotonicity (Theorem 2.1, November 2026) for Conjecture 9, equation (48), in Section 4 of Bunth, Pitrik, Titkos and Virosztek (arXiv:2501.08066v3). Our finite-exponent argument reduces a phase-averaged sine integral to at most n(n−1)/2 observables for an n-point spectrum. We show that n−1 observables are necessary for 0&lt;p&lt;2 at target exponent 4, and that two are necessary and sufficient for every finite 0&lt;p&lt;q when n=3. These give partial answers to the anonymous manuscript's minimum-generator question. A Lean theorem gives the finite-order inclusion for algebraic tensor costs.",
+  "doi": "10.5281/zenodo.24768016",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 5
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Green's Problem 37: m(N,k) Satisfies an Exact Recurrence for Large k at Fixed N: Green's Problem 37: A Subexponential Fixed-N Error and an Earlier Recurrence",
+  "url": "https://zenodo.org/records/24767804",
+  "published": "2026-12-03",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For positive integers N and k, with L=lcm(1,…,N), H=exp(64N/log(2N)), and S the sum over residues modulo L of each residue's largest divisor ≤N, we have 0≤kS/L−m(N,k)&lt;min{L,H} and m(N,k+L)=m(N,k)+S whenever k≥max{L−1,min{L²,H}} (k≥L−1 for sufficiently large N), while m(N,tL)=tS for every positive integer t. Ben Green's Problem 37 asks whether the minimum size \\(m(N,k)\\) of a set containing a \\(k\\)-term arithmetic progression of each difference \\(1,\\ldots,N\\) satisfies \\(m(N,k)\\gg_k N^{1-c_k}\\) with \\(c_k\\to0\\). In the complementary regime of fixed \\(N\\), let \\(L=\\operatorname{lcm}(1,\\ldots,N)\\) and let \\(S\\) be the sum, over residues modulo \\(L\\), of the largest divisor of each residue that is at most \\(N\\). We prove that, with \\(H_N=\\exp(64N/\\log(2N))\\), the quantity \\(kS/L-m(N,k)\\) lies in \\([0,\\min\\{L,H_N\\})\\) and that \\(m(N,k+L)=m(N,k)+S\\) for \\(k\\ge\\max\\{L-1,\\min\\{L^2,H_N\\}\\}\\). In particular, for all sufficiently large \\(N\\) the recurrence holds for every \\(k\\ge L-1\\). The exact values \\(m(N,tL)=tS\\) are retained. These results improve the fixed-\\(N\\) estimates only; Green's lower-bound conjecture remains open. Status: written proof, AI-reviewed, not formalized in Lean; no",
+  "doi": "10.5281/zenodo.24767804",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Green's Open Problem 36 Witnesses Have Sylow Ranks at Most 4(1+√3)²ε·log(n): Green's Open Problem 36: Clean Differences and a Per-Prime Rank Bound for CKSU Witnesses",
+  "url": "https://zenodo.org/records/24767688",
+  "published": "2026-12-03",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For n subset pairs in an abelian group H of order N and any prime p, the geometric mean of clean-difference counts is at most N·max{1,N/n²}·exp(−d/18), and Cohn–Kleinberg–Szegedy–Umans ε-witnesses satisfy d≤4(1+√3)²ε·log(n), where d is H's p-rank. Green's Open Problem 36 asks whether the simultaneous double product property admits Cohn--Kleinberg--Szegedy--Umans witnesses for every \\(\\varepsilon&gt;0\\) and arbitrarily large \\(n\\). We prove an entropy-weighted alternative that retains the cyclic factor orders of a Sylow \\(p\\)-subgroup. For \\(n\\) pairs of subsets of an abelian group \\(H\\) of order \\(N\\), it gives the upper bound \\(N\\max\\{1,N/n^2\\}e^{-d/18}\\) on the geometric mean of the clean-difference counts, where \\(d=\\dim_{\\mathbb F_p}H[p]\\). For witnesses it gives \\(d\\le 4(1+\\sqrt3)^2\\varepsilon\\log n\\) for every prime \\(p\\), with no additive term. The full problem remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; checked by Claude Sonnet, gpt-6.2-sol (high, xhigh) and an independent Claude Opus review with a literature searc",
+  "doi": "10.5281/zenodo.24767688",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Letac's Conjecture Holds With ≤5 Submaximal Atoms Combined or a 1–5 Split: Green's Problem 28: The (1,5) Case and Restrictions on Fractional Coefficients",
+  "url": "https://zenodo.org/records/24767613",
+  "published": "2026-12-03",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "Two independent finitely supported integer-valued variables with uniform sum, unless both uniform, have ≥6 submaximal atoms combined; if one has one, the other has ≥6, a subset totaling its maximum mass, and submaximal masses not all equal after removing its two outermost submaximal atoms. Letac's conjecture, listed as Green's Problem 28, asks whether two independent, finitely supported integer-valued random variables must each be uniform on their supports if their sum is uniform on its support. We prove that they are uniform if there are at most five positive-mass atoms below the respective maximum masses in total, or if the two counts are \\(1\\) and \\(5\\). More generally, if one variable has exactly one such atom, the other has at least six, some subset of those atoms has total mass equal to the maximum atom mass, and the atoms remaining after deletion of the leftmost and rightmost ones do not all have the same mass. The full conjecture remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; checked by Claude Sonnet, gpt-6.2-sol (hig",
+  "doi": "10.5281/zenodo.24767613",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Tree Sampling for Reinforcement Learning in Automated Algorithm Design with LLMs",
+  "url": "https://arxiv.org/abs/2611.39893v1",
+  "published": "2026-11-29",
+  "authors": [
+   "Rui Zhang",
+   "Ping Guo",
+   "Liyong Lin",
+   "Zhichao Lu",
+   "Qingfu Zhang"
+  ],
+  "summary": "Large Language Model-based Automated Algorithm Design (LLM-AAD) has shown promising results across diverse domains by coupling LLMs with iterative search. Recent efforts have begun to combine this paradigm with reinforcement learning (RL), using reward feedback from algorithm evaluators to update the LLM and better guide subsequent algorithm generation. However, these methods still rely primarily on outcome-level supervision. As a result, intermediate ideas and plans receive no direct credit, even though they guide the direction of algorithm design. We introduce Algorithm Tree Policy Optimization (ATPO), a reinforcement learning method that can be integrated into the algorithm-generation stage of existing LLM-based automated algorithm design methods. ATPO employs tree-based sampling to expand each idea into multiple executable code implementations, using their evaluation outcomes to estimate idea-level quality and provide structured credit at both the idea and code levels. Experiments integrating ATPO with FunSearch, EoH, and OpenEvolve demonstrate improvements over their original counterparts. The learned policy also transfers to held-out problem instances and alternative search m",
+  "doi": null,
+  "arxiv_id": "2611.39893v1",
+  "query": "abs:\"FunSearch\" OR abs:\"AlphaEvolve\"",
+  "projects": {
+   "mathematical-discovery": 3,
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Qubit–Qutrit CQC: Reduction to a 15-Parameter Gibbs Family, Positivity on a Product Tube and a Gibbs Box, and Two Hessian Bounds (Full Inequality Open)",
+  "url": "https://zenodo.org/records/24766974",
+  "published": "2026-12-03",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "Partial results on the complementary quantum correlation (CQC) conjecture of Schneeloch, Broadbent and Howell, I(Z_A:Z_B) + I(X_A:X_B) &le; I(A:B), for a qubit and a qutrit. We prove a maximum-entropy reduction (Proposition R): the inequality follows if a function G is nonnegative on a 15-parameter Gibbs family. We certify G &ge; 0 on an explicit product tube around product states and G &gt; 0.00322 nats on a full-dimensional Gibbs box, certify the pure-qutrit boundary block bound &Phi; &lt; 3/4 on its whole domain, and prove two Hessian bounds, including the spectral-band bound q5 &lt; 0.691. Each certified region is checked by two independent programs; the analytic q5 proof was independently re-checked by a final review. The full qubit&ndash;qutrit CQC inequality remains open. This version also corrects an auxiliary interval checker of the earlier deposit (its rounding error was not used in any proof). Status: written proof with computer-assisted certificates, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra); checked by independent checker programs, AI referees and a Claude Opus final re",
+  "doi": "10.5281/zenodo.24766974",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 3,
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 9,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Green's Problem 72: Lattice Paths Have a Length Lower Bound Under Hyperplane Constraints: Green's Problem 72 (No Three in Line): Path-Length Bounds with Bounded Dual Normals",
+  "url": "https://zenodo.org/records/24768355",
+  "published": "2026-12-03",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For some c_d&gt;0 depending only on d, a path visiting M≥4s distinct points of a covolume-one d-dimensional lattice (d≥2) has length at least c_d(M/s)·min{R^(d−1), (log₂(M/s))^((d−1)/(2d))} if every hyperplane with a nonzero dual normal of length ≤√(d+3)·R contains at most s of those points. Green's Problem 72 asks whether the grid $[N]^2$ contains $2N$ points with no three collinear for every sufficiently large $N$. We prove a path-length bound in any covolume-one lattice in dimension $d\\ge 2$: if a path visits $M\\ge 4s$ distinct points and each hyperplane with a nonzero dual normal of length at most $\\sqrt{d+3}\\,R$ contains at most $s$ of them, then its length is at least \\[ c_d\\frac{M}{s}\\min\\!\\left\\{R^{d-1}, \\bigl(\\log_2(M/s)\\bigr)^{(d-1)/(2d)}\\right\\}. \\] The power of $R$ is necessary. Under full general position, the result gives a planar geometric-mean coordinate-variation bound with logarithmic exponent $1/4$, a three-dimensional length bound with exponent $1/3$, and a conditional lower bound on monotone chain covers. The full no-three-in-line problem remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI",
+  "doi": "10.5281/zenodo.24768355",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Condensed Moore–Schmidt as an isomorphism on all test objects",
+  "url": "https://zenodo.org/records/24767764",
+  "published": "2026-12-03",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "The topological Moore–Schmidt theorem says that a continuous cocycle with values in a compact abelian group is a coboundary if its image under every continuous character is a coboundary. Bihlmaier, Ruoff and Schmale state this criterion in Theorem 4.5.32 and ask for a proof in condensed cohomology. The condensed answer is an isomorphism on every extremally disconnected compact Hausdorff test space. It also shows that every additive family of circle-valued character classes comes from a unique class with values in the original coefficient group. Aspects of Condensed Mathematics, §4.5.4 · Closing question in §4.5.4, PDF p. 328 Let \\(G\\) be any discrete group acting continuously on an extremally disconnected compact Hausdorff space \\(X\\), where extremal disconnectedness means that the closure of every open set is open. Let \\(U\\) be any compact Hausdorff abelian group with trivial coefficient action. Write \\(\\mathbb T=\\mathbb R/\\mathbb Z\\) additively and give the character group \\(A=\\operatorname{Hom}_{\\mathrm{cont}}(U,\\mathbb T)\\) the discrete topology and pointwise addition. For \\(V=U\\) or \\(\\mathbb T\\), write \\(\\underline V\\) for the associated condensed abelian group. The object \\(",
+  "doi": "10.5281/zenodo.24767764",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Green's Problem 37: Exact Values at Multiples of L and Eventual Recurrence: Green's Problem 37: A Subpower Error Bound and Recurrence for Fixed N",
+  "url": "https://zenodo.org/records/24767741",
+  "published": "2026-12-03",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For N,k≥1, with L=lcm(1,…,N), S the sum of max{d≤N:d∣r} over residues r modulo L, and B=exp(CN/log(2N)) for an absolute constant C, the minimum m(N,k) satisfies 0≤kS/L−m(N,k)&lt;min{L,B}, with zero error when L∣k, and m(N,k+L)=m(N,k)+S whenever k≥max{L−1,min{L²,B}}, or whenever k≥L−1 for sufficiently large N. Green's Problem 37 asks how small a subset of \\(\\mathbb N\\) can be if it contains a \\(k\\)-term arithmetic progression of every difference \\(1\\le d\\le N\\). Write \\(m(N,k)\\) for the minimum size, \\(L=\\operatorname{lcm}(1,\\ldots,N)\\), and \\(S=\\sum_{r\\bmod L}\\max\\{d\\le N:d\\mid r\\}\\). We prove that for an absolute constant \\(C\\), with \\(B_N=\\exp(CN/\\log(2N))\\), the error \\(kS/L-m(N,k)\\) is nonnegative and strictly less than \\(\\min\\{L,B_N\\}\\) for all \\(N,k\\ge1\\), and is zero when \\(L\\mid k\\). We also prove \\(m(N,k+L)=m(N,k)+S\\) for \\(k\\ge\\max\\{L-1,\\min\\{L^2,B_N\\}\\}\\), hence for every \\(k\\ge L-1\\) when \\(N\\) is sufficiently large. The full problem, including Green's conjectured lower bound in the fixed-\\(k\\) regime, remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6",
+  "doi": "10.5281/zenodo.24767741",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Green's Problem 36 Requires Group Order ≥ n^(5/2−o(1)) Under Binary Coset Progression Restrictions: Green's Problem 36: Rank Packing and an Obstruction for Polynomially Trimmed Coset Progressions",
+  "url": "https://zenodo.org/records/24767714",
+  "published": "2026-12-03",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For Green's Problem 36 sum configurations and Cohn–Kleinberg–Szegedy–Umans difference configurations, group order is at least n^(5/2−o(1)) if each diagonal contains a polynomially trimmed binary coset progression with untrimmed size at least n^(2−o(1)) and rank plus trimming degree o(log n), both uniformly across diagonals. Green's Problem 36 asks whether, for arbitrarily large \\(n\\), \\(n\\) pairs of subsets of an abelian group of order \\(n^{2+o(1)}\\) can have injective sum diagonals of size \\(n^{2-o(1)}\\) while all off-diagonal sums avoid their union. We prove a fiber-summed packing inequality for a matrix-rank weight that dominates the rectangle weight of the parent note. It implies \\(N\\ge n^{5/2-o(1)}\\) when each diagonal contains a polynomially trimmed binary coset progression whose untrimmed size is at least \\(n^{2-o(1)}\\) and whose progression rank plus trimming degree is \\(o(\\log n)\\), uniformly over the diagonals. The same conclusions hold for the Cohn--Kleinberg--Szegedy--Umans difference diagonals. The unrestricted problem remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / g",
+  "doi": "10.5281/zenodo.24767714",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A fixed law with arbitrarily slow empirical Orlicz norm convergence",
+  "url": "https://zenodo.org/records/24766687",
+  "published": "2026-12-03",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "For every \\(\\alpha\\in[1,2]\\) and every deterministic sequence \\(r_n&gt;0\\) with \\(r_n\\to0\\), there is a single law of population Orlicz norm one whose empirical norm has an error arbitrarily large relative to \\(r_n\\), almost surely. Mies's Theorem 3.5 established this fixed-law conclusion for each polynomial benchmark \\(n^{-\\beta}\\), \\(\\beta&gt;0\\). The question that follows asks whether the same conclusion holds for arbitrary vanishing benchmarks, including logarithmic ones. The statistical lower bound in Theorem 3.6 allows the law to vary with the sample size. Mies, §3, conjecture after Theorem 3.5 . For \\(\\psi_\\alpha(t)=\\exp(|t|^\\alpha)-1\\), the population and empirical norms are \\[ \\|X\\|_{\\psi_\\alpha}=\\inf\\{s&gt;0:\\mathbb E\\psi_\\alpha(|X|/s)\\le1\\},\\qquad \\widehat\\sigma_{\\psi_\\alpha,n}=\\inf\\left\\{s&gt;0:\\frac1n\\sum_{\\ell=1}^n\\psi_\\alpha(|X_\\ell|/s)\\le1\\right\\}. \\] Here \\(X_1,X_2,\\ldots\\) are independent observations with the law of \\(X\\), and each empirical norm uses the first \\(n\\) observations. The law may depend on \\(\\alpha\\) and on the prescribed sequence. For any such infinite sample from the chosen law, \\[ \\|X\\|_{\\psi_\\alpha}=1,\\qquad \\limsup_{n\\to\\infty}\\frac{|\\widehat\\si",
+  "doi": "10.5281/zenodo.24766687",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Symmetric-Side-Channel Assisted Capacity: Positive for the Uniform {I,X,Z} Two-Qubit Pauli Channel up to x = 136785800/240357129, Zero Without Antidegradability at 46 Rational Points, and Positive for Depolarizing at t = 2003/3000",
+  "url": "https://zenodo.org/records/24766963",
+  "published": "2026-12-03",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "We give three finite-certificate results for quantum capacity assisted by symmetric side channels. For the two-qubit Pauli family with identity probability 1-x and equal weights on the eight nonidentity elements of {I,X,Z} tensor {I,X,Z}, we show positivity throughout 0 &lt;= x &lt;= 136785800/240357129 = 0.569094000120... We exhibit zero assisted capacity without antidegradability at rational points in 43 distinct two-qubit Pauli support classes and three distinct qutrit Weyl support classes. For the qubit depolarizing channel at shrinkage t = 2003/3000, two binary ensembles with a 24-dimensional conditioning system give certified positive information differences, the larger yielding an assisted rate greater than 1.08e-58 qubits per use. Each finite claim is checked by two separate implementations. The results do not locate the exact two-qubit Pauli threshold, classify all supports, or yield a near-edge asymptotic rate, and these questions remain open. Status: written proof with computer-assisted certificates, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra); checked by independent checke",
+  "doi": "10.5281/zenodo.24766963",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Uniform bounds for primitive sawtooth profiles and a fixed-base counterexample",
+  "url": "https://zenodo.org/records/24767671",
+  "published": "2026-12-03",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Uniform bounds for primitive sawtooth profiles and a fixed-base counterexample How large can a primitive sawtooth convolution profile become as the conductors and sampling depth vary? Does every structure lie strictly below the limit associated with its own base? We test this comparison using the full-depth prime limit of that base. Let \\(r,s&gt;1\\) be distinct squarefree integers, \\(g=\\gcd(r,s)\\), \\(r_1=r/g\\), and \\(s_1=s/g\\). The primitive convolution coefficient at frequency \\(t\\) is \\[ W_{r,s}(t)=\\sum_{\\substack{u,v\\in\\mathbb Z\\setminus\\{0\\}\\\\ u/r+v/s=t\\\\ \\gcd(u,r)=\\gcd(v,s)=1}}\\frac{1}{uv}. \\] For each positive divisor \\(E\\) of \\(g\\), define the positive-frequency profile by \\[ \\Sigma^*(r,s,E)=\\sum_{k\\ge1}\\frac{1}{k}\\left|W_{r,s}\\!\\left(\\frac{k}{r_1s_1E}\\right)\\right|. \\] The absolute value acts on the signed sum at each frequency. For every such \\(r,s,E\\), the profile satisfies \\(\\Sigma^*(r,s,E)\\le 2\\zeta(3/2)^2\\). This covers \\(E=1\\) and \\(E=g\\), including the case \\(g=1\\) where the endpoints coincide. It also covers pairs for which \\(r_1\\) or \\(s_1\\) is \\(1\\). The sampling equation is \\(au+bv=dk\\), where \\(a=s_1\\), \\(b=r_1\\), and \\(d=g/E\\). Any two of the nonzero coordinate",
+  "doi": "10.5281/zenodo.24767671",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A fixed-weight counterexample to Miyadera's eventual answer-key conjecture",
+  "url": "https://zenodo.org/records/24767665",
+  "published": "2026-12-03",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Can the same true–false guessing pattern maximize the expected number of correct answers at all sufficiently large test lengths for each fixed way of weighting the teacher's answer key? Ryohei Miyadera asks this in Conjecture 8.1 of arXiv:2612.00079v1. The key distribution is defined in §2.1, the proposed guesses are given in pattern (1), and the coordinate scores are defined in equation (2). The conjecture applies to each fixed, nonnegative, nonidentically zero weight and to lengths with at least one nonzero coordinate score. Miyadera, §8, Conjecture 8.1 An admissible teacher's key \\(x\\) of length \\(n\\) has no three consecutive equal answers and has positive surplus \\(d(x)=\\#\\mathrm T-\\#\\mathrm F\\). A function \\(w:\\mathbb Z_{&gt;0}\\to[0,\\infty)\\) assigns the key probability \\(w(d(x))/Z_n^w\\), where \\(Z_n^w=\\sum_x w(d(x))\\) and the sum runs over admissible keys. The probability law is defined when \\(Z_n^w&gt;0\\). The student may choose either answer at each position. For position \\(i\\), let \\(\\varepsilon_i(x)=1\\) for a true entry and \\(-1\\) for a false entry. Then \\[D_i^w(n)=\\sum_x w(d(x))\\varepsilon_i(x),\\qquad \\Pr_w(x_i=\\mathrm T)-\\Pr_w(x_i=\\mathrm F)=\\frac{D_i^w(n)}{Z_n^w}.\\] Mi",
+  "doi": "10.5281/zenodo.24767665",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "kingjones777/Qwen3.8-Flash-Next-Uncensored-ROCmFP4-STRIX_LEAN-GGUF",
+  "url": "https://huggingface.co/kingjones777/Qwen3.8-Flash-Next-Uncensored-ROCmFP4-STRIX_LEAN-GGUF",
+  "published": "2026-08-27",
+  "authors": [
+   "kingjones777"
+  ],
+  "summary": "model · text-generation · indirme 424 · beğeni 4 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 424,
+   "likes": 4,
+   "pipeline_tag": "text-generation",
+   "license": "other"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "LeanProgressIQ/LFM3-1.7B-aura-grounded",
+  "url": "https://huggingface.co/LeanProgressIQ/LFM3-1.7B-aura-grounded",
+  "published": "2026-11-03",
+  "authors": [
+   "LeanProgressIQ"
+  ],
+  "summary": "model · text-generation · indirme 429 · beğeni 2 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 429,
+   "likes": 2,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "zhy936/Gemma-4-26B-A4B-it-Abliterated-QAT-Exact-LeanReasoning-GGUF",
+  "url": "https://huggingface.co/zhy936/Gemma-4-26B-A4B-it-Abliterated-QAT-Exact-LeanReasoning-GGUF",
+  "published": "2026-12-01",
+  "authors": [
+   "zhy936"
+  ],
+  "summary": "model · text-generation · indirme 637 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 637,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Which flux cubics admit a de Sitter minimum in the isotropic two-field model?",
+  "url": "https://zenodo.org/records/24768093",
+  "published": "2026-12-03",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Unrefereed research candidate. A discriminant criterion, bulk minima at the reported tadpole values, and the undecided flux patterns of Prieto, Quirant and Shukla. Context. String theorists want to know whether string theory allows a universe like ours, with a small positive vacuum energy, as a stable state. A common test takes the energy landscape produced by fluxes on hidden dimensions and asks whether it has a valley (a local minimum) at positive height. Even the simplest models are hard: the landscape is a complicated rational function and the fluxes must be integers obeying a budget (the tadpole). This paper studies the simplest model in which these features meet: two complex fields T and U, Kähler potential K = -3 log Im T - 4 log Im U, and superpotential W = A(T) + U B(T) with A and B real cubics. It is the isotropic bulk sector of type IIB Landau-Ginzburg orientifolds without Kähler moduli and a member of the class of type IIA models with non-geometric fluxes studied by Prieto, Quirant and Shukla (JHEP 2024). Results. (1) For a fixed cubic B, some choice of A gives a critical point with positive energy if and only if the discriminant of B is negative (B has one real root an",
+  "doi": "10.5281/zenodo.24768093",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FROM FUNDING SOURCES TO EDUCATIONAL BENEFITS: AN ANALYSIS OF THE RELATIONSHIP BETWEEN FUNDING SOURCES, COST COMPONENTS, AND BUDGET EFFECTIVENESS",
+  "url": "https://zenodo.org/records/24768304",
+  "published": "2026-12-03",
+  "authors": [
+   "Rita Afrina",
+   "Noevandi",
+   "Nurlaila",
+   "Pipit Sandriani",
+   "Sonny Muhammad Ikhsan Mangkuwinata",
+   "Saiful Bahri"
+  ],
+  "summary": "Educational financing involves not only the availability of funds but also how funding sources are translated into budget allocations that support the achievement of educational goals. This article aims to analyze the relationships among educational financing sources, cost components, and budget effectiveness within educational financing management. The study employed a qualitative approach using a literature review method. Data were drawn from relevant scientific journal articles, regulations, and academic literature, particularly publications from 2022 to 2026. The analysis involved identifying, classifying, comparing, and synthesizing concepts and findings from previous studies. The findings indicate that educational financing comes from various sources, including government, communities, educational institutions, the business sector, philanthropic organizations, and other legitimate sources, each with distinct characteristics and conditions governing its use. These funding sources must be allocated across investment, operational, and personal educational costs. Budget effectiveness should be assessed not merely in terms of budget absorption but also by the alignment of educatio",
+  "doi": "10.5281/zenodo.24768304",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Conditioned States as Toric K¨ahler Data A companion note to \"Probability, Context and Differentiation: The Layers\"",
+  "url": "https://zenodo.org/records/24768343",
+  "published": "2026-12-03",
+  "authors": [
+   "Awasthi, Vinay"
+  ],
+  "summary": "Abstract What is new. The individual tools here are known: Fr&acute;echet bands, Vorob&rsquo;ev gluing, toric selection, Picard&ndash;Lefschetz moves. What is new is one geometric landscape in which a decision maker&rsquo;s information state is a point that moves as evidence arrives, and every change it un- dergoes is located, typed and given a consequence. The credal fibre shows what the data leave open; the walls of the mirror potential show where the description changes; each wall is classified as forced or computed. A collision of critical values is forced: the two hypotheses are orthogonal and the crossing is canonical, in every fibre dimension. A caustic forces its intersection number, but the side from which it was approached is a convention the data cannot fix. A Stokes event carries intersection numbers that must be computed. Rings of contexts show where gluing fails and by how much. The history of the state records what can be committed at once and what must wait. The landscape is mapped completely for 2 &times; 3 tables, at the level of critical values for 3 &times; 4, and by calibration for 3 &times; 3. It explains how an information state flows; whether it also anticip",
+  "doi": "10.5281/zenodo.24768343",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 1159,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The pretorsion theory on the category of pretorsion theories",
+  "url": "https://zenodo.org/records/24767749",
+  "published": "2026-12-03",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Janelidze asked whether pretorsion theories themselves admit a pretorsion theory whose torsion objects are the triples in which every object is torsion and whose torsion-free objects are the triples in which every object is torsion-free. The answer is yes for the ordinary category \\(\\mathrm{PT}\\) of pretorsion theories on categories small in any fixed universe. The two classes are exactly \\((\\mathcal C,\\mathcal C,\\mathcal F)\\) and \\((\\mathcal C,\\mathcal T,\\mathcal C)\\). In the first class, the inclusion of \\(\\mathcal F\\) has a left adjoint with epimorphic units. In the second, the inclusion of \\(\\mathcal T\\) has a right adjoint with monomorphic counits. Janelidze, §5, first remark ( arXiv record for the paper, §5 ). In a pretorsion theory \\(P=(\\mathcal C,\\mathcal T,\\mathcal F)\\), the torsion and torsion-free subcategories are full and closed under isomorphism. Their intersection \\(\\mathcal Z=\\mathcal T\\cap\\mathcal F\\) consists of the neutral objects. A morphism is null if it factors through a neutral object, and every map from a torsion object to a torsion-free object is null. For each object \\(x\\), choose a relative short exact sequence \\(T_x\\xrightarrow{m_x}x\\xrightarrow{e_x}F_x\\",
+  "doi": "10.5281/zenodo.24767749",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A rank-constrained formula and common-factor witnesses for finite-ancilla spectral radii",
+  "url": "https://zenodo.org/records/24767661",
+  "published": "2026-12-03",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "A rank-constrained formula and common-factor witnesses for finite-ancilla spectral radii A finite ancilla of dimension \\(d\\) restricts the rank of the positive matrix that can certify a spectral value. For every completely positive map \\(\\mathcal E:M_n(\\mathbb C)\\to M_n(\\mathbb C)\\), with \\(n\\geq 1\\) and integer \\(d\\geq 1\\), the finite-ancilla spectral radius in the map normalization is \\[m=\\rho_{2,d}(\\mathcal E)=\\max\\{t\\geq 0:\\ \\exists P\\succeq 0,\\ \\operatorname{Tr}P=1,\\ \\operatorname{rank}P\\leq d,\\ \\mathcal E(P)\\succeq tP\\}.\\] Here \\(\\succeq\\) denotes the positive semidefinite order. The maximum is attained. At \\(d=1\\) the admissible matrices \\(P\\) have rank one. For \\(d\\geq n\\) every positive semidefinite trace-one matrix is admissible. To connect the formula with the tensor quotient, write \\(\\mathcal E=\\mathcal E_A\\) for a finite tuple \\(A=(A_i)_{i=1}^r\\) of \\(n\\times n\\) matrices, where \\(\\mathcal E_A(X)=\\sum_i A_iXA_i^*\\). For \\(d\\times d\\) auxiliary matrices \\(C=(C_i)_{i=1}^r\\), set \\(\\mathcal E_C(Y)=\\sum_i C_iYC_i^*\\) and \\(\\mathcal L_{A,C}(Z)=\\sum_i A_iZC_i^*\\) on \\(n\\times d\\) matrices. With \\(\\rho\\) denoting the ordinary spectral radius, the tuple quantity \\(\\rho_{2,d}(A",
+  "doi": "10.5281/zenodo.24767661",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Countable slice determination of centers under unconditional Schauder decompositions",
+  "url": "https://zenodo.org/records/24767621",
+  "published": "2026-12-03",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Countable slice determination of centers under unconditional Schauder decompositions Can the closed unit ball of a Banach space with an unconditional Schauder basis have no slicely countably determined (SCD) point? No. Its origin is an SCD point for the given norm, for every finite unconditional constant. This answers Question 5.5 of Triinu Lõo and Yoël Perreau, §5, p. 18, including their equivalent formulation about the origin. Question 5.5 in the original paper More generally, let \\(X\\) be a real or complex Banach space with an unconditional Schauder basis or an unconditional finite-dimensional Schauder decomposition. If \\(E\\subseteq X\\) is bounded, is centrally symmetric about \\(c\\), and contains \\(c\\), then \\(c\\) is an SCD point of \\(E\\). The set may be nonconvex or nonclosed. Here point determination means that there is a countable family of slices of \\(E\\) such that every \\(M\\subseteq E\\) meeting each slice has \\(c\\in\\overline{\\operatorname{conv}}M\\), with closure in norm. To construct the slices, set \\(C=E-c\\). For \\(f\\in X^*\\) put \\(h_C(f)=\\sup_{x\\in C}\\operatorname{Re}f(x)\\), with \\(\\operatorname{Re}f(x)=f(x)\\) over the reals. Let \\(Q_A\\) project onto the coordinates or bl",
+  "doi": "10.5281/zenodo.24767621",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "RoseCoin: Amortizing black-box forgery defense into one-step inversion for latent watermark verification",
+  "url": "https://doi.org/10.1016/j.displa.2026.103761",
+  "published": "2027-04",
+  "authors": [
+   "Yiwei Yang",
+   "Zheyuan Liu",
+   "Huiyu Duan",
+   "Xiaohong Liu",
+   "Yucheng Zhu",
+   "Jia Wang"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.displa.2026.103761",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Communication-efficient federated learning: A review with a root-cause-driven taxonomy and quantitative evaluation",
+  "url": "https://doi.org/10.1016/j.future.2026.108944",
+  "published": "2027-05",
+  "authors": [
+   "Li Li",
+   "Kaili Shao",
+   "Qunzhong Fu",
+   "Xin He",
+   "Shuyan Wu"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.future.2026.108944",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Geometry-aware surface Gaussian generation for dual-branch rendering and reconstruction",
+  "url": "https://doi.org/10.1016/j.patcog.2026.115424",
+  "published": "2027-05",
+  "authors": [
+   "Feng Zhao",
+   "Hongmin Liu",
+   "Bin Fan"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.patcog.2026.115424",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Sludge-derived Fe/Al dual-atom with d-p block synergy for peroxymonosulfate activation to accelerate singlet oxygen generation",
+  "url": "https://doi.org/10.1016/j.apcatb.2026.127868",
+  "published": "2027-05",
+  "authors": [
+   "Yang Meng",
+   "Huahan Huang",
+   "Qifan Zhou",
+   "Xiaonuan Wang",
+   "Gang Xue"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.apcatb.2026.127868",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Secure data sharing for IoMT in blockchain environments: A Stackelberg profit-driven approach based on data quality assessment",
+  "url": "https://doi.org/10.1016/j.future.2026.108945",
+  "published": "2027-05",
+  "authors": [
+   "Rong Jiang",
+   "Yukun Xue",
+   "Xuetao Pu",
+   "Yulin Li",
+   "Xueke Wang"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.future.2026.108945",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

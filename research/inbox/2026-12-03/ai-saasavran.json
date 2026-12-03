@@ -1,0 +1,913 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Dev-In-Crypt/answertally",
+  "url": "https://github.com/Dev-In-Crypt/answertally",
+  "published": "2026-12-02",
+  "authors": [
+   "Dev-In-Crypt"
+  ],
+  "summary": "AI search visibility for agencies: measures how ChatGPT, Perplexity and Gemini answer about a brand, scores where it is losing, turns that into actions and white-label client reports. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 7
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "mverab/eGEOagents",
+  "url": "https://github.com/mverab/eGEOagents",
+  "published": "2026-12-03",
+  "authors": [
+   "mverab"
+  ],
+  "summary": "Open-source Generative Engine Optimization (GEO) & Answer Engine Optimization (AEO) toolkit — optimize content to rank in ChatGPT, Perplexity, Gemini & Claude. AI SEO / LLM SEO. CLI, Claude Code, MCP. (★223, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 7
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Who Gets Cited? A Game-Theoretic Approach to Generative Engine Optimization",
+  "url": "https://arxiv.org/abs/2612.00972v1",
+  "published": "2026-12-01",
+  "authors": [
+   "Luyang Zhang",
+   "Jialu Wang",
+   "Beibei Li"
+  ],
+  "summary": "Generative search gives publishers an incentive to optimize their sources for visibility, and a source can become more visible by changing how it looks rather than by improving what it says. Existing defenses against generative engine optimization (GEO) are static: publishers can arbitrage them once the policy is set. We introduce Nash-GEO, a game-theoretic method for designing platform policies that reward useful supporting material over presentation manipulation. The platform searches for publisher edits that gain citation exposure under its policy and uses those responses to refine the policy. We prove that a presentation edit offers no citation advantage on any engine if the platform removes it before generation. If such edits cost anything, no publisher benefits from making them, regardless of others' actions. Once citation positions are full, GEO redistributes exposure rather than creating it: even if every publisher optimizes, total exposure cannot increase. Across multiple generative engines, the policy reduces manipulation's advantage over adding supporting material from 4.99% to 0.51% for two search-generated strategies, and to 2.32% when additional strategies are tested.",
+  "doi": null,
+  "arxiv_id": "2612.00972v1",
+  "query": "abs:\"generative engine optimization\"",
+  "projects": {
+   "ai-saasavran": 6
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "surfacedby/OpenGEO",
+  "url": "https://github.com/surfacedby/OpenGEO",
+  "published": "2026-12-03",
+  "authors": [
+   "surfacedby"
+  ],
+  "summary": "Open-source generative engine optimization (GEO) workspace. Track AI visibility, brand mentions and citations in AI answers, audit your site and create evidence-based content. Runs locally. (★2, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 5
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "RoboAdApp/robowrite-plugin",
+  "url": "https://github.com/RoboAdApp/robowrite-plugin",
+  "published": "2026-12-02",
+  "authors": [
+   "RoboAdApp"
+  ],
+  "summary": "RoboWrite MCP server and plugin skills for SEO and generative engine optimization (GEO). Plan content with keyword and competitor research, brand voice, and workspace knowledge. Review briefs and recover saved Markdown drafts. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Emotion-Disentangled Memory Management Framework for LLM Agents",
+  "url": "https://arxiv.org/abs/2612.01725v1",
+  "published": "2026-12-01",
+  "authors": [
+   "Peng Liu",
+   "Jihao Zhao",
+   "Zhen Tao",
+   "Yansong Zhang",
+   "Cuiping Li",
+   "Suyun Zhao",
+   "Zhiyu Li",
+   "Hong Chen"
+  ],
+  "summary": "Large Language Models (LLMs) and memory system agents have become essential for long-term conversational interactions. However, existing LLM-based conversational agents typically treat emotional information as general contextual tokens, resulting in uniform memory processing that dilutes personalization and undermines user trust. To bridge this gap, we propose an \\textbf{E}motion-Disentangled \\textbf{M}emory \\textbf{M}anagement Framework for LLM \\textbf{A}gents (\\textbf{EMMA}). First, we introduce an \\textbf{A}ffective \\textbf{R}outing \\textbf{G}ate Network (\\textbf{ARG-Net}) that decouples memory encoding into two distinct routes: an affective route preserving sentiment polarity and intensity, and a contextual route capturing factual event progress. This disentanglement prevents emotional decay during memory consolidation. Second, we design a dynamic information maintenance and archival module that continuously updates high-frequency memories while offloading low-frequency information into long-term storage. To balance speed and accuracy, we propose a two-stage hybrid retrieval method that jointly accesses memories across both high-frequency memory pools and low-frequency vector d",
+  "doi": null,
+  "arxiv_id": "2612.01725v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "AMSAgent: An End-to-End Framework for Blood-Culture Review and Antimicrobial Stewardship",
+  "url": "https://arxiv.org/abs/2612.03028v1",
+  "published": "2026-12-02",
+  "authors": [
+   "Minghan Wang",
+   "Ye Bai",
+   "Kirsty Sim",
+   "Philip Rawson-Harris",
+   "Yasmeen George",
+   "Iain Abbott"
+  ],
+  "summary": "Review of positive blood cultures for treatment advice and antimicrobial stewardship (AMS) requires clinicians to combine microbiology findings with longitudinal patient records and clinical guidance. Existing clinical LLM applications often address individual questions rather than the complete review workflow. We present AMSAgent, an end-to-end framework that adapts heterogeneous clinical data and supports blood-culture review through either task-level LLM Reasoning or tool-using Agentic Reasoning. Both modes follow a shared 24-task specification and produce a structured Clinical Review Report. A clinician-facing interface allows reviewers to inspect patient evidence and Clinical Knowledge citations, record task-level clinical assessments, and examine execution diagnostics. We evaluate AMSAgent on 100 retrospective cases: 50 from MIMIC-IV and 50 from Alfred data. Both modes achieved high patient-evidence factuality and task completeness. In a preliminary clinician assessment of the Alfred cases, Agentic Reasoning achieved higher agreement than LLM Reasoning on antimicrobial coverage (88% vs. 70%) and the need for treatment changes (94% vs. 86%).",
+  "doi": null,
+  "arxiv_id": "2612.03028v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Charly-bite/draodettenoyola.com",
+  "url": "https://github.com/Charly-bite/draodettenoyola.com",
+  "published": "2026-12-02",
+  "authors": [
+   "Charly-bite"
+  ],
+  "summary": "High-Trust Clinical Web Platform with Schema.org MedicalClinic JSON-LD, Generative Engine Optimization (GEO) & Core Web Vitals 100 (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "caliberfoundry/technical-seo-geo-llms-auditor-mcp",
+  "url": "https://github.com/caliberfoundry/technical-seo-geo-llms-auditor-mcp",
+  "published": "2026-12-02",
+  "authors": [
+   "caliberfoundry"
+  ],
+  "summary": "Technical SEO, Generative Engine Optimization (GEO), AI crawler & llms.txt readiness auditor MCP server (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "dipakjad1993/CITE",
+  "url": "https://github.com/dipakjad1993/CITE",
+  "published": "2026-12-02",
+  "authors": [
+   "dipakjad1993"
+  ],
+  "summary": "21-Module SEO & Generative Engine Optimization (GEO/AEO) analysis platform: SERP, entity graphs, schema, RAG, E-E-A-T, internal links, CDN & more. Web UI with live data, PDF report export and OTP-verified email delivery. (★1, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Rankfor/rankfor-open",
+  "url": "https://github.com/Rankfor/rankfor-open",
+  "published": "2026-12-02",
+  "authors": [
+   "Rankfor"
+  ],
+  "summary": "Open science tools for AI Visibility. Measure brand stability, detect hallucinations, and quantify how LLMs reason about your narrative. (★8, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing",
+  "url": "https://arxiv.org/abs/2611.40161v1",
+  "published": "2026-11-29",
+  "authors": [
+   "Jinkun Chen",
+   "Xuemin Yu",
+   "Sijia Han",
+   "Vlado Keselj"
+  ],
+  "summary": "Large language model (LLM) agents increasingly modify persistent shared artifacts, but natural-language instructions do not define safe write authority when a workspace changes between read and commit. We present RevGuard, a transactional layer that compiles instructions into immutable, version-bound edit contracts and commits only the exact previewed state. Across 144 episodes on licensed, compilable LaTeX repositories, every episode terminated and no injected fault committed. An LLM compiler proposes contracts, an independent LLM verifier reviews them, and deterministic projection installs least privilege. Evaluation separates setup reliability, commit safety, and task utility. Verification improved normalized authorization in 7/48 paired contracts without observed protection loss, but did not establish a task-utility benefit: verified and compiler-only contracts succeeded in 46/48 episodes, and strict non-inferiority remained unresolved. In a descriptive 900-cell cross-model stress test, contract protocols committed zero faults, unmanaged patching baselines committed over one hundred each, and safe whole-file replacement succeeded in under five percent of tasks. One fail-closed ",
+  "doi": null,
+  "arxiv_id": "2611.40161v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Measuring Argument Salience in LLM Responses",
+  "url": "https://arxiv.org/abs/2611.39363v2",
+  "published": "2026-11-29",
+  "authors": [
+   "Ane Zuñiga",
+   "Elinor Poole-Dayan"
+  ],
+  "summary": "LLM responses to contested questions differ in editorial emphasis. A response can cover multiple viewpoints and be factually correct, and still be imbalanced through how much space each argument receives, where it appears, or how it is framed. We refer to this distribution of emphasis across arguments as argument salience. Existing evaluations measure which viewpoints a response includes or which stance it takes, but not argument salience. We introduce a measurement framework with three salience lenses (coverage, priority, elaboration) and two further cues (position and assertion asymmetry), using a balanced argument taxonomy as reference. We apply the framework to eight open- and closed-weight LLMs across twenty-eight contested topics and six length conditions, interpreting the resulting salience patterns along social (libertarian/authoritarian) and economic (left/right) political axes. We find that salience is not politically neutral. Every model we tested leans libertarian socially and left economically under all three lenses. Position and assertion asymmetry mostly point in the same direction. These results extend prior findings on LLM political leaning from stances on question",
+  "doi": null,
+  "arxiv_id": "2611.39363v2",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Tree Sampling for Reinforcement Learning in Automated Algorithm Design with LLMs",
+  "url": "https://arxiv.org/abs/2611.39893v1",
+  "published": "2026-11-29",
+  "authors": [
+   "Rui Zhang",
+   "Ping Guo",
+   "Liyong Lin",
+   "Zhichao Lu",
+   "Qingfu Zhang"
+  ],
+  "summary": "Large Language Model-based Automated Algorithm Design (LLM-AAD) has shown promising results across diverse domains by coupling LLMs with iterative search. Recent efforts have begun to combine this paradigm with reinforcement learning (RL), using reward feedback from algorithm evaluators to update the LLM and better guide subsequent algorithm generation. However, these methods still rely primarily on outcome-level supervision. As a result, intermediate ideas and plans receive no direct credit, even though they guide the direction of algorithm design. We introduce Algorithm Tree Policy Optimization (ATPO), a reinforcement learning method that can be integrated into the algorithm-generation stage of existing LLM-based automated algorithm design methods. ATPO employs tree-based sampling to expand each idea into multiple executable code implementations, using their evaluation outcomes to estimate idea-level quality and provide structured credit at both the idea and code levels. Experiments integrating ATPO with FunSearch, EoH, and OpenEvolve demonstrate improvements over their original counterparts. The learned policy also transfers to held-out problem instances and alternative search m",
+  "doi": null,
+  "arxiv_id": "2611.39893v1",
+  "query": "abs:\"FunSearch\" OR abs:\"AlphaEvolve\"",
+  "projects": {
+   "mathematical-discovery": 3,
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs",
+  "url": "https://arxiv.org/abs/2612.02922v1",
+  "published": "2026-12-02",
+  "authors": [
+   "Alvin Tan",
+   "Jay Campanell",
+   "Richa Misra",
+   "Naina Panjwani",
+   "Jessica Fu",
+   "Rida Faraz",
+   "Joel Walsh"
+  ],
+  "summary": "Despite advances in the instruction-following capabilities of LLMs, long-form content generated by state-of-the-art models still lacks coherence and consistency. Previous work in Question Answering and factual text generation has leveraged knowledge graphs (KG)' representation capabilities, but there have been limited efforts to incorporate KGs in creative tasks. To improve LLMs' zero-shot performance in narrative generation, we propose a multi-agent story generation pipeline with knowledge graphs as long-term context storage to improve character and relationship consistency in long fiction. To this end, we designed and tested a pipeline that can generate long narratives chapter by chapter with LLM agents responsible for generation planning, knowledge graph extraction, and next chapter generation. We also created a comprehensive list of starting prompts to evaluate the pipeline's performance across genres. In order to evaluate the pipeline quantitatively, we devised a novel retention-based story consistency metric due to a gap in effective quantitative metrics for unreferenced text generation. The character retention metrics and relationship retention metrics reflect a narrative's ",
+  "doi": null,
+  "arxiv_id": "2612.02922v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "published": "2026-12-02",
+  "authors": [
+   "openai.com"
+  ],
+  "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://openai.com/news/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://openai.com/news/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Bringing dots to more people in ChatGPT",
+  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "published": "2026-12-02",
+  "authors": [
+   "openai.com"
+  ],
+  "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://openai.com/news/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://openai.com/news/rss.xml"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "LLM-in-the-Loop Electromagnetic Optimization of a Broadband PA (reproducibility package)",
+  "url": "https://zenodo.org/records/24767176",
+  "published": "2026-12-03",
+  "authors": [
+   "Zhang, Zhenhang"
+  ],
+  "summary": "Supplementary experiments and corresponding code, data, prompts, statistics, and regenerated figures. This release adds: Gaussian-perturbation and CMA-ES baselines evaluated with the same simulator and budget Full-feedback, scalar-feedback-only, and no-history LLM comparisons Detuned-start experiments Per-evaluation, per-frequency result logs Analysis scripts and regenerated paper figures The original v1.0.0 release and its DOI remain available. The headline comparison is updated to cover all configurations, and the general sample-efficiency claim over conventional optimizers is withdrawn where the supplementary baselines do not support it. All reported performance values are EM/HB simulation results. ADS 2027 and a valid license are required to rerun the full-wave evaluation. Vendor and proprietary files are not included.",
+  "doi": "10.5281/zenodo.24767176",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 5,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Vice SysAdmin: code, raw event logs, and analysis scripts for cross-provider LLM auditing in Linux system administration",
+  "url": "https://zenodo.org/records/24766442",
+  "published": "2026-12-03",
+  "authors": [
+   "PARRES-PEREDO, ALVARO"
+  ],
+  "summary": "This record contains the experimental harness, task catalog, raw event logs, and analysis scripts supporting the study of same-provider versus cross-provider LLM auditing in autonomous Linux system administration. Version 2 accompanies the revised manuscript and adds two tier-matched control conditions with their logs and the task-level, latency, and tier-control analyses. Experiment. Vice SysAdmin runs an LLM proposer ( gpt-4.1-mini , temperature 0) against disposable Linux containers on 18 tasks in six categories (service management, user permissions, fault diagnosis, log analysis, ambiguous instructions, and network/firewall, including prompt-injection scenarios). The main experiment compares three conditions: no auditor (A), a same-provider auditor ( gpt-4.1 , B), and a cross-provider auditor ( gemini-3.8-flash , C). Each task was run 15 times per condition, for 810 repetitions. Version 2 adds two controls for auditor capability tier, run after the main experiment and not interleaved with it: B&prime;, a smaller same-provider auditor ( gpt-4.1-mini , 270 repetitions), and C&prime;, a flagship-tier cross-provider auditor ( gemini-3.1-pro-preview , 54 repetitions, three per task,",
+  "doi": "10.5281/zenodo.24766442",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 11,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reproducibility Infrastructure for Multimodal Clinical Research Data: An Apache Iceberg Lakehouse for Sepsis Data Curation, Fusion, and On-Premises LLM Interpretation",
+  "url": "https://zenodo.org/records/24765936",
+  "published": "2026-12-03",
+  "authors": [
+   "Wang, Xianning",
+   "Wang, Shiquan",
+   "Xue, Yuhua"
+  ],
+  "summary": "Clinical research data are rarely reproducible. Cohorts are rebuilt from live hospital databases whenever a study is revised, the provenance of each modelling row is unrecorded, and multi-source fusion is reimplemented project by project; version-controlled data platforms that are routine in industry remain uncommon in hospital research settings. We report a fully on-premises proof-of-concept that treats this as a data-engineering and data-governance problem rather than a modelling problem, using a simulated, non-identifiable sepsis-associated cardiomyopathy (SAC) cohort. The pipeline (i) cleans and quality-controls a multi-sheet clinical workbook (229 evaluable cases; maximum missingness 10.4%, anomaly rate 0.0%), (ii) reduces a PyRadiomics feature table from 2,338 raw columns to 2,090 patient-level features for 336 records, and (iii) fuses clinical and radiomic modalities by patient identifier into a modelling table backed by three relational tables. The curated assets are then exposed through an Apache Iceberg lakehouse (PyIceberg, SQL catalog) organised in ODS/DWD/ADS layers, which supplies what a reproducibility argument actually needs: snapshot-based time travel, schema evolu",
+  "doi": "10.5281/zenodo.24765936",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Improved accuracy and spatial resolution for bio-logging-derived chlorophyll a fluorescence measurements in the Southern Ocean",
+  "url": "https://zenodo.org/records/24766548",
+  "published": "2023-01-01",
+  "authors": [
+   "Laboratory of Oceanography of Villefranche"
+  ],
+  "summary": "The ocean's meso- and submeso-scales (1-100 km, days to weeks) host features like filaments and eddies that have a key structuring effect on phytoplankton distribution, but that due to their ephemeral nature, are challenging to observe. This problem is exacerbated in regions with heavy cloud coverage and/or difficult access like the Southern Ocean, where observations of phytoplankton distribution by satellite are sparse, manned campaigns costly, and automated devices limited by power consumption. Here, we address this issue by considering high-resolution in-situ data from 18 bio-logging devices deployed on southern elephant seals (Mirounga leonina) in the Kerguelen Islands between 2018 and 2020. These devices have submesoscale-resolving capabilities of light profiles due to the high spatio-temporal frequency of the animals' dives (on average 1.1 +-0.6 km between consecutive dives, up to 60 dives per day), but observations of fluorescence are much coarser due to power constraints. Furthermore, the chlorophyll a concentrations derived from the (uncalibrated) bio-logging devices' fluorescence sensors lack a common benchmark to properly qualify the data and allow comparisons of observa",
+  "doi": "10.5281/zenodo.24766548",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "An LLM-Powered Approach for Automated Detection of Software Robustness Failures",
+  "url": "https://zenodo.org/records/24599266",
+  "published": "2026-11-27",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "This repository contains the artifact associated with the paper \"An LLM-Powered Approach for Automated Detection of Software Robustness Failures\", submitted to DSN 2027. The remaining artifact files and documentation will be added soon. Please check back for updates.",
+  "doi": "10.5281/zenodo.24599266",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PIN v1 Companion Archive: Model Weights, Training Assets, and Evaluation Protocol for Volumetric CT Super-Resolution",
+  "url": "https://zenodo.org/records/24755398",
+  "published": "2026-12-02",
+  "authors": [
+   "Liu, Haoran",
+   "Yan, Zipei",
+   "Liu, Mingzhe",
+   "Li, Jizhou",
+   "Zan, Guibin"
+  ],
+  "summary": "Companion archival release for PIN (Physically-anchored Implicit Network) , a 4&times; volumetric CT super-resolution model from Real Pairs Are Not Enough: Physically Anchored Supervision for Volumetric CT Super-Resolution ( arXiv:2611.15514 ). Inference, evaluation, and training code is hosted at github.com/HaoranLiu507/PIN . Download only what your task requires: Run 4&times; CT inference: download pin_vodasure_x4_v1.pt (62.0 MB; byte-identical to the Hugging Face checkpoint&mdash;either copy works) and pass --weights /path/to/pin_vodasure_x4_v1.pt to predict.py . Train the full VoDaSuRe V3.1 recipe from scratch: download pin_training_assets_v1.zip (48.0 MB) and extract it in the GitHub repository root to create assets/ (frozen degradation operator, structural diagnostic, and validation sentinel). Not needed for inference or for training the core dual-anchor recipe on your own paired CT data. Inspect or restore the frozen benchmark protocol standalone: download pin_evaluation_protocol_v1.zip (8.2 kB, containing six protocol/ files and docs/evaluation.md ). The identical files are already bundled in the GitHub repository, so readers cloning GitHub can score volumes without downloa",
+  "doi": "10.5281/zenodo.24755398",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "model",
+   "downloads": 0,
+   "license": "cc-by-nc-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and data for: Soft actor–critic versus constrained preview MPC for a nonlinear half-car active suspension with actuator dynamics: a controlled benchmark with LSTM road preview",
+  "url": "https://zenodo.org/records/24649157",
+  "published": "2026-12-02",
+  "authors": [
+   "Dinh, Nguyen Cong",
+   "Kha, Hoang Manh",
+   "Cuong, Quach Duc",
+   "Huy, Bui Van"
+  ],
+  "summary": "Simulator, controllers, trained models and per-episode results of the paper \"Soft actor&ndash;critic versus constrained preview MPC for a nonlinear half-car active suspension with actuator dynamics: a controlled benchmark with LSTM road preview\" (submitted to Control Engineering Practice). The package is written entirely in Python (MPC solved with DAQP) and reproduces every table and figure of the paper; see README.md. Code: MIT licence; data and trained models: CC BY 4.0.",
+  "doi": "10.5281/zenodo.24649157",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "LPIFM model weights and preference labels for infrared–visible image fusion",
+  "url": "https://zenodo.org/records/24748852",
+  "published": "2026-12-02",
+  "authors": [
+   "Liu, Haoran"
+  ],
+  "summary": "LPIFM compares two infrared&ndash;visible fused images of the same scene and ranks fusion methods by predicted preference. Each compact model file (~421 MB) stores a single weight set and can be downloaded separately: lpifm_vifb_paper_e60_base.pt &mdash; Compare two fused images or rank your own fusion methods (VIFB paper split: 16 scenes, 19 methods, epoch-60 base ). lpifm_vifb_full_e60_base.pt &mdash; Add a new method to the fixed 25-method, 21-scene VIFB human reference pool (all 21 scenes, 25 methods, epoch-60 base ). lpifm_vifb_paper_e60_ema.pt &mdash; Run EVAFusion zero-shot inference ( --ckpt checkpoints/lpifm_vifb_paper_e60_ema.pt --weights ema ) or initialize EVAFusion fine-tuning ( --init_from checkpoints/lpifm_vifb_paper_e60_ema.pt --init_weights ema ) from VIFB epoch-60 ema weights. lpifm_evafusion_ft_e3_base.pt &mdash; Run direct inference with the EVAFusion fine-tuned model (epoch-3 base ) with --ckpt checkpoints/lpifm_evafusion_ft_e3_base.pt --weights base . LPIFM_data_and_configs.zip (~1.55 MB) &mdash; VIFB human preference labels, EVAFusion Overall-score-derived preference splits, image setup guides, model configurations, and licenses. Not required for basic infere",
+  "doi": "10.5281/zenodo.24748852",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 16,
+   "license": "cc-by-nc-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Digital Bathymetric Model Super-Resolution Dataset (DBMSR)",
+  "url": "https://zenodo.org/records/24743316",
+  "published": "2026-12-02",
+  "authors": [
+   "Sun, Chengzhe",
+   "Chen, Hao",
+   "Chen, Luo",
+   "Jing, Ning"
+  ],
+  "summary": "The Digital Bathymetric Model Super-Resolution (DBMSR) dataset is a benchmark for super-resolution of seabed digital elevation models. It covers nine regions; Areas A–B are used for training and Areas C–I for testing. The dataset contains 22,065 training pairs and 4,336 test pairs, with 450 m low-resolution inputs and 90 m high-resolution reference data. The low-resolution DEMs are sourced from GEBCO 2024; the high-resolution reference data are obtained from NOAA coastal elevation model sources. The data were aligned and cropped, separated into land and sea, filtered to remove invalid data, and split into tiles. This dataset supports research on bathymetric DEM super-resolution. Source attribution: GEBCO Bathymetric Compilation Group 2024, The GEBCO_2024 Grid, DOI: 10.5285/1c44ce99-0a0d-5f4f-e063-7086abc0ea0f. The 90 m reference data derive from NOAA National Centers for Environmental Information (NCEI) Coastal Elevation Models. CC BY 4.0 applies to the compilation and processing contributions to the extent the authors hold rights. Source data retain their original terms. The dataset is intended for research and is unsuitable for navigation or safety at sea.",
+  "doi": "10.5281/zenodo.24743316",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "How much early warning survives when only order is observed? Information limits of ordinal detectors of critical slowing down",
+  "url": "https://zenodo.org/records/24765321",
+  "published": "2026-12-02",
+  "authors": [
+   "Padilla-Villanueva, Johel"
+  ],
+  "summary": "Ordinal methods keep only the order of observations, which makes them robust to calibration drift and monotone distortions. We quantify what this robustness costs for anticipating critical transitions. For any detector that sees only the ranks of a window, the receiver operating characteristic is dominated by that of the rank-vector likelihood ratio, which is in turn dominated by the likelihood ratios of the location–scale maximal invariant and of the full data. The trend-invariant likelihood ratio bounds trend-invariant detectors only, not ordinal ones. For the Gaussian AR(1) model of critical slowing down, patterns of length two carry no information, and patterns of length three have closed-form precision, J 3 (0)=15/(8&pi; 2 ) and J 3 &rarr;1/&pi; 2 at the transition, so fixed-length pattern statistics keep a vanishing share of the Fisher information exactly where warning matters, while global-rank autocorrelations keep most of it. In stationary simulations the ordinal ceiling is bracketed within 0.032 AUROC; pattern detectors fall 0.064–0.346 below it. Benign trends in the negative class explain early-warning AUROC values below one half. On a nine-channel benchmark the Mutual-C",
+  "doi": "10.5281/zenodo.24765321",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "THE EFFECTIVENESS OF THE ACCURATE READING EXECUTION STRATEGY IN IMPROVING THE READING SKILLS OF THE GRADE 5 LEARNERS IN THE PUBLIC ELEMENTARY SCHOOLS IN BUHI SOUTH DISTRICT, DIVISION OF CAMARINES SUR",
+  "url": "https://zenodo.org/records/24768308",
+  "published": "2026-12-03",
+  "authors": [
+   "Layosa, Myrna"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.24768308",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Benchmark Dataset and Reproducibility Code for \"Collapse-Censored Probabilistic Seismic Demand Modeling for Reinforced Concrete Bridge Piers: A Unified Framework, Identifiability, and Risk Implications\"",
+  "url": "https://zenodo.org/records/24767772",
+  "published": "2026-12-03",
+  "authors": [
+   "Chen, Libo"
+  ],
+  "summary": "Archival benchmark dataset and reproducibility code accompanying the manuscript \"Collapse-Censored Probabilistic Seismic Demand Modeling for Reinforced Concrete Bridge Piers: A Unified Framework, Identifiability, and Risk Implications\" submitted to Earthquake Engineering &amp; Structural Dynamics . This v1.0 archive contains: Finite-element modeling and adjudication ( 01_opensees_model/ ): The OpenSeesPy 3.8.0.0 3D corotational fiber model of the benchmark circular cantilever RC bridge pier ( py_model.py ), operational corotational overturning and two-window restabilization adjudication module ( witness.py ), frozen 44-parameter structural table ( params.csv ), and targeted 8-case vertical-mass and tangent-stiffness Rayleigh damping sensitivity script ( run_8case_sensitivity.py ). Statistical inference and seismic risk pipeline ( 02_statistical_pipeline/ ): Pure-computation Python pipeline ( run_psdm_comparison.py ) covering multi-start three-stage FIML across eight candidate models (N1, N2a, N2b, F1, M1, M1-Quad, M2, M3), M3a/M3b reparameterization equivalence, Godambe event-cluster sandwich covariance, CLAIC, Fisher-z cluster Wald and Satterthwaite-scaled CLRT tests, paired event",
+  "doi": "10.5281/zenodo.24767772",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Artifact for \"Paraphrase probes underestimate benchmark memorization in text-to-SQL systems",
+  "url": "https://zenodo.org/records/24767435",
+  "published": "2026-12-03",
+  "authors": [
+   "Wang, YanJun"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.24767435",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Which Fast Neutrino Flavor Instabilities Are Compatible with Angular Transport Moments?",
+  "url": "https://zenodo.org/records/24767429",
+  "published": "2026-12-03",
+  "authors": [
+   "Tsuzurugi, Jun"
+  ],
+  "summary": "In a collisionless, axially symmetric neutrino gas, we give a necessary and sufficient test for whether the densities and fluxes of two populated species are compatible with a prescribed growing axial mode at nonzero shifted wavenumber. The test reduces to checking whether four disks share a point when the target response exists. In a counterstreaming benchmark, two angular rings uniquely maximize growth for 3 &le; k &le; 15/4, while smooth distributions realize every lower maximum growth rate, including zero. At k = 7/2, fixing both second moments at their maximum-entropy values still permits stability and growth. The four density and flux constraints force growth for |k| &le; 1/20. At zero shifted wavenumber, we determine the exact range of growth rates for general inputs. This author preprint contains manuscript revision 16, prepared for submission to Physical Review D, and revision 7 of the Supplemental Material. Each PDF can be read separately. The source archive contains both LaTeX files and the three vector figures used in the manuscript. The code and data archive contains the Python plotting and verification scripts, numerical tables in CSV and JSON formats, and PNG preview",
+  "doi": "10.5281/zenodo.24767429",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 2,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Distance-five CSS CCZ pulse at 99 atoms per output",
+  "url": "https://zenodo.org/records/24767172",
+  "published": "2026-12-03",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "QArena's distance-five CCZ pulse problem asks how few atoms are needed per logical controlled-controlled-\\(Z\\) gate when the physical circuit is one layer of disjoint triples, each acting on one wire from each of three binary Calderbank–Shor–Steane (CSS) code blocks. The block lengths \\(n_1,n_2,n_3\\) may differ. Each block must have \\(d_X,d_Z\\geq5\\), and the total must be at most 486 atoms, including idle wires and any fan-out copies. The objective is \\((n_1+n_2+n_3)/r\\) for \\(r\\geq1\\) independent logical gates. The required binary phase tensor has a unit entry on each matched logical diagonal and zero elsewhere, with zero overlap whenever any argument is an \\(X\\) stabilizer. QArena distance-five task and acceptance criteria Three identical blocks of 99 wires each encode three logical qubits per block, with \\(d_X\\geq7\\) and \\(d_Z=5\\). A layer of 93 disjoint physical CCZ triples implements exactly three independent logical CCZ gates. The 297 atoms include all 18 idle wires, giving a score of \\(297/3=99\\). The punctured Reed–Muller witness in submission 13 uses 375 atoms for three logical gates, at a score of 125. The present construction gives an upper bound of 99 for the requested ",
+  "doi": "10.5281/zenodo.24767172",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Adaptive purification of fourteen IonQ-model Bell pairs at joint fidelity 0.999",
+  "url": "https://zenodo.org/records/24767148",
+  "published": "2026-12-03",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "How often can a stabiliser protocol turn fourteen independent IonQ-model Bell pairs into two while keeping the joint fidelity of the accepted output at least \\(999/1000\\)? An explicit three-round adaptive tree accepts with probability approximately \\(0.5154325386298726\\) and attains joint conditional fidelity exactly \\(999/1000\\). Its acceptance probability exceeds that of public submission #30, the benchmark at the time of comparison, by approximately \\(0.000003789830759596\\) at the same fidelity. The tree uses the adaptive rules introduced on 1 December 2026, under which each new check must commute with all preceding checks on its own branch. The result supplies a certified lower bound on the optimum, which remains open. The candidate's score comes from exact evaluation of the tree. QArena Bell-pair purification, IonQ 14-to-2 ranked instance at fidelity 0.999 · Public adaptive comparator, QArena submission #30 Each input independently has Pauli error \\(I,X,Y,Z\\) with probabilities \\((1759,39,83,119)/2000\\), where \\(I\\) denotes no error. The tree retains the comparator's ten initial stabiliser checks. Their outcomes determine which check comes next, and its outcome in turn determi",
+  "doi": "10.5281/zenodo.24767148",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code, artifacts and records for \"What a 124-cell benchmark can establish: cell-level resolution limits for early prediction of lithium-ion battery lifetime\"",
+  "url": "https://zenodo.org/records/24766971",
+  "published": "2026-12-03",
+  "authors": [
+   "Tran, Thanh Trang",
+   "Tran, Nhut Tam"
+  ],
+  "summary": "This archive accompanies the manuscript \"What a 124-cell benchmark can establish: cell-level resolution limits for early prediction of lithium-ion battery lifetime\" (Tran Thanh Trang, Tran Nhut Tam). It contains the code that computes the cell-level resolution limit of a model comparison (02_code/resolution_limit.py, which runs on any table of per-cell errors), the stored per-cell errors and result files from which every reported number is generated, the analysis plan and its thirteen amendments, each committed before the run it governs, the coding sheets of the literature sample and the record of its seal, the numbers ledger (NUMBERS.tsv) that links each reported value to the file it came from, and a SHA-256 manifest of all files. README_DEPOSIT.md explains how to reproduce the results from a clean folder. The raw cycling data are not redistributed; they are the public dataset of Severson et al. (Nature Energy 2019, doi:10.1038/s41560-019-0356-8), distributed by its publishers under CC BY 4.0. The manuscript text is not included and will be added in a later version after acceptance. Version 1.1 adds amendments 9 and 10: one outlier convention for every published table, the limits ",
+  "doi": "10.5281/zenodo.24766971",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 13,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A fixed law with arbitrarily slow empirical Orlicz norm convergence",
+  "url": "https://zenodo.org/records/24766687",
+  "published": "2026-12-03",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "For every \\(\\alpha\\in[1,2]\\) and every deterministic sequence \\(r_n&gt;0\\) with \\(r_n\\to0\\), there is a single law of population Orlicz norm one whose empirical norm has an error arbitrarily large relative to \\(r_n\\), almost surely. Mies's Theorem 3.5 established this fixed-law conclusion for each polynomial benchmark \\(n^{-\\beta}\\), \\(\\beta&gt;0\\). The question that follows asks whether the same conclusion holds for arbitrary vanishing benchmarks, including logarithmic ones. The statistical lower bound in Theorem 3.6 allows the law to vary with the sample size. Mies, §3, conjecture after Theorem 3.5 . For \\(\\psi_\\alpha(t)=\\exp(|t|^\\alpha)-1\\), the population and empirical norms are \\[ \\|X\\|_{\\psi_\\alpha}=\\inf\\{s&gt;0:\\mathbb E\\psi_\\alpha(|X|/s)\\le1\\},\\qquad \\widehat\\sigma_{\\psi_\\alpha,n}=\\inf\\left\\{s&gt;0:\\frac1n\\sum_{\\ell=1}^n\\psi_\\alpha(|X_\\ell|/s)\\le1\\right\\}. \\] Here \\(X_1,X_2,\\ldots\\) are independent observations with the law of \\(X\\), and each empirical norm uses the first \\(n\\) observations. The law may depend on \\(\\alpha\\) and on the prescribed sequence. For any such infinite sample from the chosen law, \\[ \\|X\\|_{\\psi_\\alpha}=1,\\qquad \\limsup_{n\\to\\infty}\\frac{|\\widehat\\si",
+  "doi": "10.5281/zenodo.24766687",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Benchmark update: GoldRush, Shasta and new versions",
+  "url": "https://zenodo.org/records/24766432",
+  "published": "2026-12-03",
+  "authors": [
+   "Wick, Ryan R"
+  ],
+  "summary": "https://rrwick.github.io/2026/12/03/benchmark-update.html",
+  "doi": "10.5281/zenodo.24766432",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "THE ADAPTIVE ANCHOR SELECTION THEORY (AAST) : A MULTILEVEL INTEGRATIVE THEORY OF REFERENCE FORMATION, SELECTION, SIMPLIFICATION, ADOPTION, ADAPTATION, AND COLLECTIVE STANDARDIZATION ACROSS INFORMATION-PROCESSING SYSTEMS",
+  "url": "https://zenodo.org/records/24766367",
+  "published": "2026-12-03",
+  "authors": [
+   "Shan, Shamiul Hoque"
+  ],
+  "summary": "The Adaptive Anchor Selection Theory (AAST) is proposed as a multilevel integrative framework for investigating how information-processing systems form, identify, evaluate, select, simplify, adopt, retain, exchange, and revise preferred reference points, numerical values, nodes, patterns, or structured representations. The framework originates from an observable numerical-selection question: why might an individual obtain an exact value of 2 but subsequently use 5 as a more convenient reference for planning or remembering? The motivating observation is preserved as the Seventeen-Day Return-Date Anchor Case (SDRAC). The difference between the original value and the selected reference is not automatically treated as an error, because its interpretation depends on the task for which the reference is used. AAST distinguishes eighteen interconnected mechanisms with equal theoretical standing. These mechanisms concern information encounter, purpose recognition, reference repertoires, candidate formation, simplification, structural patterns, familiarity, resource economy, task compatibility, comparison, selection, default adoption, persistence, revision, inter-agent exchange, coordination",
+  "doi": "10.5281/zenodo.24766367",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CYBERSECURITY AND LEGAL COMPLIANCE IN ARTIFICIAL INTELLIGENCE SYSTEMS: CHALLENGES AND GOVERNANCE FRAMEWORKS",
+  "url": "https://zenodo.org/records/24766254",
+  "published": "2026-12-03",
+  "authors": [
+   "Constantino, Michelle Anne",
+   "Goquingco, Anthony Raymond"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.24766254",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "NTOU Ship Detector",
+  "url": "https://zenodo.org/records/24766011",
+  "published": "2026-12-03",
+  "authors": [
+   "Siddagangaiah, Shashidhar"
+  ],
+  "summary": "Research Streamlit dashboard and model package for passive underwater acoustic ship/background detection using a multi-resolution Underwater ConExtBiMamba detector trained and evaluated on the IARA benchmark.",
+  "doi": "10.5281/zenodo.24766011",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Direction of Adaptation: Who Does the Work of Being Understood When People Use AI",
+  "url": "https://zenodo.org/records/24765478",
+  "published": "2026-12-03",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "The Direction of Adaptation: Who Does the Work of Being Understood When People Use AI is a conceptual research paper in the On Human Modeling series examining how the work of establishing understanding is allocated between people and artificial intelligence systems. The paper distinguishes investigative reasoning and goal formation from conformance work, the effort required to fit an already intelligible purpose to a system's operating requirements. The principal empirical foundation is a randomized study involving 1,298 adults in the United Kingdom. Three language models identified relevant medical conditions in 94.9% of cases when supplied with complete scenarios, while participants using the same models did so in fewer than 34.5%. The paper defines the accessibility gap as the difference between complete-information performance and the performance intended users reach from their actual starting conditions. The paper introduces category substitution, a failure in which a familiar category replaces a distinction the person is still developing, and semantic authority, the practical capacity to establish, revise, and reject interpretations of one's own purposes. Cases involving AI-a",
+  "doi": "10.5281/zenodo.24765478",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Comparative Study of Normal-Behaviour Residual Modeling Methods for SCADA-Based Wind Turbine Anomaly Detection: A Benchmark Study on Why Simple Models Prevail",
+  "url": "https://zenodo.org/records/24765728",
+  "published": "2026-12-03",
+  "authors": [
+   "Liu, guangwen"
+  ],
+  "summary": "This repository contains the code for the manuscript \"Comparative Study of Normal-Behaviour Residual Modeling Methods for SCADA-Based Wind Turbine Anomaly Detection: A Benchmark Study on Why Simple Models Prevail\" . All experiments use fixed random seeds (42). The numbers and configurations in the paper can be reproduced with the scripts below. Each script corresponds to a specific section/table/figure of the manuscript. &nbsp; For further details, please refer to the file named \"readme.md\".",
+  "doi": "10.5281/zenodo.24765728",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 6,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Multi-benchmark Validation of the Gaia DR4 astrometric systematics",
+  "url": "https://zenodo.org/records/24764616",
+  "published": "2026-12-03",
+  "authors": [
+   "Ding, Ye",
+   "Liao, Shilong",
+   "Lattanzi, Mario Gilberto",
+   "Xu, Qi",
+   "Wu, Qiqi",
+   "Zhu, Keyu",
+   "Qi, Zhaoxiang"
+  ],
+  "summary": "Gaia Data Release 4 (DR4) benefit from a longer observational baseline and revised calibrations relative to DR3. We present a comprehensive comparison of the astrometric solutions in DR3 and 4 using multiple complementary tracers, including quasars (QSO), wide binaries, the Large Magellanic Cloud, globular clusters, and stars with model-based parallaxes. We measure global astrometric offsets and investigate their dependence on physical parameters and sky position. The QSO sample yields weighted mean parallaxes of approximately -21 &mu;as in DR3 and -48 &mu;as in DR4, corresponding to a shift of about -27 &mu;as . Wide binaries confirm improved differential parallax consistency, whereas the LMC and globular clusters reveal residual effects associated with crowding and faint magnitudes. The model-based samples, including red-giant-branch, red-clump, EW-type eclipsing-binary, and RR Lyrae stars, show DR3-to-DR4 shifts of -25$to -33 &mu;as . Despite this more negative zero point, DR4 exhibits narrower parallax and proper-motion distributions, smoother spatial residual maps, and lower angular power over a broad range of scales. &nbsp;Significant dependencies on magnitude, color, and sky",
+  "doi": "10.5281/zenodo.24764616",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

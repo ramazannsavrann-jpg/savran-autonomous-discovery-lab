@@ -1,0 +1,39 @@
+id: P-virtual-chip-20261203-07
+project: virtual-chip
+status: proposed
+evidence_class: E
+created: '2026-12-03'
+source:
+  title: 'ELiTeFormer: An Efficient Transformer for FPGAs'
+  url: https://arxiv.org/abs/2607.03652v1
+  reliability: preprint
+  published: '2026-07-04'
+  cited_by_count: 0
+claim:
+  text: eFormer achieves 10x model weight compression and 12.8x key-value (KV) cache compression compared to LLaM
+  value: 12.8
+  unit: x
+  metric: resource
+opportunity_score: 11.0
+score_parts:
+  relevance: 3
+  claims: 6
+  complexity: 0
+  novelty: 2
+  reproducible: 0
+  impact: 0.0
+question: Kaynaktaki iddia (12.8× (resource)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine
+  uyarlanabilir mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 12.8× (resource) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile
+  ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: 'python -m lab hypothesis new virtual-chip "ELiTeFormer: An Efficient Transformer for FPGAs" --source
+  https://arxiv.org/abs/2607.03652v1'
