@@ -1,0 +1,422 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Small Ramsey numbers in Lean",
+  "url": "https://arxiv.org/abs/2612.04412v1",
+  "published": "2026-12-01",
+  "authors": [
+   "Mayank Kejriwal"
+  ],
+  "summary": "We present a Lean 4 development, built on Mathlib, that proves the small two-colour Ramsey numbers $R(3,3)=6$, $R(3,4)=9$, $R(3,5)=14$, $R(4,4)=18$ and $R(3,3,3)=17$ from the definition, together with $R(3,6)=18$, which to our knowledge had not been formalized before - its upper bound is proved without any computer search, by a variant of Cariolaro's argument. We formalize the Graver-Yackel edge-counting method, which yields 131 non-trivial minimum-edge bounds for triangle-free graphs automatically, show that counting alone cannot prove $R(3,7) \\le 23$, and formalize Graver and Yackel's proof of $R(3,7)=23$ except for its two long parts, which enter as explicit hypotheses. For lower bounds, a clique search with a machine-checked soundness proof lets the Lean kernel, using only Lean's three standard axioms, check seven published witness graphs on up to 58 vertices; compiled evaluation checks eleven more, on up to 173 vertices, including recent graphs found by AlphaEvolve. Finally, we record a series of inexpensive experiments aimed at improving published lower bounds, from sweeps of Cayley graphs to random geometric and Hermitian unital graphs. Although none succeeded, we report the",
+  "doi": null,
+  "arxiv_id": "2612.04412v1",
+  "query": "abs:\"FunSearch\" OR abs:\"AlphaEvolve\"",
+  "projects": {
+   "mathematical-discovery": 6
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Short Proof of the Riemann Hypothesis",
+  "url": "https://zenodo.org/records/24811425",
+  "published": "2026-12-04",
+  "authors": [
+   "Polson, Nicholas G.",
+   "Sokolov, Vadim"
+  ],
+  "summary": "A proof of the Riemann Hypothesis relative to one cited inequality, a weakened form (M&#9837;) of Alp&ouml;ge's depth inequality (M): one residue class of prime twists, d &equiv; 9239 mod 18480, one side, at the integers, every constant weakened by a fixed power of log b and every exponent by a fixed factor. The proof is complete relative to (M&#9837;), and the authors claim no more. (M) originates with Alp&ouml;ge; it follows from statements formally verified in Lean in the compact edition of his proof, which has not been refereed, and from the written account of J. Seo, which is AI assisted and has not been refereed. The authors' own account, in Volume III of their book Computing the Riemann Hypothesis (doi:10.5281/zenodo.24813361), derives (M) from estimates of Seo's account, which it names, and has not been refereed either. Everything else the proof uses is proved in the paper or is a classical published theorem, and the proof is written to be checked by hand. The argument: the reciprocal of &xi;(1/2+&radic;s) is a generalized gamma convolution exactly when the Riemann Hypothesis holds; a one sided bound for twisted prime sums at the integers gives the hypothesis through Landau",
+  "doi": "10.5281/zenodo.24811425",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 5
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 3,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Maximal Prime-Gap Blocks Satisfy Sieve Lower Bounds Related to Shanks's Conjecture: Shanks's Maximal Prime-Gap Problem (OEIS A005250 and A002386): Second-Order and Subsequence Bounds for Sieve Survivors",
+  "url": "https://zenodo.org/records/24812986",
+  "published": "2026-12-04",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "As X→∞, each block of maximal prime-gap length up to X has at least eᵞV(y)[x−t log L+tJ(y/t)−o(t)] survivors after sieving by primes ≤y, uniformly for 2≤y≤t, where x=log X, L=log x, t=x/L, J(v)=∫ᵥ¹(⌈1/s⌉−1/s)ds, and V(y)=∏(1−1/p) over primes p≤y, with J(y/t) replaceable by γ for y≤x/L². Shanks conjectured that the ratio of a strict record prime gap to the square of the logarithm of its starting prime tends to \\(1\\). We study a related question: how many integers survive sieving by primes up to \\(y\\) in every block of maximal prime-gap length? Put \\(x=\\log X\\), \\(L=\\log x\\), \\(t=x/L\\), and \\(V(y)=\\prod_{p\\le y}(1-1/p)\\). Uniformly for \\(2\\le y\\le t\\), we prove the lower bound \\[ e^\\gamma V(y)\\bigl(x-t\\log L+tJ(y/t)-o(t)\\bigr), \\qquad J(v)=\\int_v^1\\left(\\left\\lceil 1/s\\right\\rceil-1/s\\right)\\,ds. \\] The term \\(tJ(y/t)\\) can be replaced by \\(\\gamma t\\) for \\(y\\le x/L^2\\). On a single sequence \\(X_n\\to\\infty\\), we also prove the lower bound \\((e^\\gamma-o(1))V(y)xL/\\log y\\), uniformly for \\(x^a\\le y\\le x^b\\) for every fixed \\(0&lt;a&lt;b&lt;1\\). Shanks's conjecture remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by A",
+  "doi": "10.5281/zenodo.24812986",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 5
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Casas–Alvero Conjecture Holds in Degree p^s+1 for p≥13 With Splitting Ramification es≤4: The Casas–Alvero conjecture in degree p^s+1: valuation-sum bounds and low-ramification exclusions",
+  "url": "https://zenodo.org/records/24812966",
+  "published": "2026-12-04",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For prime p≥13 and integer s≥1, a degree-p^s+1 Casas–Alvero counterexample splitting over a finite extension of ℚₚ with absolute ramification index e requires es≥5; if s=1 and e=5, its positive derivative orders vanishing at the root mean are exactly {p,p−1,p−2,p−5}. The Casas--Alvero conjecture asks whether a complex polynomial that shares a root with each of its nonconstant derivatives must be a power of a linear polynomial up to a scalar. Let \\(p\\ge 13\\), and suppose a counterexample of degree \\(p^s+1\\) splits over a finite extension \\(L/\\mathbb Q_p\\) of absolute ramification index \\(e\\), with \\(v(p)=1\\). If \\(m\\) is the root mean and \\(a\\ne m\\) minimizes \\(v(a-m)\\), then among the finite positive valuations \\(v((b-a)/(a-m))\\), counted with root multiplicity, five have sum at most \\(s\\) and six have sum at most \\(2s\\). When \\(s=1\\), six have sum at most \\(1\\) unless the positive derivative orders vanishing at \\(m\\) are exactly \\(\\{p,p-1,p-2,p-5\\}\\). Thus no counterexample splits over \\(L\\) when \\(es\\le4\\), and for \\(s=1,\\ e=5\\) only the displayed pattern remains possible. The full conjecture remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer ",
+  "doi": "10.5281/zenodo.24812966",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 5
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "OEIS A215926 Value Conjecture: Finite Almost Perfect Patterns at Odd Indices Have Natural Density: The Value Conjecture for OEIS A215926: A Finite Test for Positive-Density Patterns at Odd Indices",
+  "url": "https://zenodo.org/records/24812964",
+  "published": "2026-12-04",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For any finite prescription of almost perfect values at fixed odd offsets, the even shifts realizing it with all shifted indices' prime factors above a prescribed bound have natural density, with occurrence equivalent to positive density and decidable by a finite residue test. The value conjecture for OEIS A215926 asks whether the least deficient multiplier that makes an integer non-deficient is always \\(1\\), \\(3\\), or a power of \\(2\\). We prove that every finite pattern of prescribed almost perfect values at fixed odd indices has a natural density, even when all prime factors of the indices must exceed a prescribed bound. A finite residue test decides whether the pattern occurs, and every pattern that occurs has positive density. In particular, without a prime-factor restriction, a prescribed triple of almost perfect values occurs at three consecutive odd indices with positive density exactly when at least one value is \\(1\\) or \\(2\\). The full value conjecture remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; checked by Claude ",
+  "doi": "10.5281/zenodo.24812964",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 5
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Toroidal Queens Enumeration Has a Prime-Power Expansion for at Most Four Parallel Lines: Green's Problem 97 on Toroidal Queens: A Four-Line Counting Expansion at Prime Powers",
+  "url": "https://zenodo.org/records/24812954",
+  "published": "2026-12-04",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For each fixed prime p≥5, the count of nonattacking pᵏ-queen placements covered by at most four parallel lines on the pᵏ×pᵏ torus has an explicit expansion with error Oₚ(2.9ᵐ) as m=pᵏ⁻¹ grows, with an explicit first correction negative for p=5 and positive otherwise. The toroidal queens enumeration problem asks for a ratio-one asymptotic for the number of nonattacking placements of \\(n\\) queens on the \\(n\\times n\\) torus when \\(\\gcd(n,6)=1\\). For each fixed prime \\(p\\ge5\\), we count the placements on the \\(p^k\\times p^k\\) torus covered by at most four parallel lines. With \\(m=p^{k-1}\\), we give an explicit expansion with error \\(O_p(2.9^m)\\) and determine the rate and coefficient of the first correction to the leading term. The correction is negative for \\(p=5\\) and positive for every fixed \\(p\\ge7\\). The unrestricted problem remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; checked by Claude Sonnet, gpt-6.2-sol (high, xhigh) and an independent Claude Opus review with a literature search. The author set up and directed the pipel",
+  "doi": "10.5281/zenodo.24812954",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 5
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "OEIS A215926's Almost Perfect Patterns Have Natural Densities Along Coprime Sifted Polynomials: Polynomial joint realization for OEIS A215926: natural density and a local obstruction criterion",
+  "url": "https://zenodo.org/records/24812953",
+  "published": "2026-12-04",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For pairwise coprime nonconstant integer polynomials with positive leading coefficients, positive integer parameters yielding odd values at least 3 without prime factors up to a prescribed bound and simultaneously realizing prescribed almost perfect a-values have natural density, positive exactly when a finite-prime condition holds. OEIS A215926 defines \\(a(n)\\) as the smallest deficient \\(k\\) such that \\(kn\\) is non-deficient and asks whether \\(a(n)\\) is always \\(1\\), \\(3\\), or a power of \\(2\\). We prove that for pairwise coprime nonconstant integer polynomials with positive leading coefficients, the parameters at which the polynomial values are odd, at least \\(3\\), avoid all primes up to a prescribed bound, and simultaneously take prescribed almost perfect values under \\(a\\) have a natural density. We give a necessary and sufficient finite-prime condition for that density to be positive. The full conjecture remains open. Status: written proof, AI-reviewed, not formalized in Lean; no human peer review. Who did what: produced by AI models (Claude Opus 5.5 / gpt-6.2-sol / gpt-6.2-astra) in an automated pipeline; checked by Claude Sonnet, gpt-6.2-sol (high, xhigh) and an independent ",
+  "doi": "10.5281/zenodo.24812953",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 5
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Computing the Riemann Hypothesis, Volume III: Chebyshev, Landau and Thorin: Our Version of the Proof of the Riemann Hypothesis for Dirichlet L Functions",
+  "url": "https://zenodo.org/records/24813361",
+  "published": "2026-12-04",
+  "authors": [
+   "Polson, Nicholas G.",
+   "Sokolov, Vadim"
+  ],
+  "summary": "Volume III of Computing the Riemann Hypothesis gives our version of the proof of the Riemann Hypothesis for Dirichlet L functions. The theorem, the Riemann Hypothesis and the Generalised Riemann Hypothesis for Dirichlet L functions, is formally verified in Lean and not refereed. The volume proves it in prose from eleven inputs quoted from the Lean edition and matched to its declarations, and the zero free half plane Re s &gt; 7/8 for the zeta function and every Dirichlet L function, a theorem of OpenAI (2026) formalised in Lean, is one of its starting points. Its first part is the proof: an introduction, an outline of the proof, the analytic half (the prime remainder, Landau&#x27;s theorem and the twist), Theorems A and B, the upper bounds, and Theorem C with the comparison. The next parts follow three strands of the argument: Chebyshev, the prime remainder and its error, with Lévy measures, Wiener&#x27;s spectrum and the log gamma function; Landau, one sided bounds and zero free half planes, with the quasi Riemann hypothesis and the Thorin ladder; and Thorin, the levels three quarters and seven eighths, the cancellation ledger and the twisted Thorin measures. A further part treats",
+  "doi": "10.5281/zenodo.24813361",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 4,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 47,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Definitive Proof of the Physics Theory of Everything (ToE) and Mathematics Theory of Everything (Langlands program) via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements. (15).",
+  "url": "https://zenodo.org/records/24812317",
+  "published": "2026-12-04",
+  "authors": [
+   "HAMZAH, SEYED RASOUL"
+  ],
+  "summary": "مقاله شماره ۹۳ از سری ۱۰۰تایی: اثبات قطعی همه چیز فیزیک و ریاضی عنوان: حدس کاپرانوف و مسئله طبقه&zwnj;بندی جبرهای هاپف کوانتومی (Classification of Finite-Dimensional Hopf Algebras) &mdash; پخش ۱ از ۳ (بخشی از مجموعه ۱۰۰تایی اثبات جامع قوانین فیزیک و ریاضی مبتنی بر سوپر-لاگرانژی ۱۱۵۵ بعدی حمزه، دترمینان ژاکوبین ۱۱۵۵ بعدی و راستی&zwnj;آزمایی صوری در Lean 4 بدون sorry ) پخش ۱ از ۳: صورت معما، معادلات کلاسیک، سوپر-لاگرانژی ۱۱۵۵D حمزه، دترمینان ژاکوبین و ۴ کد راستی&zwnj;آزمایی ۱. صورت معما و پارادوکس بیان دقیق مسئله و پارادوکس در جبر مجرد، هندسه جبری مشتق&zwnj;شده و فیزیک ریاضی کوانتومی، حدس کاپرانوف (Kapranov Conjecture) و مسئله طبقه&zwnj;بندی جبرهای هاپف متناهی&zwnj;بعدی (Classification of Finite-Dimensional Hopf Algebras) بر روی میدان اعداد مختلط C به بررسی ساختار، صلبیت، تغییر شکل (deformation) و طبقه&zwnj;بندی کامل جبرهای هاپف نیم&zwnj;ساده و غیرنیم&zwnj;ساده می&zwnj;پردازند. یک جبر هاپف ( H , &nabla; , &eta; , &Delta; , &epsilon; , S ) روی میدان K = C دارای ضرب &nabla; : H &otimes; H &rarr; H ، یکه &eta; : C &rarr; H ، هم&zwnj;ضرب &Delta; : H &rarr; H &otimes; H ، هم&zwnj;یکه &epsilon; : H &rarr; C و پادگشت (antipode) S : H &rarr; H است که در هم&zwnj;جواری&zwnj;های مرتبه بالاتر و ",
+  "doi": "10.5281/zenodo.24812317",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 3,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Casas–Alvero Conjecture Holds in Degree p+1 for Primes p≥13 at Ramification Indices ≤4: The Casas–Alvero conjecture in degree p+1: equidistant roots and the ramification-five exception",
+  "url": "https://zenodo.org/records/24812974",
+  "published": "2026-12-04",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "A nontrivial degree-(p+1) Casas–Alvero polynomial splitting over a finite extension of ℚₚ, p≥13 prime, has six distinct nonmean roots whose pairwise differences share normalized valuation 0&lt;δ≤1/5, including any prescribed nonmean root minimizing v(root−mean), and seven with δ≤1/6 unless mean-vanishing derivative orders are exactly {p,p−1,p−2,p−5}. The Casas--Alvero conjecture asks whether a complex polynomial that shares a root with each of its nonconstant derivatives must be a constant times a power of a linear polynomial. We prove that a nontrivial degree-\\(p+1\\) Casas--Alvero polynomial, for a prime \\(p\\ge13\\), splitting over a finite extension of \\(\\mathbb Q_p\\), has six distinct roots outside its mean whose pairwise differences all have the same normalized valuation \\(0&lt;\\delta\\le1/5\\). The six include any prescribed root minimizing the valuation of its difference from the mean, excluding the mean itself. Unless the derivative orders vanishing at the mean are exactly \\(\\{p,p-1,p-2,p-5\\}\\), there are seven such roots outside the mean with \\(\\delta\\le1/6\\). Consequently, ramification indices at most four are impossible, and at index five only the stated derivative pattern r",
+  "doi": "10.5281/zenodo.24812974",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "SpikeRSI: Recursive Self-Improvement for Spiking Neural Network Design",
+  "url": "https://arxiv.org/abs/2612.05516v1",
+  "published": "2026-12-03",
+  "authors": [
+   "Wangcheng Tao",
+   "Zhanglu Yan",
+   "Kaiwen Tang",
+   "Weng-Fai Wong"
+  ],
+  "summary": "In recursive self-improvement (RSI), AI systems design better AI systems and improve how they design them. Spiking neural networks (SNNs) are ideal targets for RSI, because they respond quickly, serve diverse scenarios, offer a large design space, and train at low cost. Architecture, neuron dynamics, and temporal processing jointly define a spiking model, which is judged by both accuracy and synaptic operations (SynOps). Current neural architecture search for SNNs explores a predefined space, and program search with large language models (LLMs) uses an LLM as a variation operator inside a fixed evolutionary procedure. We present SpikeRSI, which brings RSI to SNN design. An agent improves complete spiking models together with the procedure that produces them. In a sighted search, the agent derives each change from spike-level reasoning about the trained models, for instance about the input spike rate and SynOps of each layer. The procedure includes screening runs, design rules, and plans, and later iterations inherit and refine it. Resource-aware objectives weigh accuracy against SynOps. A soft constraint trades one against the other, and a hard constraint caps SynOps. With the same",
+  "doi": null,
+  "arxiv_id": "2612.05516v1",
+  "query": "abs:\"FunSearch\" OR abs:\"AlphaEvolve\"",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Far-red switches off tillers through the hormonal pathway: lowering the R:FR to 0.38 cut wheat tillers by 16% and advanced cessation by one week",
+  "url": "https://zenodo.org/records/24812860",
+  "published": "2026-12-03",
+  "authors": [
+   "Lucas Mateo Tabares Franco",
+   "Julián Andrés Jaramillo Ospina",
+   "Juan Carlos Velásquez Franco"
+  ],
+  "summary": "English version of the article deposited in Spanish as DOI 10.5281/zenodo.24595418. Full-text verification of Lei et al. (2022, Frontiers in Plant Science 13, 971003): in wheat 'Yangmai 25', a far-red supplement that lowered the midday R:FR from 0.78 to 0.38 reduced tillers per plant by 16%, cut the appearance of the fourth tiller by 67% and advanced the cessation of tillering from 21 to 14 days, by upregulation of the cytokinin-degradation genes TaCKX5 and TaCKX11 in the nodes; exogenous cytokinin restored tillering. The piece declares the signal-trial character (pots) and that 6-BA is proof of mechanism, not a field practice. Article derived from Book 17 of this publishing house, with which it is cited in network (§23); piece DEN-A021 of the harvest of Book 17, corresponding to chapter 3 of the parent book. Editorial Tabares Franco — full reading and catalogue: https://lucasmateo.cloud",
+  "doi": "10.5281/zenodo.24812860",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linear Arboricity Conjecture: Cycle-Restricted Partitions Yield k+1 Linear Forests Without Splitting the Matching: The linear arboricity conjecture (Wikipedia): A matching-preserving criterion for intersecting exceptional cycles",
+  "url": "https://zenodo.org/records/24812982",
+  "published": "2026-12-04",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "An edge partition into a matching and k degree-≤2 subgraphs yields k+1 linear forests, one containing the matching, given vertex-disjoint window-avoiding exceptional triangles, exceptional nontriangle windows (min{6,cycle-length} consecutive vertices) with acyclic window–vertex incidence and ≤b vertex-nodes/component (b≥6), and ordinary-cycle vertex-multiplicity ≤r (r≥1) and lengths ≥8b·max{15,b+3}·r. The linear arboricity conjecture asks whether every finite simple graph of maximum degree \\(\\Delta\\) has an edge partition into at most \\(\\lceil(\\Delta+1)/2\\rceil\\) linear forests. We prove that a partition into a matching and \\(k\\) subgraphs of maximum degree at most two can be converted into \\(k+1\\) linear forests, one containing the original matching, under the following conditions. The exceptional triangles are pairwise vertex-disjoint and avoid the windows on exceptional nontriangles. Each such window consists of the whole cycle if its length is at most six, and of six consecutive vertices otherwise. The incidence graph of these windows and their vertices is a forest with at most \\(b\\) vertex nodes per component, where \\(b\\ge 6\\). Each vertex belongs to at most \\(r\\) ordinary cyc",
+  "doi": "10.5281/zenodo.24812982",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linear Arboricity Conjecture: A Conditional k+1 Linear-Forest Decomposition Preserves the Original Matching: The linear arboricity conjecture of Akiyama–Exoo–Harary: an incidence-forest extension of a matching-preserving lemma",
+  "url": "https://zenodo.org/records/24812976",
+  "published": "2026-12-04",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "With edges partitioned into matching M and k degree-≤2 parts, exceptional triangles avoiding other exceptional cycles, nontriangular exceptional cycles having an incidence forest with ≤t cycle-nodes/component, and nonexceptional cycles having vertex-multiplicity ≤r and length ≥11(6t+1)max{15,6t+3}r, a cycle-component transversal matching extends M to a linear forest. The linear arboricity conjecture asks whether every finite simple graph of maximum degree \\(\\Delta\\) has an edge decomposition into at most \\(\\lceil(\\Delta+1)/2\\rceil\\) linear forests. We prove a conditional decomposition result for a graph already partitioned into a matching and \\(k\\) subgraphs of maximum degree at most two. Suppose the exceptional triangles are disjoint from all other exceptional cycles, the nontriangular exceptional cycles have an incidence forest with at most \\(t\\) cycle nodes per component, and each vertex lies on at most \\(r\\) nonexceptional cycles. If the nonexceptional cycles have length at least \\(11(6t+1)\\max\\{15,6t+3\\}r\\), one can choose exactly one edge from each cycle component so that the chosen edges form a matching and their union with the original matching is a linear forest. This give",
+  "doi": "10.5281/zenodo.24812976",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Organic matter does not fertilize the soil against disease: it vaccinates it — 45% suppressive cases and 20% worse cases in 2,423 trials",
+  "url": "https://zenodo.org/records/24813779",
+  "published": "2026-12-04",
+  "authors": [
+   "Tabares Franco, Lucas Mateo"
+  ],
+  "summary": "English version of the article deposited in Spanish as DOI 10.5281/zenodo.24284855. There are soils in which a pathogen is present and the disease does not progress, and soils in which the same pathogen causes disease unchecked. That difference — between suppressive soil and conducive soil — is not a metaphor for \"soil health\": it is a property that is measured, by comparing the disease that develops in one soil and in another under the same conditions, and that breaks down into two forms that are managed differently: general suppression, sustained by the activity and biomass of the complete microbial community, and specific suppression, sustained by particular populations that antagonize a particular pathogen. The largest available synthesis on the tool most often invoked to build that property, organic matter, reviewed 250 articles and 2,423 experimental cases and found a distribution that dismantles every slogan: amendments were suppressive in 45% of cases, had no significant effect in 35%, and significantly increased disease in 20% (Bonanomi et al., 2007). Compost was the most suppressive material, with a favorable effect in more than half of the cases; fresh residues increased",
+  "doi": "10.5281/zenodo.24813779",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Energy balance identifiability and reference measurement verification of metering discrepancies in distribution feeders",
+  "url": "https://doi.org/10.1016/j.epsr.2026.114647",
+  "published": "2027-04",
+  "authors": [
+   "Ge Jin"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.epsr.2026.114647",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Interfacial chloride unlocks the potential of PMS* complexes to boost Fe(IV)-oxo generation toward chemical-efficient water decontamination",
+  "url": "https://doi.org/10.1016/j.apcatb.2026.127866",
+  "published": "2027-05",
+  "authors": [
+   "Xinlei Ren",
+   "Shiting Zhu",
+   "Xinchi Qiao",
+   "Susu Wang",
+   "Zhiyuan Yang",
+   "Chen Wang",
+   "Mingxiu Zhan",
+   "Minghui Xiang",
+   "Jorge Bedia",
+   "Carolina Belver"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.apcatb.2026.127866",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "A predictive machine learning framework for inter- and intra-data-center VM consolidation",
+  "url": "https://doi.org/10.1016/j.future.2026.108949",
+  "published": "2027-05",
+  "authors": [
+   "Santina Capalbo",
+   "Eugenio Cesario",
+   "Paolo Lindia",
+   "Federica Lobello",
+   "Andrea Vinci"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.future.2026.108949",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Grid-connected control strategy of island wave energy and gas turbine power generation system based on a hybrid energy storage system",
+  "url": "https://doi.org/10.1016/j.egyr.2026.109983",
+  "published": "2027-06",
+  "authors": [
+   "Xintong He",
+   "Zemin Ding",
+   "Ge Xia",
+   "Youhong Yu"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.egyr.2026.109983",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

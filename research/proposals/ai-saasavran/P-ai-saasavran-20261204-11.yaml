@@ -1,0 +1,40 @@
+id: P-ai-saasavran-20261204-11
+project: ai-saasavran
+status: proposed
+evidence_class: E
+created: '2026-12-04'
+source:
+  title: 'A gross-margin gap of -46.31% breaks down into three causes: yield -28%, price -16.67% and variable cost
+    +10.51%'
+  url: https://zenodo.org/records/24808906
+  reliability: open-dataset
+  published: '2026-11-27'
+  cited_by_count: 0
+claim:
+  text: (US$1.00 against US$1.20/kg) and a variable cost 10.51% higher (US$368 against US$333/ha); margin per dol
+  value: 10.51
+  unit: '%'
+  metric: resource
+opportunity_score: 8.0
+score_parts:
+  relevance: 1
+  claims: 5
+  complexity: 0
+  novelty: 0
+  reproducible: 2
+  impact: 0.0
+question: Kaynaktaki iddia (10.51 % (resource)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine
+  uyarlanabilir mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 10.51 % (resource) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10
+  ile ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: python -m lab hypothesis new ai-saasavran "A gross-margin gap of -46.31% breaks down into three causes:"
+  --source https://zenodo.org/records/24808906

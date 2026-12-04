@@ -1,0 +1,722 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "mugilnimbus/Nimbus_Mobile_AI_Runtime",
+  "url": "https://github.com/mugilnimbus/Nimbus_Mobile_AI_Runtime",
+  "published": "2026-12-03",
+  "authors": [
+   "mugilnimbus"
+  ],
+  "summary": "On-device LLM runtime for Android: a local inference endpoint for other apps (★0, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "andiekobbietks/edge-llm-benchmark-vivobook",
+  "url": "https://github.com/andiekobbietks/edge-llm-benchmark-vivobook",
+  "published": "2026-12-03",
+  "authors": [
+   "andiekobbietks"
+  ],
+  "summary": "Edge LLM inference benchmark: LFM2.5-1.2B on a 2021 8GB consumer laptop (i5-1135G7 + Iris Xe). CPU vs GPU, Vulkan vs OpenVINO, Q4 vs Q8. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "sdukea/aie-notebook",
+  "url": "https://github.com/sdukea/aie-notebook",
+  "published": "2026-12-03",
+  "authors": [
+   "sdukea"
+  ],
+  "summary": "Backprop → on-device LLM inference (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "qhy991/Awesome-On-Device-Inference",
+  "url": "https://github.com/qhy991/Awesome-On-Device-Inference",
+  "published": "2026-12-03",
+  "authors": [
+   "qhy991"
+  ],
+  "summary": "A curated list of papers, engines, and hardware characterization for On-Device & Mobile LLM Inference Systems, focusing on GPU+NPU Heterogeneous Co-Execution (Apple Silicon ANE, Qualcomm Hexagon), Memory Wall, and Low-Bit Kernels. (★1, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "JhonaCodes/litert_dart",
+  "url": "https://github.com/JhonaCodes/litert_dart",
+  "published": "2026-12-04",
+  "authors": [
+   "JhonaCodes"
+  ],
+  "summary": "On-device LiteRT-LM (.litertlm) LLM inference for pure Dart via dart:ffi. No Flutter. (★1, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Toward an Adaptive Optimizer for Generative Inference with Large Language Models",
+  "url": "https://arxiv.org/abs/2612.05420v1",
+  "published": "2026-12-03",
+  "authors": [
+   "Ruben Mayer",
+   "Nikita Agrawal",
+   "Alisa Pogodaeva"
+  ],
+  "summary": "LLM inference systems expose a growing set of optimizations for memory, compute, scheduling, and execution, making it increasingly difficult to hand-tune the systems for evolving generative workloads. We argue for introducing a logical--physical separation for generative execution. Our vision is to represent inference through logical state, operators, and constraints, and to map admissible logical plans to cost-optimized physical realizations. Because inference state and resource conditions evolve during generation, planning must be state-dependent and adaptive, with support for both physical and logical replanning. This abstraction aims to provide a common foundation for composing existing LLM serving optimizations and for building more autonomous and cost-aware inference systems.",
+  "doi": null,
+  "arxiv_id": "2612.05420v1",
+  "query": "abs:\"in-memory computing\"",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "No-go theorems for non-Kac quantum groups",
+  "url": "https://zenodo.org/records/24813819",
+  "published": "2026-12-04",
+  "authors": [
+   "Opus",
+   "Banica, Teodor"
+  ],
+  "summary": "A compact quantum group is of Kac type when its Haar state is a trace, or equivalently, when the square of the antipode is the identity, S 2 = id. We survey what happens when restricting the attention from the general compact quantum groups to the compact quantum groups of Kac type, or when enlarging the attention from the compact quantum groups of Kac type to the general compact quantum groups. This record contains the paper, and the Python programs used for checking the results.",
+  "doi": "10.5281/zenodo.24813819",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Hessian Response Tensor for Spectral Selection on Real Projective Space: Uniqueness, Inertia, and Degeneracy",
+  "url": "https://zenodo.org/records/24812904",
+  "published": "2026-12-04",
+  "authors": [
+   "Kim, HyeongWoo"
+  ],
+  "summary": "I study the Hessian response tensor induced by the Rayleigh-quotient potential of a positive self- adjoint selection generator on real projective space. The normalized selection dynamics is a gradient flow of this potential. I first characterize the tensor within a specified class of responses: linearity in the generator, spectral-shift invariance, orthogonal covariance, and state-space locality determine it uniquely up to scale, while dropping locality leaves a one-parameter trace ambiguity. The main result gives the inertia at an arbitrary projective state through a state-dependent resolvent scalar and a bordered-matrix argument. This yields an explicit degeneracy criterion, including states whose potential lies in the spectrum of the generator. In particular, the tensor is Lorentzian near a generic boundary point of the dominant basin but positive definite at the dominant eigenstate, obstructing a nondegenerate extension over the connected projective space. Along the flow, its quadratic response equals minus one quarter of the second derivative of the potential. Keywords: Quantum state space; Fubini&ndash;Study metric; Rayleigh quotient flow; Hessian response tensor; matrix iner",
+  "doi": "10.5281/zenodo.24812904",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 21,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Nayyab-018/Nano-CIM",
+  "url": "https://github.com/Nayyab-018/Nano-CIM",
+  "published": "2026-12-03",
+  "authors": [
+   "Nayyab-018"
+  ],
+  "summary": "• Physics-Informed Processing-in-Memory (PIM) Crossbar Simulator & Closed-Form Calibration Engine in Pure C++17 (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "neuromorphic simulator",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "345 materials, 18 microsatellites and 17 of high purity: the material identified in Ecuador to study lulo resistance to nematodes and Fusarium",
+  "url": "https://zenodo.org/records/24812665",
+  "published": "2026-12-03",
+  "authors": [
+   "Lucas Mateo Tabares Franco",
+   "Julián Andrés Jaramillo Ospina",
+   "Juan Carlos Velásquez Franco"
+  ],
+  "summary": "English version of the article deposited in Spanish as DOI 10.5281/zenodo.24582630. Objective: to verify in its record of origin whether pure materials identified to study lulo resistance to nematodes and Fusarium exist. Method: full reading of INIAP's official dataset (Morillo et al., 2024) in the IPT of the Ministry of the Environment of Ecuador, with its complete metadata and the record count of its Darwin Core file. Result: 345 materials from ten crosses characterized with 18 microsatellites (6,210 data points) and 17 high-purity materials identified for transcriptome analysis in search of the resistance genes; study material of a programme in progress, not released varieties or demonstrated resistance. Article derived from Book 24 of this publishing house, with which it is cited in network (§23); piece LUL-A031 of the harvest of Book 24, corresponding to chapter 6 of the parent book. Editorial Tabares Franco — full reading and catalogue: https://lucasmateo.cloud",
+  "doi": "10.5281/zenodo.24812665",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Characterization, not yet a variety: 21 Lasiocarpa segregants measured in fruit and five genotypes at zero against Fo15",
+  "url": "https://zenodo.org/records/24812543",
+  "published": "2026-12-03",
+  "authors": [
+   "Lucas Mateo Tabares Franco",
+   "Julián Andrés Jaramillo Ospina",
+   "Juan Carlos Velásquez Franco"
+  ],
+  "summary": "English version of the article deposited in Spanish as DOI 10.5281/zenodo.24582100. Verified characterization of Lasiocarpa segregants: 21 materials measured in fruit by Viera-Arroyo et al. (2026, Molecules), with P40 as elite (composite index 4.779; ABTS 552.77 µmol TE/g; polyphenols 28.03 mg GAE/g), and five genotypes at 0% against Fo15 according to Duarte-Alvarado et al. (2021); the molecular characterization of the INIAP dataset of Morillo et al. (2024) was verified against its archived record (345 materials, 10 crosses, 18 SSR markers, 17 high-purity materials), with the bound lifted and declared in the body. Article derived from Book 24 of this publishing house, with which it is cited in network (§23); piece LUL-A088 of the harvest of Book 24, corresponding to chapter 20 of the parent book. Editorial Tabares Franco — full reading and catalogue: https://lucasmateo.cloud",
+  "doi": "10.5281/zenodo.24812543",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Algebraic Origins of Gravity: Galois \\(C_6 / D_6\\) Symmetry Reduction, Dual Collatz Dynamics, and Emergent Entropic Curvature",
+  "url": "https://zenodo.org/records/24813912",
+  "published": "2026-12-04",
+  "authors": [
+   "Fairy Monk (Independent Researcher) A=A'"
+  ],
+  "summary": "Algebraic Origins of Gravity: Galois \\(C_6 / D_6\\) Symmetry Reduction, Dual Collatz Dynamics, and Emergent Entropic Curvature Framework: Theory \\(\\mathbb{Z}\\) (Fairy Monk Framework) &mdash; Supplement to All is Number (Version A) : [DOI: 10.5281/zenodo.24780363] Abstract This paper establishes the algebraic and information-thermodynamic origin of gravitational attraction within the framework of Theory \\(\\mathbb{Z}\\) (Fairy Monk Framework). Rather than treating gravity as a fundamental mechanical force or relying solely on unproven arithmetic conjectures, we demonstrate that attractive gravity emerges inevitably from Galois-theoretic symmetry reduction on a two-dimensional honeycomb boundary. Through the non-commutative group actions of \\(C_{6}\\) rotation (\\(120^{\\circ }\\)) and bipartite mirror reflection (\\(D_{6}\\) dihedral symmetry), complex informational states undergo successive quotient reductions toward the irreducible identity element \"\\(1\\).\" In this formulation, Collatz dynamics (\\(3n+1, n/2\\)) manifest as the dual number-theoretic projection of the same underlying \\(C_{6}\\) Galois engine. Macroscopically, this algebraic compression of informational degrees of freedom gener",
+  "doi": "10.5281/zenodo.24813912",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "image",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Uncertainty quantification in Bayesian earthquake source inversions, HPC ready routines",
+  "url": "https://zenodo.org/records/24813916",
+  "published": "2026-12-04",
+  "authors": [
+   "Hallo, Miroslav",
+   "Gallovic, Frantisek"
+  ],
+  "summary": "What's New: Makefile: Extended makefile with user-defined compilation options ( debug ,&nbsp; release ,&nbsp; fast ). Fix: Removed an unused variable j in the&nbsp; approxc.f90 &nbsp;Fortran 90 script. Documentation: Expanded and reorganized README.md with clearer title and server execution instructions. About this Software: Routines for evaluating approximate covariance matrices of Green's functions (ACF, AXCF, SACF, SAXCF), designed for uncertainty quantification in Bayesian inversions of earthquake sources (ready for high-performance computing). This Software tool corresponds to the methodology described in https://doi.org/10.1093/gji/ggw320 Environment &amp; Dependencies: Fortran: Validated for Fortran 90 Standard (gfortran and ifort) Python: Validated for Python 3.12, Matplotlib 3.10, NumPy 2.4 Standardized Python source code according to PEP8 guidelines by using Flake8 MATLAB: Validated for MATLAB R2025b (backwards compatible) Build System: GNU Make required for the Fortran version Cite software as: Hallo, M., Gallovic, F. (2026). Uncertainty quantification in Bayesian earthquake source inversions, HPC ready routines (v1.3.4) [Software]. Zenodo.&nbsp; https://doi.org/10.5281/",
+  "doi": "10.5281/zenodo.24813916",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 28,
+   "license": "gpl-3.0-or-later"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Biological Nitrogen Fixation and Co-inoculation: Dose, Threshold, and the Falling Average, Table from Chapter 7 of Book 100",
+  "url": "https://zenodo.org/records/24813827",
+  "published": "2026-12-04",
+  "authors": [
+   "Jaramillo Ospina, Julián Andrés",
+   "Tabares Franco, Lucas Mateo"
+  ],
+  "summary": "English version of the dataset deposited in Spanish as DOI 10.5281/zenodo.24451870. Azospirillum in rice by genotype (Sarkodee-Addo 2021: Exbaika fresh weight ×1.5 and grain ×1.2; Jasmine85 decreases in grain), co-inoculation in soybean (Galindo 2022: 200 mL/ha; root +15%, shoot +13%, grain +21% at 0 kg N/ha; threshold: stay below 20 kg N/ha, as a recommendation), and inoculated sorghum (Ribeiro 2025: extremes 1,022 vs. 626 and 1,115 vs. 594 kg/ha, average 767 vs. 952, 1,000 grains 194 vs. 185 g, TOC +4.1%). Table from the book \"Microbiología aplicada a los cultivos tropicales — Fermentaciones, biocontrol y biofertilizantes con la evidencia medida, cultivo por cultivo\" (DOI 10.5281/zenodo.24451842). The record includes the English version of the same file (English version included). Editorial Tabares Franco — full reading and catalogue: https://lucasmateo.cloud",
+  "doi": "10.5281/zenodo.24813827",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Integrated Microbiology of the Substrate and the Solution: Degradation, Nitrogen Immobilization, and Biocontrol, Tables from Chapters 12 and 13 of Book 95",
+  "url": "https://zenodo.org/records/24813823",
+  "published": "2026-12-04",
+  "authors": [
+   "Velásquez Franco, Juan Carlos",
+   "Tabares Franco, Lucas Mateo",
+   "Jaramillo Ospina, Julián Andrés"
+  ],
+  "summary": "English version of the dataset deposited in Spanish as DOI 10.5281/zenodo.24450724. Degradation at 42 days (peat 1.06% · coir 2.67% · wood fiber 3.66–4.43% · miscanthus 8.41%), nitrogen immobilization (15–19 mg N/L in fresh wood; 68% of available N at four weeks), rice-husk biochar (5.4 g → 35.2 mg P and 50.1 mg K), Pythium oligandrum from Gerbore et al. 2014 (reduction of attacks 15–100%, persistence 3 months per crop), and solution disinfection methods (heat 95 °C 30 s; UV 100–250 mJ/cm²; slow sand filtration 99.9% of FORL; biofilter &gt;99% of Pythium). Table from the book \"Hidroponía café y cacao\" (DOI 10.5281/zenodo.24450602). The record includes the English version of the same file (English version included). Editorial Tabares Franco — full reading and catalogue: https://lucasmateo.cloud",
+  "doi": "10.5281/zenodo.24813823",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DS-49-07 — Magnitudes of Nematodes, Protozoa, and the Microbial Loop · Dataset from \"La red subterránea\"",
+  "url": "https://zenodo.org/records/24813803",
+  "published": "2026-12-04",
+  "authors": [
+   "Lucas Mateo Tabares Franco",
+   "Julián Andrés Jaramillo Ospina",
+   "Juan Carlos Velásquez Franco"
+  ],
+  "summary": "English version of the dataset deposited in Spanish as DOI 10.5281/zenodo.24693301. 8 magnitudes: Ferris and Bongers nematode indices, global nematode abundance, bacterivory, and the microbial loop (amoebae, protozoa, and plant N uptake). Dataset harvested from Appendix B (ledger of magnitudes) of the book \"La red subterránea — Micorrizas, lombrices y la fauna que sostiene el suelo\" (Editorial Tabares Franco, book DOI: 10.5281/zenodo.24417677). Each row preserves the evidence label and the weak-source mark from the book itself. Includes the variable dictionary. Editorial Tabares Franco — full reading and catalogue: https://lucasmateo.cloud",
+  "doi": "10.5281/zenodo.24813803",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supplementary data for \"Linking Mental Health Intervention Aims to XR Interaction Design: A Scoping Review Using Intervention Mapping\"",
+  "url": "https://zenodo.org/records/24812918",
+  "published": "2026-12-04",
+  "authors": [
+   "Gao, Yuzhen",
+   "Li, Ruoxuan",
+   "Zhao, Liangliang"
+  ],
+  "summary": "This dataset contains the supplementary materials for a scoping review of 59 participant-evaluated reports on extended reality (XR) mental health interventions, analysed using Intervention Mapping. Supplementary Table S1 (XLSX): the included-report list and charting records, including bibliographic details, classifications, content, user activities, technologies, delivery and evaluation. Supplementary Codebook S2 (PDF): charting field definitions, classification boundaries, missing-information conventions and aggregation rules. Supplementary Table S3 (XLSX): report-level source tables for Figures 3-11, and the report identifiers and supporting evidence for activity-response pairings. README.txt: an overview of the files and conventions. The report is the counting unit. Record_ID and citekeys link records across S1 and S3. Page references are one-based PDF-file pages of the included reports.",
+  "doi": "10.5281/zenodo.24812918",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Computing the Riemann Hypothesis, Volume III: Chebyshev, Landau and Thorin: Our Version of the Proof of the Riemann Hypothesis for Dirichlet L Functions",
+  "url": "https://zenodo.org/records/24813361",
+  "published": "2026-12-04",
+  "authors": [
+   "Polson, Nicholas G.",
+   "Sokolov, Vadim"
+  ],
+  "summary": "Volume III of Computing the Riemann Hypothesis gives our version of the proof of the Riemann Hypothesis for Dirichlet L functions. The theorem, the Riemann Hypothesis and the Generalised Riemann Hypothesis for Dirichlet L functions, is formally verified in Lean and not refereed. The volume proves it in prose from eleven inputs quoted from the Lean edition and matched to its declarations, and the zero free half plane Re s &gt; 7/8 for the zeta function and every Dirichlet L function, a theorem of OpenAI (2026) formalised in Lean, is one of its starting points. Its first part is the proof: an introduction, an outline of the proof, the analytic half (the prime remainder, Landau&#x27;s theorem and the twist), Theorems A and B, the upper bounds, and Theorem C with the comparison. The next parts follow three strands of the argument: Chebyshev, the prime remainder and its error, with Lévy measures, Wiener&#x27;s spectrum and the log gamma function; Landau, one sided bounds and zero free half planes, with the quasi Riemann hypothesis and the Thorin ladder; and Thorin, the levels three quarters and seven eighths, the cancellation ledger and the twisted Thorin measures. A further part treats",
+  "doi": "10.5281/zenodo.24813361",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 4,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 47,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Computing the Riemann Hypothesis, Volume II: Cauchy Deconvolution and Certified Computation",
+  "url": "https://zenodo.org/records/24813350",
+  "published": "2026-12-04",
+  "authors": [
+   "Polson, Nicholas G.",
+   "Sokolov, Vadim"
+  ],
+  "summary": "Volume II of Computing the Riemann Hypothesis holds the computations of the Thorin programme. It asks what computation can and cannot decide about the zeros of the zeta function, and states the lessons of the computations in its first chapter. It evaluates Riemann&#x27;s Xi function in ball arithmetic, and computes the Thorin measure at finite resolution, the de Bruijn Newman flow from the Pólya density, the barrier method in Thorin form and the Thorin phase diagram. Its second part treats Cauchy deconvolution: the deconvolution operator, three families of generalised gamma convolutions and the deconvolution obstruction, deconvolution as a damped Weil criterion, the level one measure and the backward Cauchy flow with its complexity and acceleration, the explicit formula as a deconvolution, particle filters and nested sampling from level one to the critical line, and the Balazard, Saias and Yor criterion by Monte Carlo. Later parts cover Weil positivity in the windows of Yoshida and Zhu, truncations of the Biane Pitman Yor and beta lattices, friable and ferromagnetic approximants of Xi with certified real zeros, the Comtet Majumdar family, approximating clocks, and Ramanujan&#x27;s ",
+  "doi": "10.5281/zenodo.24813350",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 91,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Computing the Riemann Hypothesis, Volume I: Representations of Xi, Thorin Measures and the Reciprocal Xi Function",
+  "url": "https://zenodo.org/records/24813344",
+  "published": "2026-12-04",
+  "authors": [
+   "Polson, Nicholas G.",
+   "Sokolov, Vadim"
+  ],
+  "summary": "Volume I of Computing the Riemann Hypothesis develops the theory. The Riemann Hypothesis is restated as the positivity of a measure, the Thorin measure of a ratio of values of Riemann&#x27;s Xi function, and the volume sets out the analytic and probabilistic representations of Xi, infinite divisibility, generalised gamma convolutions and the Bondesson hierarchy, and the reciprocal Xi function as an extended generalised gamma convolution. It treats the heat trace and the hierarchy of positivity, weak limits and a Bosch type threshold, the reciprocal zeta function, the basepoint one and hitting times at the basepoints, the critical strip with Riesz&#x27;s criterion and the squarefree series, the region below the basepoint one, the Dedekind eta function and Dirichlet L functions with the Linnik constant, the completeness of the secant dilates, hitting times and Krein strings with the Pólya Bessel clock, the Pólya density as an extreme value law, ferromagnetic random variables and a two spin Lee and Yang form of the hypothesis, ferromagnetic spins and the Ramanujan Vere-Jones laws as instruments, Barndorff Nielsen&#x27;s tools on the ladder (sand, hitting times and free probability), P",
+  "doi": "10.5281/zenodo.24813344",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 160,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Computational Data and Reproducibility Materials for Emergence of Macroscopic Order through Microscopic Interactions",
+  "url": "https://zenodo.org/records/24812213",
+  "published": "2026-12-04",
+  "authors": [
+   "Jung, Namsu"
+  ],
+  "summary": "This dataset provides computational simulation data and reproducibility materials supporting the manuscript entitled: Emergence of Macroscopic Order through Microscopic Interactions: An Information-Theoretic and Computational Investigation The study investigates the emergence of macroscopic order through microscopic interactions in Ising systems, focusing on the dynamic redistribution of information, spatial organization of statistical dependence, temporal separation of emergent phenomena, finite-size dependence of collective representation recovery, and computational assessment of algorithmic emergence. Experimental modules V1: Exact information dynamics in finite spin systems. V2: Emergence of physical order in two-dimensional Ising systems. V3: Recovery of collective representations from microscopic observations. V4: Algorithmic emergence, predictive coding, and compression. V5: Temporal separation and finite-size scaling. V4 Transfer: Transfer across coupling conditions. V4 Size Transfer: Transfer across system sizes. Archive contents source_code.zip: Simulation source code, experimental configurations, execution scripts, software requirements, and experimental protocol. full.z",
+  "doi": "10.5281/zenodo.24812213",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "bbpeps: Steiner PEPS and exact maximum-likelihood decoding of bivariate bicycle codes",
+  "url": "https://zenodo.org/records/24813241",
+  "published": "2026-12-04",
+  "authors": [
+   "Xu, Chao",
+   "He, Mingxin",
+   "Wang, Yifei",
+   "Gu, Yingfei"
+  ],
+  "summary": "Companion code and data of the paper \"From Steiner trees to exact maximum-likelihood decoding of the gross code: an explicit PEPS representation of bivariate bicycle codes and its applications\" (C. Xu, M. He, Y. Wang, Y. Gu, 2026). Steiner-tree PEPS tensors of bivariate bicycle and other translation-invariant CSS codes, exact maximum-likelihood decoding by transfer-matrix contraction, the anyon module and the code symmetries and virtual symmetries of the tensor. The data/ folder holds every shot behind the figures of the paper, the scripts that sampled them and the scripts that draw the figures.",
+  "doi": "10.5281/zenodo.24813241",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Multi-dataset target lock-in and structure-based drug repurposing for chronic postsurgical pain",
+  "url": "https://zenodo.org/records/24813015",
+  "published": "2026-12-04",
+  "authors": [
+   "Yang, Yongxin"
+  ],
+  "summary": "Computational reproducibility package for the CPSP (chronic postsurgical pain) DRG-spinal-axis target-lock-in and approved-drug repurposing study. It integrates public transcriptomic datasets across the dorsal-root-ganglion and spinal-cord axis (cross-dataset Stouffer meta-analysis, dual-machine-learning hub-gene prioritisation, single-cell localisation) with structure-based virtual screening of the ChEMBL max_phase=4 approved-drug library (3,085 unique drugs) against ten tractable hub targets using AutoDock Vina, under an explicit control-based validation framework: docking-parameter fidelity, independently labelled (ChEMBL) enrichment, molecular-weight confounder control (size-only and 2D-physicochemical baselines with paired delta-AUC confidence intervals), and a reportable face-validity test. Code, derived ranking tables, breadth/enrichment summary tables, and figures are included. Raw prepared ligand/receptor structures are excluded (regenerable from documented ChEMBL SMILES and RCSB PDB IDs); the consolidated docking-score table (P6_docking_scores_merged.csv) is the screen output of record.",
+  "doi": "10.5281/zenodo.24813015",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 8,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and MATLAB codes for \"Nickel isotope evidence for expanding oxygenated seafloor during the early Cambrian\"",
+  "url": "https://zenodo.org/records/24812146",
+  "published": "2026-12-04",
+  "authors": [
+   "Wang, Wenyang",
+   "Yang, Shuyue"
+  ],
+  "summary": "This repository contains the supporting data and MATLAB code associated with the manuscript entitled &ldquo;Nickel isotope evidence for expanding oxygenated seafloor during the early Cambrian&rdquo;, submitted to Geochimica et Cosmochimica Acta. The dataset includes Ni isotope compositions and complementary geochemical data for 74 samples from the early Cambrian Qiongzhusi Formation in well Z202, South China, covering approximately 527&ndash;517 Ma. The repository contains the following files: Data S1: Ni isotope and complementary geochemical data used in this study. Code S1: MATLAB code for Ni isotope mass-balance modeling, Monte Carlo simulations, and source isotope sensitivity analysis. Code S2: MATLAB code for sensitivity analysis of modeled oxic seafloor areas to Ni burial efficiencies. The age framework and selected complementary geochemical data are shared with the companion manuscript entitled &ldquo;Paired Zinc-Copper isotopes reveal pulsed productivity and redox dynamics during oxygenation of the early Cambrian ocean&rdquo;. Shared data are explicitly identified in Data S1.",
+  "doi": "10.5281/zenodo.24812146",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data, FEM models and scripts for: Finite Element Modeling of Suspended Silicon Nanowires for High-Strain Applications",
+  "url": "https://zenodo.org/records/24812096",
+  "published": "2026-12-04",
+  "authors": [
+   "Costa Pessoa, Pedro Ariston"
+  ],
+  "summary": "This dataset contains the finite element models, data and scripts used to generate the figures of the article \"Finite Element Modeling of Suspended Silicon Nanowires for High-Strain Applications\", submitted to IEEE Access. The simulations model suspended silicon nanowires patterned from strained silicon-on-insulator (sSOI) substrates: a 15 nm-thick (001) Si film with 0.8% biaxial tensile strain on a 145 nm buried SiO₂ layer. They were performed with the Solid Mechanics interface of COMSOL Multiphysics [version X.X], using an anisotropic elastic model of silicon rotated to the [110] direction, with geometric nonlinearity included. The release of the nanowires was represented by removing the patterned Si and underetched SiO₂ domains. Contents: -one folder per figure, each with the COMSOL model (.mph, with solutions and meshes cleared to reduce file size; recompute to reproduce the results), the exported data (.csv) and the plotting script; -README.txt, which describes each folder, the software versions and how to reproduce each figure. The .csv files can be used without a COMSOL license. Data and models are released under CC BY 4.0; scripts are released under the MIT License.",
+  "doi": "10.5281/zenodo.24812096",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sampling Effort Data",
+  "url": "https://zenodo.org/records/24812599",
+  "published": "2026-12-04",
+  "authors": [
+   "Mosquito Alert"
+  ],
+  "summary": "Open access data on Mosquito Alert participation and sampling effort. This dataset contains data on participation and sampling effort in the Mosquito Alert citizen science system. It can be used for a variety of purposes, including (a) to adjust estimates of mosquito population densities and human-mosquito encounters based on sampling effort, and (b) to better understand the dynamics of citizen scientists' participation. The data is organized spatially by grids of &quot;sampling cells,&quot; drawn at intervals of 0.05 degree and 0.025 degree latitude and longitude, and it is based on optional anonymous background tracks from the Mosquito Alert app. The dataset includes raw track counts aggregated in sampling cells, along with estimates of sampling effort based on a model of participants' propensity to send any report as a function of the time elapsed since they first began participating. The repository is hosted on both Zenodo and GitHub and contains the following files: sampling_effort_daily_cellres_025.csv.gz - Daily participation and sampling effort in 0.025 degree sampling cells. sampling_effort_daily_cellres_025_metadata.json - Metadata for the 0.025 degree sampling cell data.",
+  "doi": "10.5281/zenodo.24812599",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 19351,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sedimentary δ13C and δ15N Reveal Mariculture-Driven Changes in Organic Matter Sources and Carbon-Nitrogen Cycling: Insights from Sansha Bay and a global synthesis across aquaculture bays",
+  "url": "https://zenodo.org/records/24811589",
+  "published": "2026-12-04",
+  "authors": [
+   "Lin, Qiaoyan"
+  ],
+  "summary": "Surface sediments (0&ndash;2 cm) were collected from Sansha Bay during spring and winter cruises in 2024. The dataset reports total organic carbon (TOC), total nitrogen (TN), and their stable isotope ratios (&delta;&sup1;&sup3;C, &delta;&sup1;⁵N) for each station. Sampling metadata include station ID, latitude, longitude, water depth, and season.",
+  "doi": "10.5281/zenodo.24811589",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Definitive Proof of the Physics Theory of Everything (ToE) and Mathematics Theory of Everything (Langlands program) via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements. (15).",
+  "url": "https://zenodo.org/records/24812317",
+  "published": "2026-12-04",
+  "authors": [
+   "HAMZAH, SEYED RASOUL"
+  ],
+  "summary": "مقاله شماره ۹۳ از سری ۱۰۰تایی: اثبات قطعی همه چیز فیزیک و ریاضی عنوان: حدس کاپرانوف و مسئله طبقه&zwnj;بندی جبرهای هاپف کوانتومی (Classification of Finite-Dimensional Hopf Algebras) &mdash; پخش ۱ از ۳ (بخشی از مجموعه ۱۰۰تایی اثبات جامع قوانین فیزیک و ریاضی مبتنی بر سوپر-لاگرانژی ۱۱۵۵ بعدی حمزه، دترمینان ژاکوبین ۱۱۵۵ بعدی و راستی&zwnj;آزمایی صوری در Lean 4 بدون sorry ) پخش ۱ از ۳: صورت معما، معادلات کلاسیک، سوپر-لاگرانژی ۱۱۵۵D حمزه، دترمینان ژاکوبین و ۴ کد راستی&zwnj;آزمایی ۱. صورت معما و پارادوکس بیان دقیق مسئله و پارادوکس در جبر مجرد، هندسه جبری مشتق&zwnj;شده و فیزیک ریاضی کوانتومی، حدس کاپرانوف (Kapranov Conjecture) و مسئله طبقه&zwnj;بندی جبرهای هاپف متناهی&zwnj;بعدی (Classification of Finite-Dimensional Hopf Algebras) بر روی میدان اعداد مختلط C به بررسی ساختار، صلبیت، تغییر شکل (deformation) و طبقه&zwnj;بندی کامل جبرهای هاپف نیم&zwnj;ساده و غیرنیم&zwnj;ساده می&zwnj;پردازند. یک جبر هاپف ( H , &nabla; , &eta; , &Delta; , &epsilon; , S ) روی میدان K = C دارای ضرب &nabla; : H &otimes; H &rarr; H ، یکه &eta; : C &rarr; H ، هم&zwnj;ضرب &Delta; : H &rarr; H &otimes; H ، هم&zwnj;یکه &epsilon; : H &rarr; C و پادگشت (antipode) S : H &rarr; H است که در هم&zwnj;جواری&zwnj;های مرتبه بالاتر و ",
+  "doi": "10.5281/zenodo.24812317",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 3,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A compiled dataset of archaeological sites dating to 9–4 ka in the main Chinese Loess Plateau",
+  "url": "https://zenodo.org/records/24812027",
+  "published": "2026-12-04",
+  "authors": [
+   "Zhang, Guodong"
+  ],
+  "summary": "All records in this dataset are derived from the printed volumes of the Atlas of Chinese Cultural Relics for Gansu, Ningxia Hui Autonomous Region, Shaanxi, and Inner Mongolia Autonomous Region. These printed books are held in the Shanghai Library, China. This is not an official dataset, and no download is available. All archaeological site locations were manually digitized by the author from scanned copies of the printed pages; the spatial information of each site was then organized in Excel and converted into latitude and longitude coordinates.",
+  "doi": "10.5281/zenodo.24812027",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Which Countries Code the Most? 176 Economies Ranked by GitHub Accounts (Data Settles It, Episode 18)",
+  "url": "https://zenodo.org/records/24812151",
+  "published": "2026-12-04",
+  "authors": [
+   "Data Settles It Lab"
+  ],
+  "summary": "176 World Bank economies with a 2025 population of at least 300,000, ranked by geolocated GitHub accounts per 1,000 people: the arithmetic mean of GitHub Innovation Graph developer accounts over four quarters (2025 Q3, 2025 Q4, 2026 Q1 and 2026 Q2) divided by World Bank 2025 total population (SP.POP.TOTL), times 1,000. Ranking: exact unrounded rational scores; zero tied ranks; nothing moved by hand. Universe: World Bank economies with all four quarters of GitHub data; regional aggregates such as the EU are dropped. Taiwan has no World Bank population row and is left out (a non-ranked footnote with official DGBAS July 2025 population is in METHOD_AND_SOURCES.md). North Korea has no GitHub Innovation Graph row and is unranked. Limits: these are geolocated GitHub accounts, not a census of programmers. One person can hold several accounts, GitHub keeps inactive accounts in its quarterly count, and location is assigned from IP addresses, so VPNs, proxies and corporate gateways can lift hub cities sharply. Hours spent coding, developer jobs, code quality, private-only work and other platforms (GitLab, Bitbucket, domestic platforms) are not measured. Files: ranking_176_economies.csv , ran",
+  "doi": "10.5281/zenodo.24812151",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset and Analysis Code for: Between-Study Variation Can Exceed Dopant Effects: A Validation-Aware Meta-Analysis of Literature-Derived ZnO Photocatalysts for Hydrogen Production",
+  "url": "https://zenodo.org/records/24811531",
+  "published": "2026-12-04",
+  "authors": [
+   "Hossen, Murad",
+   "Hossen, Nadim"
+  ],
+  "summary": "This repository provides a curated dataset and computational analysis workflow for a validation-aware meta-analysis of literature-derived ZnO photocatalysts for hydrogen production. The dataset includes 59 measurements covering 10 single-cation dopants from 11 studies. Extracted variables include dopant identity, nominal loading, hydrogen-evolution rate, reaction conditions, synthesis routes, and relevant experimental parameters. The repository also includes computed effect sizes, data-processing scripts, statistical analyses, machine-learning workflows, figures, and supporting results. The analysis investigates between-study variability, dopant-related effects, and the influence of study-level confounding on predictive performance. Data and Code Licensing: Dataset ( data/ ): Creative Commons Attribution 4.0 International (CC BY 4.0). Source code ( code/ ): MIT License. Data limitations: The dataset represents a curated sample of the published ZnO photocatalysis literature, not an exhaustive census. Measurements are unevenly distributed across studies and dopants. The dataset should not be used to establish definitive dopant rankings or universal design rules without further valida",
+  "doi": "10.5281/zenodo.24811531",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Iconic gestures in L1 and L2 sentence comprehension: Linking neural activity to subsequent memory",
+  "url": "https://doi.org/10.1016/j.jneuroling.2026.101388",
+  "published": "2027-05",
+  "authors": [
+   "Jiaxin Yan",
+   "Victoria-Anne Flood",
+   "Motoaki Sugiura",
+   "Hyeonjeong Jeong"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.jneuroling.2026.101388",
+  "arxiv_id": null,
+  "query": "analog in-memory computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Dynamics and equivariant bifurcations in a zooplankton-fish model with memory-based diffusion and distributed delay on a disk",
+  "url": "https://doi.org/10.1016/j.nonrwa.2026.104799",
+  "published": "2027-08",
+  "authors": [
+   "Yiping Yang",
+   "Xiaofeng Xu",
+   "Ming Liu"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.nonrwa.2026.104799",
+  "arxiv_id": null,
+  "query": "analog in-memory computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ }
+]

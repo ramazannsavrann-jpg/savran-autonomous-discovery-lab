@@ -1,0 +1,413 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Fewer Guesses, Expensive Guesses: The Practical Impact of Grover's Algorithm on Password Cracking",
+  "url": "https://arxiv.org/abs/2612.06234v1",
+  "published": "2026-12-03",
+  "authors": [
+   "Cillian Vickers-Hayes",
+   "Hannah McAleese",
+   "Hazel Murray"
+  ],
+  "summary": "Grover's algorithm is widely regarded as a significant threat to password security because it reduces the complexity of unstructured searches from O(N) to O(sqrt(N)), but does this reduction translate directly into faster password-cracking times? Using Grover's algorithm for password guessing requires the implementation and repeated execution of the password-verification function as a reversible, fault-tolerant quantum circuit. This paper analyses the computational and hardware costs that are often overlooked when evaluating the impact Grover's algorithm has on password security. We review published resource estimates for SHA-256 and related primitives, showing that, due to differences in circuit scope, the reporting of gate and depth metrics, and varying optimisation assumptions, direct comparison is not possible. This paper presents a fault-tolerant resource model used to cost each Grover iteration in physical qubits and wall-clock attack time. Under the hardware assumptions and circuit implementations considered, the earliest crossover at which a Grover-based attack outperforms a single classical GPU occurs at a uniform search-space size of 59.5 bits. For a uniform search space ",
+  "doi": null,
+  "arxiv_id": "2612.06234v1",
+  "query": "abs:\"SHA-256\" AND abs:hardware",
+  "projects": {
+   "virtual-chip": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "SHA-256 Git repositories are now in public preview",
+  "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+  "published": "2026-12-03",
+  "authors": [
+   "github.blog"
+  ],
+  "summary": "Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new r… The post SHA-256 Git repositories are now in public preview appeared first on The GitHub Blog .",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://github.blog/changelog/feed/",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "feed": "https://github.blog/changelog/feed/"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "GROMACS 2026.4 CUDA 12.9.1 container image",
+  "url": "https://zenodo.org/records/24810596",
+  "published": "2026-12-04",
+  "authors": [
+   "Noor, Dilwar Hossain"
+  ],
+  "summary": "Versioned container image firesimulations/gromacs:2026.4-cuda12.9.1-auto-r1 (linux/amd64, NVIDIA GPU required) for GROMACS, CUDA runtime. Immutable registry digest: sha256:f0753ed09ec9b8f9ec05698449e24b2192512e8e18de39020c296bfa4c310332 . The record contains the registry manifest and digests, the package and version list taken from inside the image, an SPDX software bill of materials, a smoke-test report, third-party licence texts, a snapshot of the manual, citation files and SHA-256 checksums, and the image archive (output of docker image save, loadable with docker load). Manual: https://fly-lab.github.io/scientific-containers-docs/images/gromacs-cuda/manual/ . Docker Hub: firesimulations/gromacs:2026.4-cuda12.9.1-auto-r1 . The container build recipe is not publicly distributed. This record preserves the executable environment, not its build source. Third-party components remain under their own licences (LGPL-2.1-or-later (GROMACS); FFTW GPL-2.0-or-later; NVIDIA CUDA EULA (runtime); Ubuntu packages). Primary reference: cite this version-specific record. Secondary references: the original publications of the programs you use. Documentation revision 5. This version contains the same",
+  "doi": "10.5281/zenodo.24810596",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 54,
+   "license": "other-open"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Penicillium cell-free frontier: potency measured on plate and production conditions, table of chapter 6 of Book 100",
+  "url": "https://zenodo.org/records/24809688",
+  "published": "2026-11-23",
+  "authors": [
+   "Jaramillo Ospina, Julián Andrés",
+   "Tabares Franco, Lucas Mateo"
+  ],
+  "summary": "English version of the dataset deposited in Spanish as DOI 10.5281/zenodo.24451868. Potencies measured on plate — penicitrioides A–C MIC 3.1 µg/mL (Yang 2026), penochalasine K MIC 6.13 µM and griseofulvin EC50 0.6 µM (Xu 2021), compound 13 MIC 4 µg/mL (Cao 2026), penicierythritol A MIC 4 µg/mL (Conrado 2022) — with the chapter's warning on the first page: empty in planta record for all compounds. Plus solid-state fermentation (Cano-González 2026: 30–50% less water, pH 3.8–6.0, moisture 20–70%, inoculum 1.0–4.0×10^7 spores/g), citrinin suppression at 30→15 °C (Michaliski 2023) and the EU patulin limit of 50 µg/L (Yin 2026). Table of the book «Applied microbiology for tropical crops — Fermentations, biocontrol and biofertilizers with measured evidence, crop by crop» (DOI 10.5281/zenodo.24451842). The record includes the English version of the same file (English version included). Keywords: Penicillium; cell-free; metabolites; MIC; biocontrol; mycotoxins; in vitro.",
+  "doi": "10.5281/zenodo.24809688",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Flowering and zones of Annex B: floral calendars of Cauca, Huila, Bolívar and Córdoba with measured degrees Brix, table of Annex B of book 56",
+  "url": "https://zenodo.org/records/24809435",
+  "published": "2026-11-23",
+  "authors": [
+   "Tabares Franco, Lucas Mateo",
+   "Jaramillo Ospina, Julián Andrés"
+  ],
+  "summary": "English version of the dataset deposited in Spanish as DOI 10.5281/zenodo.24458285. Annex B saved in reduced form (Ola R, 5 zones, 4 departments): north and central Cauca, 12 municipalities, fieldwork 2008–2010 (R179: pacunga 29 °Brix, coffee 38, guamo 32–45, botón de oro 32–39, guava 65); southern Cauca–Macizo, 8 apiaries, 2020–2021, 1,571–2,245 m a.s.l. (R180: guamo 42–57, coffee 53–58, mote 63–64 °Brix); Huila, 6 municipalities, 2009–2010 (R179: arboloco 42, granadilla 41, coffee 37–39, nogal cafetero 42); Bolívar–Montes de María, 30 species, 2011, with methodological caveat (secondary source + interviews, R179); Córdoba–Alto Sinú, Batata 94 species and Crucito 41 (R181). Antioquia (154 species, 548 plants, 1990–1994) does NOT enter: primary not opened (R182). The months per species are NOT transcribed in this search: the graphic grid requires visual transcription at typesetting. Table of the book «Apicultura productiva: miel, polen, propóleo y abejas sin aguijón para montar un apiario que paga, medido colmena a colmena en la finca colombiana» (DOI 10.5281/zenodo.24458187). The record includes the English version of the same file (English version included). Keywords: flowering; ",
+  "doi": "10.5281/zenodo.24809435",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Honey extraction and moisture: Codex limits and Apis and stingless-bee measurements, tables of chapters 14 and 15 of book 56",
+  "url": "https://zenodo.org/records/24809425",
+  "published": "2026-11-23",
+  "authors": [
+   "Tabares Franco, Lucas Mateo",
+   "Jaramillo Ospina, Julián Andrés"
+  ],
+  "summary": "English version of the dataset deposited in Spanish as DOI 10.5281/zenodo.24458264. Codex CXS 12-1981 (R100): moisture ≤20%, HMF ≤40 mg/kg (≤80 for declared tropical origin), diastase ≥8 Schade, sucrose ≤5 g/100 g, acidity ≤50 meq/1,000 g — Apis honeys only, stingless bees fall outside the Codex. Measured: Apis 21.02% moisture in the same area as Melipona fasciculata 24.33% and M. flavolineata 28.53% (Pará 2018, R117; Melipona pasteurisation 62 °C/60 s); 152 stingless-bee samples 19.9–41.9% moisture (R116); dehumidification to ~17% in ~5 days at 35.5 °C with no sensory change (R118); Colombian angelita 27.4% (R004); Africanised bees from Cocal-PI 19.23/19.70% with 33.33% of samples above the legal 20% (R122). Declared gap: no measured extraction yield in the record. Table of the book «Apicultura productiva: miel, polen, propóleo y abejas sin aguijón para montar un apiario que paga, medido colmena a colmena en la finca colombiana» (DOI 10.5281/zenodo.24458187). The record includes the English version of the same file (English version included). Keywords: honey; moisture; extraction; Codex; stingless bees; pasteurisation; dehumidification.",
+  "doi": "10.5281/zenodo.24809425",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dehydrated shiitake conversion: from 100 kg fresh to dry kilos — supplementary data of the book «Growing shiitake»",
+  "url": "https://zenodo.org/records/24809774",
+  "published": "2026-11-24",
+  "authors": [
+   "Tabares Franco, Lucas Mateo",
+   "Jaramillo Ospina, Julián Andrés",
+   "Velásquez Franco, Juan Carlos"
+  ],
+  "summary": "English version of the dataset deposited in Spanish as DOI 10.5281/zenodo.24509645. Fresh-to-dry shiitake conversion recomputed from the measured moistures of the primaries (whole mushroom, Hu et al., 2021; caps, Qin et al., 2020), with reference final moisture of 13%, factor and loss by material. Basis of the dehydration chapter of the book «Growing shiitake» (DOI 10.5281/zenodo.24509535). Evidence cut-off: 24 November 2026.",
+  "doi": "10.5281/zenodo.24809774",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Shiitake cash flow by system: multi-year logs and short-cycle blocks — supplementary data of the book «Growing shiitake»",
+  "url": "https://zenodo.org/records/24809767",
+  "published": "2026-11-24",
+  "authors": [
+   "Tabares Franco, Lucas Mateo",
+   "Jaramillo Ospina, Julián Andrés",
+   "Velásquez Franco, Juan Carlos"
+  ],
+  "summary": "English version of the dataset deposited in Spanish as DOI 10.5281/zenodo.24509637. The account of the shiitake years in tabular form: recomputed annual nets of the real log business Green Heron Growers (Mudge &amp; Matthews, 2013), the 100-logs-per-year model (Gabriel, 2015) and the per-block profit ranges of the Northeast SARE LNE19-376 study (2020), with the warning that the latter aggregates specialty mushrooms without separating by species. Basis of the cost chapters of the book «Growing shiitake» (DOI 10.5281/zenodo.24509535). Evidence cut-off: 24 November 2026.",
+  "doi": "10.5281/zenodo.24809767",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "roboco-io/verilog-embed-base",
+  "url": "https://huggingface.co/roboco-io/verilog-embed-base",
+  "published": "2026-11-26",
+  "authors": [
+   "roboco-io"
+  ],
+  "summary": "model · sentence-similarity · indirme 98 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 98,
+   "likes": 0,
+   "pipeline_tag": "sentence-similarity",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Table 7.2 (costs per hectare) and uncovered rows of Annex F (reference price series) of the book «Desarrollo rural con números — Formulación, evaluación y financiación de proyectos agropecuarios y rurales»: literal extraction dataset",
+  "url": "https://zenodo.org/records/24809571",
+  "published": "2026-12-01",
+  "authors": [
+   "Lucas Mateo Tabares Franco",
+   "Juan Carlos Velásquez Franco",
+   "Julián Andrés Jaramillo Ospina"
+  ],
+  "summary": "English version of the dataset deposited in Spanish as DOI 10.5281/zenodo.24709414. New dataset built by literal extraction, without recalculation or conversion, from the printed book «Desarrollo rural con números — Formulación, evaluación y financiación de proyectos agropecuarios y rurales» (DOI 10.5281/zenodo.24400844), of which it is a supplement (IsSupplementTo). Contents: (1) tabla-7-2-costos-por-hectarea.csv: the complete and literal Table 7.2 of the book (costs per hectare measured in open sources: coffee PCS–Solidaridad 2020, coffee CBC Agreement 2023, plantain Finagro Casanare model 2024 and Hass avocado Finagro Urrao model 2021), with each magnitude transcribed exactly as the book prints it. (2) anexo-f-precios-no-cubiertos.csv: only the rows of Annex F not covered by the live series — parchment coffee (FNC internal reference price per load of 125 kg, at the purchase point), live pig (national guild reference Porkcolombia–National Pig Farming Fund) and red egg A wholesale Bogotá (SIPSA–DANE; not a producer price) —, each value as its own row with its date, its unit and its source. Each value was checked against the PDF served of the book before writing it. Declared exclus",
+  "doi": "10.5281/zenodo.24809571",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Prices of humates and inputs quoted only with date, source and level: the reference table, its check against the house dataset and the conclusion that for KOH in bulk, already landed in Colombia, there is no public price",
+  "url": "https://zenodo.org/records/24809564",
+  "published": "2026-12-01",
+  "authors": [
+   "Lucas Mateo Tabares Franco",
+   "Julián Andrés Jaramillo Ospina",
+   "Juan Carlos Velásquez Franco"
+  ],
+  "summary": "English version of the article deposited in Spanish as DOI 10.5281/zenodo.24708375. Each value is quoted with its date, source and level, and the two rows marked † remain marked: Brumik solid potassium humate at USD 120.00/5 kg (Agrizon, Ecuador, consulted 29-Oct-2026); \"Génesis\" liquid humic mixture at COP $76,500 without visible presentation (AgroActivo, Colombia); bulk potassium humate at USD 410–680/t FOB China†; KOH 90% flakes at USD 730–750/t FOB China (min. 25 t) with another listing at USD 1,300–1,500/t, a dispersion of ~2×; KOH in Colombia at COP $4,100/kg (Palmira) according to a B2B aggregator, validity 19-Mar to 19-Apr-2024†, and at COP $12,605/kg retail in Barranquilla (three purchase orders of 2025, Part VII); NF-grade KOH in the USA at USD 11.00/kg; and Humus 15 (Campofert) with its relative structure from the 2025 UPRA index and its absolute price from the DANE SIPSA-I annex of October 2026 by municipality (1 L COP $26,000–27,500; 4 L COP $100,000–100,500; 20 L COP $472,500 in Choachí). The house dataset DS-02-21 already tabulated the central magnitudes with their confidence levels. Article derived from Book 02 of this editorial, cited in network with it (§23); piec",
+  "doi": "10.5281/zenodo.24809564",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SWIFTraj-Accident",
+  "url": "https://zenodo.org/records/24744608",
+  "published": "2026-12-02",
+  "authors": [
+   "Han, Yu",
+   "Ji, Xinkai"
+  ],
+  "summary": "The SWIFTraj Accident Dataset brings together traffic crash scenes identified across the SWIFTraj trajectory datasets. The current release covers the Hurong Expressway and Yingtian Freeway in Nanjing, China, where traffic was recorded by unmanned aerial vehicles (UAVs) in June and July 2022. The collection includes rear-end and sideswipe collisions. Some clips capture traffic before and after the collision, while others begin with the incident already visible. Each case is provided as two ZIP archives: Trajectory data ( _data.zip ) contains processed vehicle trajectories in Parquet and CSV formats, dataset metadata, and the road configuration. Source video ( _raw_video.zip ) contains the original UAV video clip, its SRT subtitle file, and an English README. The README gives the reported incident time or first visible occurrence, the approximate video position, and guidance for aligning the clip with the trajectory data. Recording timestamps use Beijing time (UTC+8). The dataset supports research on vehicle interactions around crashes, traffic disturbances, and how surrounding traffic responds to incidents. In addition to trajectory data, the dataset also includes road_config_*.json",
+  "doi": "10.5281/zenodo.24744608",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Ochratoxin A in Ghana's market maize: 103 of 180 samples positive and 94 above the European benchmark",
+  "url": "https://zenodo.org/records/24805245",
+  "published": "2026-12-03",
+  "authors": [
+   "Lucas Mateo Tabares Franco",
+   "Julián Andrés Jaramillo Ospina",
+   "Juan Carlos Velásquez Franco"
+  ],
+  "summary": "English version of the article deposited in Spanish as DOI 10.5281/zenodo.24680060. Kortei et al. (2021), Scientific Reports, DOI 10.1038/s41598-021-02822-x: 180 samples of raw maize from markets in Ghana (30 per region, six agroecological zones, July–December 2020; immunoaffinity and HPLC-fluorescence) with ochratoxin A in 103 samples, total range 0–97.51 µg/kg and 94 samples (52.22%) in 4.00–97.51 µg/kg above the European benchmark of the study. Article derived from Book 43 of this publishing house, with which it is cited as a network (§23); piece MTX-A039 of the harvest of Book 43, corresponding to chapter 6 of the parent book. Editorial Tabares Franco — reading and complete catalogue: https://lucasmateo.cloud",
+  "doi": "10.5281/zenodo.24805245",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FOLIO for Exact Citation and Traceable Review",
+  "url": "https://zenodo.org/records/24803915",
+  "published": "2026-12-03",
+  "authors": [
+   "Friedman, Daniel Ari"
+  ],
+  "summary": "When a reviewer changes an interpretation, a later reader needs the original passage, the added evidence, and the decision on each version. The Frame-Oriented Library of Inquiry Objects (FOLIO) preserves these links in a local workspace. It binds exact quotations to versioned sources and records which inquiry, assessment, and review used them. A synthetic trial note demonstrates a revision that keeps the original target while adding a qualifying passage. A second example traces a changed declaration in Properties, Processes, and Perspectives Inter-Framework (P3IF) snapshots to its source and review. Over a generated corpus of 480 documents, median whole-corpus search with hits took 23.24 seconds with FOLIO process caches cleared and 167.98 milliseconds on immediate reuse, with identical results. Exact replay matched all 4,200 citation checks across 840 measured workspaces built from four bundled P3IF pairs. In a separate deterministic reader benchmark, both paths reproduced all 76 requested citation sides. Supplied pointers reduced reader operations from 141 to 96 per suite. These timings describe the tested synthetic software workloads. The edition contains an article, an operator",
+  "doi": "10.5281/zenodo.24803915",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 1,
+   "license": "other-closed"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Powell's full signed coordinate set minimises poisedness in every ℓₚ ball",
+  "url": "https://zenodo.org/records/24805667",
+  "published": "2026-12-04",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Powell's full signed coordinate set minimises poisedness in every ℓp ball When constructing a quadratic interpolation model from function values, the geometry of the sample points controls how large its Lagrange polynomials can become between those points. Powell's coordinate construction starts with the origin and one point in each positive coordinate direction, then adds points in the negative directions. Within this prescribed family, keeping every negative coordinate point minimises the largest absolute Lagrange polynomial on every closed \\(\\ell_p\\) ball, for \\(1\\le p\\le\\infty\\). This answers the first question in Ragonneau–Zhang, §3.2.4 , originally posed in Ragonneau's thesis, §2.5.4 . Let \\(n\\ge1\\) be the dimension, \\(\\Delta&gt;0\\) the sampling radius, and \\(e_1,\\ldots,e_n\\) the coordinate vectors. For an integer \\(n+2\\le m\\le2n+1\\), set \\(q=m-n-1\\) and define \\[ Z_m=\\{0,\\Delta e_1,\\ldots,\\Delta e_n, -\\Delta e_1,\\ldots,-\\Delta e_q\\}. \\] For each node, its minimum-Frobenius Lagrange polynomial is the quadratic polynomial that is one at that node, zero at all other nodes, and has the smallest Frobenius norm of its Hessian. Write these polynomials as \\(L_i^{(m)}\\), and measure ",
+  "doi": "10.5281/zenodo.24805667",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The dimension-four cutoff for the truncated multiscale Poisson test",
+  "url": "https://zenodo.org/records/24805635",
+  "published": "2026-12-04",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "The truncated multiscale Fisher test matches the minimax separation rate, up to logarithmic factors, through dimension four. In higher dimensions its finest cells can hide a Lipschitz difference between two Poisson intensities that a test using the full point locations can detect. This answers both parts of the conjecture on the unit cube and on every fixed compact support of positive Lebesgue volume for which the prescribed partitions exist. Jiang and Xu, Section 4, Remark 6 Let \\(N_a\\) and \\(N_b\\) be independent Poisson point processes on a compact \\(\\mathcal X\\subset\\mathbb R^q\\), for an integer \\(q\\ge1\\), with intensities \\(\\lambda_a\\) and \\(\\lambda_b\\) relative to a reference measure \\(\\nu\\). Write \\(\\lambda=\\lambda_a+\\lambda_b\\), \\(n=\\int_{\\mathcal X}\\lambda\\,d\\nu\\) for the expected pooled count, and \\(\\delta=(\\lambda_a-\\lambda_b)/\\lambda\\). The null is \\(\\lambda_a=\\lambda_b\\), and the squared signal is \\(\\rho=n^{-1}\\int_{\\mathcal X}\\delta^2\\lambda\\,d\\nu\\). Fix a positive Lipschitz bound \\(C_H\\) for \\(\\delta\\) in Euclidean distance and a bound \\(c_{\\max}/c_{\\min}\\le\\kappa\\), where \\(c_{\\min}=\\inf_{\\mathcal X}\\lambda&gt;0\\) and \\(c_{\\max}=\\sup_{\\mathcal X}\\lambda&lt;\\infty\\). ",
+  "doi": "10.5281/zenodo.24805635",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Antarctic Microbial Mat – Oxford Nanopore Metagenomic Analysis",
+  "url": "https://zenodo.org/records/24812079",
+  "published": "2026-12-04",
+  "authors": [
+   "Chavarría Martínez, Vanesa",
+   "Giles-Buzo, Gabriela",
+   "Gonzalez Meljem, Jose Mario",
+   "Gómez Montalvo, Jesús",
+   "de Obeso Fernández del Valle, Alvaro"
+  ],
+  "summary": "This dataset contains the annotation files for five genomic bins recovered from an Antarctic microbial mat through metagenomic analysis. The files include GFF3 annotations, nucleotide FASTA sequences, protein FASTA sequences, hypothetical protein FASTA sequences, and annotation plots generated using Bakta.",
+  "doi": "10.5281/zenodo.24812079",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Developing critical thinking in first-year chemistry using AI-assisted contextual task design: a qualitative investigation",
+  "url": "https://doi.org/10.1504/ijil.2028.10082723",
+  "published": "2028",
+  "authors": [
+   "Zhanar Korganbayeva",
+   "Kamil Kabzhalelov"
+  ],
+  "summary": "",
+  "doi": "10.1504/ijil.2028.10082723",
+  "arxiv_id": null,
+  "query": "LLM hardware design automation RTL generation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {}
+ }
+]
