@@ -1,0 +1,357 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Next-Generation Conceptual Idea for AMD Instinct and Chiplet Architecture for AI Factories: An Independent Conceptual Proposal for Protected Computational Admission, Selective Execution and Energy-Efficient AI Inference Across ROCm, CDNA and Helios",
+  "url": "https://zenodo.org/records/24858088",
+  "published": "2026-12-05",
+  "authors": [
+   "Das, Sangam"
+  ],
+  "summary": "Stop Computing What Is No Longer Needed: How Protected Computational Admission Could Fit AMD Instinct, ROCm, CDNA and Chiplet-Based AI Factory Architectures Companion publication: https://zenodo.org/records/24857584 Problem Space AI factories now run reasoning models, autonomous agents and distributed inference across large chiplet-based accelerator systems. These workloads branch, retry, backtrack and self-verify, so part of the work that is launched can become unnecessary while it is queued or running: an answer is accepted on another branch, a dependency changes, or a branch is abandoned. That work still uses compute, HBM bandwidth, Infinity Fabric traffic and energy. Existing accelerator software already reduces repeated work through KV caching, prompt and prefix caching, speculative decoding, compiler optimisation, graph execution and request cancellation. This publication does not claim the general idea of avoiding unnecessary computation. It asks a narrower architectural question: Should an accelerator start physical work only after a protected, hardware-enforced check confirms that the work is still needed, still current and still authorised, at the moment its resources wou",
+  "doi": "10.5281/zenodo.24858088",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Next-Generation Conceptual Idea for Google TPU Architecture for AI Factories: An Independent Conceptual Proposal for Protected Computational Admission, Selective Execution and Energy-Efficient AI Inference",
+  "url": "https://zenodo.org/records/24857938",
+  "published": "2026-12-05",
+  "authors": [
+   "Das, Sangam"
+  ],
+  "summary": "Stop Computing What Is No Longer Needed: How Protected Computational Admission Could Fit Google TPU, XLA and Systolic-Array AI Factory Architectures Companion publication: https://zenodo.org/records/24857584 Problem Space AI factories now run reasoning models, autonomous agents and distributed inference across large TPU systems. These workloads branch, retry, backtrack and self-verify, so part of the work that is launched can become unnecessary while it is queued or running: an answer is accepted on another branch, a dependency changes, or a branch is abandoned. That work still uses matrix-unit time, HBM and SRAM bandwidth, inter-chip communication and energy. Accelerator software already reduces repeated work through XLA compiler optimisation, KV caching, prompt and prefix caching, speculative decoding and workload scheduling. This publication does not claim the general idea of avoiding unnecessary computation. It asks a narrower architectural question: Can a next-generation AI accelerator confirm that an operation is still necessary and currently authorised, at the moment it would physically enable that operation's execution? Proposed Architecture The architecture adds a protecte",
+  "doi": "10.5281/zenodo.24857938",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "BLDC-LSEC acquisition and analysis code",
+  "url": "https://zenodo.org/records/24847980",
+  "published": "2026-12-05",
+  "authors": [
+   "Dianda, Gedeon"
+  ],
+  "summary": "Version 2 of the acquisition, analysis, and verification software for the Low-Speed Sensorless Estimation and Control Dataset for Trapezoidal BLDC Motors (BLDC-LSEC) . The companion Mendeley Data release contains 244 experimental runs (DOI: 10.17632/gphc6wy6p5.2 ). The archive contains the two serial-recorder revisions used to capture MSP430F5529 controller telemetry and F280049C encoder data. Their source-file SHA-256 digests are listed in recorder_versions.csv . The analysis scripts regenerate run metrics, PI condition summaries, and figures, and reproduce the speed comparisons derived from encoder count travel and Hall B timing. The verification tools check archived files and decoded digital exports against the release manifests. The digital scanner supports both individual captures and full-release audits. See README.md for setup and commands. The Python tools require Python 3.11 or later. Building the digital scanner requires a C++17 compiler. Firmware images are outside the scope of this archive.",
+  "doi": "10.5281/zenodo.24847980",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 12,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data",
+  "url": "https://doi.org/10.48550/arxiv.2602.16710",
+  "published": "2026-02-18",
+  "authors": [
+   "Ruijie Zheng",
+   "Dantong Niu",
+   "Yuqi Xie",
+   "Jing Wang",
+   "Mengda Xu",
+   "Yunfan Jiang",
+   "Fernando Castañeda",
+   "Fengyuan Hu",
+   "You Liang Tan",
+   "Letian Fu"
+  ],
+  "summary": "Human behavior is among the most scalable sources of data for learning physical intelligence, yet how to effectively leverage it for dexterous manipulation remains unclear. While prior work demonstrates human to robot transfer in constrained settings, it is unclear whether large scale human data can support fine grained, high degree of freedom dexterous manipulation. We present EgoScale, a human to dexterous manipulation transfer framework built on large scale egocentric human data. We train a Vision Language Action (VLA) model on over 20,854 hours of action labeled egocentric human video, more than 20 times larger than prior efforts, and uncover a log linear scaling law between human data scale and validation loss. This validation loss strongly correlates with downstream real robot performance, establishing large scale human data as a predictable supervision source. Beyond scale, we introduce a simple two stage transfer recipe: large scale human pretraining followed by lightweight aligned human robot mid training. This enables strong long horizon dexterous manipulation and one shot task adaptation with minimal robot supervision. Our final policy improves average success rate by 54",
+  "doi": "10.48550/arxiv.2602.16710",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 206,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2602.16710",
+   "openalex_id": "https://openalex.org/W7130590664"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "henil08/verilog-coder-1.5b-gguf",
+  "url": "https://huggingface.co/henil08/verilog-coder-1.5b-gguf",
+  "published": "2026-10-18",
+  "authors": [
+   "henil08"
+  ],
+  "summary": "model · - · indirme 157 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 157,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "2024-04-08 Total Solar Eclipse ESID#839",
+  "url": "https://zenodo.org/records/24717153",
+  "published": "2026-12-01",
+  "authors": [
+   "Winter, Henry",
+   "Severino, MaryKay",
+   "Volunteer Scientist"
+  ],
+  "summary": "These are audio recordings taken by an Eclipse Soundscapes (ES) Data Collector during the week of the April 08, 2024 Total Solar Eclipse.&nbsp; It was decided to include only raw, unprocessed audio data files in each site-specific Zenodo record. This decision was so that any researcher can independently verify, reproduce, and extend the analysis performed. As a result, some sites have WAV files with 0 bytes of data or timestamps outside the range of probable recording times. Procedures used by the Eclipse Soundscapes team to process audio data for its purposes are outlined in the Data Management reports located in the Eclipse Soundscapes Zenodo community. Data with 0 bytes of data were included for completeness. When possible, all site-specific files, including the audio files, are included in a single zip file for ease of download. If a single zip file upload was not possible due to upload or bandwidth limitations, audio files are included in multiple zip files based on the day of the observation. Data Site location information: Latitude: 45.177662&nbsp; Longitude:&nbsp; -72.71201 Local Eclipse Type: Total Solar Eclipse Eclipse Percent (%): 100 WAV files Time &amp; Date Settings: ",
+  "doi": "10.5281/zenodo.24717153",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PDNO Control Benchmark: Diagnostic Experiments and Reproduction Package (v1.4.0)",
+  "url": "https://zenodo.org/records/24841467",
+  "published": "2026-12-05",
+  "authors": [
+   "Park, Hyojin",
+   "Yoo, Nam-Hyun",
+   "Yang, Jinhong"
+  ],
+  "summary": "Code, configurations, fixed evaluation inputs, selected checkpoints and compact numerical records for a controlled diagnostic study of candidate-based neural-operator control of forced Burgers and nonnegative heat systems, with a reference-forecast transfer test on a reaction&ndash;diffusion system. The release covers the predictor &times; candidate-density &times; score factorial, continuation and steady-input scoring, matched-observer and sensor-only state-estimation comparisons, error interventions, continuous and move-blocked control, constraint-feasibility programs, spatial refinement, fresh-process request timing with latency-coupled simulations, and two sets of newly generated confirmation scenarios. The reproduction guide distinguishes file-integrity checks, reanalysis of saved arrays, checkpoint replay, and retraining. Full space&ndash;time trajectories are omitted for size. Their checksums are retained. This work was supported by the National IT Industry Promotion Agency (NIPA), funded by the Korea government (MSIT), grants RS-2026-25621689 and RS-2026-25621708.",
+  "doi": "10.5281/zenodo.24841467",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 71,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Next-Generation Conceptual Idea for NVIDIA GPU Architecture for AI Factories: An Independent Conceptual Proposal for Protected Computational Admission, Selective Execution and Energy-Efficient AI Inference Across CUDA, Tensor Cores and NVLink",
+  "url": "https://zenodo.org/records/24858015",
+  "published": "2026-12-05",
+  "authors": [
+   "Das, Sangam"
+  ],
+  "summary": "Key Concept : Stop Computing What Is No Longer Needed Companion Publication : https://zenodo.org/records/24857584&nbsp; Next-Generation AI Chips for AI Factories: Semiconductor Architecture for GPUs, TPUs, NPUs and Chiplets with Protected Computational Admission, Selective Execution and Hardware-Rooted Computational Authority Problem Space AI factories now run reasoning models, autonomous agents, multi-agent systems and distributed inference across large GPU clusters. These workloads branch, retry, backtrack and self-verify, so part of the work that is launched can become unnecessary while it is queued or running: an answer is accepted on another branch, a dependency changes, or a branch is abandoned. That work still uses GPU time, HBM bandwidth, NVLink traffic and energy. GPU software already reduces repeated work through CUDA Graphs, KV-cache management, prompt and prefix caching, speculative decoding, compiler optimisation and request scheduling and cancellation. This publication does not claim the general idea of avoiding unnecessary computation. It asks a narrower architectural question: Should a GPU execute an operation merely because it has been scheduled, or should physical",
+  "doi": "10.5281/zenodo.24858015",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Causal Discovery and Counterfactual Event-Relation Analysis Over Plurimetric Historical GIS Corpora",
+  "url": "https://zenodo.org/records/24857933",
+  "published": "2026-12-05",
+  "authors": [
+   "HUANG, Wanhong"
+  ],
+  "summary": "Evidence-based urban planning and macro-environmental policymaking depend critically on separating genuine causal transmission from geometric, seasonal, and archival artifacts. In conventional two-dimensional geographic information systems (GIS) and univariate macroeconometric pipelines, three systematic distortions corrupt policy inference: vertical flattening collapses multi-storey urban strata into planar coordinates and fabricates impossible causal paths; single-country macroeconomic and climatic series lack statistical power under multiple-testing and seasonal-clock nulls; and excluding contested or oral-tradition records induces missing-not-at-random (MNAR) selection bias that flips the estimated sign of counterfactual site interventions. This paper formulates a unified causal discovery and partial-identification framework over event-based, plurimetric 3D GIS historical material databases. We prove four core theorems covering 2D planar superset confounding, multi-site pooled Convergent Cross Mapping (CCM) convergence under seasonal-phase surrogate calibration, sharp Manski partial-identification sign-reversal criteria under archival standing truncation, and Baker&ndash;Campbe",
+  "doi": "10.17613/3k3mm-sjc30",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Imagined Bangla Vowel-Digit Recognition Dataset",
+  "url": "https://zenodo.org/records/24859792",
+  "published": "2026-12-05",
+  "authors": [
+   "Hossain, Arman",
+   "Kader, Dr. Md Fazlul"
+  ],
+  "summary": "This is the supplementary material of the paper containing dataset: Arman Hossain, Kathak Das, Protima Khan, and Md Fazlul Kader, \" A BCI system for imagined Bengali speech recognition \", Machine learning with applications, vol. 13, Sept. 2023; DOI: https://doi.org/10.1016/j.mlwa.2023.100486 ; Publisher: Elsevier.",
+  "doi": "10.5281/zenodo.24859792",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Raw data for \"Stem-seed-guided voxel graph segmentation of individual maize plants in UAV-derived Gaussian splatting point clouds\"",
+  "url": "https://zenodo.org/records/24786192",
+  "published": "2026-12-05",
+  "authors": [
+   "Cheng, Yizhe"
+  ],
+  "summary": "This dataset contains the raw data used in the study &ldquo;Stem-seed-guided voxel graph segmentation of individual maize plants in UAV-derived Gaussian splatting point clouds.&rdquo; The study uses stem seeds to guide voxel graph segmentation, with the aim of distinguishing individual maize plants in UAV-derived Gaussian splatting point clouds.",
+  "doi": "10.5281/zenodo.24786192",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supporting dataset for \"Lead-free polymer composites for X-ray and gamma-ray shielding: Matrix and filler effects and the influence of barium fluorescence on lead equivalence\"",
+  "url": "https://zenodo.org/records/24860248",
+  "published": "2026-12-05",
+  "authors": [
+   "Kavak Yürük, Reyyan"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.24860248",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Formal Verification of the Aadhaar L0 and L1 Biometric Authentication Protocols Using Scyther",
+  "url": "https://zenodo.org/records/24860316",
+  "published": "2026-12-05",
+  "authors": [
+   "Ranjini H",
+   "CSE, Pradeep"
+  ],
+  "summary": "This dataset contains the Scyther protocol models and verification outputs for the paper \"Formal Verification of the Aadhaar L0 and L1 Biometric Authentication Protocols Using Scyther\" by Ranjini H, Kavitha H and Pradeep R. Two models are included: - L0_baseline_as_published.spdl: the Aadhaar Level-0 (L0) registered-device authentication protocol, reproduced unchanged from Pradeep, Sunitha and Thejas (IJCNIS, 2023). - L1_V2_N0_symmetric.spdl: a model of the Aadhaar Level-1 (L1) authentication protocol with a device-generated session nonce N0, a signed server response addressed to the device, and secrecy claims checked from both the device and server roles (model L1-V2). Results: in the L0 model, seven device-side claims are falsified (secrecy of the device-provider key, provider identifier, model code and authentication status, and the Weakagree, Niagree and Nisynch properties), while all server-side claims are verified. In the L1-V2 model, all 19 secrecy and authentication claims hold: 18 with no attack within the bound of 5 runs, and server-side aliveness verified for an unbounded number of runs. Tool and settings: Scyther v1.1.3, maximum 5 runs, matching type \"find all type flaw",
+  "doi": "10.5281/zenodo.24860316",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "model",
+   "downloads": 5,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Banki w 27 krajach Unii Europejskiej: premie za założenie konta i opłaty / Banks in 27 EU countries: account opening bonuses and fees",
+  "url": "https://zenodo.org/records/24860406",
+  "published": "2026-12-05",
+  "authors": [
+   "Błażewski, Rafał"
+  ],
+  "summary": "PL. Wszystkie instytucje kredytowe z listy instytucji finansowych i monetarnych Europejskiego Banku Centralnego w 27 krajach Unii (lista z 28.10.2026, wpisów: 4 604). 1 939 banków krajowych i oddziałów banków zagranicznych sprawdziliśmy po kolei na ich stronach (stan na 02.11.2026; premie z terminem do 4.12.2026 sprawdzone ponownie 5.12.2026): czy prowadzą konto osobiste dla klientów indywidualnych, czy płacą nowemu klientowi gotówkę za jego założenie i ile kosztuje konto bez spełnienia warunków. Przy każdej kwocie jest adres strony banku i dosłowne zdanie z niej. Banki z premią za założenie konta: 56 z 501 odczytanych banków z kontem osobistym, w 15 krajach; Polska jest 1. (10 z 19). Pozostałe 2 665 instytucji to lokalne banki spółdzielcze, kasy oszczędnościowe i unie kredytowe: są w pliku ze statusem not_compared. EN. All credit institutions on the European Central Bank list of monetary financial institutions in the 27 EU countries (4,604 entries, list of 2026-10-28). We checked 1,939 domestic banks and branches of foreign banks one by one on their websites (as of 2026-11-02; bonuses with a deadline up to 2026-12-04 checked again on 2026-12-05): whether they offer a personal curr",
+  "doi": "10.5281/zenodo.24860406",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 43,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Deliverable D8.1: Report on the Methods Applied for Data Preprocessing",
+  "url": "https://zenodo.org/records/24860068",
+  "published": "2026-12-05",
+  "authors": [
+   "Vichentijevikj, Ivana",
+   "Simjanoska Misheva, Monika",
+   "Horvat, Tadej",
+   "Gams, Matjaz"
+  ],
+  "summary": "This deliverable explains how ChatMED transformed the clinical reasoning methodology from D7.1 and the Neurology Reasoning Dataset (NeRD) from D7.2 into finetuning data for NeuroOrchestrator. The platform implements nine structured neurologyreasoning agent tasks and integrates a human-in-the-loop (HITL) evaluation workspace for stage-level review and correction. A balanced sample of 60 adult NeRD cases was processed using MedGemma-27b-it and reviewed by seven physicians. Across 420 case evaluations, 3,611 stage-level review records were labelled, corrected where indicated, checked and deduplicated, yielding 2,833 supervised fine-tuning (SFT) examples and 189 direct preference optimization (DPO) pairs. The datasets were partitioned at case level into training, validation and test cases. D8.1 documents data selection, review-to-target conversion, quality control and dataset format; the detailed platform and fine-tuning work, and the evaluation findings, are addressed in D8.2 and D8.3, respectively.",
+  "doi": "10.5281/zenodo.24860068",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ }
+]

@@ -1,0 +1,39 @@
+id: P-virtual-chip-20261205-08
+project: virtual-chip
+status: proposed
+evidence_class: E
+created: '2026-12-05'
+source:
+  title: 'EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data'
+  url: https://doi.org/10.48550/arxiv.2602.16710
+  reliability: indexed-publication
+  published: '2026-02-18'
+  cited_by_count: 206
+claim:
+  text: action labeled egocentric human video, more than 20 times larger than prior efforts, and uncover a log line
+  value: 20.0
+  unit: x
+  metric: other
+opportunity_score: 11.69
+score_parts:
+  relevance: 1
+  claims: 3
+  complexity: 0
+  novelty: 0
+  reproducible: 0
+  impact: 7.69
+question: Kaynaktaki iddia (20× (other)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine uyarlanabilir
+  mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 20× (other) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile ölçülür
+  (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: 'python -m lab hypothesis new virtual-chip "EgoScale: Scaling Dexterous Manipulation with Diverse Egocen"
+  --source https://doi.org/10.48550/arxiv.2602.16710'
