@@ -1,0 +1,108 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "vladimirvivien/litertlm-go",
+  "url": "https://github.com/vladimirvivien/litertlm-go",
+  "published": "2026-12-06",
+  "authors": [
+   "vladimirvivien"
+  ],
+  "summary": "LiteRT-LM Go bindings for on-device edge LLM inference (★40, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "LeonidYasin/edgebridge-ai",
+  "url": "https://github.com/LeonidYasin/edgebridge-ai",
+  "published": "2026-12-05",
+  "authors": [
+   "LeonidYasin"
+  ],
+  "summary": "Local OpenAI-compatible on-device LLM inference server for Android (LiteRT-LM & llama.cpp) (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Stu-ops/Ollama_chat_application",
+  "url": "https://github.com/Stu-ops/Ollama_chat_application",
+  "published": "2026-12-05",
+  "authors": [
+   "Stu-ops"
+  ],
+  "summary": "A real-time multi-room chat application built with Flask(backend) and Streamlit (frontend), powered by Ollama for on-device LLM inference (e.g., LLaMA3). Easily deployable using Docker & Docker Compose. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "GIS data of the Linkeroever and Centrum case studies in Antwerp, Belgium, for district heating system design",
+  "url": "https://zenodo.org/records/24624135",
+  "published": "2026-12-06",
+  "authors": [
+   "Matbouli, Houssam",
+   "Degelin, Alixe",
+   "Van Thillo, Jitse",
+   "Alexander Jan, De Santis",
+   "Hellinckx, Peter",
+   "Van Passel, Steven",
+   "Verhaert, Ivan"
+  ],
+  "summary": "This dataset contains the GIS data that is based on open data sources for the Linkeroever and Centrum case studies in Antwerp, Belgium, including both the streets obtained from OSM and the post-processed candidate streets. It accompanies the paper \"District Heating System Design: A Trade-off Between Thermo-Hydraulic Accuracy and Computational Efficiency\", submitted to Energy and Buildings.",
+  "doi": "10.5281/zenodo.24624135",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Totality Theorem: Resolution of the Closed Universe Paradox through Observer-Universe Equivalence",
+  "url": "https://zenodo.org/records/24889953",
+  "published": "2026-12-06",
+  "authors": [
+   "Yoonsu Lee"
+  ],
+  "summary": "The foundations of the formal and empirical sciences are conventionally treated as independent: mathematics rests on its axioms, physics on a system of units and calibration, chemistry on the classification of elements, and the life sciences on taxonomic and molecular nomenclature. Each discipline regards its own foundation as primitive, and whether these foundations share a common origin has remained outside the remit of any single field.&nbsp;Here we show that they do. Starting from the principle of identity alone, we construct a single dependency chain that extends from formal reasoning to empirical inference. Within mathematics, the chain unifies the competing foundational frameworks, set theory, type theory, homotopy type theory and category theory, together with classical, intuitionistic and quantum logic, as readings of one structure, and it recovers the incompleteness phenomena as a consequence rather than a premise. The entire formal development, from logic through the foundational systems to arithmetic, is machine-checked in Lean 4, Cubical Agda and Rocq without invoking any axiom. Building on this development, heavy work is in progress in the Lean kernel on the Millenniu",
+  "doi": "10.5281/zenodo.24889953",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4,
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 56250,
+   "license": "cc-by-4.0"
+  }
+ }
+]

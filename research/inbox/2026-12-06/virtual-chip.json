@@ -1,0 +1,445 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PQ-uArch: FIPS 203/204 lattice cryptography on embedded in-order RISC-V pipelines",
+  "url": "https://zenodo.org/records/24887392",
+  "published": "2026-12-06",
+  "authors": [
+   "Rayhan, Md. Rakib"
+  ],
+  "summary": "PQ-uArch: cycle-level RV32IM simulator and study of FIPS 203/204 (ML-KEM, ML-DSA) on embedded in-order RISC-V pipelines: microarchitecture design-space exploration, PQC ISA extensions with synthesized area, and microarchitecture-dependent timing leakage (TVLA). Timing model validated cycle-exactly against RTL.",
+  "doi": "10.5281/zenodo.24887392",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 4
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 5,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "RTIPPS reproducibility package, version 2: measurement scripts and results",
+  "url": "https://zenodo.org/records/24865273",
+  "published": "2026-12-06",
+  "authors": [
+   "KIZILDAĞ, MEHMET"
+  ],
+  "summary": "Measurement scripts, result files and figure code of a study on hiding the faces of people who have not consented before a camera frame is released to the application that asked for it. The experiments cover pair verification and open-set identification on Labeled Faces in the Wild, the strength of the blur against an attacker with reference images, composite frames with several faces, a comparison of release policies, latency on a CPU, and a comparison of the operator application with the reference pipeline. The archive also holds the source code of the operator application with its automated tests. One command, run_all.py, downloads the images (the figshare copies that scikit-learn uses) and the models (InsightFace, GitHub) and checks them by SHA-256, runs every experiment, builds the application and runs its tests and its release gate, writes the tables and figures, and compares the outcome with the published result files. README.txt lists the script and the result file behind each table, figure and measurement. This version replaces version 1.0.0, whose numbers should not be used any more. CHANGES.txt gives the reasons. The face images and the models are not included; they are ",
+  "doi": "10.5281/zenodo.24865273",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "virtual-chip": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 6,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Post-Quantum Signature Selection for Firmware Authentication Benchmark: Data, Logs and Analysis scripts",
+  "url": "https://zenodo.org/records/24700098",
+  "published": "2026-12-06",
+  "authors": [
+   "Allah Bakhsh, Shahid",
+   "Aljameel, Sumayh S.",
+   "Khan, Fakhri Alam"
+  ],
+  "summary": "Measurements, raw logs, input files, analysis code, figure sources and the Supplementary Material for the article \"Post-Quantum Signature Selection for Firmware Authentication Using Cost Attribution and Uncertainty-Aware Analysis\" (S. A. Bakhsh, S. S. Aljameel, F. A. Khan). Thirty-two classical, post-quantum (ML-DSA, Falcon/FN-DSA, SLH-DSA) and hybrid signature configurations were measured on eight firmware inputs of 512 KiB to 64 MiB through the OpenSSL command-line path (OpenSSL 3.4.1, oqs-provider 0.12.0-dev, liboqs 0.15.0) on an Intel Xeon Silver 4214. The record contains authentication time, peak memory, RAPL package energy, verifier storage, CPU time and hardware performance counters, an independent counter replication run, liboqs in-process timings for 221 schemes, the benchmark shell scripts, and the Python analysis scripts. Running scripts/analysis/run_all.sh regenerates every result file, the data of every article and supplementary table, and every figure from the archived 256-record master dataset, and scripts/analysis/verify_outputs.sh checks every regenerated file against the published SHA-256 checksums. All 256 signatures were independently re-verified with liboqs at ",
+  "doi": "10.5281/zenodo.24700098",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "virtual-chip": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Synthetic site generator, survey simulator and per-site results for three-dimensional site geological modelling with a language model agent",
+  "url": "https://zenodo.org/records/24201804",
+  "published": "2026-12-06",
+  "authors": [
+   "Park, Eungyu",
+   "Park, Jangwon",
+   "Kim, Taeyu"
+  ],
+  "summary": "Data and code supporting the paper \"Three-dimensional site geological modelling with a language model agent that marks the data-supported part of the model\" (E. Park, J. Park, T. Kim). The paper tests an agent that builds a three-dimensional geological site model from survey files and marks the part of a target block that the data back (the backed zone) apart from the part the model infers. The tests use synthetic sites whose true geology is known everywhere. Contents: (1) the synthetic site generator (analytic true geology composed at random from layered, folded, tilted, domed and flexed series, unconformities, faults, sills, lenses, dykes and onlap) and the survey simulator (DEM, outcrop traverses, mapped contacts, fault observations, boreholes, lithology logs, televiewer picks, field note), with a command that rebuilds any test site from its seed and checks it against stored SHA-256 hashes; all 280 test sites rebuild byte for byte with numpy and pandas only; (2) the per-site results of every test set: the development set H1, H2, the pre-registered confirmatory set H3, the paired clean and corrupted-prior sets H4 and H4c, the pre-registered drilling test D1, the second confirmato",
+  "doi": "10.5281/zenodo.24201804",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Simulated recordings of a wrist-worn multimodal biosensor and trained heart rate networks (digital twin dataset)",
+  "url": "https://zenodo.org/records/24886537",
+  "published": "2026-12-06",
+  "authors": [
+   "Özçelik, Salih Taha Alperen"
+  ],
+  "summary": "Simulated recordings from a component-level MATLAB/Simulink model of a wrist-worn multimodal biosensor (PPG, ECG, accelerometer, EDA, skin temperature), with exact reference labels, and the 1D-CNN heart rate networks trained on them. sim_train.zip : training dataset, 200 virtual subjects x 12 records, 133.4 h. sim_robust.zip : robustness dataset, 40 virtual subjects x 4 records x 22 paired conditions (skin type, perfusion, strap looseness, ambient light, LED power). runs.zip : weights of 75 trained networks (early, mid and late fusion; 5 folds x 3 seeds), their predictions on simulated data, PPG-DaLiA and WESAD, and all result summaries. All subjects are virtual; the archive holds no data from people. PPG-DaLiA and WESAD are not included. The code that generates the data and reproduces the results is at https://github.com/tahaozcelik-hub/wearable-digital-twin-hr-fusion . See README.md for the file formats.",
+  "doi": "10.5281/zenodo.24886537",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Paper Dataset",
+  "url": "https://zenodo.org/records/24889646",
+  "published": "2026-09-14",
+  "authors": [
+   "Štěpán, Jakub"
+  ],
+  "summary": "",
+  "doi": "10.1002/cepa.70352",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "henil08/verilog-coder-3b-gguf",
+  "url": "https://huggingface.co/henil08/verilog-coder-3b-gguf",
+  "published": "2026-10-18",
+  "authors": [
+   "henil08"
+  ],
+  "summary": "model · - · indirme 202 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 202,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "henil08/verilog-coder-7b-gguf",
+  "url": "https://huggingface.co/henil08/verilog-coder-7b-gguf",
+  "published": "2026-10-18",
+  "authors": [
+   "henil08"
+  ],
+  "summary": "model · - · indirme 170 · beğeni 1 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 170,
+   "likes": 1,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Survey of first-year medical students at Bukovinian State Medical University on preparation for the National Multisubject Test (NMT) in Biology, 2026",
+  "url": "https://zenodo.org/records/24870487",
+  "published": "2026-12-05",
+  "authors": [
+   "Bezruk, Iryna",
+   "Ivanchuk, Maria",
+   "Bulyk, Roman",
+   "Bezruk, Volodymyr"
+  ],
+  "summary": "This dataset contains anonymised responses of 278 first-year students from different faculties of Bukovinian State Medical University (Chernivtsi, Ukraine) to an online questionnaire on how they prepared for the National Multisubject Test (NMT) in Biology and how they performed on it. The survey was conducted in 2026 using Google Forms, in Ukrainian. It was designed to examine the relationship between characteristics of exam preparation and NMT outcomes. Each row corresponds to one respondent. The dataset contains seven variables: sex; school grade in biology (7&ndash;9 vs 10&ndash;12 points); preparation method (self-study, private tutoring and/or online courses, combinations of these, or no preparation; multiple answers were allowed); diligence of preparation (attendance and homework completion); time when preparation started (10th grade, beginning of 11th grade, second semester of 11th grade, or no preparation); NMT Biology score range; and overall NMT score range. NMT scores are recorded as ranges (&lt;150, 150&ndash;167, 168&ndash;184, 185&ndash;200) rather than exact values. No names or other direct identifiers were collected. A codebook describing the variables and their val",
+  "doi": "10.5281/zenodo.24870487",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "fabulous: confidence sets with local frequentist coverage from any simulation-based inference model",
+  "url": "https://zenodo.org/records/24886637",
+  "published": "2026-12-06",
+  "authors": [
+   "Speagle, Joshua S."
+  ],
+  "summary": "Forked from LF2I for development. Hopefully can unify efforts as we go, and get James and co. onto this repo as well. Hello world. What's Changed Phase 0: vision, roadmap, process and inventory by @joshspeagle in https://github.com/joshspeagle/fabulous/pull/2 Phase 1: specification, test plan and implementation plan by @joshspeagle in https://github.com/joshspeagle/fabulous/pull/7 Merge lf2i 0.4.2 and record golden outputs by @joshspeagle in https://github.com/joshspeagle/fabulous/pull/12 Package as fabulous-sbi and add the verify gate by @joshspeagle in https://github.com/joshspeagle/fabulous/pull/13 Add continuous integration by @joshspeagle in https://github.com/joshspeagle/fabulous/pull/14 Add input normalization, warning classes and Grid (3.1) by @joshspeagle in https://github.com/joshspeagle/fabulous/pull/25 Add fab.examples with exact answers (3.2) by @joshspeagle in https://github.com/joshspeagle/fabulous/pull/26 Add the model protocols and adapters (milestone 3.3) by @joshspeagle in https://github.com/joshspeagle/fabulous/pull/27 Add the test statistics (milestone 3.4) by @joshspeagle in https://github.com/joshspeagle/fabulous/pull/28 Calibration (milestone 3.5) by @joshsp",
+  "doi": "10.5281/zenodo.24886637",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Standardized Mover-Evaluated Place Effects: Centering-Induced Rank Reversals and Estimation on Incomplete Residential-History Networks",
+  "url": "https://zenodo.org/records/24886046",
+  "published": "2026-12-06",
+  "authors": [
+   "Tsuzurugi, Jun"
+  ],
+  "summary": "How does the set of places a mover has lived in affect comparisons between places? This paper derives the exact condition under which respondent centering reverses the order of two places in a noiseless three-place network. It defines place effects at common mover and episode profiles, and compares estimators on incomplete residential-history networks. In a simulation with 47 synthetic places and 400 replications per condition, respondent-centered means misorder 9.6% of place pairs in the structural benchmark, compared with 3.2% for two-way fixed effects. On weakly connected networks, replacing the residual-based covariance with the known-variance covariance raises marginal 95% interval coverage from 0.767 to 0.950 with the same point estimates. Disconnected networks do not identify a single global fixed-effect order. All numerical comparisons use synthetic data. This author preprint contains manuscript revision 33. The standalone PDF includes Appendices A&ndash;C and retains the anonymized title page used for journal review. The source and computational supplement (ranking-design_33_review_supplement.zip) contains the matching LaTeX manuscript, all five figure PDFs, fixed simulati",
+  "doi": "10.5281/zenodo.24886046",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for democraticclassroommanagement_classroomclimate_schoolbelonging_schoolsatisfaction",
+  "url": "https://zenodo.org/records/24889589",
+  "published": "2026-12-06",
+  "authors": [
+   "Kırbaç, Metin"
+  ],
+  "summary": "540 students, 4 scales (democratic classroom management, classroom climate, school belonging, school satisfaction), cross-sectional correlational &nbsp;research&nbsp;",
+  "doi": "10.5281/zenodo.24889589",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Non-Destructive X-Ray Fluorescence Investigation of a Honey-Yellow Monochrome Porcelain Vase Attributed to the Kangxi Period (1662–1722): Comparative Archaeometric Analysis of Historical Lead-Silicate Glazes and Museum Specimens",
+  "url": "https://zenodo.org/records/24889552",
+  "published": "2026-12-06",
+  "authors": [
+   "Dronova, Nona"
+  ],
+  "summary": "&nbsp; This study presents the results of a non-destructive X-ray fluorescence (XRF) investigation of a Chinese honey-yellow monochrome porcelain vase with incised decoration, attributed to the Kangxi reign of the Qing dynasty (1662&ndash;1722). The investigation integrates elemental characterisation, macroscopic examination, glaze morphology, decorative technology, and comparative evaluation of museum specimens and published archaeometric datasets. The investigated glaze is characterised by substantial instrument-reported concentrations of lead (43.36 wt.%), silicon (19.25 wt.%), and iron (2.015 wt.%), together with smaller concentrations of aluminium and potassium. The principal elemental association is consistent with a lead-rich silicate glaze system, in which iron represents a plausible contributor to the characteristic warm honey-yellow and amber coloration. Stoichiometric conversion of the principal elemental concentrations yields nominal oxide equivalents of 46.71 wt.% PbO, 41.18 wt.% SiO₂, and 2.88 wt.% Fe₂O₃. Particular scientific significance is attached to comparative research published in 2024 by Colomban et al., involving non-invasive Raman spectroscopy and portable X",
+  "doi": "10.5281/zenodo.24889552",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Stablecoin DeFi Hourly Dataset - 2026-12-06",
+  "url": "https://zenodo.org/records/24889211",
+  "published": "2026-12-06",
+  "authors": [
+   "Chaffard, Owen"
+  ],
+  "summary": "Automatically uploaded weekly snapshot from the GitHub rolling release `data-latest`. Source release: https://github.com/MSCA-DN-Digital-Finance/stablecoin-onchain-data/releases/tag/data-latest Release created at: 2026-01-20T12:09:16Z Files included: README, DOI badge SVG, AAVE, Uniswap, Curve, ETH blocks mapping and Chainlink data ZIP archives.",
+  "doi": "10.5281/zenodo.24889211",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 12368,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset: Agricultural economic capacity and resilience in Ukraine: an entropy-weighted index and regional recovery trajectories, 2020–2025",
+  "url": "https://zenodo.org/records/24888050",
+  "published": "2026-12-06",
+  "authors": [
+   "Krasnorutskyy, Oleksiy",
+   "Bohdaniuk, Ihor",
+   "Krichfalushii-Stepanova, Kristina",
+   "Nitsenko, Vitalii",
+   "Tkachenko, Olena",
+   "Halaburda, Mykola",
+   "Boiko, Oleksii"
+  ],
+  "summary": "The supplied regional panel, source metadata, historical audit and revised calculations are provided in this dataset. The accompanying reproduce.py script independently computes the revised indices, weighting schemes, component decomposition, observation-deletion checks and spatial permutation tests from the workbook. The underlying official data are cited in [23&ndash;29]; the code reproduces calculations from the supplied inputs and does not download or independently authenticate all source tables.",
+  "doi": "10.5281/zenodo.24888050",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "mzview - browser based tool for visualizing mass spectrometry dataset",
+  "url": "https://zenodo.org/records/24887591",
+  "published": "2026-12-06",
+  "authors": [
+   "Nguyen, Tuan",
+   "Fakouri Baygi, Sadjad",
+   "Barupal, Dinesh"
+  ],
+  "summary": "mzview.org&nbsp; &nbsp; **Resource type:** Software &nbsp; **Title:** mzView: a browser-based workspace for visualizing mass spectrometry data (web application, version 2026.12-33) &nbsp; **Version:** 2026.12-01 &nbsp; **License:** MIT License &nbsp; **Description:** &nbsp; mzView is a zero-installation web application for inspecting and annotating high-resolution mass spectrometry data directly in the web browser. Files are read from the user's computer through the browser's File API and processed locally with Web Workers, WebAssembly and WebGL, so raw data are never uploaded. &nbsp; This record archives the complete web application (HTML, CSS and JavaScript) of version 2026.12-33, as deployed at https://mzview.org. It contains: &nbsp; The full website, with a landing page and nine workspaces: &nbsp; - DDA and DIA LC-MS/MS (mzML) &nbsp; - LC ion mobility (mzML) &nbsp; - timsTOF LC-MS (Bruker .d, read directly without conversion) &nbsp; - MALDI imaging (Bruker .d and imzML) &nbsp; - Direct infusion and flow injection (mzML and Bruker .d) &nbsp; - MS1-only GC-MS/LC-MS screening with batch peak tables &nbsp; - MSP spectral-library viewer &nbsp; Main features: - Indexing of multi-giga",
+  "doi": "10.5281/zenodo.24887591",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for: Thermal-oil storage drives the life-cycle footprint of solar process heat in arid regions",
+  "url": "https://zenodo.org/records/24887647",
+  "published": "2026-12-06",
+  "authors": [
+   "Khaitmukhamedov, Azizboy",
+   "Jalilov, Dilshod",
+   "Kuralov, Murodbek",
+   "Usmanov, Abdurauf",
+   "Abdulkhaev, Oybek"
+  ],
+  "summary": "Input data and Python scripts for the article \"Thermal-oil storage drives the life-cycle footprint of solar process heat in arid regions\" (manuscript submitted for publication). The record contains the annual plant simulations of ten cost-optimal parabolic-trough plants that supply process heat at 100 to 200 °C in Uzbekistan and store it in their thermal oil (PySAM 7.1.1.post1), the foreground inventory derived from them, the water-scarcity factors at the plant sites, the electricity data used for the grid factors and for the transfer to eleven other countries, and the scripts that compute the life cycle assessment (Monte Carlo propagation, global sensitivity analysis, scenarios, electrified alternatives, costs and reduced-form transfer rules) and draw the figures of the article. The record does not contain the figures, tables or other results of the article. Background data from the licensed BAFU:2026 database are not redistributed; the dataset names are listed. Plant designs and weather files come from the record 10.5281/zenodo.21992427.",
+  "doi": "10.5281/zenodo.24887647",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "COVID-19-Todesfälle in Deutschland",
+  "url": "https://zenodo.org/records/24887254",
+  "published": "2026-12-06",
+  "authors": [
+   "Robert Koch-Institut"
+  ],
+  "summary": "Im Datensatz \"COVID-19-Todesfälle in Deutschland\" des Robert Koch-Instituts werden täglich aktualisierte Informationen zu COVID-19-bedingten Todesfällen in Deutschland bereitgestellt. Die Datenerhebung erfolgt im Rahmen des Infektionsschutzgesetzes (IfSG). Der Datensatz umfasst aggregierte Todesfallzahlen nach Berichtsdatum, Altersgruppen und Bundesländern und wird ergänzt durch den Fall-Verstorbenen-Anteil. Der Datensatz ermöglicht fundierte Analysen zur Bewertung der Krankheitsschwere und Verbreitung von COVID-19 in Deutschland.",
+  "doi": "10.5281/zenodo.24887254",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 183351,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "7-Tage-Inzidenz der COVID-19-Fälle in Deutschland",
+  "url": "https://zenodo.org/records/24887234",
+  "published": "2026-12-06",
+  "authors": [
+   "Robert Koch-Institut"
+  ],
+  "summary": "Im Datensatz \"7-Tage-Inzidenz der COVID-19-Fälle in Deutschland\" des Robert Koch-Instituts werden die täglich aktualisierten COVID-19-Inzidenzen auf Bundes-, Landes- und Landkreisebene basierend auf den Meldungen nach dem Infektionsschutzgesetz (IfSG) bereitgestellt. Die 7-Tage-Inzidenz wird definiert als Anzahl gemeldeter Fälle der letzten sieben Tage pro 100.000 Einwohner:innen und differenziert nach Altersgruppen und Regionen. Die Datenverarbeitung erfolgt vollständig elektronisch über das Deutsche Elektronische Melde- und Informationssystem (DEMIS).",
+  "doi": "10.5281/zenodo.24887234",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 271500,
+   "license": "cc-by-4.0"
+  }
+ }
+]

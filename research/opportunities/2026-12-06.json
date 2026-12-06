@@ -1,0 +1,1550 @@
+{
+ "date": "2026-12-06",
+ "days": 7,
+ "projects": {
+  "ai-saasavran": [
+   {
+    "title": "Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning",
+    "url": "https://doi.org/10.48550/arxiv.2503.09516",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2025-03-12",
+    "score": 20.96,
+    "score_parts": {
+     "relevance": 4,
+     "claims": 4,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 10.96
+    },
+    "claims": [
+     {
+      "value": 41.0,
+      "unit": "%",
+      "metric": "quality",
+      "text": "asets show that Search-R1 improves performance by 41% (Qwen2.5-7B) and 20% (Qwen2.5-3B) over various RA"
+     },
+     {
+      "value": 20.0,
+      "unit": "%",
+      "metric": "quality",
+      "text": "h-R1 improves performance by 41% (Qwen2.5-7B) and 20% (Qwen2.5-3B) over various RAG baselines under the"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 1986,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Toward expert-level medical question answering with large language models",
+    "url": "https://doi.org/10.1038/s41591-024-03423-7",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2025-01-08",
+    "score": 19.64,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 4,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 11.64
+    },
+    "claims": [
+     {
+      "value": 86.5,
+      "unit": "%",
+      "metric": "quality",
+      "text": "t and chain of retrieval. Med-PaLM 2 scores up to 86.5% on the MedQA dataset, improving upon Med-PaLM by"
+     },
+     {
+      "value": 19.0,
+      "unit": "%",
+      "metric": "quality",
+      "text": "he MedQA dataset, improving upon Med-PaLM by over 19%, and demonstrates dramatic performance increases"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first"
+    ],
+    "code_available": false,
+    "cited_by_count": 3196,
+    "evidence_class": "E"
+   },
+   {
+    "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+    "url": "https://doi.org/10.48550/arxiv.2406.09246",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2025-01-12",
+    "score": 19.37,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 12.37
+    },
+    "claims": [
+     {
+      "value": 7.0,
+      "unit": "x",
+      "metric": "resource",
+      "text": "oss 29 tasks and multiple robot embodiments, with 7x fewer parameters. We further show"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "outperforming"
+    ],
+    "code_available": true,
+    "cited_by_count": 5281,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Device-Aware Conjugate-Gradient Refinement of Holographic Optical Trap Arrays: Neither the Efficiency-Level Loss nor the Weight Update Improves on the Normalized-Error Loss of Schroff et al., the Safeguard Never Acts, and the Device Model in the Loop Carries the Gain, in Simulation",
+    "url": "https://zenodo.org/records/24889316",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-06",
+    "score": 12.97,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 9,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.97
+    },
+    "claims": [
+     {
+      "value": 0.031,
+      "unit": "%",
+      "metric": "quality",
+      "text": "the normalized-error loss of Schroff et al. gives 0.031 percent against 0.030 percent for the efficiency-level lo"
+     },
+     {
+      "value": 0.03,
+      "unit": "%",
+      "metric": "other",
+      "text": "oss of Schroff et al. gives 0.031 percent against 0.030 percent for the efficiency-level loss on a 10 x 10 lattic"
+     },
+     {
+      "value": 10.0,
+      "unit": "x",
+      "metric": "other",
+      "text": "0.030 percent for the efficiency-level loss on a 10 x 10 lattice behind a crosstalk device, and a lower"
+     },
+     {
+      "value": 0.242,
+      "unit": "%",
+      "metric": "other",
+      "text": "a lower median on the full device (0.222 against 0.242 percent): the efficiency-level loss adds nothing measurab"
+     },
+     {
+      "value": 7.0,
+      "unit": "x",
+      "metric": "other",
+      "text": "not act, and the weight update raises the spread 7 times. The gain belongs to the device model: the spread"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "COVE: A Task-Adaptive, Code-Based Ensemble for Proactive Verification of LLM Outputs",
+    "url": "https://arxiv.org/abs/2611.03111v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-11-02",
+    "score": 10.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 8,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 82.1,
+      "unit": "%",
+      "metric": "quality",
+      "text": "text accuracy from a 45.2% unverified baseline to 82.1% (an 81.7% relative improvement), improves image a"
+     },
+     {
+      "value": 81.7,
+      "unit": "%",
+      "metric": "quality",
+      "text": "acy from a 45.2% unverified baseline to 82.1% (an 81.7% relative improvement), improves image accuracy by"
+     },
+     {
+      "value": 69.5,
+      "unit": "%",
+      "metric": "resource",
+      "text": "relative improvement), improves image accuracy by 69.5%, and reduces token usage by 48 to 96% (simulated"
+     },
+     {
+      "value": 48.0,
+      "unit": "%",
+      "metric": "resource",
+      "text": "age accuracy by 69.5%, and reduces token usage by 48 to 96% (simulated cost model), at a measured verificatio"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "What Drives AI Citations? Content, Retrieval and Model Knowledge in Generative Engine Optimization (GEO)",
+    "url": "https://arxiv.org/abs/2610.15033v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-10-10",
+    "score": 10.0,
+    "score_parts": {
+     "relevance": 9,
+     "claims": 1,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 32.0,
+      "unit": "%",
+      "metric": "other",
+      "text": "s far more of the variation than page properties (32% against 2.8%). Content acts mainly through this s"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Ten steps to compare yourself with another farm — and the same procedure turned towards your own history",
+    "url": "https://zenodo.org/records/24808932",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-11-27",
+    "score": 9.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 6,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 28.0,
+      "unit": "%",
+      "metric": "resource",
+      "text": "gross margin US$2,667 against US$1,432/ha, yield 28% lower, price 16.67% lower and variable cost 10.51"
+     },
+     {
+      "value": 16.67,
+      "unit": "%",
+      "metric": "resource",
+      "text": "2,667 against US$1,432/ha, yield 28% lower, price 16.67% lower and variable cost 10.51% higher), and fixes"
+     },
+     {
+      "value": 10.51,
+      "unit": "%",
+      "metric": "resource",
+      "text": "d 28% lower, price 16.67% lower and variable cost 10.51% higher), and fixes its adaptation towards one's o"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "A gross-margin gap of -46.31% breaks down into three causes: yield -28%, price -16.67% and variable cost +10.51%",
+    "url": "https://zenodo.org/records/24808906",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-11-27",
+    "score": 8.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 5,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 46.31,
+      "unit": "%",
+      "metric": "other",
+      "text": "gross margin), the real farm obtains US$1,432/ha, 46.31% less, from a yield 28% lower (1,800 against 2,500"
+     },
+     {
+      "value": 28.0,
+      "unit": "%",
+      "metric": "other",
+      "text": "rm obtains US$1,432/ha, 46.31% less, from a yield 28% lower (1,800 against 2,500 kg/ha), a price 16.67%"
+     },
+     {
+      "value": 16.67,
+      "unit": "%",
+      "metric": "other",
+      "text": "ld 28% lower (1,800 against 2,500 kg/ha), a price 16.67% lower (US$1.00 against US$1.20/kg) and a variable"
+     },
+     {
+      "value": 10.51,
+      "unit": "%",
+      "metric": "resource",
+      "text": "(US$1.00 against US$1.20/kg) and a variable cost 10.51% higher (US$368 against US$333/ha); margin per dol"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "NEOs.jl",
+    "url": "https://zenodo.org/records/24732542",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-01",
+    "score": 7.49,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 1.49
+    },
+    "claims": [
+     {
+      "value": 3.0,
+      "unit": "x",
+      "metric": "speed",
+      "text": "results are the same, closeapproaches runs about 3× faster, and it allocates a small fraction of the"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Act-With-Think: Chunk Auto-Regressive Modeling for Generative Recommendation",
+    "url": "https://arxiv.org/abs/2506.23643v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2025-06-30",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 2,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 7.93,
+      "unit": "%",
+      "metric": "other",
+      "text": "ds based on traditional AR, improving Recall@5 by 7.93% to 22.30%. Furthermore, we ve"
+     },
+     {
+      "value": 22.3,
+      "unit": "%",
+      "metric": "other",
+      "text": "on traditional AR, improving Recall@5 by 7.93% to 22.30%. Furthermore, we ve"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first",
+     "outperforms"
+    ],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ],
+  "future-technologies": [
+   {
+    "title": "SAM 2: Segment Anything in Images and Videos",
+    "url": "https://doi.org/10.48550/arxiv.2408.00714",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2025-05-01",
+    "score": 19.74,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 6,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 12.74
+    },
+    "claims": [
+     {
+      "value": 3.0,
+      "unit": "x",
+      "metric": "quality",
+      "text": "o segmentation, we observe better accuracy, using 3x fewer interactions than prior approaches. In imag"
+     },
+     {
+      "value": 6.0,
+      "unit": "x",
+      "metric": "speed",
+      "text": "mage segmentation, our model is more accurate and 6x faster than the Segment Anything Model (SAM). We"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 6862,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction",
+    "url": "https://doi.org/10.1101/2025.06.14.659707",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2025-06-18",
+    "score": 15.46,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 10.46
+    },
+    "claims": [
+     {
+      "value": 1000.0,
+      "unit": "x",
+      "metric": "other",
+      "text": "readouts on many benchmarks, while being at least 1000× more computationally efficient than FEP. By coupl"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first"
+    ],
+    "code_available": false,
+    "cited_by_count": 1411,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Federated Learning for Cloud and Edge Security: A Systematic Review of Challenges and AI Opportunities",
+    "url": "https://doi.org/10.3390/electronics14051019",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2025-03-03",
+    "score": 14.82,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 4,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 7.82
+    },
+    "claims": [
+     {
+      "value": 40.0,
+      "unit": "%",
+      "metric": "resource",
+      "text": "ilar domains, and it improves threat detection by 40% in critical infrastructure areas. A total of 80%"
+     },
+     {
+      "value": 80.0,
+      "unit": "%",
+      "metric": "resource",
+      "text": "40% in critical infrastructure areas. A total of 80% of reviewed implementations showed improved priva"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 225,
+    "evidence_class": "E"
+   },
+   {
+    "title": "How Hungry is AI? Benchmarking Energy, Water, and Carbon Footprint of LLM Inference",
+    "url": "https://doi.org/10.48550/arxiv.2505.09598",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2025-05-14",
+    "score": 14.5,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 8.5
+    },
+    "claims": [
+     {
+      "value": 65.0,
+      "unit": "x",
+      "metric": "energy",
+      "text": "tensive models exceed 29 Wh per long prompt, over 65 times the most efficient systems. Even a 0.42 Wh short"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "state-of-the-art"
+    ],
+    "code_available": false,
+    "cited_by_count": 360,
+    "evidence_class": "E"
+   },
+   {
+    "title": "HBQ: Hierarchical Scaling Block Quantization with Hardware-Efficiency-Aware Design for Accurate LLM Inference",
+    "url": "https://arxiv.org/abs/2609.00450v2",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-08-31",
+    "score": 14.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 9,
+     "complexity": 0,
+     "novelty": 2,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 17.0,
+      "unit": "%",
+      "metric": "resource",
+      "text": "FP4, while HBQ-E further reduces hardware cost by 17% while outperforming existing BQ methods in accura"
+     },
+     {
+      "value": 2.3,
+      "unit": "x",
+      "metric": "energy",
+      "text": "EMA energy. At comparable accuracy, HBQ achieves 2.3x/4.6x higher area/energy efficiency than state-of-"
+     },
+     {
+      "value": 4.6,
+      "unit": "x",
+      "metric": "energy",
+      "text": "energy. At comparable accuracy, HBQ achieves 2.3x/4.6x higher area/energy efficiency than state-of-the-a"
+     },
+     {
+      "value": 1.6,
+      "unit": "x",
+      "metric": "energy",
+      "text": "han state-of-the-art weight-only quantization and 1.6-3.3x lower system energy with 1.5-3x speedup over prio"
+     },
+     {
+      "value": 1.5,
+      "unit": "x",
+      "metric": "speed",
+      "text": "uantization and 1.6-3.3x lower system energy with 1.5-3x speedup over prior BQ methods. Our implementati"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "outperforming",
+     "state-of-the-art"
+    ],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Crypto-RV: High-Efficiency FPGA-Based RISC-V Cryptographic Co-Processor for IoT Security",
+    "url": "https://arxiv.org/abs/2602.04415v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-02-04",
+    "score": 12.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 9,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 165.0,
+      "unit": "x",
+      "metric": "speed",
+      "text": "Hz with 0.851 W dynamic power, Crypto-RV achieves 165 times to 1,061 times speedup over baseline RISC-V cores"
+     },
+     {
+      "value": 1061.0,
+      "unit": "x",
+      "metric": "speed",
+      "text": "W dynamic power, Crypto-RV achieves 165 times to 1,061 times speedup over baseline RISC-V cores, 5.8 times to"
+     },
+     {
+      "value": 5.8,
+      "unit": "x",
+      "metric": "energy",
+      "text": "o 1,061 times speedup over baseline RISC-V cores, 5.8 times to 17.4 times better energy efficiency compared t"
+     },
+     {
+      "value": 17.4,
+      "unit": "x",
+      "metric": "energy",
+      "text": "speedup over baseline RISC-V cores, 5.8 times to 17.4 times better energy efficiency compared to powerful CPU"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Splice-Core: Low-Order-Bit-Splicing GEMM for Highly Energy-Efficient AI Inference Accelerators",
+    "url": "https://arxiv.org/abs/2611.25617v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-11-19",
+    "score": 12.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 9,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 77.4,
+      "unit": "%",
+      "metric": "energy",
+      "text": "nary systolic array, Splice-BP/Splice-LUT achieve 77.4%/76.4% geometric-mean tile energy reductions, resp"
+     },
+     {
+      "value": 76.4,
+      "unit": "%",
+      "metric": "energy",
+      "text": "ystolic array, Splice-BP/Splice-LUT achieve 77.4%/76.4% geometric-mean tile energy reductions, respective"
+     },
+     {
+      "value": 44.4,
+      "unit": "%",
+      "metric": "energy",
+      "text": "rther increases geometric-mean tile throughput by 44.4% and reduces geometric-mean energy-delay product ("
+     },
+     {
+      "value": 77.3,
+      "unit": "%",
+      "metric": "energy",
+      "text": "s, Splice-BP and Splice-LUT reduce tile energy by 77.3-88.1%. Post-place-and-route INT4 yields 14%/9% smaller"
+     },
+     {
+      "value": 14.0,
+      "unit": "%",
+      "metric": "resource",
+      "text": "y by 77.3-88.1%. Post-place-and-route INT4 yields 14%/9% smaller area for Splice-BP/Splice-LUT, compare"
+     },
+     {
+      "value": 9.0,
+      "unit": "%",
+      "metric": "resource",
+      "text": "77.3-88.1%. Post-place-and-route INT4 yields 14%/9% smaller area for Splice-BP/Splice-LUT, compared t"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "novel"
+    ],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "ShuffleInfer: Disaggregate LLM Inference for Mixed Downstream Workloads",
+    "url": "https://doi.org/10.1145/3732941",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2025-06-30",
+    "score": 11.86,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 1,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 7.86
+    },
+    "claims": [
+     {
+      "value": 38.0,
+      "unit": "%",
+      "metric": "other",
+      "text": "mance per dollar by a large margin, e.g., it uses 38% less resources all the while lowering average TTF"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first"
+    ],
+    "code_available": false,
+    "cited_by_count": 232,
+    "evidence_class": "E"
+   },
+   {
+    "title": "FSGen: Agile Fused and Sparse Accelerator Generator with Accurate Power Model for LLM Applications",
+    "url": "https://arxiv.org/abs/2608.09252v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-08-10",
+    "score": 11.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 9,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 1.4,
+      "unit": "x",
+      "metric": "energy",
+      "text": "ith a diverse design space and finds designs with 1.4x better power efficiency or 10x speedup with simil"
+     },
+     {
+      "value": 10.0,
+      "unit": "x",
+      "metric": "speed",
+      "text": "inds designs with 1.4x better power efficiency or 10x speedup with similar PPA metrics compared to prio"
+     },
+     {
+      "value": 58.0,
+      "unit": "x",
+      "metric": "other",
+      "text": "ance over a wide range of LLM benchmarks and have 58x better figures of merit (FoM). Design exploration"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Phantom: Temporal Caching for Diffusion Models",
+    "url": "https://arxiv.org/abs/2611.06019v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-11-04",
+    "score": 9.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 6,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 4.0,
+      "unit": "x",
+      "metric": "energy",
+      "text": "sion models show that Phantom achieves an average 4.0x speedup and 5.5x energy saving over GPUs and prio"
+     },
+     {
+      "value": 5.5,
+      "unit": "x",
+      "metric": "energy",
+      "text": "that Phantom achieves an average 4.0x speedup and 5.5x energy saving over GPUs and prior accelerators"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ],
+  "mathematical-discovery": [
+   {
+    "title": "Reinforcement Learning for Reasoning in Large Language Models with One Training Example",
+    "url": "https://doi.org/10.52202/085713-4093",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2025-01-01",
+    "score": 17.67,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 8,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 8.67
+    },
+    "claims": [
+     {
+      "value": 36.0,
+      "unit": "%",
+      "metric": "quality",
+      "text": "e that elevates model performance on MATH500 from 36.0% to 73.6% (8.6% improvement beyond format correcti"
+     },
+     {
+      "value": 73.6,
+      "unit": "%",
+      "metric": "quality",
+      "text": "evates model performance on MATH500 from 36.0% to 73.6% (8.6% improvement beyond format correction), and"
+     },
+     {
+      "value": 8.6,
+      "unit": "%",
+      "metric": "quality",
+      "text": "model performance on MATH500 from 36.0% to 73.6% (8.6% improvement beyond format correction), and improv"
+     },
+     {
+      "value": 35.7,
+      "unit": "%",
+      "metric": "other",
+      "text": "n mathematical reasoning benchmarks from 17.6% to 35.7% (7.0% non-format gain). This result matches the p"
+     },
+     {
+      "value": 7.0,
+      "unit": "%",
+      "metric": "other",
+      "text": "matical reasoning benchmarks from 17.6% to 35.7% (7.0% non-format gain). This result matches the perform"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 405,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Meta-Harness: End-to-End Optimization of Model Harnesses",
+    "url": "https://doi.org/10.48550/arxiv.2603.28052",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2026-03-30",
+    "score": 14.86,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 2,
+     "reproducible": 0,
+     "impact": 8.86
+    },
+    "claims": [
+     {
+      "value": 4.0,
+      "unit": "x",
+      "metric": "resource",
+      "text": "ntext management system by 7.7 points while using 4x fewer context tokens. On retrieval-augmented math"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "state-of-the-art",
+     "surpass"
+    ],
+    "code_available": false,
+    "cited_by_count": 465,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Goedel-Prover-V2: Scaling Formal Theorem Proving with Scaffolded Data Synthesis and Self-Correction",
+    "url": "https://arxiv.org/abs/2508.03613v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2025-08-05",
+    "score": 11.0,
+    "score_parts": {
+     "relevance": 4,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 2,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 80.0,
+      "unit": "x",
+      "metric": "other",
+      "text": "over-V2-671B under the same metric, despite being 80X smaller. Our flagship model, Goedel-Prover-V2-32B"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first",
+     "outperforming",
+     "outperforms",
+     "state-of-the-art",
+     "surpassing"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
+    "url": "https://arxiv.org/abs/2611.40707v2",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-11-30",
+    "score": 9.0,
+    "score_parts": {
+     "relevance": 6,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 62.0,
+      "unit": "%",
+      "metric": "speed",
+      "text": "ortening, deduplication, faster compilation), and 62% of these span multiple files, beyond the reach of"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first"
+    ],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Linear-time discovery-matrix rows for every fixed product order",
+    "url": "https://zenodo.org/records/24727669",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-01",
+    "score": 8.0,
+    "score_parts": {
+     "relevance": 4,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(K 2 )",
+     "O(K)",
+     "O(nK 2 )"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Agentic Algorithm Design: LLMs that Propose, Formalise, and Prove Runtime Bounds for Evolutionary Algorithms in Lean",
+    "url": "https://arxiv.org/abs/2610.35595v2",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-10-26",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 5,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(n^2)",
+     "O(n^{2+2c})"
+    ],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Erdős Problem 241's B₃ Bound Holds Under a Modular Sparsity Condition: Erdős Problem 241: A sharper modular energy bound and an explicit occupancy threshold for B₃ sets",
+    "url": "https://zenodo.org/records/24732468",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-01",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O((q|A|/N)^{1/4})"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Erdős Problem 282: Termination Under an Eventual Ratio Bound of Two and Integral Divergence: Erdős Problem 282: A Cumulative Gap Criterion for Greedy Termination",
+    "url": "https://zenodo.org/records/24732693",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-01",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(\\log\\log x)"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "$\\varepsilon$-MemEvo: Adaptive Cross-Task Memory Transfer for LLM Program Evolution",
+    "url": "https://arxiv.org/abs/2608.12522v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-08-12",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 4,
+     "claims": 1,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 8.7,
+      "unit": "%",
+      "metric": "other",
+      "text": "lve on all 8 tasks, with a mean relative gain of +8.7%, and improves early-stage convergence by +9.4% on"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "novel"
+    ],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "ExpEvolve: Structuring and Reusing Experience for Open-Ended Discovery",
+    "url": "https://arxiv.org/abs/2610.29303v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-10-21",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 5.0,
+      "unit": "x",
+      "metric": "quality",
+      "text": "the final performance and sample efficiency up to 5.0x. The improvements also transfer to 4 other LLMs a"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ],
+  "virtual-chip": [
+   {
+    "title": "HBQ: Hierarchical Scaling Block Quantization with Hardware-Efficiency-Aware Design for Accurate LLM Inference",
+    "url": "https://arxiv.org/abs/2609.00450v2",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-08-31",
+    "score": 16.0,
+    "score_parts": {
+     "relevance": 5,
+     "claims": 9,
+     "complexity": 0,
+     "novelty": 2,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 17.0,
+      "unit": "%",
+      "metric": "resource",
+      "text": "FP4, while HBQ-E further reduces hardware cost by 17% while outperforming existing BQ methods in accura"
+     },
+     {
+      "value": 2.3,
+      "unit": "x",
+      "metric": "energy",
+      "text": "EMA energy. At comparable accuracy, HBQ achieves 2.3x/4.6x higher area/energy efficiency than state-of-"
+     },
+     {
+      "value": 4.6,
+      "unit": "x",
+      "metric": "energy",
+      "text": "energy. At comparable accuracy, HBQ achieves 2.3x/4.6x higher area/energy efficiency than state-of-the-a"
+     },
+     {
+      "value": 1.6,
+      "unit": "x",
+      "metric": "energy",
+      "text": "han state-of-the-art weight-only quantization and 1.6-3.3x lower system energy with 1.5-3x speedup over prio"
+     },
+     {
+      "value": 1.5,
+      "unit": "x",
+      "metric": "speed",
+      "text": "uantization and 1.6-3.3x lower system energy with 1.5-3x speedup over prior BQ methods. Our implementati"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "outperforming",
+     "state-of-the-art"
+    ],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "How Hungry is AI? Benchmarking Energy, Water, and Carbon Footprint of LLM Inference",
+    "url": "https://doi.org/10.48550/arxiv.2505.09598",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2025-05-14",
+    "score": 14.5,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 8.5
+    },
+    "claims": [
+     {
+      "value": 65.0,
+      "unit": "x",
+      "metric": "energy",
+      "text": "tensive models exceed 29 Wh per long prompt, over 65 times the most efficient systems. Even a 0.42 Wh short"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "state-of-the-art"
+    ],
+    "code_available": false,
+    "cited_by_count": 360,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Crypto-RV: High-Efficiency FPGA-Based RISC-V Cryptographic Co-Processor for IoT Security",
+    "url": "https://arxiv.org/abs/2602.04415v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-02-04",
+    "score": 14.0,
+    "score_parts": {
+     "relevance": 5,
+     "claims": 9,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 165.0,
+      "unit": "x",
+      "metric": "speed",
+      "text": "Hz with 0.851 W dynamic power, Crypto-RV achieves 165 times to 1,061 times speedup over baseline RISC-V cores"
+     },
+     {
+      "value": 1061.0,
+      "unit": "x",
+      "metric": "speed",
+      "text": "W dynamic power, Crypto-RV achieves 165 times to 1,061 times speedup over baseline RISC-V cores, 5.8 times to"
+     },
+     {
+      "value": 5.8,
+      "unit": "x",
+      "metric": "energy",
+      "text": "o 1,061 times speedup over baseline RISC-V cores, 5.8 times to 17.4 times better energy efficiency compared t"
+     },
+     {
+      "value": 17.4,
+      "unit": "x",
+      "metric": "energy",
+      "text": "speedup over baseline RISC-V cores, 5.8 times to 17.4 times better energy efficiency compared to powerful CPU"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "MFSA: A Multi-Format Systolic Array with Native Micro Scaling Support",
+    "url": "https://arxiv.org/abs/2610.19645v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-10-14",
+    "score": 14.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 9,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 1.5,
+      "unit": "x",
+      "metric": "quality",
+      "text": "ughput BF16/FP8/FP4 cascaded FMA-PE baselines are 1.5x/2.5x/4.5x larger than the single-format DPA-PE, t"
+     },
+     {
+      "value": 2.5,
+      "unit": "x",
+      "metric": "quality",
+      "text": "t BF16/FP8/FP4 cascaded FMA-PE baselines are 1.5x/2.5x/4.5x larger than the single-format DPA-PE, the ga"
+     },
+     {
+      "value": 4.5,
+      "unit": "x",
+      "metric": "other",
+      "text": "6/FP8/FP4 cascaded FMA-PE baselines are 1.5x/2.5x/4.5x larger than the single-format DPA-PE, the gap gro"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "A Systolic Array Architecture for Nonlinear Activation Functions and Softmax Computation using Chebyshev Polynomials",
+    "url": "https://arxiv.org/abs/2608.04734v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-08-05",
+    "score": 13.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 9,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 71.0,
+      "unit": "%",
+      "metric": "resource",
+      "text": "ions, our activation function unit achieves up to 71% lower mean absolute error for tanh compared to a"
+     },
+     {
+      "value": 4.6,
+      "unit": "%",
+      "metric": "energy",
+      "text": "r tanh compared to a CORDIC baseline, while using 4.6% less area and 5.1% less power. Our softmax approx"
+     },
+     {
+      "value": 5.1,
+      "unit": "%",
+      "metric": "energy",
+      "text": "a CORDIC baseline, while using 4.6% less area and 5.1% less power. Our softmax approximation enables a 4"
+     },
+     {
+      "value": 44.6,
+      "unit": "%",
+      "metric": "energy",
+      "text": "% less power. Our softmax approximation enables a 44.6% and 79.0% lower KL divergence compared to CORDIC"
+     },
+     {
+      "value": 79.0,
+      "unit": "%",
+      "metric": "other",
+      "text": "er. Our softmax approximation enables a 44.6% and 79.0% lower KL divergence compared to CORDIC and a piec"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "novel"
+    ],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "FSGen: Agile Fused and Sparse Accelerator Generator with Accurate Power Model for LLM Applications",
+    "url": "https://arxiv.org/abs/2608.09252v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-08-10",
+    "score": 13.0,
+    "score_parts": {
+     "relevance": 4,
+     "claims": 9,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 1.4,
+      "unit": "x",
+      "metric": "energy",
+      "text": "ith a diverse design space and finds designs with 1.4x better power efficiency or 10x speedup with simil"
+     },
+     {
+      "value": 10.0,
+      "unit": "x",
+      "metric": "speed",
+      "text": "inds designs with 1.4x better power efficiency or 10x speedup with similar PPA metrics compared to prio"
+     },
+     {
+      "value": 58.0,
+      "unit": "x",
+      "metric": "other",
+      "text": "ance over a wide range of LLM benchmarks and have 58x better figures of merit (FoM). Design exploration"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "ThermoDSE: A Thermal-Aware and Comprehensive Design Space Exploration for Chiplet-Based DNN Accelerators",
+    "url": "https://arxiv.org/abs/2607.07096v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-07-08",
+    "score": 13.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 9,
+     "complexity": 0,
+     "novelty": 2,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 3.5,
+      "unit": "x",
+      "metric": "energy",
+      "text": "mental results show that ThermoDSE achieves up to 3.5x improvement in Energy-Delay-Inverse-Yield, define"
+     },
+     {
+      "value": 3.7,
+      "unit": "x",
+      "metric": "speed",
+      "text": "ThermoDSE converges to better design points with 3.7x and 29.4x runtime speedups,"
+     },
+     {
+      "value": 29.4,
+      "unit": "x",
+      "metric": "speed",
+      "text": "E converges to better design points with 3.7x and 29.4x runtime speedups,"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first",
+     "state-of-the-art"
+    ],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Splice-Core: Low-Order-Bit-Splicing GEMM for Highly Energy-Efficient AI Inference Accelerators",
+    "url": "https://arxiv.org/abs/2611.25617v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-11-19",
+    "score": 12.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 9,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 77.4,
+      "unit": "%",
+      "metric": "energy",
+      "text": "nary systolic array, Splice-BP/Splice-LUT achieve 77.4%/76.4% geometric-mean tile energy reductions, resp"
+     },
+     {
+      "value": 76.4,
+      "unit": "%",
+      "metric": "energy",
+      "text": "ystolic array, Splice-BP/Splice-LUT achieve 77.4%/76.4% geometric-mean tile energy reductions, respective"
+     },
+     {
+      "value": 44.4,
+      "unit": "%",
+      "metric": "energy",
+      "text": "rther increases geometric-mean tile throughput by 44.4% and reduces geometric-mean energy-delay product ("
+     },
+     {
+      "value": 77.3,
+      "unit": "%",
+      "metric": "energy",
+      "text": "s, Splice-BP and Splice-LUT reduce tile energy by 77.3-88.1%. Post-place-and-route INT4 yields 14%/9% smaller"
+     },
+     {
+      "value": 14.0,
+      "unit": "%",
+      "metric": "resource",
+      "text": "y by 77.3-88.1%. Post-place-and-route INT4 yields 14%/9% smaller area for Splice-BP/Splice-LUT, compare"
+     },
+     {
+      "value": 9.0,
+      "unit": "%",
+      "metric": "resource",
+      "text": "77.3-88.1%. Post-place-and-route INT4 yields 14%/9% smaller area for Splice-BP/Splice-LUT, compared t"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "novel"
+    ],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "ShuffleInfer: Disaggregate LLM Inference for Mixed Downstream Workloads",
+    "url": "https://doi.org/10.1145/3732941",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2025-06-30",
+    "score": 11.86,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 1,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 7.86
+    },
+    "claims": [
+     {
+      "value": 38.0,
+      "unit": "%",
+      "metric": "other",
+      "text": "mance per dollar by a large margin, e.g., it uses 38% less resources all the while lowering average TTF"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first"
+    ],
+    "code_available": false,
+    "cited_by_count": 232,
+    "evidence_class": "E"
+   },
+   {
+    "title": "EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data",
+    "url": "https://doi.org/10.48550/arxiv.2602.16710",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2026-02-18",
+    "score": 11.69,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 7.69
+    },
+    "claims": [
+     {
+      "value": 20.0,
+      "unit": "x",
+      "metric": "other",
+      "text": "action labeled egocentric human video, more than 20 times larger than prior efforts, and uncover a log line"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 206,
+    "evidence_class": "E"
+   }
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+id: P-ai-saasavran-20261206-12
+project: ai-saasavran
+status: proposed
+evidence_class: E
+created: '2026-12-06'
+source:
+  title: 'Device-Aware Conjugate-Gradient Refinement of Holographic Optical Trap Arrays: Neither the Efficiency-Level
+    Loss nor the Weight Update Improves on the Normalized-Error Loss of Schroff et al., the Safeguard Never Acts,
+    and the Device Model in the Loop Carries the Gain, in Simulation'
+  url: https://zenodo.org/records/24889316
+  reliability: open-dataset
+  published: '2026-12-06'
+  cited_by_count: 0
+claim:
+  text: the normalized-error loss of Schroff et al. gives 0.031 percent against 0.030 percent for the efficiency-level
+    lo
+  value: 0.031
+  unit: '%'
+  metric: quality
+opportunity_score: 12.97
+score_parts:
+  relevance: 1
+  claims: 9
+  complexity: 0
+  novelty: 0
+  reproducible: 2
+  impact: 0.97
+question: Kaynaktaki iddia (0.031 % (quality)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine
+  uyarlanabilir mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 0.031 % (quality) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10
+  ile ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: python -m lab hypothesis new ai-saasavran "Device-Aware Conjugate-Gradient Refinement of Holographic
+  Op" --source https://zenodo.org/records/24889316

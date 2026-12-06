@@ -1,0 +1,591 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Totality Theorem: Resolution of the Closed Universe Paradox through Observer-Universe Equivalence",
+  "url": "https://zenodo.org/records/24889953",
+  "published": "2026-12-06",
+  "authors": [
+   "Yoonsu Lee"
+  ],
+  "summary": "The foundations of the formal and empirical sciences are conventionally treated as independent: mathematics rests on its axioms, physics on a system of units and calibration, chemistry on the classification of elements, and the life sciences on taxonomic and molecular nomenclature. Each discipline regards its own foundation as primitive, and whether these foundations share a common origin has remained outside the remit of any single field.&nbsp;Here we show that they do. Starting from the principle of identity alone, we construct a single dependency chain that extends from formal reasoning to empirical inference. Within mathematics, the chain unifies the competing foundational frameworks, set theory, type theory, homotopy type theory and category theory, together with classical, intuitionistic and quantum logic, as readings of one structure, and it recovers the incompleteness phenomena as a consequence rather than a premise. The entire formal development, from logic through the foundational systems to arithmetic, is machine-checked in Lean 4, Cubical Agda and Rocq without invoking any axiom. Building on this development, heavy work is in progress in the Lean kernel on the Millenniu",
+  "doi": "10.5281/zenodo.24889953",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4,
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 56250,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Formally Verified Algebraic Obstructions for Hadamard Matrices of Order 2396",
+  "url": "https://zenodo.org/records/24890631",
+  "published": "2026-12-06",
+  "authors": [
+   "Towell, Alexander Richard"
+  ],
+  "summary": "Machine-checked Lean 4.33.1 formalization (Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474 , 33 owned declarations, zero sorry , standard axioms propext , Classical.choice , Quot.sound only) proving exact algebraic and group-theoretic obstructions across the four principal structured construction families for Hadamard matrices of open order 2396 = 4 &times; 599: Cyclic Goethals&ndash;Seidel arrays over ZMod 599 ( no_gs599_nontrivial_multiplier ): impossible for every multiplier subgroup H &le; (ZMod 599)&times; with |H| &gt; 2 (eliminating orders 13, 23, 26, 46, 299, 598). Legendre pairs of length 1197 = 9 &times; 7 &times; 19 : pure-integer 3-compression Eisenstein-norm identity N(c) + N(d) = 2396 ( legendre1197_comp3_eisenstein ), eliminating every multiplier u &equiv; 2 (mod 3) ( no_legendre1197_mult_mod3_eq2 , including symmetric pairs no_legendre1197_symmetric ), every swap-Legendre pair B(x) = &plusmn;A(&alpha;x + s) ( no_legendre1197_swap_pair ), every divisor compression constant on nonzero residues ( no_legendre1197_constant_nonzero_compress ), multiplier u = 400 via 399-compression Parseval 5054 &gt; 2390 ( no_legendre1197_mult_400 ), multiplier u = 316 via 63-com",
+  "doi": "10.5281/zenodo.24890631",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Event Spacetime, Labeled Two-Complex Spin Foams, and Effective Non-Equilibrium Field Theory for International Relations and Adaptive Peacebuilding",
+  "url": "https://zenodo.org/records/24890055",
+  "published": "2026-12-06",
+  "authors": [
+   "HUANG, Wanhong"
+  ],
+  "summary": "Standard quantitative models of international conflict and peacebuilding compress multi-channel diplomacy into scalar national indices or pairwise dyadic graphs, missing higher-order triadic circulation and conflating temporary external suppression with durable domestic peace. Extending background-independent Spin Foam Universal Intermediate Representations (UIR) and non-equilibrium field theory strictly as a formal mathematical-structural diagnostic calculus (carrying zero claim that sovereign nations obey Planck-scale quantum mechanics), this study reconstructs global international event streams into an empirical two-complex&nbsp; $K_2 = (V, E, F)$ &nbsp;endowed with multi-layer capacity spin labels&nbsp; $j_f$ &nbsp;and institutional intertwiners&nbsp; $i_v$ , coarse-grained into an effective Martin&ndash;Siggia&ndash;Rose / Schwinger&ndash;Keldysh non-equilibrium field action. Within this unified architecture, three core problems align transparently: (1) identifying near-critical living peace versus frozen silence and supercritical conflict directly from two-complex topology (Face-Degree&nbsp; $d_f \\ge 3$ &nbsp;circulation support, plaquette Kolmogorov holonomy curvature&nbsp; ",
+  "doi": "10.17613/xbeg2-xp723",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Post-Quantum Cryptography Breaking Stress Test Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements. (2).",
+  "url": "https://zenodo.org/records/24889950",
+  "published": "2026-12-06",
+  "authors": [
+   "HAMZAH, SEYED RASOUL"
+  ],
+  "summary": "پرونده شماره ۷ از ۳۰: الگوریتم RC4 (Rivest Cipher 4) &mdash; تحلیل جامع تطبیقی پارادایم کلاسیک در برابر چارچوب ریاضی-اطلاعاتی حمزه (HIP-1155) بخش از سری ۱۰۰-تایی اثبات&zwnj;های بنیادین فیزیک و ریاضی (بدون ساده&zwnj;سازی، عدد، داده و فرمول&zwnj;محور، فراتر از دگم&zwnj;ها و هم&zwnj;راستا با منطق گودل) عنوان بین&zwnj;المللی: Post-Quantum Cryptography Breaking Stress Test Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements &mdash; Case 07/30: RC4 Stream Cipher (Hamzah Analysis) در چارچوب فیزیک اطلاعات حمزه ( HIP-1155 ) روی شبکه گسسته HamzahXcell با ابعاد منیفولد $D_{\\text{manifold}} = 1155$ ، تعداد لایه $D_{\\text{layer}} = 165$ ، تعداد دروازه $G_{\\text{gates}} = 7$ ، نسبت دروازه&zwnj;ای $\\eta_{\\text{gate}} = \\frac{158}{172} \\approx 0.9186046511627907$ و کف هولوگرافیک $\\epsilon_{\\text{floor}} = 1.155 \\times 10^{-20}$ ، رمزنگار جریانی RC4 به دلیل ساختار صرفاً جایگشتی ( $\\text{Swap}$ ) در آرایه $S[0 \\dots 255]$ دارای بقای دقیق اطلاعات در مسیر ژئودزیک بسته ۱۱۵۵ بعدی است؛ بنابراین هم سوگیری&zwnj;های آماری کلاسیک (مانند Fluhrer&ndash;Mantin&ndash;Shamir و سوگیری بایت دوم) و هم بازسازی مستقیم مسیر اشاره&zwnj;گرها در شبکه HamzahXcell نشان می&zwnj;دهند که RC4 در براب",
+  "doi": "10.5281/zenodo.24889950",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Relational Sources of Effective Power: Coupling Illustrative Power-Enabling Substrates into Dynamical Relational Spacetimes",
+  "url": "https://zenodo.org/records/24889986",
+  "published": "2026-12-06",
+  "authors": [
+   "HUANG, Wanhong"
+  ],
+  "summary": "Strategic analyses frequently treat power sources inside international relations as self-sufficient endowments possessed by isolated actors. Grounded in Generative-Relational Theory and scoped explicitly to international social-relational spacetimes (where sovereign reflexivity precludes deterministic physical control), this paper advances a relational spacetime theory of effective power: illustrative substrates including&nbsp; generativity &nbsp;( $G$ ),&nbsp; history &nbsp;( $H$ ),&nbsp; future &nbsp;( $F$ ), and&nbsp; relations &nbsp;( $R$ ), together with open unmeasured substrates ( $\\Omega_{\\text{other}}$ ), generate no effective power in isolation; their realized influence depends on how a Relational Spacetime Coupling Operator&nbsp; $\\Phi_{\\mathcal{S}}$ &nbsp;embeds them into living social-relational dynamics. Five Spacetime Coupling Laws and six formal results inside explicit functional assumptions characterize non-sufficiency, regime-dependent synergy, destructive polarity thresholds ( $\\beta_{RG}^* = -0.3519$ ), and endogenous co-evolution. Across five verification suites ( PS1 &ndash; PS5 ), 181-territory observational cross-validation confirms standalone non-sufficienc",
+  "doi": "10.17613/95yfb-qha60",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Multilateral Relational Balancing: Humanist Evolutionary Evidence-Based Governance and Adaptive Response Near Criticality in International Social-Relational Systems",
+  "url": "https://zenodo.org/records/24889847",
+  "published": "2026-12-06",
+  "authors": [
+   "HUANG, Wanhong"
+  ],
+  "summary": "Multilateral international social-relational systems oscillate between rigid compliance freezing that suppresses adaptation and delayed crisis reaction that arrives after structural rupture. Extending realist balance-of-power theory into multi-channel&nbsp; multilateral relational balancing &nbsp;across security, trade, reciprocity, norms, and dignity floors, this study acknowledges explicitly that tight critical-point control strains even closed physical systems and remains fundamentally impossible in sovereign social life. Grounded in Generative-Relational Theory, we formulate Humanist Evolutionary Evidence-Based Near-Criticality Governance and Adaptive Response (HE-NCG), shifting institutional design from deterministic maintenance toward non-coercive corridor governance, unconditional humanitarian buffers, and graceful response to uncontrollable non-equilibrium cascades. Six formal results inside stylized delay-dynamical models establish finite-sample safety overstatement under the Triple Bind, delayed-feedback overshoot, gradualist collapse, Control Barrier Function floor invariance, asymmetric statistical-capacity spillover, and deadband optimality. Empirical audits across 79-",
+  "doi": "10.17613/7sj58-j3823",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "Abu-Dju/Leanstral-1.5-119B-A6B-GGUF",
+  "url": "https://huggingface.co/Abu-Dju/Leanstral-1.5-119B-A6B-GGUF",
+  "published": "2026-09-28",
+  "authors": [
+   "Abu-Dju"
+  ],
+  "summary": "model · - · indirme 651 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 651,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Intensivkapazitäten und Intensivbettenbelegung in Deutschland",
+  "url": "https://zenodo.org/records/24890733",
+  "published": "2026-12-06",
+  "authors": [
+   "Robert Koch-Institut"
+  ],
+  "summary": "Der Datensatz \"Intensivkapazitäten und Intensivbettenbelegung in Deutschland\" des Robert Koch-Instituts dokumentiert seit April 2020 die tägliche intensivmedizinische Versorgungslage in Deutschland. Basierend auf Meldungen aller intensivbettenführenden Akutkrankenhäuser in Deutschland erfasst das DIVI-Intensivregister Echtzeitdaten zu betreibbaren und belegten Intensivbetten, zu freien invasiven Beatmungskapazitäten und zur Betriebssituation im Rahmen der Akutversorgung. Die Erhebung differenziert nach Behandlungsschwerpunkt (Erwachsene, Kinder) und Regionen. Die Daten stehen aggregiert auf Bundes- und Landesebene zur Verfügung. Damit dient der Datensatz als Grundlage für die Überwachung und Koordination von Behandlungskapazitäten, sowie für politische Entscheidungsprozesse in Krisenzeiten und darüber hinaus. Detailliertere, bislang COVID-19-spezifische Kennzahlen (u. a. COVID-19-Fallzahlen, Altersstruktur, Versorgungsstufe, Versorgungsart) sowie die Aggregation auf Landkreisebene, die in früheren Versionen dieses Datensatzes veröffentlicht wurden, werden seit der Umstellung nicht mehr fortlaufend bereitgestellt. Die archivierten historischen Daten stehen weiterhin zur Verfügung.",
+  "doi": "10.5281/zenodo.24890733",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 315521,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Artifact for Paper: REACT: Exploring Ockham's Razor for Efficient and Accurate 3DGS Compression with GPU-Native Video and Texture Components",
+  "url": "https://zenodo.org/records/24890098",
+  "published": "2026-12-06",
+  "authors": [
+   "Li, Haomin",
+   "Chen, Jingtao"
+  ],
+  "summary": "This repository contains the artifact and supplementary materials accompanying the paper: REACT: Exploring Ockham&rsquo;s Razor for Efficient and Accurate 3DGS Compression with GPU-Native Video and Texture Components. The artifact includes source code, experimental configurations, evaluation scripts, model checkpoints, and instructions for reproducing the experimental results reported in the paper. Please refer to README.md for environment setup, dataset preparation, experiment execution, and evaluation procedures.",
+  "doi": "10.5281/zenodo.24890098",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Bitcoin and Ethereum versus Quantum Technology and AI: A State-of-the-Art Security Assessment of Proof-of-Work and Proof-of-Stake Blockchains, Their APIs and Real-World Usability",
+  "url": "https://zenodo.org/records/24890410",
+  "published": "2026-12-06",
+  "authors": [
+   "Laak, Frode van der"
+  ],
+  "summary": "This paper provides a state-of-the-art security assessment of Bitcoin (Proof-of-Work) and Ethereum (Proof-of-Stake) against quantum computing and AI-assisted attacks, based on literature, standards, and hardware roadmaps from 2017 to December 2026 . Using an explicit likelihood-times-impact framework, the study distinguishes between cryptographic vulnerabilities in the blockchain protocols themselves (signatures and commitments) and vulnerabilities at their surrounding interfaces (APIs, TLS, wallets, smart contracts, and custody) . Key contributions include: Cryptographic &amp; Resource Assessment: Mapping what Shor&rsquo;s and Grover&rsquo;s algorithms break against 2025&ndash;2026 quantum resource estimates (~1,200&ndash;1,450 logical qubits for secp256k1) . Quantitative Modeling: Calculating Bitcoin&rsquo;s expected quantum exposure by 2035 (1.7&ndash;3.0 million BTC), the base-layer capacity cost of post-quantum signatures (a ~7x transaction weight increase with ML-DSA-44), and the infeasibility of Quantum Key Distribution (QKD) for open networks (~ 2.8 &times; 1 0 8 links required for Bitcoin) . AI Threat Analysis: Evaluating AI&rsquo;s real-world impact on smart-contract expl",
+  "doi": "10.5281/zenodo.24890410",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Computational Code and Reproducibility Dataset for an Uncertainty-Aware Multiscale Computational Framework for Inverse Design of Topical Drug Delivery: Application to Superficial Basal Cell Carcinoma",
+  "url": "https://zenodo.org/records/24890013",
+  "published": "2026-12-06",
+  "authors": [
+   "David, Sheba R",
+   "Rajabalaya, Rajan"
+  ],
+  "summary": "This repository contains the computational source code, model configuration files, parameter database, simulation data, sensitivity analyses, numerical verification tests, and supporting reproducibility materials associated with the manuscript entitled &ldquo;An uncertainty-aware multiscale computational framework for inverse design of topical drug delivery: Application to superficial basal cell carcinoma.&rdquo; The computational framework integrates mechanistic drug transport modeling, uncertainty quantification, global sensitivity analysis, and joint chance-constrained inverse design for topical 5-fluorouracil delivery. The archive includes raw and processed simulation outputs, computational audit scripts, figure-generation materials, software dependencies, and documentation for model execution and numerical verification.",
+  "doi": "10.5281/zenodo.24890013",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Two-qubit Bures separability: an explicit integral and a certified bound",
+  "url": "https://zenodo.org/records/24890267",
+  "published": "2026-12-06",
+  "authors": [
+   "Matuzas, Jonas"
+  ],
+  "summary": "We express the unrestricted complex two-qubit Bures separability probability as an explicit, absolutely convergent integral in two real variables. A rational Schmidt parametrization makes the real integrand algebraic, using four principal source square roots. The reduction combines the signature of a partial transpose with the established Bures cone generating function; it requires no conditional separability function. Complex ball arithmetic with proved analytic quadrature remainders gives 0.0733145127 &lt; P_B &lt; 0.0733145342. This interval excludes the conjectured value 25/341. The exact value of the probability in closed form remains undetermined. Companion materials. The accompanying source and verification archive contains the complete LaTeX sources, analytic bounds, executable interval-arithmetic calculation, certified numerical records, independent checker, reproduction instructions, audit reports, and file-integrity manifest. The internal audited manuscript revision is R9. Preparation. AI-assisted derivation, writing, symbolic computation, and independent computational audits were used in preparing this manuscript. These audits are not external human peer review or forma",
+  "doi": "10.5281/zenodo.24890267",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supplementary Material to the analysis of changes in virulence and nucleotide sequences of a major honey bee virus, deformed wing virus, under selection to an alternative spillover host, a bumble bee",
+  "url": "https://zenodo.org/records/24889717",
+  "published": "2026-12-06",
+  "authors": [
+   "Streicher, Tabea",
+   "Shafiey, Hassan",
+   "Tragust, Simon",
+   "Elena, Santiago F.",
+   "Vanbergen, Adam J.",
+   "Paxton, Robert J."
+  ],
+  "summary": "The dataset contains supplementary files associated with the manuscript in which we undertook a serial passage experiment to explore the adaptability of DWV genotypes A and B to an alternative host, the bumble bee Bombus terrestris, and investigate associated consequences for DWV&rsquo;s virulence in B. terrestris and when re-infecting its presumed reservoir host, the honey bee Apis mellifera. High-throughput sequencing data of experimentally evolved DWV-A and DWV-B were also generated through next generation sequencing (RNA-Seq data) to test for local adaptation of the viral targets to an alternative host. &nbsp;The manuscript is entitled: &lsquo; Adaptation of deformed wing virus to a bumblebee spillover host occurs without fitness costs in the honeybee reservoir host&rsquo;",
+  "doi": "10.5281/zenodo.24889717",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication package for \"Crime Composition During COVID-19: Evidence from New York City's Lockdown as a Natural Experiment\"",
+  "url": "https://zenodo.org/records/24890048",
+  "published": "2026-12-06",
+  "authors": [
+   "Anonymous, Anonymous"
+  ],
+  "summary": "This package contains the data and Stata code for the paper \"Crime Composition During COVID-19: Evidence from New York City's Lockdown as a Natural Experiment\", manuscript DGBEJEAP.2026.0109, The B.E. Journal of Economic Analysis &amp; Policy. The paper documents how the composition of reported crime in New York City changed as COVID-19 restrictions were introduced in March 2020. It uses the public NYPD complaint records with one observation per complaint and daily regressions with indicators for two announcement dates, 12 March and 20 March 2020. Contents - code/: seven Stata do-files; 00_master.do runs the full analysis. - derived/: the complaint-level file for 2019-2020 built from the NYPD Complaint Data Historic file (six fields, one row per complaint number), the daily analysis files, and two public mobility series from the Delphi Epidata API (COVIDcast). - output/r3_final/: logs, estimates (csv), tables (tex) and figures as produced by the code. - README.md: data sources and provenance, software, instructions, and the file that corresponds to each table and figure of the paper. - MANIFEST.txt: size and checksum of every file. How to run Open Stata, change the working director",
+  "doi": "10.5281/zenodo.24890048",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Hybrid open access after the NIH ended its publication embargo: data and code",
+  "url": "https://zenodo.org/records/24890134",
+  "published": "2026-12-06",
+  "authors": [
+   "Towell, Alexander Richard"
+  ],
+  "summary": "Data, code, and analysis outputs for a comparison of publisher-side open access across journals before and after the July 2025 NIH policy change. The packet preserves the original split, the held-out record, factual bibliographic inputs, simulation outputs, supplementary analyses, and the article source. Publication and licensing metadata measure open access; payments and payer identities are unobserved. Changes in v1.1.0 (2026-12-06): Fixed 8 bibliography entries (updated Wang to arXiv:2609.14842v3, added volume/issue/pages for Huebinger et al. JAMA Internal Medicine 186(10):1273-1275, added issue numbers for Ryus, Staudt, and Bryan, corrected Crossref documentation title and capitalization), aligned sole-author singular voice throughout main.tex and si.tex, and clarified AI assistance for public API query scripts. No frozen confirmatory statistics changed. Original v1.0.0 disclosure: 2026-12-01 (doi:10.5281/zenodo.24706757). The primary dataset and project metadata use CC0 1.0, original code uses MIT, and manuscript and figure rights are specified in RIGHTS.md. Metadata sources include OpenAlex (OurResearch), Crossref, Europe PMC, and NCBI/NLM. Substantial AI assistance is docume",
+  "doi": "10.5281/zenodo.24890134",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 22,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and Data for Annotation-Free Cell Nuclei Counting in Multispectral Histology Images",
+  "url": "https://zenodo.org/records/24889572",
+  "published": "2026-12-06",
+  "authors": [
+   "Anonymous for peer-review"
+  ],
+  "summary": "Source code and results for an annotation-free pipeline that counts cell nuclei in multispectral histology images. An unsupervised discriminant projection (UDP) uses confident vector K-means pseudo-labels to estimate a Fisher discriminant direction that weighs all spectral bands; the projected image is segmented by three-class Otsu thresholding. A scale-free counting stage estimates the single-nucleus area on each image and splits only large concave objects by a marker-controlled watershed. The archive contains the Python implementation, all comparison methods, the evaluation (one-to-one counting rule, paired bootstrap), the outputs of all runs on the public MedBOUZID multispectral dataset (MS3, MS5, MS10, MS25) and on the Kumar/MoNuSeg H&amp;E images, and the scripts that generate the tables and figures. The datasets themselves are not included; see README.md for download links and instructions.",
+  "doi": "10.5281/zenodo.24889572",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Near-Critical Multilateralism and Relational Power: An Integrative Empirical Investigation of Heterogeneous Value Attractors and Humanist Governance",
+  "url": "https://zenodo.org/records/24890306",
+  "published": "2026-12-06",
+  "authors": [
+   "HUANG, Wanhong"
+  ],
+  "summary": "International social-relational systems and cross-border partnerships confront four interlocked governance challenges routinely analyzed in isolation: pursuing multi-channel&nbsp; multilateral relational balancing &nbsp;(extending realist balance of power across security, value circulation, reciprocity, norms, and dignity floors) while responding adaptively to uncontrollable non-equilibrium phenomena; sustaining plural value circulation while separating non-negotiable ethical floors from irreducibly humanist aesthetic judgments; auditing asymmetric value-to-decision mediation across multi-axis power partial orders distorted by scalar rankings; and explaining why capability inventories, histories, roadmaps, and ties generate effective power strictly through dynamical coupling inside living social-relational spacetimes. Grounded in Generative-Relational Theory and recognizing explicitly that tight critical-point control strains even closed physical systems and remains infeasible across sovereign societies, this integrative book-length investigation shifts focus from engineering maintenance to non-coercive governance and adaptive response, uniting all four pillars into one auditable t",
+  "doi": "10.17613/rb9m1-85k44",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset: Demographic, Anthropometric, and Motor Proficiency Data of Indonesian Kindergarten Children",
+  "url": "https://zenodo.org/records/24890127",
+  "published": "2026-12-06",
+  "authors": [
+   "Ari Wibowo, Kurniawan"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.24890127",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "GIS data of the Linkeroever and Centrum case studies in Antwerp, Belgium, for district heating system design",
+  "url": "https://zenodo.org/records/24624135",
+  "published": "2026-12-06",
+  "authors": [
+   "Matbouli, Houssam",
+   "Degelin, Alixe",
+   "Van Thillo, Jitse",
+   "Alexander Jan, De Santis",
+   "Hellinckx, Peter",
+   "Van Passel, Steven",
+   "Verhaert, Ivan"
+  ],
+  "summary": "This dataset contains the GIS data that is based on open data sources for the Linkeroever and Centrum case studies in Antwerp, Belgium, including both the streets obtained from OSM and the post-processed candidate streets. It accompanies the paper \"District Heating System Design: A Trade-off Between Thermo-Hydraulic Accuracy and Computational Efficiency\", submitted to Energy and Buildings.",
+  "doi": "10.5281/zenodo.24624135",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Finite-Band Mixing, the alpha_c = ln 2 Local-Row-Space Phase Transition, and Query-Budget Thresholds in Banded F_2-Linear Retrieval",
+  "url": "https://zenodo.org/records/24890044",
+  "published": "2026-12-06",
+  "authors": [
+   "Towell, Alexander Richard"
+  ],
+  "summary": "Unrefereed working preprint (10 pages) and self-contained reproducible Python verification archive. Banded F_2-linear retrieval structures (Ribbon/BuRR and Random Band OKVS / RB-OKVS) encode n = alpha * m key-value pairs into an m-bit table Z solving A*Z = C for a random w-banded matrix A in F_2^(n x m). Declaring the complete observer view (A, Z, T) explicitly, we prove three sharp structural results: (1) Exact two-sided local-row-space phase transition: for an independent odd w-banded non-member query q, -lim_{w-&gt;inf} (1/w) ln Pr_{A,q}[q in row(A)] = min(ln 2, theta*(alpha)), where alpha*(e^(theta*)-1) = theta*, both unconditionally and conditioned on valid full-row-rank builds in the Ribbon solvability regime. Above alpha_c^loc = ln 2 (~0.6931), collision probability exceeds 2^(-(w-1)) exponentially (6.17e6x larger at m=1000, alpha=0.90, w=32). (2) O(w) targeted local-window extraction on random-fill RB-OKVS and tight two-sided dense-stash bounds: q = ell + w - 1 linearly independent queries in a single start window of length ell deterministically extract &gt;= N_I parities of C (E[N_I] = alpha*ell, independent of m -&gt; inf). Appending d i.i.d. uniform global dense columns ",
+  "doi": "10.5281/zenodo.24890044",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Pre-registration: EEG response at the binaural-beat frequencies during cognitive work (NEUROSYNC)",
+  "url": "https://zenodo.org/records/24889696",
+  "published": "2026-12-06",
+  "authors": [
+   "Tomar, Puneet",
+   "Pisello, Anna Laura"
+  ],
+  "summary": "Pre-registration of a secondary analysis of the NEUROSYNC dataset, deposited before the outcome was computed. No narrowband spectrum, signal-to-noise ratio or beat-frequency measure of the participants' EEG had been computed or inspected when this record was published; the record's publication date fixes the analysis plan and code in time. Research question: does binaural-beat background audio at 10 Hz and 40 Hz produce a frequency-specific EEG response at the beat frequency, measurable with a four-channel consumer EEG headband (Muse S), while participants perform cognitive tasks? Confirmatory hypotheses: H1, the signal-to-noise ratio (SNR) at 40.0 Hz over the temporal channels (TP9, TP10) is higher in the task block with 40 Hz beats than in the block with 10 Hz beats; H2, the SNR at 10.0 Hz is higher in the block with 10 Hz beats than in the block with 40 Hz beats, and remains so after adjustment for the change in alpha-band power between the blocks. One-sided paired t-tests, Holm-adjusted; equivalence tests (TOST, d_z = &plusmn;0.5) when a contrast is not significant. Expected sample: 38 participants. The plan also specifies the EEG time base (the headband's sample clock), analys",
+  "doi": "10.5281/zenodo.24889696",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reducing the Cost of Crashed Proposers in CometBFT with Proposer-Aware Adaptive Timeouts.",
+  "url": "https://zenodo.org/records/24889516",
+  "published": "2026-12-06",
+  "authors": [
+   "Almourish, Mohammed",
+   "Ahmed, Mahdi",
+   "Alhejoj, Ali",
+   "Alibrahim, Ali"
+  ],
+  "summary": "This dataset supports Modeling the Cost of Missed Proposer Turns and Designing Round-Preserving Adaptive Timeouts for Byzantine Consensus.&nbsp; It contains run-level results and protocols for 163 original runs, 46 follow-up attempts, 48 seven-validator attempts and all ten matched-onset Wi-Fi pilot trials. It includes selected event records, raw pilot observations, run summaries, figures and read-only analysis scripts. The results distinguish which attempts finish or record a qualifying commit. The source code of the PARA-T controller, CometBFT binaries, experiment launchers and the full historical archive are held by the authors. &nbsp; &nbsp; بواسطة محمد هاشم الموريش، مهدي ح. أ. أحمد، علي ن. الهيجوج، وعلي م. ح. الإبراهيم. &nbsp;",
+  "doi": "10.5281/zenodo.24889516",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "other",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Novel MAE/DETA/DEGDME water-lean phase-change absorbent for energy-efficient CO2 capture: performance evaluation and mechanism study",
+  "url": "https://doi.org/10.1016/j.ces.2026.125754",
+  "published": "2027-04",
+  "authors": [
+   "Jingkang Li",
+   "Juan Qian",
+   "Jiangsheng Liu",
+   "Qiyue Zhang",
+   "Hongyu Zhang"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.ces.2026.125754",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Client contribution evaluation considering multi-metric for adaptive Global Model Aggregation in Industrial Federated Learning",
+  "url": "https://doi.org/10.1016/j.future.2026.108957",
+  "published": "2027-05",
+  "authors": [
+   "Wei Guo",
+   "Hao Li",
+   "Yijin Wang",
+   "Qingzong Li"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.future.2026.108957",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "A Hybrid Deep Zebra-Driven Reinforcement Learning for task offloading in UAV-enabled Multi-Access Edge Computing",
+  "url": "https://doi.org/10.1016/j.future.2026.108954",
+  "published": "2027-05",
+  "authors": [
+   "Monire Norouzi",
+   "Alireza Souri"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.future.2026.108954",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Automated analysis of function-as-a-service scheduling policies",
+  "url": "https://doi.org/10.1016/j.scico.2026.103588",
+  "published": "2027-05",
+  "authors": [
+   "Giuseppe De Palma",
+   "Saverio Giallorenzo",
+   "Jacopo Mauro",
+   "Matteo Trentin",
+   "Gianluigi Zavattaro"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.scico.2026.103588",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

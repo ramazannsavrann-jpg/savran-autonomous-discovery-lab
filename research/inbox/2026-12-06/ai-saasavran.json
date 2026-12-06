@@ -1,0 +1,695 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "lazymetrics/ai-visibility-check",
+  "url": "https://github.com/lazymetrics/ai-visibility-check",
+  "published": "2026-12-06",
+  "authors": [
+   "lazymetrics"
+  ],
+  "summary": "Check whether ChatGPT, Claude, Perplexity and Grok mention your brand. Open-source CLI + GitHub Action by LazyMetrics. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Buildingcoolstuff/agentlens",
+  "url": "https://github.com/Buildingcoolstuff/agentlens",
+  "published": "2026-12-05",
+  "authors": [
+   "Buildingcoolstuff"
+  ],
+  "summary": "The Open-Source Generative Engine Optimization (GEO) & Agentic Web Engine — Audit in the Browser, Compile in the Build, Orient at the Edge. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Extreme747/Ascryv-geo-kit",
+  "url": "https://github.com/Extreme747/Ascryv-geo-kit",
+  "published": "2026-12-06",
+  "authors": [
+   "Extreme747"
+  ],
+  "summary": "Level 5 AI Agent Readiness & Generative Engine Optimization (GEO) starter kit for Next.js App Router — robots.ts, /llms-full.txt, /.well-known/mcp.json, WebMCP, JSON-LD & Cursor Remote MCP by Ascryv. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "ycstech-cn/geoset",
+  "url": "https://github.com/ycstech-cn/geoset",
+  "published": "2026-12-06",
+  "authors": [
+   "ycstech-cn"
+  ],
+  "summary": "生成式引擎优化（GEO，Generative Engine Optimization）工具集 GeoSet：检查 AI 搜索与生成式回答场景下网站的访问条件、内容结构、信息可引用性和结构化数据，输出审计报告、问题分析与优化建议，支持 CLI、MCP、Skills 三种用法。 (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Xiaoxiaaaa/geo-lint-ai",
+  "url": "https://github.com/Xiaoxiaaaa/geo-lint-ai",
+  "published": "2026-12-06",
+  "authors": [
+   "Xiaoxiaaaa"
+  ],
+  "summary": "Lint for Generative Engine Optimization (★0, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Closing the Computational Gap in Two-Sided Approximate Membership: Rate-Distortion Optimal Filters in Linear and Polynomial Time",
+  "url": "https://zenodo.org/records/24890010",
+  "published": "2026-12-06",
+  "authors": [
+   "Towell, Alexander Richard"
+  ],
+  "summary": "Unrefereed working preprint (10 pages) and self-contained reproducible C/Python verification archive. In the sparse-regime two-sided approximate membership query (AMQ) problem (0 &lt; eps &lt; 1 - omega &lt; 1), Guo and Li (arXiv:2602.00906, 2026) established the exact rate-distortion space lower bound n * D_KL(Bern(1-omega) || Bern(eps)) together with an existential MAX-LIN construction requiring 2^(Theta(n)) build time and Theta(n) query time, while even Hash-Gated Subsampling leaves a gap of omega * log_2((1-eps)/omega) &lt;= 0.5307 bpk. We close this computational gap with the first linear-time and polynomial-time rate-distortion optimal two-sided filters supporting O(1) worst-case queries (two hash lookups): (1) an exact two-stage KL chain-rule decomposition with power-of-two Stage-2 fingerprint snapping whose Stage-1 search factor is completely independent of eps, achieving n*D_KL + eta*n bits in linear time and n*D_KL + O(n (log log n)^2 / log n) bits in O(n^(1+c)) time; (2) a flat argmax bucketed selector with explicit non-asymptotic survivor bound and exact asymptotic Poisson Jensen curvature penalty Delta w_Poisson = I(q)^2 I&#x27;&#x27;(q) / (2 (I&#x27;(q))^2 ln 2) bits/",
+  "doi": "10.5281/zenodo.24890010",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "BH-Language-AI/bh-agentmujo-1-9b",
+  "url": "https://huggingface.co/BH-Language-AI/bh-agentmujo-1-9b",
+  "published": "2026-11-26",
+  "authors": [
+   "BH-Language-AI"
+  ],
+  "summary": "model · text-generation · indirme 14918 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 14918,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Enhancing Reading Confidence via AI Prompts among International Graduate Students: A Pilot Study",
+  "url": "https://zenodo.org/records/24405882",
+  "published": "2026-12-01",
+  "authors": [
+   "Fildous TOHMING",
+   "Mahdee WAEDRAMAE"
+  ],
+  "summary": "This research aimed to evaluate the effectiveness of AI-Assisted Reading Prompts in enhancing the confidence of international graduate students. The study pursued three primary objectives: 1) comparing students' confidence in reading English research articles before and after using the manual against a 70% benchmark, 2) examining post-intervention confidence levels, and 3) assessing overall satisfaction with the manual. A one-group pretest–posttest design was used with seven international graduate students selected through purposive sampling. Research instruments comprised the AI-Assisted Reading prompt manual, a reading confidence questionnaire, a satisfaction questionnaire, and open-ended responses. Data were analyzed using a mixed-methods approach, incorporating descriptive statistics (M, SD), the Wilcoxon signed-rank test, and qualitative content analysis. Findings indicated that participants' post-intervention total confidence scores (M = 42.14, SD = 6.94; item mean = 4.21) were significantly higher than their pre-intervention scores (M = 32.00, SD = 1.41; item mean = 3.20), W = 0, p = .036. Post-intervention scores were above the 70% benchmark (35 of 50 points) in five of sev",
+  "doi": "10.5281/zenodo.24405882",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DESIGN OF NEURAL NETWORK-BASED ADAPTIVE CONTROL FOR OUTPUT VOLTAGE STABILITY OF A NONLINEAR BUCK CONVERTER UNDER LOAD VARIATION",
+  "url": "https://zenodo.org/records/24890651",
+  "published": "2026-12-06",
+  "authors": [
+   "Samuel Solomon Ojochenemi",
+   "Matthew Olubiwe",
+   "Chijioke K. Joe-Uzuegbu"
+  ],
+  "summary": "This study investigates neural network-based adaptive control for output-voltage regulation of a nonlinear DC-DC buck converter under load resistance variation. A switching-state model and a state-space-averaged model are used to describe the converter. The proposed standalone multilayer perceptron generates the duty-cycle command; offline supervised training using the Levenberg-Marquardt algorithm initializes the network weights, followed by bounded online weight adaptation during closed-loop operation. An existing fixed-gain proportional-integral (PI) controller is retained as the benchmark and is not retuned. MATLAB and Simulink are used to compare both controllers under the same plant conditions, including a 24 V input, a 12 V reference, and a load step from 10 Ω to 5 Ω at 0.05 s. Output-voltage response, overshoot, undershoot, settling time, and steady-state error are used for evaluation. The simulation results show that the proposed neural network controller achieved improved voltage regulation compared with the fixed-gain PI controller. The overshoot decreased from 1.364093 V to 0.027245 V, while the undershoot decreased from 1.229542 V to 0.503588 V. The settling time was r",
+  "doi": "10.5281/zenodo.24890651",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Carbon-Aware Multi-Depot Semi-Open Arc Routing Problem for Heavy-Duty Railway Maintenance Machinery",
+  "url": "https://zenodo.org/records/24888806",
+  "published": "2026-12-06",
+  "authors": [
+   "Ge, Hanzhang",
+   "Wang, Weidong",
+   "Li, Zheng",
+   "Yang, Mengchu",
+   "Ahmad, Abdulaziz",
+   "Sun, Ying"
+  ],
+  "summary": "This benchmark accompanies A Carbon-Aware Multi-Depot Semi-Open Arc Routing Problem for Heavy-Duty Railway Maintenance Machinery . It contains 55 instances, including 15 calibration instances, 35 test instances and five case-study inputs. The archive provides the direct mixed-integer linear programming formulation implemented in Gurobi, the source code for EG-HGA, GA, PSO, ChOA and GRASP, and the parameter calibration records. The main comparison includes 850 runs on 20 test instances. A separate 135-run experiment compares EG-HGA, its no-guidance variant and GRASP. Exact-solver records document eight proven optima and the incumbent and lower bound for a ninth benchmark instance. The archive also includes field-case, sensitivity and runtime results. The README explains how to run the algorithms, check solution feasibility and reproduce the reported costs from the archived task orders. Author-controlled benchmark instances, results and documentation are licensed under CC BY 4.0. Author-written software is licensed under the MIT License. The terms for the processed field workbook and third-party materials are specified in LICENSE.md .",
+  "doi": "10.5281/zenodo.24888806",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 33,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Separating Cellular Rejuvenation from Acute Confounders in Transcriptomic Aging Clocks",
+  "url": "https://zenodo.org/records/24889830",
+  "published": "2026-12-06",
+  "authors": [
+   "Fileva, Ekaterina"
+  ],
+  "summary": "Transcriptomic aging clocks are widely used to measure biological age and evaluate longevity interventions across bulk tissues, single-cell atlases, and genetic screens where DNA methylation cannot be measured directly. Unlike CpG methylation, however, mRNA abundance shifts within hours during acute physiological stress. To test whether current models separate genuine biological age reversal from transient confounders (&Delta;Age_true = 0), I benchmarked 15 transcriptomic clocks across six model classes and two negative-control baselines over 13 open-access human and mouse cohorts (5,423 bulk and single-cell profiles). Non-causal stochastic gene drift matched machine-learning accuracy within single cohorts (r = 0.744) before dropping 90-fold in calibration slope under cross-platform transfer (0.415 to 0.0046). Across eight age-invariant perturbations, 6-hour interferon-&beta; exposure, 24-hour circadian blood-draw timing, and single-cell transcript sparsity induced 10- to 37-year opposite-direction shifts in pretrained clocks. Orthogonalizing clock weights against acute inflammation, proliferation, and leukocyte-lineage subspaces (Decomp-Intrinsic) compressed interferon (&minus;0.0",
+  "doi": "10.5281/zenodo.24889830",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "RTIPPS reproducibility package, version 2: measurement scripts and results",
+  "url": "https://zenodo.org/records/24865273",
+  "published": "2026-12-06",
+  "authors": [
+   "KIZILDAĞ, MEHMET"
+  ],
+  "summary": "Measurement scripts, result files and figure code of a study on hiding the faces of people who have not consented before a camera frame is released to the application that asked for it. The experiments cover pair verification and open-set identification on Labeled Faces in the Wild, the strength of the blur against an attacker with reference images, composite frames with several faces, a comparison of release policies, latency on a CPU, and a comparison of the operator application with the reference pipeline. The archive also holds the source code of the operator application with its automated tests. One command, run_all.py, downloads the images (the figshare copies that scikit-learn uses) and the models (InsightFace, GitHub) and checks them by SHA-256, runs every experiment, builds the application and runs its tests and its release gate, writes the tables and figures, and compares the outcome with the published result files. README.txt lists the script and the result file behind each table, figure and measurement. This version replaces version 1.0.0, whose numbers should not be used any more. CHANGES.txt gives the reasons. The face images and the models are not included; they are ",
+  "doi": "10.5281/zenodo.24865273",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "virtual-chip": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 6,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Post-Quantum Signature Selection for Firmware Authentication Benchmark: Data, Logs and Analysis scripts",
+  "url": "https://zenodo.org/records/24700098",
+  "published": "2026-12-06",
+  "authors": [
+   "Allah Bakhsh, Shahid",
+   "Aljameel, Sumayh S.",
+   "Khan, Fakhri Alam"
+  ],
+  "summary": "Measurements, raw logs, input files, analysis code, figure sources and the Supplementary Material for the article \"Post-Quantum Signature Selection for Firmware Authentication Using Cost Attribution and Uncertainty-Aware Analysis\" (S. A. Bakhsh, S. S. Aljameel, F. A. Khan). Thirty-two classical, post-quantum (ML-DSA, Falcon/FN-DSA, SLH-DSA) and hybrid signature configurations were measured on eight firmware inputs of 512 KiB to 64 MiB through the OpenSSL command-line path (OpenSSL 3.4.1, oqs-provider 0.12.0-dev, liboqs 0.15.0) on an Intel Xeon Silver 4214. The record contains authentication time, peak memory, RAPL package energy, verifier storage, CPU time and hardware performance counters, an independent counter replication run, liboqs in-process timings for 221 schemes, the benchmark shell scripts, and the Python analysis scripts. Running scripts/analysis/run_all.sh regenerates every result file, the data of every article and supplementary table, and every figure from the archived 256-record master dataset, and scripts/analysis/verify_outputs.sh checks every regenerated file against the published SHA-256 checksums. All 256 signatures were independently re-verified with liboqs at ",
+  "doi": "10.5281/zenodo.24700098",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "virtual-chip": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Choosing how to publish a research dataset: evidence from PPDS",
+  "url": "https://zenodo.org/records/24890161",
+  "published": "2026-12-06",
+  "authors": [
+   "BMClab"
+  ],
+  "summary": "A guide, toolkit decision standard and worksheet for choosing file formats, readers and access software when publishing a research dataset that must work from a public repository and from a local download. The plantar pressure dataset (PPDS) serves as a worked case, with its benchmark evidence archived.",
+  "doi": "10.5281/zenodo.24890161",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 8,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Walsh-Hadamard Rearrangement and Weighted Matroid Cogirth Maximization on the Boolean Cube",
+  "url": "https://zenodo.org/records/24890059",
+  "published": "2026-12-06",
+  "authors": [
+   "Towell, Alexander Richard"
+  ],
+  "summary": "Unrefereed working preprint (10 pages) and self-contained reproducible Python verification archive. Given a nonincreasing nonnegative weight vector m = (m_1, ..., m_K) with K = 2^k, we study choosing a bijection phi: [K] -&gt; F_2^k maximizing the minimum hyperplane-complement cut d*(phi) = min_{u != 0} sum_{&lt;u,phi(i)&gt;=1} m_i = (n - max_{u != 0} f_hat(u))/2, equivalently maximizing the weighted cogirth of M(PG(k-1,2)) and (for integer weights) the minimum Hamming distance of a binary linear code with prescribed column multiplicities. We establish six main results: (1) Parseval cut-variance invariance, a sharp half-cut barrier (d* &lt; n/2 whenever ||m||_2^2 &gt; (2/K)n^2), and a Theta(sqrt(K)) anti-Parseval skewness separation from two-sided l_inf Walsh-Hadamard minimizers; (2) a generalized Plotkin-Griesmer subspace upper-bound hierarchy U_sub(m) with Theta(log k) gap on sparse binary step profiles; (3) a sharp universality dichotomy at k = 4 (reverse-lex is universally optimal for k in {1,2,3}, while no universally optimal bijection exists for any k &gt;= 4); (4) strong NP-completeness in explicit dimension K = 2^k via 3-PARTITION using two giant weights; (5) an exact polyn",
+  "doi": "10.5281/zenodo.24890059",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication package: budgeted escalation in a patch-review expert system",
+  "url": "https://zenodo.org/records/24888467",
+  "published": "2026-12-06",
+  "authors": [
+   "Wang, Yinuo"
+  ],
+  "summary": "This replication package accompanies the manuscript \"Budgeted escalation in a patch-review expert system\" (under review). It contains the code and the derived results behind every number in Tables 2&ndash;5 and Figures 2&ndash;3: a five-fold simulation of the allocation rule, a real two-model cascade on the five released APPT folds including a fold-0-only column, a second Defects4J-derived benchmark of 1,571 patches with bug-level bootstrap intervals, a cost-aware-cutoff sensitivity table whose Delta column is an oracle reference, a pilot study whose features are all available before the expensive stage is called, and two figure scripts. It does not contain the manuscript source, the figures' vector files, or the benchmark corpora, which are distributed with the original studies. Scripts hard-code the absolute roots they were run with; point them at your copies. README.md maps each manuscript item to its script and states the one implementation detail that changes numbers: the per-fold orient flag of the released assessor's probability files must be flipped before any cell is compared with Table 3. The record is distributed under CC BY 4.0; the code in scripts/ is additionally avai",
+  "doi": "10.5281/zenodo.24888467",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Learned Warm Start for Phase-Fixed Weighted Gerchberg-Saxton Does Not Beat an Early Phase Freeze: A Measured Negative Result on Holographic Optical Trap Arrays",
+  "url": "https://zenodo.org/records/24889418",
+  "published": "2026-12-06",
+  "authors": [
+   "Santibáñez-Leal, Felipe"
+  ],
+  "summary": "Phase-fixed weighted Gerchberg-Saxton (WGS) is the practical method for large arrays of optical traps, and its cost is the number of iterations before the trap intensities are uniform. We tested whether a permutation-equivariant network of 80 899 parameters that predicts the initial phase of every trap (a learned warm start) lets phase-fixed WGS reach a relative standard deviation of 1 percent in at least two times fewer iterations than a random start on held-out geometries, with the final efficiency within 1 percent. On 66 held-out geometries (60 generated, 6 benchmark; 3 seeds, a budget of 60 iterations) the network start needs a median of 8 iterations (bootstrap 95% interval 7 to 17) against 14 from a random start, a factor of 1.75 (interval 0.85 to 2), below the factor of two required, and the final efficiency differs by 4.3 percent, above the 1 percent allowed. A control with no network (a random start with the same early freeze) needs 7.5 iterations (factor 1.87), so the gain belongs to the freeze index, not the network; the network with the engine's default freeze index needs 14 iterations, as the random start does. In a sweep of the freeze index the median iterations to 1 p",
+  "doi": "10.5281/zenodo.24889418",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 44,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Weighted-Cost Continuation Adds the Efficient Side of the Efficiency-Uniformity Trade-off of Holographic Optical Trap Arrays: Larger Hypervolume on One Lattice, No Better Uniform End, Two Spread Wins and Two Losses on the Ideal Device and Two Losses on the Benchmark's Device at One Second, No Hypervolume Win on the Benchmark",
+  "url": "https://zenodo.org/records/24889366",
+  "published": "2026-12-06",
+  "authors": [
+   "Santibáñez-Leal, Felipe"
+  ],
+  "summary": "Methods that compute the hologram of an optical trap array trade the light in the traps against their uniformity. We compute a curve of this trade-off by continuation: a weight λ combines a normalized squared error of the trap intensities and the normalized light into one loss, conjugate gradients minimize it at increasing weights, and each solution starts the next. On a ten by ten lattice and 8 seeds the curve has a hypervolume of 0.8223 against 0.8104 for the union of the five published points, a paired difference of 0.0119 (95 percent interval 0.0097 to 0.0141) positive in 8 of 8 seeds. The gain lies on the efficient side: with a uniformity floor of 0.9 the difference is 0.0015 (0.0008 to 0.0022), 12.4 percent of the headline. The curve dominates the weighted GS point in 2 and the phase-fixed point in 3 of 8 seeds, and 4 to 7 of its 20 points are dominated by weighted GS iterates. The benchmark's stored curves hold one seed, so all 14 hypervolume cells are ties. At an equal time of 1 s the knee hologram wins on spread in 2 of 7 ideal-device cells (G1 and G5), loses in 2 (G2 and G6a) and ties in 3; on the benchmark's device, not modelled by the method, it wins in 0 of 6, loses in",
+  "doi": "10.5281/zenodo.24889366",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 32,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Flicker-Bounded Phase-Continuous Hologram Sequences for Moving Optical Traps: Smaller Phase Steps and a Higher Transient Minimum on the Acceptance Task than Per-Frame Gerchberg-Saxton and Linear Phase Interpolation in a Simulated Blend Model of the Display, Tied with the Per-Frame Method on Long Lattice Moves",
+  "url": "https://zenodo.org/records/24889337",
+  "published": "2026-12-06",
+  "authors": [
+   "Santibáñez-Leal, Felipe"
+  ],
+  "summary": "Atoms in optical tweezer arrays are rearranged by a sequence of holograms on a spatial light modulator. Published sequences compute every frame by Gerchberg-Saxton iterations started from the previous frame's phase (phase induction) or interpolate the trap phases linearly between two endpoint holograms. We propose a flicker-bounded phase-continuous sequence: every frame is a weighted Gerchberg-Saxton step whose trap phases are locked to a prescribed trajectory, the traps move by equal steps per hologram, and a frame-count equation bounds the shift between frames. On a 4 x 4 lattice with eight traps moved over 13 frames and 6 seeds, the lowest transient intensity of a moving trap in a blend model of the display is 0.967 of its mean, against 0.948 and 0.925 for per-frame Gerchberg-Saxton with phase induction at 5 and 10 iterations per frame and 0.644 for linear phase interpolation; the benchmark rule reads the sequence as better than all three (default chosen after the minimal-jerk measurement). Its largest phase step is 0.086 rad against 0.408 rad for the per-frame sequence. On a sort of 36 traps it is read as better than all three and reaches 0.9 on 6 of 6 seeds; on long lattice mo",
+  "doi": "10.5281/zenodo.24889337",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 26,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Device-Aware Conjugate-Gradient Refinement of Holographic Optical Trap Arrays: Neither the Efficiency-Level Loss nor the Weight Update Improves on the Normalized-Error Loss of Schroff et al., the Safeguard Never Acts, and the Device Model in the Loop Carries the Gain, in Simulation",
+  "url": "https://zenodo.org/records/24889316",
+  "published": "2026-12-06",
+  "authors": [
+   "Santibáñez-Leal, Felipe"
+  ],
+  "summary": "Optical trap arrays are computed on an ideal model of the spatial light modulator (SLM) with phase-fixed weighted Gerchberg-Saxton (WGS), and the device displays something else. Schroff et al. put a pixel-crosstalk model inside a conjugate-gradient minimization of a normalized intensity error. We transpose it to point-trap arrays as a device-aware conjugate-gradient refinement with an efficiency-level loss, an optional weight update and a best-iterate safeguard, and we test whether these elements add anything. Through the same warm start, device model and conjugate gradient, the normalized-error loss of Schroff et al. gives 0.031 percent against 0.030 percent for the efficiency-level loss on a 10 x 10 lattice behind a crosstalk device, and a lower median on the full device (0.222 against 0.242 percent): the efficiency-level loss adds nothing measurable, the safeguard did not act, and the weight update raises the spread 7 times. The gain belongs to the device model: the spread falls from a median of 5.21 percent for phase-fixed WGS to 0.030 percent, a factor of 201.3 (95 percent interval 132.9 to 304.9), and returns to 5.15 percent without the model. On the benchmark's device the ga",
+  "doi": "10.5281/zenodo.24889316",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 88,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DinHot: A Holographic Optical Trap Studio That Compares Hologram Methods at a One-Second Deadline on a Device Model, Where Most Benchmark Cells Tie",
+  "url": "https://zenodo.org/records/24889298",
+  "published": "2026-12-06",
+  "authors": [
+   "Santibáñez-Leal, Felipe"
+  ],
+  "summary": "A phase-only spatial light modulator (SLM) forms thousands of optical traps; the largest published neutral-atom array holds 6,100 atoms with a trap-depth spread of 11.4 percent. DinHot is a studio that runs 24 methods (5 proposed here) on a scalar Fourier model with a device model, over 14 cases and 1404 benchmark rows. The deadline is 1 s; a row over 1.5 times it (2 of 210) is never a best or a win, and a cell is a win only with five seeds on each side, disjoint interquartile ranges and a gap of 0.01 points. On the ideal device the published methods win 1 and the proposed ones 2 of 8 geometries; on a crosstalk device 1 against 2 of 7; the rest tie. Over 9 baked cases phase-fixed weighted Gerchberg-Saxton leaves a median spread of 0.38 percent against 17 percent for plain Gerchberg-Saxton. The device-aware refinement, which stops at a fixed point and returns the same phase with less work, is a negative result against Schroff et al., since the device model carries its wins. The flicker-bounded sequence, which moves the traps by equal steps, keeps a transient minimum of 0.967 (acceptance task, 6 seeds, 95 percent interval 0.960 to 0.974) against 0.948 for per-frame Gerchberg-Saxton a",
+  "doi": "10.5281/zenodo.24889298",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 78,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Global Spiking Event Causality and Systemic Resilience: A Planetary Empirical Monograph on Classical Biophysical and Phase-Encoded Quantum Spiking Networks",
+  "url": "https://zenodo.org/records/24889523",
+  "published": "2026-12-06",
+  "authors": [
+   "HUANG, Wanhong"
+  ],
+  "summary": "Planetary socio-political, atmospheric, solid-Earth, climatic, and commercial systems evolve through intermittent, heavy-tailed cascades of discrete events that propagate across intercontinental distances with heterogeneous transmission latencies, excitable thresholds, fatigue adaptation, and recovery half-lives. Conventional clock-driven linear estimators smooth these impulse shocks onto uniform grids, masking excitable thresholds, asymmetric causal lags, and pervasive shared seasonal confounders. This global empirical monograph establishes, benchmarks, and deploys a unified spiking neural network (SNN) paradigm spanning both classical biophysical dynamics and phase-encoded open-quantum Lindblad jump dynamics across 9.43 million real-world timestamped planetary events (9,431,136 curated records spanning seven global archives) to reconstruct directed event causality, remote intercontinental teleconnections, systemic criticality, and interventional resilience. Across a fifty-six-cell controlled benchmark crossing eight SI-calibrated classical biophysical neuron families against seven temporal event-to-spike encodings under shared seasonal confounding, multiscale Haar wavelet-surpris",
+  "doi": "10.17613/gbbsf-azt42",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "HBB2OBB: Horizontal to Oriented Bounding Box Conversion and Evaluation Tool",
+  "url": "https://zenodo.org/records/24889124",
+  "published": "2026-12-06",
+  "authors": [
+   "Fonod, Robert"
+  ],
+  "summary": "HBB2OBB converts horizontal (axis-aligned) bounding boxes (HBBs) into oriented (rotated) bounding boxes (OBBs) by using existing HBB annotations as prompts for segmentation models from the SAM (Segment Anything Model) family. It targets object detection tasks where objects appear at arbitrary orientations, such as aerial imagery, satellite data, and traffic monitoring, producing oriented boxes that tightly encapsulate non-upright objects without any re-annotation. Beyond conversion, it provides horizontal box detection, evaluation, hyperparameter optimization, an interactive annotation viewer, and annotation format-conversion tools, exposed through both a command-line interface and a Python API. 📖 Documentation: rfonod.github.io/hbb2obb , with a quick start on the bundled sample data, a guide per command, pages on how the conversion works, the confidence score, the metrics and provenance, and a CLI and API reference generated from the code. Why HBB2OBB 🎯 Accurate OBBs from HBBs : prompts SAM-family segmentation models with existing horizontal boxes to fit tight oriented boxes around non-upright objects, with no re-annotation required. 🚗 No HBBs? Detect them : the hbb2obb-detect com",
+  "doi": "10.5281/zenodo.24889124",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 383,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "GeoShift: a four-survey geochemical benchmark for cross-survey evaluation under detection-limit censoring (code)",
+  "url": "https://zenodo.org/records/24888748",
+  "published": "2026-12-06",
+  "authors": [
+   "Sulaiman, Dashti Arif",
+   "Hassen, Shaho Ismael",
+   "Abdulkhader, Serwan Ibrahem"
+  ],
+  "summary": "Evaluation harness, fold assignments, metadata, per-task results and preregistration for GeoShift, a four-survey geochemical benchmark (GEMAS, NGSA, NASGL, Tellus) for cross-survey evaluation under detection-limit censoring. Source survey data are not redistributed; the harness fetches them from their official providers at build time.",
+  "doi": "10.5281/zenodo.24888748",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 9,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Biophysical Spiking Neural Networks for Multi-Domain Global Event Dynamics and Information-Theoretic Causal Reconstruction",
+  "url": "https://zenodo.org/records/24888478",
+  "published": "2026-12-06",
+  "authors": [
+   "HUANG, Wanhong"
+  ],
+  "summary": "Planetary socio-political, geophysical, climatic, and economic systems evolve through irregular, heavy-tailed cascades of discrete occurrences that couple across continental distances with distinct transmission delays, nonlinear excitability thresholds, and recovery half-lives. Clock-driven linear time-series models average impulse volleys into synchronous grids, obscuring activation barriers, refractory fatigue, and asymmetric causal lags while passing shared low-frequency seasonal cycles into spurious zero-lag correlations. This treatise establishes a principled biophysical spiking neural network (SNN) framework for modeling multi-domain global event streams and reconstructing directed event causality, higher-order information decomposition, intercontinental teleconnections, avalanche criticality, counterfactual systemic resilience, and decision-theoretic policy value directly from network spiking dynamics. Grounding event representation in a process-oriented hybrid ontology and in the bifurcation geometry of Class I saddle-node integrators and Class II Andronov&ndash;Hopf resonators, we calibrate eight classical biophysical neuron families in consistent physical units and cross ",
+  "doi": "10.17613/xb7ds-gnf60",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "EBEAC First-Failure Replay Corpora and Analysis Artifacts for Zero-LLM-Cost Event-Driven Tool Failure Memory for Desktop Agents",
+  "url": "https://zenodo.org/records/24883025",
+  "published": "2026-12-06",
+  "authors": [
+   "Weng, Yonggang",
+   "Salim Anor, Farah Akmar",
+   "Yin, Dongwei",
+   "Zhong, Zhenguang",
+   "Chen, Chuntie"
+  ],
+  "summary": "Frozen data package accompanying the manuscript \"Zero-LLM-Cost Event-Driven Tool Failure Memory for Desktop Agents\". This is version 3 of the deposit created for the first submission. It supersedes version 2 (git tag paper-ebeac-eval-v2, commit 0175bc4b), which remains resolvable through its own version DOI; the concept DOI is unchanged. What changed in v3. The evaluation corpora are rebuilt from the tool-call audit log as the single source of truth by code/export_first_failure_replay.py, replaying the shipped capture semantics of experience_recorder.py (_MIN_FAILURES_BEFORE_SUCCESS=2, _TIME_WINDOW_SECONDS=300, _MAX_TRACKED_FAILURES=10, _ARG_VALUE_MAX_CHARS=100, _MAX_DIFF_FIELDS=8; tracker key (session_id, tool_name, action_name)). This yields Corpus A (2026-05-30 to 2026-08-08): 159 episodes / 92 sessions / 19 tools / 16,032 audit rows, and Corpus B (2026-08-08 to 2026-12-06): 423 episodes / 294 sessions / 29 tools / 52,654 audit rows, including 16 tools and 40 events absent from the training window. Every query field is by construction taken from the first failure row; the exporter ends with a provenance lint that re-derives those fields from the audit rows, exits non-zero on any",
+  "doi": "10.5281/zenodo.24883025",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 7,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "miRNA target-site perturbation benchmark",
+  "url": "https://zenodo.org/records/24887519",
+  "published": "2026-12-06",
+  "authors": [
+   "Hu, Yihang",
+   "Liao, Caizhi"
+  ],
+  "summary": "Adds the post hoc pairing-loss reference for Task 1, the protocol-fixed revision analyses (effect detection; Hall check of the pairing-loss reference; protocol and hashes in revision_analyses/), a post hoc seed-class check of effect detection, and the current paper title and authors. No number from v1.0.0 changed. Run python3 scripts/revision_analyses.py to reproduce the added analyses.",
+  "doi": "10.5281/zenodo.24887519",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 1,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Visual Simulation of Case-Level T-DiSO Clinical Radiology Triage: Augmenting Specialist Cognitive Focus and Accelerating Critical Pneumonia Turnaround Time",
+  "url": "https://zenodo.org/records/24887084",
+  "published": "2026-12-06",
+  "authors": [
+   "TURHAN, Kemal"
+  ],
+  "summary": "COMPANION 60 FPS VISUAL SIMULATION | T-DiSO PREPRINT SERIES PART 4 Bu 60 FPS y&uuml;ksek &ccedil;&ouml;z&uuml;n&uuml;rl&uuml;kl&uuml; g&ouml;rsel sim&uuml;lasyon, Turhan Directional Sparse Optimization (T-DiSO) algoritmasının sinir ağı optimize edicisinden hasta d&uuml;zeyinde klinik radyoloji triyaj mimarisine d&ouml;n&uuml;şt&uuml;r&uuml;lmesini g&ouml;stermekte olup, Preprint Serisi B&ouml;l&uuml;m 4 ( https://doi.org/10.5281/zenodo.24886865 ) ile eşlikli olarak hazırlanmıştır. RSNA Pn&ouml;moni Tespit Yarışması kohortundan (\\(N = 1,998\\) hasta, StratifiedGroupKFold ile \\(4 \\times 500\\) alt gruba b&ouml;l&uuml;nm&uuml;ş) elde edilen ger&ccedil;ek ampirik kayıp gradyanlarına dayanan animasyon; hasta d&uuml;zeyinde gradyan akışını, T-DiSO uzman &ccedil;alışma alanını (%78.28 normal &ccedil;alışmayı otonom temizleme, uzman odaklanmasını kritik vakalara y&ouml;nlendirme), standart FIFO kuyruğu karşılaştırmasını ve logaritmik &ouml;l&ccedil;ekleme ile kritik sonu&ccedil;lanma s&uuml;resinde (%-41.58) sağlanan iyileşmeyi eş zamanlı olarak g&ouml;rselleştirir. İlişkili Yayınlar ve Seri: Ana Klinik Preprint (B&ouml;l&uuml;m 4, v2): https://doi.org/10.5281/zenodo.24886865 B&ouml;l&uuml;m",
+  "doi": "10.5281/zenodo.24887084",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "video",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Four Decades of Stock Price Prediction: Reproducibility Materials and Supplementary Data",
+  "url": "https://zenodo.org/records/24886937",
+  "published": "2026-12-06",
+  "authors": [
+   "Singh, Harmanjeet",
+   "Singh, Supreet",
+   "Kumar, Tarun",
+   "Kumar, Amit",
+   "Chauhan, S.P.S",
+   "Verma, Abhishek S.",
+   "Salgotra, Rohit"
+  ],
+  "summary": "Version 3.0.0 &mdash; Revision-I Reproducibility Extension This version adds a derived-data reproducibility layer supporting the revised manuscript, Four Decades of Stock Price Prediction: A Bibliometric, Thematic, and Systematic Review of Computational Intelligence Approaches . All 23 historical files from version 2.0.0 are preserved unchanged. The additional archive, ARCO_RevisionI_v3_Additional_Reproducibility.zip, includes: Four-state methodological assessments covering 4,750 study&ndash;dimension positions across 475 provisional candidate studies. Initial and repeat coding assessments covering 1,386 paired positions across 99 studies and 14 methodological dimensions. Dimension-specific agreement statistics and stratified bootstrap analyses. A held-out application-area classification assessment involving 120 records from a 4,814-record eligible population. Reconciled validation-design and preprocessing-boundary classifications. Multi-axis computational-method component analyses. Targeted evidence concerning explainability, predictive uncertainty and benchmark reporting. Executable Python scripts, reference results, updated figures, data dictionaries and reproduction instruction",
+  "doi": "10.5281/zenodo.24886937",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 56,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sign-aware directional gradient sparsification enables safe autonomous triage and reduces radiologist workload in clinical chest radiography",
+  "url": "https://zenodo.org/records/24886865",
+  "published": "2026-12-06",
+  "authors": [
+   "TURHAN, Kemal"
+  ],
+  "summary": "PREPRINT SERIES PART 4 | CLINICAL PROOF-OF-CONCEPT &amp; RADIOLOGY TRIAGE High-volume diagnostic radiology workflows face critical bottlenecks due to manual review of predominantly normal chest radiographs, delaying turnaround times (TAT) for acute pathologies such as pneumonia. In this fourth companion study of the Turhan Directional Sparse Optimization (T-DiSO) series, we translate sign-aware dual-tail gradient sparsification from a neural network parameter optimizer into a patient-level clinical triage framework. Using real diagnostic loss gradients extracted from a calibrated DenseNet-121 backbone on the RSNA Pneumonia Detection Challenge cohort (N = 1,998 unique patients partitioned via zero-data-leakage StratifiedGroupKFold into 4 &times; 500 subgroups), T-DiSO partitions cases into three operational queues using locked calibration thresholds (\\(\\tau_{\\text{neg}} = 49.6446\\), \\(\\tau_{\\text{pos}} = 58.0981\\)): Autonomous Reporting Queue (I⁻): Safely auto-reports high-confidence normal studies, achieving a mean radiologist workload reduction of 78.30% across unseen validation subgroups (78.28% overall; 1,564/1,998 studies). Dead-Zone Expert Queue: Routes ambiguous borderline ca",
+  "doi": "10.5281/zenodo.24886865",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Bilateral structural matching reduces chimeric fold communities in pathogen secretomes (Atlas, Validated CLI, and Reproducible Release)",
+  "url": "https://zenodo.org/records/24886775",
+  "published": "2026-12-06",
+  "authors": [
+   "Ahn, Ezekiel",
+   "Baek, Insuck",
+   "Kim, Moon S.",
+   "Meinhardt, Lyndel W.",
+   "Magill, Clint"
+  ],
+  "summary": "v1.0.0 — Archival Release ( eLife Tools and Resources) Official archival release accompanying the manuscript: Bilateral structural matching reduces chimeric fold communities in pathogen secretomes Ezekiel Ahn, Insuck Baek, Moon S. Kim, Lyndel W. Meinhardt, and Clint Magill Contents 32-species fungal secretome structural atlas ( 11,875 mature SSPs; 2,520 AlphaFold v6 representatives) and 10-genus external evaluation benchmark ( 1,445 mature queries across seven fungal classes, one saprotroph, and two oomycete outgroups). Validated PDB/mmCIF query CLI ( code/query_suss_atlas.py ) with bundled reference databases ( atlas_ref/ ), strict residue-by-residue FASTA–structure validation, and decoupled fold-support vs. reference-purity outputs. Canonical unified graph builder ( code/suss_graph_builder.py ) and unmodified official TMalign.cpp (20220412) scorer ( code/third_party/TMalign.cpp ). Complete 6-species whole-transcriptome benchmark ledgers ( 479,472 replicate-level expression rows across 45 samples, strict RBH pair ledgers, and accession-first cross-phylum structural counterpart witness ledgers). Offline verification suite : run_all.py ( requirements_replay.txt ), 42 automated unit,",
+  "doi": "10.5281/zenodo.24886775",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ }
+]
