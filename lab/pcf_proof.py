@@ -172,7 +172,13 @@ def verify_solution_symbolic(a, b, sol) -> bool:
         return r * H.subs(n, n - m)
 
     expr = D_over(0) - _sp_poly(a, n) * D_over(1) - _sp_poly(b, n) * D_over(2)
-    return sp.simplify(sp.expand(sp.expand_func(expr))) == 0
+    if sp.simplify(sp.expand(sp.expand_func(expr))) != 0:
+        return False
+    # başlangıç koşulları: rekürans yalnız biçimi doğrular; D_0, D_1 = α·p + β·q tam olarak tutmalı
+    # (aksi halde yanlış β ile de "doğrulandı" denirdi — 2026-12-07 negatif testle bulundu)
+    P, Q = seqs(a, b, 1)
+    return all(Fraction(sol["z"]) ** k * _shifts_fact(sol["shifts"], k) * _poly(sol["H"], k)
+               == sol["alpha"] * P[k] + sol["beta"] * Q[k] for k in (0, 1))
 
 
 def nonvanishing(sol) -> bool:
@@ -203,14 +209,36 @@ def euler_series(a, b, sol, terms: int = 400, dps: int = 80):
 
     S = mp.mpf(1) / D(0)  # q_0 = 1
     prod = mp.mpf(1)
+    t_prev = t = mp.mpf(0)
+    k = 0
     for k in range(1, terms + 1):
         prod *= -sum(mp.mpf(Fraction(x).numerator) / Fraction(x).denominator * k ** i for i, x in enumerate(b))
-        t = prod / (D(k) * D(k - 1))
+        t_prev, t = t, prod / (D(k) * D(k - 1))
         S += t
         if t != 0 and abs(t) < mp.mpf(10) ** (-dps - 5):
             break
     beta = mp.mpf(sol["beta"].numerator) / sol["beta"].denominator
-    return S, (1 / S - beta)
+    v = 1 / S - beta
+    # kuyruk tahmini → v'nin güvenilir basamak sayısı (sezgisel; terim davranışı son iki terimden)
+    tail = _tail_estimate(abs(t), abs(t_prev), k, mp)
+    v_err = tail / (S * S) if S != 0 else mp.inf  # d(1/S) = −dS/S²
+    digits = dps if v_err == 0 else max(0, min(dps, int(-mp.log10(v_err / max(abs(v), mp.mpf(1))))))
+    return S, v, digits
+
+
+def _tail_estimate(t, t_prev, k, mp):
+    """Σ_{j>k} |t_j| için kaba üst tahmin: geometrik ya da cebirsel (t_k ~ k^(−p)) azalma varsayımı."""
+    if t == 0:
+        return mp.mpf(0)
+    if t_prev == 0 or k < 2:
+        return mp.inf
+    r = t / t_prev
+    if r < mp.mpf("0.98"):
+        return t * r / (1 - r) * 2  # geometrik/faktöriyel; ×2 güvenlik payı
+    p = -mp.log(r) / mp.log(mp.mpf(k) / (k - 1))  # cebirsel üs tahmini
+    if p <= mp.mpf("1.05"):
+        return mp.inf
+    return t * k / (p - 1) * 2
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -384,12 +412,31 @@ def rational_series_closed_form(a, b, sol, w: dict | None = None):
         total += wv * F.subs(n, 1)
     P, Q = seqs(a, b, 0)
     D0 = sol["alpha"] * P[0] + sol["beta"] * Q[0]
-    S = sp.Rational((Q[0] / D0).numerator, (Q[0] / D0).denominator) + total
+    S0 = sp.Rational((Q[0] / D0).numerator, (Q[0] / D0).denominator)
+    S = S0 + total
     S = sp.simplify(S)
     beta = sp.Rational(sol["beta"].numerator, sol["beta"].denominator)
     alpha = sp.Rational(sol["alpha"].numerator, sol["alpha"].denominator)
     v = sp.simplify((1 / S - beta) / alpha)
-    return {"w": str(wv), "S": str(S), "value": str(v), "_v": v}
+    return {"w": str(wv), "S": str(S), "value": str(v), "_v": v, "_r": r, "_wv": wv, "_S0": S0}
+
+
+def _accelerated_value(rs, sol, dps: int = 70):
+    """Σ wⁿ r(n) için mpmath nsum (Richardson / Euler–Maclaurin) ile bağımsız yüksek hassasiyetli değer."""
+    import mpmath as mp
+    sp, n = _sym()
+    try:
+        mp.mp.dps = dps + 10
+        f = sp.lambdify(n, rs["_wv"] ** n * rs["_r"], modules="mpmath")
+        S0 = rs["_S0"]
+        S = mp.mpf(S0.p) / S0.q + mp.nsum(f, [1, mp.inf])
+        beta = mp.mpf(sol["beta"].numerator) / sol["beta"].denominator
+        alpha = mp.mpf(sol["alpha"].numerator) / sol["alpha"].denominator
+        return (1 / S - beta) / alpha
+    except Exception:  # noqa: BLE001 — sağlama başarısızsa yalnız None
+        return None
+    finally:
+        mp.mp.dps = dps
 
 
 def _fmt_poly(c) -> str:
@@ -428,8 +475,9 @@ def prove(a, b) -> dict:
     if not out["euler_type"]:
         out.update(status="faktöriyel çözüm doğrulanamadı", evidence_class=None)
         return out
-    S, v = euler_series(a, b, sol)
+    S, v, v_digits = euler_series(a, b, sol)
     out["series_value"] = str(v)[:60]
+    out["series_reliable_digits"] = v_digits
     cf = find_exp_closed_form(a, b, sol)
     if cf is None:
         rs = rational_series_closed_form(a, b, sol)
@@ -438,9 +486,16 @@ def prove(a, b) -> dict:
             mp.mp.dps = 70
             exact = mp.mpf(str(rs["_v"].evalf(75)))
             digits = int(-mp.log10(abs(exact - v) + mp.mpf(10) ** -69))
+            acc = _accelerated_value(rs, sol)
+            acc_digits = int(-mp.log10(abs(exact - acc) + mp.mpf(10) ** -69)) if acc is not None else None
+            need = min(50, v_digits - 2)
             out["closed_form"] = {"series": f"Σ_(n≥1) ({rs['w']})ⁿ·r(n), r rasyonel → kısmi kesirler",
-                                  "S": rs["S"], "value": rs["value"], "agrees_with_series_digits": digits}
-            if digits >= 50:
+                                  "S": rs["S"], "value": rs["value"], "agrees_with_series_digits": digits,
+                                  "required_digits": need, "agrees_with_accelerated_sum_digits": acc_digits}
+            # Kapalı form sembolik (kısmi kesir); sayısal karşılaştırma yalnız sağlama. Doğrudan toplam yavaş
+            # yakınsıyorsa (ör. terimler ~n⁻¹³) eşik güvenilir basamağa indirilir ve ivmelendirilmiş toplam da istenir.
+            if (need >= 20 and digits >= need and (need >= 50 or (acc_digits or 0) >= 50)) or \
+                    (digits >= 50):
                 out.update(status="ispatlandı (Euler tipi: rasyonel terimli seri → ζ/polilog)",
                            evidence_class="A (bilgisayar cebiriyle doğrulanmış özdeşlik + kısmi kesir toplamı)")
                 return out
@@ -469,3 +524,41 @@ def prove(a, b) -> dict:
         out.update(status="kapalı form adayı bulundu ama tümevarım doğrulanamadı",
                    evidence_class="A (kesir = seri özdeşliği); seri → sabit eşitliği C (sayısal)")
     return out
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# toplu kullanım (CLI `conjectures check`)
+
+PROOF_KEYS = ("status", "evidence_class", "euler_type", "series_reliable_digits", "factorial_solution", "closed_form")
+
+
+def is_proved(proof: dict | None) -> bool:
+    return bool(proof) and str(proof.get("status", "")).startswith("ispatlandı")
+
+
+def annotate_proofs(conjectures: list[dict], cache: dict | None = None) -> dict:
+    """Her formüle `proof` alanı ekler (aynı (a, b) bir kez ispatlanır); özet döndürür."""
+    cache = {} if cache is None else cache
+    summ = {"checked": 0, "proved": 0, "euler_type": 0, "no_factorial_solution": 0, "series_only": 0}
+    for c in conjectures:
+        k = (tuple(str(x) for x in c["a"]), tuple(str(x) for x in c["b"]))
+        if k not in cache:
+            try:
+                r = prove(c["a"], c["b"])
+            except Exception as e:  # noqa: BLE001 — tek formülün hatası tüm kontrolü durdurmaz
+                r = {"status": f"ispat aracı hata verdi: {type(e).__name__}", "evidence_class": None, "euler_type": False}
+            cache[k] = {x: r[x] for x in PROOF_KEYS if x in r}
+        c["proof"] = cache[k]
+        summ["checked"] += 1
+        summ["proved"] += is_proved(c["proof"])
+        summ["euler_type"] += bool(c["proof"].get("euler_type"))
+        summ["no_factorial_solution"] += c["proof"]["status"] == "faktöriyel çözüm bulunamadı"
+        summ["series_only"] += c["proof"]["status"].startswith("kesir = hipergeometrik seri")
+    return summ
+
+
+def is_open_candidate(c: dict) -> bool:
+    """Sözlükte yok, klasik değil ve Euler tipi olarak ispatlanmamış formül (yenilik hâlâ E)."""
+    return (not (c.get("literature") or {}).get("status", "").startswith("bilinen")
+            and not c.get("novelty", "").startswith(("büyük olasılıkla", "bilinen formun"))
+            and not (is_proved(c.get("proof")) and (c.get("proof") or {}).get("euler_type")))

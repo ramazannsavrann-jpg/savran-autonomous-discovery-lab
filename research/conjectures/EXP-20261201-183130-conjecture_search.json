@@ -56,6 +56,13 @@
   "known_in_dictionary": 0,
   "entries": 1669
  },
+ "proof_check": {
+  "checked": 0,
+  "proved": 0,
+  "euler_type": 0,
+  "no_factorial_solution": 0,
+  "series_only": 0
+ },
  "conjectures": [],
- "evidence_class": "C (sayısal); yenilik: sözlükte yok ≠ yeni (E)"
+ "evidence_class": "C (sayısal); 'proof' alanı ispatlandı ise A (Euler tipi: yeni değil); yenilik: sözlükte yok ≠ yeni (E)"
 }

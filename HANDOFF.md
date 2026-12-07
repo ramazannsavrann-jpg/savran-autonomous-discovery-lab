@@ -246,7 +246,7 @@ Sahip B, C, A'yı tekrar istedi: üçü de 2026-12-01'de bitmişti, bugün doğr
   64/v = 64ζ(5) + 176ζ(3) − 273 (bilinen RM formülü). Ama durum "sayısal tutmadı" yazıyor: **hata değil**, kontrol
   serisi 400 terimde yalnız ~30 basamak doğru (terimler ~n⁻¹³).
 
-**Yarım kalan (yeni hesap buradan devam etsin):**
+**Yarım kalan → 2026-12-07 tamamlandı (aşağıdaki bölüm).** Eski liste kayıt için:
 1. `euler_series`: hata tahmini döndür (|son terim|·k); `prove` içindeki 50 basamak eşiğini min(50, güvenilir basamak − 2)
    yap (ya da ζ(5) için daha çok terim/Richardson). Sonra RM ζ(5) formülü "ispatlandı" olmalı.
 2. `tests/test_pcf_proof.py` yaz: iki e-adayı ispatlanır; ln2 formülü; bozulmuş H / μ ile sembolik kontrol **düşmeli**
@@ -257,7 +257,29 @@ Sahip B, C, A'yı tekrar istedi: üçü de 2026-12-01'de bitmişti, bugün doğr
 5. Ardından C devamı (madde 3 aşağıda): `text_check` tabanlı boşluk geriye dönük testi (H-C1).
 Not: `requirements.txt`'e `sympy` eklendi (ücretsiz; CI'da kuruluyor mu kontrol et).
 
+## 2026-12-07 — PCF otomatik ispatı tamamlandı (haftalık otonom oturum, dal `claude/pcf-ispat-tamamla`)
+
+12-03'teki yarım işin 1–4. maddeleri bitti. Doğrulama: `python -m pytest -q` → 240 passed · `security_check.py` temiz.
+- `euler_series` artık güvenilir basamak tahmini döndürür (kuyruk: geometrik ya da cebirsel azalma, ×2 pay). Rasyonel seri
+  kapalı formunda eşik = min(50, güvenilir − 2) + mpmath `nsum` ile bağımsız ivmelendirilmiş toplam (≥ 50 basamak şart).
+  RM ζ(5) formülü: güvenilir 31, doğrudan uyum 30, ivmelendirilmiş uyum 68 → **ispatlandı (A, bilinen formül)**.
+- **Hata bulundu ve düzeltildi:** `verify_solution_symbolic` başlangıç koşullarını denetlemiyordu (β bozulsa da geçiyordu).
+  Negatif test yakaladı; D₀, D₁ tam aritmetik kontrolü eklendi. Kayıtlı sonuçlar değişmedi.
+- `tests/test_pcf_proof.py` (13 test): iki e-adayı, ln 2, RM ζ(5), Apéry → "faktöriyel çözüm yok", bozulmuş H/β/μ/ν düşer,
+  kuyruk tahmini, toplu işaretleme.
+- CLI: `conjectures check` her formüle `proof` yazar (`--no-proof` ile atlanır); belge başına `proof_check` özeti.
+  `research/conjectures/*.json` yeniden üretildi. Panel (Keşif → Formül) "ispatlı" sütunu ve "Sözlükte yok ama ispatlı"
+  bölümü; rapor tablosunda "İspatlı (Euler tipi, A)" sütunu. Euler tipi ispatlanan formül artık "aday" sayılmaz.
+- Gerçek sonuç (102 benzersiz formül, ~80 sn): 56 ispatlandı, 3 yalnız kesir = seri, 41 faktöriyel çözüm yok, 2 doğrulanamadı.
+  **Açık aday 0.** 12-01'deki iki "sözlükte yok" aday Euler tipi (A, yenilik yok). Not: ikinci adayın değeri e² − 1'dir
+  (ANALIZ dosyasında "1 − e²" yazımı hatalıydı, düzeltildi). Bu bir keşif değil, otomatik ispat süzgecinin doğrulanmasıdır.
+- sympy CI'da `requirements-dev.txt → requirements.txt` üzerinden kuruluyor; weekly-report de kuruyor.
+
 ## Sıradaki işler (sırayla)
+0. **Sıradaki iş (2026-12-07 sonrası):** C devamı (b) — `text_check` tabanlı boşluk geriye dönük testi (H-C1): kesim ≤2018
+   metin düzeyi boşluk, 2019–2025 büyüme; eşleştirilmiş tabana göre p < 0,01 değilse "öngörü" denmez. OpenAlex anahtarı
+   Actions'ta; istek sayısı tahmini PR açıklamasına yazılsın (günlük $1 sınırı). Ardından B devamı H-B1 (Bauer–Muir /
+   Richardson ile yavaş kesirler → Γ(1/4), Γ(1/3)); ispat süzgeci yeni adaylara otomatik uygulanır.
 1. ✓ **Panel yayında (2026-12-01 19:28 UTC):** sahip Pages kaynağını "GitHub Actions" yaptı; `pages` çalışması
    46726526438 başarılı, https://ramazannsavrann-jpg.github.io/savran-autonomous-discovery-lab/ 200 döndü.
 2. **Denetim yarışmaları:** `research/contests/latest.json`'a bak; uygunluk puanı > 1 olan yarışma varsa kapsamı oku,

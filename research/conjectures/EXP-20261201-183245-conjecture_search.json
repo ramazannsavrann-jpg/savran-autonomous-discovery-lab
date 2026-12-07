@@ -56,6 +56,13 @@
   "known_in_dictionary": 3,
   "entries": 1669
  },
+ "proof_check": {
+  "checked": 3,
+  "proved": 0,
+  "euler_type": 0,
+  "no_factorial_solution": 3,
+  "series_only": 0
+ },
  "conjectures": [
   {
    "formula": "a(n) = 1 + 5n + 9n² + 6n³,  b(n) = -1n⁶",
@@ -92,6 +99,11 @@
       "shift": 0
      }
     ]
+   },
+   "proof": {
+    "status": "faktöriyel çözüm bulunamadı",
+    "evidence_class": null,
+    "euler_type": false
    }
   },
   {
@@ -129,6 +141,11 @@
       "shift": 0
      }
     ]
+   },
+   "proof": {
+    "status": "faktöriyel çözüm bulunamadı",
+    "evidence_class": null,
+    "euler_type": false
    }
   },
   {
@@ -173,8 +190,13 @@
       "shift": 0
      }
     ]
+   },
+   "proof": {
+    "status": "faktöriyel çözüm bulunamadı",
+    "evidence_class": null,
+    "euler_type": false
    }
   }
  ],
- "evidence_class": "C (sayısal); yenilik: sözlükte yok ≠ yeni (E)"
+ "evidence_class": "C (sayısal); 'proof' alanı ispatlandı ise A (Euler tipi: yeni değil); yenilik: sözlükte yok ≠ yeni (E)"
 }

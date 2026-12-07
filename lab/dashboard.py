@@ -94,20 +94,36 @@ def _gaps(root: Path) -> dict:
 def _formulas(root: Path) -> dict:
     d = root / "research" / "conjectures"
     docs = [x for x in (_json(p) for p in sorted(d.glob("EXP-*.json"))) if x] if d.exists() else []
-    profiles, cands, known = [], [], 0
+    from lab import pcf_proof
+    profiles, cands, known, proved_cands = [], [], 0, []
     for doc in docs:
         conj = doc.get("conjectures") or []
         lit = doc.get("literature_check") or {}
-        unk = [c for c in conj if not (c.get("literature") or {}).get("status", "").startswith("bilinen")
-               and not c.get("novelty", "").startswith(("büyük olasılıkla", "bilinen formun"))]
+        pc = doc.get("proof_check") or {}
+        unk = [c for c in conj if pcf_proof.is_open_candidate(c)]
         known += lit.get("known_in_dictionary", 0)
         profiles.append({"id": doc.get("experiment_id"), "profile": doc.get("profile"), "status": doc.get("status"),
                          "scanned": (doc.get("metrics") or {}).get("pcfs_scanned"), "formulas": len(conj),
-                         "in_dictionary": lit.get("known_in_dictionary"), "unknown": len(unk)})
+                         "in_dictionary": lit.get("known_in_dictionary"), "proved": pc.get("proved"),
+                         "unknown": len(unk)})
         for c in unk:
+            pr = c.get("proof") or {}
             cands.append({"formula": c.get("formula"), "value": c.get("value"), "digits": c.get("digits_matched"),
-                          "experiment": doc.get("experiment_id"), "evidence_class": "C (sayısal), yenilik E"})
-    return {"profiles": profiles, "candidates": cands[:20], "known_in_dictionary": known}
+                          "experiment": doc.get("experiment_id"), "proof": pr.get("status"),
+                          "evidence_class": "C (sayısal), yenilik E"})
+        for c in conj:  # sözlükte olmayıp Euler tipi ispatlananlar: A, yeni değil
+            pr = c.get("proof") or {}
+            if (not (c.get("literature") or {}).get("status", "").startswith("bilinen")
+                    and pcf_proof.is_proved(pr) and pr.get("euler_type")):
+                proved_cands.append({"formula": c.get("formula"), "value": (pr.get("closed_form") or {}).get("value"),
+                                     "proof": pr.get("status"), "evidence_class": "A (ispatlı), yenilik yok"})
+    seen, uniq = set(), []
+    for x in proved_cands:
+        if x["formula"] not in seen:
+            seen.add(x["formula"])
+            uniq.append(x)
+    return {"profiles": profiles, "candidates": cands[:20], "proved_not_in_dictionary": uniq[:20],
+            "known_in_dictionary": known}
 
 
 def _experiments(root: Path) -> list[dict]:

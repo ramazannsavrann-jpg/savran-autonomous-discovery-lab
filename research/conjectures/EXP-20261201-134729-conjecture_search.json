@@ -33,6 +33,13 @@
   "known_in_dictionary": 8,
   "entries": 1669
  },
+ "proof_check": {
+  "checked": 8,
+  "proved": 4,
+  "euler_type": 4,
+  "no_factorial_solution": 4,
+  "series_only": 0
+ },
  "conjectures": [
   {
    "formula": "a(n) = 1 + 2n,  b(n) = n²",
@@ -73,13 +80,22 @@
       "shift": 0
      },
      {
-      "value": "Pi",
-      "A": "2*n+1",
-      "B": "(n+1)^2",
-      "params": {},
-      "shift": 1
+      "value": "(a,c,z)->c*F21(a,a-1/2,c,z)/F21(a,a+1/2,c+1,z)",
+      "A": "2*(n+c)",
+      "B": "-z*(n+2*a)*(n+2*(c-a)+1)",
+      "params": {
+       "a": "0",
+       "c": "-1/2",
+       "z": "-1"
+      },
+      "shift": 0
      }
     ]
+   },
+   "proof": {
+    "status": "faktöriyel çözüm bulunamadı",
+    "evidence_class": null,
+    "euler_type": false
    }
   },
   {
@@ -142,6 +158,25 @@
       "shift": -3
      }
     ]
+   },
+   "proof": {
+    "status": "ispatlandı (Euler tipi: rasyonel terimli seri → ζ/polilog)",
+    "evidence_class": "A (bilgisayar cebiriyle doğrulanmış özdeşlik + kısmi kesir toplamı)",
+    "euler_type": true,
+    "series_reliable_digits": 80,
+    "factorial_solution": {
+     "D_n": "p_n + (0)·q_n = (2)ⁿ·n!·(2·n + 2)",
+     "symbolic_check": true,
+     "H_nonzero_for_n_ge_0": true
+    },
+    "closed_form": {
+     "series": "Σ_(n≥1) (1/2)ⁿ·r(n), r rasyonel → kısmi kesirler",
+     "S": "polylog(1, 1/2)",
+     "value": "1/polylog(1, 1/2)",
+     "agrees_with_series_digits": 68,
+     "required_digits": 50,
+     "agrees_with_accelerated_sum_digits": 68
+    }
    }
   },
   {
@@ -195,6 +230,11 @@
       "shift": 0
      }
     ]
+   },
+   "proof": {
+    "status": "faktöriyel çözüm bulunamadı",
+    "evidence_class": null,
+    "euler_type": false
    }
   },
   {
@@ -255,6 +295,25 @@
       "shift": -2
      }
     ]
+   },
+   "proof": {
+    "status": "ispatlandı (Euler tipi: rasyonel terimli seri → ζ/polilog)",
+    "evidence_class": "A (bilgisayar cebiriyle doğrulanmış özdeşlik + kısmi kesir toplamı)",
+    "euler_type": true,
+    "series_reliable_digits": 80,
+    "factorial_solution": {
+     "D_n": "p_n + (0)·q_n = (2)ⁿ·n!·(n^2 + 4·n + 3)",
+     "symbolic_check": true,
+     "H_nonzero_for_n_ge_0": true
+    },
+    "closed_form": {
+     "series": "Σ_(n≥1) (1/2)ⁿ·r(n), r rasyonel → kısmi kesirler",
+     "S": "-1 + 2*polylog(1, 1/2)",
+     "value": "1/(-1 + 2*polylog(1, 1/2))",
+     "agrees_with_series_digits": 68,
+     "required_digits": 50,
+     "agrees_with_accelerated_sum_digits": 68
+    }
    }
   },
   {
@@ -288,6 +347,11 @@
       "shift": 0
      }
     ]
+   },
+   "proof": {
+    "status": "faktöriyel çözüm bulunamadı",
+    "evidence_class": null,
+    "euler_type": false
    }
   },
   {
@@ -335,6 +399,11 @@
       "shift": 0
      }
     ]
+   },
+   "proof": {
+    "status": "faktöriyel çözüm bulunamadı",
+    "evidence_class": null,
+    "euler_type": false
    }
   },
   {
@@ -397,6 +466,25 @@
       "shift": -3
      }
     ]
+   },
+   "proof": {
+    "status": "ispatlandı (Euler tipi: rasyonel terimli seri → ζ/polilog)",
+    "evidence_class": "A (bilgisayar cebiriyle doğrulanmış özdeşlik + kısmi kesir toplamı)",
+    "euler_type": true,
+    "series_reliable_digits": 72,
+    "factorial_solution": {
+     "D_n": "p_n + (0)·q_n = (3)ⁿ·n!·(3·n + 3)",
+     "symbolic_check": true,
+     "H_nonzero_for_n_ge_0": true
+    },
+    "closed_form": {
+     "series": "Σ_(n≥1) (2/3)ⁿ·r(n), r rasyonel → kısmi kesirler",
+     "S": "polylog(1, 2/3)/2",
+     "value": "2/polylog(1, 2/3)",
+     "agrees_with_series_digits": 68,
+     "required_digits": 50,
+     "agrees_with_accelerated_sum_digits": 68
+    }
    }
   },
   {
@@ -459,8 +547,27 @@
       "shift": -2
      }
     ]
+   },
+   "proof": {
+    "status": "ispatlandı (Euler tipi: rasyonel terimli seri → ζ/polilog)",
+    "evidence_class": "A (bilgisayar cebiriyle doğrulanmış özdeşlik + kısmi kesir toplamı)",
+    "euler_type": true,
+    "series_reliable_digits": 76,
+    "factorial_solution": {
+     "D_n": "p_n + (0)·q_n = (3)ⁿ·n!·(n^2 + 5·n + 4)",
+     "symbolic_check": true,
+     "H_nonzero_for_n_ge_0": true
+    },
+    "closed_form": {
+     "series": "Σ_(n≥1) (2/3)ⁿ·r(n), r rasyonel → kısmi kesirler",
+     "S": "-1/2 + 3*polylog(1, 2/3)/4",
+     "value": "4/(-2 + 3*polylog(1, 2/3))",
+     "agrees_with_series_digits": 68,
+     "required_digits": 50,
+     "agrees_with_accelerated_sum_digits": 68
+    }
    }
   }
  ],
- "evidence_class": "C (sayısal); yenilik: sözlükte yok ≠ yeni (E)"
+ "evidence_class": "C (sayısal); 'proof' alanı ispatlandı ise A (Euler tipi: yeni değil); yenilik: sözlükte yok ≠ yeni (E)"
 }

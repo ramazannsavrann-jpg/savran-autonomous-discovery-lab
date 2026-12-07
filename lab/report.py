@@ -266,15 +266,17 @@ def render(lab: Lab, c: dict, top: int = 10) -> str:
     docs = c.get("conjecture_docs") or []
     if docs:
         L += ["**Formül avı profilleri ve literatür kontrolü** (Cohen 2026 PCF sözlüğü; \"sözlükte yok\" yenilik kanıtı değildir)", "",
-              "| Profil | Durum | Taranan | Formül | Sözlükte | Aday (bilinmeyen) |", "|---|---|---|---|---|---|"]
+              "| Profil | Durum | Taranan | Formül | Sözlükte | İspatlı (Euler tipi, A) | Aday (bilinmeyen) |",
+              "|---|---|---|---|---|---|---|"]
         cands = []
+        from lab import pcf_proof
         for d in docs:
             conj_l = d.get("conjectures") or []
-            unk = [x for x in conj_l if not (x.get("literature") or {}).get("status", "").startswith("bilinen")
-                   and not x.get("novelty", "").startswith(("büyük olasılıkla", "bilinen formun"))]
+            unk = [x for x in conj_l if pcf_proof.is_open_candidate(x)]
             cands += unk
             L.append(f"| {d.get('profile') or d['experiment_id']} | {d['status']} | {(d.get('metrics') or {}).get('pcfs_scanned')} | "
-                     f"{len(conj_l)} | {(d.get('literature_check') or {}).get('known_in_dictionary', '-')} | {len(unk)} |")
+                     f"{len(conj_l)} | {(d.get('literature_check') or {}).get('known_in_dictionary', '-')} | "
+                     f"{(d.get('proof_check') or {}).get('proved', '-')} | {len(unk)} |")
         L.append("")
         if cands:
             L += ["Bilinmeyen adaylar (sınıf C sayısal; yenilik sınıf E — kontrol edilmedi):", ""]

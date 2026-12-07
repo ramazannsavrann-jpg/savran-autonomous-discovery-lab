@@ -57,6 +57,13 @@
   "known_in_dictionary": 1,
   "entries": 1669
  },
+ "proof_check": {
+  "checked": 1,
+  "proved": 1,
+  "euler_type": 1,
+  "no_factorial_solution": 0,
+  "series_only": 0
+ },
  "conjectures": [
   {
    "formula": "a(n) = 13 + 45n + 58n² + 42n³ + 5n⁴ + 2n⁵,  b(n) = -1n¹⁰",
@@ -106,8 +113,27 @@
       "shift": 0
      }
     ]
+   },
+   "proof": {
+    "status": "ispatlandı (Euler tipi: rasyonel terimli seri → ζ/polilog)",
+    "evidence_class": "A (bilgisayar cebiriyle doğrulanmış özdeşlik + kısmi kesir toplamı)",
+    "euler_type": true,
+    "series_reliable_digits": 31,
+    "factorial_solution": {
+     "D_n": "p_n + (0)·q_n = n!·(n+1)!·(n+1)!·(n+1)!·(n+1)!·(5/4·n^5 + 35/4·n^4 + 109/4·n^3 + 181/4·n^2 + 77/2·n + 13)",
+     "symbolic_check": true,
+     "H_nonzero_for_n_ge_0": true
+    },
+    "closed_form": {
+     "series": "Σ_(n≥1) (1)ⁿ·r(n), r rasyonel → kısmi kesirler",
+     "S": "-273/64 + zeta(5) + 11*zeta(3)/4",
+     "value": "64/(-273 + 64*zeta(5) + 176*zeta(3))",
+     "agrees_with_series_digits": 30,
+     "required_digits": 29,
+     "agrees_with_accelerated_sum_digits": 68
+    }
    }
   }
  ],
- "evidence_class": "C (sayısal); yenilik: sözlükte yok ≠ yeni (E)"
+ "evidence_class": "C (sayısal); 'proof' alanı ispatlandı ise A (Euler tipi: yeni değil); yenilik: sözlükte yok ≠ yeni (E)"
 }
