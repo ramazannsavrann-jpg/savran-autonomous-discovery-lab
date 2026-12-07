@@ -403,7 +403,7 @@ def cmd_dashboard(lab, a) -> int:
 
 
 def cmd_conjectures(lab, a) -> int:
-    from lab import pcf_literature
+    from lab import pcf_literature, pcf_proof
     spec = lab.config["experiments"]["allowed"]["conjecture_search"]
     profiles = spec.get("profiles") or {}
     out_dir = lab.root / "research" / "conjectures"
@@ -431,21 +431,25 @@ def cmd_conjectures(lab, a) -> int:
         else:
             recs = recs[-1:]
     rc = 0
+    proof_cache: dict = {}
     for rec in recs:
         if rec.get("skipped"):
             print(f"[atlandı] {rec.get('_profile', '')}: {rec['reason']} ({rec['id']})")
         conj = rec.get("conjectures") or []
         summ = pcf_literature.annotate(lab.root, conj)
+        psumm = pcf_proof.annotate_proofs(conj, proof_cache) if not getattr(a, "no_proof", False) else None
         prof = rec.get("_profile") or next((k for k, v in profiles.items()
                                             if all(rec["params"].get(x) == y for x, y in v.items())), None)
         doc = {"experiment_id": rec["id"], "profile": prof, "status": rec["status"], "params": rec["params"],
                "metrics": rec.get("metrics"), "controls": rec.get("controls"), "literature_check": summ,
-               "conjectures": conj, "evidence_class": "C (sayısal); yenilik: sözlükte yok ≠ yeni (E)"}
+               "proof_check": psumm, "conjectures": conj,
+               "evidence_class": "C (sayısal); 'proof' alanı ispatlandı ise A (Euler tipi: yeni değil); "
+                                 "yenilik: sözlükte yok ≠ yeni (E)"}
         (out_dir / f"{rec['id']}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-        unknown = [c for c in conj if not c["literature"]["status"].startswith("bilinen")
-                   and not c["novelty"].startswith(("büyük olasılıkla", "bilinen formun"))]
+        unknown = [c for c in conj if pcf_proof.is_open_candidate(c)]
         print(f"[{rec['status']}] {prof or rec['id']}: {rec.get('metrics', {}).get('pcfs_scanned')} kesir · "
-              f"{len(conj)} formül · sözlükte {summ.get('known_in_dictionary', 0)} · aday {len(unknown)}")
+              f"{len(conj)} formül · sözlükte {summ.get('known_in_dictionary', 0)} · "
+              f"ispatlı {psumm['proved'] if psumm else '-'} · aday {len(unknown)}")
         for c in unknown[:10]:
             print(f"    {c['formula']}  →  {c['value']}  ({c['digits_matched']} basamak)")
         rc |= rec["status"] != "ok"
@@ -590,6 +594,7 @@ def build_parser() -> argparse.ArgumentParser:
     cj.add_argument("--profile", default=None, help="profil adı ya da 'all'")
     cj.add_argument("--id", default=None, help="check: deney kimliği, 'all' ya da boş (= son)")
     cj.add_argument("--force", action="store_true")
+    cj.add_argument("--no-proof", action="store_true", help="Euler tipi otomatik ispatı atla (hızlı)")
     cj.set_defaults(fn=cmd_conjectures)
     lb = sub.add_parser("lbd", help="Literatür tabanlı keşif")
     lb.add_argument("lbd_cmd", choices=["fetch", "backtest", "predict"])

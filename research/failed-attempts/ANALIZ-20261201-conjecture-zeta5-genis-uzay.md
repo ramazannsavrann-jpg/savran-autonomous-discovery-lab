@@ -55,3 +55,24 @@ Deneyler: `EXP-20261201-182945` (zeta5_mixed), `-183130` (zeta5_wide), `-183245`
 - H-B2: Karma eşleşmeyi {1, ζ(3), ζ(5), π², π⁴} 5'li tabana genişletmek (LLL boyutu 6) ζ(5) için RM'nin
   "zeta-orders" ailesinin dışında kalan ilişkileri arar.
 - H-B3: deg Q = 3 (a derecesi 7, b = s·n¹⁴) ζ(7) uzayı — ölçülmedi.
+
+## Sonuç güncellemesi (2026-12-07, haftalık otonom oturum) — 2 aday ispatlandı, yeni değil
+
+`lab/pcf_proof.py` (Euler tipi indirgeme) artık `python -m lab conjectures check` içinde her formüle `proof` alanı yazıyor.
+Kayıtlı 102 benzersiz formülün sonucu (gerçek çalıştırma, ~80 sn): 56 ispatlandı (47 exp ailesi + 9 rasyonel seri → ζ/polilog),
+3 "kesir = seri ispatlı, kapalı form yok" (√3), 2 "faktöriyel çözüm doğrulanamadı", 41 "faktöriyel çözüm yok" (Apéry tipi
+ζ(3) kesirleri dahil — Euler tipi olmadıkları beklenen sonuç).
+
+- **Aday 1** a = n²+4n+3, b = −n²(n+3): 2p_n − 3q_n = (n+3)((n+1)!)² → v = 3e/(2e−2). **A (ispatlı), yenilik yok** (Euler tipi).
+- **Aday 2** a = n²+4n+5, b = 2n(n+2)²: v = **e² − 1** (yukarıdaki "1 − e²" yazımı hatalıydı: kayıttaki ifade
+  (1 − e²)/(−1); sürekli kesir 60 terimde 6,389056… veriyor). **A (ispatlı), yenilik yok** (Euler tipi).
+- **RM ζ(5) formülü** (64/v = 64ζ(5)+176ζ(3)−273) artık "ispatlandı": kapalı form kısmi kesirlerle sembolik; doğrudan seri
+  400 terimde ancak ~31 basamak güvenilir (terimler ~n⁻¹³) → eşik güvenilir basamağa indirildi ve ayrıca mpmath `nsum`
+  (Richardson/Euler–Maclaurin) ile bağımsız toplam 68 basamak tuttu. Bilinen formül (Ramanujan Machine) — yeni değil.
+
+Bulunan hata (negatif testle): `verify_solution_symbolic` yalnız rekürans özdeşliğini denetliyordu; β bozulsa da "doğrulandı"
+diyordu (biçim her α, β için reküransı sağlar). Başlangıç koşulları D₀, D₁ = α·p + β·q tam aritmetikle eklendi. Kayıtlı
+sonuçlar değişmedi (bulucu zaten başlangıç koşullarını sağlayan çözüm üretiyordu), ama denetim artık bağımsız.
+
+Sonuç: formül avının bugüne kadarki bütün "sözlükte yok" adayları ya eşdeğerlik dönüşümü ya da ispatlı Euler tipi.
+**Açık aday: 0.** Ders: "sözlükte yok" süzgecinden sonra Euler tipi ispat süzgeci zorunlu — artık otomatik.

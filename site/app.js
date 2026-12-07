@@ -191,11 +191,13 @@ function viewKesif(d) {
         ${p.assessment ? `<p class="small">${esc(p.assessment.note)}</p>` : ""}</div>`).join(""));
   } else {
     const f = d.formulas || {};
-    body = `<h2>Profiller</h2><div class="card scroll"><table><tr><th>Profil</th><th class="n">taranan</th><th class="n">formül</th><th class="n">sözlükte</th><th class="n">aday</th></tr>
+    body = `<h2>Profiller</h2><div class="card scroll"><table><tr><th>Profil</th><th class="n">taranan</th><th class="n">formül</th><th class="n">sözlükte</th><th class="n">ispatlı</th><th class="n">aday</th></tr>
       ${(f.profiles || []).map((p) => `<tr><td>${esc(p.profile || p.id)} ${p.status !== "ok" ? badge(tr(p.status), p.status) : ""}</td><td class="n">${num(p.scanned)}</td>
-      <td class="n">${num(p.formulas)}</td><td class="n">${num(p.in_dictionary)}</td><td class="n">${num(p.unknown)}</td></tr>`).join("")}</table></div>
+      <td class="n">${num(p.formulas)}</td><td class="n">${num(p.in_dictionary)}</td><td class="n">${num(p.proved)}</td><td class="n">${num(p.unknown)}</td></tr>`).join("")}</table></div>
       <h2>Bilinmeyen adaylar</h2><p class="small muted">Sayısal eşleşme sınıf C; "sözlükte yok" yenilik kanıtı değildir (E).</p>` +
-      ((f.candidates || []).map((c) => `<div class="card"><p class="mono">${esc(c.formula)}</p><p class="small">→ <span class="mono">${esc(c.value)}</span> · ${num(c.digits)} basamak ${ev("C")}</p></div>`).join("") || `<p class="muted pad">Aday yok.</p>`);
+      ((f.candidates || []).map((c) => `<div class="card"><p class="mono">${esc(c.formula)}</p><p class="small">→ <span class="mono">${esc(c.value)}</span> · ${num(c.digits)} basamak ${ev("C")}</p>${c.proof ? `<p class="small muted">${esc(c.proof)}</p>` : ""}</div>`).join("") || `<p class="muted pad">Aday yok.</p>`) +
+      `<h2>Sözlükte yok ama ispatlı (Euler tipi)</h2><p class="small muted">Bilgisayar cebiriyle ispatlandı (A); bilinen bir serinin kesir hali olduğu için yeni değil.</p>` +
+      ((f.proved_not_in_dictionary || []).map((c) => `<div class="card"><p class="mono">${esc(c.formula)}</p><p class="small">→ <span class="mono">${esc(c.value || "")}</span> ${ev("A")}</p></div>`).join("") || `<p class="muted pad">Yok.</p>`);
   }
   return bar + body;
 }
