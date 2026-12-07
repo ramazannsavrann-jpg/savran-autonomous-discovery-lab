@@ -1,9 +1,9 @@
 {
  "cutoff": 2018,
  "post_end": 2025,
- "updated": "2026-12-01",
+ "updated": "2026-12-07",
  "evidence_class": "B",
- "method": "kesim ≤ yıl verisiyle aday seçimi; öngörü havuz ortancasıyla kalibre (κ, yalnız kesim öncesi); kapanma = sonraki oran ≥ 0,5 × kalibre öngörü, ≥ 5 eser ve öngörü geçmiş hızdan büyük; ivmelenme = ≥ 5 eser ve A'ya göre payı ≥ 2×; büyüme = ln(sonraki pay / önceki pay); taban: aynı havuzdan rastgele; testler: Fisher (oran), permütasyon (ortalama büyüme); kesimde < 500 eseri olan ya da κ = 0 olan genç tohumlar dışlanır",
+ "method": "kesim ≤ yıl verisiyle aday seçimi; öngörü havuz ortancasıyla kalibre (κ, yalnız kesim öncesi); kapanma = sonraki oran ≥ 0,5 × kalibre öngörü, ≥ 5 eser ve öngörü geçmiş hızdan büyük; ivmelenme = ≥ 5 eser ve A'ya göre payı ≥ 2×; büyüme = ln(sonraki pay / önceki pay); taban: aynı havuzdan rastgele; testler: Fisher (oran), permütasyon (ortalama büyüme)",
  "seeds": [
   {
    "seed": "lithium-sulfur batteries",

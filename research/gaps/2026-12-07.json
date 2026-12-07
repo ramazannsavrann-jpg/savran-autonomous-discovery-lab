@@ -1,0 +1,1245 @@
+{
+ "date": "2026-12-07",
+ "evidence_class": "E",
+ "seeds": [
+  {
+   "seed": "CRISPR",
+   "a": {
+    "id": "crispr",
+    "name": "CRISPR",
+    "n": 5922
+   },
+   "n_a": 5145,
+   "b": [
+    "genome editing",
+    "gene therapy",
+    "bioethics",
+    "TALEN",
+    "genetic engineering",
+    "RNA interference",
+    "synthetic biology",
+    "artificial intelligence",
+    "zinc finger nucleases",
+    "germline editing"
+   ],
+   "siblings": [],
+   "candidates": 998,
+   "gaps": [
+    {
+     "a": "CRISPR",
+     "c": "non-homologous end joining",
+     "n_a": 5145,
+     "n_c": 12112,
+     "observed": 21,
+     "path_predicted": 60.1,
+     "gap_ratio": 2.78,
+     "expected": 0.21,
+     "surprise": 0.055,
+     "path_score": 0.01167,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "zinc finger nucleases",
+      "germline editing"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'non-homologous end joining' dünya literatüründe yalnız 21 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 60 beklenirdi. Ortak bağlantılar: genome editing, TALEN, zinc finger nucleases. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "aday (yalnız ara-kavram tabanı)",
+      "basis": "ara kavramlar (iyimser)",
+      "baseline_terms": [
+       "genome editing",
+       "TALEN",
+       "zinc finger nucleases"
+      ],
+      "n_text_a": 125187,
+      "co_text": 1318,
+      "baseline_rate": 0.033,
+      "rate_a": 0.01053,
+      "expected_text": 4130.8,
+      "text_ratio": 3.13,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "CRISPR",
+     "c": "targeted mutagenesis",
+     "n_a": 5145,
+     "n_c": 1902,
+     "observed": 14,
+     "path_predicted": 35.3,
+     "gap_ratio": 2.42,
+     "expected": 0.03,
+     "surprise": 0.069,
+     "path_score": 0.00686,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "zinc finger nucleases"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'targeted mutagenesis' dünya literatüründe yalnız 14 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 35 beklenirdi. Ortak bağlantılar: genome editing, TALEN, zinc finger nucleases. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "aday (yalnız ara-kavram tabanı)",
+      "basis": "ara kavramlar (iyimser)",
+      "baseline_terms": [
+       "genome editing",
+       "TALEN",
+       "zinc finger nucleases"
+      ],
+      "n_text_a": 125187,
+      "co_text": 1043,
+      "baseline_rate": 0.0251,
+      "rate_a": 0.00833,
+      "expected_text": 3142.1,
+      "text_ratio": 3.01,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "CRISPR",
+     "c": "wheat",
+     "n_a": 5145,
+     "n_c": 474180,
+     "observed": 10,
+     "path_predicted": 29.8,
+     "gap_ratio": 2.8,
+     "expected": 8.2,
+     "surprise": 0.836,
+     "path_score": 0.00579,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "genetic engineering",
+      "RNA interference",
+      "zinc finger nucleases"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'wheat' dünya literatüründe yalnız 10 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 30 beklenirdi. Ortak bağlantılar: genome editing, TALEN, genetic engineering. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "zayıf (anlamlı değil)",
+      "basis": "ara kavramlar (iyimser)",
+      "baseline_terms": [
+       "genome editing",
+       "TALEN",
+       "genetic engineering"
+      ],
+      "n_text_a": 125187,
+      "co_text": 1287,
+      "baseline_rate": 0.01806,
+      "rate_a": 0.01028,
+      "expected_text": 2260.5,
+      "text_ratio": 1.76,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "CRISPR",
+     "c": "rice",
+     "n_a": 5145,
+     "n_c": 416708,
+     "observed": 20,
+     "path_predicted": 45.9,
+     "gap_ratio": 2.23,
+     "expected": 7.2,
+     "surprise": 0.391,
+     "path_score": 0.00892,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "genetic engineering",
+      "RNA interference",
+      "zinc finger nucleases"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'rice' dünya literatüründe yalnız 20 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 46 beklenirdi. Ortak bağlantılar: genome editing, TALEN, genetic engineering. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "zayıf (anlamlı değil)",
+      "basis": "ara kavramlar (iyimser)",
+      "baseline_terms": [
+       "genome editing",
+       "TALEN",
+       "genetic engineering"
+      ],
+      "n_text_a": 125187,
+      "co_text": 3202,
+      "baseline_rate": 0.03303,
+      "rate_a": 0.02558,
+      "expected_text": 4135.2,
+      "text_ratio": 1.29,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "CRISPR",
+     "c": "hematopoietic stem cells",
+     "n_a": 5145,
+     "n_c": 55117,
+     "observed": 14,
+     "path_predicted": 30.4,
+     "gap_ratio": 2.1,
+     "expected": 0.95,
+     "surprise": 0.13,
+     "path_score": 0.00592,
+     "via": [
+      "genome editing",
+      "gene therapy",
+      "TALEN",
+      "zinc finger nucleases"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'hematopoietic stem cells' dünya literatüründe yalnız 14 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 30 beklenirdi. Ortak bağlantılar: genome editing, gene therapy, TALEN. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "zayıf (anlamlı değil)",
+      "basis": "ara kavramlar (iyimser)",
+      "baseline_terms": [
+       "genome editing",
+       "gene therapy",
+       "TALEN"
+      ],
+      "n_text_a": 125187,
+      "co_text": 1336,
+      "baseline_rate": 0.02066,
+      "rate_a": 0.01067,
+      "expected_text": 2586.7,
+      "text_ratio": 1.94,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "CRISPR",
+     "c": "lentiviral vectors",
+     "n_a": 5145,
+     "n_c": 13830,
+     "observed": 15,
+     "path_predicted": 32.1,
+     "gap_ratio": 2.07,
+     "expected": 0.24,
+     "surprise": 0.077,
+     "path_score": 0.00624,
+     "via": [
+      "genome editing",
+      "gene therapy",
+      "TALEN",
+      "RNA interference",
+      "zinc finger nucleases"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'lentiviral vectors' dünya literatüründe yalnız 15 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 32 beklenirdi. Ortak bağlantılar: genome editing, gene therapy, TALEN. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "human dignity",
+     "n_a": 5145,
+     "n_c": 139587,
+     "observed": 16,
+     "path_predicted": 31.6,
+     "gap_ratio": 1.92,
+     "expected": 2.41,
+     "surprise": 0.201,
+     "path_score": 0.00614,
+     "via": [
+      "bioethics",
+      "genetic engineering",
+      "artificial intelligence",
+      "germline editing"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'human dignity' dünya literatüründe yalnız 16 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 32 beklenirdi. Ortak bağlantılar: bioethics, genetic engineering, artificial intelligence. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "meganucleases",
+     "n_a": 5145,
+     "n_c": 437,
+     "observed": 20,
+     "path_predicted": 38.6,
+     "gap_ratio": 1.89,
+     "expected": 0.01,
+     "surprise": 0.048,
+     "path_score": 0.0075,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "zinc finger nucleases"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'meganucleases' dünya literatüründe yalnız 20 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 39 beklenirdi. Ortak bağlantılar: genome editing, TALEN, zinc finger nucleases. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "transgenic plants",
+     "n_a": 5145,
+     "n_c": 38342,
+     "observed": 21,
+     "path_predicted": 39.7,
+     "gap_ratio": 1.85,
+     "expected": 0.66,
+     "surprise": 0.076,
+     "path_score": 0.00772,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "genetic engineering",
+      "RNA interference",
+      "zinc finger nucleases"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'transgenic plants' dünya literatüründe yalnız 21 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 40 beklenirdi. Ortak bağlantılar: genome editing, TALEN, genetic engineering. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "assisted reproduction",
+     "n_a": 5145,
+     "n_c": 106358,
+     "observed": 17,
+     "path_predicted": 26.1,
+     "gap_ratio": 1.51,
+     "expected": 1.84,
+     "surprise": 0.158,
+     "path_score": 0.00507,
+     "via": [
+      "bioethics",
+      "genetic engineering",
+      "germline editing"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'assisted reproduction' dünya literatüründe yalnız 17 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 26 beklenirdi. Ortak bağlantılar: bioethics, genetic engineering, germline editing. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "beta-thalassemia",
+     "n_a": 5145,
+     "n_c": 17682,
+     "observed": 17,
+     "path_predicted": 26.0,
+     "gap_ratio": 1.5,
+     "expected": 0.31,
+     "surprise": 0.073,
+     "path_score": 0.00505,
+     "via": [
+      "genome editing",
+      "gene therapy",
+      "TALEN",
+      "zinc finger nucleases",
+      "germline editing"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'beta-thalassemia' dünya literatüründe yalnız 17 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 26 beklenirdi. Ortak bağlantılar: genome editing, gene therapy, TALEN. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "zebrafish",
+     "n_a": 5145,
+     "n_c": 56117,
+     "observed": 19,
+     "path_predicted": 27.1,
+     "gap_ratio": 1.4,
+     "expected": 0.97,
+     "surprise": 0.098,
+     "path_score": 0.00526,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "zinc finger nucleases",
+      "germline editing"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'zebrafish' dünya literatüründe yalnız 19 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 27 beklenirdi. Ortak bağlantılar: genome editing, TALEN, zinc finger nucleases. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "cystic fibrosis",
+     "n_a": 5145,
+     "n_c": 94632,
+     "observed": 19,
+     "path_predicted": 25.8,
+     "gap_ratio": 1.34,
+     "expected": 1.64,
+     "surprise": 0.132,
+     "path_score": 0.00501,
+     "via": [
+      "genome editing",
+      "gene therapy",
+      "TALEN",
+      "zinc finger nucleases",
+      "germline editing"
+     ],
+     "artifact_risk": null,
+     "question": "'CRISPR' ile 'cystic fibrosis' dünya literatüründe yalnız 19 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 26 beklenirdi. Ortak bağlantılar: genome editing, gene therapy, TALEN. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "DNA double-strand breaks",
+     "n_a": 5145,
+     "n_c": 24868,
+     "observed": 15,
+     "path_predicted": 56.3,
+     "gap_ratio": 3.58,
+     "expected": 0.43,
+     "surprise": 0.089,
+     "path_score": 0.01095,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "zinc finger nucleases",
+      "germline editing"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'CRISPR' ile 'DNA double-strand breaks' dünya literatüründe yalnız 15 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 56 beklenirdi. Ortak bağlantılar: genome editing, TALEN, zinc finger nucleases. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "CRISPR",
+     "c": "CRISPR/Cas12a",
+     "n_a": 5145,
+     "n_c": 5742,
+     "observed": 18,
+     "path_predicted": 36.8,
+     "gap_ratio": 1.99,
+     "expected": 0.1,
+     "surprise": 0.058,
+     "path_score": 0.00715,
+     "via": [
+      "genome editing",
+      "TALEN",
+      "zinc finger nucleases",
+      "germline editing"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'CRISPR' ile 'CRISPR/Cas12a' dünya literatüründe yalnız 18 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 37 beklenirdi. Ortak bağlantılar: genome editing, TALEN, zinc finger nucleases. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    }
+   ]
+  },
+  {
+   "seed": "graph neural networks",
+   "a": {
+    "id": "graph-neural-networks",
+    "name": "graph neural networks",
+    "n": 64716
+   },
+   "n_a": 58599,
+   "b": [
+    "graph convolutional networks",
+    "attention mechanism",
+    "node classification",
+    "explainable AI",
+    "graph attention networks",
+    "transformer models",
+    "message passing",
+    "interpretability",
+    "convolutional neural networks",
+    "large language models"
+   ],
+   "siblings": [
+    "convolutional neural networks",
+    "recurrent neural networks",
+    "artificial neural networks"
+   ],
+   "candidates": 803,
+   "gaps": [
+    {
+     "a": "graph neural networks",
+     "c": "computer-aided diagnosis",
+     "n_a": 58599,
+     "n_c": 65379,
+     "observed": 87,
+     "path_predicted": 111.2,
+     "gap_ratio": 1.27,
+     "expected": 12.87,
+     "surprise": 0.158,
+     "path_score": 0.0019,
+     "via": [
+      "graph convolutional networks",
+      "attention mechanism",
+      "explainable AI",
+      "transformer models",
+      "interpretability"
+     ],
+     "artifact_risk": null,
+     "question": "'graph neural networks' ile 'computer-aided diagnosis' dünya literatüründe yalnız 87 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 111 beklenirdi. Ortak bağlantılar: graph convolutional networks, attention mechanism, explainable AI. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "metinde doğrulandı",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "convolutional neural networks",
+       "recurrent neural networks",
+       "artificial neural networks"
+      ],
+      "n_text_a": 61543,
+      "co_text": 37,
+      "baseline_rate": 0.0039,
+      "rate_a": 0.0006,
+      "expected_text": 240.3,
+      "text_ratio": 6.35,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "graph neural networks",
+     "c": "parallel computing",
+     "n_a": 58599,
+     "n_c": 133721,
+     "observed": 31,
+     "path_predicted": 118.8,
+     "gap_ratio": 3.74,
+     "expected": 26.32,
+     "surprise": 0.854,
+     "path_score": 0.00203,
+     "via": [
+      "message passing"
+     ],
+     "artifact_risk": null,
+     "question": "'graph neural networks' ile 'parallel computing' dünya literatüründe yalnız 31 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 119 beklenirdi. Ortak bağlantılar: message passing. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "zayıf (anlamlı değil)",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "convolutional neural networks",
+       "recurrent neural networks",
+       "artificial neural networks"
+      ],
+      "n_text_a": 61543,
+      "co_text": 42,
+      "baseline_rate": 0.0012,
+      "rate_a": 0.00068,
+      "expected_text": 73.8,
+      "text_ratio": 1.74,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "graph neural networks",
+     "c": "lime",
+     "n_a": 58599,
+     "n_c": 27188,
+     "observed": 102,
+     "path_predicted": 249.1,
+     "gap_ratio": 2.43,
+     "expected": 5.35,
+     "surprise": 0.062,
+     "path_score": 0.00425,
+     "via": [
+      "attention mechanism",
+      "explainable AI",
+      "transformer models",
+      "interpretability"
+     ],
+     "artifact_risk": null,
+     "question": "'graph neural networks' ile 'lime' dünya literatüründe yalnız 102 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 249 beklenirdi. Ortak bağlantılar: attention mechanism, explainable AI, transformer models. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "convolutional neural networks",
+       "recurrent neural networks",
+       "artificial neural networks"
+      ],
+      "n_text_a": 61543,
+      "co_text": 146,
+      "baseline_rate": 0.00245,
+      "rate_a": 0.00237,
+      "expected_text": 150.8,
+      "text_ratio": 1.03,
+      "p_value": 0.3661
+     }
+    },
+    {
+     "a": "graph neural networks",
+     "c": "algorithmic bias",
+     "n_a": 58599,
+     "n_c": 61424,
+     "observed": 90,
+     "path_predicted": 126.8,
+     "gap_ratio": 1.4,
+     "expected": 12.09,
+     "surprise": 0.144,
+     "path_score": 0.00216,
+     "via": [
+      "explainable AI",
+      "transformer models",
+      "interpretability",
+      "large language models"
+     ],
+     "artifact_risk": null,
+     "question": "'graph neural networks' ile 'algorithmic bias' dünya literatüründe yalnız 90 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 127 beklenirdi. Ortak bağlantılar: explainable AI, transformer models, interpretability. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "convolutional neural networks",
+       "recurrent neural networks",
+       "artificial neural networks"
+      ],
+      "n_text_a": 61543,
+      "co_text": 77,
+      "baseline_rate": 0.00072,
+      "rate_a": 0.00125,
+      "expected_text": 44.0,
+      "text_ratio": 0.58,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "graph neural networks",
+     "c": "feature importance",
+     "n_a": 58599,
+     "n_c": 36052,
+     "observed": 110,
+     "path_predicted": 116.8,
+     "gap_ratio": 1.06,
+     "expected": 7.1,
+     "surprise": 0.073,
+     "path_score": 0.00199,
+     "via": [
+      "attention mechanism",
+      "explainable AI",
+      "interpretability"
+     ],
+     "artifact_risk": null,
+     "question": "'graph neural networks' ile 'feature importance' dünya literatüründe yalnız 110 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 117 beklenirdi. Ortak bağlantılar: attention mechanism, explainable AI, interpretability. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "convolutional neural networks",
+       "recurrent neural networks",
+       "artificial neural networks"
+      ],
+      "n_text_a": 61543,
+      "co_text": 236,
+      "baseline_rate": 0.00345,
+      "rate_a": 0.00383,
+      "expected_text": 212.5,
+      "text_ratio": 0.9,
+      "p_value": 0.9481
+     }
+    },
+    {
+     "a": "graph neural networks",
+     "c": "multi-scale feature fusion",
+     "n_a": 58599,
+     "n_c": 19892,
+     "observed": 102,
+     "path_predicted": 103.0,
+     "gap_ratio": 1.01,
+     "expected": 3.92,
+     "surprise": 0.048,
+     "path_score": 0.00176,
+     "via": [
+      "graph convolutional networks",
+      "attention mechanism",
+      "graph attention networks",
+      "transformer models"
+     ],
+     "artifact_risk": null,
+     "question": "'graph neural networks' ile 'multi-scale feature fusion' dünya literatüründe yalnız 102 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 103 beklenirdi. Ortak bağlantılar: graph convolutional networks, attention mechanism, graph attention networks. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "graph neural networks",
+     "c": "image classification",
+     "n_a": 58599,
+     "n_c": 84814,
+     "observed": 184,
+     "path_predicted": 177.6,
+     "gap_ratio": 0.97,
+     "expected": 16.7,
+     "surprise": 0.096,
+     "path_score": 0.00303,
+     "via": [
+      "graph convolutional networks",
+      "attention mechanism",
+      "explainable AI",
+      "transformer models",
+      "interpretability"
+     ],
+     "artifact_risk": null,
+     "question": "'graph neural networks' ile 'image classification' dünya literatüründe yalnız 184 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 178 beklenirdi. Ortak bağlantılar: graph convolutional networks, attention mechanism, explainable AI. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "graph neural networks",
+     "c": "sentiment analysis",
+     "n_a": 58599,
+     "n_c": 105658,
+     "observed": 163,
+     "path_predicted": 150.7,
+     "gap_ratio": 0.93,
+     "expected": 20.8,
+     "surprise": 0.133,
+     "path_score": 0.00257,
+     "via": [
+      "graph convolutional networks",
+      "attention mechanism",
+      "explainable AI",
+      "graph attention networks",
+      "transformer models"
+     ],
+     "artifact_risk": null,
+     "question": "'graph neural networks' ile 'sentiment analysis' dünya literatüründe yalnız 163 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 151 beklenirdi. Ortak bağlantılar: graph convolutional networks, attention mechanism, explainable AI. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "graph neural networks",
+     "c": "support vector machine",
+     "n_a": 58599,
+     "n_c": 237643,
+     "observed": 140,
+     "path_predicted": 126.6,
+     "gap_ratio": 0.9,
+     "expected": 46.78,
+     "surprise": 0.339,
+     "path_score": 0.00216,
+     "via": [
+      "explainable AI",
+      "transformer models",
+      "interpretability",
+      "convolutional neural networks"
+     ],
+     "artifact_risk": null,
+     "question": "'graph neural networks' ile 'support vector machine' dünya literatüründe yalnız 140 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 127 beklenirdi. Ortak bağlantılar: explainable AI, transformer models, interpretability. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "graph neural networks",
+     "c": "object detection",
+     "n_a": 58599,
+     "n_c": 100600,
+     "observed": 154,
+     "path_predicted": 134.0,
+     "gap_ratio": 0.87,
+     "expected": 19.8,
+     "surprise": 0.134,
+     "path_score": 0.00229,
+     "via": [
+      "graph convolutional networks",
+      "attention mechanism",
+      "explainable AI",
+      "transformer models",
+      "interpretability"
+     ],
+     "artifact_risk": null,
+     "question": "'graph neural networks' ile 'object detection' dünya literatüründe yalnız 154 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 134 beklenirdi. Ortak bağlantılar: graph convolutional networks, attention mechanism, explainable AI. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "graph neural networks",
+     "c": "ChatGPT",
+     "n_a": 58599,
+     "n_c": 79398,
+     "observed": 18,
+     "path_predicted": 155.4,
+     "gap_ratio": 8.23,
+     "expected": 15.63,
+     "surprise": 0.875,
+     "path_score": 0.00265,
+     "via": [
+      "transformer models",
+      "large language models"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'graph neural networks' ile 'ChatGPT' dünya literatüründe yalnız 18 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 155 beklenirdi. Ortak bağlantılar: transformer models, large language models. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "graph neural networks",
+     "c": "Grad-CAM",
+     "n_a": 58599,
+     "n_c": 15389,
+     "observed": 93,
+     "path_predicted": 231.5,
+     "gap_ratio": 2.47,
+     "expected": 3.03,
+     "surprise": 0.043,
+     "path_score": 0.00395,
+     "via": [
+      "attention mechanism",
+      "explainable AI",
+      "interpretability",
+      "convolutional neural networks"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'graph neural networks' ile 'Grad-CAM' dünya literatüründe yalnız 93 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 232 beklenirdi. Ortak bağlantılar: attention mechanism, explainable AI, interpretability. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "graph neural networks",
+     "c": "AI ethics",
+     "n_a": 58599,
+     "n_c": 91077,
+     "observed": 58,
+     "path_predicted": 102.9,
+     "gap_ratio": 1.76,
+     "expected": 17.93,
+     "surprise": 0.321,
+     "path_score": 0.00176,
+     "via": [
+      "explainable AI",
+      "transformer models",
+      "interpretability",
+      "large language models"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'graph neural networks' ile 'AI ethics' dünya literatüründe yalnız 58 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 103 beklenirdi. Ortak bağlantılar: explainable AI, transformer models, interpretability. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "graph neural networks",
+     "c": "bidirectional LSTM",
+     "n_a": 58599,
+     "n_c": 23284,
+     "observed": 138,
+     "path_predicted": 165.7,
+     "gap_ratio": 1.2,
+     "expected": 4.58,
+     "surprise": 0.04,
+     "path_score": 0.00283,
+     "via": [
+      "graph convolutional networks",
+      "attention mechanism",
+      "graph attention networks",
+      "transformer models",
+      "convolutional neural networks"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'graph neural networks' ile 'bidirectional LSTM' dünya literatüründe yalnız 138 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 166 beklenirdi. Ortak bağlantılar: graph convolutional networks, attention mechanism, graph attention networks. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "graph neural networks",
+     "c": "U-Net",
+     "n_a": 58599,
+     "n_c": 41129,
+     "observed": 131,
+     "path_predicted": 123.6,
+     "gap_ratio": 0.94,
+     "expected": 8.1,
+     "surprise": 0.069,
+     "path_score": 0.00211,
+     "via": [
+      "attention mechanism",
+      "explainable AI",
+      "transformer models",
+      "convolutional neural networks"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'graph neural networks' ile 'U-Net' dünya literatüründe yalnız 131 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 124 beklenirdi. Ortak bağlantılar: attention mechanism, explainable AI, transformer models. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    }
+   ]
+  },
+  {
+   "seed": "homomorphic encryption",
+   "a": {
+    "id": "homomorphic-encryption",
+    "name": "homomorphic encryption",
+    "n": 12285
+   },
+   "n_a": 11235,
+   "b": [
+    "federated learning",
+    "differential privacy",
+    "secure multi-party computation",
+    "data privacy",
+    "privacy-preserving machine learning",
+    "privacy preservation",
+    "blockchain",
+    "cloud security",
+    "Paillier cryptosystem",
+    "privacy-preserving computation"
+   ],
+   "siblings": [
+    "data encryption",
+    "hybrid encryption",
+    "ElGamal encryption"
+   ],
+   "candidates": 696,
+   "gaps": [
+    {
+     "a": "homomorphic encryption",
+     "c": "artificial intelligence",
+     "n_a": 11235,
+     "n_c": 572825,
+     "observed": 42,
+     "path_predicted": 306.4,
+     "gap_ratio": 7.15,
+     "expected": 21.62,
+     "surprise": 0.526,
+     "path_score": 0.02727,
+     "via": [
+      "federated learning",
+      "data privacy",
+      "privacy preservation",
+      "blockchain",
+      "cloud security"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'artificial intelligence' dünya literatüründe yalnız 42 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 306 beklenirdi. Ortak bağlantılar: federated learning, data privacy, privacy preservation. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "data encryption",
+       "hybrid encryption",
+       "ElGamal encryption"
+      ],
+      "n_text_a": 15997,
+      "co_text": 812,
+      "baseline_rate": 0.01828,
+      "rate_a": 0.05076,
+      "expected_text": 292.4,
+      "text_ratio": 0.36,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "algorithmic bias",
+     "n_a": 11235,
+     "n_c": 61424,
+     "observed": 36,
+     "path_predicted": 228.7,
+     "gap_ratio": 6.21,
+     "expected": 2.32,
+     "surprise": 0.09,
+     "path_score": 0.02035,
+     "via": [
+      "federated learning",
+      "differential privacy",
+      "data privacy",
+      "privacy preservation"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'algorithmic bias' dünya literatüründe yalnız 36 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 229 beklenirdi. Ortak bağlantılar: federated learning, differential privacy, data privacy. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "data encryption",
+       "hybrid encryption",
+       "ElGamal encryption"
+      ],
+      "n_text_a": 15997,
+      "co_text": 20,
+      "baseline_rate": 0.00025,
+      "rate_a": 0.00125,
+      "expected_text": 3.9,
+      "text_ratio": 0.24,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "transparency",
+     "n_a": 11235,
+     "n_c": 186098,
+     "observed": 13,
+     "path_predicted": 84.5,
+     "gap_ratio": 6.11,
+     "expected": 7.02,
+     "surprise": 0.573,
+     "path_score": 0.00752,
+     "via": [
+      "data privacy",
+      "privacy preservation",
+      "blockchain"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'transparency' dünya literatüründe yalnız 13 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 85 beklenirdi. Ortak bağlantılar: data privacy, privacy preservation, blockchain. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "data encryption",
+       "hybrid encryption",
+       "ElGamal encryption"
+      ],
+      "n_text_a": 15997,
+      "co_text": 416,
+      "baseline_rate": 0.01573,
+      "rate_a": 0.026,
+      "expected_text": 251.6,
+      "text_ratio": 0.61,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "machine learning",
+     "n_a": 11235,
+     "n_c": 311343,
+     "observed": 30,
+     "path_predicted": 155.9,
+     "gap_ratio": 5.06,
+     "expected": 11.75,
+     "surprise": 0.411,
+     "path_score": 0.01387,
+     "via": [
+      "federated learning",
+      "data privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation",
+      "blockchain"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'machine learning' dünya literatüründe yalnız 30 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 156 beklenirdi. Ortak bağlantılar: federated learning, data privacy, privacy-preserving machine learning. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "data encryption",
+       "hybrid encryption",
+       "ElGamal encryption"
+      ],
+      "n_text_a": 15997,
+      "co_text": 2407,
+      "baseline_rate": 0.02844,
+      "rate_a": 0.15047,
+      "expected_text": 455.0,
+      "text_ratio": 0.19,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "predictive analytics",
+     "n_a": 11235,
+     "n_c": 41341,
+     "observed": 17,
+     "path_predicted": 81.5,
+     "gap_ratio": 4.58,
+     "expected": 1.56,
+     "surprise": 0.142,
+     "path_score": 0.00725,
+     "via": [
+      "federated learning",
+      "data privacy",
+      "blockchain"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'predictive analytics' dünya literatüründe yalnız 17 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 81 beklenirdi. Ortak bağlantılar: federated learning, data privacy, blockchain. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "data encryption",
+       "hybrid encryption",
+       "ElGamal encryption"
+      ],
+      "n_text_a": 15997,
+      "co_text": 59,
+      "baseline_rate": 0.00142,
+      "rate_a": 0.00369,
+      "expected_text": 22.8,
+      "text_ratio": 0.4,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "class imbalance",
+     "n_a": 11235,
+     "n_c": 105464,
+     "observed": 32,
+     "path_predicted": 134.3,
+     "gap_ratio": 4.1,
+     "expected": 3.98,
+     "surprise": 0.151,
+     "path_score": 0.01195,
+     "via": [
+      "federated learning",
+      "differential privacy",
+      "data privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'class imbalance' dünya literatüründe yalnız 32 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 134 beklenirdi. Ortak bağlantılar: federated learning, differential privacy, data privacy. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "deep learning",
+     "n_a": 11235,
+     "n_c": 231571,
+     "observed": 40,
+     "path_predicted": 141.4,
+     "gap_ratio": 3.47,
+     "expected": 8.74,
+     "surprise": 0.238,
+     "path_score": 0.01258,
+     "via": [
+      "federated learning",
+      "data privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation",
+      "blockchain"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'deep learning' dünya literatüründe yalnız 40 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 141 beklenirdi. Ortak bağlantılar: federated learning, data privacy, privacy-preserving machine learning. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "digital twin",
+     "n_a": 11235,
+     "n_c": 100199,
+     "observed": 32,
+     "path_predicted": 106.8,
+     "gap_ratio": 3.27,
+     "expected": 3.78,
+     "surprise": 0.145,
+     "path_score": 0.00951,
+     "via": [
+      "federated learning",
+      "differential privacy",
+      "data privacy",
+      "privacy-preserving machine learning",
+      "blockchain"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'digital twin' dünya literatüründe yalnız 32 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 107 beklenirdi. Ortak bağlantılar: federated learning, differential privacy, data privacy. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "synthetic data generation",
+     "n_a": 11235,
+     "n_c": 21514,
+     "observed": 37,
+     "path_predicted": 92.0,
+     "gap_ratio": 2.45,
+     "expected": 0.81,
+     "surprise": 0.048,
+     "path_score": 0.00819,
+     "via": [
+      "federated learning",
+      "differential privacy",
+      "data privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'synthetic data generation' dünya literatüründe yalnız 37 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 92 beklenirdi. Ortak bağlantılar: federated learning, differential privacy, data privacy. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "knowledge distillation",
+     "n_a": 11235,
+     "n_c": 29265,
+     "observed": 34,
+     "path_predicted": 81.4,
+     "gap_ratio": 2.35,
+     "expected": 1.1,
+     "surprise": 0.06,
+     "path_score": 0.00724,
+     "via": [
+      "federated learning",
+      "differential privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'knowledge distillation' dünya literatüründe yalnız 34 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 81 beklenirdi. Ortak bağlantılar: federated learning, differential privacy, privacy-preserving machine learning. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "graph neural networks",
+     "n_a": 11235,
+     "n_c": 64716,
+     "observed": 45,
+     "path_predicted": 97.9,
+     "gap_ratio": 2.15,
+     "expected": 2.44,
+     "surprise": 0.075,
+     "path_score": 0.00871,
+     "via": [
+      "federated learning",
+      "differential privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation",
+      "privacy-preserving computation"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'graph neural networks' dünya literatüründe yalnız 45 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 98 beklenirdi. Ortak bağlantılar: federated learning, differential privacy, privacy-preserving machine learning. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "big data",
+     "n_a": 11235,
+     "n_c": 158019,
+     "observed": 54,
+     "path_predicted": 115.9,
+     "gap_ratio": 2.13,
+     "expected": 5.96,
+     "surprise": 0.127,
+     "path_score": 0.01032,
+     "via": [
+      "differential privacy",
+      "data privacy",
+      "privacy preservation",
+      "blockchain",
+      "cloud security"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'big data' dünya literatüründe yalnız 54 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 116 beklenirdi. Ortak bağlantılar: differential privacy, data privacy, privacy preservation. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "generative adversarial networks",
+     "n_a": 11235,
+     "n_c": 63386,
+     "observed": 46,
+     "path_predicted": 88.4,
+     "gap_ratio": 1.9,
+     "expected": 2.39,
+     "surprise": 0.072,
+     "path_score": 0.00787,
+     "via": [
+      "federated learning",
+      "differential privacy",
+      "data privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation"
+     ],
+     "artifact_risk": null,
+     "question": "'homomorphic encryption' ile 'generative adversarial networks' dünya literatüründe yalnız 46 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 88 beklenirdi. Ortak bağlantılar: federated learning, differential privacy, data privacy. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "AI ethics",
+     "n_a": 11235,
+     "n_c": 91077,
+     "observed": 21,
+     "path_predicted": 138.1,
+     "gap_ratio": 6.32,
+     "expected": 3.44,
+     "surprise": 0.202,
+     "path_score": 0.01229,
+     "via": [
+      "federated learning",
+      "data privacy",
+      "privacy preservation"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'homomorphic encryption' ile 'AI ethics' dünya literatüründe yalnız 21 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 138 beklenirdi. Ortak bağlantılar: federated learning, data privacy, privacy preservation. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "homomorphic encryption",
+     "c": "edge AI",
+     "n_a": 11235,
+     "n_c": 11792,
+     "observed": 51,
+     "path_predicted": 92.8,
+     "gap_ratio": 1.8,
+     "expected": 0.45,
+     "surprise": 0.028,
+     "path_score": 0.00826,
+     "via": [
+      "federated learning",
+      "differential privacy",
+      "data privacy",
+      "privacy-preserving machine learning",
+      "privacy preservation"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'homomorphic encryption' ile 'edge AI' dünya literatüründe yalnız 51 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 93 beklenirdi. Ortak bağlantılar: federated learning, differential privacy, data privacy. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "requests": 63,
+ "store": {
+  "hits": 135,
+  "misses": 63,
+  "bytes": 1902968
+ }
+}

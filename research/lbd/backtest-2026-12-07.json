@@ -1,0 +1,1203 @@
+[
+ {
+  "cutoff": 2018,
+  "train_docs": 1416,
+  "test_docs": 3415,
+  "vocab": 886,
+  "candidates": 7674,
+  "pool_pairs": 389927,
+  "true_new_pairs": 1078,
+  "base_rate": 0.002764620044264696,
+  "random_precision": 0.001,
+  "popularity_precision_at_k": 0.18,
+  "k": 50,
+  "methods": {
+   "npmi_abc": 0.04,
+   "common_neighbors": 0.14,
+   "adamic_adar": 0.1,
+   "popularity": 0.18,
+   "hybrid_aa_pop": 0.3
+  },
+  "lbd_precision_at_10": 0.0,
+  "lbd_precision_at_25": 0.04,
+  "lbd_precision_at_50": 0.04,
+  "lift_vs_random": 14.468534322820037,
+  "lift_vs_popularity": 0.22222222222222224,
+  "hits_at_k": [
+   {
+    "a": "energy efficiency",
+    "c": "spike-timing-dependent plasticity",
+    "via": [
+     "artificial synapses",
+     "neuromorphic computing",
+     "spiking neurons"
+    ]
+   },
+   {
+    "a": "neuromorphic computing",
+    "c": "resistive random access memory",
+    "via": [
+     "artificial synapses",
+     "memristors",
+     "non-volatile memory"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "performance modeling",
+    "via": [
+     "energy conservation",
+     "energy consumption",
+     "throughput"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "memristors",
+    "via": [
+     "artificial synapses",
+     "neuromorphic computing",
+     "stochastic switching"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "resistive switching",
+    "via": [
+     "artificial synapses",
+     "neuromorphic computing",
+     "retention"
+    ]
+   },
+   {
+    "a": "non-volatile memory",
+    "c": "spike-timing-dependent plasticity",
+    "via": [
+     "cognitive computing",
+     "memristors",
+     "neuromorphic computing"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "quality of service",
+    "via": [
+     "energy conservation",
+     "energy consumption",
+     "throughput"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "quantum computing",
+    "via": [
+     "neuromorphic computing",
+     "spin-transfer torque",
+     "spintronic devices"
+    ]
+   },
+   {
+    "a": "resistive switching",
+    "c": "spike-timing-dependent plasticity",
+    "via": [
+     "artificial synapses",
+     "memristors",
+     "neuromorphic computing"
+    ]
+   },
+   {
+    "a": "memristors",
+    "c": "spiking neural networks",
+    "via": [
+     "neuromorphic computing",
+     "neuromorphic hardware",
+     "spike-timing-dependent plasticity"
+    ]
+   },
+   {
+    "a": "neuromorphic computing",
+    "c": "restricted boltzmann machine",
+    "via": [
+     "convolutional neural networks",
+     "fpga implementation",
+     "hardware acceleration"
+    ]
+   },
+   {
+    "a": "recurrent neural networks",
+    "c": "time series forecasting",
+    "via": [
+     "echo state networks",
+     "hopfield neural network",
+     "reservoir computing"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "hardware acceleration",
+    "via": [
+     "fpga",
+     "neuromorphic computing",
+     "phase-change memory"
+    ]
+   },
+   {
+    "a": "extremal graph theory",
+    "c": "planar graphs",
+    "via": [
+     "girth",
+     "graph coloring",
+     "triangle-free graphs"
+    ]
+   },
+   {
+    "a": "cloud security",
+    "c": "privacy",
+    "via": [
+     "cloud computing",
+     "identity and access management",
+     "public key infrastructure"
+    ]
+   }
+  ],
+  "method": "hybrid_aa_pop"
+ },
+ {
+  "cutoff": 2019,
+  "train_docs": 1704,
+  "test_docs": 3127,
+  "vocab": 1120,
+  "candidates": 12088,
+  "pool_pairs": 623656,
+  "true_new_pairs": 1414,
+  "base_rate": 0.0022672755493413034,
+  "random_precision": 0.003,
+  "popularity_precision_at_k": 0.24,
+  "k": 50,
+  "methods": {
+   "npmi_abc": 0.06,
+   "common_neighbors": 0.18,
+   "adamic_adar": 0.18,
+   "popularity": 0.24,
+   "hybrid_aa_pop": 0.38
+  },
+  "lbd_precision_at_10": 0.0,
+  "lbd_precision_at_25": 0.04,
+  "lbd_precision_at_50": 0.06,
+  "lift_vs_random": 26.463479490806225,
+  "lift_vs_popularity": 0.25,
+  "hits_at_k": [
+   {
+    "a": "energy efficiency",
+    "c": "spike-timing-dependent plasticity",
+    "via": [
+     "artificial synapses",
+     "neuromorphic computing",
+     "spiking neural networks"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "hardware acceleration",
+    "via": [
+     "embedded systems",
+     "fpga",
+     "neuromorphic computing"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "quality of service",
+    "via": [
+     "energy conservation",
+     "energy consumption",
+     "key management"
+    ]
+   },
+   {
+    "a": "neuromorphic computing",
+    "c": "resistive random access memory",
+    "via": [
+     "artificial synapses",
+     "memristors",
+     "non-volatile memory"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "network security",
+    "via": [
+     "elliptic curve cryptography",
+     "internet of things",
+     "symmetric encryption"
+    ]
+   },
+   {
+    "a": "homomorphic encryption",
+    "c": "key management",
+    "via": [
+     "biometric authentication",
+     "cloud security",
+     "impersonation attacks"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "internet of things security",
+    "via": [
+     "fpga",
+     "key management",
+     "system-on-chip"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "performance modeling",
+    "via": [
+     "energy conservation",
+     "energy consumption",
+     "throughput"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "resistive switching",
+    "via": [
+     "artificial synapses",
+     "neuromorphic computing",
+     "retention"
+    ]
+   },
+   {
+    "a": "neuromorphic computing",
+    "c": "reservoir computing",
+    "via": [
+     "delayed feedback",
+     "hopfield neural network",
+     "recurrent neural networks"
+    ]
+   },
+   {
+    "a": "non-volatile memory",
+    "c": "spike-timing-dependent plasticity",
+    "via": [
+     "cognitive computing",
+     "memristors",
+     "neuromorphic computing"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "memristors",
+    "via": [
+     "artificial synapses",
+     "neuromorphic computing",
+     "stochastic switching"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "quantum computing",
+    "via": [
+     "neuromorphic computing",
+     "spin-transfer torque",
+     "spintronic devices"
+    ]
+   },
+   {
+    "a": "cloud computing",
+    "c": "cryptography",
+    "via": [
+     "biometric security",
+     "cloud security",
+     "information security"
+    ]
+   },
+   {
+    "a": "topological invariants",
+    "c": "weyl semimetals",
+    "via": [
+     "berry phase",
+     "quantum spin hall insulator",
+     "temperature dependence"
+    ]
+   },
+   {
+    "a": "memristors",
+    "c": "spiking neural networks",
+    "via": [
+     "neuromorphic computing",
+     "neuromorphic hardware",
+     "spike-timing-dependent plasticity"
+    ]
+   },
+   {
+    "a": "apoptosis",
+    "c": "hela cells",
+    "via": [
+     "anticancer activity",
+     "antiproliferative activity",
+     "cervical cancer"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "neuromorphic hardware",
+    "via": [
+     "neuromorphic computing",
+     "spiking neural networks",
+     "vgg16"
+    ]
+   },
+   {
+    "a": "resistive switching",
+    "c": "spike-timing-dependent plasticity",
+    "via": [
+     "artificial synapses",
+     "memristors",
+     "neuromorphic computing"
+    ]
+   }
+  ],
+  "method": "hybrid_aa_pop"
+ },
+ {
+  "cutoff": 2020,
+  "train_docs": 2076,
+  "test_docs": 2755,
+  "vocab": 1487,
+  "candidates": 22390,
+  "pool_pairs": 1100265,
+  "true_new_pairs": 1820,
+  "base_rate": 0.0016541469555061735,
+  "random_precision": 0.001,
+  "popularity_precision_at_k": 0.28,
+  "k": 50,
+  "methods": {
+   "npmi_abc": 0.1,
+   "common_neighbors": 0.22,
+   "adamic_adar": 0.22,
+   "popularity": 0.28,
+   "hybrid_aa_pop": 0.46
+  },
+  "lbd_precision_at_10": 0.0,
+  "lbd_precision_at_25": 0.08,
+  "lbd_precision_at_50": 0.1,
+  "lift_vs_random": 60.45412087912088,
+  "lift_vs_popularity": 0.35714285714285715,
+  "hits_at_k": [
+   {
+    "a": "energy efficiency",
+    "c": "hardware acceleration",
+    "via": [
+     "embedded systems",
+     "fpga",
+     "fpga accelerator"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "network security",
+    "via": [
+     "authentication protocols",
+     "elliptic curve cryptography",
+     "internet of things"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "spike-timing-dependent plasticity",
+    "via": [
+     "artificial synapses",
+     "neuromorphic computing",
+     "spiking neural networks"
+    ]
+   },
+   {
+    "a": "neuromorphic hardware",
+    "c": "resistive random access memory",
+    "via": [
+     "artificial synapses",
+     "memristors",
+     "neuromorphic computing"
+    ]
+   },
+   {
+    "a": "resistive switching",
+    "c": "spike-timing-dependent plasticity",
+    "via": [
+     "artificial synapses",
+     "memristors",
+     "neuromorphic computing"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "hardware accelerators",
+    "via": [
+     "convolutional neural networks",
+     "fpga",
+     "magnetic tunnel junctions"
+    ]
+   },
+   {
+    "a": "cloud computing",
+    "c": "energy efficiency",
+    "via": [
+     "edge computing",
+     "fpga accelerator",
+     "internet of things"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "memristors",
+    "via": [
+     "artificial synapses",
+     "neuromorphic computing",
+     "on-chip learning"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "performance modeling",
+    "via": [
+     "energy conservation",
+     "energy consumption",
+     "high-performance computing"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "resistive switching",
+    "via": [
+     "artificial synapses",
+     "neuromorphic computing",
+     "power consumption"
+    ]
+   },
+   {
+    "a": "homomorphic encryption",
+    "c": "key management",
+    "via": [
+     "biometric authentication",
+     "cloud security",
+     "impersonation attacks"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "quality of service",
+    "via": [
+     "energy conservation",
+     "energy consumption",
+     "key management"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "neuromorphic hardware",
+    "via": [
+     "artificial synapses",
+     "neuromorphic computing",
+     "spiking neural networks"
+    ]
+   },
+   {
+    "a": "neuromorphic computing",
+    "c": "resistive switching devices",
+    "via": [
+     "conductive filaments",
+     "memory devices",
+     "non-volatile memory"
+    ]
+   },
+   {
+    "a": "memristors",
+    "c": "spiking neural networks",
+    "via": [
+     "crossbar arrays",
+     "neuromorphic computing",
+     "neuromorphic hardware"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "internet of things security",
+    "via": [
+     "fpga",
+     "key management",
+     "system-on-chip"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "synaptic plasticity",
+    "via": [
+     "artificial synapses",
+     "neuromorphic computing",
+     "spiking neural networks"
+    ]
+   },
+   {
+    "a": "apoptosis",
+    "c": "hela cells",
+    "via": [
+     "anticancer activity",
+     "antiproliferative activity",
+     "cervical cancer"
+    ]
+   },
+   {
+    "a": "approximate computing",
+    "c": "energy efficiency",
+    "via": [
+     "in-memory computing",
+     "mnist",
+     "neuromorphic computing"
+    ]
+   },
+   {
+    "a": "artificial synapses",
+    "c": "conductive filaments",
+    "via": [
+     "flexible electronics",
+     "memristors",
+     "neuromorphic computing"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "fault tolerance",
+    "via": [
+     "mnist",
+     "neuromorphic computing",
+     "phase-change memory"
+    ]
+   },
+   {
+    "a": "artificial neural networks",
+    "c": "neuromorphic computing",
+    "via": [
+     "artificial synapses",
+     "resistive random access memory",
+     "resistive switching"
+    ]
+   },
+   {
+    "a": "memristors",
+    "c": "resistive switching devices",
+    "via": [
+     "conductive filaments",
+     "non-volatile memory",
+     "resistive random access memory"
+    ]
+   }
+  ],
+  "method": "hybrid_aa_pop"
+ },
+ {
+  "cutoff": 2021,
+  "train_docs": 2484,
+  "test_docs": 2347,
+  "vocab": 1909,
+  "candidates": 37841,
+  "pool_pairs": 1814469,
+  "true_new_pairs": 2189,
+  "base_rate": 0.001206413556803671,
+  "random_precision": 0.001,
+  "popularity_precision_at_k": 0.24,
+  "k": 50,
+  "methods": {
+   "npmi_abc": 0.12,
+   "common_neighbors": 0.22,
+   "adamic_adar": 0.2,
+   "popularity": 0.24,
+   "hybrid_aa_pop": 0.38
+  },
+  "lbd_precision_at_10": 0.2,
+  "lbd_precision_at_25": 0.12,
+  "lbd_precision_at_50": 0.12,
+  "lift_vs_random": 99.4683782549109,
+  "lift_vs_popularity": 0.5,
+  "hits_at_k": [
+   {
+    "a": "energy efficiency",
+    "c": "hardware acceleration",
+    "via": [
+     "embedded systems",
+     "fpga",
+     "fpga accelerator"
+    ]
+   },
+   {
+    "a": "neuromorphic hardware",
+    "c": "resistive random access memory",
+    "via": [
+     "artificial neural networks",
+     "artificial synapses",
+     "memory devices"
+    ]
+   },
+   {
+    "a": "homomorphic encryption",
+    "c": "post-quantum cryptography",
+    "via": [
+     "differential privacy",
+     "digital signatures",
+     "fpga implementation"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "homomorphic encryption",
+    "via": [
+     "cifar-10",
+     "data privacy",
+     "data security"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "fault tolerance",
+    "via": [
+     "data privacy",
+     "mnist",
+     "neuromorphic chips"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "network security",
+    "via": [
+     "authentication protocols",
+     "elliptic curve cryptography",
+     "internet of things"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "resistive switching",
+    "via": [
+     "artificial neural networks",
+     "artificial synapses",
+     "neuromorphic computing"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "spike-timing-dependent plasticity",
+    "via": [
+     "artificial synapses",
+     "neuromorphic computing",
+     "neuromorphic hardware"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "memristors",
+    "via": [
+     "artificial synapses",
+     "neuromorphic computing",
+     "neuromorphic hardware"
+    ]
+   },
+   {
+    "a": "gpu acceleration",
+    "c": "hardware acceleration",
+    "via": [
+     "homomorphic encryption",
+     "lattice-based cryptography",
+     "number theoretic transform"
+    ]
+   },
+   {
+    "a": "homomorphic encryption",
+    "c": "key management",
+    "via": [
+     "biometric authentication",
+     "cloud security",
+     "digital signatures"
+    ]
+   },
+   {
+    "a": "memristors",
+    "c": "spiking neural networks",
+    "via": [
+     "crossbar arrays",
+     "matrix-vector multiplication",
+     "neuromorphic computing"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "quality of service",
+    "via": [
+     "energy conservation",
+     "energy consumption",
+     "internet of things security"
+    ]
+   },
+   {
+    "a": "blockchain",
+    "c": "edge computing",
+    "via": [
+     "access control",
+     "cloud computing",
+     "electronic health records"
+    ]
+   },
+   {
+    "a": "conductive filaments",
+    "c": "non-volatile memory",
+    "via": [
+     "artificial synapses",
+     "memristors",
+     "neuromorphic computing"
+    ]
+   },
+   {
+    "a": "data privacy",
+    "c": "internet of things",
+    "via": [
+     "big data",
+     "blockchain",
+     "energy efficiency"
+    ]
+   },
+   {
+    "a": "crossbar arrays",
+    "c": "energy efficiency",
+    "via": [
+     "mnist",
+     "neuromorphic chips",
+     "neuromorphic computing"
+    ]
+   },
+   {
+    "a": "resistive switching",
+    "c": "spike-timing-dependent plasticity",
+    "via": [
+     "artificial synapses",
+     "memristors",
+     "neuromorphic computing"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "smart cities",
+    "via": [
+     "covid-19 pandemic",
+     "energy consumption",
+     "internet of things"
+    ]
+   }
+  ],
+  "method": "hybrid_aa_pop"
+ },
+ {
+  "cutoff": 2022,
+  "train_docs": 2974,
+  "test_docs": 1857,
+  "vocab": 2438,
+  "candidates": 62846,
+  "pool_pairs": 2961133,
+  "true_new_pairs": 2448,
+  "base_rate": 0.0008267105867922853,
+  "random_precision": 0.0008267105867922853,
+  "popularity_precision_at_k": null,
+  "k": 50,
+  "methods": {
+   "npmi_abc": 0.1,
+   "common_neighbors": 0.3,
+   "adamic_adar": 0.34,
+   "hybrid_aa_pop": 0.42
+  },
+  "lbd_precision_at_10": 0.1,
+  "lbd_precision_at_25": 0.04,
+  "lbd_precision_at_50": 0.1,
+  "lift_vs_random": 120.96131535947713,
+  "lift_vs_popularity": null,
+  "hits_at_k": [
+   {
+    "a": "energy efficiency",
+    "c": "hardware acceleration",
+    "via": [
+     "approximate computing",
+     "crossbar arrays",
+     "embedded systems"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "resistive switching",
+    "via": [
+     "artificial neural networks",
+     "artificial synapses",
+     "in-memory computing"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "fault tolerance",
+    "via": [
+     "approximate computing",
+     "crossbar arrays",
+     "data privacy"
+    ]
+   },
+   {
+    "a": "access control",
+    "c": "internet of things",
+    "via": [
+     "biometric authentication",
+     "biometric security",
+     "blockchain"
+    ]
+   },
+   {
+    "a": "data privacy",
+    "c": "internet of things",
+    "via": [
+     "big data",
+     "blockchain",
+     "energy efficiency"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "network security",
+    "via": [
+     "authentication protocols",
+     "elliptic curve cryptography",
+     "energy consumption"
+    ]
+   },
+   {
+    "a": "blockchain",
+    "c": "energy efficiency",
+    "via": [
+     "data privacy",
+     "data security",
+     "digital twin"
+    ]
+   },
+   {
+    "a": "homomorphic encryption",
+    "c": "post-quantum cryptography",
+    "via": [
+     "differential privacy",
+     "digital signatures",
+     "fpga implementation"
+    ]
+   },
+   {
+    "a": "artificial neural networks",
+    "c": "memristors",
+    "via": [
+     "artificial synapses",
+     "energy efficiency",
+     "leaky integrate-and-fire neurons"
+    ]
+   },
+   {
+    "a": "leaky integrate-and-fire neurons",
+    "c": "neuromorphic computing",
+    "via": [
+     "65 nm cmos",
+     "artificial neural networks",
+     "crossbar arrays"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "spike-timing-dependent plasticity",
+    "via": [
+     "artificial synapses",
+     "memristors",
+     "neuromorphic computing"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "synaptic plasticity",
+    "via": [
+     "artificial neural networks",
+     "artificial synapses",
+     "crossbar arrays"
+    ]
+   },
+   {
+    "a": "homomorphic encryption",
+    "c": "key management",
+    "via": [
+     "biometric authentication",
+     "cloud security",
+     "data anonymization"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "homomorphic encryption",
+    "via": [
+     "cifar-10",
+     "data privacy",
+     "data security"
+    ]
+   },
+   {
+    "a": "neuromorphic computing",
+    "c": "neuromorphic systems",
+    "via": [
+     "crossbar arrays",
+     "neuromorphic hardware",
+     "non-volatile memory"
+    ]
+   },
+   {
+    "a": "blockchain",
+    "c": "cloud security",
+    "via": [
+     "access control",
+     "cloud computing",
+     "data encryption"
+    ]
+   },
+   {
+    "a": "neuromorphic computing",
+    "c": "time series forecasting",
+    "via": [
+     "delayed feedback",
+     "hopfield neural network",
+     "recurrent neural networks"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "reinforcement learning",
+    "via": [
+     "driving cycles",
+     "electric vehicles",
+     "energy consumption"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "power efficiency",
+    "via": [
+     "approximate computing",
+     "crossbar arrays",
+     "keyword spotting"
+    ]
+   },
+   {
+    "a": "conductive filaments",
+    "c": "non-volatile memory",
+    "via": [
+     "artificial synapses",
+     "memristors",
+     "neuromorphic computing"
+    ]
+   },
+   {
+    "a": "gpu acceleration",
+    "c": "hardware acceleration",
+    "via": [
+     "homomorphic encryption",
+     "lattice-based cryptography",
+     "number theoretic transform"
+    ]
+   }
+  ],
+  "method": "hybrid_aa_pop"
+ },
+ {
+  "cutoff": 2023,
+  "train_docs": 3477,
+  "test_docs": 1354,
+  "vocab": 3033,
+  "candidates": 97070,
+  "pool_pairs": 4584629,
+  "true_new_pairs": 2411,
+  "base_rate": 0.000525887699964381,
+  "random_precision": 0.000525887699964381,
+  "popularity_precision_at_k": null,
+  "k": 50,
+  "methods": {
+   "npmi_abc": 0.1,
+   "common_neighbors": 0.36,
+   "adamic_adar": 0.28,
+   "hybrid_aa_pop": 0.36
+  },
+  "lbd_precision_at_10": 0.2,
+  "lbd_precision_at_25": 0.2,
+  "lbd_precision_at_50": 0.1,
+  "lift_vs_random": 190.1546661136458,
+  "lift_vs_popularity": null,
+  "hits_at_k": [
+   {
+    "a": "energy efficiency",
+    "c": "fault tolerance",
+    "via": [
+     "approximate computing",
+     "crossbar arrays",
+     "data privacy"
+    ]
+   },
+   {
+    "a": "resistive switching",
+    "c": "spike-timing-dependent plasticity",
+    "via": [
+     "artificial synapses",
+     "bipolar switching",
+     "electrochemical metallization"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "synaptic plasticity",
+    "via": [
+     "artificial neural networks",
+     "artificial neurons",
+     "artificial synapses"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "homomorphic encryption",
+    "via": [
+     "cifar-10",
+     "data privacy",
+     "data security"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "resistive switching",
+    "via": [
+     "artificial neural networks",
+     "artificial synapses",
+     "endurance"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "reinforcement learning",
+    "via": [
+     "attention mechanism",
+     "directed acyclic graphs",
+     "driving cycles"
+    ]
+   },
+   {
+    "a": "leaky integrate-and-fire neurons",
+    "c": "neuromorphic computing",
+    "via": [
+     "65 nm cmos",
+     "artificial neural networks",
+     "crossbar arrays"
+    ]
+   },
+   {
+    "a": "neuromorphic computing",
+    "c": "neuromorphic systems",
+    "via": [
+     "0.18 μm cmos",
+     "crossbar arrays",
+     "neuromorphic hardware"
+    ]
+   },
+   {
+    "a": "blockchain",
+    "c": "energy efficiency",
+    "via": [
+     "data privacy",
+     "data security",
+     "digital twin"
+    ]
+   },
+   {
+    "a": "access control",
+    "c": "internet of things",
+    "via": [
+     "biometric authentication",
+     "biometric security",
+     "blockchain"
+    ]
+   },
+   {
+    "a": "data privacy",
+    "c": "internet of things",
+    "via": [
+     "adversarial attacks",
+     "big data",
+     "blockchain"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "smart cities",
+    "via": [
+     "covid-19 pandemic",
+     "edge ai",
+     "edge computing"
+    ]
+   },
+   {
+    "a": "internet of things",
+    "c": "privacy preservation",
+    "via": [
+     "blockchain",
+     "blockchain security",
+     "communication cost reduction"
+    ]
+   },
+   {
+    "a": "artificial neural networks",
+    "c": "memristors",
+    "via": [
+     "artificial neurons",
+     "artificial synapses",
+     "energy efficiency"
+    ]
+   },
+   {
+    "a": "blockchain",
+    "c": "cloud security",
+    "via": [
+     "access control",
+     "cloud computing",
+     "data encryption"
+    ]
+   },
+   {
+    "a": "blockchain",
+    "c": "internet of things security",
+    "via": [
+     "cyber-physical security",
+     "data integrity",
+     "edge computing"
+    ]
+   },
+   {
+    "a": "homomorphic encryption",
+    "c": "post-quantum cryptography",
+    "via": [
+     "data aggregation",
+     "differential privacy",
+     "digital signatures"
+    ]
+   },
+   {
+    "a": "energy efficiency",
+    "c": "network security",
+    "via": [
+     "authentication protocols",
+     "elliptic curve cryptography",
+     "energy consumption"
+    ]
+   }
+  ],
+  "method": "hybrid_aa_pop"
+ }
+]
