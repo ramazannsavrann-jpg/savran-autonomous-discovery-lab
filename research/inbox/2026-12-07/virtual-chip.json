@@ -1,0 +1,477 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Thermodynamic Energy Bounds and Climate Applications of Chemistry Computing: Formal Language Costs and Nonlinear Dynamics",
+  "url": "https://zenodo.org/records/24942171",
+  "published": "2026-12-07",
+  "authors": [
+   "HUANG, Wanhong"
+  ],
+  "summary": "Rapid global expansion of artificial intelligence infrastructure has elevated computational electricity consumption, freshwater cooling demand, and embodied hardware emissions into first-order constraints for climate mitigation. Chemistry computing is frequently invoked as a low-power biological alternative capable of approaching the Landauer floor, yet rigorous physics-based assessments remain scarce, and naive comparisons routinely omit chemical driving affinities, stochastic precision taxes, microfluidic pumping, optical readout, reagent synthesis enthalpy, and solvent waste. This monograph establishes a complete thermodynamic, formal-language, nonlinear-dynamical, and environmental lifecycle theory quantifying exactly where chemistry computing reduces computational energy and climate impact and where digital silicon retains decisive superiority. Eleven formal theorems and six formal propositions anchor the theoretical analysis across stochastic thermodynamics, formal language theory, nonlinear dynamics, and green chemistry. Extending Landauer, Bennett, Wolpert, and Ouldridge&ndash;Wolpert thermodynamics to weighted probabilistic chemical grammars, a Five-Term Expected-Language ",
+  "doi": "10.17613/87ez7-m9c89",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 3,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/smolified-verilog-sovereign-chip-7b-GGUF",
+  "url": "https://huggingface.co/mradermacher/smolified-verilog-sovereign-chip-7b-GGUF",
+  "published": "2026-02-15",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 125 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 125,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SABLE - Structural Antibody Benchmark for deep-Learning Evaluation",
+  "url": "https://zenodo.org/records/24538863",
+  "published": "2026-11-25",
+  "authors": [
+   "Cohen, Tomer",
+   "Bhattacharya, Haimasree",
+   "Ozery-Flato, Michal",
+   "Schneidman, Dina"
+  ],
+  "summary": "SABLE - S tructural A ntibody B enchmark for deep- L earning E valuation - is a curated database and benchmark for antibody-structure machine learning. SABLE provides processed antibody variable-domain structures, sequence and CDR annotations, antigen metadata, train/test split labels, redundancy annotations, downloadable data files, and software tools for data loading and training. The goal of SABLE is to make antibody-structure data easy to inspect, download, and use in reproducible machine-learning experiments. Antibody datasets are especially sensitive to data leakage: related antibodies can share nearly identical complementarity-determining regions (CDRs), high variable-domain sequence identity, or homologous antigen targets. SABLE therefore treats splits, redundancy grouping, and leakage-control metadata as core parts of the dataset rather than as optional annotations. By providing a fixed, leakage-aware train/test split, SABLE aims to support fairer comparison between deep-learning methods for antibody structure prediction, antibody-antigen modeling, representation learning, docking, paratope and epitope prediction, and related tasks. We encourage users to report the exact S",
+  "doi": "10.5281/zenodo.24538863",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1167,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quantitative Data on Coping-Strategy Adoption and Perceived Effectiveness among Small-Scale Fishers in Lukanga Swamp, Zambia",
+  "url": "https://zenodo.org/records/24674220",
+  "published": "2026-11-30",
+  "authors": [
+   "Njobvu, Jimmy",
+   "Banout, Jan",
+   "Mulenga, John"
+  ],
+  "summary": "This dataset accompanies the study entitled \"Livelihood impacts of Salvinia molesta invasion and fishers' coping responses in Lukanga Swamp, Zambia: implications for invasive aquatic plant management.\" The dataset comprises anonymised quantitative household survey data collected between August 2016 and March 2017 in Lukanga Swamp, Central Province, Zambia. Of the 150 households surveyed, 149 provided valid responses on coping-strategy adoption. The deposit contains household-level data on the adoption of eight coping-response categories, comprising seven named strategies and an additional \"other\" category. It also includes a long-format dataset of 525 perceived-effectiveness ratings contributed by 149 respondents across the seven named strategies. Effectiveness was rated on a five-point scale ranging from 1 (Ineffective) to 5 (Very effective). Only respondents who had adopted a particular strategy provided an effectiveness rating. The 525 ratings therefore represent repeated observations from respondents rather than independent survey participants The deposit includes an Excel workbook, CSV datasets, a variable codebook, estimated marginal means, Bonferroni-adjusted pairwise compar",
+  "doi": "10.5281/zenodo.24674220",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 12,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MPS: A Multi-Perspective Benchmark For Assessing Spurious Correlations in Text Classification",
+  "url": "https://zenodo.org/records/24934310",
+  "published": "2026-12-07",
+  "authors": [
+   "Zou, Liangjun",
+   "Ren, Pinze",
+   "Yang, Zhongliang",
+   "Chen, Zhen",
+   "Wu, Yinjun",
+   "Zhou, Linna"
+  ],
+  "summary": "Text classification models often learn non-essential correlations in training data, causing high overall accuracy to conceal unstable behavior under distribution shifts. We propose MPS (Multi-Perspective Benchmark for Assessing Spurious Correlations in Text Classification), a benchmark that evaluates five spurious-correlation types across eight widely used datasets, producing 40 controlled evaluation settings. MPS covers sentence-level concept, core-word concept, negation-based, question-based, and word-frequency-based correlations, and uses a new evaluation system to characterize shortcut-induced robustness failures. Experiments with diverse text classification models, large language models, conventional machine learning baselines, and representative mitigation methods reveal persistent vulnerabilities, especially under question-based shortcuts. Human comparison further shows that current models still lag behind human reasoning on several sentiment and toxicity settings.",
+  "doi": "10.5281/zenodo.24934310",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CalibEEG: Model-agnostic prediction–observation fusion for valid event-related potential inference from corrupted EEG (Code, Cryptographic Protocols, and Benchmark Results)",
+  "url": "https://zenodo.org/records/24932336",
+  "published": "2026-12-07",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "This anonymized archive provides the open-source Python implementation, cryptographic protocol manifests, and benchmark reproduction outputs accompanying the manuscript \"Model-agnostic prediction&ndash;observation fusion for valid event-related potential inference from corrupted EEG\" (under peer review). Overview CalibEEG is a model-agnostic Python library (compatible with MNE-Python mne.Epochs data structures) that orthogonally fuses cross-subject predictive priors&mdash;ranging from spatial spherical splines, MICE, kernel ridge regression and SAITS to self-supervised EEG foundation models (CBraMod and ZUNA1.1)&mdash;with participant-level physical EEG observations. It eliminates cross-subject amortization bias via covering shadow masks, quantifies spatial&ndash;temporal uncertainty across irregular three-dimensional channel&ndash;time masks via vectorized Frobenius-nearest PSD multi-block covariance estimation, audits trial exchangeability via common-support propensity gating, and exports signal-consistent single-trial EEG tensors whose arithmetic average matches the fused ERP to machine precision. Contents of this archive 1. src/calibeeg/ &mdash; Core Python package (calibration",
+  "doi": "10.5281/zenodo.24932336",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AD-GCN: Axis-Decoupled Graph Convolutional Network for Aspect Sentiment Triplet Extraction",
+  "url": "https://zenodo.org/records/24933720",
+  "published": "2026-12-07",
+  "authors": [
+   "Deng, Haijun",
+   "Yu, Zihao",
+   "Sun, Jun"
+  ],
+  "summary": "Aspect Sentiment Triplet Extraction (ASTE) jointly identifies aspect terms, opinion terms, and their associated sentiment polarities. Existing graph-based ASTE models effectively capture non-local token interactions, yet their edge representations remain dominated by pair-specific information and insufficiently exploit two complementary sources of structure: explicit sentence-level semantic signals shared across candidate pairs and the role-specific row/column organization of the aspect&ndash;opinion edge matrix. We propose AD-GCN, an Axis-Decoupled Graph Convolutional Network that performs semantic&ndash;structural edge refinement. Its Global-Context Biaffine (GC-Biaffine) augments conventional biaffine relations with a shared sentence-level semantic representation, while Axis-Decoupled Convolution (ADConv) separately models the aspect and opinion axes and captures multi-scale pairing patterns. Experiments on two standard ASTE dataset versions covering eight benchmark settings show that AD-GCN achieves the best reported F1 among the compared methods, outperforming EMC-GCN by up to 4.06 F1 points.",
+  "doi": "10.5281/zenodo.24933720",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Do Vision-Language Models Truly Count? Revealing the Semantic-Localization Gap in Dense Crowd Understanding",
+  "url": "https://zenodo.org/records/24933197",
+  "published": "2026-12-07",
+  "authors": [
+   "Das, Bibek",
+   "Nareti, Utsav Kumar",
+   "Prajapati, Sourabh",
+   "Adak, Chandranath",
+   "Chattopadhyay, Soumi",
+   "Saqib, Muhammad",
+   "Anwar, Saeed"
+  ],
+  "summary": "Although Vision-Language Models (VLMs) demonstrate strong visual reasoning capabilities, it remains unclear whether their numerical predictions in dense crowds are grounded in individual instances or derived from coarse scene-level density cues. We investigate this question in dense crowd counting and introduce VisionCrowdTest, a benchmark comprising 1304 images and over 398K annotated heads across RGB, aerial, thermal, and infrared modalities and low, medium, and high-density crowd regimes. We conduct a unified zero-shot evaluation of counting accuracy and instance-level spatial grounding across five state-of-the-art VLMs. As crowd density increases, counting errors rise sharply, while spatial alignment remains consistently weak, revealing a growing mismatch between numerical predictions and their supporting spatial evidence. This divergence is consistent with increasing reliance on coarse scene-level density cues rather than fine-grained instance-level evidence as crowd congestion intensifies. VisionCrowdTest provides a diagnostic benchmark for assessing whether multimodal models&rsquo; numerical predictions are supported by fine-grained spatial evidence.",
+  "doi": "10.5281/zenodo.24933197",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FAIR Scoring Algorithm - FAIR Assessment of Life Science Repositories and Knowledgebases",
+  "url": "https://zenodo.org/records/24931424",
+  "published": "2026-12-07",
+  "authors": [
+   "Lister, Allyson",
+   "Granell, Ramon",
+   "Thurston, Milo"
+  ],
+  "summary": "This FAIR scoring algorithm for Life Science Repositories and Knowledgebases provides a transparent, community-defined method for evaluating the FAIR-enabling qualities of life science databases registered in FAIRsharing. It specifies the executable FAIR tests, their weightings and evaluation conditions, enabling reproducible assessment and guidance aligned with the FAIR Principles. In order for your database to be assessed, you need only to have it registered in FAIRsharing. Visit https://benchmarks.fairsharing.org/ to run an ad hoc evaluation. The algorithm implements the FAIR Benchmark for Assistance for Repositories and Knowledgebases (FAIR LS-ARK) , the life-science specialisation of the FAIRsharing database-level FAIRness benchmark. The benchmark provides a structured set of metrics for evaluating database-level characteristics and the FAIR-support capabilities that databases provide for the records they contain. The algorithm follows the OSTrails Assessment Interoperability Framework (Assess-IF) , which separates community-defined FAIR requirements from executable tests, scoring algorithms and assessment results. This supports transparent, reusable and adaptable FAIR evaluat",
+  "doi": "10.5281/zenodo.24931424",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "other",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FAIR Scoring Algorithm - FAIR Assessment of Repositories and Knowledgebases",
+  "url": "https://zenodo.org/records/24931410",
+  "published": "2026-12-07",
+  "authors": [
+   "Lister, Allyson",
+   "Granell, Ramon",
+   "Thurston, Milo"
+  ],
+  "summary": "This FAIR scoring algorithm for Repositories and Knowledgebases provides a transparent, community-defined method for evaluating the FAIR-enabling qualities of databases registered in FAIRsharing. It specifies the executable FAIR tests, their weightings and evaluation conditions, enabling reproducible assessment and guidance aligned with the FAIR Principles. In order for your database to be assessed, you need only to have it registered in FAIRsharing. Visit https://benchmarks.fairsharing.org/ to run an ad hoc evaluation. The algorithm implements the FAIR Benchmark for Assistance for Repositories and Knowledgebases (FAIR ARK) , which provides a subject-agnostic benchmark for evaluating database-level FAIR-enabling characteristics and the FAIR-support capabilities that databases provide for the records they contain. The algorithm follows the OSTrails Assessment Interoperability Framework (Assess-IF) , which separates community-defined FAIR requirements from executable tests, scoring algorithms and assessment results. This supports transparent, reusable and adaptable FAIR evaluation across repositories and knowledgebases.",
+  "doi": "10.5281/zenodo.24931410",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "other",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Interim HNDL defences in TLS 1.3: Benchmark code, raw measurements and analysis scripts",
+  "url": "https://zenodo.org/records/24932706",
+  "published": "2026-12-07",
+  "authors": [
+   "Pallivalappil, Abdul Shareef"
+  ],
+  "summary": "Code and data behind the paper",
+  "doi": "10.5281/zenodo.24932706",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Topology of Information Graphs in Cosmic Cycles and the Asymptotic Formula for Information Energy at Higher Octaves Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.",
+  "url": "https://zenodo.org/records/24932965",
+  "published": "2026-12-07",
+  "authors": [
+   "HAMZAH, SEYED RASOUL"
+  ],
+  "summary": "در این سند، ساختار ریاضی و محاسباتی بر پایه قفل یکانی دترمینان ژاکوبین (\\(\\det(J) = 1.0000\\)) ، سد هولوگرافیک خلأ (\\(\\epsilon _{\\text{floor}}\\)) و ضرب تانسوری کرونکر در فضاهای با ابعاد اول فرد متوالی استوار است. در ادامه، تمامی فرمول&zwnj;ها، پارامترهای عددی، معادلات لاگرانژین و نتایج ممیزی داده&zwnj;های رصدی مستخرج از این سند، بدون ساده&zwnj;سازی تشریح می&zwnj;شوند. [1] &nbsp; &nbsp; ۱. بنیان&zwnj;های ریاضی و فرمول&zwnj;های مادر در سند &nbsp; الف) ابرلاگرانژین مادر ۱۱۵۵ بعدی (\\(\\mathcal{L}_{\\text{Master}}^{(1155)}\\)) &nbsp; &nbsp; در بخش اول سند (صفحه ۲)، کنش کیهانی روی منیفلد کسری-تانسوری به صورت زیر فرمول&zwnj;بندی شده است: [1] \\(\\mathcal{L}_{\\text{Master}}^{(1155)}=\\oint _{V_{1155}}\\sqrt{-\\det (H_{1155})}\\cdot \\Big[\\Pi _{\\text{I}}+\\Pi _{\\text{II}}-\\Pi _{\\text{III}}+\\Pi _{\\text{IV}}+\\Pi _{\\text{V}}\\Big]\\,d^{D_{f}}x+\\lambda _{G}\\det (J_{HG})\\) بلوک اول (\\(\\Pi _{\\text{I}}\\) - دینامیک اسپینور و لنگرگاه جرم-اطلاعات): شامل دو نمایش هم&zwnj;ارز با ثابت امگا-پلانک حمزه (\\(\\hbar_\\Omega = 1.155 \\times 10^{-34}\\text{ J}\\cdot\\text{s}\\)) و تانسور مرتبه چهارم \\(H_{abcd}^{(1155)}\\) است: \\(\\Pi _{\\text{I}}=i\\hbar _{\\Omega }\\={\\Psi }\\left[\\Gamma _{(1155)}^{a}\\left(\\partial _{a}+i\\theta \\sum _{b,",
+  "doi": "10.5281/zenodo.24932965",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CANELINK-ICASA dataset of sugarcane experiment in Corsica - Aleria experiment - 2022-2025",
+  "url": "https://zenodo.org/records/24941220",
+  "published": "2026-12-07",
+  "authors": [
+   "Poser, Christophe",
+   "Pilloni, Raphaël",
+   "Christina, Mathias"
+  ],
+  "summary": "Sugarcane experimental dataset standardized within the CANELINK project of the International Consortium for Sugarcane Modeling (ICSM), following the ICASA data standards. Details about the experiment are provided in the ReadMe sheet of the dataset. Files included: CANELINK dataset: in .xlsx, .csv and .txt formats 1_Quality_structure: report on the dataset&rsquo;s structural quality (template compliance, dictionary compatibility, identifier coherence) 2_Quality_data: visual summary of crop management and observed variables",
+  "doi": "10.5281/zenodo.24941220",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication Data for: \"When Markets Override Legal Norms: The Political Economy of Deforestation and the Limits of the Rule of Law\"",
+  "url": "https://zenodo.org/records/24940800",
+  "published": "2026-12-07",
+  "authors": [
+   "Gomes Neto, José Mário Wanderley"
+  ],
+  "summary": "This dataset contains the replication files, calibrated truth tables, and computational scripts supporting the article \"When Markets Override Legal Norms: The Political Economy of Deforestation and the Limits of the Rule of Law.\" Employing crisp-set Qualitative Comparative Analysis (csQCA), the study investigates the extent to which the rule of law and state bureaucratic capacity are sufficient to curb forest loss in the face of agricultural land-use pressure across 17 continental Latin American countries. Methodology &amp; Data Sources Raw continuous indicators were extracted from three international repositories, audited, and dichotomized into crisp sets ( 0 or 1 ) using the regional median split: Forest Conservation Performance ( $Y$ ): Standardized forest score ( FOR.new ) from the 2026 Environmental Performance Index (EPI), Yale Center for Environmental Law &amp; Policy / CIESIN, Columbia University (threshold: $&gt; 12.77$ ). Rule of Law ( $X_1$ ): Rule of Law index ( v2x_rule ) from the Varieties of Democracy (V-Dem v14) dataset, University of Gothenburg (threshold: $&gt; 0.540$ ). State Bureaucratic Capacity ( $X_2$ ): Rigorous and Impartial Public Administration indicator ",
+  "doi": "10.5281/zenodo.24940800",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Winter cereal-legume crop mixtures for low-input biomass production in a cool temperate arable system: five linked case studies in Scotland",
+  "url": "https://zenodo.org/records/24939338",
+  "published": "2026-12-07",
+  "authors": [
+   "Iannetta, Pietro",
+   "Newton, Adrian"
+  ],
+  "summary": "This dataset brings together field measurements and silage analyses from five linked case studies of winter cereal and legume mixtures grown in Scotland. Seven field trials, harvested between 2015 and 2018, examined how crop species, variety, sowing proportion and nitrogen fertiliser rate influenced the amount of wholecrop forage harvested and its value as livestock feed. In 2015 and 2016, the same crop combinations were grown at two contrasting sites, allowing their performance to be compared between Balruddery Farm, a relatively dry arable site near Dundee, and Hartwood Home Farm, a wetter grassland site in North Lanarkshire. The subsequent trials at Balruddery examined how the choice of cereal and legume varieties and their proportions at sowing affected performance. The final trial tested pea and faba bean mixtures with barley, oats or rye in 300 m&sup2; plots sown with a commercial farm drill. The trials compared crops grown alone with mixtures containing different numbers and proportions of species. Nitrogen treatments varied by trial and ranged from no applied nitrogen to the full recommended fertiliser rate for winter feed barley. Crops were cut in July, wilted and baled. T",
+  "doi": "10.5281/zenodo.24939338",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supplementary materials for Corporate information control and the limits of shareholder monitoring: evidence from China",
+  "url": "https://zenodo.org/records/24939284",
+  "published": "2026-12-07",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "This dataset contains eight supplementary files accompanying the research article &ldquo;Corporate information control and the limits of shareholder monitoring: evidence from China&rdquo;. The materials include the judicial corpus inventory, coding tables, procedural analysis, source documentation, comparative case evidence, reproducibility materials and supplementary tables.",
+  "doi": "10.5281/zenodo.24939284",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supporting Data for the Antifungal Activity of Aqueous Extracts of Ulva lactuca, Fucus vesiculosus and Gracilaria multipartita Against Fusarium oxysporum",
+  "url": "https://zenodo.org/records/24912761",
+  "published": "2026-12-07",
+  "authors": [
+   "BAKI SENHAJI, NOUZHA"
+  ],
+  "summary": "This dataset contains supporting data associated with the study investigating the in vitro antifungal activity of aqueous pressurized hot water extracts (PHWE) from three marine macroalgae, Ulva lactuca , Fucus vesiculosus and Gracilaria multipartita , against the phytopathogenic fungus Fusarium oxysporum . The dataset includes experimental results from antifungal assays evaluating mycelial growth inhibition, spore germination and sporulation, together with data from spectrophotometric phytochemical analyses and untargeted nanoLC&ndash;ESI(&minus;)&ndash;HRMS/MS profiling. The metabolomics data provide a descriptive overview of putatively annotated metabolites detected in the aqueous extracts. Three independent extractions from the same homogenized biomass were pooled into one composite sample per species before nanoLC-MS/MS analysis. Consequently, these data are intended for exploratory chemical characterization and do not support statistical comparisons of metabolite abundance between species. The dataset is provided to support the interpretation, transparency and reproducibility of the findings reported in the associated scientific article.",
+  "doi": "10.5281/zenodo.24912761",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Caputo–Volterra Relaxation: Datasets and Computational Scripts",
+  "url": "https://zenodo.org/records/24939873",
+  "published": "2026-12-07",
+  "authors": [
+   "Hajjaji, Chaimae",
+   "Farhane, Mehdi",
+   "Kaddar, Abdelilah"
+  ],
+  "summary": "This dataset and code archive accompanies the research manuscript entitled &ldquo;Dimensionally Consistent Caputo&ndash;Volterra Modelling of Neural Relaxation with Fixed-Rank Memory Compression&rdquo; (Manuscript RICO-D-26-00865). Version 1.1.0 accompanies the second revision of the manuscript and contains the scripts and results needed to reproduce its new tables. It adds the script and outputs that rebuild the summary tables of the second revision from the archived results (accuracy and cost of the SOE rules, errors and observed orders of the evolution step, repeated-noise simulations, timescale estimates), the source and data of the merged Figure 5, the figure and table files read by the article, and the provenance of re-rendered figures. No computation was re-run. The archive contains synthetic numerical data, computational scripts, Google Colab notebooks, numerical outputs, execution logs, configuration information, random seeds, and reproducibility documentation supporting the study. The computational investigations cover Caputo&ndash;Volterra relaxation, Mittag&ndash;Leffler function evaluation, sum-of-exponentials memory compression, numerical accuracy, computational perfo",
+  "doi": "10.5281/zenodo.24939873",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 17,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for Validation of EarthCARE ATLID Aerosol Retrievals and Evaluation of CAMS Near-Real-Time Forecasts: Case Studies Including the 2025 Canadian Wildfires",
+  "url": "https://zenodo.org/records/23320599",
+  "published": "2026-12-07",
+  "authors": [
+   "Wang, Xuemei",
+   "Donovan, David Patrick",
+   "Tsikerdekis, Athanasios",
+   "Wang, Ping",
+   "van Zadelhoff, Gerd-Jan"
+  ],
+  "summary": "The compressed the data contains the following files: 1. &nbsp; &nbsp;ATLID_AERONET_CAMS_AOD contains 1-year all collocated AOD from ATLID, AERONET and CAMS: &bull; &nbsp; &nbsp;All collocated pairs: 122024-2025_all_collocated_&lt;data&gt;&hellip;_AOD_&lt;collocation distance&gt;.csv &bull; &nbsp; &nbsp;Gridded 2deg AOD in ATLID, CAMS NRT and CAMS CTL: 122024-112025_ATLID_CAMS_&lt;NRT/CTL&gt;_2deg_AOD.nc 2. &nbsp; &nbsp;1year_2deg contains the gridded monthly mean aerosol extinction coefficients and AOD:&nbsp; &bull; &nbsp; &nbsp;ext: extinction coefficients from ATLID (ATLID_ext_&lt;month&gt;_&lt;year&gt;.nc), CAMS NRT (CAMS_NRT_ext_&lt;month&gt;_&lt;year&gt;.nc), and CAMS CTL (CAMS_CTL_ext__&lt;month&gt;_&lt;year&gt;.nc). &bull; &nbsp; &nbsp;aod: AOD from ATLID and CAMS NRT (ATLID_CAMS_NRT_2deg_AOD_&lt;year&gt;_&lt;month&gt;.nc) and CAMS CTL (CAMS_CTL_2deg_AOD_&lt;year&gt;_&lt;month&gt;.nc) 3. &nbsp; &nbsp;ATLID_Baseline_CA contains the reprocessed level 2 EBD and TC files. 4. &nbsp; &nbsp;Saskatchewan_fire_data contains all the HYSPLIT, ATLID and CAMS data for section 3.3.1. &bull; &nbsp; &nbsp;Attributed_ATLID_retrievals_and_collocated_CAMS_data:&nbsp; &nbsp; &nbsp; o &nbsp; &n",
+  "doi": "10.5281/zenodo.23320599",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 4,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A new species of Trebouxia from Physconia grisea in Germany and validation and epitypification of various Trebouxia names in current use",
+  "url": "https://zenodo.org/records/24940325",
+  "published": "2027-01-31",
+  "authors": [
+   "Ploch, Sebastian",
+   "Thines, Marco"
+  ],
+  "summary": "This dataset includes the multiple sequence alignment (MSA_Trebouxia_frankschierlii.fas) and the phylogenetic trees of the Minimum Evolution (MEGA7_MinimumEvolution_tree.tre), Maximum Likelihood (trease-RAxML_ng.tre), and Bayesian Inference (trease-BaysianInference.tre) of the publication \"A new species of Trebouxia from Physconia grisea in Germany and validation and epitypification of various Trebouxia names in current use\"",
+  "doi": "10.5281/zenodo.24940325",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

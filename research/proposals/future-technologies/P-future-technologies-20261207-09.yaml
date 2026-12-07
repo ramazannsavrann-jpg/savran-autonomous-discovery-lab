@@ -1,0 +1,39 @@
+id: P-future-technologies-20261207-09
+project: future-technologies
+status: proposed
+evidence_class: E
+created: '2026-12-07'
+source:
+  title: 'Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory'
+  url: https://arxiv.org/abs/2611.40538v1
+  reliability: preprint
+  published: '2026-11-30'
+  cited_by_count: 0
+claim:
+  text: data tiles fit within retention limits, yielding <1% refresh energy overhead. A pure GainCell cache hi
+  value: 1.0
+  unit: '%'
+  metric: energy
+opportunity_score: 4.0
+score_parts:
+  relevance: 2
+  claims: 2
+  complexity: 0
+  novelty: 0
+  reproducible: 0
+  impact: 0.0
+question: Kaynaktaki iddia (1 % (energy)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine uyarlanabilir
+  mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 1 % (energy) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile ölçülür
+  (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: 'python -m lab hypothesis new future-technologies "Let2Gain: Efficient LLM Inference on 2.5D Chiplet
+  Architectu" --source https://arxiv.org/abs/2611.40538v1'

@@ -1,0 +1,368 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery",
+  "url": "https://arxiv.org/abs/2612.07372v1",
+  "published": "2026-12-04",
+  "authors": [
+   "Kumar Saurabh",
+   "Debapriya Das",
+   "Rahul Kumar Singh",
+   "Shanti Swarup Nayak",
+   "Kumarjit Pathak"
+  ],
+  "summary": "Large language models can support machine-learning research by proposing code changes, running experiments, interpreting results, and selecting subsequent experiments. Recent systems such as autoresearch, FunSearch, and AlphaEvolve illustrate the potential of this iterative approach. Forecasting presents a distinct challenge: its evaluation depends on empirical error over a held-out future window, rather than an exact verifier, and can therefore be affected by leakage or overfitting. We study whether an LLM-driven propose execute and evaluate loop can be adapted to this setting. The agent modifies a single dataset-agnostic predict function and retains a change only when it improves a frozen, held-out evaluation harness. On the M5 competition benchmark, the resulting sequence of experiments reduces the seasonal-naive WRMSSE from 0.807 to 0.542 under the official 12-level dollar-weighted metric. During the run, the agent selects a global gradient-boosted model, short autoregressive lags, Tweedie loss, and zero-masking for inactive items. Its largest individual improvement comes from reconstructing the deterministic SNAP calendar signal from information available at the forecast origi",
+  "doi": null,
+  "arxiv_id": "2612.07372v1",
+  "query": "abs:\"FunSearch\" OR abs:\"AlphaEvolve\"",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A zero-free half-plane for the five-row exponential assignment problem",
+  "url": "https://zenodo.org/records/24942500",
+  "published": "2026-12-07",
+  "authors": [
+   "GeWu SciLab"
+  ],
+  "summary": "Let&nbsp; C n &nbsp;be the minimum cost of an assignment of five rows to distinct columns of a&nbsp; 5 &times; n &nbsp;matrix with independent rate-one exponential entries. We prove that every zero of the rational continuation of&nbsp; E e t C n &nbsp;satisfies&nbsp; Re t &gt; n &nbsp;, for every integer&nbsp; n &ge; 5 &nbsp;. In particular, W&auml;stlund's zero-free-disk conjecture holds for this family. The proof clears denominators in W&auml;stlund's recursion and certifies Hurwitz stability by coefficient positivity in the shifted size variable&nbsp; n &minus; 5 &nbsp;. The accompanying verifier uses exact arithmetic and covers the entire size range by one symbolic computation.",
+  "doi": "10.5281/zenodo.24942500",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "lean-pkg: a registry and trust gate for Lean 4 formalization packages",
+  "url": "https://zenodo.org/records/24942407",
+  "published": "2026-12-07",
+  "authors": [
+   "Chen, Le"
+  ],
+  "summary": "Added palomar check warns when a Challenge defines notation, syntax , a macro, an elaborator or a delaborator (#484; #482): one warn gap, challenge.notation , lists each with its line, since such a command can make a theorem print as something other than what the kernel checks. The comparator guide's &quot;Do not weaken the statement&quot; checklist gains an item 7. receipt check --json lists every unlisted assumption in unlisted_assumptions[] (#489; #486); the text output, which shows the first and a count, now says so. Absent when there is none. Changed claims ledger : the hypothesis-not-in-type detail says why a Challenge binder headed by a renamed copy ( &lt;Prefix&gt;.X ) does not count as X and points to the comparator guide (#490; #487). The rule is unchanged. Fixed public-safety --baseline REF no longer reads the content of a tracked file that is byte-identical to its blob at REF (#475): every hit in it would be pre-existing, so the verdict is unchanged. A field report: with a baseline whose history walk covered 11 commits, the tree scan still decompressed every large receipt and took over 10 minutes. JSON baseline.unchanged_files counts the files not read. The hypotheses p",
+  "doi": "10.5281/zenodo.24942407",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 131,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Navarro's problem on character counts and the Héthelyi–Külshammer conjecture",
+  "url": "https://zenodo.org/records/24939229",
+  "published": "2026-12-07",
+  "authors": [
+   "Fan, Xiang"
+  ],
+  "summary": "We give an affirmative answer to Navarro's question: if $J$ is a finite $p'$-group, $U$ is a nonzero finite $\\mathbb F_p J$-module and the largest normal $p'$-subgroup $Z$ of $U\\rtimes J$ is central, then at least $2\\sqrt{p-1}$ irreducible characters of $U\\rtimes J$ lie over each irreducible character of $Z$. We prove an equivalent statement: for every linear action of a finite $p'$-group on a nonzero finite $\\mathbb F_p$-space and every complex factor set, the sum, over one representative of each orbit, of the numbers of irreducible projective characters of the corresponding stabilizers, with the factor set restricted to each stabilizer, is at least $2\\sqrt{p-1}$. The proof uses the structure of primitive linear groups and the classification of finite simple groups. As a consequence, we deduce the H&eacute;thelyi&ndash;K&uuml;lshammer conjecture from the numerical blockwise Alperin weight conjecture. Under the Alperin&ndash;McKay conjecture we obtain the same bound for the number of height-zero characters in positive-defect blocks, and under the Alperin&ndash;McKay&ndash;Navarro conjecture for those fixed by the Galois automorphism that fixes $p'$-roots of unity and raises roots o",
+  "doi": "10.5281/zenodo.24939229",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "pugant/grug-35b-v2-ROCmFP4-STRIX_LEAN",
+  "url": "https://huggingface.co/pugant/grug-35b-v2-ROCmFP4-STRIX_LEAN",
+  "published": "2026-08-12",
+  "authors": [
+   "pugant"
+  ],
+  "summary": "model · image-text-to-text · indirme 494 · beğeni 1 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 494,
+   "likes": 1,
+   "pipeline_tag": "image-text-to-text",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "pugant/Ornith-1.5-35B-ROCmFP4-STRIX_LEAN",
+  "url": "https://huggingface.co/pugant/Ornith-1.5-35B-ROCmFP4-STRIX_LEAN",
+  "published": "2026-08-20",
+  "authors": [
+   "pugant"
+  ],
+  "summary": "model · image-text-to-text · indirme 499 · beğeni 4 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 499,
+   "likes": 4,
+   "pipeline_tag": "image-text-to-text",
+   "license": "mit"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Generative Reconstruction of Meta-Symmetry From Symmetry-Broken Structures in Diplomacy and Relation Mediation: Algebraic and Physical Foundations",
+  "url": "https://zenodo.org/records/24942557",
+  "published": "2026-12-07",
+  "authors": [
+   "HUANG, Wanhong"
+  ],
+  "summary": "Armed conflict, partition, occupation, and mass historical trauma shatter prior relational symmetries, leaving behind symmetry-broken international arenas characterized by frozen ceasefires, retaliatory grievance cycles, and indivisible sacred-site disputes. Direct restoration of pre-war symmetry is routinely blocked by topological obstructions, while coercive unification destroys surviving community identities at prohibitive energetic and humanitarian cost. Grounded in algebraic groupoid theory, condensed-matter gauge physics, and comparative political philosophy (Daoist water ethos, Confucian&nbsp; he er bu tong , Rawlsian-Habermasian constitutional pluralism, Levinasian anti-totality, Pettitian non-domination, Kantian&nbsp; foedus pacificum , Ricoeurian historical mourning, and Generative-Relational Theory), this paper constructs a comprehensive formal theory of&nbsp; generative meta-symmetry reconstruction &nbsp;for diplomacy, peacekeeping, peacemaking, and peacebuilding. Modeling post-conflict arenas as symmetry-broken order-parameter manifolds&nbsp; $\\mathcal{M} = G/H$ &nbsp;governed by Landau&ndash;Ginzburg free energies, we prove five core theorems and two operational propo",
+  "doi": "10.17613/azk3e-gk840",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sappho Digital. Die literarische Sappho-Rezeption im deutschsprachigen Raum",
+  "url": "https://zenodo.org/records/24942578",
+  "published": "2026-12-07",
+  "authors": [
+   "Untner, Laura"
+  ],
+  "summary": "A digital humanities dissertation project documenting and analyzing the productive literary reception of the ancient Greek poet Sappho across more than 1,000 German-language texts from the 15th to the 21st century, using Linked Data and formal ontologies. The repository contains TEI/XML lists of reception testimonies; RDF data (RDF/XML, Turtle, JSON-LD) on authors, works, Sappho fragments and intertextual phenomena for an exemplary subcorpus of 197 fragments and 99 reception testimonies (700,000+ triples); the Sappho Digital Ontology (based on CIDOC CRM, LRMoo and INTRO) with alignments and SHACL shapes; a SKOS vocabulary of 400+ concepts; anonymized data from an analysis of Sappho-related fanfiction on Archive of Our Own; and the XSLT, Python, JavaScript and Java code used for data transformation, reasoning, statistics and the project website. Project website: https://sappho-digital.com",
+  "doi": "10.5281/zenodo.24942578",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "From development claims to completion evidence: Verification in World Bank agricultural-water projects v2.0.0",
+  "url": "https://zenodo.org/records/24942112",
+  "published": "2026-12-07",
+  "authors": [
+   "HE, XINHAO",
+   "JIN, MING",
+   "TANG, ZIJUN"
+  ],
+  "summary": "This repository contains the revised research data, analytical code, and reproducibility materials associated with the manuscript &ldquo;From development claims to completion evidence: Verification in World Bank agricultural-water projects.&rdquo; The study examines construct validity in ex-post project assessment by tracing agricultural-water benefit claims through project appraisal, formal restructuring, and completion evidence. The analytical framework distinguishes direct construct-matched verification from implementation outputs, proxies, and intermediate outcomes across water conservation, climate resilience, and beneficiary-related claims. Version 2.0.0 incorporates revisions to project eligibility, project-family relationships, claim and evidence classifications, independent recoding, and statistical analyses. The revised analytical archive comprises 104 investment operations in 100 project families across 51 countries, with 158 documented active claims, of which 155 have assessable completion evidence. The repository provides the revised analytical data, coding documentation, source manifests, analysis scripts, sensitivity analyses, and figure and table source data support",
+  "doi": "10.5281/zenodo.24942112",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 7,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Regularity of the positive-temperature assignment pressure in the pseudo-dimension",
+  "url": "https://zenodo.org/records/24942039",
+  "published": "2026-12-07",
+  "authors": [
+   "GeWu SciLab"
+  ],
+  "summary": "Consider independent uniform random variables&nbsp; V ij &nbsp;on&nbsp; [ 0 , 1 ] &nbsp;and the assignment model with costs&nbsp; ( n V ij ) 1/ d &nbsp;on&nbsp; K n , n &nbsp;. We prove that the limiting pressure is jointly continuously differentiable in the pseudo-dimension&nbsp; d &gt; 0 &nbsp;and inverse temperature&nbsp; &lambda; &gt; 0 &nbsp;. The dimension derivative is an explicit integral of the occupation probability in the limiting cavity law against&nbsp; x log x &nbsp;. The proof differentiates a finite monomer model with a retained edge set independent of&nbsp; d &nbsp;, then uses message tails uniform on compact parameter sets. We also give a separate proof of joint continuity via weighted completion and determine the leading asymptotics of the monomer correction at&nbsp; d = 1 &nbsp;in all three temperature regimes.",
+  "doi": "10.5281/zenodo.24942039",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Conditional-System Analysis of Russell's Paradox: System X Collapse, Two-Stage Stratification, and Two-Sorted Foundations",
+  "url": "https://zenodo.org/records/24941851",
+  "published": "2026-12-07",
+  "authors": [
+   "Morales, Beethoven Calope"
+  ],
+  "summary": "This paper develops a formal binary-event conditional-system framework to diagnose and resolve self-referential paradoxes across institutional workflows and foundational set theory.",
+  "doi": "10.5281/zenodo.24941851",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Diplomatic Talent Requirements for Generative Meta-Symmetry Reconstruction: Competency Architecture and Institutional Development",
+  "url": "https://zenodo.org/records/24942309",
+  "published": "2026-12-07",
+  "authors": [
+   "HUANG, Wanhong"
+  ],
+  "summary": "Companion Paper 3 proved that reconstructing durable peace from symmetry-broken post-conflict structures requires executing five irreducible algebraic and physical operators: homotopy defect diagnosis, Nambu&ndash;Goldstone soft-mode lifting, equivariant perceptual translation, amalgamated groupoid cospan design, and adiabatic Kibble&ndash;Zurek phase stewardship. Real international peace missions routinely fail to execute these operators because contemporary diplomatic recruitment, short-rotation career ladders, monolingual headquarters staffing, and uncalibrated artificial intelligence tools leave field mediation teams structurally rank-deficient. Grounded explicitly in comparative practical philosophy (Aristotelian&nbsp; phronesis &nbsp;and non-substitutable modes of knowing, Gadamerian fusion of horizons, Kantian-Arendtian enlarged mentality, embodied phenomenology and Neo-Confucian&nbsp; gewu zhizhi , temporal and epistemic justice, Daoist non-possessive water-ethos stewardship, and Generative-Relational Theory), this paper develops a comprehensive philosophical, formal, and empirical talent-requirements analysis for generative meta-symmetry reconstruction. First, we construct",
+  "doi": "10.17613/1k768-6w679",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "leandroxk/ornith-1.0-9b-kubeops-GGUF",
+  "url": "https://huggingface.co/leandroxk/ornith-1.0-9b-kubeops-GGUF",
+  "published": "2026-07-23",
+  "authors": [
+   "leandroxk"
+  ],
+  "summary": "model · text-generation · indirme 548 · beğeni 1 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 548,
+   "likes": 1,
+   "pipeline_tag": "text-generation",
+   "license": "mit"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "kingjones777/DeepSeek-V4-Flash-180B-ROCmFP4-STRIX_LEAN-GGUF",
+  "url": "https://huggingface.co/kingjones777/DeepSeek-V4-Flash-180B-ROCmFP4-STRIX_LEAN-GGUF",
+  "published": "2026-08-09",
+  "authors": [
+   "kingjones777"
+  ],
+  "summary": "model · text-generation · indirme 561 · beğeni 6 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 561,
+   "likes": 6,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "staccs/Qwen3-4B-Instruct-2507-Leanify",
+  "url": "https://huggingface.co/staccs/Qwen3-4B-Instruct-2507-Leanify",
+  "published": "2026-12-06",
+  "authors": [
+   "staccs"
+  ],
+  "summary": "model · text-generation · indirme 511 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 511,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Corrigendum to “Detection and mechanism verification of early bruised kiwifruit based on structured hyperspectral imaging” [Food Control, 178, (2025), 111488]",
+  "url": "https://doi.org/10.1016/j.foodcont.2026.112799",
+  "published": "2027-04",
+  "authors": [
+   "Diandian Liang",
+   "Hao Yin",
+   "Jie Cui",
+   "Dandan Zhou",
+   "Mingzhou Yu",
+   "Yonghong Hu",
+   "Ye Sun"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.foodcont.2026.112799",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

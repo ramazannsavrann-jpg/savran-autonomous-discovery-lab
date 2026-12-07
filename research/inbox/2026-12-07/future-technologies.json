@@ -1,0 +1,886 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Stochastic threshold sampling of exponential family activations and their gradients for efficient in-memory computing and learning",
+  "url": "https://arxiv.org/abs/2612.06739v1",
+  "published": "2026-12-04",
+  "authors": [
+   "Vikrant Jaltare",
+   "Johannes Leugering",
+   "Gert Cauwenberghs"
+  ],
+  "summary": "We present a stochastic computing framework to efficiently implement nonlinear neuron activations in mixed-signal hardware using a sampled bipolar state drawn by comparing neuron preactivations to a noisy threshold. In expectation, the nonlinearity in the activation realized by this state converges to the cumulative density function (CDF) of the underlying noise distribution. Leveraging the cumulant identity of exponential family distributions, we show that computing the XOR between successive samples of these bipolar states in expectation yields the exact derivative of the activation, as the product of the cumulative probability and its complement. These samples can thus be combined for inference in the forward direction, and gradient estimation in the back-propagating direction. We demonstrate this Samples-All-the-WaY (SAWY) framework on multi-layer networks with dense linear weights, as can be implemented by analog crossbar arrays, and various effective nonlinearities including (clipped) ReLU, sigmoids and softmax-variants, all implemented by appropriately shaping the input-referred noise distribution of a simple comparator. Together, these advances facilitate robust low-complex",
+  "doi": null,
+  "arxiv_id": "2612.06739v1",
+  "query": "abs:\"in-memory computing\"",
+  "projects": {
+   "future-technologies": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "stussysenik/edge-bridge-internet-access",
+  "url": "https://github.com/stussysenik/edge-bridge-internet-access",
+  "published": "2026-12-05",
+  "authors": [
+   "stussysenik"
+  ],
+  "summary": "local browser llm + edge web-search relay. private on-device inference, live facts via structured tool calls, visible telemetry. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "rkparikh77/quantize-from-scratch",
+  "url": "https://github.com/rkparikh77/quantize-from-scratch",
+  "published": "2026-12-07",
+  "authors": [
+   "rkparikh77"
+  ],
+  "summary": "LLM weight quantization from scratch: group-wise 3/4/8-bit and GPTQ (Hessian-aware post-training quantization) on Qwen3-0.6B. 4-bit = 3.55x smaller with +7% perplexity vs +41% for naive rounding. For on-device / edge inference. (★1, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 4,
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "STELLAR: D7.5 Framework for environmental & economic impact assessment & preliminary LCI",
+  "url": "https://zenodo.org/records/24934611",
+  "published": "2026-12-04",
+  "authors": [
+   "Arévalo, Tamara Fernández"
+  ],
+  "summary": "Deliverable D7.5 establishes the harmonised methodological framework, unified value chain architecture, and preliminary Life Cycle Inventory (LCI) structure developed within Work Package 7 of the Horizon Europe project STELLAR (Safe, Sustainable, and High-Throughput Production of Reliable Lithium Metal Anodes for Gen 4B/4C/5 Batteries, Grant Agreement No. 101202298). Its primary objective is to enable an evaluation of the environmental sustainability and economic feasibility of STELLAR&rsquo;s next-generation lithium-metal battery concepts (GEN 4b, GEN 4c, and GEN 5) against the current commercial state-of-the-art lithium-ion benchmark (GEN 3b). To capture both direct manufacturing burdens and downstream system-level efficiency gains, the assessment integrates Environmental Footprint 3.1 (EF 3.1) midpoint Life Cycle Assessment (LCA) with ISO 15686-5 and SETAC-aligned Environmental Life Cycle Costing (LCC) across three nested analytical tiers: Component Tier (1 m2 of double-sided anode): Isolates gate-to-gate energy demand, material utilisation, and direct production costs of continuous vacuum roll-to-roll (R2R) metallic lithium (LiM) thermal evaporation and magnetron-sputtered arti",
+  "doi": "10.5281/zenodo.24934611",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 3,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-sa-4.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "stewari1210/HearthMCP",
+  "url": "https://github.com/stewari1210/HearthMCP",
+  "published": "2026-12-06",
+  "authors": [
+   "stewari1210"
+  ],
+  "summary": "Standalone native iOS 18+ SwiftUI app for on-device LLM inference (LiteRT-LM & Apple Intelligence) with remote Streamable HTTP MCP servers (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "synheart-ai/syni-kotlin",
+  "url": "https://github.com/synheart-ai/syni-kotlin",
+  "published": "2026-12-07",
+  "authors": [
+   "synheart-ai"
+  ],
+  "summary": "Android SDK for Syni — adaptive on-device LLM inference with hybrid local/cloud chat, structured persona conditioning, and a streaming chat API for Android. (★0, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "klnlaasyapriya/ArogyaShield",
+  "url": "https://github.com/klnlaasyapriya/ArogyaShield",
+  "published": "2026-12-07",
+  "authors": [
+   "klnlaasyapriya"
+  ],
+  "summary": "Zero-Leak AI Medical Report De-Identifier & LLM Privacy Firewall. Strips patient PII/PHI (ABHA, Aadhaar, UHID, names) locally before LLM inference and safely re-hydrates insights on-device for DPDP Act & HIPAA compliance.  (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "lankylo/local-first-inference-arbiter",
+  "url": "https://github.com/lankylo/local-first-inference-arbiter",
+  "published": "2026-12-07",
+  "authors": [
+   "lankylo"
+  ],
+  "summary": "Original public release of Local-First Inference Arbiter by lankylo. A local-first control plane that tries deterministic code and on-device models before a cloud LLM. (★0, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "ddh0/easy-llama",
+  "url": "https://github.com/ddh0/easy-llama",
+  "published": "2026-12-07",
+  "authors": [
+   "ddh0"
+  ],
+  "summary": "Python package wrapping llama.cpp for on-device LLM inference (★106, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Thermodynamic Energy Bounds and Climate Applications of Chemistry Computing: Formal Language Costs and Nonlinear Dynamics",
+  "url": "https://zenodo.org/records/24942171",
+  "published": "2026-12-07",
+  "authors": [
+   "HUANG, Wanhong"
+  ],
+  "summary": "Rapid global expansion of artificial intelligence infrastructure has elevated computational electricity consumption, freshwater cooling demand, and embodied hardware emissions into first-order constraints for climate mitigation. Chemistry computing is frequently invoked as a low-power biological alternative capable of approaching the Landauer floor, yet rigorous physics-based assessments remain scarce, and naive comparisons routinely omit chemical driving affinities, stochastic precision taxes, microfluidic pumping, optical readout, reagent synthesis enthalpy, and solvent waste. This monograph establishes a complete thermodynamic, formal-language, nonlinear-dynamical, and environmental lifecycle theory quantifying exactly where chemistry computing reduces computational energy and climate impact and where digital silicon retains decisive superiority. Eleven formal theorems and six formal propositions anchor the theoretical analysis across stochastic thermodynamics, formal language theory, nonlinear dynamics, and green chemistry. Extending Landauer, Bennett, Wolpert, and Ouldridge&ndash;Wolpert thermodynamics to weighted probabilistic chemical grammars, a Five-Term Expected-Language ",
+  "doi": "10.17613/87ez7-m9c89",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 3,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A fault-tolerant neutral-atom architecture for universal quantum computation",
+  "url": "https://doi.org/10.1038/s41586-025-09848-5",
+  "published": "2025-11-10",
+  "authors": [
+   "Dolev Bluvstein",
+   "Alexandra A. Geim",
+   "Sophie H. Li",
+   "Simon J. Evered",
+   "J. Pablo Bonilla Ataides",
+   "Gefen Baranes",
+   "Andi Gu",
+   "Tom Manovitz",
+   "Muqing Xu",
+   "Marcin Kalinowski"
+  ],
+  "summary": "Quantum error correction (QEC)1,2 is essential for the realization of large-scale quantum computers3,4. However, owing to the complexity of operating on the encoded 'logical' qubits5,6, understanding the physical principles for building fault-tolerant quantum devices and combining them into efficient architectures is an outstanding scientific challenge. Here we use reconfigurable arrays of up to 448 neutral atoms to implement the key elements of a universal, fault-tolerant quantum processing architecture and experimentally explore their underlying working mechanisms. We first use surface codes to study how repeated QEC suppresses errors6,7, demonstrating 2.14(13)x below-threshold performance in a four-round characterization circuit by leveraging atom loss detection and machine learning decoding8,9. We then investigate logical entanglement using transversal gates and lattice surgery10-12 and extend it to universal logic through transversal teleportation with three-dimensional [[15,1,3]] codes13,14, enabling arbitrary-angle synthesis with polylogarithmic overhead5,15. Finally, we develop mid-circuit qubit reuse16, increasing experimental cycle rates by two orders of magnitude and ena",
+  "doi": "10.1038/s41586-025-09848-5",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 439,
+   "type": "article",
+   "venue": "Nature",
+   "oa_url": "https://doi.org/10.1038/s41586-025-09848-5",
+   "openalex_id": "https://openalex.org/W4416075932"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "madosh/EDGE-LLM",
+  "url": "https://github.com/madosh/EDGE-LLM",
+  "published": "2026-12-06",
+  "authors": [
+   "madosh"
+  ],
+  "summary": "Go control plane + Rust edge agents that deploy and serve LLMs on device fleets: LiteRT-LM or Ollama, per-device mTLS, canary rollout and rollback. (★1, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Pre-computed Linear Layers",
+  "url": "https://zenodo.org/records/24938737",
+  "published": "2026-12-07",
+  "authors": [
+   "Akutsu, Hiroaki"
+  ],
+  "summary": "This paper explores an alternative to weight quantization that aims to improve the computational efficiency of autoregressive LLM inference, called Pre-computed Linear Layers (PLL), which quantizes the input features and uses the resulting codes as indices to get pre-computed linear layer outputs from a table. PLL with the proposed Dual Quantization (DQ) strategy provides a design point that trades additional storage capacity for reduced memory reads in small-batch autoregressive inference without requiring additional training.",
+  "doi": "10.5281/zenodo.24938737",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Enron Email Dataset CMU release of May 7 2015 (unmodified copy)",
+  "url": "https://zenodo.org/records/24941832",
+  "published": "2026-12-07",
+  "authors": [
+   "Carnegie Mellon University"
+  ],
+  "summary": "Unmodified copy of the Enron Email Dataset, May 7, 2015 version, as &nbsp; distributed by Carnegie Mellon University at https://www.cs.cmu.edu/~enron/ &nbsp; (file enron_mail_20150507.tar.gz). The dataset was collected and prepared by the CALO Project. The emails &nbsp; were originally made public by the U.S. Federal Energy Regulatory &nbsp; Commission during its investigation. The source states no license. We keep this copy only as a fallback for &nbsp; reproducing the DLP experiments of the BORA artifact (paper: \"BORA: Bulk &nbsp; Zero-Knowledge Discharging of Regex Collections via Tiered Approximation\", &nbsp; USENIX Security 2027) if the CMU file becomes unavailable. Files are &nbsp; restricted. Please obtain the data from CMU when possible, and be &nbsp; sensitive to the privacy of the people involved. SHA-256 of enron_mail_20150507.tar.gz (443,254,787 bytes): &nbsp; b3da1b3fe0369ec3140bb4fbce94702c33b7da810ec15d718b3fadf5cd748ca7",
+  "doi": "10.5281/zenodo.24941832",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exact query-order and output boundaries for promised qubit quantum switches",
+  "url": "https://zenodo.org/records/24942069",
+  "published": "2026-12-07",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "For the quantum switch with fixed input \\(|+\\rangle_C|0\\rangle_T\\), retaining only the control and retaining the joint control–target state have different exact simulation boundaries. The following statements allow arbitrary quantum memory and intermediate operations consistent with the specified order. Repeated occurrences of a named box denote identical, memoryless uses. Unknown boxes and chronological word Reduced control Joint control–target output One arbitrary qubit CPTP channel, AAAA Exactly realizable Impossible Two independently arbitrary qubit unitaries, AABB Exactly realizable Impossible Two independently arbitrary qubit unitaries, BAAA Exactly realizable Impossible Two independently arbitrary qubit unitaries, AAB, BAA or AAAB Impossible for each word Excluded already by the control marginal Moreover, all three positive cases can use the stricter three-stage schedule \\(1\\mid(2,3)\\mid4\\): the two middle calls act in parallel on a joint tensor input, without an operation from one call to the other. Entanglement between their inputs and memory is allowed. These results give exact answers to Bavaresco et al., Table 2 . The three reduced-control positives settle Appendix D, D",
+  "doi": "10.5281/zenodo.24942069",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Enhancing Cloud Data Center Efficiency through Bayesian Network Based VM Selection",
+  "url": "https://doi.org/10.1504/ijcc.2028.10082753",
+  "published": "2028",
+  "authors": [
+   "Kumar Pal Singh",
+   "Vivek Kumar Singh",
+   "Kashav Ajmera"
+  ],
+  "summary": "",
+  "doi": "10.1504/ijcc.2028.10082753",
+  "arxiv_id": null,
+  "query": "photonic computing accelerator",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Digital twins: Recent advances and future directions in engineering fields",
+  "url": "https://doi.org/10.1016/j.iswa.2025.200516",
+  "published": "2025-04-08",
+  "authors": [
+   "Kamran Iranshahi",
+   "Joshua Brun",
+   "Tim Arnold",
+   "Thomas Sergi",
+   "Ulf Christian Müller"
+  ],
+  "summary": "Digital Twins have emerged as a powerful in silico method for the design, operation, and maintenance of real-world assets across various domains. This review paper investigates different aspects of Digital Twins, especially their application throughout the product lifecycle and across diverse engineering domains. It provides a comprehensive overview of different services that Digital Twins can deliver at each stage of the product lifecycle in collaboration with other digital technologies (e.g., Internet of Things, etc.) using a data chain (digital thread). The review begins with an introduction to Digital Twins, highlighting their fundamental principles and significance in engineering. It then explores various domains to provide cross-domain insights into the use of Digital Twins. These domains include manufacturing, healthcare and medicine, agriculture and food supply chain, aerospace, construction and building management, automotive and transportation. Each domain-specific section explores recent advancements, showcasing innovative approaches and how Digital Twins improve decision-making, while also addressing their current challenges. Furthermore, each section peers into the fut",
+  "doi": "10.1016/j.iswa.2025.200516",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 233,
+   "type": "article",
+   "venue": "Intelligent Systems with Applications",
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S2667305325000420/pdf",
+   "openalex_id": "https://openalex.org/W4409250181"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for the article: Evaluating irrigation and drainage management strategies under future climate scenarios using a fully integrated hydrological model",
+  "url": "https://zenodo.org/records/24933542",
+  "published": "2026-11-18",
+  "authors": [
+   "de Bruin, Jelte",
+   "Mustafa, Syed Md Touhidul",
+   "Rakonjac, Nikola",
+   "Bartholomeus, Ruud",
+   "van der Ploeg, Martine"
+  ],
+  "summary": "This read me file contains information on the datasets related to the FARMWISE projec, focussing on: \"Evaluating irrigation and drainage management strategies under future climate scenarios using a fully integrated hydrological model\", by: J.G.H. de Bruin (2026), et.al, In this work, the integrated surface sub-surface hydrological modelling software HydroGeoSphere was used to simulate groundwater and soil moisture dynamics of an agricultural field in the Netherlands. A 3D model was used to simulate how various irrigation and drainage strategies, such as sprinkler irrigation, tile drainage and sub-irrigation affect soil moisture and groundwater dynamics. Furthermore, the effects of various future climate scenarios were evaluated. The folders contain the HydroGeoSphere (HGS) model files and supporting information of all individual model runs. Each folder contains the relevant HGS input files, along with the primary output data: observation well data and general water balance data. &nbsp; FOLDER - HGS_simulations Contains all subfolders representing the different SSP scenarios, time horizons and management scenarios. SUB-FOLDER - .grok general model structure - .mprops soil parameters",
+  "doi": "10.4121/0bb5cc18-2b12-4c39-abd9-6f1160d416d8",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset supporting numerical modelling using HydroGeoSphere, part of the FARMWISE project",
+  "url": "https://zenodo.org/records/24935025",
+  "published": "2026-12-02",
+  "authors": [
+   "de Bruin, Jelte",
+   "Mustafa, Syed Md Touhidul",
+   "van der Ploeg, Martine"
+  ],
+  "summary": "This read me file contains information on the datasets related to the numerical modelling part of the FARMWISE project, by: J.G.H. de Bruin (2026), et.al. This is a continuation of the work performed in the paper \"Evaluating irrigation and drainage management strategies under future climate scenarios using a fully integrated hydrological model\". This dataset contains the model results of a sensitivity test, where the 'Saturated Hydraulic conductivity' parameter was varied. For the dataset that evaluates the effect of varying management and climate scenarios and a full methodological overview, see: https://doi.org/10.4121/0bb5cc18-2b12-4c39-abd9-6f1160d416d8.&nbsp; The folders contain the HydroGeoSphere (HGS) model files and supporting information of all individual model runs. Each folder contains the relevant HGS input files, along with the primary output data: observation well data and general water balance data. In the numerical simulations, a sensitivity test was performed of the saturated hydraulic conductivity (Ksat). By varying the Ksat over a range of values, the relative effect on soil moisture and groundwater dynamics is demonstrated. Further more, the model simulations sh",
+  "doi": "10.4121/1ea370e8-f747-4231-9209-7ffaa05c908a",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Patella_Canaries",
+  "url": "https://zenodo.org/records/24942600",
+  "published": "2026-12-07",
+  "authors": [
+   "Aliende-Hernández, Marina",
+   "Hernández, José Carlos",
+   "Alfonso, Beatriz",
+   "Cano, Iván",
+   "Rufino Navarro, Andrés",
+   "González-Delgado, Sara",
+   "Ugena, Aitor"
+  ],
+  "summary": "This is the dataset of the research article entitled \"Effectiveness of limpet protection in the Atlantic Ocean: MPAs outperform regulations but remain insufficient&rdquo; written by the ECOMAR research team from the Universidad de La Laguna, Tenerife, Canary Islands, Spain.&nbsp;",
+  "doi": "10.5281/zenodo.24942600",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supporting data for \"Multi-scale Spatial Association of Cultural Heritage with Non-motorized Activities from Crowdsourced Trajectories\": a case study of Yangzhou City, China",
+  "url": "https://zenodo.org/records/24942399",
+  "published": "2026-12-07",
+  "authors": [
+   "Lin, Xinyue",
+   "You, Yifang",
+   "Cai, Wenkai",
+   "Zhang, Jingjing",
+   "Qian, Xinyang",
+   "Sang, Haoqi",
+   "Ji, Tao",
+   "Ye, Peng"
+  ],
+  "summary": "This dataset contains all derived, aggregated results supporting the analysis of the multi-scale spatial association between cultural heritage and non-motorized (walking and cycling) activities in the Yangzhou municipal region, China. The analysis is based on 74 Grand Canal cultural heritage sites, 7,149 crowdsourced trajectories recorded in 2016-2026 (5,792 walking, 1,357 cycling), and the OpenStreetMap road network. Raw GPS trajectories are&nbsp; not &nbsp;included in this dataset for privacy reasons; all files are derived, aggregated statistics and spatial layers. The analytical framework decomposes the heritage-activity association into same-cell, neighborhood, ring, and control components: (i) cross-tabulation of heritage cells across activity-intensity quartiles; (ii) global and local bivariate spatial autocorrelation (Moran's I / LISA) with 999 permutations, plus a conditional randomization test (4,999 draws) with Benjamini-Hochberg FDR correction (q = 0.05) for the 55 heritage cells; (iii) multi-ring buffer statistics in seven non-overlapping rings (0-1,600 m) around heritage sites; and (iv) a matched background design (3:1 nearest-neighbour matching on urban location, road",
+  "doi": "10.5281/zenodo.24942399",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for: Purple nutsedge (Cyperus rotundus) risk in Euro-Mediterranean agroecosystems under warming, irrigation and rising CO2",
+  "url": "https://zenodo.org/records/24942404",
+  "published": "2026-12-07",
+  "authors": [
+   "Tursun, Nihat",
+   "Gül, Osman",
+   "Uz, Şenay",
+   "Ösün, Muhiddin"
+  ],
+  "summary": "This dataset accompanies a study combining a greenhouse CO2 experiment with species distribution modelling of Cyperus rotundus L. It contains: (1) plant-level measurements from a greenhouse experiment with four CO2 concentrations (400, 600, 800 and 1000 ppm; four plants per concentration, each concentration in a separate greenhouse room; eight pots were planted per concentration and tubers emerged in four of them); (2) 4833 cleaned and spatially thinned GBIF occurrence records from 147 countries, 10,000 bias-weighted background points and the GBIF datasetKey counts; (3) R 4.6.0 scripts (00-08) for data download and cleaning, variable selection, an ensemble model (MaxEnt, Random Forest, GLM) with spatial block cross-validation, projections under five CMIP6 models and three SSP scenarios, an irrigation scenario (FAO GMIA v5) and a hyper-arid mask; (4) result tables (cross-validation, variable importance, response curves, area change by region and by province of Turkiye); and (5) GeoTIFF suitability maps (5 arc-min, WGS84) for 1970-2000 and 2041-2100. See README.md inside the archive for details. Version 2 adds sensitivity analyses and their output tables: the precipitation cutoff of ",
+  "doi": "10.5281/zenodo.24942404",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 10,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sustained transtension drives kinematic transitions and alternating half-graben polarity in narrow rifts [Dataset]",
+  "url": "https://zenodo.org/records/24942327",
+  "published": "2026-12-07",
+  "authors": [
+   "Yu, Alan J."
+  ],
+  "summary": "This repository contains ASPECT input files, programmable filters for crustal stretching factors, and ASPECT shared libraries for stress regime analysis.",
+  "doi": "10.5281/zenodo.24942327",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The DSM-861 Heegner–Vorton Research Program",
+  "url": "https://zenodo.org/records/24942415",
+  "published": "2026-12-07",
+  "authors": [
+   "Aksman, Michael"
+  ],
+  "summary": "Unified Program Spine: Anchors all eleven December 2026 monographs across seven fields&mdash;arithmetic simplicial geometry, three-dimensional vorton hydrodynamics, particle-scale and electroweak structure, causal relativistic cosmology, nonlinear vacuum optics, associative-memory spectral computing, and noncommutative operator systems&mdash;around a single 861-node arithmetic substrate, solenoidal vortex-dipole dynamics, and one electron-Compton microscopic length scale. Rigorous Mathematical Closures: Proves the universal orientation-independent obstruction separating unsigned graph dynamics from oriented divergence-free cycle flow, distinguishes exact simplicial analytic torsion from the base spectral mean, and establishes global spectral rigidity, global associative-memory convexity, and trace-preserving monotone yield transfer into localized knotted vortons. Vorton Core, Causal Cosmology, and Optical Protocol: Demonstrates parameter-free poloidal core emergence from dipole-tail interference, exact phase-space volume conservation alongside a three-vorton collapse threshold, causal and thermodynamically stable second-order relativistic fluid cosmology, and a two-signature struct",
+  "doi": "10.5281/zenodo.24942415",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "poster",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Safrat al-Khashbah (SFR): Pottery",
+  "url": "https://zenodo.org/records/24942377",
+  "published": "2026-12-07",
+  "authors": [
+   "Biezeveld, Irini",
+   "Döpper, Stephanie"
+  ],
+  "summary": "This dataset comprises pottery documentation from archaeological fieldwork at Safrat al-Khashbah (SFR), conducted as part of an interdisciplinary research project investigating abandoned mudbrick settlements in central Oman. It includes drawings of diagnostic rim, base and handle sherds, as well as decorated body sherds, recovered during field surveys and excavations. The accompanying spreadsheets provide detailed information on the documented pottery, including typological, technological, morphological and chronological data. Additional photographs are available in the dataset &lsquo;Safrat al-Khashbah: Small Finds&rsquo; .",
+  "doi": "10.5281/zenodo.24942377",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 381,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Ring-width measurements of Scots pine (Pinus sylvestris) and Common juniper (Juniperus communis L.) from a dry inner-alpine site (FAIR site) in Mieming, Tyrol, Austria",
+  "url": "https://zenodo.org/records/24939515",
+  "published": "2026-12-07",
+  "authors": [
+   "Oberhuber, Walter",
+   "Drexler, Lena",
+   "Majerus, Anouk",
+   "Wohlfahrt, Georg",
+   "Ganthaler, Andrea"
+  ],
+  "summary": "This dataset contains radial tree-growth measurements (ring widths) from 97 Scots pine ( Pinus sylvestris L.), and 34 common juniper ( Juniperus communis ) trees sampled at a montane site in the dry inner-alpine Inn Valley, Tyrol, Austria (47.317&deg; N, 10.970&deg; E), at approximately 930 m a.s.l. The Scots pine data cover 1862&ndash;2018, with an average series length of 101 years; the common juniper data cover 1898&ndash;2023, with an average series length of 51 years. The dataset was compiled to assess climate&ndash;growth relationships in drought-stressed, dominant Scots pine and understory common juniper, as well as recent growth trends in these co-occurring species. Refer to FAIR.csv for metadata and file-naming information. A related study conducted at the same site and on the same species is described in (Fink et al. 2026). The dataset deposited here was not analysed in that study. Fink Marion, S Mayr, W Oberhuber (2026) Linking crown transparency to xylogenesis: histological signatures of tree vitality in Pinus sylvestris L. and Juniperus communis L. Trees, DOI:10.1007/s00468-026-02796-1&nbsp; &nbsp;",
+  "doi": "10.5281/zenodo.24939515",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Amendment A1 v1.2 — sex-stratified waist-family probe (post-hoc), study xvbre",
+  "url": "https://zenodo.org/records/24941926",
+  "published": "2026-12-07",
+  "authors": [
+   "Chen, Yong"
+  ],
+  "summary": "Title: Amendment A1 v1.2 &mdash; sex-stratified waist-family probe (post-hoc), study xvbre Description: Post-hoc Amendment A1 v1.2 for the preregistered study registered at https://doi.org/10.17605/OSF.IO/XVBRE. This is NOT part of the original registration and does not alter the original H1&ndash;H5 hypotheses. A1 was drafted on 2026-12-06 and finalized locally on 2026-12-07 at 00:45, before the first sex-stratified outputs were generated at 08:56. The frozen analysis script was 06_kl_addon_sexstrata.R v1.2 (MD5: A2843FEDAD8FD373B968EE8D471AA1D8). The decision-tree verdict was inconclusive; all A1 findings are reported as descriptive and hypothesis-generating. The DOI and publication date of this record are archival timestamps, not pre-result registration timestamps. Resource type: Dataset (or Software) License: CC BY 4.0 Keywords: PREVENT; China-PAR; cardiovascular risk; recalibration; amendment Related identifiers: is supplement to &mdash; 10.17605/OSF.IO/XVBRE",
+  "doi": "10.5281/zenodo.24941926",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Al-Mintarib (MTR): Pottery",
+  "url": "https://zenodo.org/records/24942334",
+  "published": "2026-12-07",
+  "authors": [
+   "Biezeveld, Irini",
+   "Döpper, Stephanie"
+  ],
+  "summary": "This dataset comprises pottery documentation from archaeological fieldwork at Al-Mintarib (MTR), conducted as part of an interdisciplinary research project investigating abandoned mudbrick settlements in central Oman. It includes drawings of diagnostic rim, base and handle sherds, as well as decorated body sherds, recovered during field surveys and excavations. The accompanying spreadsheets provide detailed information on the documented pottery, including typological, technological, morphological and chronological data. Additional photographs are available in the dataset &lsquo;Al-Mintarib: Small Finds&rsquo; .",
+  "doi": "10.5281/zenodo.24942334",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 367,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CIBICA: Robust Gradient-Free Circle Estimation for Motion-Blurred Clinical Video",
+  "url": "https://zenodo.org/records/24942072",
+  "published": "2026-12-07",
+  "authors": [
+   "Román Catafau, Esteban",
+   "Nordling, Torbjörn"
+  ],
+  "summary": "Reference implementation of CIBICA, a gradient-free combinatorial circle estimation method for low-resolution, motion-blurred clinical video, together with classical and robust baselines (Circle Hough Transform, Randomized Hough Transform, Random Circle Detection, robust algebraic fitting), the 18 preprocessing configurations, the Jaccard-based evaluation, the nonparametric statistical comparison, and the scripts that regenerate every figure and table in the accompanying manuscript. This release accompanies the manuscript \"Robust Gradient-Free Circle Estimation for Motion-Blurred Clinical Video,\" submitted to The Visual Computer (Springer). The cropped region-of-interest images and their ground-truth annotations are included; the original toe-tapping videos cannot be shared due to IRB restrictions.",
+  "doi": "10.5281/zenodo.24942072",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 44,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Al-Qabrayn (QBR): Pottery",
+  "url": "https://zenodo.org/records/24942185",
+  "published": "2026-12-07",
+  "authors": [
+   "Biezeveld, Irini",
+   "Döpper, Stephanie"
+  ],
+  "summary": "This dataset comprises pottery documentation from archaeological fieldwork at Al-Qabrayn (QBR), conducted as part of an interdisciplinary research project investigating abandoned mudbrick settlements in central Oman. It includes drawings of diagnostic rim, base and handle sherds, as well as decorated body sherds, recovered during field surveys and excavations. The accompanying spreadsheets provide detailed information on the documented pottery, including typological, technological, morphological and chronological data. Additional photographs are available in the dataset &lsquo;Al-Qabrayn: Small Finds&rsquo; .",
+  "doi": "10.5281/zenodo.24942185",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 253,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Heterogeneous Computational Semantics in Chemistry Computing: Coupling Generative Syntax with Produced Physical Dynamics",
+  "url": "https://zenodo.org/records/24942205",
+  "published": "2026-12-07",
+  "authors": [
+   "HUANG, Wanhong"
+  ],
+  "summary": "Existing designs for molecular and chemical computing overwhelmingly isolate either symbolic bond-rewriting syntax or continuous physical-dynamical transients inside mutually exclusive formalisms. Such architectural separation prevents chemical substrates from exploiting their deepest physical advantage: the simultaneous coexistence of combinatorial chemical structure generation and multi-physics non-equilibrium dynamics within one coupled medium. This monograph develops a complete formal architecture, algebraic semantics, and comparative design theory for Chemistry Computing organized under the top-level taxonomy of Class A (generative syntactic processes), Class B (produced physical dynamics), and Class C (Heterogeneous Computational Semantics coupling multiple dynamical process classes), systematically crossing all three classes with the five functional roles of chemistry as physical field, spatial geography, computational context, semantic-carrying syntax, and external control field. Twelve core formal results (eleven self-contained theorems and a CFL-certified reaction&ndash;diffusion wave-collision verification proposition) establish the formal soundness, expressive separatio",
+  "doi": "10.17613/2zn8x-2ym35",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Single Quasi-Identity for Finite Realization of a 68-Point Orthogonality Diagram",
+  "url": "https://zenodo.org/records/24941961",
+  "published": "2026-12-07",
+  "authors": [
+   "Higuchi, Joaquim Reizi"
+  ],
+  "summary": "抄録 The positive relations of a 68-point rational orthogonality diagram force all 4,139 recorded nonorders in every nontrivial ortholattice. Finite realizability is therefore equivalent to failure of a single quasi-identity in a finite orthomodular lattice. The diagram has no finite modular realization, and any finite realization has at least 29 atoms. We give a 60-point realization in a 342-element lattice and certify that the full antecedent has no valuation there. A rational Sasaki orbit provides a further test, but arbitrary periods occur in finite orthomodular lattices. The full finite realization question remains open. AI利用の開示 AI tools assisted with exploratory computations, reproducibility scripts, manuscript preparation, and internal review. This internal review is not external peer review. 検証範囲(Lean で形式検証した範囲と未検証部分) Lean checks the compressed height-two factor contradiction and the two-factor order argument. It does not verify the cited factor classification, the derivation of the input relations, the Horn or RUP checkers, or the orbit arguments.",
+  "doi": "10.5281/zenodo.24941961",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "O p-valor além do 0,05 (The p-value beyond 0.05): código, simulações e slides",
+  "url": "https://zenodo.org/records/24942169",
+  "published": "2026-12-07",
+  "authors": [
+   "Muzzi, João Carlos Degraf"
+  ],
+  "summary": "Código R das simulações, apresentação interativa em Shiny e slides (português e inglês) da palestra \"O p-valor além do 0,05\", apresentada em outubro de 2026 no Programa de Pós-Graduação em Parasitologia, Patologia e Microbiologia da UFPR. Temas: o que o p-valor mede e o que não mede, poder estatístico, maldição do vencedor, comparações múltiplas e a variação entre analistas (Silberzahn et al., 2018). R simulation code, interactive Shiny presentation and slides (Portuguese and English) of the talk \"The p-value beyond 0.05\". Artigo completo / full article: quantumds.tech/pt/palestras/p-valor",
+  "doi": "10.5281/zenodo.24942169",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Unified Non-Equilibrium Field Theory of Chemistry Computing: Fock-Space Syntax Coupled to Response Fields and Control Geometry",
+  "url": "https://zenodo.org/records/24942096",
+  "published": "2026-12-07",
+  "authors": [
+   "HUANG, Wanhong"
+  ],
+  "summary": "Across chemistry computing, discrete molecular syntax, continuous physical dynamics, evolving compartmental geometry, contextual polymorphism, and external field control are ordinarily analyzed through disconnected formalisms ranging from stochastic reaction master equations to partial differential equations, allosteric networks, and hybrid control theory. This fourth monograph of the Chemistry Computing Quartet unifies all three architectural classes (Class A, Class B, and Class C1&ndash;C6) and all five functional roles of chemistry within a single mathematically rigorous Non-Equilibrium Chemical Field Theory (NCFT) defined by a four-sector stochastic path-integral action&nbsp; $S_{\\text{NCFT}}[\\psi, \\tilde{\\psi}; \\Phi, \\tilde{\\Phi}; g_{\\mu\\nu}, A_\\mu]$ . The action couples four physical-algebraic sectors: a discrete Doi&ndash;Peliti second-quantized Fock field sector&nbsp; $(\\psi, \\tilde{\\psi})$ &nbsp;augmented with colored Group Field Theory interaction vertices and non-Weyl vacuum-detector operators&nbsp; $P_0$ ; a continuum Martin&ndash;Siggia&ndash;Rose&ndash;Janssen&ndash;De Dominicis response-field sector&nbsp; $(\\Phi, \\tilde{\\Phi})$ &nbsp;encoding thermal, vibrational, me",
+  "doi": "10.17613/6mpav-yqd88",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Research data for: Ionic liquid-grafted aminosilica-graphene oxide sorbent for efficient microextraction by packed sorbent of multiclass pesticides in wine",
+  "url": "https://zenodo.org/records/24940349",
+  "published": "2026-12-07",
+  "authors": [
+   "Cardoso, Alessandra Timóteo",
+   "Domínguez-Rodríguez, Gloria",
+   "Cifuentes, Alejandro",
+   "Lanças, Fernando Mauro"
+  ],
+  "summary": "This dataset contains experimental and processed data supporting the article entitled &ldquo;Ionic liquid-grafted aminosilica-graphene oxide sorbent for efficient microextraction by packed sorbent of multiclass pesticides in wine&rdquo;, published in Advances in Sample Preparation (2025). The study focuses on the development, characterization, and application of ionic liquid-functionalized graphene oxide supported on aminosilica particles as a sorbent for microextraction by packed sorbent (MEPS), followed by HPLC-MS/MS determination of six multiclass pesticides in wine samples. The dataset is organized into three main categories: Characterization data: Fourier transform infrared spectroscopy (FTIR), scanning electron microscopy (SEM), energy-dispersive X-ray spectroscopy (EDX), and nitrogen adsorption&ndash;desorption measurements. Optimization data: Sorbent evaluation, univariate and multivariate optimization experiments, experimental design matrices, statistical analyses, and graphical representations. Validation data: Linearity, limits of detection and quantification, precision, recovery, matrix effects, sorbent reusability, and chromatograms associated with the analysis of wine",
+  "doi": "10.5281/zenodo.24940349",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Pesticides in sub-Saharan African soils - systematic mapping dataset",
+  "url": "https://zenodo.org/records/24941934",
+  "published": "2026-12-07",
+  "authors": [
+   "Bautze, David",
+   "Dankyi, Enock",
+   "Matheri, Felix",
+   "Kiboi, Milka",
+   "Doetterl, Sebastian",
+   "Torto, Baldwyn",
+   "Garland, Gina"
+  ],
+  "summary": "Pesticide contamination of soils in sub-Saharan Africa is an important environmental and human concern, yet the evidence base remains fragmented. We conducted a systematic map of peer-reviewed literature to characterize research on pesticide residues in soils and soil organisms across sub-Saharan Africa, identify knowledge gaps, and define future research priorities.&nbsp; The mapping covered English-language, peer-reviewed articles published between January 2006 and November 2025, using Web of Science (Core Collection) and SCOPUS. Search terms combined three concept blocks&mdash;pesticides (e.g., insecticides, herbicides, fungicides), soil and soil organisms (e.g., soil biota, earthworms, nematodes), and sub-Saharan African countries, including historical country names. Screening proceeded in three stages (title, abstract/keywords, and full text) against predefined inclusion and exclusion criteria. Articles were then coded for variables including soil, soil organism, and compound classification, study design, study country, and author affiliation. In total, we retrieved 1,263 publications from SCOPUS, 1,153 publications from Web of Science, and added 11 publications manually. Afte",
+  "doi": "10.5281/zenodo.24941934",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 18,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AMUDARYO OQIMINING 2027-YIL UCHUN EHTIMOLIY PROGNOZI VA QUYI OQIMGA YETADIGAN SUV.",
+  "url": "https://zenodo.org/records/24942023",
+  "published": "2026-12-07",
+  "authors": [
+   "M.J. Matchanov",
+   "R.R. Jumabayev",
+   "M.G'. O'ktamov"
+  ],
+  "summary": "Amudaryoning quyi oqimidagi hududlar, jumladan Xorazm viloyati va Qoraqalpog&lsquo;iston, sug&lsquo;orish suvini to&lsquo;liq shu daryodan oladi. Daryo oqimining asosiy qismi Pomir va Hindukush tog&lsquo;larida qor va muz erishidan hosil bo&lsquo;ladi: 2000 m dan baland hududdagi oqimning taxminan 65% i mavsumiy qordan, 11% i muzlikdan, 24% i yomg&lsquo;irdan iborat [1]. Markaziy Osiyo daryolarining yozgi oqimi oldingi qishdagi yog&lsquo;in bilan kuchli bog&lsquo;langan [2]. Shu sababli vegetatsiya davri uchun zarur suvni bahordan oldin bashorat qilish mumkin. Tadqiqot maqsadi &ndash; faqat ochiq ma&rsquo;lumotlar asosida, qayta tekshiriladigan usulda Kerki kesimidagi 2027-yil aprel&ndash;sentabr oqim hajmini va quyi oqimga yetadigan suvni ehtimoliy baholash.",
+  "doi": "10.5281/zenodo.24942023",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Al-Washhi (WSH): Pottery",
+  "url": "https://zenodo.org/records/24941943",
+  "published": "2026-12-07",
+  "authors": [
+   "Biezeveld, Irini",
+   "Döpper, Stephanie"
+  ],
+  "summary": "This dataset comprises pottery documentation from archaeological fieldwork at Al-Washhi (WSH), conducted as part of an interdisciplinary research project investigating abandoned mudbrick settlements in central Oman. It includes drawings of diagnostic rim, base and handle sherds, as well as decorated body sherds, recovered during field surveys and excavations. The accompanying spreadsheets provide detailed information on the documented pottery, including typological, technological, morphological and chronological data. Additional photographs are available in the dataset &lsquo;Al-Washhi: Small Finds&rsquo; .",
+  "doi": "10.5281/zenodo.24941943",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 295,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Computing certificates of strictly positive polynomials in Archimedean quadratic modules",
+  "url": "https://doi.org/10.1016/j.jsc.2026.102644",
+  "published": "2027-07",
+  "authors": [
+   "Weifeng Shang",
+   "Jose Abel Castellanos Joo",
+   "Chenqi Mou",
+   "Deepak Kapur"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.jsc.2026.102644",
+  "arxiv_id": null,
+  "query": "photonic computing accelerator",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ }
+]
