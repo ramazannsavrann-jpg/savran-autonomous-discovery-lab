@@ -1,0 +1,395 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Prism: Agent-Collaborative Hybrid Cost Model Design for AI Accelerators",
+  "url": "https://arxiv.org/abs/2612.10324v1",
+  "published": "2026-12-07",
+  "authors": [
+   "Boyu Li",
+   "Qianyue Cao",
+   "Yulong Zu",
+   "Jiawei Geng",
+   "Zongwei Zhu",
+   "Xi Li"
+  ],
+  "summary": "Design space exploration (DSE) for AI accelerators requires cost models that are both accurate and fast to query. White-box methods build analytical formulas from hardware mechanisms and extrapolate reliably across scales, yet often miss complex contention or load imbalance. Black-box methods train machine learning models from simulation samples to capture complex behaviors, yet depend heavily on input feature choice and sample coverage. Hybrid modeling combines both strengths, but existing work typically fixes one formula, feature set, and regression model by hand for a single target architecture, which often breaks down when hardware bottlenecks change. We present \\textbf{Prism}, an agent-collaborative framework that automates hybrid cost model design. Prism organizes basic analytical formulas, multi-level feature sets, and white-box, hybrid, and black-box predictors into a unified \\textbf{feature-model graph}. Numerical tools first rule out overly simplified features that erase real latency differences and select the fastest model that meets target accuracy. Only when prediction error remains high for unresolved reasons does Prism invoke large language model (LLM) agents on dema",
+  "doi": null,
+  "arxiv_id": "2612.10324v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "virtual-chip": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "OpenBench GPCP v3.2 global monthly satellite–gauge precipitation at 0.5° (1983–2023), annual files",
+  "url": "https://zenodo.org/records/24977213",
+  "published": "2026-12-08",
+  "authors": [
+   "OpenBench Project"
+  ],
+  "summary": "This OpenBench reference dataset repackages the combined satellite&ndash;gauge precipitation rate from NASA GES DISC GPCPMON v3.2 for January 1983 through December 2023. It contains 41 annual NetCDF files, one per year, each with 12 monthly fields on the native global 0.5&deg; grid (360 latitudes &times; 720 longitudes). Variable sat_gauge_precip is in mm/day, with fill value &minus;99999. Original latitude, longitude, monthly coordinates and time bounds are preserved. The archive contains the precipitation variable used in OpenBench. For each year, 12 consecutive monthly granules were concatenated along time and compressed losslessly. The raw precipitation values and all coordinates were compared against each source granule after writing. The ancillary product fields remain available in the original NASA dataset. This release pins version 3.2 for reproducibility. Files: GPCPMON_L3_YYYY_V3.2.nc and gpcp-v3.2-annual-checksums.json. The JSON lists each annual filename, byte count, SHA-256 and MD5. Source dataset: Huffman, G. J., Behrangi, A., Bolvin, D. T., &amp; Nelkin, E. J. (2022). GPCP Version 3.2 Monthly Satellite-Gauge (SG) Combined Precipitation Data Set. NASA Goddard Earth Sc",
+  "doi": "10.5281/zenodo.24977213",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 86,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Energy Data Landscape Analysis",
+  "url": "https://zenodo.org/records/24973320",
+  "published": "2024-04-08",
+  "authors": [
+   "REN21"
+  ],
+  "summary": "Prepared by the REN21 Secretariat in April 2024, the Renewable Energy Data Landscape Analysis provides a preliminary benchmark of existing renewable energy trackers and databases across the policy, market and investment landscapes. The document compares 14 data initiatives, examining their methodologies, thematic and geographical coverage, update frequency, indicators and data accessibility. It identifies key gaps in tracking the energy transition, particularly in relation to energy systems and infrastructure, end-use sectors, economic and social value creation, and subnational developments. The analysis also presents REN21&rsquo;s data collection approach, taxonomy and role in fostering cross-sectoral data collaboration. It outlines recommendations for improving data accessibility, methodological transparency and thematic coverage, and proposes a vision for moving from tracking renewable energy progress towards tracking the accelerators of a renewables-based economy and society. This document represents a preliminary working analysis and reflects the renewable energy data landscape as of April 2024.",
+  "doi": "10.5281/zenodo.24973320",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "presentation",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "EPA MATS -- Mercury and Air Toxics Standards",
+  "url": "https://zenodo.org/records/24940493",
+  "published": "2026-12-07",
+  "authors": [
+   "Catalyst Cooperative"
+  ],
+  "summary": "The EPA Mercury and Air Toxics Standards (MATS) dataset provides detailed information on emissions of hazardous air pollutants, specifically mercury and other toxic substances, from power plants in the United States. Established by the U.S. Environmental Protection Agency (EPA) under the Clean Air Act, MATS aims to reduce air pollution and its associated health risks by setting limits on the emissions of mercury, arsenic, acid gases, and other pollutants from coal- and oil-fired power plants. The dataset typically includes metrics such as emission levels, compliance testing results, facility locations, and operational data. It serves as a critical resource for policymakers, researchers, and environmental organizations to assess the effectiveness of pollution control measures, monitor compliance, and evaluate the environmental and public health impacts of power plant emissions. Archived from https://www.epa.gov/stationary-sources-air-pollution/mercury-and-air-toxics-standards This archive contains raw input data for the Public Utility Data Liberation (PUDL) software developed by Catalyst Cooperative . It is organized into Frictionless Data Packages . For additional information about",
+  "doi": "10.5281/zenodo.24940493",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 15354,
+   "license": "other-pd"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Not Just Sign Flips: Hidden DEGs, Fold-Change Shifts, and 21,685 Perturbed Pathway Calls Across 190 Re-Executed DESeq2 Studies",
+  "url": "https://zenodo.org/records/24976063",
+  "published": "2026-12-08",
+  "authors": [
+   "Kamholtz, Ben"
+  ],
+  "summary": "Companion Paper 2 to 10.5281/zenodo.24589134 . In Part 1, following the upstream issue thelovelab/DESeq2#136 , we documented a count-matrix mismatch in DESeq2::lfcShrink() across 16 TCGA cancer cohorts and 12 published studies, focusing on zero-crossing sign reversals because direction flips are easy to spot. To measure how far this flaw reaches across published biology, we screened a full decade of PubMed Central (2,248 papers, 2017 to 2026) and live-replayed all 190 reconstructable open-data biological cohorts (175 exposed active studies plus 15 unaffected workflow controls; 4.13 million features across 99 venues and 6 MSigDB collections), while all 1,474 immune designs (including 1,055 small-n bench designs with n &lt; 7 and 135 ashr workflows) stay completely untouched. Sign flips turned out to be only the smallest visible slice of the damage. Across the 175 exposed cohorts, 81.1% (142/175) have significant genes shifting by at least 2-fold, yet 80.6% of those shifted genes (15,226 of 18,892) never flip sign . Instead, default lfcShrink() systematically squashes genuine biology down near zero: patching recovers 7,729 hidden DEGs previously buried below |LFC| = 1 versus 4,839 lo",
+  "doi": "10.5281/zenodo.24976063",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Processing the Past: transcription and extraction benchmark",
+  "url": "https://zenodo.org/records/24974120",
+  "published": "2026-12-08",
+  "authors": [
+   "Götz, Paul"
+  ],
+  "summary": "This record holds the transcription and extraction benchmark of the research note \"Processing the Past: A Simple LLM-Driven Framework for Digitizing Historical Sources and Structuring their Content\" (Paul Götz, forthcoming in the Journal of Interdisciplinary History ): the page images, the ground truth, the configuration and stores of every model run, the scorer and the reports from which the paper's Tables 1-4 and Figure 2 are built. The models ran through ChronoTranscriber and ChronoMiner . The benchmark draws on three sources: 31 pages of the Basel address book for 1900, pages 1-40 of Arnold Whitaker Oxford's bibliography English Cookery Books to the Year 1850 (1913), and three enlistment cards, of two pages each, of volunteers in the 1932 Constitutionalist Revolution in São Paulo. Transcription is scored by character error rate (CER) on 73 pages, extraction by field-level precision, recall and F1 against a JSON schema per source. Nine pairs of models are compared, each a model of February 2026 and its successor of November 2026 in the same price tier, with Tesseract as the baseline. Every model ran in November 2026, three times on the same inputs (Tesseract once, since it is de",
+  "doi": "10.5281/zenodo.24974120",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 140,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "D3.3.2.1 Data sets and tools for the creation of synthetic data",
+  "url": "https://zenodo.org/records/24968250",
+  "published": "2026-12-08",
+  "authors": [
+   "Gao, Yuting",
+   "Zhiyu, Pan"
+  ],
+  "summary": "This deliverable presents an overview of relevant substitute datasets, including power system benchmark datasets, energy management data, household energy consumption profiles, and real-world low-voltage grid data. In addition, the deliverable presents tools for synthetic data generation in the energy domain. Building on these, we develop the Synthetic Anonymization Framework for Energy Data (SAFE)-based service that supports both data anonymization and synthetic data generation.",
+  "doi": "10.5281/zenodo.24968250",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "aneudebias v0.3.0: Proteome-informed empirical Bayes correction of somatic copy-number dosage effects in cancer transcriptomics",
+  "url": "https://zenodo.org/records/24972977",
+  "published": "2026-12-08",
+  "authors": [
+   "Shen, Guangxin",
+   "Huang, Zilu",
+   "Gao, Yuanhong"
+  ],
+  "summary": "Source code (v0.3.0, MIT license), bundled pan-cancer CPTAC empirical Bayes attenuation prior (10 cancer cohorts, 11,101 genes), automated unit tests, clean-room reproducibility scripts, and benchmark pipelines for aneudebias: proteome-informed empirical Bayes correction of somatic copy-number dosage effects in cancer transcriptomics.",
+  "doi": "10.5281/zenodo.24972977",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 5,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reproduction package: risk-targeted evidence acquisition (RTEA)",
+  "url": "https://zenodo.org/records/24977361",
+  "published": "2026-12-08",
+  "authors": [
+   "Emon, Ayub Ali",
+   "Phoutthavong, Phonesamay",
+   "Su, Lingtao"
+  ],
+  "summary": "What this is Analysis code and frozen inputs for the article Risk-targeted evidence acquisition: from conformal coverage to auditable maintenance admission . The classifiers are not retrained: the deposit ships the frozen prediction arrays, and every script replays the published analysis from them. Contents src/lbcm/ &mdash; analysis package: exact bounds, admission gate, sampling designs, cost model scripts/ &mdash; one script per result file, plus the figure builder data/derived*/ &mdash; frozen classifier probabilities for five classifier arms, and the XJTU-SY feature rows data/inputs/ &mdash; processed order spectra used by Figure 2 results/ &mdash; the published result files, shipped so a replay can be compared field by field figures/ &mdash; Figures 2&ndash;7 as vector PDF and 600-dpi PNG Running it Python 3.10 or newer, four packages: python -m venv .venv source .venv/bin/activate python -m pip install -r requirements.txt The README lists twenty commands in dependency order, with the file each one writes. A full replay takes about ten minutes and reproduces the shipped result files field for field; only the run timestamp differs. What it reproduces Every result file behind t",
+  "doi": "10.5281/zenodo.24977361",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Genome annotation files for Streptomyces spp. CLV100 and CLV179",
+  "url": "https://zenodo.org/records/24978412",
+  "published": "2026-12-08",
+  "authors": [
+   "Ramos, Luísa Machado",
+   "Ruschel Soares, Natasha",
+   "Astarita, Leandro",
+   "Santarém, Eliane Romanato"
+  ],
+  "summary": "This dataset contains genome annotation files for Streptomyces spp. CLV100 and CLV179, rhizospheric isolates obtained from wheat ( Triticum aestivum ) and melon ( Cucumis melo ), respectively. It is supplementary data for the genome announcement, submitted to Microbiology Resource Announcements . For each isolate, the dataset includes: (i) genome annotation generated with Bakta; (ii) KEGG Orthology (KO) assignments obtained with BlastKOALA; and (iii) biosynthetic gene cluster (BGC) predictions obtained with antiSMASH. Files are provided as one ZIP archive per isolate. Software versions, databases and parameters are described in the README.md file. Genome assemblies and raw sequencing reads are available at NCBI under BioProjects PRJNA1476993 (CLV100) and PRJNA1518180 (CLV179).",
+  "doi": "10.5281/zenodo.24978412",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 17,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Size-matched comparisons between natural and stochastic WCHNs",
+  "url": "https://zenodo.org/records/24977020",
+  "published": "2026-12-08",
+  "authors": [
+   "Britto de Assis Prado, Carlos Henrique"
+  ],
+  "summary": "This independent research dataset presents size-matched comparisons between natural Woody Crown Hydraulic Networks (WCHNs) and stochastic networks generated under two node-addition models. Building on the foundational studies of Souza et al. (2011), Prado et al. (2020), Prado and Trov&atilde;o (2023), and Prado (2024), it provides a reproducible framework for examining the organization, variation, and coordination of woody crown topology. The complete natural dataset comprises 99 WCHNs from Cerrado sensu stricto and Caatinga vegetation. The principal size-matched analyses include 75 networks representing 15 Cerrado species (five individuals per species) and 14 networks of Cenostigma pyramidale distributed among three size classes. The remaining ten Caatinga networks, representing one individual per species, are retained for exploratory interspecific comparisons. The updated analyses incorporate 20 redigitized and corrected Cerrado networks and 14 reconstructed C. pyramidale networks, with paired historical&ndash;reconstructed records preserved for sensitivity assessment. The stochastic reference dataset comprises 180,000 network realizations across 90 distinct network sizes (&Sigma",
+  "doi": "10.5281/zenodo.24977020",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 653,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Rule Watch: U.S. immigration rulemaking in the Federal Register, 9 Dec 2025 – 8 Dec 2026 — a Strait Research dataset",
+  "url": "https://zenodo.org/records/24978310",
+  "published": "2026-12-08",
+  "authors": [
+   "Anthea, Athena"
+  ],
+  "summary": "91 Federal Register documents — proposed rules and final rules from immigration-relevant U.S. federal agencies (DHS, USCIS, ICE, CBP, EOIR, State, Labor, Justice, HHS) — published 9 December 2025 through 8 December 2026 and kept under a documented relevance filter applied to a 1,066-document pull from the Federal Register API v1 (retrieved 8 December 2026). Each record carries status (derived by a published rule), comment deadline, effective date, RIN, docket IDs, and links to the primary documents. Comment counts are not included: the source does not publish them in these records. Tool: https://rule-watch.straitresearch.org/ Direction and final calls by Athena Anthea; research judgment and technical execution shared with an AI assistant. Version 1.1 (October 24, 2026) adds: comment counts from regulations.gov for 50 of the 87 records (regulations.gov API via an api.data.gov key registered by Athena Anthea on October 24, 2026, held in a secure connector; counts as of October 24, 2026); a rulemaking-lineage layer (9 chains covering 18 records, threaded by RIN and docket); an older-still-open supplement file (0 records — the regulations.gov search of October 24, 2026 found no pre-win",
+  "doi": "10.5281/zenodo.24978310",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 497,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "OpenBench SMAPL3_LowRes global monthly surface soil moisture at 0.5° (2016–2020), annual files",
+  "url": "https://zenodo.org/records/24977212",
+  "published": "2026-12-08",
+  "authors": [
+   "OpenBench Project"
+  ],
+  "summary": "OpenBench reference data for global monthly surface soil moisture (SMAPL3_LowRes) on a regular 0.5&deg; grid (360 latitude &times; 720 longitude cells). The dataset covers January 2016 to December 2020 in five annual NetCDF files, each containing 12 monthly time steps. Variable sm_0_5 is in cm&sup3;/cm&sup3;, with missing value &minus;9999. Each file is a temporal slice of the consolidated OpenBench record (https://doi.org/10.5281/zenodo.24787489), preserving its values, coordinates, time bounds and source metadata. The NetCDF coordinates describe the derivative grid and time coverage. Embedded GDAL metadata describe a NASA source granule. Source citation: O&rsquo;Neill, P. E., Chan, S., Njoku, E. G., Jackson, T., Bindlish, R., &amp; Chaubell, J. (2020). SMAP L3 Radiometer Global Daily 36 km EASE-Grid Soil Moisture (SPL3SMP, Version 7). NASA National Snow and Ice Data Center Distributed Active Archive Center. https://doi.org/10.5067/HH4SZ2PXSP6A OpenBench annual file naming: SMAPL3_05deg_monthly_YYYY.nc. Use Year file grouping to download only the missing years. Please cite the NASA source and this derivative record when reusing these files.",
+  "doi": "10.5281/zenodo.24977212",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 11,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SemanticPriming/semanticprimeR: Data v1.8",
+  "url": "https://zenodo.org/records/24978327",
+  "published": "2026-12-08",
+  "authors": [
+   "Erin Buchanan"
+  ],
+  "summary": "Semantic Priming Across Many Languages — Data Release What changed since data-v1.7 Thirteen files are corrected. Do not use the earlier versions of these files from previous releases. Wrong language label Soares2012 and Marques2004 are Portuguese, not Spanish: word_spanish is now word_portuguese . Alario1999 is French, not Spanish: word_spanish and word_spanish_modal are now word_french and word_french_modal . Wrong data Desrochers2010 held a copy of the French Desrochers2009 norms. It now holds the 330 Spanish words, with new columns ( word_spanish , compound_type , frequency_mean , frequency_sd , length , frequency_lexesp , familiar_lexesp ). Missing or damaged data Fearnley1997 : rebuilt from the MRC dictionary file. 837 missing entries are restored (150,837 in total), 280 words that read #NAME? are recovered, and stress patterns keep their leading zeros. DeDeyne2008 : now one row per word and category (423 rows, previously 668). Rows that had been multiplied are removed, misplaced goodness ratings are restored from the authors' files, and the citation now points to De Deyne et al. (2008), https://doi.org/10.3758/brm.40.4.1030. Davies2016a_es : 184 missing words are restored (1,",
+  "doi": "10.5281/zenodo.24978327",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 85,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Cogni-e-Spin DB: open dataset of electrospinning parameter configurations and resultant nanofiber morphologies",
+  "url": "https://zenodo.org/records/24978261",
+  "published": "2026-12-08",
+  "authors": [
+   "Mahdian, Mehrab",
+   "Ender, Ferenc",
+   "Pardy, Tamas"
+  ],
+  "summary": "Description: This dataset presents a curated collection of experimental data on electrospinning processes and resulting nanofiber morphologies. Electrospinning is widely used to produce nanofibers, but the relationships between process parameters, such as voltage, polymer concentration, flow rate, and humidity, and fiber characteristics, such as diameter, uniformity, and morphology, are complex and often non-intuitive. To support research, modeling, and optimization, this release contains 1081 approved experimental records compiled through Electrospinning-Data.org. Records include key material, solution, equipment, process, and environmental parameters, together with the resulting fiber properties. Data are drawn from scientific publications and researcher-contributed experiments, harmonized into a structured format, and accompanied by a data dictionary. This dataset continues the work of Cogni-e-SpinDB 1.0, which established a curated collection of literature-derived electrospinning data. Electrospinning-Data.org extends this work by supporting the collection, validation, curation, and sharing of additional structured records.&nbsp; Key features: Covers diverse polymers, solvents,",
+  "doi": "10.5281/zenodo.24978261",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1424,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for a hybrid machine learning–Penman–Monteith model for simulating evapotranspiration in saline croplands",
+  "url": "https://zenodo.org/records/24977171",
+  "published": "2026-12-08",
+  "authors": [
+   "Jiang, Bingbing",
+   "Huo, Zailin"
+  ],
+  "summary": "This dataset and source code accompany the study entitled &ldquo;A hybrid machine learning&ndash;Penman&ndash;Monteith model for simulating evapotranspiration in saline croplands&rdquo;. Data: The data were collected from four maize cropland flux-tower sites located in the Yellow River Basin, northwest China, including Inner Mongolia and Ningxia. The observations cover the period from 2022 to 2025 and were used to develop and evaluate evapotranspiration (ET) estimation models under different soil salinity conditions. The dataset includes half-hourly and daily observations of meteorological, soil, vegetation, and evapotranspiration variables. The main variables include: (i) actual evapotranspiration (ETa, mm per 30 min or mm d⁻&sup1;), (ii) incoming solar radiation (Rs, W m⁻&sup2;), (iii) air temperature (Ta, &deg;C), (iv) vapor pressure deficit (VPD, kPa), (v) wind speed at 2 m height (u2, m s⁻&sup1;), (vi) soil water content (SWC), (vii) soil electrical conductivity (EC), (viii) leaf area index (LAI), and (ix) surface conductance (gs, mm s⁻&sup1;). The half-hourly dataset was subjected to quality control to remove nighttime observations, negative ET values, and physically implausi",
+  "doi": "10.5281/zenodo.24977171",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Raw and processed data for the functional characterization of two pheromone-gland fatty acyl-CoA reductases, PxylFAR8 and PxylFAR9, in Plutella xylostella",
+  "url": "https://zenodo.org/records/24974456",
+  "published": "2026-12-08",
+  "authors": [
+   "Shen, Jian-Mei",
+   "Yu, Chun-Qiang",
+   "Zhang, Xin-Yu",
+   "Han, Shuo",
+   "Cai, Jie-Rong",
+   "Tian, Shan",
+   "Zhang, Yu-Ping",
+   "Hu, Li-Ming"
+  ],
+  "summary": "This dataset contains the raw and processed data underlying the study on two pheromone-gland fatty acyl-CoA reductases ( PxylFAR8 and PxylFAR9 ) from the diamondback moth, Plutella xylostella . Contents (11 files) - FAR7 . GC-MS.csv, FAR8 . GC-MS.csv, FAR9 . GC-MS.csv, mixed standard . GC-MS.csv: GC-MS data for the yeast strains expressing PxylFAR7, PxylFAR8 and PxylFAR9, the empty-vector control and the authentic standard. - Mating success of Plutella xylostella females at two stages of sexual maturity.xlsx: mating assay raw data (NSM vs SM females, n = 3). - RT-PCR.xlsx: RT-qPCR Ct values and relative expression of PxylFAR7, PxylFAR8 and PxylFAR9. - SMvsNSM_deg_all.xls, SMvsNSM_deg_up.xls, SMvsNSM_deg_down.xls: differentially expressed genes between sexually immature (NSM) and sexually mature (SM) pheromone glands. - cluster_heatmap.xlsx: expression data used for the heat map. - Sequence Alignment.fas: aligned FAR amino acid sequences used for motif analysis. - align_pct.xls, data_table.xls, diff_stat.xls: alignment identity matrix and summary statistics. Methods Pheromone gland transcriptomes of NSM (within 5 min of eclosion) and SM (12 h after eclosion) females were sequenced o",
+  "doi": "10.5281/zenodo.24974456",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

@@ -1,0 +1,40 @@
+id: P-ai-saasavran-20261208-17
+project: ai-saasavran
+status: proposed
+evidence_class: E
+created: '2026-12-08'
+source:
+  title: Reproducibility Package for "Fault-Aware Barrier Energy-Tank Variable Impedance Control with Health-Weighted
+    Null-Space Reallocation under Actuator Saturation"
+  url: https://zenodo.org/records/24977595
+  reliability: open-dataset
+  published: '2026-12-08'
+  cited_by_count: 0
+claim:
+  text: ecarlo.csv, montecarlo_raw_50trials.csv), &plusmn;30% control gain sensitivity (table_sensitivity.csv),
+  value: 30.0
+  unit: '%'
+  metric: other
+opportunity_score: 4.0
+score_parts:
+  relevance: 1
+  claims: 1
+  complexity: 0
+  novelty: 0
+  reproducible: 2
+  impact: 0.0
+question: Kaynaktaki iddia (30 % (other)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine uyarlanabilir
+  mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 30 % (other) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile ölçülür
+  (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: python -m lab hypothesis new ai-saasavran "Reproducibility Package for "Fault-Aware Barrier Energy-Tank"
+  --source https://zenodo.org/records/24977595

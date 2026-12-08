@@ -1,0 +1,656 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Independent Formal Verification, Epistemic Spine Cartography, and Comparative Auditing of Riemann Hypothesis Proof Claims",
+  "url": "https://zenodo.org/records/24978803",
+  "published": "2026-12-08",
+  "authors": [
+   "Menéndez-González, Manuel"
+  ],
+  "summary": "We report an independent computational verification, transitive fresh-environment kernel replay, cryptographic provenance audit, self-contained statement-fidelity inspection, non-exclusive dependency-graph cartography, empirical Phase 2 reconstruction cross-auditing, and comparative epistemological analysis of contemporary claims addressing the Riemann Hypothesis (RH) and Generalized Riemann Hypothesis (GRH): (i) Levent Alpöge's AI-assisted Lean 4 formalization comprising 175,187 modules (17,374,215 lines), and (ii) Alessandro Maria Masullo's 940-page unfinished informal human manuscript. Compiled from source on an independent Apple M4 Max workstation (16-core ARM64, 64 GB unified memory) under Lean v4.33.1 , lake build completed cleanly in 127,812 seconds (&approx;35.5 hours), transitive fresh-environment replay via lake env leanchecker --fresh passed in 26,898 seconds (7 h 28 min 18 s, zero exit status), and bounded-RAM module-by-module lean4lean ( 67f63b0c ) closed all 175,187 / 175,187 project modules (1,927,488 declarations, 0 failures in 204,972.82 s) under explicitly bounded precompiled-Mathlib and elevated-fuel conditions. Version 1.4 added an empirical Phase 2 cross-audit ",
+  "doi": "10.5281/zenodo.24978803",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 145,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Two-parameter Jack positivity for singleton-marked marginals and the profile (n−1,1)",
+  "url": "https://zenodo.org/records/24979412",
+  "published": "2026-12-08",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "We prove that the singleton-marked length marginals of Mozgovoy&#x27;s connected three-point correlators, divided by size, have nonnegative integer coefficients in the independent variables b and e. This gives positivity after division by n for the profile (n−1,1) when n ≥ 3 and binary cup-product positivity when this profile occurs in any slot for n ≥ 2. The proof exchanges two root degrees in a catalytic recursion, identifies a singleton derivative by the inverse Jack transfer operator, and lifts the resulting formula by weighted homogeneity. These results settle a family of cases of Mozgovoy&#x27;s Conjectures 1 and 2. The written proof received independent AI review and exact finite checks. Written proof with independent AI review and exact Python cross-checks. Human specialist review and Lean kernel verification are pending. The marked sums and the fixed profile are covered in the stated ranges. The unrestricted forms of Mozgovoy&#x27;s Conjectures 1 and 2 remain open. OpenAI Codex (GPT-6, session-reported model family, 8 December 2026) derived the proof, implemented the primary check and drafted the mathematical exposition. A separate Codex session reviewed the proof and impl",
+  "doi": "10.5281/zenodo.24979412",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Semantically-enabled business process models discovery",
+  "url": "https://zenodo.org/records/24979244",
+  "published": "2026-12-08",
+  "authors": [
+   "Vulcu, Gabriela",
+   "Bhiri, Sami",
+   "Derguech, Wassim"
+  ],
+  "summary": "Resumen: El descubrimiento de modelos de procesos de negocio es una t&eacute;cnica clave para su reutilizaci&oacute;n. Los enfoques actuales no resuelven la brecha de granularidad funcional entre los modelos y las consultas, y solo consideran la dimensi&oacute;n estructural. Se presenta un enfoque de descubrimiento que la resuelve. Incluye un vocabulario RDF que captura aspectos funcionales y no funcionales adem&aacute;s del flujo de control, y algoritmos que calculan las descripciones de las actividades estructuradas para obtener varias representaciones del mismo modelo a distintos niveles de granularidad. Con reglas de extracci&oacute;n se construye una base de conocimiento RDF consultable con SPARQL. Contribuci&oacute;n personal (CRediT): &Uacute;ltima autora. Conceptualizaci&oacute;n, An&aacute;lisis formal, Redacci&oacute;n (revisi&oacute;n y edici&oacute;n), Supervisi&oacute;n y coordinaci&oacute;n del trabajo.",
+  "doi": "10.1504/IJBPIM.2011.042529",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Control and data flow compatibility in the interaction between dynamic business processes",
+  "url": "https://zenodo.org/records/24979037",
+  "published": "2011",
+  "authors": [
+   "Ibáñez, María José",
+   "Álvarez, Pedro",
+   "Bañares, José Ángel",
+   "Ezpeleta, Joaquín"
+  ],
+  "summary": "Resumen: Para lograr flexibilidad y capacidad de adaptaci&oacute;n, los procesos de negocio combinan tecnolog&iacute;as de Web Sem&aacute;ntica y el desacoplamiento entre la l&oacute;gica de negocio y la de interacci&oacute;n. Esto obliga a comprobar si un conjunto de procesos puede cooperar con &eacute;xito, tanto desde el flujo de control (orden adecuado de las interacciones) como desde el flujo de datos (informaci&oacute;n intercambiada sem&aacute;nticamente adecuada). El trabajo estudia la compatibilidad de procesos ejecutados en DENEB, plataforma basada en Net-within-Nets, comprobando si un conjunto de interacciones es compatible y si una l&oacute;gica de interacci&oacute;n impuesta lo es con una l&oacute;gica de negocio dada. Procesos e interacciones se enriquecen con ontolog&iacute;as de dominio y se analizan con t&eacute;cnicas est&aacute;ndar de redes de Petri. Contribuci&oacute;n personal (CRediT): Primera autora. Conceptualizaci&oacute;n, Metodolog&iacute;a, An&aacute;lisis formal, Redacci&oacute;n del borrador original. Los coautores participaron en Supervisi&oacute;n y en Revisi&oacute;n y edici&oacute;n.",
+  "doi": "10.1002/cpe.1595",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Analyzing behavioral properties of semantic business processes with parametric data",
+  "url": "https://zenodo.org/records/24978784",
+  "published": "2011",
+  "authors": [
+   "Ibañez, María José",
+   "Álvarez, Pedro",
+   "Ezpeleta, Joaquín"
+  ],
+  "summary": "Resumen: Uno de los problemas b&aacute;sicos de la gesti&oacute;n de procesos de negocio sem&aacute;nticos es el an&aacute;lisis de su comportamiento en tiempo de dise&ntilde;o. Los datos concretos suelen conocerse solo en ejecuci&oacute;n y no se pueden usar en las primeras fases. Se propone el formalismo Parametric Unary RDF Annotated Petri Net Systems (P-U-RDF-PN), en el que valores param&eacute;tricos representan los datos que se obtendr&aacute;n en ejecuci&oacute;n. Se define formalmente su sem&aacute;ntica y el grafo de alcanzabilidad param&eacute;trico, cuyo an&aacute;lisis se basa en una adaptaci&oacute;n de model checking con l&oacute;gica temporal. Se presenta un prototipo con herramientas RDF y SPARQL y un solver SMT, con experimentos de escalabilidad. Contribuci&oacute;n personal (CRediT): Primera autora. Conceptualizaci&oacute;n, Metodolog&iacute;a, An&aacute;lisis formal, Software, Validaci&oacute;n (experimentos), Redacci&oacute;n del borrador original. Los coautores participaron en Supervisi&oacute;n y en Revisi&oacute;n y edici&oacute;n.",
+  "doi": "10.1002/cpe.1661",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Model Checking Analysis of Semantically Annotated Business Processes",
+  "url": "https://zenodo.org/records/24978482",
+  "published": "2012-07",
+  "authors": [
+   "Ibáñez, María José",
+   "Fabra, Javier",
+   "Ezpeleta, Joaquín"
+  ],
+  "summary": "Resumen: Los procesos de negocio sem&aacute;nticos requieren t&eacute;cnicas de an&aacute;lisis capaces de tratar propiedades de comportamiento que consideren tambi&eacute;n los aspectos sem&aacute;nticos. Se introduce un m&eacute;todo de model checking que incluye la sem&aacute;ntica tanto en la descripci&oacute;n del modelo como en la f&oacute;rmula a verificar. Para ello se define formalmente el formalismo de redes de Petri unarias anotadas con RDF (Unary RDF annotated Petri net systems), que representa el modelo de entrada del verificador. Se presentan adem&aacute;s los prototipos del formalismo y de un model checker basado en herramientas RDF y SPARQL. Contribuci&oacute;n personal (CRediT): Primera autora y autora de correspondencia. Conceptualizaci&oacute;n, Metodolog&iacute;a, An&aacute;lisis formal, Software, Validaci&oacute;n, Redacci&oacute;n del borrador original. Los coautores participaron en Supervisi&oacute;n y en Revisi&oacute;n y edici&oacute;n.",
+  "doi": "10.1109/TSMCA.2012.2183357",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and analysis for: From Specialists to Generalists in Learned Restart Control: Discovery, Imitation, Identification and Coverage",
+  "url": "https://zenodo.org/records/24976045",
+  "published": "2026-12-08",
+  "authors": [
+   "Bolufé-Röhler, Antonio"
+  ],
+  "summary": "Run records and analysis scripts supporting the main results of the paper \"From Specialists to Generalists in Learned Restart Control: Discovery, Imitation, Identification and Coverage\" (prepared for LION 21, 2027). The paper studies a hybrid of Unbiased Exploratory Search and CMA-ES whose restart parameters are set by learned controllers, on the CEC'13 benchmark (d = 20) and on BBOB. The package holds the final error of the 211,250 optimization runs behind the paper's tables, figures and quoted numbers (specialists, generalists, the warm-up selector and its library, static configurations, and the IPOP-CMA-ES and L-SHADE references), the selector's inputs and frozen parameters, the specialists' recorded schedules, the IPOP-CMA-ES reference checks, and the training cost of each learned controller. analysis/rebuild.py reruns the paper's analysis scripts on these records and compares every output with the files the manuscript was written from. The optimizer and training code (environment, learners, trained policies) are not included; they will be released upon acceptance. Licences: the run records, expected outputs and documentation (everything except the analysis/ folder) are under C",
+  "doi": "10.5281/zenodo.24976045",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exact capacity needed to replace hindsight: How much extra energy a real-time operator of two storage units needs to match a perfectly informed one",
+  "url": "https://zenodo.org/records/24978709",
+  "published": "2026-12-08",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Unrefereed research candidate. How much extra energy a real-time operator of two storage units needs to match a perfectly informed one. Context. Electricity systems with much wind and solar power need storage of several durations. Studies that size storage fleets usually schedule them as if the future were known; a real operator acts without that knowledge, so a fleet that is large enough under hindsight scheduling can fall short in operation. The paper asks how much energy capacity must be added for a real-time operator of two stores, a shorter store (energy a, power p) and a longer store (energy b, power q), to leave no more demand unserved than the original stores would under a perfectly informed schedule, on every residual-demand trace. Results. (1) Lossless stores with a common charge-to-discharge power ratio and free transfers: the exact addition, made to the shorter store, is min{a, H} with H = (pb - qa)/(p + q), the requirement of a proportional (virtual battery) design. Doubling the shorter store always suffices, however long the other store is (Theorem 1). (2) A zero-preview controller achieves the threshold (Lemma 4, Propositions 5 and 6). Below it no controller succeeds",
+  "doi": "10.5281/zenodo.24978709",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Certifying vaccine allocations against epidemic peaks: A global guarantee for a New Hampshire model and three limits of peak surrogates",
+  "url": "https://zenodo.org/records/24978650",
+  "published": "2026-12-08",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Unrefereed research candidate. A global guarantee for a New Hampshire model and three limits of peak surrogates. Context. When vaccine is scarce, planners split doses between regions. One aim is to keep epidemic peaks low, because the number of people ill at the same time decides whether hospitals and clinics cope. Two kinds of peak matter: the sum of each region's own peak, when regions rely on their own services, and the simultaneous statewide peak, when services are shared. Allocation algorithms propose allocations, but they rarely say how far a proposal is from the best possible one. This paper proves such a guarantee for one published model and shows three ways in which common shortcuts for peak control can fail. All results concern specified mathematical models. Results. (1) Imported-hazard bracket (Theorem 4.1): in deterministic SEIR network models with arbitrary nonnegative time-varying imported contacts, each positively seeded region's all-time infectious peak lies between its isolated peak and that peak plus s_i(1 - e^(-h_i)), where h_i bounds the cumulative imported hazard; an isolated peak is 1-Lipschitz in its susceptible count (Theorem 4.4). (2) A finite-latency lower",
+  "doi": "10.5281/zenodo.24978650",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Methodology for Theory Construction and Mathematical Problem Solving",
+  "url": "https://zenodo.org/records/24978622",
+  "published": "2026-12-08",
+  "authors": [
+   "Li, Chunzhi"
+  ],
+  "summary": "This paper develops a methodology for constructing and solving theories by treating an entire theory as the unknown object. Starting from objectively occurring events and their observational records, it fixes a full theory space within a formalization version and lets the research purpose determine the observation map, data target, and evaluation rule. Model-theoretic notions&mdash;languages, sentences, deductive closure, and classes of models&mdash;provide the formal basis for specifying theories. When the issue is the axiomatic strength required for a mathematical target, reverse mathematics is used to analyze provability over a chosen base theory. The data equation treats the theory itself as an unknown, with its exact solution set given by the inverse image of the observed target. Under a probabilistic model, Bayes' rule combines a prior and a likelihood into a posterior over theories; maximum a posteriori selection is then an optimization problem whose variable is a theory. Empirical matching, posterior support, and purpose-dependent risk are distinct objectives and are not conflated. The framework draws on established results in set theory, model theory, logic, topology, prob",
+  "doi": "10.5281/zenodo.24978622",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Formal modeling and safety analysis of the Grade of Automation transitions in mainline railway systems",
+  "url": "https://doi.org/10.1016/j.ress.2026.113989",
+  "published": "2027-05",
+  "authors": [
+   "Abderraouf Boussif",
+   "Abhimanyu Tonk",
+   "El-Miloudi El-Koursi"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.ress.2026.113989",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DATA related to the paper 'Towards an initialization of the Antarctic Ice Sheet in1 the pre-industrial era'",
+  "url": "https://zenodo.org/records/19744323",
+  "published": "2026-04-27",
+  "authors": [
+   "Caillet, Justine",
+   "Beckmann, Johanna"
+  ],
+  "summary": "This archive provides model configuration, scripts for figures, and main initial state files used as part of the publication &ldquo; Towards an initialization of the Antarctic Ice Sheet in the pre-industrial era&rdquo; , by J. Caillet, J. Beckmann, N. C. Jourdain, C. Mosbeux, F. Gillet-Chaulet, H. Seroussi, C. Burgard, G. Durand, O. Gagliardini, P. Mathiot, F.S. McCormack, and published in JAMES, doi:. Contacts: Justine Caillet ( justine.caillet@dartmouth.edu ) Johanna Beckmann ( johanna.beckmann@monash.edu ) Archived data: Users should cite the original publication when using all or part of the data. The ElmerIce_configuration repository contains the Elmer/Ice configuration used for the simulations except from the external dataset like initial state (provided in InitialStates repository) and climate forcing. The Figures repository contains all figures in PDF format and all Python scripts used to plot the figures. All files are named according to the numeration of the figures in the manuscript. The InitialStates repository contains initial states files used to intialize ice flow models in 1850. They are provided on a regular 4 km grid in netCDF format.&nbsp;Files are generally name",
+  "doi": "10.5281/zenodo.19744323",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 2,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for the article Influence of selected factors on the pedestrian injury severity using MAIS classification",
+  "url": "https://zenodo.org/records/21376706",
+  "published": "2026-07-15",
+  "authors": [
+   "Bucsuhazy, Katerina",
+   "Moravcová, Pavlina",
+   "Sedláčková, Martina",
+   "Zuvala, Robert"
+  ],
+  "summary": "This dataset contains anonymized processed data used to investigate the relationship between vehicle front-end geometry, vehicle characteristics, and pedestrian injury severity. The dataset includes variables describing front-end geometric parameters (e.g., FTTPH, ALTER1, and VSPRI), vehicle mass, vehicle front type, and pedestrian injury severity classified according to the Maximum Abbreviated Injury Scale (MAIS). The data were used for statistical modelling and the analyses presented in the associated publication. The dataset comprises 198 pedestrian cases. Age information is unavailable for one pedestrian, while impact speed information is unavailable for three cases. Cases with missing values in variables required for specific statistical models were excluded from the respective analyses using listwise deletion. The dataset contains only processed, anonymized data and does not include any personally identifiable information.",
+  "doi": "10.5281/zenodo.21376706",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for the article In-vehicle glances: Essential driving behavior or a source of distraction?",
+  "url": "https://zenodo.org/records/21373701",
+  "published": "2026-07-15",
+  "authors": [
+   "Bucsuhazy, Katerina",
+   "Belák, Michal",
+   "Semela, Marek",
+   "Zuvala, Robert"
+  ],
+  "summary": "This dataset contains anonymized observations of in-vehicle glance behavior collected for the study In-vehicle glances: Essential driving behavior or a source of distraction? . The dataset includes individual glance events classified according to the performed secondary task or driving manoeuvre (e.g., GPS interaction, touchscreen interaction, mirror inspection, lane changing, turning, overtaking), fixation duration, gaze transition duration (saccade), total glance duration (fixation + saccade), and glance duration categories used in the statistical analyses. The data support the analyses presented in the associated publication and are provided to enable transparency, reproducibility, and secondary analyses.",
+  "doi": "10.5281/zenodo.21373701",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Blockchain Governed Federated Analytics for Auditable Medical Data Analysis",
+  "url": "https://zenodo.org/records/24979342",
+  "published": "2026-09-30",
+  "authors": [
+   "Farfara, Aggeliki",
+   "Leka, Christian",
+   "Georgiou, Dimitra",
+   "Ntantogian, Christoforos"
+  ],
+  "summary": "Medical data sharing across institutions is frequently constrained by legal, regulatory, and organizational barriers, making centralized aggregation impractical in many healthcare settings. This paper presents a proof-of-concept platform for governed, collaborative medical analysis based on federated analytics and blockchain-backed audit receipts. The platform combines Hospital Agents, Dataset Descriptors, consent policies, access requests, federated analytical jobs, and an off-chain computation and on-chain recording model. Raw data remain within the participating institution, while the central orchestrator coordinates approved analytical tasks and records selected governance receipts and consent states on-chain. The prototype is evaluated through measurements of governance overhead and comparison with IBM SPSS for descriptive statistics and Pearson correlation. The results indicate that the proposed workflow can reproduce selected exploratory statistical analyses without centralizing the underlying dataset, while providing tamper evident receipts for key governance actions. The current implementation remains a controlled proof-of-concept and does not address adversarial robustnes",
+  "doi": "10.1109/FINE71157.2026.00019",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for Opportunities for coupling CFD and population balance models via semi-analytical approaches: Critical review and future prospects",
+  "url": "https://zenodo.org/records/24974848",
+  "published": "2026-12-02",
+  "authors": [
+   "Rae, Mitchell",
+   "Bouzek, Karel",
+   "Paušová, Šárka"
+  ],
+  "summary": "Performance metrics and values for the seven compared semi-analytical techniques for approximating the Smoluchowski aggregation equation. Relative error (RE), and computational cost (in seconds) for the variational iteration method (VIM), modified variational iteration method (MVIM), variational iteration method with He polynomials (VIMHe), homotopy perturbation method (HPM), homotopy analysis method (HAM), Adomian decomposition method (ADM), and optimised decomposition method (ODM).",
+  "doi": "10.5281/zenodo.24974848",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication Data for: Validation and Measurement Invariance of the Problematic Media Use Measure Short Form (PMUM-SF-CZ) Among Czech Parents of Children and Adolescents with Reported Access to Screen Devices",
+  "url": "https://zenodo.org/records/24947469",
+  "published": "2026-12-07",
+  "authors": [
+   "Vacek, Jaroslav",
+   "Hrabec, Ondřej",
+   "Lukavska, Katerina"
+  ],
+  "summary": "This repository contains the anonymized replication dataset and R analysis script associated with the manuscript: \"Validation and Measurement Invariance of the Problematic Media Use Measure Short Form (PMUM-SF-CZ) Among Czech Parents of Children and Adolescents with Reported Access to Screen Devices\". The study examines the psychometric properties of the Czech version of the Problematic Media Use Measure Short Form (PMUM-SF-CZ) using a nationally representative quota-based sample of 2,042 Czech parents reporting on children and adolescents aged 0&ndash;18 years. The repository includes: &bull; README.md &nbsp; Documentation describing the contents of the replication package. &bull; PMUM_SF_CZ_replication_data.csv &nbsp; Anonymized dataset used for all analyses reported in the manuscript. &bull; PMUM_SF_CZ_OSF.R &nbsp; R script used to reproduce the analyses and results reported in the manuscript. The analyses include evaluation of factor structure and measurement invariance across child gender, parent gender, parental age, parental education, child developmental stage, and parental burnout groups. The dataset and script are provided to support transparency, reproducibility, and sec",
+  "doi": "10.5281/zenodo.24947469",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Influence of Electricity Supply on the Life-Cycle Climate Impact of Direct Air Carbon Capture and Storage in Europe",
+  "url": "https://zenodo.org/records/24978999",
+  "published": "2026-12-08",
+  "authors": [
+   "Erdenebayar, Dulguun"
+  ],
+  "summary": "This dataset contains the research data, Python scripts and supporting documentation for a screening-level assessment of electricity-related greenhouse gas emissions of sorbent-based direct air carbon capture and storage (DACCS) in Austria, Germany, France, Poland and Sweden. The analysis uses life-cycle inventory data from PSI/CLIC and 2024 electricity generation data from Ember. The research package includes original and processed datasets, calculated emission results, scientific figures, Python scripts, a data dictionary, software environment configuration and instructions for reproducing the analysis. The research was conducted as part of the Introduction to Research Data Management course at TU Wien. The research data and figures are licensed under CC BY 4.0, while the original Python source code is licensed under the MIT License. Reused datasets retain their original licensing and attribution conditions.",
+  "doi": "10.5281/zenodo.24978999",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Potestad discrecional de la administración pública en la supresión de puestos: Control judicial en Ecuador",
+  "url": "https://zenodo.org/records/24979397",
+  "published": "2026-12-08",
+  "authors": [
+   "Reyes Tulcán, Lisette Estefanía",
+   "Sarabia Asimbaya, Fabián Geovanny",
+   "Álvarez Betancourt, Pedro Xavier"
+  ],
+  "summary": "El objetivo de la investigaci&oacute;n fue determinar el alcance del control jurisdiccional sobre la potestad discrecional de la Administraci&oacute;n P&uacute;blica en los procedimientos de supresi&oacute;n de puestos de los servidores p&uacute;blicos sujetos a la Ley Org&aacute;nica del Servicio P&uacute;blico en Ecuador. Se desarroll&oacute; un estudio con enfoque cualitativo, bajo el paradigma interpretativo-hermen&eacute;utico, de tipo jur&iacute;dico-dogm&aacute;tico, alcance descriptivo y dise&ntilde;o no experimental documental. Se emplearon los m&eacute;todos exeg&eacute;tico, deductivo y hermen&eacute;utico-jur&iacute;dico, mediante el an&aacute;lisis de fuentes normativas, doctrinales y una muestra de diecisiete decisiones judiciales seleccionadas intencionalmente. Los resultados evidenciaron que la supresi&oacute;n de puestos posee una naturaleza jur&iacute;dica mixta, caracterizada por el cumplimiento obligatorio de requisitos t&eacute;cnicos, presupuestarios y procedimentales, mientras que la discrecionalidad se limita a la decisi&oacute;n final de la autoridad competente. Asimismo, se identificaron diferencias en la intensidad del control jurisdiccional, observ&aacut",
+  "doi": "10.5281/zenodo.24979397",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Interventional Threshold Error Scaling in Autoregressive Transformers Under Temporally Concentrated Attention-Head Dropout",
+  "url": "https://zenodo.org/records/24979439",
+  "published": "2026-12-08",
+  "authors": [
+   "Struniawski, Karol"
+  ],
+  "summary": "Interventional threshold error scaling in autoregressive transformers under burst attention-head dropout.",
+  "doi": "10.5281/zenodo.24979439",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PRESERVAÇÃO DE PROVAS E DE PROVIDÊNCIAS TOMADAS (BACKUP) 14: PETIÇÕES INTERMEDIÁRIAS EM JUIZADOS ESPECIAIS, NO TRT15 E NO TRF3 EM 08 DE DEZEMBRO DE 2026",
+  "url": "https://zenodo.org/records/24978717",
+  "published": "2026-12-08",
+  "authors": [
+   "BREVIÁRIO, ÁLAZE GABRIEL DO"
+  ],
+  "summary": "ORCID: https://orcid.org/0000-0002-9480-6325 Web of Science: https://www.webofscience.com/wos/author/record/JDC-3559-2023 &nbsp; Scopus ID: https://id.elsevier.com/settings/redirect?code=wVuvS45U-k9AKwBaY6gL5dz4XZGedIDzuQdu _T1x MyCitations ( Google Scholar): https://scholar.google.com/citations?view_op=list_works&amp;hl=id&amp;user=Lk7 zcWEAAAAJ Lattes: http://lattes.cnpq.br/9973998907456283 DOI: https://doi.org/10.5281/zenodo.24315173 &nbsp; Reposit&oacute;rio Digital 1: https://doi.org/10.5281/zenodo.22101245 Reposit&oacute;rio Digital 2: https://doi.org/10.5281/zenodo.23344457 Reposit&oacute;rio Digital 3: https://doi.org/10.5281/zenodo.22752928 Reposit&oacute;rio Digital 4: https://doi.org/10.5281/zenodo.22754848 Reposit&oacute;rio Digital 5: https://doi.org/10.5281/zenodo.22798866 Reposit&oacute;rio Digital 6: https://doi.org/10.5281/zenodo.23090092 Reposit&oacute;rio Digital 7: https://doi.org/10.5281/zenodo.24088856 Reposit&oacute;rio Digital 8: https://doi.org/10.5281/zenodo.24202607 Reposit&oacute;rio Digital 9: https://doi.org/10.5281/zenodo.24315173 Reposit&oacute;rio Digital 10: https://doi.org/10.5281/zenodo.18770819 Reposit&oacute;rio Digital 11: https://doi.org/10.5",
+  "doi": "10.5281/zenodo.24978717",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Repository for: Optimising conservation planning: Identifying the most cost-effective pathway to increase breeding wader populations at the landscape-scale",
+  "url": "https://zenodo.org/records/24978816",
+  "published": "2026-12-08",
+  "authors": [
+   "Ozsanlav-Harris, Luke",
+   "Peach, Will J.",
+   "Anthony, Sarah",
+   "Ausden, Malcolm",
+   "Field, Rob H.",
+   "Finch, Tom",
+   "Rahman, Nuby",
+   "Smart, Jennifer",
+   "Stanley, Max",
+   "Hawkes, Robert"
+  ],
+  "summary": "Code and dataset accompanying a publication in Journal of Applied Ecology.&nbsp; Abstract 1. &nbsp; &nbsp;To address biodiversity declines, evidence-based conservation actions are needed. Where evidence for effective actions already exists, conservationists seeking to restore habitats at the landscape scale face complex spatial planning and management decisions. Ensuring these decisions are robust and well-informed is critical to optimise the use of limited conservation funding and land.&nbsp; 2. &nbsp; &nbsp;Across four landscapes in England, we use spatially explicit scenario modelling to predict the impact of different lowland wet grassland restoration strategies on breeding wader population change (per unit of financial investment or land area). These scenarios considered eleven plausible conservation strategies across four widely applicable conservation decisions: i) location (improve existing wader sites, expand existing sites, or create new sites); ii) scale (restore many fields, several small sites, or a single large site); iii) mechanism (agri-environment schemes on existing grassland, nature reserve creation on existing grassland, or nature reserve creation from arable); ",
+  "doi": "10.5281/zenodo.24978816",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "OpenAlex SDG classifier transition: Frozen analytical datasets and sampling-frame documentation",
+  "url": "https://zenodo.org/records/24978970",
+  "published": "2026-12-08",
+  "authors": [
+   "Danesh, Farshid"
+  ],
+  "summary": "This dataset accompanies the study &ldquo;Classifier change as measurement discontinuity: Auditing Sustainable Development Goal reclassification in OpenAlex and its consequences for research evaluation&rdquo;. It preserves paired Sustainable Development Goal (SDG) assignments and scores from the legacy Aurora and replacement OpenAlex classifiers, captured on 9 October 2026 for publications from 2021 to 2025. The stratified sample contains 35,000 country&ndash;work observations across 14 countries and seven World Bank regions, with 500 sampled Works in each of 70 country&ndash;year strata, and 34,446 distinct OpenAlex Works. The deposit comprises seven CSV files: the country&ndash;work analytical dataset, the unique-Work dataset, country&ndash;year population counts, a data dictionary, a page-level extraction manifest, retrieval quality-control records, and a final sampled-country table. The data enable independent examination of classification agreement, contextual heterogeneity, national SDG profiles and comparative indicators using the preserved historical assignments. The archive includes a README and file checksums. Analytical scripts and raw API JSON responses are not part of ",
+  "doi": "10.5281/zenodo.24978970",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "LÜDO-EMOPOETİKA: MÜASİR GEYM DİZAYNDA MEXANİKA, PROSEDURAL SİSTEMLƏR VƏ OYUNÇU EMOSİONAL REZONANSININ MEMARLIĞI",
+  "url": "https://zenodo.org/records/24978936",
+  "published": "2026-12-08",
+  "authors": [
+   "Cəfərli Nəzrin Elçin q."
+  ],
+  "summary": "Müasir video oyun sənayesində geym dizayn artıq yalnız əyləncəli qaydalar toplusu və ya vizual estetika yaratmaq sənəti deyil, oyunçunun koqnitiv yüklənməsini, qərarvermə psixologiyasını və emosional iştirakını tənzimləyən mürəkkəb sistem memarlığıdır. Buna baxmayaraq, bir çox layihələrdə oyun mexanikaları ilə süjet xətti arasında yaranan uyğunsuzluq (lüdo-narrativ dissonans) oyunçunun virtual dünyaya dalma (immersion) hissini zəiflədir. Bu məqalədə müəllif tərəfindən konseptuallaşdırılan «Lüdo-Emopoetika» (Ludo-Emopoetics) modeli təqdim olunur. Tədqiqatın məqsədi oyun mexanikalarının, əks-əlaqə döngələrinin (feedback loops) və prosedural məkan dizaynının oyunçuda məqsədli emosional rezonans yaratmaq üçün necə sinxronlaşdırıldığını üzə çıxarmaqdır. Tədqiqat çərçivəsində 24 müstəqil (indie) və AAA kateqoriyalı oyunun sistem analizi aparılmış, 148 oyunçu üzərində telemetriya əsaslı koqnitiv-emosional qiymətləndirmə testi tətbiq edilmişdir. Nəticələr göstərir ki, mexanika-emosiya uyğunluğu yüksək olan oyunlarda oyunçunun «axın» (flow) vəziyyətində qalma müddəti 41,6% artır, qərarvermə məsuliyyəti hissi isə passiv kinematoqrafik təqdimatla müqayisədə 2,3 dəfə güclənir. Məqalə geym diza",
+  "doi": "10.5281/zenodo.24978936",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "English–Hindi Code-Mixed YouTube Comment Dataset with Bullying Annotations",
+  "url": "https://zenodo.org/records/24978379",
+  "published": "2026-12-08",
+  "authors": [
+   "Chakraborty, Sayan",
+   "Barman, Debaditya"
+  ],
+  "summary": "This dataset contains 1,882 annotated English&ndash;Hindi code-mixed YouTube comments developed for research on automated bullying detection. The comments were collected from YouTube and manually labelled as Bully (857 comments) or Non-Bully (1,025 comments) based on the presence or absence of a targeted attack. Additional annotations identify the target of the comment, where applicable. The dataset captures the linguistic characteristics of English&ndash;Hindi code-mixed communication and variations commonly observed in user-generated online content. It is intended to support research in bullying detection, cyberbullying analysis, code-mixed natural language processing, text classification, and social media analytics. The dataset can be used to develop, evaluate, and compare machine learning and deep learning approaches for detecting targeted abusive content in multilingual and code-mixed environments.",
+  "doi": "10.5281/zenodo.24978379",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Blinder-Oaxaca as a medical AI explainability engine: auditing structural dataset distortions in high-dimensional clinical repositories",
+  "url": "https://zenodo.org/records/24978449",
+  "published": "2026-12-08",
+  "authors": [
+   "ROCCETTI, MARCO"
+  ],
+  "summary": "This is the author's accepted camera-ready version of the paper \"Blinder-Oaxaca as a Medical AI Explainability Engine: Auditing Structural Dataset Distortions in High-Dimensional Clinical Repositories\" , accepted for presentation and publication in the Proceedings of the International Conference on Human Interaction &amp; Emerging Technologies: Artificial Intelligence &amp; Future Applications (IHIET-AI 2027) , Track: IHIET 8: Applications in Medicine and Healthcare (forthcoming). Please cite the final published version in the conference proceedings once available.",
+  "doi": "10.5281/zenodo.24978449",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 13,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Experimental and modeling investigation of additive-enhanced SO2 capture by Ca-based sorbents under HCl-lean flue gas conditions",
+  "url": "https://doi.org/10.1016/j.fuel.2026.142544",
+  "published": "2027-04",
+  "authors": [
+   "Qiu Lu",
+   "Joel da Silva Félix",
+   "Daniel Bernhardt",
+   "Daniel Wohter",
+   "Janine Kleemann",
+   "Peter Quicker",
+   "Michael Beckmann"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.fuel.2026.142544",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "DB-OS-Tune: A bottleneck-aware cross-layer optimization framework for automated database tuning",
+  "url": "https://doi.org/10.1016/j.future.2026.108956",
+  "published": "2027-05",
+  "authors": [
+   "Chuitian Rong",
+   "Guoqi He",
+   "Chunbin Lin",
+   "Fang Du",
+   "Wei Lu",
+   "Xin Dang"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.future.2026.108956",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]
