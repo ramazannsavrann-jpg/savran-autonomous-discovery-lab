@@ -1,0 +1,757 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "A robust and efficient vehicle velocity estimation pipeline based on short-term memory with object simplification",
+  "url": "https://arxiv.org/abs/2612.13143v1",
+  "published": "2026-12-08",
+  "authors": [
+   "Jiuxuan Tang",
+   "Jingli Liu",
+   "Kezhou Yang"
+  ],
+  "summary": "Neuromorphic computing offers an energy-efficient route for processing temporal information, and has been applied widely, especially in situations where encoding and decoding temporal information are needed. However, its potential in motion perception is yet to be fully discovered and conventional methods such as optical flow usually require huge computing power and fail under changing illumination, making implementation on edge devices difficult. To solve this bottleneck, we have designed a perception pipeline that includes a YOLO detector, a short-term memory layer and a Hybrid-m neural network, whose stages can be trained separately on different datasets. The mechanism and capacity of short-term memory on motion encoding are tested on a series of Moving-MNIST-based datasets, revealing the advantages of short-term memory in processing temporal and spatial information: the encoder classifies motion direction with 99.75% accuracy, and removing the short-term memory collapses it (11x). Further, we confirm that this pipeline produces robust results in regressing the radial and tangential velocity of vehicles under illumination shifts and sensor noise in driving scenes: radial MAE deg",
+  "doi": null,
+  "arxiv_id": "2612.13143v1",
+  "query": "abs:\"neuromorphic\" AND abs:\"energy efficiency\"",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "gthgomez/PrismLocal",
+  "url": "https://github.com/gthgomez/PrismLocal",
+  "published": "2026-12-08",
+  "authors": [
+   "gthgomez"
+  ],
+  "summary": "Open-source Android app for private, on-device GGUF LLM inference via llama.cpp JNI bridge with chat and local RAG. (★3, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "sameersaket20/stockpilot-ai",
+  "url": "https://github.com/sameersaket20/stockpilot-ai",
+  "published": "2026-12-09",
+  "authors": [
+   "sameersaket20"
+  ],
+  "summary": "On-device offline LLM + STT for retail inventory: talk or type, Gemma plans and answers from local Room data, Whisper turns voice into text—dual inference on your phone, no cloud LLM. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Period-Engineered HfO$_2$/ZrO$_2$ Nanolaminates for BEOL-Compatible WO$_x$-Integrated Ferroelectric Capacitors",
+  "url": "https://arxiv.org/abs/2612.12871v1",
+  "published": "2026-12-08",
+  "authors": [
+   "Elisa Zaccaria",
+   "Valeria Bragaglia",
+   "Marilyne Sousa",
+   "Natalie Wende",
+   "Maxime Saillen",
+   "Donato Francesco Falcone",
+   "Antonio La Porta",
+   "Bert Jan Offrein",
+   "Saketh Ram Mamidala"
+  ],
+  "summary": "Ferroelectric HfO$_2$/ZrO$_2$ capacitors integrated into a WO$_x$-based platform are promising building blocks for BEOL-compatible in-memory computing. Alternating HfO$_2$ and ZrO$_2$ sublayers in a nanolaminate rather than a solid solution configuration can shift the balance among competing crystallographic phases and modify the ferroelectric response. Here we compare three HfO$_2$/ZrO$_2$ growth configurations with the same total thickness ($\\approx$ 10 nm), electrode stack and millisecond flash-lamp annealing conditions: a solid-solution HZO reference (SS), a fine-period nanolaminate (NL1, 0.5 nm sublayers), and a coarse-period nanolaminate (NL2, 1.7 nm sublayers). The electrical response was nonmonotonic: NL1 reached $2P_r=36.1$ $μ$C cm$^{-2}$, approximately 25% above SS at comparable coercive fields, whereas NL2 fell 15% below SS. The NL1 advantage also appeared in the capacitive response: its capacitive memory window was 66% larger than that of SS at a common subcoercive bias. Grazing-incidence X-ray diffraction showed that NL1 had an approximately 10% narrower main HZO diffraction peak and a less pronounced monoclinic shoulder than SS, providing structural evidence of a modi",
+  "doi": null,
+  "arxiv_id": "2612.12871v1",
+  "query": "abs:\"in-memory computing\"",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Precision As You Need: A Stochastic-Computing Mixture-of-Precision Neural Network Accelerator",
+  "url": "https://arxiv.org/abs/2612.12358v1",
+  "published": "2026-12-08",
+  "authors": [
+   "Haoran Jin",
+   "Barry Lyu",
+   "Kangqi Zhang",
+   "Jirong Yang",
+   "Soren Walther",
+   "Jonathan Postelnik",
+   "Qiuyi Ding",
+   "Justin Shin",
+   "Cheng Chiu",
+   "Aaron Xiong"
+  ],
+  "summary": "Arithmetic precision is a primary lever for saving energy and reducing latency in deep neural network (DNN) inference, but on conventional binary hardware it is a spatial resource: every supported width needs its own compute unit, so accelerators expose only a few coarse precision levels and fine-grained mixed precision stays out of reach. We present PaYN, an algorithm-hardware co-design that makes precision temporal through stochastic computing (SC), which encodes a value in the density of a bit stream and multiplies two streams with a single gate. Precision becomes how long a stream runs: one datapath exposes 128 selectable stream lengths, and every computation group can take its own. At the algorithm level, a two-phase offline calibration allocates stream length per group under a compute budget -- first from measured reconstruction error, then fine-tuned against end-to-end loss -- and emits a compact threshold table from which inference selects each group's length using a cheap operand statistic with no retraining and no online search. At the hardware level, PaYN formalizes and expands the design space of the SC systolic array, and restructures the array to amortize the stream-s",
+  "doi": null,
+  "arxiv_id": "2612.12358v1",
+  "query": "cat:cs.AR AND abs:\"systolic array\"",
+  "projects": {
+   "virtual-chip": 4,
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for: Edge Rounding of Polycrystalline SiC Susceptor Plates in Microwave Heating: From the Dielectric Edge Singularity to Steady-State Temperature",
+  "url": "https://zenodo.org/records/25019784",
+  "published": "2026-12-09",
+  "authors": [
+   "Muțiu, Tudor-George",
+   "Leahu, Daiana Ioana",
+   "Arion, Mircea Nicolae",
+   "Grava, Adriana Marcela",
+   "Soproni, Vasile Darie",
+   "Hathazi, Francisc Ioan"
+  ],
+  "summary": "Data and code supporting the article \"Edge Rounding of Polycrystalline SiC Susceptor Plates in Microwave Heating: From the Dielectric Edge Singularity to Steady-State Temperature\" (submitted to Crystals, MDPI). The archive contains the case matrices and input parameters of all 152 completed electromagnetic (Ansys HFSS) and thermal finite-element cases, the per-case results, mesh and convergence records, the analysis and figure scripts, and the registry that links every number in the article to its source file. See README.md in the archive for the folder layout.",
+  "doi": "10.5281/zenodo.25019784",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dark Fringe Monitoring During Focused Attention in a Double Slit Optical System",
+  "url": "https://zenodo.org/records/25019834",
+  "published": "2026-12-09",
+  "authors": [
+   "Radin, Dean",
+   "Carpenter, Loren",
+   "Anastasia, Joyce"
+  ],
+  "summary": "In an exploratory test, a double-slit optical system was sampled at a dark fringe, a point of destructive interference, to explore a potential quantum observer effect. Participants alternated between periods of focused attention, during which they held the intention that more light would pass through the dark-fringe sampling slit, versus periods of relaxed, withdrawn attention. Eight participants contributed 24 sessions; 20 sessions from seven participants passed a data-quality check and were used in the reported analysis. Of 1,036 unattended control sessions, 885 passed the same quality check. The intention-minus-relax difference was significantly larger in observed sessions than in controls, as predicted. A Welch test, which used the variability in the observed sessions, resulted in a one-tailed p = 0.02. Treating the seven participants as the units of analysis resulted in a similar p = 0.02. A nonparametric Monte Carlo comparison against resampled controls resulted in a one-tailed p = 0.004. When the controls were restricted to 581 sessions recorded at the same overall light level as the observed sessions, the Welch test resulted in a one-tailed p = 0.04. Significant differences",
+  "doi": "10.5281/zenodo.25019834",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exact maximum joint Shannon entropy at every nonlocal even-party MABK score",
+  "url": "https://zenodo.org/records/25019050",
+  "published": "2026-12-09",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "For every even number of parties and every nonlocal score of the Mermin–Ardehali–Belinskii–Klyshko Bell expression, we determine the maximum joint Shannon entropy of the outputs when all parties use their first setting. We also determine the greatest score compatible with uniformly distributed joint outputs. These results prove the two conjectures of Wooltorton, Brown and Colbeck and give the same optimal achievable device-independent randomness rate via their self-tests. A symmetric polynomial reduction and the support function of a plane curve give a sharp bound on output parity, which yields the entropy bound. The analytic proof has independent machine review. Written proof with independent machine review. Human expert review and Lean 4 formalization are pending. The optimization is over tensor-product quantum strategies with arbitrary local Hilbert-space dimensions and two binary settings per party. Device-independent achievability uses the attaining behaviors and their self-tests. A score by itself is insufficient to identify their certified rate. Ambainis, Kravchenko, Nahimovs and Rivosh (2010, §3, Lemma 1 and Eq. (3)) and Ambainis and Iraids (2013, Lemma 1, Eq. (1)) give ear",
+  "doi": "10.5281/zenodo.25019050",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+  "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+  "published": "2026-12-09",
+  "authors": [
+   "news.mit.edu"
+  ],
+  "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+  "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+  "published": "2026-12-09",
+  "authors": [
+   "www.quantamagazine.org"
+  ],
+  "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://www.quantamagazine.org/feed/",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "feed": "https://www.quantamagazine.org/feed/"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A dataset of New Epistemic Objects",
+  "url": "https://zenodo.org/records/24979290",
+  "published": "2026-12-08",
+  "authors": [
+   "Laudel, Grit",
+   "Hoffmann, Markus",
+   "Hare, Madelaine",
+   "Macasaet, Bea Treena",
+   "Poitras, Constance",
+   "Kreimer, Pablo",
+   "Zabala, Juan Pablo"
+  ],
+  "summary": "This ground truth dataset links New Epistemic Objects (NEOs) to the original publications that introduced them. A new epistemic object is an object of research that was new to a scientific community and about which other research groups subsequently produced knowledge. The dataset documents 33 such objects introduced in 39 journal articles on Bose&ndash;Einstein condensation and 9 objects established across 27 publications on Trypanosoma cruzi , the parasite that causes Chagas disease. We identified the objects through qualitative content analysis of review articles and traced them to the original publications. This approach provides an independent reference for validating bibliometric indicators designed to detect lasting epistemic change.",
+  "doi": "10.5281/zenodo.24979290",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Experimental voltage–displacement time histories of a ferroelectric actuator under large-signal and near-resonant excitation",
+  "url": "https://zenodo.org/records/24996763",
+  "published": "2026-12-09",
+  "authors": [
+   "NGUYEN, Binh"
+  ],
+  "summary": "Experimental time histories of a ferroelectric microactuator This dataset contains three experimental JSON files used in the manuscript Fourier neural operator-based modeling of a ferroelectric device under large-signal and near-resonant excitation (B. H. Nguyen, P. Czarnecki, G. B. Torri and V. Rochus). The datasets characterize the simultaneous effects of ferroelectric hysteresis and structural dynamics under sinusoidal and randomly modulated electrical excitation. They contain experimental measurements, rather than trained models, predictions or artificially augmented waveforms. Experiment The experimental specimen comprises a 2 &micro;m PZT layer between Pt electrodes on a 725 &micro;m Si substrate. The 31 &times; 5 mm specimen is clamped to an aluminium block and electrically connected to a printed circuit board (PCB). An arbitrary waveform generator (Keysight 33500B) drives the actuator through a voltage amplifier (Falco WMA-100A) with a gain of 20. The out-of-plane motion is measured using a laser Doppler vibrometer (LDV) at a fixed location approximately 23 mm from the clamp. The LDV, input and trigger signals are recorded using a Tektronix TBS2000 oscilloscope. Each experi",
+  "doi": "10.5281/zenodo.24996763",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for: Perforated Silicon Carbide Susceptor Plates at 2.45 GHz: Reflection, Absorption and Transmission to a Ceramic Load",
+  "url": "https://zenodo.org/records/25019826",
+  "published": "2026-12-09",
+  "authors": [
+   "Muțiu, Tudor-George",
+   "Leahu, Daiana Ioana",
+   "Arion, Mircea Nicolae",
+   "Grava, Adriana Marcela",
+   "Soproni, Vasile Darie",
+   "Hathazi, Francisc Ioan"
+  ],
+  "summary": "Data and code supporting the article \"Perforated Silicon Carbide Susceptor Plates at 2.45 GHz: Reflection, Absorption and Transmission to a Ceramic Load\" (submitted to Ceramics, MDPI). The archive contains the case matrices and input parameters of all 182 finite-element (Ansys HFSS) cases and the calibration and fine-mesh check cases, the per-case results and convergence records, the analysis and figure scripts, and the registry that links every number in the article to its source file. See README.md in the archive for the folder layout.",
+  "doi": "10.5281/zenodo.25019826",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for: Anisotropic Effective Permittivity of Silicon Carbide Honeycomb Catalyst Supports and Its Effect on the Predicted Microwave Heating",
+  "url": "https://zenodo.org/records/25019746",
+  "published": "2026-12-09",
+  "authors": [
+   "Muțiu, Tudor-George",
+   "Leahu, Daiana Ioana",
+   "Arion, Mircea Nicolae",
+   "Grava, Adriana Marcela",
+   "Soproni, Vasile Darie",
+   "Hathazi, Francisc Ioan"
+  ],
+  "summary": "Data and code supporting the article \"Anisotropic Effective Permittivity of Silicon Carbide Honeycomb Catalyst Supports and Its Effect on the Predicted Microwave Heating\" (submitted to Catalysts, MDPI). The archive contains the case matrices and input parameters of the finite-element (Ansys HFSS) unit-cell and heating models, the per-case results and convergence records, the analysis and figure scripts, and the registry that links every number in the article to its source file. See README.md in the archive for the folder layout.",
+  "doi": "10.5281/zenodo.25019746",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for: Predicting the Susceptor–Workpiece Power Split in Microwave Hybrid Heating from Free-Space Absorption Cross-Sections",
+  "url": "https://zenodo.org/records/25019695",
+  "published": "2026-12-09",
+  "authors": [
+   "Muțiu, Tudor-George",
+   "Leahu, Daiana Ioana",
+   "Arion, Mircea Nicolae",
+   "Grava, Adriana Marcela",
+   "Soproni, Vasile Darie",
+   "Hathazi, Francisc Ioan"
+  ],
+  "summary": "Data and code supporting the article \"Predicting the Susceptor&ndash;Workpiece Power Split in Microwave Hybrid Heating from Free-Space Absorption Cross-Sections\" (submitted to the Journal of Manufacturing and Materials Processing, MDPI). The archive contains the case matrices of all 35 finite-element (Ansys HFSS) cases (Mie validation sphere, free-space absorption cross-section cases and cavity cases), the per-case results and convergence records, the analysis scripts, and the registry that links every number in the article to its source file. See README.md in the archive for the folder layout.",
+  "doi": "10.5281/zenodo.25019695",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for \"Separation of Longitudinal Dispersion from Latitudinal Dependence in Paleosecular Variation Using Legendre Polynomials\"",
+  "url": "https://zenodo.org/records/25017718",
+  "published": "2026-12-09",
+  "authors": [
+   "Bono, Richard",
+   "Davies, Christopher",
+   "Thallner, Daniele",
+   "Sprain, Courtney"
+  ],
+  "summary": "The angular dispersion of virtual geomagnetic poles (VGPs), a common measure of paleosecular variation about an assumed geocentric axial dipole, varies with latitude.&nbsp; The quadratic Model G is widely used to describe this variation, but goodness-of-fit tests on paleomagnetic datasets reveal excess misfit without a clear origin.&nbsp; Here we present the Legendre Polynomial Secular Variation (LPSV) model, which provides the basis for an asymmetric extension to Model G, called Model G+d.&nbsp; In order to test how well VGP dispersion can be estimated, we sample 134 numerical dynamo simulations with heterogeneous and homogeneous heat flux at the core-mantle boundary to compare modeled VGP dispersion versus the true signal.&nbsp; We find that the recovery of VGP dispersion is more sensitive to the number and distribution of localities than to the choice of model.&nbsp; Isolating longitudinally averaged dispersion, the symmetric Model G describes the time-averaged, longitudinally-averaged dispersion in 53 simulations, with the additional term of Model G+d improving recovery in cases of hemispheric asymmetry, increasing to 87 simulations.&nbsp; Longitudinal variation about the mean ",
+  "doi": "10.5281/zenodo.25017718",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for: How Many Frequencies Does a Magnetron Spectrum Need? A Correlation-Bandwidth Rule for Full-Wave Models of Multimode Microwave Heating Cavities",
+  "url": "https://zenodo.org/records/25019855",
+  "published": "2026-12-09",
+  "authors": [
+   "Muțiu, Tudor-George",
+   "Leahu, Daiana Ioana",
+   "Arion, Mircea Nicolae",
+   "Grava, Adriana Marcela",
+   "Soproni, Vasile Darie",
+   "Hathazi, Francisc Ioan"
+  ],
+  "summary": "Data and code supporting the article \"How Many Frequencies Does a Magnetron Spectrum Need? A Correlation-Bandwidth Rule for Full-Wave Models of Multimode Microwave Heating Cavities\" (submitted to Progress In Electromagnetics Research M). The archive contains the case matrices and input parameters of the full-wave (Ansys HFSS) cavity models, the frequency sweeps, per-case absorbed-power and field results, convergence and mesh records, the analysis and figure scripts, and the registry that links every number in the article to its source file. See README.md in the archive for the folder layout.",
+  "doi": "10.5281/zenodo.25019855",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "From obesogenic attitudes to habits - Dataset",
+  "url": "https://zenodo.org/records/25018463",
+  "published": "2026-12-09",
+  "authors": [
+   "Carretero-Bravo, Jesús"
+  ],
+  "summary": "Anonymised data from 789 families with children aged 2&ndash;6 years in Andalusia (Spain): PRELSA parental attitudes, family obesogenic habits and socioeconomic variables. See the data dictionary for variable definitions.",
+  "doi": "10.5281/zenodo.25018463",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Mech-SSI-DDI: A Lightweight Pharmacological Consistency Framework for Improving Substructure-Based Drug–Drug Interaction Prediction.",
+  "url": "https://zenodo.org/records/25019257",
+  "published": "2026-12-09",
+  "authors": [
+   "Santos Ferreira, Mariana",
+   "Caridade, Pedro"
+  ],
+  "summary": "This repository contains the Python source code and supporting datasets associated with the study &ldquo;Mech-SSI-DDI: A Lightweight Pharmacological Consistency Framework for Improving Substructure-Based Drug&ndash;Drug Interaction Prediction.&rdquo; Mech-SSI-DDI extends the established SSI-DDI graph neural network framework by incorporating pharmacological evidence into relation-specific drug&ndash;drug interaction (DDI) predictions without retraining the underlying molecular graph model. The approach combines pretrained SSI-DDI interaction scores with information on cytochrome P450 (CYP) enzyme relationships, drug targets, transporters, Anatomical Therapeutic Chemical (ATC) classifications, and annotation coverage. The repository includes two main components: Original SSI-DDI implementation: Python scripts and a Jupyter notebook for molecular graph construction, neural network architecture, training, and evaluation. DrugBank-derived datasets containing drug identifiers, SMILES representations, interaction types, and predefined training, validation, and test partitions are also included. Mech-SSI-DDI extension: Python scripts for extracting pharmacological annotations from DrugBan",
+  "doi": "10.5281/zenodo.25019257",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Campi Flegrei – 25 stratigraphy of pilot borehole in the framework of the Seismic Microzonation (D.L. 140/2023)",
+  "url": "https://zenodo.org/records/25019145",
+  "published": "2026-12-09",
+  "authors": [
+   "DI VITO, Mauro Antonio",
+   "Madonna, Serena",
+   "de VITA, Sandro",
+   "Capone, Giuseppe",
+   "Agizza, Salvatore",
+   "Cuccurullo, Francesco",
+   "Porchia, Attilio",
+   "Nardone, Lucia"
+  ],
+  "summary": "Within the framework of the seismic microzonation activities for the Phlegraean area (Municipalities of Pozzuoli, Bacoli, and Naples), 25 continuous-core boreholes were drilled, accompanied by core sampling and Standard Penetration Tests (SPT). The boreholes reached depths ranging from 30 to 42.5 m below ground level (b.g.l.) (Fig. 1). The detailed stratigraphic logging, reported in Appendix &ldquo;Reference_borehole stratigrapy 20261207&rdquo;, enabled a high-resolution reconstruction of the area's geological setting by integrating approximately 380 pre-existing boreholes, whose stratigraphy was redefined through correlation with the 25 pilot boreholes. For the volcanological attribution and nomenclature of the individual recognized volcanic units, reference was made to Di Vito et al. (2026), whose chronological framework is shown in Fig. 2.&nbsp; The dataset comprises two tables linked by the ids field, which uniquely identifies each borehole. reference_boreholes_stratigraphy.csv describes 526 stratigraphic intervals, with one row per interval. reference_boreholes_general_information.csv contains general information on the 25 boreholes, with one row per borehole. For each interva",
+  "doi": "10.5281/zenodo.25019145",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Civitavecchia Buoy",
+  "url": "https://zenodo.org/records/25019701",
+  "published": "2026-12-09",
+  "authors": [
+   "Piermattei, Viviana"
+  ],
+  "summary": "This dataset, titled &quot;Civitavecchia Buoy&quot;, contains 1,858 records and 14 variables provided in CSV format. Variables include: Timestamp(Standard), CH0:Pressure(bar), CH1:Temperature(degC), CH2:Conductivity(mS/cm), CH3:Temperature(degC), CH4:Chlorophyll_a(ppb), CH5:pH(pH), CH6:Oxygen_Concentration(mg/L), CH7:Oxygen_Saturation(%), CH8:Oxygen_Temperature(degC), and 4 more. This dataset was collected within the framework of the CS MACH1 – MArine Citizen science data Horizon, funded by the European Union&#x27;s Horizon Europe research and innovation programme under Grant Agreement No. 101214613.",
+  "doi": "10.5281/zenodo.25019701",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Civitavecchia Buoy",
+  "url": "https://zenodo.org/records/25019689",
+  "published": "2026-12-09",
+  "authors": [
+   "Piermattei, Viviana"
+  ],
+  "summary": "This dataset, titled &quot;Civitavecchia Buoy&quot;, contains 1,858 records and 14 variables provided in CSV format. Variables include: Timestamp(Standard), CH0:Pressure(bar), CH1:Temperature(degC), CH2:Conductivity(mS/cm), CH3:Temperature(degC), CH4:Chlorophyll_a(ppb), CH5:pH(pH), CH6:Oxygen_Concentration(mg/L), CH7:Oxygen_Saturation(%), CH8:Oxygen_Temperature(degC), and 4 more. This dataset was collected within the framework of the CS MACH1 – MArine Citizen science data Horizon, funded by the European Union&#x27;s Horizon Europe research and innovation programme under Grant Agreement No. 101214613.",
+  "doi": "10.5281/zenodo.25019689",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AI-Based Support and Debugging Training in R Coding: Reshaping Students' Secondary Appraisals of Perceived Overload",
+  "url": "https://zenodo.org/records/25018544",
+  "published": "2026-12-09",
+  "authors": [
+   "Kennedy, Philip",
+   "Feistauer, Daniela"
+  ],
+  "summary": "Objective: Generative AI has entered higher education, yet its value extends beyond performance gains by changing how demanding learning environments are experienced. Drawing on the transactional model of stress, we examined whether AI-based support and debugging training strengthen students&rsquo; perceived coping resources while learning R. Method: In two longitudinal field studies, German psychology students rated their perceived overload at the end of each session. Study 1 ( N &nbsp;=&nbsp; 87) formally introduced ChatGPT; Study 2 ( N &nbsp;=&nbsp; 94) trained students in debugging without AI-based support. Results: In Study 1, AI-supported sessions were associated with a small but significant decrease in perceived overload. In a multilevel model, AI-based support remained the only predictor after accounting for session trend, session difficulty, and seminar block position. Study 2 showed no comparable decrease during the parallel interval without AI. Debugging training showed mixed results but buffered an increasing overload trajectory. In both studies, rated session difficulty was not a strong predictor. Conclusions: Our findings indicate that students benefit from instructio",
+  "doi": "10.5281/zenodo.25018544",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Simulated datasets for Nakato et al. (2026), Statistics in Medicine",
+  "url": "https://zenodo.org/records/24989584",
+  "published": "2026-12-09",
+  "authors": [
+   "Nakato, Joy Zora",
+   "Schwab, Joshua",
+   "Balzer, Laura B."
+  ],
+  "summary": "The simulated datasets of the simulation study of Nakato et al. (2026), Statistics in Medicine 45(15-17):e70648 (doi:10.1002/sim.70648), at the paper's main setting: two designs, with an effect (\"main\") and under the null (\"null\"), 1000 simulated cluster randomized trials each, with 50 clusters per trial (25 per arm) of mean size 200. They are exactly the paper's datasets: the code used for the paper (github.com/jznakato/multi-level-mediation-missingness) generates them from one seed per design, and its stored per-trial results and true values are reproduced in every trial. Causal effect: the total effect E[Yc(1)] - E[Yc(0)], where Yc(a) is a cluster's proportion with the outcome among its members of the focus population had the cluster received arm a; true value 4.28 percentage points with an effect, 0 under the null. Outcome: binary, individual-level (17.5% of everyone with an effect, 9.0% under the null). Missingness: membership of the focus population is observed only among the screened, and screening depends on individual covariates, latent cluster variables and (with an effect) the arm. As in the code used for the paper, the outcome model uses E2 for both cluster covariates (",
+  "doi": "10.5281/zenodo.24989584",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "gpl-3.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Comparative Experimental Evaluation of AI-Based Code Generation Workflows: Functional Correctness, Generation Latency, and Reliability Across Four Versions",
+  "url": "https://zenodo.org/records/25019452",
+  "published": "2026-12-09",
+  "authors": [
+   "Nurmahmatov Murodjon",
+   "Worldly Knowledge Publishing Centre"
+  ],
+  "summary": "AI-based code-generation systems must be evaluated not only by whether they produce code, but also by whether the generated programs satisfy functional requirements and how consistently they do so.",
+  "doi": "10.5281/zenodo.25019452",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Characterization, ageing and post-mortem dataset of commercial 58Ah prismatic NMC cells",
+  "url": "https://zenodo.org/records/25019208",
+  "published": "2026-12-09",
+  "authors": [
+   "Medina, Robinson",
+   "Lodge, Alessio Alberto",
+   "Hoekstra, Feye",
+   "Wilkins, Steven",
+   "Cupid, Damian",
+   "Bekzhanov, Akzhan",
+   "Dvorak, Dominik",
+   "Kapeller, Hansjörg",
+   "Moskon, Joze",
+   "Mele, Igor"
+  ],
+  "summary": "Dataset for paper \"Characterization, ageing and post-mortem dataset of commercial 58Ah prismatic NMC cells\" 1. Overview This repository contains the data accompanying the paper&nbsp; Characterization, ageing and post-mortem dataset of commercial 58Ah prismatic NMC cells . The data were collected from commercial 58 Ah prismatic cells during the European project&nbsp; NEXTBMS . The dataset spans three complementary dimensions for the same cell type: full-cell&nbsp; characterisation &nbsp;(3 cells), accelerated&nbsp; ageing &nbsp;(41 cells: 5 calendar and 36 cyclic), and&nbsp; teardown/post-mortem &nbsp;analysis (1 pristine cell and 1 aged cell), including half-cell measurements of harvested electrodes. Start with Section 3 for the dataset scope, Section 4 before parsing any CSV, and Section 6 for the directory map. 2. Citation and analysis code If you use this dataset, please cite: Medina, R. et al. &nbsp; Data from \"Characterization, ageing and post-mortem dataset of commercial 58Ah prismatic NMC cells\" . Zenodo. Permanent DOI pending publication. The MATLAB and Python analysis code is distributed separately in the&nbsp; analysis-code repository . 3. Dataset contents All cells are c",
+  "doi": "10.5281/zenodo.25019208",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 2292,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Bat-plant interaction matrix for Colombian tropical dry forests",
+  "url": "https://zenodo.org/records/25019281",
+  "published": "2026-12-09",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Dataset associated with the manuscript Structure and species roles in frugivorous bat-plant interaction networks across Colombian tropical dry forests . The data document frugivorous bat-plant interactions compiled for tropical dry forest fragments in Colombia and support analyses of network structure, modularity, nestedness, centrality, and species roles in seed dispersal. This deposit is provided for anonymous peer review; author identities and affiliations are intentionally withheld until editorial decisions permit disclosure.",
+  "doi": "10.5281/zenodo.25019281",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 16,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Raw tensile test records of wet lay-up CFRP laminate coupons (12 specimens, six anonymized products)",
+  "url": "https://zenodo.org/records/25018220",
+  "published": "2026-12-09",
+  "authors": [
+   "Demirdağ, Servet",
+   "Bikçe, Murat"
+  ],
+  "summary": "Raw force&ndash;time, crosshead displacement and video extensometer (Ext.1) records of twelve two-ply wet lay-up CFRP coupons (two per product) prepared from six commercial unidirectional carbon fabrics using the same epoxy resin and tested in tension at 1 mm/min. Product identities are anonymized with the codes P3, P5, P6, P7, P8 and P9. The dataset also contains specimen geometry, derived peak values, the instrument summary report and the unmodified original instrument export. File and column descriptions are given in README.txt. Related manuscript: S. Demirdağ and M. Bik&ccedil;e, \"Tensile Capacity per Unit Width versus Gross-Section Stress for Wet Lay-Up CFRP Laminates: Measurement Sensitivity and Manufacturer-Declared Properties,\" submitted to the Journal of Testing and Evaluation.",
+  "doi": "10.5281/zenodo.25018220",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and data for: Nonexistence of a symmetric 3-mosaic of 2-(31,6,1), 2-(31,10,3) and 2-(31,15,7) designs",
+  "url": "https://zenodo.org/records/25012746",
+  "published": "2026-12-09",
+  "authors": [
+   "Piri, Semih"
+  ],
+  "summary": "This dataset contains the code, input data and complete computation logs supporting the paper \"Nonexistence of a symmetric 3-mosaic of 2-(31,6,1), 2-(31,10,3) and 2-(31,15,7) designs\" by Semih Piri. The paper proves that there is no symmetric 3-mosaic with parameters 2-(31,6,1) &oplus; 2-(31,10,3) &oplus; 2-(31,15,7). Equivalently, the complement of the projective plane of order 5 cannot be decomposed into a symmetric 2-(31,15,7) design and a symmetric 2-(31,10,3) design. This was the smallest open case of a decomposition of symmetric designs. The problem is reduced to the 151 symmetric 2-(31,10,3) designs classified by Spence (1992). An exhaustive computer search then shows that none of them admits the required line system. The search was carried out twice, by two independently written programs: Search A uses blocks as variables, Search B uses points as variables. Contents: code/: the two search programs (mosaic31.c, dual31.c); a script that verifies a mosaic; a script that checks that the 151 input designs are valid and pairwise non-isomorphic; and the Slurm job and progress scripts used on the cluster. data/: the 151 symmetric 2-(31,10,3) designs (d151.txt) and the node count of",
+  "doi": "10.5281/zenodo.25012746",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Architettura Topologico-Categoriale per un Sistema Parallelo Universale di Centralizzazione del Sapere Planetario - Unificazione Epistemica tramite Ipergrafi, Complessi Simpliciali, Teoria delle Categorie Applicata, Teoria dei Fasci e Trasporto Ottimale",
+  "url": "https://zenodo.org/records/25018930",
+  "published": "2026-12-09",
+  "authors": [
+   "Usai, Luigi"
+  ],
+  "summary": "[IT] La frammentazione strutturale della conoscenza umana e computazionale costituisce un collo di bottiglia fondamentale per l'emergenza di sistemi cognitivi superavanzati (AGI/ASI). Il presente lavoro formalizza un Sistema Parallelo Universale Planetario (U), concepito come substrato epistemico unificato e indipendente dall'hardware, che integra cinque pilastri matematici in un unico formalismo composizionale: (i) ipergrafi pesati e complessi simpliciali per la codifica topologica di relazioni n-arie; (ii) Teoria delle Categorie e Teoria delle Categorie Applicata per la traduzione funtoriale e la composizionalit&agrave; parallela; (iii) Teoria dei Fasci Cellulari per la coerenza locale-globale e l'identificazione coomologica delle contraddizioni; (iv) Teoria del Trasporto Ottimale su spazi di misure di probabilit&agrave; per l'allineamento semantico e l'aggiornamento dinamico a costo minimo. Novit&agrave; della Versione 3.0: estende l'impianto formale della v2.0 (varianza covariante su P(K), funtore di realizzazione verso Pol, funzionale variazionale accoppiato con dimostrazione del Teorema di esistenza dell'equilibrio epistemico globale) integrando sei moduli operativi derivati ",
+  "doi": "10.5281/zenodo.25018930",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Predicting In-Hospital Mortality from Open-Access Clinical Case Reports: A Multi-Model Machine Learning Approach",
+  "url": "https://zenodo.org/records/25018763",
+  "published": "2026-12-09",
+  "authors": [
+   "Poluboiartsev, Igor"
+  ],
+  "summary": "In recent years Machine Learning (ML) became a crucial tool in health care to predict possible clinical outcomes, classify and process vast amount of data obtained from Electronic Health Records (EHR). However, while running ML models and figuring out which model performs better, one significant constraint was identified. The constraint is a lack of free, publicly available, structured, patient-level clinical datasets. In fact, most of the datasets with patients&rsquo; data are unavailable because of privacy regulations and institutional governance. To address this constraint, a new proxy-dataset was constructed based on the scraping methodology. The name of the dataset is PubMedCrawl. This is a structured clinical dataset that was built by extracting variables from 30,003 open-access case reports on PubMed Central website with an automated natural language processing script. The constructed dataset was used as a tool to run chosen ML models, it was not an object of this study. Main reason of dataset creation is dictated by the fact, that hospital databases are hard to get, but case reports are free, globally sourced, and already de-identified. After cleaning, target defining, and ",
+  "doi": "10.5281/zenodo.25018763",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "The Discourse of Ancient Enslavement in the Memory Making of Early Christian Martyr Narratives",
+  "url": "https://doi.org/10.1515/9781531514907-008",
+  "published": "2027-12-31",
+  "authors": [
+   "Karen L. King"
+  ],
+  "summary": "",
+  "doi": "10.1515/9781531514907-008",
+  "arxiv_id": null,
+  "query": "analog in-memory computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ }
+]

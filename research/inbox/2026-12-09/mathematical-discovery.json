@@ -1,0 +1,342 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
+  "url": "https://zenodo.org/records/25019442",
+  "published": "2026-12-09",
+  "authors": [
+   "Dagli, Volkan",
+   "Dagli, Zerrin",
+   "Dagli, Daghan"
+  ],
+  "summary": "gap-lean4-port (Version 2.0.1 / Codebase Release v0.2.0): Formally Machine-Checked Computational Group Theory in Lean 4 and Mathlib. Revised single-column 6-page archival edition (fixing Table 1 layout overflow from v2.0.0) synchronized verbatim against Lean 4 (v4.28.0) and Mathlib (v4.28.0) at https://github.com/pCwOrM/gap-lean4-port. Contains 100 machine-checked theorems with zero sorry and zero custom axioms across 6 active modules: 41 across four GAP library modules (Stbc 17, Zmodnz 17, Partitio 6, Zmodnze 1), 21 in the array-backed permutation kernel (Permutation.lean), and 38 in the finite simple group Atlas (Atlas.lean, including all 26 sporadic simple group factorizations). Includes verified bibliography (Leon 1991, Conway et al. 1985), continuity link to Phase 3 v0.3.0 (10.5281/zenodo.24448459), Limitations &amp; Scope, Data/Code/Proof Availability, Declaration of Competing Interests, and CRediT Author Statement.",
+  "doi": "10.5281/zenodo.25019442",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 45,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sharp Four-CZ Fidelity Ceiling cos^2(pi/8) and Exact Five-CZ Measurement-Free Three-Qubit Recovery: Complete-Graph Proof, Cyclotomic Z[zeta_16] Lean 4 Certification, and Cross-Vendor Hardware Surpassing",
+  "url": "https://zenodo.org/records/25016498",
+  "published": "2026-12-09",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Version 2.2.0 adds rigorous local-CPTP, persistent-ancilla, and qutrit resource-boundary certificates, an automated multiline Lean 4.16.0 transitive #print axioms audit (160/160 public declarations across 8 files, 0 sorryAx, strictly standard axioms), deterministic exact cubic-root inward-rounded 99.99% simultaneous Empirical-Bernstein crossover intervals, and a structured readability polish on top of the cross-vendor IBM Heron R2 + QuTech Tuna-9 dataset (1,433,600 lossless shots; 0% postselection, 0% readout mitigation, zero angle tuning, zero SWAPs). (1) Exact Circuit-Class Ceiling &amp; Local Unital CPTP Corollary (Theorem 3 + Corollary 4): proves across all 3^4 = 81 ordered four-CZ words on K_3 that sup F_e(U) = (2 + sqrt(2))/4 = cos^2(pi/8) = 0.85355339, extending analytically via the qubit-only (d = 2) Kummerer-Maassen / Landau-Streater mixed-unitary decomposition to five layers of local unital single-qubit CPTP maps and classically correlated / quasi-static sector-independent mixtures. (2) Exact Resource Boundaries (Sec. 2.4): a single local non-unital rank-2 entanglement-breaking channel lifts triangle word (01,02,12,01) from its numerically observed best unitary/unital val",
+  "doi": "10.5281/zenodo.25016498",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "mathematical-discovery": 3,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "BayesianAgent: Guiding Agentic Evolution with Bayesian Optimization",
+  "url": "https://arxiv.org/abs/2612.12718v1",
+  "published": "2026-12-08",
+  "authors": [
+   "Xixian Liu",
+   "Jianan Zhao",
+   "Ya Shi Zhang",
+   "Zhiyu Wang",
+   "Wenhao Huang",
+   "Hongyu Guo",
+   "Jian Tang"
+  ],
+  "summary": "Agents that iteratively improve executable solutions must allocate a limited experimental budget across a growing set of candidates. Most existing systems use rule-based selection informed by observed performance and experimental history. However, these rules do not explicitly learn to predict the gain from the next expansion and quantify uncertainty in that prediction. We introduce BayesianAgent, a Bayesian optimization approach that learns where to invest further experiments from completed outcomes. Its central intuition is that an experiment can inform the improvement potential of related candidates, including those with little direct evidence. A Gaussian process learns expansion gains and their uncertainty, sharing evidence across candidates. Joint Thompson sampling then selects the next candidate to expand, balancing promising refinements with opportunities whose value remains uncertain. We compare all methods under matched experimental budgets. Across 15 AlphaEvolve mathematical optimization tasks and 22 MLE-bench Lite tasks, we evaluate BayesianAgent against the MLEvolve baseline. It achieves the best AlphaEvolve average rank (1.96) over three seeds and the highest mean gold",
+  "doi": null,
+  "arxiv_id": "2612.12718v1",
+  "query": "abs:\"FunSearch\" OR abs:\"AlphaEvolve\"",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Worst-case queueing delay from two moments: exact counterexamples, transition laws and a certified bracket",
+  "url": "https://zenodo.org/records/25017923",
+  "published": "2026-12-09",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Unrefereed research candidate. Knowing only the average and spread of arrival gaps, how long can a queue's mean wait be? A 1992 conjecture fails, two transitions are resolved to second order, and a certificate brackets the answer at a benchmark point. Context. Capacity planners often know only two numbers about an arrival stream: the average gap between arrivals and how much the gaps vary (their variance). For a single-server queue with constant service time (GI/D/1), the safe planning number is the largest stationary mean wait over every arrival law with those two moments. Classical bounds (Kingman; Daley) are valid but loose, and a 1992 conjecture of Daley, Kreinin and Trengove (Conjecture II) held that a two-point arrival law with an atom at zero, in which some customers arrive together and the rest after a longer gap, is the worst case. Results. (1) The conjecture is false: an exact five-step computation in rational arithmetic exceeds the conjectured value (Theorem 3.1). For every arrival variance some load makes the zero-atom law not even locally optimal among two-point laws (Theorem 3.3), and with random service the conjectured candidate is exceeded for every positive service",
+  "doi": "10.5281/zenodo.25017923",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exact maximum joint Shannon entropy at every nonlocal even-party MABK score",
+  "url": "https://zenodo.org/records/25019050",
+  "published": "2026-12-09",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "For every even number of parties and every nonlocal score of the Mermin–Ardehali–Belinskii–Klyshko Bell expression, we determine the maximum joint Shannon entropy of the outputs when all parties use their first setting. We also determine the greatest score compatible with uniformly distributed joint outputs. These results prove the two conjectures of Wooltorton, Brown and Colbeck and give the same optimal achievable device-independent randomness rate via their self-tests. A symmetric polynomial reduction and the support function of a plane curve give a sharp bound on output parity, which yields the entropy bound. The analytic proof has independent machine review. Written proof with independent machine review. Human expert review and Lean 4 formalization are pending. The optimization is over tensor-product quantum strategies with arbitrary local Hilbert-space dimensions and two binary settings per party. Device-independent achievability uses the attaining behaviors and their self-tests. A score by itself is insufficient to identify their certified rate. Ambainis, Kravchenko, Nahimovs and Rivosh (2010, §3, Lemma 1 and Eq. (3)) and Ambainis and Iraids (2013, Lemma 1, Eq. (1)) give ear",
+  "doi": "10.5281/zenodo.25019050",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MORE: Multi-Objective Operational and Robust Efficiency — Mathematical Foundations, Operational Recoverability and Robust Decision-Making",
+  "url": "https://zenodo.org/records/25019277",
+  "published": "2026-12-09",
+  "authors": [
+   "Er-Rays, Youssef",
+   "MDIOUD, MERIEM"
+  ],
+  "summary": "MORE (Multi-Objective Operational and Robust Efficiency) is a decision-oriented operational research framework that integrates efficiency measurement, operational recoverability, resource-constrained interventions, mathematical certification, and robust decision-making. Version 3.5.0 consolidates the mathematical and computational developments of versions 3.1&ndash;3.5, encompassing theoretical foundations, exact optimization certificates, comparative empirical evaluations, synthetic benchmarks, decision regret analysis, and adaptive risk-aware optimization. The computational verification program includes the exact reproduction of 60 reference files, verification of 49 mathematical certificates, 1,000 interval-bound test cases, and computational checks of 3,200 archived simulated decisions. MORE provides a structured framework for investigating operational efficiency and improvement opportunities across multiple application domains, including healthcare, education, industrial engineering, maintenance, and resource allocation. The comparative findings are mixed. Universal superiority, prospective intervention effectiveness, independent human replication, and formal peer review have ",
+  "doi": "10.5281/zenodo.25019277",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication Data and Code for: Border Allowance Thresholds, Dual-Channel Reporting, and the Mirror-Ratio Illusion: Evidence from Customs Enclave Trade",
+  "url": "https://zenodo.org/records/25019138",
+  "published": "2026-12-10",
+  "authors": [
+   "Anonymous Authors"
+  ],
+  "summary": "Personal duty-free import ceilings save border inspection costs but invite intermediaries to split wholesale shipments across travelers outside commercial ledgers. Existing compliance models treat tightening these ceilings as a binary move from evasion to itemized formal trade. We develop a four-channel discrete-choice model of border sorting and evaluate the January 2019 Eurasian Economic Union (EAEU) land-allowance cut (from 1,500 EUR and 50 kg to 500 EUR and 25 kg) at Kazakhstan&#x27;s Khorgos enclave. Using subnational six-digit customs panels, administrative baggage tonnage, and cross-country mirror records, we show that displaced consumer trade split across two formal ledgers. Itemized commercial freight rose by $473.7 million in 2019, reinforced from April by freight screening. Simultaneously, an unclassified flat-rate excess-baggage lane absorbed $482.8 million across 33,681 metric tons, collecting 134.7 million EUR in duties. Monthly simplified-lane unit values averaged 12.82 EUR/kg, anchored just below the 13.33 EUR/kg statutory excess-duty kink. Partner placebos, industrial comparisons, and diversion bounds separate the threshold shock from truck infrastructure and regio",
+  "doi": "10.5281/zenodo.25019138",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Physiological validation of lean body mass estimation methods for internal radiation dosimetry: a whole-body counter study in Korean adults",
+  "url": "https://doi.org/10.1016/j.net.2026.104897",
+  "published": "2027-04",
+  "authors": [
+   "Jieun Lee",
+   "HyoJin Kim",
+   "HeeJin Jang",
+   "Yong UK. Kye",
+   "Wol Soon Jo",
+   "Jeong-Hwa Baek",
+   "Yeong-Rok Kang"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.net.2026.104897",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "SolanaOS/lean-prover-7b-GGUF",
+  "url": "https://huggingface.co/SolanaOS/lean-prover-7b-GGUF",
+  "published": "2026-12-06",
+  "authors": [
+   "SolanaOS"
+  ],
+  "summary": "model · text-generation · indirme 498 · beğeni 0 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 498,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "mit"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "THE CONTEXT-FUNCTION RECONFIGURATION THEORY (CFRT) : A General Framework of Intervention, State Transition, Event-Class Reappearance, and Contextual Functional Identity",
+  "url": "https://zenodo.org/records/25019676",
+  "published": "2026-12-09",
+  "authors": [
+   "Shan, Shamiul Hoque"
+  ],
+  "summary": "The Context-Function Reconfiguration Theory (CFRT) is a proposed domain-general framework for examining situations in which an event initially prevented, restricted, or avoided is followed by the reappearance of an event belonging to the same broad domain under a changed system state or context. The theory originates from a human relational observation in which one individual protects another from an unwanted and non-consensual event. Following the intervention, gratitude, perceived safety, and relationship development occur. At a later stage, a mutually consensual interaction takes place within the same broad domain as the initial unwanted event. The founder's central observation concerns the apparent recurrence that becomes visible when the two events are examined principally through their broad external category rather than through their complete contextual and functional identities. The human-context interpretation and the context-reduced system interpretation are treated separately. Under a complete human description, the initial non-consensual event and the later consensual event are functionally distinct. Therefore, the primary case does not, by itself, establish a strict lo",
+  "doi": "10.5281/zenodo.25019676",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "THE REFLEXIVE CRITERION-RELATION PARADOX THEORY (RCRPT)",
+  "url": "https://zenodo.org/records/25019587",
+  "published": "2026-12-09",
+  "authors": [
+   "Shan, Shamiul Hoque"
+  ],
+  "summary": "The Reflexive Criterion-Relation Paradox Theory (RCRPT) proposes a general theoretical framework for examining how an instruction intended to prevent a particular relationship may generate a new relationship through its own acceptance and implementation. The primary case concerns a user instructing a generative artificial intelligence system not to mirror or agree with the user's statements merely because they originate from the user, but instead to provide an objective and evidence-based response. The instruction itself becomes an input to the system. When the system accepts the instruction and organizes its operation around it, a new meta-level relationship with the instruction-giving user is established. The central theoretical claim is that, under a scope of prohibition that includes this meta-level relationship, the instruction may cancel its own intended anti-alignment function. The framework distinguishes three analytical branches: internal instructional uptake and operational organization; non-activation through the absence of both response-related implementation and prior operational uptake; and externally manifested response generation. The first and third branches are pr",
+  "doi": "10.5281/zenodo.25019587",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Posto: Probabilistic safety verification tool for complex autonomous systems",
+  "url": "https://doi.org/10.1016/j.scico.2026.103594",
+  "published": "2027-05",
+  "authors": [
+   "Prachi Bhattacharjee",
+   "Bineet Ghosh",
+   "Étienne André"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.scico.2026.103594",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Verification of an Energy-Based Damper Design Methodology for Seismic Retrofit of RC Frames",
+  "url": "https://doi.org/10.1061/jsdccc.sceng-2165",
+  "published": "2027-05-01",
+  "authors": [
+   "Hareen B. V. CH",
+   "Chakravarthi K.",
+   "Mohan S. C.",
+   "Kshema S. K."
+  ],
+  "summary": "Abstract Evaluating damper design properties is crucial in the seismic retrofit of RC frames. A few simplified damper design methodologies exist in the literature. However, their applicability is limited due to the complexity involved in damper design process, and their suitability to only vertically regular moment-resisting frames, response of frames within the elastic range, or frames with smaller fundamental period. An energy-based damper design technique proposed previously in the fundamental form is now further investigated. The RC frames considered for verification in the present study possess different time periods and are ductile versus nonductile, and have vertically regular or irregular characteristics. The seismic performance of RC frames is verified using nonlinear time-history analysis under a spectrum-compatible ground motion suite comprising recorded ground motions. The nonlinear seismic response of RC frames is discussed in terms of story drift ratio (SDR) and beam-rotational ductility (BRD). The response results are compared among the cases of the proposed methodology, current standards, and other available methods in the literature. After designing the dampers as ",
+  "doi": "10.1061/jsdccc.sceng-2165",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Competitive coordination-enabled oxygen-vacancy-rich multi-heterointerfaces for regulated charge-carrier dynamics and ROS generation",
+  "url": "https://doi.org/10.1016/j.apcatb.2026.127882",
+  "published": "2027-06",
+  "authors": [
+   "Chang Le Li",
+   "Zhao Xiong Yan",
+   "Tian Zhu Yu",
+   "Rong Chen",
+   "Si Guang Gao",
+   "Jian Zhen Ou",
+   "Zhi Hua Xu"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.apcatb.2026.127882",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "A retrospective study of automated crown and root segmentation on cone-beam computed tomography and root-to-crown ratios for grading root resorption in maxillary central incisors",
+  "url": "https://doi.org/10.1016/j.cdj.2026.100020",
+  "published": "2027-06",
+  "authors": [
+   "Divakar Karanth",
+   "Samantha Montoya",
+   "Tvisha Patel",
+   "Mateus G. Rocha"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.cdj.2026.100020",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

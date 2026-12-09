@@ -1,0 +1,420 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Precision As You Need: A Stochastic-Computing Mixture-of-Precision Neural Network Accelerator",
+  "url": "https://arxiv.org/abs/2612.12358v1",
+  "published": "2026-12-08",
+  "authors": [
+   "Haoran Jin",
+   "Barry Lyu",
+   "Kangqi Zhang",
+   "Jirong Yang",
+   "Soren Walther",
+   "Jonathan Postelnik",
+   "Qiuyi Ding",
+   "Justin Shin",
+   "Cheng Chiu",
+   "Aaron Xiong"
+  ],
+  "summary": "Arithmetic precision is a primary lever for saving energy and reducing latency in deep neural network (DNN) inference, but on conventional binary hardware it is a spatial resource: every supported width needs its own compute unit, so accelerators expose only a few coarse precision levels and fine-grained mixed precision stays out of reach. We present PaYN, an algorithm-hardware co-design that makes precision temporal through stochastic computing (SC), which encodes a value in the density of a bit stream and multiplies two streams with a single gate. Precision becomes how long a stream runs: one datapath exposes 128 selectable stream lengths, and every computation group can take its own. At the algorithm level, a two-phase offline calibration allocates stream length per group under a compute budget -- first from measured reconstruction error, then fine-tuned against end-to-end loss -- and emits a compact threshold table from which inference selects each group's length using a cheap operand statistic with no retraining and no online search. At the hardware level, PaYN formalizes and expands the design space of the SC systolic array, and restructures the array to amortize the stream-s",
+  "doi": null,
+  "arxiv_id": "2612.12358v1",
+  "query": "cat:cs.AR AND abs:\"systolic array\"",
+  "projects": {
+   "virtual-chip": 4,
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "HyperWeave: A Python-to-FPGA Framework for Composing Hyperdimensional Computing Applications",
+  "url": "https://arxiv.org/abs/2612.13618v1",
+  "published": "2026-12-08",
+  "authors": [
+   "Jebacyril Arockiaraj",
+   "Haoyang Fan",
+   "Bhavesh Phundkar",
+   "Dhruv Parikh",
+   "Viktor Prasanna"
+  ],
+  "summary": "Hyperdimensional computing (HDC) is a brain-inspired computing paradigm that performs element-wise operations over high-dimensional vectors, often using low-precision arithmetic. This makes it well-suited for FPGA acceleration. Existing HDC-FPGA frameworks lack either application-level composability or automatic hardware optimization. With composability, users can weave (construct) applications using reusable HDC operations, whereas with automatic optimization, the FPGA implementation is optimized without manual intervention. We present HyperWeave, a Python-to-FPGA framework in which users compose HDC applications from Python APIs. Each Python API maps to a parameterized HLS library function, while design-space exploration (DSE) automatically optimizes the resulting FPGA implementation under resource constraints. We further develop FPGA-optimized architectures for on-the-fly hypervector generation, recurrence-based spatial encoding, and packed streaming similarity search. Across four applications, HyperWeave achieves up to 27.47x and 15.39x speedup over optimized CPU and GPU baselines, respectively, demonstrating strong performance. HyperWeave further improves user productivity via",
+  "doi": null,
+  "arxiv_id": "2612.13618v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "virtual-chip": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Fixed-point MicroGPT in SystemVerilog (int-llm-verilog)",
+  "url": "https://zenodo.org/records/25017313",
+  "published": "2026-12-09",
+  "authors": [
+   "Mićić, Nenad"
+  ],
+  "summary": "This SystemVerilog implementation runs MicroGPT inference with Q16.48 arithmetic and two-byte F12 weights. A physical ULX3S ECP5-12F at 25 MHz reproduced all 417 reference bytes for 122 sampled positions in 8.019 seconds from the run command to the result. Corrupt and malformed checkpoints also produced their expected responses. Reduced-precision training matched the quantized C reference after one and 32 optimizer steps in RTL simulation.",
+  "doi": "10.5281/zenodo.25017313",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "virtual-chip": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ProkName research-data deposit: nomenclatural rule assets, annotated benchmark sets, corpus and one full-benchmark run (v0.2.2)",
+  "url": "https://zenodo.org/records/25017195",
+  "published": "2026-12-09",
+  "authors": [
+   "Zeng, Zichao",
+   "Wang, Yinzhao"
+  ],
+  "summary": "Research-data package for prokname v0.2.2, a deterministic decision-support tool for naming prokaryotic taxa under the ICNP and the SeqCode. This package is produced by scripts/make_deposit.py from the tagged source tree and contains the artefacts that the software article refers to: rule_assets/ — the ten versioned JSON assets (rank suffixes, adjective paradigms, person-genitive paradigms, genus-gender lexicon, gender endings, type-genus stems, stems, LPSN status vocabulary, SeqCode occupancy snapshot, rate-limit budget). benchmark_sets/ — the annotated A, B1, B2, C and D suites with per-case provenance. corpus/ — the dated near-match demo corpus and its rebuild script. results/ — the machine-readable output of one full benchmark run and its stderr log. code/manifest.json — SHA-256 for every shipped source and test file. DEPOSIT.md — contents, licence terms and reproduction commands. The software itself is archived separately (version DOI 10.5281/zenodo.25017135; concept DOI 10.5281/zenodo.23052777) and developed at https://github.com/ZengZichao/ProkName under the MIT licence. Licences: the code is MIT; the self-authored rule, gender-ending, person-genitive, stem and rate-budget a",
+  "doi": "10.5281/zenodo.25017195",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AI News Labels, Belief, and Sharing Intentions: A Reproducibility Package for Five Survey Experiments",
+  "url": "https://zenodo.org/records/25016521",
+  "published": "2026-12-09",
+  "authors": [
+   "Fernandez Pallarés, Victor",
+   "Gonzalez-Rojas, Antonio",
+   "Audivet Mendoza, Yarly-Daniella"
+  ],
+  "summary": "This package reproduces the secondary analyses reported in Beyond belief: joint effects of artificial intelligence disclosure and information warnings on news evaluation and sharing intentions. The study reanalyses five survey experiments from three research programmes to examine how AI disclosure and information warnings affect perceived accuracy and stated willingness to share. The workflow estimates joint response probabilities where both outcomes were measured for the same participant&ndash;stimulus pair and uses partial identification to assess what can be inferred from marginal outcomes. The archive contains Python analysis and validation code, environment requirements, a manifest identifying 12 upstream input files and their SHA-256 checksums, 36 benchmark result tables, three supplementary CSV files, and figure exports. An independent run from the 12 checksum-verified inputs reproduced all 36 benchmark tables within numerical tolerance, reproduced Supplementary Data S1&ndash;S3 to numerical precision, and regenerated the three main figures pixel for pixel. The two supplementary figures are provided as archived exports. The original respondent-level data and experimental sti",
+  "doi": "10.5281/zenodo.25016521",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sharp Four-CZ Fidelity Ceiling cos^2(pi/8) and Exact Five-CZ Measurement-Free Three-Qubit Recovery: Complete-Graph Proof, Cyclotomic Z[zeta_16] Lean 4 Certification, and Cross-Vendor Hardware Surpassing",
+  "url": "https://zenodo.org/records/25016498",
+  "published": "2026-12-09",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Version 2.2.0 adds rigorous local-CPTP, persistent-ancilla, and qutrit resource-boundary certificates, an automated multiline Lean 4.16.0 transitive #print axioms audit (160/160 public declarations across 8 files, 0 sorryAx, strictly standard axioms), deterministic exact cubic-root inward-rounded 99.99% simultaneous Empirical-Bernstein crossover intervals, and a structured readability polish on top of the cross-vendor IBM Heron R2 + QuTech Tuna-9 dataset (1,433,600 lossless shots; 0% postselection, 0% readout mitigation, zero angle tuning, zero SWAPs). (1) Exact Circuit-Class Ceiling &amp; Local Unital CPTP Corollary (Theorem 3 + Corollary 4): proves across all 3^4 = 81 ordered four-CZ words on K_3 that sup F_e(U) = (2 + sqrt(2))/4 = cos^2(pi/8) = 0.85355339, extending analytically via the qubit-only (d = 2) Kummerer-Maassen / Landau-Streater mixed-unitary decomposition to five layers of local unital single-qubit CPTP maps and classically correlated / quasi-static sector-independent mixtures. (2) Exact Resource Boundaries (Sec. 2.4): a single local non-unital rank-2 entanglement-breaking channel lifts triangle word (01,02,12,01) from its numerically observed best unitary/unital val",
+  "doi": "10.5281/zenodo.25016498",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "mathematical-discovery": 3,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "fsmcdm: Code and run records for \"Accuracy does not separate binary metaheuristics for feature selection: the transfer function and the decision model do\"",
+  "url": "https://zenodo.org/records/25015853",
+  "published": "2026-12-09",
+  "authors": [
+   "Güler, Hasan"
+  ],
+  "summary": "Source code and complete run records accompanying the article \"Accuracy does not separate binary metaheuristics for feature selection: the transfer function and the decision model do\" , published in Applied Soft Computing (2026), https://doi.org/10.1016/j.asoc.2026.116830 . The package benchmarks eight binary metaheuristics (BPSO, BGWO, BHHO, BAVOA, BGWO_WOA, BRUN, BINFO, BSHADE) for wrapper feature selection on nine real classification datasets with 8 to 12,600 features, under one S-shaped and one V-shaped transfer function (4,320 runs). It includes a leakage-free hold-out protocol with a kNN wrapper and an independent SVM check, exact counting of objective evaluations, a multi-criteria decision model (MEREC and LOPCOW weights; MARCOS, CoCoSo, RAFSI and AROMAN rankers; Borda&ndash;Copeland consensus), rank-reversal and weight-perturbation audits, Friedman/Holm/Wilcoxon testing with injection power analysis and equivalence bounds, and sensitivity studies (matched evaluation budget, fitness weight &alpha;, population size). The results/ folder contains the unmodified records of all runs: the main benchmark (4,320 runs) and the control and sensitivity studies, each with the hardware ",
+  "doi": "10.5281/zenodo.25015853",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 3,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "BrainFMBench: a living benchmark for brain structural MRI foundation models",
+  "url": "https://zenodo.org/records/25017164",
+  "published": "2026-12-09",
+  "authors": [
+   "Encin, Arel",
+   "Gilmore, Asa",
+   "Rokem, Ariel",
+   "Dickie, Erin",
+   "Glatard, Tristan"
+  ],
+  "summary": "Datasets: BHRC (Brazilian High Risk Cohort, 542 subjects) and CCNP (Chinese Color Nest Project, 178 subjects) from Reproducible Brain Charts, subjects passing RBC T1w QC, with raw, turboprep, turboprep-affine and CAT12 inputs. BHRC is longitudinal: the first session passing QC is used, with labels from that session Tasks on the new datasets: sex, age, BMI and p factor regression FreeSurfer aparc and Schaefer 400 features for BHRC and CCNP from the RBC FreeSurfer outputs Tasks: internalizing and externalizing regression (RBC harmonized scores, MAE and R²) on all five datasets, and p factor regression on HBN and NKI, so it now runs on all five Task: handedness, left vs right, as classification (balanced accuracy and AUC) on PNC, HBN and NKI, the datasets with at least 50 left handed subjects Site and README: an overview heatmap of every model on every dataset and task, colored by improvement over chance relative to the best model in the row, with the best model and those within one seed SD of it boxed. It shows balanced accuracy and MAE by default; the site can switch it to AUC and R² Brain2Vec is now listed as NiChart-Brain2Vec at its authors' request, with a link to NiChart in the ",
+  "doi": "10.5281/zenodo.25017164",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "prokname: a deterministic, auditable decision-support tool for prokaryotic nomenclature under the ICNP and SeqCode",
+  "url": "https://zenodo.org/records/25017135",
+  "published": "2026-12-09",
+  "authors": [
+   "Zeng, Zichao",
+   "Wang, Yinzhao"
+  ],
+  "summary": "prokname is a command-line tool and Python library for naming new prokaryotic taxa under the International Code of Nomenclature of Prokaryotes (ICNP) and the SeqCode. Candidate epithets are derived from etymology, genus gender is looked up in a lexicon checked against LPSN or inferred with an explicit refusal, and every verdict carries source attribution. Rules ship as versioned JSON assets, and a seed regression suite reports accuracy with exact confidence intervals and explicit evidence states. The software is developed at https://github.com/ZengZichao/ProkName under the MIT licence. The rule assets, annotated benchmark sets, corpus and one full-benchmark output are archived as a separate research-data deposit under concept DOI 10.5281/zenodo.25008835.",
+  "doi": "10.5281/zenodo.25017135",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 3,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SOLPS-ITER 3.2.1a examples (unstructured code, wide grids)",
+  "url": "https://zenodo.org/records/25016859",
+  "published": "2026-12-09",
+  "authors": [
+   "Bonnin, Xavier"
+  ],
+  "summary": "The cases stored for retrieval include: test_slab_ortho_standalone : A trapezoidal slab case for B2.5 standalone AUG_16151_SN_WG : ASDEX-Upgrade D-only benchmark case, for a single-null (SN) topology AUG_17151_DDN_WG : ASDEX-Upgrade D-only benchmark case, for a disconnected double-null (DDN) topology COMPASS_16515_1150ms_D_AFN : an unstructured, coarse grid, pure D COMPASS case with drifts and Advanced Fluid Neutrals, and kinetic neutrals without drifts, with a Matlab example script to plot results in the WG code COMPASS_sensitivity : CI test case and demo for the sensitivity calculation and optimization toolbox based on AD. Based on the COMPASS_16515_1150ms_D_AFN case above, with Advanced Fluid Neutrals and k -model COMPASS_sensitivity_D+T : CI test case and demo for the sensitivity calculation and optimization toolbox based on AD. Based on the COMPASS_16515_1150ms_D_AFN case above, with coarser mesh, PARDISO solver, deuterium+tritium species, drifts, Advanced Fluid Neutrals, Zhdanov closure and&nbsp; k -model COMPASS_optimization : an older version of the COMPASS_sensitivity tests JET_80295_Lim_WG : a JET limiter topology benchmark case We expect to add in the future, once issues",
+  "doi": "10.5281/zenodo.25016859",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "other",
+   "downloads": 1241,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Benchmark data for \"Parallel decomposition and scaling of VASP, Quantum ESPRESSO and MACE on PVC and GH200 deployments\"",
+  "url": "https://zenodo.org/records/25016597",
+  "published": "2026-12-09",
+  "authors": [
+   "Emrem, Birkan",
+   "Allalen, Momme",
+   "Klöffel-Hüsam, Tobias"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25016597",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Uncertainty and sensitivity analysis of the World Happiness Report ranking and its six-factor decomposition: preregistered protocol",
+  "url": "https://zenodo.org/records/25015047",
+  "published": "2026-12-09",
+  "authors": [
+   "Lo Piano, Samuele"
+  ],
+  "summary": "The World Happiness Report (WHR) ranks countries by the three-year mean of answers to the Cantril ladder question of the Gallup World Poll and explains each score with six factors measured from a hypothetical benchmark country called Dystopia. Its published uncertainty covers sampling error only. This protocol registers an uncertainty and sensitivity analysis that treats the analyst's choices in measuring, aggregating and explaining life evaluations as uncertain inputs and apportions the uncertainty of the ranking and of the decomposition among them. A single experiment propagates all the choices that act on the 147 countries of the 2026 report (sampling, country-level design error, interview mode, question, pooling window, benchmark, GDP data, estimator, notion of importance) and answers four of the five research questions through its outputs and the calibration of its inputs. A companion experiment on survey microdata answers the fifth, on the scoring of the ordinal answers, which needs response distributions available only for subsets of countries. Five confirmatory hypotheses rest on data not accessed at registration: wave 3 of the Global Flourishing Study and the European Soci",
+  "doi": "10.5281/zenodo.25015047",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supplementary Material for Machine-learning detrital-zircon provenance analysis of foreland basins along the northern Lhasa margin (central Tibet): Constraints on the timing of the initial Lhasa–Qiangtang collision",
+  "url": "https://zenodo.org/records/25018680",
+  "published": "2026-12-09",
+  "authors": [
+   "Wang, Yinpeng",
+   "Li, Qi",
+   "Xu, Qiang",
+   "Li, Shun"
+  ],
+  "summary": "Table S1. Compiled detrital zircon U&ndash;Pb age data used to construct the training dataset (n = 12,775 analyses; 5,055 northern Lhasa and 7,720 southern Qiangtang; ages 40.7&ndash;3,944 Ma). Table S2. Model-ready 220-dimensional age-bin feature matrix of the 128 training samples (51 northern Lhasa; 77 southern Qiangtang) for the XGBoost provenance classifier.",
+  "doi": "10.5281/zenodo.25018680",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "other",
+   "downloads": 40,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Does a Glucose Sensor Help Detect Ovulation? A Negative Result on Unseen People",
+  "url": "https://zenodo.org/records/25018679",
+  "published": "2026-12-09",
+  "authors": [
+   "Navarro, Jose Luis",
+   "Tayeb Cherif, Zouina Sonia"
+  ],
+  "summary": "Smartwatches estimate ovulation from skin temperature and heart signals, but these mostly change after&nbsp; ovulation. Continuous glucose monitors (CGMs) are now sold to healthy people, and earlier work found&nbsp; that average glucose dips before ovulation and rises after it. We tested if CGM data actually helps detect&nbsp; ovulation (the LH surge) for a new person. We used mcPHASES, the only public dataset with CGM,&nbsp; smartwatch and daily urine hormone tests from the same people, and labelled 88 cycles with a clear LH&nbsp; surge in 40 participants from the raw LH values. All models were tested leave-one-participant-out, and&nbsp; differences were checked with a participant-level bootstrap. Glucose does follow the cycle on average: the&nbsp; 24-hour median was 0.18 mmol/L lower 4 days before the surge. But adding glucose to smartwatch features&nbsp; did not improve fertile-window detection: the change in AUROC was &minus;0.008 (95% CI &minus;0.034 to +0.017).&nbsp; The result stayed the same with ten richer glucose summaries, without personal baselines, for early warning,&nbsp; for locating the surge after the cycle, and under other labelling choices. The 95% interval rules",
+  "doi": "10.5281/zenodo.25018679",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset to analyse the persistence of climate-driven reductions in natural and anthropogenic ocean carbon storage under CO2 emission reversal",
+  "url": "https://zenodo.org/records/24714953",
+  "published": "2026-12-09",
+  "authors": [
+   "Frey, Svenja",
+   "Frenger, Ivy"
+  ],
+  "summary": "This dataset contains model experiments and code to produce figures to investigate natural and anthropogenic ocean carbon storage under the idealized CO2 emission reversal experiment flat10cdr (Sanderson et al., 2025). The model experiments were conducted using UVic Earth System Climate Model 2.9. See the file METHODS and the accompanying manuscript for further details. Model experiments have been designed and carried out by Ivy Frenger. Questions should be addressed to Svenja Frey or Ivy Frenger. Figure code was written by Svenja Frey, to whom any questions related should be addressed. Related work: Frey et al (ms in prep) \"Persistence of climate-driven reductions in natural and anthropogenic ocean carbon storage under CO2 emission reversal\" Acknowledgment: We acknowledge funding by the European Union (ERC, OSTIA, 101116545; to I.F.) This repository includes the following files and folders: README.md &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- this file &nbsp; LICENCE file &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- licence file, please read &amp; acknowledge&nbsp; METHODS file &nbsp; &nbsp; &nbsp; - a brief description of the methods applied output/ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbs",
+  "doi": "10.5281/zenodo.24714953",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 12,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supplementary Research Materials for Feature Extraction and Partial Fine-Tuning for RealWaste Image Classification: A Three-Seed, Fixed-Partition Evaluation",
+  "url": "https://zenodo.org/records/25018370",
+  "published": "2026-12-09",
+  "authors": [
+   "yuwanjumaryadi-ux",
+   "Jumaryadi, Yuwan",
+   "Salamah, Umniy",
+   "Sulistyo, Febryo Ponco",
+   "Agustiawan"
+  ],
+  "summary": "This repository contains supplementary research materials supporting the article entitled &ldquo;Feature Extraction and Partial Fine-Tuning for RealWaste Image Classification: A Three-Seed, Fixed-Partition Evaluation.&rdquo; The study compares feature extraction (FE) and partial fine-tuning (FT 20%) across four ImageNet-pretrained convolutional neural network architectures: VGG16, VGG19, MobileNetV2, and InceptionV3. The experiments were conducted using 4,752 RealWaste images, one fixed stratified 70:10:20 dataset partition, and three training seeds (42, 52, and 62). A total of 72 stage-level evaluations were performed across the primary configuration, no-augmentation ablation, and no-dropout ablation. The supplementary research materials include: Fixed split manifest and dataset partition metadata. Experimental configurations for the primary and ablation experiments. Experimental notebook and statistical analysis code. Training histories for feature extraction and partial fine-tuning. Detailed seed-level experimental results. Regularization ablation results and paired differences. Paired statistical test results and Holm-adjusted p-values. Repository documentation. This updated re",
+  "doi": "10.5281/zenodo.25018370",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "A fuzzy-DEA approach for shipbuilding efficiency assessment",
+  "url": "https://doi.org/10.1504/ijbpm.2028.10082771",
+  "published": "2028",
+  "authors": [
+   "Fabio Sciberras De Carvalho N.A.",
+   "Floriano C.M. Pires Junior"
+  ],
+  "summary": "",
+  "doi": "10.1504/ijbpm.2028.10082771",
+  "arxiv_id": null,
+  "query": "SHA-256 ASIC energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Passive vibration control for enhanced surface quality and chatter stability in milling",
+  "url": "https://doi.org/10.1504/ijaac.2029.10082772",
+  "published": "2029",
+  "authors": [
+   "Riadh Chaari",
+   "Sami Soufi",
+   "Omer A. Magzoub"
+  ],
+  "summary": "",
+  "doi": "10.1504/ijaac.2029.10082772",
+  "arxiv_id": null,
+  "query": "LLM hardware design automation RTL generation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {}
+ }
+]
