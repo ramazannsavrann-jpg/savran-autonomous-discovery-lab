@@ -1,0 +1,654 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts",
+  "url": "https://arxiv.org/abs/2612.14014v1",
+  "published": "2026-12-08",
+  "authors": [
+   "Yu Mao"
+  ],
+  "summary": "Standard LLM inference drifts when batch size, KV-cache layout, kernel selection, or hardware changes because IEEE-754 floating-point addition is non-associative. Even batch-invariant floating-point kernels pin reduction schedules within one GPU family rather than guaranteeing identical outputs across different GPUs and CPUs. We present BitExact LLM, an execution and verification engine that makes cross-hardware reproducibility an explicit contract. BitExact decomposes unmodified BFloat16 (BF16) weights bit-for-bit into three signed 8-bit integer limbs plus a sparse residual, executes linear projections and transformer nonlinearities using overflow-checked fixed-point and integer arithmetic, and samples tokens via a deterministic integer Gumbel-max rule. Generations emit compact (~2.5-3.7 KB) float-free bitexact.receipt.v1 attestations (optional Ed25519 signature over an RFC 6962 SHA-256 Merkle root of per-token int64 logit digests), paired with bitexact.trace.v1 layer commitments ($O(\\log L)$ interactive bisection depth; $O(1)$ single-layer dispute replay given a committed int64 witness) and a SHA-256 hash-chained SQLite WORM ledger. Across seven public BF16 checkpoints (Llama-3.2",
+  "doi": null,
+  "arxiv_id": "2612.14014v1",
+  "query": "abs:\"SHA-256\" AND abs:hardware",
+  "projects": {
+   "virtual-chip": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Physics-based Analytical+Neural Model of Current-based CiM Arrays for Rapid DNN Accuracy Evaluation and Design Space Exploration",
+  "url": "https://arxiv.org/abs/2612.14123v1",
+  "published": "2026-12-09",
+  "authors": [
+   "Saptashwa Bhattacharjee",
+   "Sumeet Kumar Gupta"
+  ],
+  "summary": "Compute-in-Memory (CiM) has shown immense promise for Deep Neural Network (DNN) accelerators, but hardware non-idealities arising from parasitic resistances, device nonlinearities, variability, and drift can impair inference accuracy. Optimizing CiM designs, therefore, requires extensive cross-layer design space exploration (DSE), demanding fast and accurate evaluation tools. Existing non-ideality evaluation frameworks for current-based CiM offer either speed or rigor, but not both. To address this gap, this work presents PHASE, a physics-based hybrid analytical-neural framework for fast and accurate evaluation of crossbar non-idealities, enabling rapid DSE of current-based CiM. PHASE centers on a sensitivity-based analytical framework (SCOPE), initialized using a data-free, reduced-order Physics-Informed Neural Network with analytical reconstruction (ROPE). PHASE avoids iterative circuit simulations and labeled training data while capturing layout-aware interconnect parasitics and nonlinear memory-cell behavior. Comprehensive validation for SRAM-, RRAM- and FeFET-based arrays shows that PHASE closely matches the rigorous framework of [1], while achieving a 24.5x average DNN infere",
+  "doi": null,
+  "arxiv_id": "2612.14123v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "virtual-chip": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Human Microbiome Compendium dataset",
+  "url": "https://zenodo.org/records/22046860",
+  "published": "2026-08-21",
+  "authors": [
+   "Abdill, Richard J.",
+   "Graham, Samantha P.",
+   "Rubinetti, Vincent",
+   "Mansooreh, Ahmadian",
+   "Hicks, Parker",
+   "Chetty, Ashwin",
+   "McDonald, Daniel",
+   "Ferretti, Pamela",
+   "Gibbons, Elizabeth",
+   "Rossi, Marco"
+  ],
+  "summary": "The Human Microbiome Compendium is an ongoing project to build a large collection of human microbiome sequencing data processed with a uniform pipeline. Currently, the compendium contains 16S rRNA amplicon sequencing data for human gut microbiome samples retrieved from the Sequence Read Archive. Our website at micro-bio-map.org &nbsp;has more information about the project and links to related resources. This data is freely available under the&nbsp; Creative Commons Attribution 4.0 International license ( CC BY 4.0 ). If you use it in your work, please cite our publication: Abdill, Richard J., Samantha P. Graham, Vincent Rubinetti, et al. &ldquo;Integration of 168,000 Samples Reveals Global Patterns of the Human Gut Microbiome.&rdquo; Cell 188, no. 4 (2025): 1100&ndash;18. https://doi.org/10.1016/j.cell.2024.12.017 If you are using this dataset in combination with your own results, it's important to note that the taxonomic classifications may differ between releases, as documented in CHANGELOG.md. The most recent release (1.1.1) includes assignments made using&nbsp; SILVA 138.2 (SSU Ref NR 99) and Greengenes2 (2022.10 backbone).",
+  "doi": "10.5281/zenodo.22046860",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 19639,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Process mining for healthcare logistics: study-level data extraction and quality appraisal datasets of a systematic literature review",
+  "url": "https://zenodo.org/records/25022067",
+  "published": "2026-12-09",
+  "authors": [
+   "Murazzano, Luca",
+   "Landa, Paolo",
+   "Ghafourian Nasiri, Mohammad",
+   "Bergeron, Frédéric",
+   "Cote, Andre"
+  ],
+  "summary": "Study-level datasets and analysis code supporting the systematic literature review \"The application of Process mining in Healthcare Logistics: A Systematic Literature Review\" (PROSPERO CRD420251164812). The deposit contains three files: (1) PM_LOGI_SLR_data_extraction.xlsx: data extracted from the 38 included studies (bibliographic data, country, publication type, study design, logistics focus, setting and unit, focus of the process-mining application, combined methods, software and tools, methodology, abstraction level, data quantity and period, staff involvement, costs, KPIs, contribution type, reported improvements and their values, implementation status, author-reported challenges, discovery algorithm, event-log quality handling, model validation and reproducibility), plus the harmonised synthesis categories used in the review (study design, setting, logistics domains, process-mining goal, use of process mining, abstraction level, KPI families). Studies sharing the same dataset and studies based on synthetic or simulated event logs are flagged. Contact details of the authors of the included studies were removed. (2) PM_LOGI_SLR_quality_appraisal_MMAT.xlsx: Mixed Methods Apprais",
+  "doi": "10.5281/zenodo.25022067",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Screening log and verification data for: AIoT adoption and manufacturing productivity: a structured literature review and a three-dimensional framework",
+  "url": "https://zenodo.org/records/25065294",
+  "published": "2026-12-10",
+  "authors": [
+   "Bentivogli, Marco",
+   "Gastaldi, Luca"
+  ],
+  "summary": "This dataset documents the selection process of the structured literature review reported in the paper \"AIoT adoption and manufacturing productivity: a structured literature review and a three-dimensional framework\" by Marco Bentivogli and Luca Gastaldi (Politecnico di Milano). The review follows the PRISMA 2020 statement. Database searches were run on 19 October 2026 on OpenAlex, Scopus and Web of Science and retrieved 10,007 records. After the removal of duplicates and of records outside the subject domain, 4,059 records were screened on title and abstract, 507 reports were assessed for eligibility and 221 studies were included from the database searches. A further 38 reports were identified through citation searching, for a synthesis corpus of 259 studies. The dataset contains four files. 1. PRISMA screening log: every retrieved record with its decision at each stage and the reason for exclusion, the 221 included studies with the coded fields of the data extraction form, the 38 reports identified through other methods, the counts of the flow diagram, the written screening and eligibility protocols, and the list of changes made after the search date. 2. Sample verification: the i",
+  "doi": "10.5281/zenodo.25065294",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "ai-saasavran": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "V Questions with… Ashling’s Hugh O’Keeffe on Tara, the new agentic AI for embedded debug",
+  "url": "https://riscv.org/blog/v-questions-with-ashling-hugh-okeeffe/",
+  "published": "2026-12-10",
+  "authors": [
+   "riscv.org"
+  ],
+  "summary": "Ashling's Hugh O’Keeffe answers five questions on Tara, the company’s new agentic AI for embedded applications, and explains what it enables for RISC-V developers. The post &lt;span class=&quot;vq-prefix&quot;&gt;V Questions with… &lt;/span&gt;Ashling&#8217;s Hugh O&#8217;Keeffe on Tara, the new agentic AI for embedded debug appeared first on RISC-V International .",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://riscv.org/feed/",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "feed": "https://riscv.org/feed/"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "LYC2004/mg-verilog-test",
+  "url": "https://huggingface.co/datasets/LYC2004/mg-verilog-test",
+  "published": "2024-12-05",
+  "authors": [
+   "LYC2004"
+  ],
+  "summary": "dataset · - · indirme 88 · beğeni 0 · lisans bigcode-openrail-m",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 88,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "bigcode-openrail-m"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "EPFE - The European period fertility by education (EPFE) dataset: Age- and parity-specific measures for 30 countries from 2005 to 2020.",
+  "url": "https://zenodo.org/records/20344656",
+  "published": "2025/2026",
+  "authors": [
+   "Greulich, Angela",
+   "Toulemon, Laurent",
+   "Sarnin, Matthieu"
+  ],
+  "summary": "&nbsp; The European period fertility by education (EPFE) dataset provides harmonized measures of period fertility for three educational groups across 30 European countries, so far covering the years 2005 to 2020. Yearly updates will follow. Besides aggregate levels of period fertility by education, the dataset also provides age- and parity specific measures by education.",
+  "doi": "10.5281/zenodo.20344656",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 165,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "IsoFreshID: a global database of individual-level δ13C and δ15N stable isotopes of freshwater food webs",
+  "url": "https://zenodo.org/records/18411456",
+  "published": "2026-10-28",
+  "authors": [
+   "Vagnon, Chloé",
+   "Hayden, Brian",
+   "Hette-Tronquart, Nicolas",
+   "Jackson, Michelle",
+   "Jardine, Timothy",
+   "Olden, Julian",
+   "Perga, Marie-Elodie",
+   "Sánchez-Hernández, Javier",
+   "Tunney, Tyler",
+   "Cucherousset, Julien"
+  ],
+  "summary": "Intraspecific variability (i.e., differences among individuals within a species) is increasingly recognised as a key component of biodiversity, yet global datasets capturing this variability in trophic interactions among organisms remain limited. Here, we present IsoFreshID , a global, FAIR-compliant database compiling individual &delta;&sup1;&sup3;C and &delta;&sup1;⁵N measurements for freshwater organisms, from primary producers to fish. The database comprises 1,012 freshwater food webs with detailed ecosystem characteristics and spans all inhabited continents with data from 42 countries. It comprises more than 92,000 rows including more than 53,000 corresponding to individual fish for which information is detailed when available (e.g., size, age).&nbsp; The dataset is provided as a csv file called \"IsoFreshID_October2026.csv\".&nbsp; The full list of all the contributors is provided as a csv file called \"Contributors_IsoFreshID_October2026.csv\".&nbsp; A readme is also provided to explain each entry of the table. If you are interested in contributing to future updates of the database, please contact us by filling the form available at:&nbsp; https://docs.google.com/forms/d/e/1FAIp",
+  "doi": "10.5281/zenodo.18411456",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 69,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supplementary Materials for \"Halogen Records of Magmatic Evolution in the Sierra Nevada Arc and Batholith, California\"",
+  "url": "https://zenodo.org/records/24144838",
+  "published": "2026-11-11",
+  "authors": [
+   "Bucheli, César",
+   "Segee-Wright, George",
+   "Barnes, Jaime",
+   "Lackey, Jade Star",
+   "Stockli, Lisa",
+   "Stockli, Daniel",
+   "Grabiec, Justine",
+   "Cooperdock, Emily"
+  ],
+  "summary": "Supplementary Materials accompanying Bucheli et al., &ldquo;Halogen Records of Magmatic Evolution in the Sierra Nevada Arc and Batholith, California&rdquo;. This repository contains three supplementary materials supporting the data, methods, and analyses presented in the research article: Supplementary Material 1 (SM1): Complete Sierra Nevada geochemical dataset, including sample information, major- and trace-element concentrations, halogen concentrations and ratios, isotopic compositions, and supporting analytical data. Supplementary Material 2 (SM2): Methods and results of zircon U&ndash;Pb geochronological analyses conducted as part of this study, including supporting figures. Supplementary Material 3 (SM3): MATLAB Live Script (.mlx) documenting the statistical treatment of the geochemical dataset, including descriptive statistics, Shapiro&ndash;Wilk normality tests, Kruskal&ndash;Wallis tests, Dunn&rsquo;s post-hoc comparisons with Holm correction, alteration screening, and Spearman rank correlations. Selected analyses require a MATLAB-compatible Python installation with SciPy.",
+  "doi": "10.5281/zenodo.24144838",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 2,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "NucPosSimulator 2.0: enables genome-scale nucleosome positioning from MNase-seq and ATAC-seq data -> Results + Inputfiles",
+  "url": "https://zenodo.org/records/24679499",
+  "published": "2026-11-30",
+  "authors": [
+   "Zülske, Tilo"
+  ],
+  "summary": "OLDBENCHMARK.tar.gz -&gt; NucPosSimulator 1.0 Benchmark results from Table S3 to S6 , And run results of Version comparison InputDataSets.zip -&gt; Datasets According to Table1 ATAC_ENC987XOV_Chr1_Result (1).7z -&gt; Results from Table5 (NucPosSimulator2.0) and testparams.txt file ; DANPOS3 results on Container&nbsp; 2026_Synthetic_Signals.zip -&gt; Results from Validation using synthetic benchmark input data&nbsp; ResultsMNASE -&gt; BED Files of every generated synthetic test signal and parameter file NurResults -&gt; Result BED files -&gt; found Nucleosome Positions&nbsp;&nbsp; NucleR&nbsp; DANPOS iNPS PUFFIN (not in Paper) signal [X] , where x is 1-7 with maxcut variations after underscore Second Run result files for signal 1 and signal 3&nbsp; ResultsATAC -&gt; BED Files of every generated synthetic test signal and parameter file DANPOS signal [X] , where x is 1-7 with maxcut variations after underscore ATAC-Seq&nbsp; params.txt file all 7 input beds files from the generated signals MNASE params.txt file all 7 input beds files from the generated signals ResultsSmallAndOldTestSignals.7z -&gt; Results of small regions with NucPosSimulator2.0 ATAC_Results MaxCut.txt -&gt; used Max",
+  "doi": "10.5281/zenodo.24679499",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Algorithmic Folklore as a New Mode of Cultural Production: Theoretical Perspectives on Digital Narratives",
+  "url": "https://zenodo.org/records/25045815",
+  "published": "2026-12-02",
+  "authors": [
+   "Bhattacherjee, Parijat"
+  ],
+  "summary": "This article examines algorithmic folklore as a new form of cultural production emerging at the intersection of digital technologies, platform infrastructure and user creativity. It analyses how recommendation algorithms transform folklore narratives, as well as their role in the distribution, selection, and standardisation of content. Particular attention is paid to so-called folk theories of algorithms and issues of hybrid authorship in the context of the development of generative technologies. The study is based on an interdisciplinary methodology that combines folklore studies, media theory and digital humanities. The discussion distinguishes traditional oral circulation from the recombination and ranking of narratives by platform infrastructures. The emphasis is placed on authorship, variability, participatory practices and the limits of defining an algorithmically circulated text as folklore. The paper is theoretical and does not present a newly collected dataset of online narratives. The interpretation is tied to the literary material discussed in the article and distinguishes textual observations from broader theoretical assumptions.",
+  "doi": "10.5281/zenodo.25045815",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "ai-saasavran": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "EU FAR - EU Funds by Area Results - EU Funds absorbed by Romanian Municipalities 2016-2025",
+  "url": "https://zenodo.org/records/24858470",
+  "published": "2026-12-05",
+  "authors": [
+   "Marin, Monica",
+   "Manoilă, Mădălina",
+   "Glăvan, Eugen"
+  ],
+  "summary": "This dataset tracks the cumulative European Union funds absorbed by every locality in Romania between 2016 and 2025, based on official local budget execution reports published by the Ministry of Development, Public Works and Administration [http://www.dpfbl.mdrap.ro/sit_ven_si_chelt_uat.html]. All figures represent actual payments made rather than initial budget allocations, and every locality is linked to its county (NUTS 3) and development region (NUTS 2) to support broader regional comparisons. Unlike earlier versions of the EU FAR database, which covered only the 2014&ndash;2020 EU funding cycle, this release brings together all external EU funding streams. The main totals (Total_EF_2016_2025_INHAB and Total_EF_2016_2025) combine traditional non-reimbursable EU funds (budgetary codes 56 and 58) with both grant and loan financing from the National Recovery and Resilience Plan (NRRP, codes 60 and 61). To allow direct comparisons with previous versions of the database, separate indicators covering only the 2014&ndash;2020 programming period are also included (SUM_EU_2016_2025_INHAB and SUM_EU_2016_2025), alongside standalone series for NRRP grants and loans. To make figures compar",
+  "doi": "10.5281/zenodo.24858470",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Rbbt-Workflows/ExTRI2: ExTRI2 v2.0.0 – revised manuscript release",
+  "url": "https://zenodo.org/records/25024825",
+  "published": "2026-12-10",
+  "authors": [
+   "Fabrega, Nuria",
+   "Miguel Vazquez"
+  ],
+  "summary": "Software release associated with the revised ExTRI2 manuscript. Changes since v1.0.0: comparison of ExTRI2 with the curated resources, revision figures, Supplementary Excel files, and the KnockTF benchmark scripts (analysis/knocktf_benchmark).",
+  "doi": "10.5281/zenodo.25024825",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 6,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Machine-Checked Closed-Form Renewal Proof of h(N) <= sqrt(N) + (2*sqrt(2)/3) N^(1/4) + 1 in Lean 4, the Universal Renewal Barrier (Psi = 0), and Cyclic Anti-Hyperuniformity",
+  "url": "https://zenodo.org/records/25064340",
+  "published": "2026-12-10",
+  "authors": [
+   "Dagli, Daghan",
+   "Dagli, Volkan",
+   "Dagli, Zerrin"
+  ],
+  "summary": "Version 1.0.0 (Initial Public CERN Zenodo Preprint and Formal Proof Release). Let h(N) denote the maximum cardinality of a Sidon set ( B 2 [1] set) in {1, ..., N }. Recent upper bounds of the form h(N) &le; &radic;N + c N 1/4 + O(1) , including the 8-component ( R = 8 ) vector-valued smoothing of Hou and Zhao ( arXiv:2607.01169 , 0.94349259...), the explicit bounds of Carter, O'Bryant, and Tao ( arXiv:2610.36207 , 0.94304 for k &ge; 483 ; 0.945 generally), and informal multi-channel blog certificates (0.942809522 and &lt; 0.942809069680 using R = 2048 channels), all remain strictly above c* = 2&radic;2/3 = 0.94280904158... . We close this entire smoothing regime inside Lean 4 without lookup tables, floating-point arithmetic, or complex analysis, and formalize the exact analytical and structural barriers governing any further improvement. Key Formal and Analytical Results Zero-Table Exact Renewal Proof in Lean 4 ( Erdos30_Exact_Renewal_2sqrt2_Over_3.lean , 2,242 lines, 34 theorems/lemmas, 0 sorry ): Defining a closed-form discrete dual renewal sequence &lambda; K (j) and primal weight &phi; K (j) with growing resolution K(N) = &lfloor;N 3/16 &rfloor; eliminates both +&epsilon; N 1/4",
+  "doi": "10.5281/zenodo.25064340",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "mathematical-discovery": 3,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Semantic Ethical Glass Box",
+  "url": "https://zenodo.org/records/25067731",
+  "published": "2026-12-10",
+  "authors": [
+   "Benítez Santana, Jose Luis",
+   "Carrera, Álvaro",
+   "Muñoz, Sergio",
+   "Araque, Oscar",
+   "Iglesias Fernandez, Carlos Angel"
+  ],
+  "summary": "Major release: authentication is reworked and two changes break existing deployments. AUTH_MODE is now required, and AUTH_MODE=local verifies tokens signed offline with a private key instead of HS256 tokens signed with SECRET_KEY . A deployment upgraded without changing its environment file does not start. Read &quot;Upgrading from 1.3.1&quot; below before pulling the new images. The release also adds AUTH_MODE=oidc for an external OIDC provider such as EGI Check-in, client-credentials tokens in semantic_log_generator , ordered SPARQL JSON results from GET /query , a worked example in the documentation, and dependency security fixes. Changed Breaking: AUTH_MODE ( none , local or oidc ) is now required. An empty or unset SECRET_KEY no longer turns authentication off by itself, so a missing variable can no longer open the API by accident (#53). To keep the previous no-auth behavior for demos set AUTH_MODE=none . The backend refuses to start when AUTH_MODE is unset or invalid, or when its mode lacks the settings it needs. Both compose files pass AUTH_MODE and fail early when it is missing. Documented that in oidc mode signing in is not access: only members of the groups in OIDC_ROLE_M",
+  "doi": "10.5281/zenodo.25067731",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 17,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Directed squares and vanishing recorded coefficients in perfect Cayley graphs",
+  "url": "https://zenodo.org/records/25067334",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "A directed Cayley graph can contain simple directed squares while the square coefficient recorded by a particular implementation is zero. An explicit family of perfect groups makes the distinction exact: each vertex roots two directed squares, the printed formula gives \\(-1/5\\), and the pinned software gives \\(0\\). This is a precise test of the proposed square behaviour in Barket et al., Conjecture 4.1 and Eq. (4.7) , under minimum-size, loopless, inverse-free generation. The paper leaves its additional generator restrictions unspecified; the result concerns the defined class here. A minimum generating pair with two directed squares Take any prime \\(p\\ge11\\), choose a generator \\(z\\) of the multiplicative group \\(\\mathbb F_p^\\times\\), and put \\(r=-(z+z^{-1})\\). In \\(G=\\mathrm{PSL}_2(\\mathbb F_p)\\), where a bar identifies determinant-one matrices differing by a sign, set \\[ U_r=\\begin{pmatrix}1&amp;r\\\\0&amp;1\\end{pmatrix},\\qquad J=\\begin{pmatrix}0&amp;-1\\\\1&amp;0\\end{pmatrix},\\qquad a=\\overline{U_r},\\quad b=\\overline{U_r^{-1}J}. \\] The orders of \\(a,b,ab\\) are respectively \\(p,(p-1)/2,2\\). The pair generates the nonabelian perfect group \\(G\\), so two is the minimum generator cardina",
+  "doi": "10.5281/zenodo.25067334",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "H5Nx_Hotspots: Predicting H5Nx Hotspots in the USA Using Species Distribution Modeling",
+  "url": "https://zenodo.org/records/25065983",
+  "published": "2026-12-10",
+  "authors": [
+   "Kong, Jude",
+   "Zhou, Xuerong",
+   "Movahedi Nia, Zahra",
+   "Bragazzi, Nicola",
+   "Gizo, Itlala",
+   "Gillies, Murray",
+   "Gardner, Emma",
+   "Leung, Doris"
+  ],
+  "summary": "In this repository code and data for building a prediction model for Avian Influenza in the USA is implemented. Three datasets are used for this purpose: Avian influenza case counts: This dataset which is available from Empres-i includes geocoordinates of avian influenza cases of wild and domestic birds along with their observation date. This dataset has been collected from 2004-01-01 to 2024-12-31. Poultry locations in the USA as of 2024: This dataset was collected from US Department of Agriculture (USDA) , and includes geocoordinates of poultry facilities in America, as of 2024. Climate and environmental factors: This data is available from WorldClim . It includes 19 climate factors which were collected from 1970 to 2000. These files are in .tif format and can be converted to .csv format using the \"tif2csv.py\" file in this repository. After removing multicollinearity from the datasets, 10 factors were retained for predicting avian influenza hotspots in the USA using 2 species distribution modeling methods: Logistic Regressoin (LR) Random Forest Classifier (RF) The H5Nx cases collected from Empres-i were treated as the presence data. However, the small volume of the case count dat",
+  "doi": "10.5281/zenodo.25065983",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Expert-labeled behavior of groups of 24 Drosophila melanogaster: videos, FlyTracker trajectories, behavior labels and egocentric video crops",
+  "url": "https://zenodo.org/records/25065823",
+  "published": "2026-12-10",
+  "authors": [
+   "Petrović, Milan",
+   "Kraljić, Damjan"
+  ],
+  "summary": "This dataset contains 14 top-view video recordings of groups of 24 male Drosophila melanogaster in a circular arena (84 mm diameter), together with FlyTracker trajectories, per-frame behavior predictions, expert-labeled behavior bouts and egocentric video crops of every labeled bout. Recordings: 20 min each (28,800 frames at 24 fps, 2012 &times; 1518 px, about 11.7 px/mm), H.264. Three experimental groups: young (3&ndash;5 days), old (8&ndash;10 days) and socially isolated flies. Eleven recordings were used to develop our classifier; three (one per group) were held out and never seen during development. For every recording: - Video (H.264). - FlyTracker trajectories of all 24 flies: body centre, orientation, body-ellipse axes, wing tips and leg tips, per frame. - Per-frame predictions of our classifier (Model A, version A_v13) for 16 behaviors: backup, body_turn, chase, crabwalk2, crabwalk3, jump, pivot_center, pivot_tail, righting, stop, touch, walk, wing_extension, wing_flick, wing_grooming, other_grooming. Expert labels: 4,899 behavior bouts (4,334 true, 565 false) from all review rounds: - earlier rounds, in which bouts predicted by the published Fly Bowl JAABA classifiers (Rob",
+  "doi": "10.5281/zenodo.25065823",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Spatial Transcriptomics of Immune Checkpoint Inhibitors Myocarditis",
+  "url": "https://zenodo.org/records/25066163",
+  "published": "2026-12-10",
+  "authors": [
+   "Abushukair, Hassan",
+   "Johnson, Douglas B.",
+   "Naqash, Abdul Rafeh",
+   "Oh, Tae Gyu"
+  ],
+  "summary": "This dataset contains raw Xenium spatial transcriptomic output from patients with Triple M Overlap Syndrome (TMOS), defined as the concurrent occurrence of immune checkpoint inhibitor (ICI)-associated myocarditis, myositis, and myasthenia gravis. Profiling was performed using the 10x Genomics Xenium platform on formalin-fixed paraffin-embedded (FFPE) tissue sections from patients with TMOS.",
+  "doi": "10.5281/zenodo.25066163",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 3,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Layer-Wise Conformal Residual Monitoring for OT Attacks in DER Distribution Management Systems: code (version 1.0.0)",
+  "url": "https://zenodo.org/records/25066015",
+  "published": "2026-12-10",
+  "authors": [
+   "Tadese, Yared Brhane",
+   "Chamana, Manohar",
+   "Adeyanju, Olatunji",
+   "Bayne, Stephen"
+  ],
+  "summary": "Code for the manuscript \"Layer-Wise Conformal Residual Monitoring for Explainable OT Attack Detection, Attack-Vector Attribution, and Asset Localization in DER Distribution Management Systems\" (Y. B. Tadese, O. Adeyanju, M. Chamana, S. B. Bayne; submitted to IEEE Access, 2026). The software implements a label-free monitor for operational-technology attacks on distribution management systems that dispatch photovoltaic and battery storage over Modbus/TCP and MQTT. It builds three layers of consistency residuals from operator knowledge: physical (meter identities, substation power balance, battery energy balance), context (PV and load profiles, price plausibility), and network (conformance of OT traffic to the asset inventory). Each layer is calibrated separately with split-conformal p-values, and every confirmed alarm reports its evidence layer, the implicated attack vector, and one asset candidate. One script (run_all.sh) reproduces every number, table and figure of the manuscript and its supplementary material from the raw public datasets: a scenario-held-out evaluation on Data4Cyber with supervised, unsupervised and rule baselines, layer ablations, attack-vector attribution at fam",
+  "doi": "10.5281/zenodo.25066015",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication Material for \"Sequence-based conceptualization and measurement of three dimensions of routine with time-use data\" (code and synthetic dataset)",
+  "url": "https://zenodo.org/records/25065683",
+  "published": "2026-12-10",
+  "authors": [
+   "Siglreitmaier, Miriam",
+   "Cornwell, Benjamin"
+  ],
+  "summary": "This material allows to reproduce the general outputs of our paper SEQUENCE-BASED CONCEPTUALIZATION AND MEASUREMENT OF THREE DIMENSIONS OF ROUTINE WITH TIME-USE DATA by Cornwell, B. &amp; Siglreitmaier, M. in the Journal of Time Use&nbsp;Research, Vol. 21 No.1 Please not that we created a synthetic dataset which resembles the structure of the original data. Therefore, the exact numbers of the outputs are not meaningful. The original results of this paper are based on German Time Use Data which can be accessed through the German Statistical Office&nbsp;(Statistisches Bundesamt): ***** German Time Use Survey 2022 (*Erhebung zur Zeitverwendung 2022*, ZVE 2022), Scientific Use File, provided by the Research Data Centre (RDC; *Forschungsdatenzentrum*, FDZ) of the Federal Statistical Office and the Statistical Offices of the Federal States, DOI: 10.21242/63911.2022.00.00.3.1.1.",
+  "doi": "10.5281/zenodo.25065683",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Hotel dataset",
+  "url": "https://zenodo.org/records/25065909",
+  "published": "2026-12-10",
+  "authors": [
+   "seval, Doğan Kayakus"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25065909",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Search, screening, selection, and evidence data for \"Federated Learning for Multi-Cancer and Multimodal Oncology: A Survey and Research Agenda\"",
+  "url": "https://zenodo.org/records/25065290",
+  "published": "2026-12-10",
+  "authors": [
+   "Martín Fuentes, Jesús",
+   "Pérez-Delgado, María-Luisa",
+   "Román-Gallego, Jesús-Ángel"
+  ],
+  "summary": "This dataset documents the systematic literature search and selection of the survey \"Federated Learning for Multi-Cancer and Multimodal Oncology: A Survey and Research Agenda\" (submitted to Artificial Intelligence Review), so that every step from the database queries to the classification of the included studies can be checked and reproduced. The files are the Online Resources 1, 2, and 3 of the article. - Online Resource 1: complete query strings for Scopus, PubMed, and IEEE Xplore, validation of the search strategy, quality appraisal anchors (items C1&ndash;C8), and an extended description of the methods. - Online Resource 2: search log and query definitions, deduplication, screening in ASReview LAB (1,555 of 2,788 records screened), full-text assessment of 434 records, and the bibliography (references.bib). The README.txt inside the archive describes every file and column. - Online Resource 3: evidence matrix of the 336 included primary studies, with full references, classification on five dimensions (multi-cancer scope, multimodal data, missing modalities, architecture heterogeneity, low-resource settings), nature of the clients, external validation, and quality. The files expo",
+  "doi": "10.5281/zenodo.25065290",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "IMTVault",
+  "url": "https://zenodo.org/records/25065793",
+  "published": "2026-12-10",
+  "authors": [
+   "Sebastian Nordhoff",
+   "Robert Forkel"
+  ],
+  "summary": "Cite the source of the dataset as: Krämer, Thomas, and Sebastian Nordhoff. 2022. &quot;IMTVault: Extracting and Enriching Low-resource Language Interlinear Glossed Text from Grammatical Descriptions and Typological Survey Articles: Proceedings of The 8th Workshop on Linked Data in Linguistics within the 13th Language Resources and Evaluation Conference.&quot; 13th Language Resources and Evaluation Conference lREC 2022, LREC 2022, Marseille, 24.06.2022.",
+  "doi": "10.5281/zenodo.25065793",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 238,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Brazilian hourly weather gridded data (BR-HWGD)",
+  "url": "https://zenodo.org/records/20608367",
+  "published": "2026-12-10",
+  "authors": [
+   "Xavier, Alexandre Candido",
+   "DOS SANTOS SOUZA, GABRIEL"
+  ],
+  "summary": "Description The Brazilian Hourly Weather Gridded Data (BR-HWGD) provides hourly gridded meteorological data for Brazil covering the period from January 1, 2017, to December 31, 2025. The dataset includes the following meteorological variables:&nbsp;Maximum air temperature ( Tmax, &deg;C); Tmin: Minimum air temperature ( Tmin, &deg;C); Rs: Solar radiation ( Rs, MJ m⁻&sup2;); u2: Wind speed at 2 m height ( u2, m s⁻&sup1;); RH: Relative humidity ( RH, %); ETo: Reference evapotranspiration ( ETo, mm). The dataset was developed using hourly observations exclusively from automatic weather stations operated by the Brazilian National Institute of Meteorology ( Instituto Nacional de Meteorologia &ndash; INMET). A total of 648 meteorological stations distributed across Brazil were used as the source of observational data. Methodology The methodology adopted to generate the Brazilian Hourly Weather Gridded Data (BR-HWGD) follows the approach described by Xavier et al. (2022), with adaptations for hourly temporal resolution. The methodology involves quality control of meteorological observations, spatial interpolation, and cross-validation procedures to evaluate interpolation performance (avai",
+  "doi": "10.5281/zenodo.20608367",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Missing at Deployment: per-run results and per-flow predictions for missing flow features in IoT intrusion detection",
+  "url": "https://zenodo.org/records/25056858",
+  "published": "2026-12-10",
+  "authors": [
+   "Amraoui, Noureddine"
+  ],
+  "summary": "Per-run results and per-flow predictions for the paper \"Missing at Deployment: A Leakage-Aware Evaluation of Missing Flow Features and Recovery Strategies for Intrusion Detection in IoT Networks\" (N. Amraoui, submitted to Computer Networks ). The study measures how missing flow features affect flow-based intrusion detectors in deployment, and which recovery strategies preserve detection. It covers four public datasets with flow timestamps: TON_IoT, UNSW-NB15, CIC IoT-DIAD 2024, and Edge-IIoTset rebuilt as Zeek flows from its packet captures. All four use a per-class chronological split and a leakage audit. Missing values are injected by six mechanisms: MCAR, MNAR, visible or silent loss of a log group, bursts, permanent feature loss, and suppression by the attacker. Recovery strategies range from simple imputation and missing-value indicators to KNN, MICE, MissForest and a denoising autoencoder, with five classifiers. nids_missing_at_deployment_results.zip The result files of all 130,574 experimental runs, plus 33 check runs for Supplementary Tables S25 and S30: one folder per dataset ( toniot/ , unswnb15/ , cic_iot_diad24/ , edgeiiot/ ) and one sub-folder per experiment, each with",
+  "doi": "10.5281/zenodo.25056858",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

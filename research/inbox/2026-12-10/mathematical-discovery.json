@@ -1,0 +1,558 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Two substitutions on three letters that refute two S-adic Pisot conjectures",
+  "url": "https://zenodo.org/records/25068130",
+  "published": "2026-12-10",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Unrefereed research candidate. A rectangle inside one Rauzy subtile, and torus fibres that are not points. Context. A substitution rewrites each letter as a word; applying a sequence of substitutions builds long words whose letter counts are governed by products of integer matrices. Two published conjectures, Conjecture 3.5 of Berthé, Steiner and Thuswaldner (Annales de l'Institut Fourier, 2019) and Conjecture 18.1 of Arnoux, Berthé, Minervino, Steiner and Thuswaldner (arXiv 2508.16441), predict that under balance or contraction hypotheses on these matrices the symbolic system is a torus rotation in disguise and its Rauzy fractal tiles the plane. An earlier Evidence Press release (DOI 10.5281/zenodo.25058668) refuted both with infinitely many substitutions on two letters and left open whether finitely many substitutions on three or more letters suffice. Results. (1) Theorem A (tiling fails). Two fixed substitutions d and e on three letters have incidence matrices D = U^2 and E = (U - I)^6 U^-2 for one symmetric integer matrix U, so they commute. With runs of 60*8^j copies of d and 100*8^j copies of e (and short prefix copies for recurrence), every hypothesis of both conjectures hol",
+  "doi": "10.5281/zenodo.25068130",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exact polynomiality and disproof of Readdy's conjecture on the Hilbert series of the moduli space Mbar(0,n)",
+  "url": "https://zenodo.org/records/25068635",
+  "published": "2026-12-10",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "Let f_j(x) = sum_{i &gt;= 0} alpha_{i,j} x^{i+2}/(i+2)! (j &gt;= 0) be the diagonal exponential generating functions of the graded Hilbert series sum_{i+j=n} alpha_{i,j} t^i of H^*(Mbar_{0,n+3}). Margaret A. Readdy (Advances in Applied Mathematics 47(3), 2011, 575-588) proved that each f_j(x) is an exponential polynomial, evaluated [x^{2s-k} e^{tx}] f_{s+t-1}(x) for k in {0, 1}, and conjectured (Conjecture 4.1) that for every k &gt;= 0 and s, t &gt;= k, dividing by (-1)^s t^{2s+2t-2k-2} / (2^{s-k} (s-k)! (t-k)!) yields a degree-k polynomial Q_k(s, t) in Q[s, t]. We establish both an exact positive replacement theorem for all k &gt;= 0 and a complete disproof of Conjecture 4.1 for all k &gt;= 2. Rewriting Readdy&#x27;s integral identity as the quasilinear partial differential equation (1 - u G(x, u)) G_x(x, u) = x + (1 + u) G(x, u) gives W(x, u)^u - u^2 W(x, u) = (1 - u)(1 + u + u x) for W(x, u) = 1 + x + G(x, u), which we invert explicitly via Lagrange inversion. Defect grading proves that under the unshifted denominator 2^s s! t!, the coefficient R_k(s, t) in Q[s, t] has exact total degree 3k, top homogeneous part (1/k!) ((2/3) s t (5s + 9t))^k, and exact divisibility s^{falling c",
+  "doi": "10.5281/zenodo.25068635",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Signed real moments of Hadamard products of projections",
+  "url": "https://zenodo.org/records/25068360",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Signed real moments of Hadamard products of projections For equal-rank real orthogonal projections in dimensions at most three, the entrywise product \\(A=(PQ)\\circ(QP)\\) can have a negative eigenvalue, yet every signed positive real spectral moment is nonnegative. The reason is a stronger structural fact: in the only nontrivial case there is at most one negative direction, and a positive eigenvalue dominates it. The integer-power question in MathOverflow 509493 is already settled by the pinned public Lean development ; the present note gives an elementary structural proof and its signed-real-power and equality consequences. Here \\(P^T=P=P^2\\), \\(Q^T=Q=Q^2\\), and the ranks agree. The product \\(\\circ\\) multiplies corresponding matrix entries in the chosen coordinate basis. The real symmetric matrix \\(A\\) has real eigenvalues \\(\\lambda_j\\). Define \\[ S_p(A)=\\sum_j\\operatorname{sgn}(\\lambda_j)|\\lambda_j|^p,\\qquad p&gt;0, \\] with zero eigenvalues contributing zero. Then \\(S_p(A)\\ge0\\) for \\(d\\le3\\). This is a signed spectral expression, not a choice of complex fractional powers for negative eigenvalues. Odd integer trace powers are included; even integer trace powers are nonnegative sep",
+  "doi": "10.5281/zenodo.25068360",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A uniform half-lattice local limit for balanced dice margins",
+  "url": "https://zenodo.org/records/25068355",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "A uniform half-lattice local limit for balanced dice margins For both standard balanced-dice models, the probability of every signed pair margin is approximated by the limiting density with a uniform absolute error \\(o(n^{-1})\\). This includes margins escaping every bounded rescaled interval. The formula is stated without proof in Sah–Sawhney, the remark following Theorem 1.8 ; the result supplies that full proof using the source's quantitative Fourier estimates. Take two independent \\(n\\)-face dice with labels in \\(\\{1,\\ldots,n\\}\\) and total face sum \\(n(n+1)/2\\). Sample uniformly either from all balanced multisets or from all balanced ordered sequences, as specified below. Let \\(M_n\\) be the number of wins plus half the face ties, minus \\(n^2/2\\). Then \\(M_n\\in\\tfrac12\\mathbb Z\\). Set \\(c=1/2\\) for uniformly sampled balanced multisets and \\(c=1\\) for balanced sequences, and let \\(f\\) be the continuous density of the limiting scaled margin \\(H_{12}\\). The conclusion is \\[ \\sup_{x\\in\\frac12\\mathbb Z} \\left|n\\,\\mathbb P(M_n=x)-\\frac c2 f(cx/n)\\right|\\longrightarrow0. \\] The error is absolute; no uniform relative approximation in vanishing tails is asserted. Condition on the second d",
+  "doi": "10.5281/zenodo.25068355",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Machine-Checked Closed-Form Renewal Proof of h(N) <= sqrt(N) + (2*sqrt(2)/3) N^(1/4) + 1 in Lean 4, the Universal Renewal Barrier (Psi = 0), and Cyclic Anti-Hyperuniformity",
+  "url": "https://zenodo.org/records/25064340",
+  "published": "2026-12-10",
+  "authors": [
+   "Dagli, Daghan",
+   "Dagli, Volkan",
+   "Dagli, Zerrin"
+  ],
+  "summary": "Version 1.0.0 (Initial Public CERN Zenodo Preprint and Formal Proof Release). Let h(N) denote the maximum cardinality of a Sidon set ( B 2 [1] set) in {1, ..., N }. Recent upper bounds of the form h(N) &le; &radic;N + c N 1/4 + O(1) , including the 8-component ( R = 8 ) vector-valued smoothing of Hou and Zhao ( arXiv:2607.01169 , 0.94349259...), the explicit bounds of Carter, O'Bryant, and Tao ( arXiv:2610.36207 , 0.94304 for k &ge; 483 ; 0.945 generally), and informal multi-channel blog certificates (0.942809522 and &lt; 0.942809069680 using R = 2048 channels), all remain strictly above c* = 2&radic;2/3 = 0.94280904158... . We close this entire smoothing regime inside Lean 4 without lookup tables, floating-point arithmetic, or complex analysis, and formalize the exact analytical and structural barriers governing any further improvement. Key Formal and Analytical Results Zero-Table Exact Renewal Proof in Lean 4 ( Erdos30_Exact_Renewal_2sqrt2_Over_3.lean , 2,242 lines, 34 theorems/lemmas, 0 sorry ): Defining a closed-form discrete dual renewal sequence &lambda; K (j) and primal weight &phi; K (j) with growing resolution K(N) = &lfloor;N 3/16 &rfloor; eliminates both +&epsilon; N 1/4",
+  "doi": "10.5281/zenodo.25064340",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "mathematical-discovery": 3,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Duality and high-dimensional inequivalence of twisted linearized Reed–Solomon codes over arbitrary norm sets",
+  "url": "https://zenodo.org/records/25068869",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "New in version 1.1. This version computes the embedded idealiser for every left/right multiplication mask of the three evaluation families and classifies additive square-block MSRD codes with two maximum idealisers using Hamming MDS subspaces, determinant tests and an explicit strong-equivalence action. Duality and high-dimensional inequivalence of twisted linearized Reed–Solomon codes over arbitrary norm sets Santonastaso and Zullo asked whether the three high-dimensional inequivalences in Theorem 5.20 persist when the evaluation norms no longer form cyclic subgroups. The answer is affirmative for all three comparisons in the printed range \\(tm/2+1\\le k\\le tm-3\\). Use a common base field \\(F=\\mathbb F_q\\), a common extension \\(K=\\mathbb F_{q^m}\\), and \\(t\\) square \\(m\\times m\\) blocks with \\(m\\ge2\\). Each code may use its own set \\(\\Lambda\\) of \\(t\\) distinct nonzero norms in \\(F\\) and its own generator of \\(\\operatorname{Gal}(K/F)\\). The twisted families retain their admissibility conditions below. Strong equivalence is the relation of §3.1, given by block permutation and maps \\(X\\mapsto AX^\\rho B\\) with invertible factors and a field automorphism \\(\\rho\\) that may vary across bl",
+  "doi": "10.5281/zenodo.25068869",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 15,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Zeros of the fractional Schrödinger terminal determinant",
+  "url": "https://zenodo.org/records/25068219",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "New in version 1.1. This version adds a uniform one-pole estimate for fractional orders below one and explains its relation to the loss of a single initial amplitude. Zeros of the fractional Schrödinger terminal determinant A fractional Schrödinger evolution can lose information at a terminal time even on a single spatial eigenmode. Two different zero mechanisms occur when the order approaches one from below and when it approaches two from below. The upper-order determinant result is retained from *Zeros of the fractional Schrödinger terminal determinant*, Theorem 1 and Corollary 2 ; the lower-order analysis adds a uniform one-pole expansion and puts the two modal failures in a common framework. Define the Mittag–Leffler function \\[ E_{a,\\beta}(z)=\\sum_{j=0}^{\\infty}\\frac{z^j}{\\Gamma(aj+\\beta)}, \\] where \\(\\Gamma\\) is the gamma function. Set \\(w(a)=e^{-i\\pi a/2}\\) and, for \\(1&lt;a&lt;2\\), \\[ \\psi_a(t)=E_{a,1}(w(a)t)^2- w(a)t\\,E_{a,2}(w(a)t)E_{a,a}(w(a)t). \\] The two claims below each give a separate sequence of real pairs \\((a_m,t_m)\\), one for every sufficiently large integer \\(m\\). With \\(R_m=(2m+1)\\pi\\) and \\(r_m=t_m^{1/a_m}\\), their exact zero conditions are Order range Zero c",
+  "doi": "10.5281/zenodo.25068219",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 11,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A polynomial triangle-factor algorithm under the exact Li–Zhang degree sequence",
+  "url": "https://zenodo.org/records/25068351",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "A polynomial triangle-factor algorithm under the exact Li–Zhang degree sequence A deterministic algorithm constructs a triangle factor under precisely the degree-sequence condition of Li–Zhang, Theorem 1.8 and the algorithmic question in §5 . For a simple graph on \\(n=3m\\) vertices with degrees ordered nondecreasingly \\[ d_i\\ge m+i\\quad(1\\le i&lt;m),\\qquad d_{m+1}\\ge2m, \\] the algorithm uses \\(O(n^9)\\) elementary operations in an adjacency-matrix representation. It works for every \\(m\\ge1\\), with no extra degree slack, pseudorandomness, or oracle for an optimal triangle tiling. The outer reduction starts with an arbitrary triangle factor of \\(K_n\\) and deletes, in a fixed order, the edges absent from the input. Every intermediate graph contains the input and therefore retains its ordered degree lower bounds. Deleting an edge outside the current factor needs no action. Deleting a factor edge leaves \\(m-1\\) disjoint triangles and three uncovered vertices; the inner algorithm repairs this near-factor. The case \\(m=1\\) is immediate from the degree promise. Write \\(U\\) for the uncovered triple, \\(D=\\{v:d(v)&lt;2m\\}\\) for low vertices, and \\(H=V\\setminus D\\). The promise gives \\(|D|\\le m",
+  "doi": "10.5281/zenodo.25068351",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linear full-configuration mixing for the driven stochastic sandpile on complete graphs",
+  "url": "https://zenodo.org/records/25068348",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Linear full-configuration mixing for the driven stochastic sandpile on complete graphs The threshold-two driven stochastic sandpile on a complete graph with \\(n\\) nonsink vertices and one sink mixes in order \\(n\\) additions, in worst-start total variation for the entire stable configuration. For every fixed \\(0&lt;\\varepsilon&lt;1\\), \\[ \\frac n2-O_\\varepsilon(\\sqrt n) \\le t_{\\rm mix}^{(n)}(\\varepsilon) \\le n+\\frac54\\log n+O_\\varepsilon(\\sqrt{\\log n}). \\] Both the loopless and the self-neighbor jump conventions are covered. Each drive chooses an arrival site uniformly including the sink, whose choice produces a hold, then stabilizes completely. Each of the two particles in a toppling independently samples a neighbor. The result answers the complete-graph branch of Campailla–Kaiser–Sava-Huss–Überbacher, §5 . The proof evaluates the elapsed-time costs of the established half-toppling representation. A half-toppling sends one particle using the next instruction of an independent stack; it is legal with at least two particles, or with one particle and odd departure parity. A self-jump consumes an instruction and changes parity. Let \\(P\\) be the physical chain, \\(Q\\) the sign chain that ",
+  "doi": "10.5281/zenodo.25068348",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Atomic partitions explain all coefficients of a complete-graph loop-connectivity ratio",
+  "url": "https://zenodo.org/records/25068344",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Atomic partitions explain all coefficients of a complete-graph loop-connectivity ratio All coefficients in the finite-cluster connectivity expansion of Le Jan, Remark 3.2 follow from a precise transform of atomic set partitions. The transform also gives a direct nonnegative integer interpretation. The probability coefficients are not the entries of OEIS A087903 without transformation. Consider the ordinary loop ensemble on the complete graph with \\(n\\) vertices, killing \\(\\kappa=1\\) and intensity \\(\\alpha=1\\). For a fixed set of \\(d\\ge2\\) vertices, with \\(n\\ge d\\), write \\(x=1/(n+1)\\). In the source normalization, \\[ m_j(x)=\\frac1{1-jx},\\qquad F(x,t)=\\sum_{j\\ge0}m_j(x)\\frac{t^j}{j!}, \\qquad c_j(x)=j![t^j]\\log F(x,t). \\] The requested internal connectedness ratio is \\(c_d/m_d\\). These are formal power series; no positive-\\(t\\) moment-generating function is assumed. A partition of positions is atomic if no proper initial segment is a union of entire blocks. Let \\(T(r,j)\\) be the number of atomic partitions of \\(r\\) positions into \\(j\\) blocks, as in A087903, and set \\[ A(x,t)=xt+\\sum_{r\\ge2}\\sum_{j=1}^{r-1}T(r,j)x^r t^j. \\] Then, for every fixed \\(d\\ge2\\) and every \\(m\\ge0\\), \\[ \\box",
+  "doi": "10.5281/zenodo.25068344",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Directed squares and vanishing recorded coefficients in perfect Cayley graphs",
+  "url": "https://zenodo.org/records/25067334",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "A directed Cayley graph can contain simple directed squares while the square coefficient recorded by a particular implementation is zero. An explicit family of perfect groups makes the distinction exact: each vertex roots two directed squares, the printed formula gives \\(-1/5\\), and the pinned software gives \\(0\\). This is a precise test of the proposed square behaviour in Barket et al., Conjecture 4.1 and Eq. (4.7) , under minimum-size, loopless, inverse-free generation. The paper leaves its additional generator restrictions unspecified; the result concerns the defined class here. A minimum generating pair with two directed squares Take any prime \\(p\\ge11\\), choose a generator \\(z\\) of the multiplicative group \\(\\mathbb F_p^\\times\\), and put \\(r=-(z+z^{-1})\\). In \\(G=\\mathrm{PSL}_2(\\mathbb F_p)\\), where a bar identifies determinant-one matrices differing by a sign, set \\[ U_r=\\begin{pmatrix}1&amp;r\\\\0&amp;1\\end{pmatrix},\\qquad J=\\begin{pmatrix}0&amp;-1\\\\1&amp;0\\end{pmatrix},\\qquad a=\\overline{U_r},\\quad b=\\overline{U_r^{-1}J}. \\] The orders of \\(a,b,ab\\) are respectively \\(p,(p-1)/2,2\\). The pair generates the nonabelian perfect group \\(G\\), so two is the minimum generator cardina",
+  "doi": "10.5281/zenodo.25067334",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "On a conjecture of Pach-Spencer-Tóth for graph crossing numbers",
+  "url": "https://doi.org/10.1016/j.comgeo.2026.102288",
+  "published": "2027-07",
+  "authors": [
+   "Kaizhe Chen",
+   "Jie Ma"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.comgeo.2026.102288",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "servantofares/Leanstral-1.5-119B-A6B-GGUF",
+  "url": "https://huggingface.co/servantofares/Leanstral-1.5-119B-A6B-GGUF",
+  "published": "2026-07-14",
+  "authors": [
+   "servantofares"
+  ],
+  "summary": "model · - · indirme 543 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 543,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FAVA: Functional Atlas of Visual Areas dataset",
+  "url": "https://zenodo.org/records/24996416",
+  "published": "2026-12-09",
+  "authors": [
+   "Chang, Kelly",
+   "Benson, Noah"
+  ],
+  "summary": "The Functional Atlas of Visual Areas (FAVA) dataset is a standardized compilation of retinotopy data from seven publicly available datasets (N = 325 participants). We provide a companion library, favakit , to work with the dataset. Access The dataset is available on request. Please state in your request that you agree to the HCP Open Access Data Use Terms and the NSD Terms and Conditions . Datasets Please cite the original dataset(s) you use: CHN Retinotopy Chang, K., Fine, I., &amp; Boynton, G. M. (2025). Improving the reliability and accuracy of population receptive field measures using a logarithmically warped stimulus. Journal of Vision , 25 (1), 5&ndash;18. https://doi.org/10.1167/jov.25.1.5 OpenNeuro:&nbsp; https://doi.org/10.18112/openneuro.ds004698.v3.0.1 HCP 7T Retinotopy Benson, N. C., Jamison, K. W., Arcaro, M. J., Vu, A. T., Glasser, M. F., Coalson, T. S., Van Essen, D. C., Yacoub, E., Ugurbil, K., Winawer, J., &amp; Kay, K. (2018). The Human Connectome Project 7 Tesla retinotopy dataset: Description and population receptive field analysis. Journal of Vision , 18 (13), 23. https://doi.org/10.1167/18.13.23 OSF:&nbsp; https://doi.org/10.17605/OSF.IO/BW9EC Use is subject t",
+  "doi": "10.5281/zenodo.24996416",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "headroomlabs/LeanQwen-35B-A3B-GGUF",
+  "url": "https://huggingface.co/headroomlabs/LeanQwen-35B-A3B-GGUF",
+  "published": "2026-12-09",
+  "authors": [
+   "headroomlabs"
+  ],
+  "summary": "model · text-generation · indirme 2200 · beğeni 7 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 2200,
+   "likes": 7,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Uniqueness and forced congruence in fair trisections of thin triangles",
+  "url": "https://zenodo.org/records/25068790",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Equal area and equal perimeter do not guarantee that the three pieces of a convex partition can have different shapes. For every \\[ T_h=\\operatorname{conv}\\{(0,0),(1,h),(1,-h)\\},\\qquad 0&lt;h\\le 1/100, \\] there is exactly one partition into three compact convex pieces of equal area and equal full Euclidean perimeter, up to naming the pieces. Its two terminal pieces are reflections of one another. Thus a circular disk is not the only convex body that forbids three pairwise noncongruent fair pieces, answering Nandakumar's Question 2 . The same family also answers the Further question on a body with exactly one fair 3-fan . The conclusions concern all trisections into compact convex pieces with pairwise disjoint interiors and union equal to \\(T_h\\), including arrangements whose interface endpoints occur at vertices. Congruence allows reflections. The mechanism is a width constraint in a thin body: for a convex piece with horizontal width \\(w\\), its physical perimeter satisfies \\[ 2w\\le\\operatorname{per}\\le2w+4h. \\] Equal perimeters therefore force the three horizontal widths to differ by at most \\(2h\\). For a convex trisection of \\(T_h\\) into three positive-area pieces, the interfaces",
+  "doi": "10.5281/zenodo.25068790",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Small-volume density of the Palm Poisson--Voronoi cell",
+  "url": "https://zenodo.org/records/25068221",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "New in version 1.1. This version adds an explicit facet-count cutoff with quantitative error bounds for the volume distribution, weighted density and omitted moments. Small-volume density of the Palm Poisson–Voronoi cell For a typical Poisson–Voronoi cell, very small volume does not force a small circumscribed radius: thin cells may retain many facets. The existing main results identify the leading small-volume density, prove the finiteness of its simplex coefficient, and show that a proposed higher-facet moment test can fail even though the density asymptotic remains valid. The appended truncation bounds quantify the omitted mass, density and moments for the same positive mixture. The cell, its mixture, and the simplex coefficient Fix an integer \\(d\\ge1\\) and a homogeneous Poisson intensity \\(\\lambda&gt;0\\). Under the nucleus Palm law, let \\(C_0\\) be the cell of the nucleus at the origin, \\(Y=\\lambda|C_0|\\), \\(K\\) its number of facets, and \\(p_{d,k}=\\Pr(K=k)\\). The flower of a bounded cell \\(P\\) is the union of the balls centred at its points \\(z\\), each with radius \\(|z|\\). Let \\(A_k\\) denote the cell-to-flower volume ratio under the conditional law \\(K=k\\). The scale–shape facto",
+  "doi": "10.5281/zenodo.25068221",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 15,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Witnessed up-steps: a uniform strict factor and the obstruction to limiting potentials",
+  "url": "https://zenodo.org/records/25068597",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "For unrestricted walks with unit signed steps, the original witness relation yields both a uniform bound below the factor two and a precise obstruction to passing from finite-memory certificates to a finite potential on every past. The first conclusion counts witnessed ascents against all descents. The second concerns a different score, restricted to witnesses within a fixed memory length, so the potential obstruction does not contradict the uniform bound. A uniform strict witness–descent factor In Problem 9.2 of Recamán's sequence at high altitude , Clément Chardine asks whether the number of witnessed up-steps can always be bounded by strictly less than twice the number of descents. The question applies to arbitrary finite walks with increments \\(\\pm1\\), not just plays of the Recamán window game. In a prefix of length \\(N\\), write \\(D_N\\) for the number of down-steps. An up-step from \\(u_t\\) counts once in \\(W_N\\) if some earlier time \\(s\\) satisfies the conditions in Definition 3.1 : \\[ u_t=u_s+1,\\qquad \\sum_{i=s}^{t-1}(u_i-u_s)=-1. \\] The answer is affirmative: \\(8W_N\\le 15D_N\\) for every finite walk, every prefix, and every initial height. No bound on witness length is needed.",
+  "doi": "10.5281/zenodo.25068597",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "All orthogonal equal-volume octasections of a regular tetrahedron",
+  "url": "https://zenodo.org/records/25068565",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "All orthogonal equal-volume octasections of a regular tetrahedron A fixed regular tetrahedron has exactly three unordered triples of unoriented mutually perpendicular affine planes that divide its uniform volume into eight equal parts. Every plane in such a triple passes through the centroid. Thus the three previously known centered octasections exhaust the affine problem posed in Musin's Section 4.4 . The count is made in the fixed tetrahedron: distinct triples related by its spatial symmetries remain distinct triples. Normalize the tetrahedron to \\[T=\\operatorname{conv}\\{(1,1,1),(1,-1,-1),(-1,1,-1),(-1,-1,1)\\}.\\] In physical Cartesian coordinates \\((X_1,X_2,X_3)\\), the three triples are \\[\\{X_1=0,\\ X_2-X_3=0,\\ X_2+X_3=0\\}\\] and its two cyclic coordinate permutations. The representative follows by substituting \\((x,y,z)=(\\sqrt2-1,0,0)\\) into the normal matrix below. Every full octasection bisects the tetrahedron along each individual plane. For a given nonzero normal, the volume distribution of its linear height is strictly increasing between the extreme heights, so the bisecting offset is its unique median. Consequently the three translation parameters are determined by the ortho",
+  "doi": "10.5281/zenodo.25068565",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exact cross and central strip insertion in wired sandpiles",
+  "url": "https://zenodo.org/records/25068563",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Repeating an integer toppling potential enlarges a wired square sandpile and produces a representative of the corresponding background class on the new grid. For the zero-class identity, inserting a single central row and column always gives the actual recurrent identity on the next odd square. The inserted arm heights are determined by the old potential; replacing them by the adjacent height minus one fails already from \\(18\\times18\\) to \\(19\\times19\\). For the recurrent representative of the all-ones class, that fixed decrement does work for every even starting size and every pair of inserted widths. These different outcomes are controlled by the same discrete normal slope, while recurrence requires a separate argument. The model is the ordinary nearest-neighbour square lattice with wired boundary: a toppling sends one grain in each of four directions, and grains leaving the rectangle go to the sink. Let \\[ L=4I-A, \\] where \\(A\\) is adjacency within the rectangle and potentials are zero outside. Integer configurations \\(c\\) and \\(b\\) are toppling equivalent when \\[ c-b=Lz\\qquad\\text{for an integer-valued vector }z. \\] This definition allows forced topplings and their reversals, i",
+  "doi": "10.5281/zenodo.25068563",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Collective reset of the sequential Maxwell-refrigerator output tape",
+  "url": "https://zenodo.org/records/25068511",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Collective reset of the sequential Maxwell-refrigerator output tape Temporal correlations strictly reduce the reversible reset work of the original sequential Maxwell-refrigerator, except on two precisely characterized iid loci. The full output law, a finite-block error certificate and an attainable released-tape protocol answer the classical collective-processing direction in Vijayakumar–Joseph–Park, §IV . The heat exchanges and contact clock remain those of the source model. The demon first undergoes hot relaxation and then the restricted cold transition \\(0d\\leftrightarrow1u\\), with iid incoming bits of probability \\(p\\). Let \\(0&lt;e&lt;h&lt;1/2\\) be the cold and hot equilibrium up probabilities. Define \\[ r=e^{-t_h/\\tau_h},\\ k=1-r,\\ s=1-e^{-t_c/\\tau_c},\\ u=se,\\ d=s(1-e),\\ A=(1-p)u,\\ B=pd,\\ c=A+B. \\] With rows ordered down/up, the hot matrix and the two cold output matrices are \\[ H=rI+k\\mathbf1(1-h,h),\\quad C_0=\\begin{pmatrix}(1-p)(1-u)&amp;0\\\\B&amp;1-p\\end{pmatrix}, \\quad C_1=\\begin{pmatrix}p&amp;A\\\\0&amp;p-B\\end{pmatrix}. \\] Let \\(D_i\\in\\{0,1\\}\\) record whether the demon is up after the \\(i\\)-th cold contact. Put \\(T_b=HC_b\\). If \\(w\\) is the stationary after-cold up probabi",
+  "doi": "10.5281/zenodo.25068511",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Local centered moments determine the early purity correction in reflection-supported ensembles",
+  "url": "https://zenodo.org/records/25068456",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Local centered moments determine the early purity correction in reflection-supported ensembles The apparent cancellation of two order-\\(N^2\\) terms in the early purity decay of Chirame–Burnell, §V.1 has an exact local explanation. For a fixed local generator, the net coefficient is the squared Hermitian part of its centered superoperator. It is only order \\(N\\), and it controls the actual deviation throughout a bounded \\(1/N\\) time window in the source's induced ensemble. Let the chain have \\(N\\) sites of fixed dimension \\(b\\ge2\\), total dimension \\(d=b^N\\), and reflection \\(R\\). Set \\[ P=(I+R)/2,\\quad m=\\operatorname{rank}P\\ge d/2,\\quad \\Pi(X)=PXP. \\] Choose a Haar pure state on \\(\\operatorname{ran}P\\otimes\\mathbb C^\\chi\\) and trace out the ancilla, where \\(\\chi\\) is fixed and finite. The initial density matrix has support in \\(\\operatorname{ran}P\\), but its full evolution need not remain there. Use the convention \\(\\mathcal L(X)=-i[H,X]+\\sum_a(2L_aXL_a^*-\\{L_a^*L_a,X\\})\\), where \\(H\\) is Hermitian and \\(\\{A,B\\}=AB+BA\\). Let \\(\\Phi_t=e^{t\\mathcal L}\\) and \\(p_\\rho(t)=\\operatorname{Tr}\\Phi_t(\\rho)^2\\). The Hamiltonian and jumps have uniformly bounded finite support, bounded norms a",
+  "doi": "10.5281/zenodo.25068456",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exact operator-class tests for polynomial Hankel products with rational radial weights",
+  "url": "https://zenodo.org/records/25068309",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Exact operator-class tests for polynomial Hankel products with rational radial weights A finite exact coefficient test classifies boundedness, compactness and every Schatten class of polynomial-symbol Hankel products for the weights \\(|z|^{2k}e^{-|z|^m}\\). It covers every \\(n\\ge2\\), real \\(k&gt;0\\), \\(m=2\\) or rational \\(m&gt;2\\), and complex polynomials \\(f,g\\) in \\(z,\\bar z\\), including the leading-symbol cancellation required by Bradík, Question 7.7 . On the original polynomial domain, the test computes \\(\\lambda\\in\\mathbb Q\\cup\\{-\\infty\\}\\) such that \\[ H_f^*H_g\\text{ is bounded}\\iff\\lambda\\le0,\\qquad \\text{compact}\\iff\\lambda&lt;0,\\qquad H_f^*H_g\\in S_p\\iff p\\lambda&lt;-n. \\] When \\(\\lambda=-\\infty\\), every \\(p&gt;0\\) is admitted. The finite critical Schatten exponent is excluded. The Hilbert space is the space of entire functions in \\(L^2(\\mathbb C^n,|z|^{2k}e^{-|z|^m}\\,dV)\\). If \\(P\\) is its orthogonal projection, then \\(H_f=(I-P)M_f\\) and \\(T_f=PM_f\\) on holomorphic polynomials, with \\(M_f\\) multiplication by \\(f\\). The class \\(S_p\\) means that the singular values have finite sum of their \\(p\\)-th powers. Put \\(t=2/m\\), \\(N=|\\alpha|\\), and \\[ \\rho(N)=\\frac{\\Gamma(t(N+n+k))}",
+  "doi": "10.5281/zenodo.25068309",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The order-T correction to Poisson causal-action variance on a flat diamond",
+  "url": "https://zenodo.org/records/25068304",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "The order-T correction to Poisson causal-action variance on a flat diamond The variance of the two-dimensional signed causal-set action has a strictly negative correction of order \\(T\\) after its known \\(T\\log T\\) bulk term. The coefficient is given by an absolutely convergent series of explicit integrals, and the remainder is uniform across the entire retention range, including the unsmeared action. Fix a flat two-dimensional Minkowski diamond of volume \\(V\\). The fine Poisson density is \\(\\rho\\), the retained density is \\(K=p\\rho\\), \\(0&lt;p\\le1\\), and \\(T=KV\\). For the retained causal set use \\[ S_K=2(N-2N_0+4N_1-2N_2), \\] where \\(N\\) is the retained point count and \\(N_r\\) counts ordered causal endpoint pairs with exactly \\(r\\) points strictly between them. The smeared statistic \\(S_{\\rho,K}\\) is the conditional expectation of this action over independent thinnings given the fine process. It is not the action of one sampled thinning. Let \\(H_1(T)\\) be the exact first Poisson projection of the raw variance, and retain the source coefficient \\[ C(p)=\\sum_{m\\ge2}p^m d_m,\\qquad d_m=2^{-m}\\left[ \\frac{(m-1)m(m+1)(m+2)}2+16\\right]. \\] For every \\(0&lt;\\delta&lt;1\\), uniformly in \\(0&",
+  "doi": "10.5281/zenodo.25068304",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Independent verification of PWR spent nuclear fuel parameters using integrated gamma-neutron measurement system and machine learning",
+  "url": "https://doi.org/10.1016/j.net.2026.104898",
+  "published": "2027-04",
+  "authors": [
+   "Wooseong Hong",
+   "Beomkyu Kwon",
+   "Jaehyo Kim",
+   "Illhyuk Han",
+   "Geehyun Kim"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.net.2026.104898",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

@@ -1,0 +1,739 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Neuromorphic Optical Cochlea with Photonic-Electronic Spiking Neurons for High-Speed Signal Frequency Analysis",
+  "url": "https://arxiv.org/abs/2612.15185v1",
+  "published": "2026-12-09",
+  "authors": [
+   "Dafydd Owen-Newns",
+   "Andrew Adair",
+   "Jose Figueiredo",
+   "Qusay Al-Taai",
+   "Edward Wasige",
+   "Bruno Romeria",
+   "Antonio Hurtado"
+  ],
+  "summary": "Neuromorphic computing, inspired by the efficiency of biological neurons, offers promising directions for artificial intelligence. Photonic approaches are especially attractive for their high bandwidth, low crosstalk, and parallelism. Resonant tunnelling diodes (RTDs) are emerging building blocks for such hardware, as they exhibit key neuron-like dynamics, including excitable spiking and refractoriness, while promising high speed, energy efficiency, and compact size. Here, we demonstrate RTDs as resonate-and-fire neurons with a resonant frequency tuneable through circuit impedance. We then present a 25-channel photonic-electronic RTD \"cochlea\", mimicking the frequency selectivity of the basilar membrane, which encodes optical signals, including resampled spoken-digit audio from the Heidelberg dataset, into spatially multiplexed, GHz-rate spike trains. RTD arrays thus offer a compact, fast, and efficient platform for photonic neuromorphic time-frequency analysis.",
+  "doi": null,
+  "arxiv_id": "2612.15185v1",
+  "query": "abs:\"neuromorphic\" AND abs:\"energy efficiency\"",
+  "projects": {
+   "future-technologies": 6
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Can LLMs Survive Analog In-Memory Computing Without Retraining?",
+  "url": "https://arxiv.org/abs/2612.13774v1",
+  "published": "2026-12-04",
+  "authors": [
+   "Antonio Faria",
+   "Pedro G. Morais",
+   "Patrick Murray",
+   "Joao L. Vilaca"
+  ],
+  "summary": "Analog in-memory computing (AIMC) could cut the energy of large language model (LLM) inference by computing matrix-vector products inside memory arrays, but its arithmetic is noisy, and whether a published checkpoint can be programmed into such hardware without retraining is unknown. We address this with a pre-registered simulation study: 1,509 simulated chips, seven LLMs of 0.8 to 9 billion parameters, and five memory technologies (SRAM, CMOS, FeFET, ReRAM, PCM), evaluated on held-out GSM8K. We find that each model of 2B parameters or more has a sharp threshold in per-access read noise: accuracy is flat below it and collapses over a two- to three-fold rise. Measured on one technology, this threshold outperforms a single SNR threshold shared across models at predicting the survival class on all five: in an exploratory analysis it classifies 37 of 42 conditions above the accuracy floor correctly, against 29 (difference 8, 95 percent CI 1-15). It is also consistent with the lifetime failure of PCM, whose read noise grows as it drifts. At the centre of the read-noise range documented for each technology, 19 of 20 conditions with models of four billion parameters or more retain at leas",
+  "doi": null,
+  "arxiv_id": "2612.13774v1",
+  "query": "abs:\"in-memory computing\"",
+  "projects": {
+   "future-technologies": 5
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "buboshift-ctrl/edge-llm-autotune",
+  "url": "https://github.com/buboshift-ctrl/edge-llm-autotune",
+  "published": "2026-12-10",
+  "authors": [
+   "buboshift-ctrl"
+  ],
+  "summary": "Measure, diagnose, and auto-tune on-device LLM inference (llama.cpp) on edge devices. First study: Raspberry Pi 5 + Qwen2.5-1.5B — memory-bandwidth bottleneck found with perf, +24.8% token generation speed. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "jiannan614/Jnna-Chat",
+  "url": "https://github.com/jiannan614/Jnna-Chat",
+  "published": "2026-12-10",
+  "authors": [
+   "jiannan614"
+  ],
+  "summary": "A cloud-first, BYOK LLM chat client for Android. 15 popular provider presets, per-provider dialect adaptation, no on-device inference. Kotlin + Jetpack Compose. (★0, lisans: GPL-3.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "aeiouvcode/edge-ai",
+  "url": "https://github.com/aeiouvcode/edge-ai",
+  "published": "2026-12-10",
+  "authors": [
+   "aeiouvcode"
+  ],
+  "summary": "On-device AI inference in the browser, on any phone. No backend, no key, no account. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "TimelyRT: Compiling LLM Serving Engines with Explicit Time",
+  "url": "https://arxiv.org/abs/2612.14413v1",
+  "published": "2026-12-09",
+  "authors": [
+   "Zhuohang Bian",
+   "Xuxiao Yang",
+   "Zhuoran Li",
+   "Ruiyang Ma",
+   "Teng Ma",
+   "Zhe Zhou",
+   "Youwei Zhuo"
+  ],
+  "summary": "Large language model (LLM) serving performance depends jointly on model architecture, inference method, and hardware. General-purpose frameworks split a host scheduler from a model runner behind a fixed boundary, adding cross-layer porting effort, hybrid-state waste, and GPU resource conflicts. Stateless graph compilers and kernel languages optimize only within single steps or individual kernels, leaving state lifecycles and cross-stream timing in handwritten host code. We present TimelyRT, a compiler for programming bespoke LLM serving engines from modular model, method, and hardware specifications. Above individual operators, the Timely language pairs single-request math and per-axis state formats with explicit logical time ($t$), checked statically for well-formedness across readiness, slice safety, and deadlock freedom. Over a unified intermediate representation (TimelyRT IR), TimelyRT removes the scheduler-runner split by co-generating a single-table host runtime and fused kernels. From $t$ and hardware rules, the compiler derives buffer lifetimes and stream events while co-optimizing memory, compute partitions, and batch schedules. Across dense, mixture-of-experts (MoE), and ",
+  "doi": null,
+  "arxiv_id": "2612.14413v1",
+  "query": "abs:\"in-memory computing\"",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Floor Theorem for the Yang–Mills Hessian at the Berger Field: A Floor Law Across the Berger Spheres",
+  "url": "https://zenodo.org/records/25068716",
+  "published": "2026-12-10",
+  "authors": [
+   "Davis, Bee Rosa"
+  ],
+  "summary": "An exact floor is not the whole spectrum The first result of this paper was an exact answer to a question about a stretched three-sphere: which way of disturbing its gauge field gives the lowest second variation of the Yang&ndash;Mills energy in a given sector? I call that lowest eigenvalue the floor . The mode that attains it on the certified stretch interval is a twist I call Helike. Version 4 adds a second exact level. It also answers a more particular question: in sector j = 1, how far above Helike is the next distinct level of the unit-penalty operator? The field and the two readings Start with the round three-sphere. Stretch one direction so that the metric becomes ( t , 1, 1), and read its Levi-Civita connection as an SU(2) gauge field. The geometry determines the connection; at the stretches in the theorem it is not a stationary Yang&ndash;Mills field. The Hessian H measures the local bend of the energy. A negative eigenvalue here is a direction of negative second variation, not a verdict about the stability of an equilibrium. Some infinitesimal disturbances only change the description of the same field. The gauge map G generates those directions. One reading throws them ou",
+  "doi": "10.5281/zenodo.25068716",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 89,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sharp small-distance continuity of optimised Petz conditional Rényi entropy below order one half",
+  "url": "https://zenodo.org/records/25068336",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Sharp small-distance continuity of optimised Petz conditional Rényi entropy below order one half For a finite bipartite quantum state \\(\\rho_{AB}\\), the optimised Petz conditional Rényi entropy at order \\(0&lt;\\alpha&lt;1\\) can be written as \\[ H_\\alpha^\\uparrow(A|B)_\\rho =\\frac{1}{1-\\alpha}\\log\\left\\|\\operatorname{Tr}_A\\rho^\\alpha\\right\\|_{1/\\alpha}. \\] The Schatten norm is \\(\\|X\\|_p=(\\operatorname{Tr}|X|^p)^{1/p}\\). Set \\(D=d_A\\min(d_A,d_B)\\), where \\(d_A,d_B\\) are the subsystem dimensions. The question in Cheng–Liu, §7.3 is whether the sharp continuity modulus established from order one half upwards remains valid below one half, for arbitrary quantum conditioning and all trace distances. For every pair of finite bipartite states, including singular states with different \\(B\\)-marginals, and every \\(0&lt;\\alpha\\le1/2\\), their half trace distance \\(t=\\|\\rho-\\sigma\\|_1/2\\) gives \\[ \\left|H_\\alpha^\\uparrow(\\rho)-H_\\alpha^\\uparrow(\\sigma)\\right| \\le U_{\\alpha,D}(t) :=\\min\\!\\left\\{\\log D, \\frac{\\alpha}{1-\\alpha}\\log\\!\\left[ \\bigl(1+(D-1)^{1-\\alpha}t^\\alpha\\bigr)^{1/\\alpha}-t \\right]\\right\\}. \\] If \\(D=1\\), the entropy difference is zero. For \\(D\\ge2\\), define the clipped binary expres",
+  "doi": "10.5281/zenodo.25068336",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A three-qubit counterexample to the exact hot-weight cooling bound",
+  "url": "https://zenodo.org/records/25068302",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "The smallest overlap of an excited energy eigenstate with a dissipative region gives a useful first-order estimate of a cooling rate. It need not be an exact upper bound at positive dissipation strength. A three-qubit chain provides a fully local example in which the spectral gap of the entire Lindblad generator is strictly larger than the hot-weight estimate for every sufficiently small positive cooling rate. The distinction matters when a perturbative rate is used to constrain an exact relaxation time. In Langbehn and collaborators, Section II.C, equations (14)–(17) , the estimate is motivated by weak dissipation and an upper-bound inequality is reported from numerical studies of AKLT and Majumdar–Ghosh chains. The present example rules out that inequality as a theorem of the general single-link cooling assumptions. It does not establish a violation in either of those two named model families. A local chain with exactly known hot weights Consider three qubits, with the desired ground state \\(g=|000\\rangle\\). Dissipation acts only on the adjacent pair of sites \\(1,2\\), through \\[ L_{ab}=|00\\rangle\\langle ab|_{12}\\otimes I_3, \\qquad ab\\in\\{10,01,11\\}. \\] Each jump takes an excited ",
+  "doi": "10.5281/zenodo.25068302",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "All Schmidt-rank thresholds of the three-qubit Clifford witness",
+  "url": "https://zenodo.org/records/25068258",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "All Schmidt-rank thresholds of the three-qubit Clifford witness Consider two eight-dimensional quantum systems. The seven measurement operators on each system are \\(ZZZ,XZZ,YZZ,IXZ,IYZ,IIX,IIY\\), where \\(X,Y,Z\\) are the Pauli matrices. For their bipartite state \\(\\rho\\), use the original witness \\[ W_3(\\rho)=\\sum_{j=0}^6\\operatorname{Tr}[\\rho(S_j\\otimes S_j^{\\mathsf T})], \\] with transpose in the computational basis. A mixed state has Schmidt number at most \\(k\\) if it admits a decomposition into pure states of Schmidt rank at most \\(k\\). For every \\(1\\le k\\le8\\), the exact maximum over all complex states of Schmidt number at most \\(k\\) is \\(1+2\\mu(3,k)\\). Here \\(\\mu(3,k)\\) is the largest adjacency spectral radius of a \\(k\\)-vertex induced subgraph of the binary three-cube. Its exact squared values are Schmidt cap \\(k\\) 1 2 3 4 5 6 7 8 \\(\\mu(3,k)^2\\) \\(0\\) \\(1\\) \\(2\\) \\(4\\) \\((5+\\sqrt{17})/2\\) \\(3+2\\sqrt2\\) \\(7\\) \\(9\\) For \\(k&lt;8\\), a score strictly larger than \\(1+2\\sqrt{\\mu(3,k)^2}\\), using the corresponding table entry, certifies Schmidt number at least \\(k+1\\). A computational-diagonal pure state built from a nonnegative Perron eigenvector attains each bound. The basis of a c",
+  "doi": "10.5281/zenodo.25068258",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exact codimension-one thresholds for Clifford Schmidt-number witnesses in every dimension",
+  "url": "https://zenodo.org/records/25068249",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Exact codimension-one thresholds for Clifford Schmidt-number witnesses in every dimension Let each party of a bipartite quantum system have dimension \\(d=2^n\\), with integer \\(n\\ge1\\). Write \\(X,Y,Z\\) for the Pauli matrices and take the original anticommuting measurement strings \\[ S_0=Z^{\\otimes n},\\quad S_{2j-1}=I^{\\otimes(j-1)}\\otimes X\\otimes Z^{\\otimes(n-j)},\\quad S_{2j}=I^{\\otimes(j-1)}\\otimes Y\\otimes Z^{\\otimes(n-j)}. \\] Here \\(1\\le j\\le n\\) and \\(I\\) is the qubit identity. For a state \\(\\rho\\), the measured witness is \\[ W_n(\\rho)=\\sum_{j=0}^{2n}\\operatorname{Tr}\\bigl[\\rho(S_j\\otimes S_j^{\\mathsf T})\\bigr], \\] where the transpose uses the computational basis. A mixed state's Schmidt number is the least possible maximal Schmidt rank among pure states in a decomposition of it. For every \\(n\\), the exact maximum over all complex states of Schmidt number at most \\(d-1\\) is \\[ \\max_{\\operatorname{SN}(\\rho)\\le d-1}W_n(\\rho) =1+2\\mu(n,d-1). \\] Here \\(Q_n\\) is the binary \\(n\\)-cube, whose edges join strings differing in one bit, and \\(\\mu(n,d-1)\\) is the largest adjacency eigenvalue after deleting any one vertex. Thus any measured value above this threshold certifies full Schmidt ",
+  "doi": "10.5281/zenodo.25068249",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A sharp transversal cap for flat cubic quantum Latin squares of order six",
+  "url": "https://zenodo.org/records/25068118",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "A sharp transversal cap for flat cubic quantum Latin squares of order six A quantum Latin square of order six is a \\(6\\times6\\) array of unit-vector rays in \\(\\mathbb C^6\\), with an orthonormal basis in every row and column. A transversal selects one cell in every row and column and is required here to be another orthonormal basis. Consider all such arrays whose rays, in one common coordinate basis, have representatives \\[ 6^{-1/2}(\\omega^{x_0},\\ldots,\\omega^{x_5}),\\qquad \\omega=e^{2\\pi i/3},\\quad x_i\\in\\mathbb F_3. \\] Individual global phases are irrelevant, and no symmetry of the array is assumed. The maximum number of different rays is exactly 21 with a transversal , and exactly 36 without that requirement . Thus within this complete flat cubic model the transversal costs fifteen possible distinct rays. The 21-ray lower construction was already available in the symmetric setting; the upper bound includes every nonsymmetric array in the same model. The finite reduction preserves the original vector conditions. Set \\(x_0=0\\) projectively. Orthogonality means the six phase differences contain two copies of each residue, which forces equal exponent sums along every row and column. C",
+  "doi": "10.5281/zenodo.25068118",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quantitative discontinuity of unitary matching on a fixed infinite Stinespring environment",
+  "url": "https://zenodo.org/records/25068073",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "The continuity of quantum channels need not control the distance between two fixed Stinespring isometries when matching is restricted to a unitary on their common infinite-dimensional environment. This failure can be quantified even for distinct channels with arbitrarily small diamond distance. Take input, output and environment Hilbert spaces equal to \\(\\ell^2(\\mathbb N_0)\\). Let \\(S e_j=e_{j+1}\\) be the unilateral shift, and choose unit output vectors \\(a,b\\) with real overlap \\(\\langle a,b\\rangle=\\alpha\\in[0,1]\\). Define \\(V_1x=a\\otimes x\\) and \\(V_2x=b\\otimes Sx\\). The associated channels are replacers with outputs \\(|a\\rangle\\langle a|\\) and \\(|b\\rangle\\langle b|\\), respectively. Their distances satisfy \\[ \\|\\Phi_1-\\Phi_2\\|_\\diamond=2\\sqrt{1-\\alpha^2},\\qquad \\|V_1-(I\\otimes U)V_2\\|=\\sqrt{2+2\\alpha} \\] for every environment unitary \\(U\\). Indeed \\(W=US\\) has a unit wandering vector \\(f=Ue_0\\) orthogonal to its range. The orthonormal orbit \\(W^jf\\) gives normalised vectors \\(m^{-1/2}\\sum_{j=0}^{m-1}(-1)^jW^jf\\) with real expectation of \\(W\\) tending to \\(-1\\). Substitution into the squared isometry difference proves the matching lower bound. The fixed-environment estimate asked ",
+  "doi": "10.5281/zenodo.25068073",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Unbounded positive-success alphabets through a fixed quantum channel",
+  "url": "https://zenodo.org/records/25068035",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Unbounded positive-success alphabets through a fixed quantum channel The channel-dimension-squared bound fails when unambiguous communication counts every label with strictly positive conditional success and permits an explicit failure outcome. For every \\(d\\ge2\\) and \\(k\\ge2\\), with both integers, one use of a noiseless \\(d\\)-dimensional quantum channel and a pure resource of Schmidt rank \\(kd\\) transmits \\(k(d^2-1)\\) labels, each with success probability \\(1/k\\) and zero probability of any wrong label. Share \\(|\\Phi_k\\rangle\\) on flag registers \\(A_fB_f\\) and \\(|\\Phi_d\\rangle\\) on \\(A_qB_q\\), where \\(|\\Phi_r\\rangle=r^{-1/2}\\sum_{j=0}^{r-1}|j\\rangle|j\\rangle\\). Enumerate the \\(d^2\\) Weyl operators \\(X^aZ^b\\), \\(0\\le a,b&lt;d\\), as \\(U_s\\), reserving \\(U_0=I\\) for failure; here \\(X|j\\rangle=|j+1\\bmod d\\rangle\\) and \\(Z|j\\rangle=e^{2\\pi ij/d}|j\\rangle\\). To encode \\((t,s)\\), with \\(0\\le t&lt;k\\) and \\(s\\ne0\\), Alice applies \\(U_s\\) to \\(A_q\\) only on flag value \\(t\\), applies the identity on other values, sends \\(A_q\\), and discards \\(A_f\\). Writing \\(|\\beta_u\\rangle=(U_u\\otimes I)|\\Phi_d\\rangle\\), Bob receives \\[ \\rho_{t,s}=\\frac1k\\sum_{j=0}^{k-1}|j\\rangle\\langle j|_{B_f} \\otimes|\\",
+  "doi": "10.5281/zenodo.25068035",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exact entanglement costs at fixed charge and the boundary of charge-asymmetry witnesses",
+  "url": "https://zenodo.org/records/25067833",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "For a bipartite quantum state with one fixed value of total additive charge, the entropy increase caused by forgetting the subsystem charge gives an exact part of its relative-entropy entanglement. The remaining cost is the average entanglement inside the charge sectors. This separates two physically different resources: coherence between matched local charges and entanglement within their degeneracies. It also identifies why a superficially similar lower bound fails for unrestricted discord when the total charge is only conserved. The questions are the first two relative-entropy questions in the Conclusion of Macieszczak, Levi, Macrì, Lesanovsky and Garrahan, *Physical Review A* **99**, 052354 (2019) , with asymmetry defined in their Eq. (15) and entanglement in Eq. (42). The separate parenthetical question about negativity of quantumness is outside these results. Exact decomposition and its mechanism Let \\(Q_A,Q_B\\) be finite-dimensional Hermitian charges, and let \\(\\rho\\) be supported in the eigenspace of \\(Q_A\\otimes I+I\\otimes Q_B\\) with eigenvalue \\(Q\\). Write \\[ P_q=P^A_q\\otimes P^B_{Q-q},\\qquad \\rho_{\\mathrm{block}}=\\sum_qP_q\\rho P_q,\\qquad p_q=\\operatorname{Tr}(P_q\\rho),\\q",
+  "doi": "10.5281/zenodo.25067833",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Layer-Wise Conformal Residual Monitoring for OT Attacks in DER Distribution Management Systems: code (version 1.0.0)",
+  "url": "https://zenodo.org/records/25066015",
+  "published": "2026-12-10",
+  "authors": [
+   "Tadese, Yared Brhane",
+   "Chamana, Manohar",
+   "Adeyanju, Olatunji",
+   "Bayne, Stephen"
+  ],
+  "summary": "Code for the manuscript \"Layer-Wise Conformal Residual Monitoring for Explainable OT Attack Detection, Attack-Vector Attribution, and Asset Localization in DER Distribution Management Systems\" (Y. B. Tadese, O. Adeyanju, M. Chamana, S. B. Bayne; submitted to IEEE Access, 2026). The software implements a label-free monitor for operational-technology attacks on distribution management systems that dispatch photovoltaic and battery storage over Modbus/TCP and MQTT. It builds three layers of consistency residuals from operator knowledge: physical (meter identities, substation power balance, battery energy balance), context (PV and load profiles, price plausibility), and network (conformance of OT traffic to the asset inventory). Each layer is calibrated separately with split-conformal p-values, and every confirmed alarm reports its evidence layer, the implicated attack vector, and one asset candidate. One script (run_all.sh) reproduces every number, table and figure of the manuscript and its supplementary material from the raw public datasets: a scenario-held-out evaluation on Data4Cyber with supervised, unsupervised and rule baselines, layer ablations, attack-vector attribution at fam",
+  "doi": "10.5281/zenodo.25066015",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Identifying indicators of consciousness in AI systems",
+  "url": "https://doi.org/10.1016/j.tics.2025.10.011",
+  "published": "2025-11-10",
+  "authors": [
+   "Patrick Butlin",
+   "Robert Long",
+   "Tim Bayne",
+   "Yoshua Bengio",
+   "Jonathan Birch",
+   "David J. Chalmers",
+   "Axel Constant",
+   "George Deane",
+   "Eric Elmoznino",
+   "Stephen M. Fleming"
+  ],
+  "summary": "Rapid progress in artificial intelligence (AI) capabilities has drawn fresh attention to the prospect of consciousness in AI. There is an urgent need for rigorous methods to assess AI systems for consciousness, but significant uncertainty about relevant issues in consciousness science. We present a method for assessing AI systems for consciousness that involves exploring what follows from existing or future neuroscientific theories of consciousness. Indicators derived from such theories can be used to inform credences about whether particular AI systems are conscious. This method allows us to make meaningful progress because some influential theories of consciousness, notably including computational functionalist theories, have implications for AI that can be investigated empirically.",
+  "doi": "10.1016/j.tics.2025.10.011",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 229,
+   "type": "review",
+   "venue": "Trends in Cognitive Sciences",
+   "oa_url": "https://doi.org/10.1016/j.tics.2025.10.011",
+   "openalex_id": "https://openalex.org/W4416083181"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and data for: Measuring Precipitable Water Vapor through Dual-Band GPS at Rubin Observatory",
+  "url": "https://zenodo.org/records/24483677",
+  "published": "2026-11-24",
+  "authors": [
+   "Weyant, Anja",
+   "Wood-Vasey, Michael",
+   "Urbach, Elana",
+   "Gelven, Sara",
+   "Tamargo-Arizmedi, Marcos"
+  ],
+  "summary": "This repository contains the data and code used to produce the results in Weyant et al. (2026), Measuring Precipitable Water Vapor through Dual-Band GPS at Rubin Observatory , submitted to the Publications of the Astronomical Society of the Pacific (PASP). Data A single ASCII data file containing zenith total delay (ZTD), precipitable water vapor (PWV), surface pressure, and surface temperature measured at Vera C. Rubin Observatory (Cerro Pach&oacute;n, Chile) from 2025 September 4 to 2026 February 28, covering the first six months of continuous GNSS-PWV monitoring at the site. Data were processed using the gLAB software suite. Code pwv.py &mdash; Python utility functions for computing ZTD and PWV from GNSS tropospheric delay estimates. Called by both analysis notebooks. concat_files_and_run_glab_3days.sh &mdash; Shell script containing the gLAB command-line configuration used to process the GNSS RINEX observations. IGS_ZTD_residuals.ipynb &mdash; Jupyter notebook reproducing the IGS validation analysis presented in the paper. rubin_pwv_3day.ipynb &mdash; Jupyter notebook reproducing the PWV time series analysis at Rubin Observatory, including the ERA5 comparison. ao_pwv_ERA5.ipynb",
+  "doi": "10.5281/zenodo.24483677",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 1,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ARTIFICIAL INTELLIGENCE IN LINGUISTIC RESEARCH ON UZBEKISTAN'S MEDIA LANDSCAPE",
+  "url": "https://zenodo.org/records/25063879",
+  "published": "2026-12-02",
+  "authors": [
+   "Teshabaeva, Dilfuza Muminovna"
+  ],
+  "summary": "The article examines how artificial intelligence is reshaping media linguistics: its research methods, the notion of authorship and the practice of translation. The material comes from Uzbek and Russian-language media of Uzbekistan, where translation is an everyday editorial routine. AI is considered in three roles: as a research tool, as a text producer and as a mediator in bilingual communication. Special attention is paid to the cultural code of the media text: realia, phraseology, speech etiquette and precedent names.",
+  "doi": "10.5281/zenodo.25063879",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "TEORÍA DEL TIEMPO DEL FLUJO INVERTIDO, RELEVO, ACUMULACIÓN, CONVOLUCIÓN Y SINGULARIDAD Donde se unen los cambios de flujos del tiempo en cada nivel — hacia lo micro y hacia lo macro",
+  "url": "https://zenodo.org/records/25068617",
+  "published": "2026-12-10",
+  "authors": [
+   "valenzuela espinoza, neil francisco"
+  ],
+  "summary": "Esta obra resuelve, explica y demuestra completo y amplio donde se unen los cambios de flujos del tiempo en cada nivel, hacia lo micro y hacia lo macro, con detalles que lo entiendan todos. El tiempo no es una sola l&iacute;nea. Son dos flujos que se encuentran en el presente: TIC viene del futuro, TOC se va al pasado, 0 es el presente donde se da el relevo. La uni&oacute;n siempre se da igual: en el 0 del segundo ciclo de cada nivel. Segundo 1 solo relevo. Segundo 2 uni&oacute;n y acumulaci&oacute;n. Segundo 3 convoluci&oacute;n y bucle. En Planck la uni&oacute;n es en el 0 del segundo tp, con tp = 5.39 &times; 10^-44 s y 1 segundo = 1.85 &times; 10^43 relevos. En cu&aacute;ntico es en el 0 del segundo pulso, probado con CPLEAR 1998 y BaBar 2012. En at&oacute;mico es en el 0 de la segunda vibraci&oacute;n. En celular es en el 0 del segundo latido y segunda divisi&oacute;n. En humano es en el 0 del segundo 2, del segundo minuto, de la segunda hora. En planetario en el 0 del segundo d&iacute;a y segundo a&ntilde;o. En gal&aacute;ctico en el 0 de la segunda vuelta. En c&oacute;smico en el 0 del segundo TIC, con 400 TIC = 4.29 &times; 10^17 TOC. En cada nivel se cumple: A2 = TOC1 + TI",
+  "doi": "10.5281/zenodo.25068617",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Uniform single-interval measurement advantage at the centered weak-contrast boundary",
+  "url": "https://zenodo.org/records/25068480",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Uniform single-interval measurement advantage at the centered weak-contrast boundary Fix two full-rank qubit states with positive priors. For each penalty \\(\\lambda\\ge0\\), optimise \\(F_\\lambda=I-\\lambda P_e\\), where \\(I\\) is the information about the binary label and \\(P_e\\) is the minimum conditional guessing error. Let \\(\\Delta_\\lambda\\) be the optimum over all finite POVMs minus the optimum over native projective measurements, allowing input-independent labelled randomisations. Keep the ensemble fixed as the penalty varies. The question of Wang–Wang–Hou–Chen, v3 conclusion asks whether the strict-advantage set \\(\\{\\lambda:\\Delta_\\lambda&gt;0\\}\\) always forms at most one interval. In the canonical qubit reduction, write \\(c-d,c+d\\) for the posterior spectral endpoints, \\(d&gt;0\\), and \\(k=|1/2-c|/d\\). For every compatible average state, the strict-advantage set is empty or an interval in each of the following parameter regions: For every fixed \\(0&lt;D&lt;1/2\\), one common \\(k_0(D)&gt;0\\) works for \\(0&lt;d\\le D\\) and \\(0\\le k\\le k_0(D)\\). For every fixed \\(0\\le K&lt;1\\), one common \\(d_*(K)&gt;0\\) works for \\(0&lt;d&lt;d_*(K)\\) and \\(0\\le k\\le K\\). The second region joins the ce",
+  "doi": "10.5281/zenodo.25068480",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Seven gates and three layers are optimal for the six-qubit AME graph state",
+  "url": "https://zenodo.org/records/25068476",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Seven gates and three layers are optimal for the six-qubit AME graph state The fixed six-qubit AME graph state in Rajchel-Mieldzioć et al., Fig. 17 and question T4 has exact two-qubit gate cost seven and exact two-qubit depth three. One circuit attains both. The lower bound applies to every AME(6,2) state, including circuits built from arbitrary non-Clifford two-qubit unitaries. Here AME means absolutely maximally entangled: every reduction to at most three of the six qubits is maximally mixed. The resource model has six physical qubits starting in a product state, arbitrary all-to-all \\(U(4)\\) gates, and free single-qubit gates. Parallel two-qubit layers are matchings. Ancillas, measurements, postselection and feedforward are excluded. The result resolves this fixed target, not the general minimum-circuit problem for every AME dimension. Suppose a circuit uses \\(m\\le6\\) two-qubit gates. Absorb product inputs and local gates into the wire tensors. Its undirected tensor network has \\(m\\) gate vertices, six output leaves, and \\(2m-6\\) internal gate-to-gate edges, each of bond dimension two. Every gate component reaches an output by following time forward. Disconnected components woul",
+  "doi": "10.5281/zenodo.25068476",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sharp Bell violations from balanced high-spectrum Gram compressions",
+  "url": "https://zenodo.org/records/25068338",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Sharp Bell violations from balanced high-spectrum Gram compressions Consider Pironio's Bell family, Eq. \\(4\\) , with two Alice settings having two and \\(n\\) outcomes, and \\(n\\) binary Bob settings. We use the positive violation magnitude, the negative of the source's affine Bell expression. For Bob yes-outcome projections \\(B_i\\), this quantity has the steering form \\[ -1+\\sum_i\\operatorname{tr}(B_i\\tau_i)+\\operatorname{tr}[R(I-S)], \\quad S=\\sum_iB_i, \\] where \\(\\tau_i\\succeq0\\), \\(0\\preceq R\\preceq\\sum_i\\tau_i\\), and \\(\\sum_i\\operatorname{tr}\\tau_i=1\\). Let \\(T:\\bigoplus_i\\operatorname{ran}B_i\\to\\mathcal H_B\\) be the sum of the inclusion maps, \\(\\Gamma=T^*T\\) its Gram operator, \\(E_i\\) the block projections, and \\(P=\\mathbf1_{[1,\\infty)}(\\Gamma)\\) its high-spectrum projection. If every nonzero block satisfies \\[ E_iPE_i\\succeq E_i/n, \\] then the exact maximum over this balanced projective class is \\[ v_n=\\frac1{c+2\\sqrt c},\\qquad c=\\frac n{n-1},\\qquad n\\ge2. \\] There is no restriction on Hilbert-space dimension or on the number of spectral values; the operator proof also allows continuous spectrum and trace-class assemblages. Rank-one transitive projection families satisfy the bal",
+  "doi": "10.5281/zenodo.25068338",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Weight-Category-Dependent Recovery Phenotypes after Heavy Resistance Exercise in Normoxia and Normobaric Hypoxia: A Multivariate EEG–Hormonal–Mechanical Analysis in Elite Male Judokas Across Four Weight Classes",
+  "url": "https://zenodo.org/records/25068233",
+  "published": "2026-12-10",
+  "authors": [
+   "Maszczyk, Adam",
+   "Kostrzewa, Maciej",
+   "Łosińska, Kinga"
+  ],
+  "summary": "DATASET DESCRIPTION Weight-Category-Dependent Recovery Phenotypes after Heavy Strength Loading in Normoxia vs Normobaric Hypoxia: A Multivariate EEG&ndash;Hormonal&ndash;Mechanical Analysis in Elite Male Judokas This dataset contains multivariate neurophysiological, hormonal, hematological, and mechanical data collected from 32 elite male judokas representing four IJF weight categories (&lt;66 kg, 66 kg, 73 kg, 81 kg, and &ge;90 kg; n = 8 per category). The study employed a randomized crossover design with two conditions: normoxia (FiO ₂ = 20.9%) and normobaric hypoxia (FiO ₂ &asymp; 14.5%, equivalent to ~3000 m altitude). The exercise protocol consisted of a drop-set session combining back squat and bench press at intensities of 70%, 85%, and 100% 1RM. Measurements were performed at five time points: pre-exercise, immediately post drop-set (~18 min), and at 24 h, 48 h, and 72 h post-exercise. &nbsp; DATA DOMAINS &bull; EEG (electroencephalography): resting-state spectral power (Alpha, Theta, Beta bands) at electrodes F3, F4, C3, C4, P3, P6; Frontal Alpha Asymmetry Index (FAI); Theta/Beta ratio; individual Alpha Peak Frequency. &bull; Hormonal and biochemical markers: creatine kina",
+  "doi": "10.5281/zenodo.25068233",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 866,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Spatial cut entanglement of the finite Riemann walk",
+  "url": "https://zenodo.org/records/25068328",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Spatial cut entanglement of the finite Riemann walk The unchanged finite Riemann walk admits exact entanglement formulas across every spatial cut, with gap degeneracies retained. Let \\[ J_n=V\\operatorname{diag}(\\gamma_1,\\ldots,\\gamma_n)V^{\\mathsf T}, \\qquad V_{1a}=1/\\sqrt n, \\] where the selected positive imaginary ordinates of Riemann zeta zeros are distinct and \\(V\\) is real orthogonal. Start with one excitation at site \\(1\\) in the source's XX-chain realization. For a nonempty proper site set \\(S\\), let \\(P_S\\) be the coordinate projection onto those sites and define \\(Q_S=V^{\\mathsf T}P_SV\\), \\(\\alpha=|S|/n\\), \\(z_a(t)=e^{-i\\gamma_at}\\), and \\[ p_S(t)=\\frac1n z(t)^*Q_Sz(t). \\] The two Schmidt weights are exactly \\(p_S(t)\\) and \\(1-p_S(t)\\): the excitation is on one side while the other is in its vacuum. Thus the entropy is \\(H_S=h(p_S)\\), with \\(h(p)=-p\\log p-(1-p)\\log(1-p)\\), and the purity is \\(1-2p_S(1-p_S)\\). With natural logarithms, the maximum is \\(\\log 2\\), equivalent to one ebit. This addresses the finite spin-chain direction in Da Silva–Ferreira, §9 . Neither rational independence nor the Riemann Hypothesis is required for the following finite-chain statements. For eac",
+  "doi": "10.5281/zenodo.25068328",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A quantitative deterministic-game lift for every finite nonlocal behavior",
+  "url": "https://zenodo.org/records/25068284",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Every finite bipartite nonlocal behavior can beat a deterministic-predicate game after a finite local enlargement of its question alphabets. The construction uses one call to the original behavior, retains its output alphabets, and requires no communication or postselection. Its quantitative content is an explicit sufficient number of extra input labels and a guaranteed surviving score margin against the full enlarged classical strategy class. Let \\(p(a,b\\mid x,y)\\) have finite input sets \\(X,Y\\) and output sets \\(A,B\\). Separate \\(p\\) from the local polytope, then shift and rescale the resulting payoff to coefficients \\(R_{xy}^{ab}\\in[0,1]\\) under the uniform input prior. Its normalized score is \\[ S_R(p)=\\frac1{|X||Y|}\\sum_{x,y,a,b}R_{xy}^{ab}p(a,b\\mid x,y)=\\beta+\\delta, \\] where \\(\\beta\\) is the maximum of \\(S_R\\) over local behaviors and \\(\\delta&gt;0\\). All logarithms below are natural. Define \\[ H=|X|\\log|A|+|Y|\\log|B|. \\] Choose a positive integer \\(m\\) satisfying \\[ \\frac{2|X||Y|\\delta^2m^2}{9}&gt;mH+\\log2. \\] There is then one fixed table \\(V_{xiyj}^{ab}\\in\\{0,1\\}\\), for \\(i,j\\in[m]\\), such that the input-forgetting behavior \\[ p^\\uparrow(a,b\\mid(x,i),(y,j))=p(a,b\\mid x,y)",
+  "doi": "10.5281/zenodo.25068284",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Erasure-frame bounds and necessary high-excitation weight in cyclic five-qubit detection codes",
+  "url": "https://zenodo.org/records/25068261",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Erasure-frame bounds and necessary high-excitation weight in cyclic five-qubit detection codes Let \\(P\\) be a rank-four code projector on five qubits, commuting with the physical cyclic shift of the sites. Assume every single-site Pauli operator compresses to a scalar on the code. Projector cyclicity permits nontrivial cyclic action inside the code; it does not require every code vector to be fixed. One common qubit rotation aligns the common compressed Bloch vector so that \\[ PX_iP=PY_iP=0,\\qquad PZ_iP=(1-2p)P,\\qquad0&lt;p\\le1/2. \\] The signature radius in Gupta–Sun–He–Zeng, Eq. \\(238\\), second equality is \\(R=\\sqrt5(1-2p)\\). The original proposed upper endpoint \\(1/\\sqrt5\\) corresponds to \\(p\\ge2/5\\). Every admissible code satisfies \\(p\\ge p_*\\), where \\(p_*\\) is the unique real root of \\[ 210p^3-198p^2+96p-18=0, \\qquad0.3398525695&lt;p_*&lt;0.3398525696. \\] Consequently \\(R\\le\\sqrt5(1-2p_*)\\approx0.716201082\\). This is a rigorous universal cap, not the conjectured sharp value. If the aligned code has no vacuum component, the stronger bound \\(p\\ge(13-\\sqrt{19})/25\\) holds. The shared local error budget gives explicit constraints on all excitation sectors. Let \\(P_k\\) project onto",
+  "doi": "10.5281/zenodo.25068261",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication files for \"Does Societal Trust Speed Treaty Ratification? A Country-Treaty-Year Test with Treaty Fixed Effects, 2000-2020\"",
+  "url": "https://zenodo.org/records/25067752",
+  "published": "2026-12-10",
+  "authors": [
+   "Bayraktar, Murat"
+  ],
+  "summary": "Country-treaty-year dataset (108 countries, 304 United Nations multilateral treaties, 2000-2020; 371,906 observations and 5,354 ratification events), Stata do-file, log, codebook and README that reproduce every table and figure of the article. The dataset combines ratification records from Vignoli and Onderco (2025) with generalized trust from the European Values Study and World Values Survey, V-Dem democracy indices, World Bank income data and United Nations General Assembly ideal points.",
+  "doi": "10.5281/zenodo.25067752",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 50,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A regular vacuum Lovelock horizon with nonuniform surface gravity",
+  "url": "https://zenodo.org/records/25068047",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "A regular vacuum Lovelock horizon with nonuniform surface gravity The remaining field equations do not universally restore constant surface gravity on a degenerate Lovelock branch. An exact five-dimensional vacuum Einstein–Gauss–Bonnet metric has a smooth stationary Killing horizon with compact section \\(S^1\\times\\Sigma_2\\) and a positive, transversely nonconstant surface gravity for one globally fixed Killing generator. This supplies the existence witness asked for in Ghosh–Sarkar, concluding discussion and Appendix C . Use the action density \\(R-2\\Lambda+\\alpha\\mathcal L_{\\rm GB}\\), with field equation \\(E=G+\\Lambda g+\\alpha H_{\\rm GB}=0\\). For a direct product \\(g=g_3\\oplus h_2\\), all mixed Riemann components vanish and each factor's intrinsic Gauss–Bonnet tensor is identically zero. Denote the scalar curvatures by \\(R_M,R_K\\). The full tensor blocks are \\[ E|_M=(1+2\\alpha R_K)G_M+(\\Lambda-R_K/2)g_3, \\qquad E|_K=(1+2\\alpha R_M)G_K+(\\Lambda-R_M/2)h_2. \\] The mixed blocks vanish. Since \\(G_K=0\\) in two dimensions, \\(R_K=R_M=2\\Lambda\\) and \\(\\alpha\\Lambda=-1/4\\) solve every equation, independently of the traceless Ricci tensor of \\(g_3\\). This is a full product reduction, not a che",
+  "doi": "10.5281/zenodo.25068047",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exact time reversal of finite observable-algebra leakage",
+  "url": "https://zenodo.org/records/25068043",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Exact time reversal of finite observable-algebra leakage For a finite observable algebra, leakage to a unitarily rotated copy can distinguish a unitary from its inverse. Its exact reversal symmetry is decided by the ratios of multiplicity to matrix dimension, with an additional two-block case. Write \\[ \\mathcal H=\\bigoplus_{j=1}^{r}(\\mathbb C^{n_j}\\otimes\\mathbb C^{d_j}),\\qquad \\mathcal A=\\bigoplus_{j=1}^{r}(I_{n_j}\\otimes M_{d_j}(\\mathbb C)),\\qquad w_j=n_j/d_j,\\quad N=\\dim\\mathcal H. \\] For the Zanardi–Lewis leakage \\(f_{\\mathcal A}(U)=K(\\mathcal A,U\\mathcal A U^\\dagger)\\), the identity \\(f_{\\mathcal A}(U)=f_{\\mathcal A}(U^\\dagger)\\) holds for every unitary precisely when all \\(w_j\\) agree or there are exactly two central blocks and \\(\\min(n_j,d_j)=1\\) in both. Every finite unitary can be written as \\(e^{iH}\\) for a Hermitian \\(H\\), so the same criterion characterizes types that are even in time for every time-independent Hamiltonian. Let \\(P_j\\) be the Hilbert–Schmidt projection onto the \\(j\\)th algebra block, and let \\(\\operatorname{Ad}_U(X)=UXU^\\dagger\\). Set \\(T_{ij}(U)=\\|P_i\\operatorname{Ad}_U P_j\\|_{\\mathrm{HS}}^2\\), using the Hilbert–Schmidt norm on maps on operator space. ",
+  "doi": "10.5281/zenodo.25068043",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A distance-uniform risk bound for locally postselected surface-code memory",
+  "url": "https://zenodo.org/records/25068006",
+  "published": "2026-12-10",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "For the original locally postselected three-round rotated surface-code \\(Z\\) memory, accepted logical risk can be bounded uniformly as the code distance grows. At physical noise at most \\(0.0005\\), an explicit bound decays exponentially in distance, up to a quadratic prefactor. The proof controls conditioning on acceptance by deleting fault components whose removal preserves the remaining accepted computation; it does not require a distance-independent lower bound on the overall retention rate. The target is the distance-uniform frontier in Scavino Alfaro, arXiv:2612.06668v1, §4, Table 3 and Appendix C , for the v1.0.0 circuit and decoder . The decoder uses degree clocks, no extra ticks, internal closure, exact local maximum-likelihood-class decisions and rejection beyond nullity 12. Its calibration remains the specified source calibration; the physical evaluation rate is a separate parameter. The explicit uniform guarantee Let \\(A\\) be acceptance and \\(B\\) logical failure. To define the second event, let \\(x\\) be a history's set of occupied visible fault labels, and let \\(Hx\\) be their detector syndrome, formed by exclusive OR. The detector graph \\(G\\) joins detectors touched by o",
+  "doi": "10.5281/zenodo.25068006",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Review data and code for \"Physical activity, fitness and the effects of exercise on competitive play in esports: a systematic review\"",
+  "url": "https://zenodo.org/records/25067896",
+  "published": "2026-12-10",
+  "authors": [
+   "Pérez Restrepo, Thomas",
+   "Gaviria-Alzate, Samuel José"
+  ],
+  "summary": "This dataset accompanies a systematic review of physical activity, fitness and exercise in competitive esports players. It contains a source-linked selection register, characteristics of 69 primary reports assigned to 64 study groups, quantitative extractions, appraisal tables, figures and reproducible analysis code. The outcome map identifies which interventions measured play against an opponent and which compared wins. Thomas P&eacute;rez Restrepo and Samuel Jos&eacute; Gaviria-Alzate reviewed the evidence and agreed the final decisions. The historical protocol and amendments document changes. Study selection closed on 19 November 2026. Version 2 adds amendment 2, which clarifies the screening workflow, amendment 3, which records the supplementary searches of 9 December 2026, and the December 2026 update, with the full screening log (Supplement S2) and updated figure code. Version 1 is preserved unchanged. &nbsp;",
+  "doi": "10.5281/zenodo.25067896",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 9,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Advancements in IoMT-based gait freezing prediction for parkinson's disease utilizing optimization algorithms",
+  "url": "https://doi.org/10.1016/j.sasc.2026.200690",
+  "published": "2027-06",
+  "authors": [
+   "Reza Ariana",
+   "Mohamad Reza Majma",
+   "Somayyeh Jafarali Jassbi"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.sasc.2026.200690",
+  "arxiv_id": null,
+  "query": "photonic computing accelerator",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ }
+]

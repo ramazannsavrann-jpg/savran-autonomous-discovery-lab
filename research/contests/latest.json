@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-09T18:00:17+00:00",
+ "checked_at": "2026-12-10T19:47:21+00:00",
  "evidence_class": "E",
  "note": "Uygunluk puanı sezgiseldir; kazanç olasılığı değildir. Katılım için hesap + KYC + (varsa) giriş ücreti sahibin kararıdır. Bulgu yalnız doğrulanmış kanıtla (PoC) ve sahibin onayıyla gönderilir.",
  "sources": {
@@ -22,7 +22,7 @@
    "code_access": null,
    "repo": null,
    "url": "https://cantina.xyz/bounties/f9df94db-c7b1-434b-bb06-d1360abdd1be",
-   "findings": 1195,
+   "findings": 1200,
    "entry_fee_usd": 0.0,
    "kyc": true,
    "poc_required": null,
@@ -88,7 +88,7 @@
    "code_access": null,
    "repo": null,
    "url": "https://cantina.xyz/bounties/55316f42-3c5e-4746-9bd0-0f18dcbc344b",
-   "findings": 2245,
+   "findings": 2251,
    "entry_fee_usd": 0.0,
    "kyc": true,
    "poc_required": null,
@@ -110,7 +110,7 @@
    "code_access": null,
    "repo": null,
    "url": "https://cantina.xyz/bounties/35a5f0a1-2ffd-432c-8f3b-77d169add8c3",
-   "findings": 1717,
+   "findings": 1719,
    "entry_fee_usd": 0.0,
    "kyc": false,
    "poc_required": null,
@@ -176,7 +176,7 @@
    "code_access": null,
    "repo": null,
    "url": "https://cantina.xyz/bounties/4d285eee-602e-440a-845e-25e155cec26a",
-   "findings": 646,
+   "findings": 648,
    "entry_fee_usd": 0.0,
    "kyc": true,
    "poc_required": null,
@@ -198,7 +198,7 @@
    "code_access": null,
    "repo": null,
    "url": "https://cantina.xyz/bounties/2acbecd1-3a5e-44fb-a324-a524c156d690",
-   "findings": 166,
+   "findings": 167,
    "entry_fee_usd": 0.0,
    "kyc": true,
    "poc_required": null,
@@ -220,7 +220,7 @@
    "code_access": null,
    "repo": null,
    "url": "https://cantina.xyz/bounties/83b38645-7554-43c3-88d4-cac2910650b7",
-   "findings": 1428,
+   "findings": 1441,
    "entry_fee_usd": 0.0,
    "kyc": true,
    "poc_required": null,
@@ -250,7 +250,7 @@
    "poc_required": null,
    "open": false,
    "upcoming": false,
-   "days_left": -6.2,
+   "days_left": -7.3,
    "fit_score": 0.0
   },
   {
@@ -272,7 +272,7 @@
    "poc_required": null,
    "open": false,
    "upcoming": false,
-   "days_left": -36.0,
+   "days_left": -37.1,
    "fit_score": 0.0
   },
   {
@@ -294,7 +294,7 @@
    "poc_required": true,
    "open": false,
    "upcoming": false,
-   "days_left": -195.9,
+   "days_left": -197.0,
    "fit_score": 0.0
   },
   {
@@ -316,7 +316,7 @@
    "poc_required": true,
    "open": false,
    "upcoming": false,
-   "days_left": -218.9,
+   "days_left": -220.0,
    "fit_score": 0.0
   },
   {
@@ -338,7 +338,7 @@
    "poc_required": false,
    "open": false,
    "upcoming": false,
-   "days_left": -238.9,
+   "days_left": -240.0,
    "fit_score": 0.0
   },
   {
@@ -360,7 +360,7 @@
    "poc_required": false,
    "open": false,
    "upcoming": false,
-   "days_left": -246.9,
+   "days_left": -248.0,
    "fit_score": 0.0
   },
   {
@@ -382,7 +382,7 @@
    "poc_required": false,
    "open": false,
    "upcoming": false,
-   "days_left": -251.9,
+   "days_left": -253.0,
    "fit_score": 0.0
   },
   {
@@ -404,7 +404,7 @@
    "poc_required": true,
    "open": false,
    "upcoming": false,
-   "days_left": -256.9,
+   "days_left": -258.0,
    "fit_score": 0.0
   },
   {
@@ -426,7 +426,7 @@
    "poc_required": false,
    "open": false,
    "upcoming": false,
-   "days_left": -259.9,
+   "days_left": -261.0,
    "fit_score": 0.0
   },
   {
@@ -448,7 +448,7 @@
    "poc_required": false,
    "open": false,
    "upcoming": false,
-   "days_left": -266.9,
+   "days_left": -268.0,
    "fit_score": 0.0
   }
  ]
