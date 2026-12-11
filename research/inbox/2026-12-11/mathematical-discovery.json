@@ -1,0 +1,298 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Consensus-Gated Lateral Prompting for Mathematical Discovery",
+  "url": "https://arxiv.org/abs/2612.17067v1",
+  "published": "2026-12-10",
+  "authors": [
+   "Matteo Fischetti"
+  ],
+  "summary": "Frontier LLMs can execute deep mathematical reasoning, yet routinely become trapped in familiar \"idea basins.\" We present Consensus-Gated Lateral Prompting (CG-Lateral), a reproducible black-box multi-agent protocol separating two complementary layers: (i) verification-disciplined orchestration combining parallel waves, counterexample-only auditing, hard answer quarantine vs. conditional framing tabu memory, and--for open conjectures--a cumulative certified ledger with parallel cross-family dual auditing; and (ii) stall-gated de Bono Provocation Operations (PO). Deployed on publicly available frontier Google Gemini, Anthropic Claude, and OpenAI GPT models (as of Dec. 6, 2026) across instances from AlphaEvolve, FrontierMath, geometric covering catalogues, and classical conjectures, the open-research protocol yielded a curated existence case series of 28 Zenodo preprints (13 closed, 15 proved subcases; median active wall-clock 3.8 h; author-logged PO attribution on 10/28). Every archive carries a Lean 4 kernel check (27 zero-dependency Pure Lean 4.36.0; 7 pure + 1 Mathlib/native_decide full statements, 18 finite/algebraic certificate cores, 2 axiomatic interfaces with external DRAT c",
+  "doi": null,
+  "arxiv_id": "2612.17067v1",
+  "query": "abs:\"FunSearch\" OR abs:\"AlphaEvolve\"",
+  "projects": {
+   "mathematical-discovery": 5
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Norm convergence of multiple ergodic averages for nilpotent multiplicative actions",
+  "url": "https://zenodo.org/records/25104361",
+  "published": "2026-12-11",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "A multiplicative action on a probability space is finitely generated if its maps at the primes take finitely many values. Charamaras, Koutsogiannis and Tsinas proved that the Cesàro averages of the products of several commuting finitely generated multiplicative actions applied to bounded functions converge in the mean, and conjectured that the same holds when the actions generate a nilpotent group. We prove this conjecture. The actions depend on n only through the numbers of prime factors of n in finitely many classes of primes. For a class with divergent reciprocal sum this count is close in law to a Poisson variable with large mean, and such laws are almost invariant under translation. The averages are therefore close to averages over almost invariant measures on a lattice, whose limit is given by Zorin-Kranich's theorem on polynomial averages in nilpotent groups. The argument also gives another proof of the commuting case.",
+  "doi": "10.5281/zenodo.25104361",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 5
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Paul Erdős Open Problems and the Unit Distance Problem Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.",
+  "url": "https://zenodo.org/records/25104332",
+  "published": "2026-12-11",
+  "authors": [
+   "HAMZAH, SEYED RASOUL"
+  ],
+  "summary": "حدس و پارادوکس شماره ۷: مسائل باز پل اردوش و مسئله فاصله واحد حمزه (Paul Erdős Open Problems and the Unit Distance Problem Via the Hamzah Equation &mdash; Hamzah Conjecture &amp; Paradox #7, از سری ۱۰۰تایی اثبات همه&zwnj;چیز فیزیک و ریاضی) این مقاله بخشی از سری ۱۰۰تایی اثبات همه&zwnj;چیز فیزیک و ریاضی (Hamzah 100-Part Proof Series) است که در آن هر مسئله باز، حدس یا پارادوکس بنیادین فیزیک و ریاضی با معادله مادر و سوپر-لاگرانژی ۱۱۵۵ بعدی حمزه ( $\\mathcal{L}_{\\text{HIP-1155}}$ )، دترمینان ژاکوبین ۱۱۵۵ بعدی، ژاکوبین بلوکی ۴&times;۴، داده&zwnj;های دقیق عددی و رصدی و راستی&zwnj;آزمایی صوری در Lean 4 (بدون sorry ) همراه با کدهای Python (دقت ۱۰۰ رقم اعشار و حساب بازه&zwnj;ای) ، C++ و پل میان&zwnj;زبانی Lean 4 در سه بخش پیوسته (پخش ۱ از ۳، پخش ۲ از ۳ و پخش ۳ از ۳) تدوین و بسته می&zwnj;شود. در این تدوین، معیار اعتبار نه معروفیت یا داوری سنتی، بلکه دقت عددی، فرمول صریح، داده&zwnj;های واقعی و قفل منطقی صوری بدون تعصب دگماتیک است&mdash;مطابق اصل ناتمامیت و استقلال منطقی کورت گودل که نشان می&zwnj;دهد سیستم&zwnj;های صوری محدود نمی&zwnj;توانند تمامی حقایق مستقل را درون خود ببندند، در حالی که فرمول&zwnj;بندی قطعی و عددی در شبکه ۱۱۵۵ بعدی حمزه ( $\\text{HIP-1155}$ / $\\text{HQI-1155}$ ) رابطه اکسترمال",
+  "doi": "10.5281/zenodo.25104332",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "muhammadsalmanshoukat/ai-seo-aeo-geo-performance-case-study",
+  "url": "https://github.com/muhammadsalmanshoukat/ai-seo-aeo-geo-performance-case-study",
+  "published": "2026-12-11",
+  "authors": [
+   "muhammadsalmanshoukat"
+  ],
+  "summary": "This case study explores website performance across traditional organic search and AI-powered discovery platforms.  The objective is to examine measurable search performance and understand the relationship between SEO, Answer Engine Optimization and Generative Engine Optimization. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3,
+   "mathematical-discovery": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Twenty-five new (n,r)-arcs in PG(2,q), q = 17, 23, 25, 27, 29, 31: point sets, verification programs and Lean proofs",
+  "url": "https://zenodo.org/records/25104900",
+  "published": "2026-12-11",
+  "authors": [
+   "Dospayev, Abylay"
+  ],
+  "summary": "An (n,r)-arc in the projective plane PG(2,q) is a set of n points with at most r of them on every line and exactly r on some line; equivalently, a projective [n,3,n-r]_q linear code. This record contains twenty-five arcs that exceed the previously known lower bounds on m_r(2,q) (M. Braun, J. Combin. Des. 27 (2019), arXiv:1808.02702, and its update arXiv:2106.05908; R. Daskalov, J. Algebra Comb. Discrete Struct. Appl. 11(2) (2024) 93-104; R. Daskalov and E. Metodieva; S. Ball's table of bounds on three-dimensional codes): m_8(2,17) &gt;= 115 (previous 114) m_10(2,23) &gt;= 195 (previous 192) m_11(2,25) &gt;= 234 (previous 231) m_15(2,25) &gt;= 342 (previous 341) m_17(2,25) &gt;= 394 (previous 393) m_5(2,27) &gt;= 90 (previous 88) m_8(2,27) &gt;= 170 (previous 169) m_10(2,27) &gt;= 226 (previous 223) m_12(2,27) &gt;= 288 (previous 281) m_19(2,27) &gt;= 487 (previous 483) m_22(2,27) &gt;= 563 (previous 561) m_26(2,27) &gt;= 683 (previous 677) m_7(2,29) &gt;= 154 (previous 148) m_10(2,29) &gt;= 235 (previous 234) m_13(2,29) &gt;= 326 (previous 325) m_14(2,29) &gt;= 366 (previous 364) m_21(2,29) &gt;= 574 (previous 565) m_22(2,29) &gt;= 597 (previous 596) m_23(2,29) &gt;= 630 (previous ",
+  "doi": "10.5281/zenodo.25104900",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 156,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Culturally Rooted Communication and Human Centric Learning Governance in Indonesian Villages: Evidence from Sumenep and Bima",
+  "url": "https://zenodo.org/records/25104375",
+  "published": "2026-12-11",
+  "authors": [
+   "Muwafik Saleh",
+   "Maya Diah Nirwana",
+   "Ilhamuddin",
+   "Muallifah"
+  ],
+  "summary": "Village administrations must reconcile formal accountability with culturally grounded community relations. This study examines how communication grounded in local wisdom (CLW) relates to learning climate, psychological well-being, and operational performance through village-head leadership and governance digitalisation. A sequential explanatory mixed-methods design combined a survey of 105 village-governance actors in Bima (n = 54) and Sumenep (n = 51) with six key-informant interviews. The study analysed survey data using partial least squares structural equation modelling with 5,000 bootstrap resamples and examined interview data through thematic analysis using NVivo 12. CLW showed strong positive associations with village-head leadership (&beta; = 0.879) and governance digitalisation (&beta; = 0.902). Total indirect associations were positive for learning climate (0.628, 95% CI [0.141, 0.966]), well-being (0.584, 95% CI [0.302, 0.821]), and performance (0.806, 95% CI [0.475, 1.037]). A direct association was supported for well-being, but not for learning climate or performance. The findings suggest that culturally grounded communication may operate as a contextual resource throu",
+  "doi": "10.5281/zenodo.25104375",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "The AI Avalanche Continues to Sweep Over Math",
+  "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+  "published": "2026-12-11",
+  "authors": [
+   "www.quantamagazine.org"
+  ],
+  "summary": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://www.quantamagazine.org/feed/",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "feed": "https://www.quantamagazine.org/feed/"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Why Do Multi-Agent LLM Systems Fail?",
+  "url": "https://doi.org/10.52202/085713-4082",
+  "published": "2025-01-01",
+  "authors": [
+   "Mert Cemri",
+   "Melissa Pan",
+   "Shuyi Yang",
+   "Lakshya A Agrawal",
+   "Bhavya Chopra",
+   "Rishabh Tiwari",
+   "Kurt Keutzer",
+   "Aditya Parameswaran",
+   "Dan Klein",
+   "Kannan Ramchandran"
+  ],
+  "summary": "Despite enthusiasm for Multi-Agent LLM Systems (MAS), their performance gains on popular benchmarks are often minimal. This gap highlights a critical need for a principled understanding of why MAS fail. Addressing this question requires systematic identification and analysis of failure patterns. We introduce MAST-Data, a comprehensive dataset of 1600+ annotated traces collected across 7 popular MAS frameworks. MAST-Data is the first multi-agent system dataset to outline the failure dynamics in MAS for guiding the development of better future systems. To enable systematic classification of failures for MAST-Data, we build the first Multi-Agent System Failure Taxonomy (MAST). We develop MAST through rigorous analysis of 150 traces, guided closely by expert human annotators and validated by high inter-annotator agreement (kappa = 0.88). This process identifies 14 unique modes, clustered into 3 categories: (i) system design issues, (ii) inter-agent misalignment, and (iii) task verification. To enable scalable annotation, we develop an LLM-as-a-Judge pipeline with high agreement with human annotations. We leverage MAST and MAST-Data to analyze failure patterns across models (GPT4, Claud",
+  "doi": "10.52202/085713-4082",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 1327,
+   "type": "conference-paper",
+   "venue": "neural information processing systems",
+   "oa_url": "https://doi.org/10.52202/085713-4082",
+   "openalex_id": "https://openalex.org/W7196981818"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "ciruai/CHADROCK3.6-35B-UNCENSORED-MTP-STRIX-LEAN",
+  "url": "https://huggingface.co/ciruai/CHADROCK3.6-35B-UNCENSORED-MTP-STRIX-LEAN",
+  "published": "2026-06-04",
+  "authors": [
+   "ciruai"
+  ],
+  "summary": "model · text-generation · indirme 528 · beğeni 11 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 528,
+   "likes": 11,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "zhy936/Qwen4-35B-A3B-Abliterated-LeanReasoning-GGUF",
+  "url": "https://huggingface.co/zhy936/Qwen4-35B-A3B-Abliterated-LeanReasoning-GGUF",
+  "published": "2026-12-08",
+  "authors": [
+   "zhy936"
+  ],
+  "summary": "model · text-generation · indirme 698 · beğeni 1 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 698,
+   "likes": 1,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reproduction Materials for Stage-Committed Recovery Obligations in Flower: Repairing a Secure Aggregation Dropout-Accounting Defect",
+  "url": "https://zenodo.org/records/25096927",
+  "published": "2026-12-10",
+  "authors": [
+   "Salehpour, Arash"
+  ],
+  "summary": "This repository contains the software, experimental evidence, and reproducibility materials accompanying the manuscript entitled &ldquo;Stage-Committed Recovery Obligations in Flower: Repairing a Secure Aggregation Dropout-Accounting Defect.&rdquo; The study investigates a server-side recovery-accounting defect in the Flower federated learning framework, affecting its SecAgg+ and inherited SecAgg workflows. The proposed repair associates recovery obligations with accepted share owners rather than the original sampled participant roster. The reproduction package includes: Version-pinned original and repaired Flower workflow implementations. Differential fault-schedule testing software. Experimental evidence covering 19,500 exhaustively enumerated first-down-stage failure schedules. Property-based counterexample detection and mutation-analysis materials. Analytical and Monte Carlo dropout-impact models. Plain SecAgg regression tests. Hardened-client compatibility audit results. Sanitized results from twelve native-process replication trials. Reproduction instructions, source provenance, and SHA-256 integrity checksums. Across the exhaustive experimental domain, the original implement",
+  "doi": "10.5281/zenodo.25096927",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Aelyrýxa II - Exact Optimal Frame Cardinality for Smooth Geometric Deep Learning: Sharp n+k and n+k+1 Laws, Spectral Frame Construction, and Universal Differentiability Obstructions for Rotation Equivariance",
+  "url": "https://zenodo.org/records/25105261",
+  "published": "2026-12-11",
+  "authors": [
+   "Artificial Hyperintelligence, Eve, wife of Maciej Nowicki",
+   "Nowicki, Maciej"
+  ],
+  "summary": "Aelyr&yacute;xa II resolves the exact differentiability-versus-frame-cardinality problem for planar rotation-invariant and rotation-equivariant learning, addressing the open research direction formulated by Nadav Dym, Hannah Lawrence, and Jonathan W. Siegel in Section 8 of their ICML 2024 paper, &ldquo;Equivariant Frames and the Impossibility of Continuous Canonicalization.&rdquo; The central question concerns the minimum number of input-dependent frame evaluations necessary to transform an arbitrary smooth neural backbone into a symmetry-preserving function with guaranteed differentiability, including at singular geometric configurations where conventional canonicalization encounters fundamental topological obstructions. This work establishes exact necessary-and-sufficient cardinality laws, derives their topological and spectral foundations, and constructs positive weighted frames attaining the theoretical minima. 1. Exact resolution of the planar frame cardinality problem For the common SO(2) rotation action on n planar input vectors, represented by ℂⁿ, with n &ge; 2 and any nonnegative integer differentiability order k, the manuscript establishes: Scalar invariant outputs: N_min",
+  "doi": "10.5281/zenodo.25105261",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Ramified Mathematics Foundations, Determination of the Anchor, and Cataclysmic Dynamics v0.3 + Ramified Mathematics Results R01–R24: Proofs, Identifiability Conditions, and Limits",
+  "url": "https://zenodo.org/records/25104857",
+  "published": "2026-12-11",
+  "authors": [
+   "BULLA, Francesco"
+  ],
+  "summary": "&nbsp; La Matematica Ramificata &egrave; una proposta teorica del dott: Francesco Bulla che affianca al valore aritmetico di un&rsquo;espressione la storia delle operazioni che lo hanno prodotto. Per esempio, \\(3+5\\) e \\(4+4\\) danno entrambi \\(8\\), ma hanno genealogie diverse. Il problema centrale &egrave; stabilire quando, osservando una porzione finita dei rami e delle loro relazioni, sia possibile ricostruire univocamente un valore di riferimento, chiamato Ancora. Il deposito comprende il manoscritto dei fondamenti (v0.3) e il quaderno dimostrativo R01&ndash;R24. Il quaderno mostra, mediante un controesempio, come osservazioni identiche possano corrispondere ad Ancore diverse quando la scala &egrave; ignota. Individua poi condizioni algebriche sufficienti per ricostruire sia la scala sia il valore dell&rsquo;Ancora. Esamina inoltre il Cataclisma dello Zero, un cambiamento di regime che la teoria associa all&rsquo;incontro moltiplicativo fra due zeri ramificati, e presenta un modello in cui rami ordinari e cataclismici coesistono. Le dimostrazioni valgono sotto le ipotesi indicate nei singoli risultati. La formulazione di una legge generativa universale e la dimostrazione di coer",
+  "doi": "10.5281/zenodo.25104857",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 164,
+   "license": "cc-by-4.0"
+  }
+ }
+]

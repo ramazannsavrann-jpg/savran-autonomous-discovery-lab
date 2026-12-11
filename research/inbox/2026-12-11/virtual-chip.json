@@ -1,0 +1,330 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ncbo/ncbo_annotator: v7.10.0",
+  "url": "https://zenodo.org/records/25099756",
+  "published": "2026-12-11",
+  "authors": [
+   "Michael Dorf",
+   "NCBO Deployer",
+   "Manuel Salvadores",
+   "Jennifer Vendetti",
+   "Paul R Alexander",
+   "Alex Skrenchuk",
+   "Darren Weber"
+  ],
+  "summary": "What's Changed Declare benchmark as a runtime dependency by @alexskr in https://github.com/ncbo/ncbo_annotator/pull/53 Drop the fixed sleep after the Redis pipeline in annotate_direct by @alexskr in https://github.com/ncbo/ncbo_annotator/pull/54 Full Changelog : https://github.com/ncbo/ncbo_annotator/compare/v7.9.0...v7.10.0",
+  "doi": "10.5281/zenodo.25099756",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 27,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+  "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+  "published": "2026-12-11",
+  "authors": [
+   "riscv.org"
+  ],
+  "summary": "ISO/IEC JTC 1 has ratified the RISC-V Instruction Set Manual Volumes I and II as ISO/IEC 26791-1 and ISO/IEC 26791-2. Discover why this represents a defining milestone in the evolution of open computing. The post RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards appeared first on RISC-V International .",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://riscv.org/feed/",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "feed": "https://riscv.org/feed/"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Inclusive education with AI: supporting special needs and tackling language barriers",
+  "url": "https://doi.org/10.1007/s43681-025-00824-3",
+  "published": "2025-09-12",
+  "authors": [
+   "Ricardo Fitas"
+  ],
+  "summary": "Classrooms are becoming increasingly diverse, with students spanning a range of linguistic backgrounds and abilities. AI offers innovative tools to help educators create more inclusive learning environments by breaking down language barriers and providing tailored support for children with special needs. This paper provides a comprehensive review of how AI technologies can facilitate inclusion in education. It is discussed AI-driven language assistance tools that enable real-time translation and communication in multilingual classrooms, and it is explored assistive technologies powered by AI that personalize learning for students with disabilities. The implications of these technologies for teachers are examined, including shifts in educator roles and workloads. General outcomes observed with AI integration—such as improved student engagement and performance—as well as challenges related to equitable access and the need for ethical implementation are highlighted. Finally, practical recommendations for educators, policymakers, and developers are offered to collaboratively harness AI in a responsible manner, ensuring that its benefits reach all learners.",
+  "doi": "10.1007/s43681-025-00824-3",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 304,
+   "type": "review",
+   "venue": "AI and Ethics",
+   "oa_url": "https://link.springer.com/content/pdf/10.1007/s43681-025-00824-3.pdf",
+   "openalex_id": "https://openalex.org/W4414591887"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Chronology and emplacement dynamics of the Poschiavo rock avalanche at the Younger Dryas–Holocene transition",
+  "url": "https://zenodo.org/records/25103918",
+  "published": "2026-12-09",
+  "authors": [
+   "Fankhauser, Janine",
+   "Mair, David",
+   "Ivy-Ochs, Susan",
+   "Aaron, Jordan",
+   "Christl, Marcus",
+   "Gautschi, Philip",
+   "Akçar, Naki"
+  ],
+  "summary": "The Mota dal Meschin deposit in the Poschiavo Valley, southeastern Switzerland, has previously been interpreted as glacial or mass-movement material, and its age, source area, and relationship to Lake Poschiavo have remained uncertain. In this study, we combine geomorphological mapping, sedimentological and petrographic observations, surface exposure dating with cosmogenic 10Be measurements, paleotopographic reconstruction, volume estimation, and rock avalanche runout modeling with DAN3D® to investigate the origin and emplacement of the deposit. Its irregular morphology, abundance of large angular boulders, locally preserved openwork fabric, and absence of a continuous overlying till support a rock avalanche origin and provide no evidence of substantial post-emplacement glacier overriding. Nine 10Be exposure ages define a statistically coherent population with a mean age of 11.1 ± 0.5 ka, indicating that the preserved surface deposit and Garbella ridge formed during one early Holocene event, shortly after the Younger Dryas–Holocene transition. However, this chronology does not exclude smaller or buried secondary failures. Petrographic, topographic, and modeling evidence favors a so",
+  "doi": "10.3897/sjg.119.214154",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DESY HEPScore23 Benchmark Results",
+  "url": "https://zenodo.org/records/25067262",
+  "published": "2026-12-10",
+  "authors": [
+   "Jan, Hartmann"
+  ],
+  "summary": "HEPScore23 results collected by DESY over the course of the RF2.0 project. Contents hs23_benchmarks_latest.csv:&nbsp; Contains an overview over all results in comma-separated values (CSV) format.&nbsp; The column \"raw_benchmark_result\" is a reference to the corresponding json file, as returned by HEPScore23. raw/benchmark/*.json :&nbsp; Contain detailed result for all benchmarks. The content of these files is created by the HEPScore23 benchmark suite. All Hostnames and IP addresses in the files are anonymized by hashing them with Secure Hash Algorithm 1 (SHA-1) &nbsp; &nbsp;",
+  "doi": "10.5281/zenodo.25067262",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "husseinjabbarabd/immune-memory-fpga-ids: v1.0",
+  "url": "https://zenodo.org/records/25104132",
+  "published": "2026-12-11",
+  "authors": [
+   "Hussein Jabbar Abd"
+  ],
+  "summary": "Code and simulation results for the IJIES paper on exact compilation of a supervised artificial immune memory into block-RAM tables.",
+  "doi": "10.5281/zenodo.25104132",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "gkmsvm-lite",
+  "url": "https://zenodo.org/records/25100166",
+  "published": "2026-12-11",
+  "authors": [
+   "He, Adam Youlin"
+  ],
+  "summary": "Added K-fold cross-validation ( cross_val_gkmsvm , cross_val_gkmsvr , CLI train -x / trainsvr -x ): stratified K-fold for classification and K-fold for SVR, computing the $N \\times N$ Gram matrix once and slicing per fold for solver=&quot;libsvm&quot; , and placing each positive together with its shuffled negatives when neg_seqs=&quot;dinuc_shuffle&quot; . Direct VCF/TSV variant extraction and scoring ( read_variants , extract_variants , CLI score-variants -i &lt;vcf/tsv&gt; --genome ), expanding multi-allelic VCF rows and handling SNPs and indels in centered windows. Negative sequence generation ( dinuc_shuffle via dinuc-shuf , generate_gc_matched_negatives , CLI gkmsvm negatives , and neg_seqs=&quot;dinuc_shuffle&quot; / train --dinuc-shuffle ). Transparent gzip support for FASTA/BED/narrowPeak/VCF/TSV I/O (detected by magic bytes on read, .gz extension on write). CLI and API parity: set_num_threads / -T / --threads , --no-header ( predict , deltasvm , score-variants ), --mode ( explain ), --batch-size ( ism , explain , score-variants ), .npz support in to-deltasvm / deltasvm , --n-components / --tol / --max-iter / --max-gram-gb / --seed on train / trainsvr , and Linux aarch64 wh",
+  "doi": "10.5281/zenodo.25100166",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 17,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ncbo/ncbo_cron: v7.10.0",
+  "url": "https://zenodo.org/records/25100064",
+  "published": "2026-12-11",
+  "authors": [
+   "Michael Dorf",
+   "NCBO Deployer",
+   "Jennifer Vendetti",
+   "Alex Skrenchuk",
+   "Paul R Alexander",
+   "Manuel Salvadores",
+   "Syphax bouazzouni",
+   "Darren Weber"
+  ],
+  "summary": "What's Changed Declare benchmark as a runtime dependency by @alexskr in https://github.com/ncbo/ncbo_cron/pull/160 Full Changelog : https://github.com/ncbo/ncbo_cron/compare/v7.9.0...v7.10.0",
+  "doi": "10.5281/zenodo.25100064",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 275,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ncbo/ontologies_linked_data: v7.10.0",
+  "url": "https://zenodo.org/records/25099754",
+  "published": "2026-12-11",
+  "authors": [
+   "Paul R Alexander",
+   "Manuel Salvadores",
+   "Michael Dorf",
+   "Alex Skrenchuk",
+   "Jennifer Vendetti",
+   "NCBO Deployer",
+   "Syphax bouazzouni",
+   "Darren Weber",
+   "Timothy Redmond",
+   "Matthew Horridge"
+  ],
+  "summary": "What's Changed Declare benchmark as a runtime dependency by @alexskr in https://github.com/ncbo/ontologies_linked_data/pull/345 Only unindex a deleted submission's own search entries by @alexskr in https://github.com/ncbo/ontologies_linked_data/pull/343 Pass a configurable bulk-load chunk size to goo by @alexskr in https://github.com/ncbo/ontologies_linked_data/pull/347 Full Changelog : https://github.com/ncbo/ontologies_linked_data/compare/v7.9.0...v7.10.0",
+  "doi": "10.5281/zenodo.25099754",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 390,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ncbo/goo: v7.10.0",
+  "url": "https://zenodo.org/records/25099752",
+  "published": "2026-12-11",
+  "authors": [
+   "Manuel Salvadores",
+   "Michael Dorf",
+   "Syphax bouazzouni",
+   "Jennifer Vendetti",
+   "Paul R Alexander",
+   "Alex Skrenchuk",
+   "Vincent Emonet",
+   "Timothy Redmond",
+   "Imad Bourouche",
+   "jlamarque34"
+  ],
+  "summary": "What's Changed Declare benchmark as a runtime dependency by @alexskr in https://github.com/ncbo/goo/pull/206 Make the bulk-load chunk size configurable by @alexskr in https://github.com/ncbo/goo/pull/207 Full Changelog : https://github.com/ncbo/goo/compare/v7.9.0...v7.10.0",
+  "doi": "10.5281/zenodo.25099752",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 115,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PcmRandomnets - CHEMBL35 dataset",
+  "url": "https://zenodo.org/records/25098540",
+  "published": "2026-12-11",
+  "authors": [
+   "Jespers, Chiel",
+   "Béquignon, Olivier J. M.",
+   "Preuss, Mike",
+   "van Westen, Gerard J. P."
+  ],
+  "summary": "CHEMBL35 dataset mirroring data preparation from the Beyond the Hype benchmark: Lenselink, E. B., ten Dijke, N., Bongers, B., Papadatos, G., van Vlijmen, H. W. T., Kowalczyk, W., IJzerman, A. P., &amp; van Westen, G. J. P. (2017). Beyond the hype: deep neural networks outperform established methods using a ChEMBL bioactivity benchmark set. Journal of Cheminformatics, 9, 45. https://doi.org/10.1186/s13321-017-0232-0",
+  "doi": "10.5281/zenodo.25098540",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-sa-3.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication package: Do Chinese Loan Terms Track Recipient Institutions? A Registered Regional Test for Latin America and the Caribbean, 2000–2021",
+  "url": "https://zenodo.org/records/25103783",
+  "published": "2026-12-11",
+  "authors": [
+   "Merlet Echavarría, Alfredo Agustín"
+  ],
+  "summary": "Replication package for the paper \"Do Chinese Loan Terms Track Recipient Institutions? A Registered Regional Test for Latin America and the Caribbean, 2000&ndash;2021\". It contains the Python scripts that rebuild the loan panel (828 loans) from AidData's Global Chinese Development Finance Dataset 3.0 and the World Bank's Worldwide Governance Indicators (2026 update) and estimate the registered models, robustness checks and the sensitivity analysis without central-bank swap drawdowns; the list of AidData record IDs in the sample; and the results tables. The original datasets are not redistributed: AidData's dataset is licensed under ODC-By and must be attributed to AidData (Custer et al., 2023); the WGI come from the World Bank. See README.md in the archive for reproduction steps. Analysis plan (registered retrospectively): https://osf.io/g8x7p/",
+  "doi": "10.5281/zenodo.25103783",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "oguzserdar/nemotron-lightning-verilog-sft-data",
+  "url": "https://huggingface.co/datasets/oguzserdar/nemotron-lightning-verilog-sft-data",
+  "published": "2026-12-11",
+  "authors": [
+   "oguzserdar"
+  ],
+  "summary": "dataset · - · indirme 152 · beğeni 0 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 152,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "other"
+  }
+ }
+]

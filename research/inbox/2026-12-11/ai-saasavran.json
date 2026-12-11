@@ -1,0 +1,844 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "tusarimran007/n8n-geo-seo-agent.",
+  "url": "https://github.com/tusarimran007/n8n-geo-seo-agent.",
+  "published": "2026-12-11",
+  "authors": [
+   "tusarimran007"
+  ],
+  "summary": "An automated n8n workflow powered by Google Gemini that turns any blog URL and brand name into a 5-section Generative Engine Optimization (GEO), schema markup, and AI search visibility report via an interactive web form. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 7
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "charetterat/ai-search-visibility-seo-stack",
+  "url": "https://github.com/charetterat/ai-search-visibility-seo-stack",
+  "published": "2026-12-11",
+  "authors": [
+   "charetterat"
+  ],
+  "summary": "Track brand citations across ChatGPT, Perplexity & Google AI Overviews: managed GEO platforms vs open-source LLM crawlers. (★0, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 6
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
+  "url": "https://arxiv.org/abs/2612.16149v1",
+  "published": "2026-12-10",
+  "authors": [
+   "Yixin Wu",
+   "Haipeng Li",
+   "Jin Ning"
+  ],
+  "summary": "Sedimentological interpretations are argumentative: a paper asserts that a facies association records a particular process, supports the assertion with field, core or experimental evidence, and often disagrees with earlier work. Literature search returns passages, not arguments, and a general-purpose language model asked the same question answers fluently while silently inventing or misattributing the underlying evidence, a failure mode familiar from hallucination studies (Ji et al., 2023). We build, from 47 sedimentology and stratigraphy documents, a knowledge base that stores both entity-level knowledge (15,961 entities, 24,765 relations) and an argument layer of 1,470 Toulmin-style claims with 2,144 evidence spans, of which 97.5% are matched verbatim to the source text, plus 1,805 cross-paper stance judgements (292 supporting, 44 contradictory). We then evaluate six retrieval conditions that differ only in what is placed in the context window: no context, text chunks, chunks plus graph, chunks plus graph plus claims, chunks plus claims, and an oracle that receives the evidence known to be relevant. Forty cross-paper questions in five categories are answered by a locally served 2",
+  "doi": null,
+  "arxiv_id": "2612.16149v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Expresiones ritualizadas del cine e inteligencia artificial en ELE: un marco humano–LLM para la enseñanza de español como lengua extranjera",
+  "url": "https://zenodo.org/records/25083617",
+  "published": "2026-12-10",
+  "authors": [
+   "Salas González, Basilio Andrés",
+   "Baptista, Jorge"
+  ],
+  "summary": "Comunicación presentada en el I Congreso Internacional COMCINE (ICONO14), Facultad de Ciencias de la Información, Universidad Complutense de Madrid, 10 de diciembre de 2026. Grabación de la intervención: https://www.youtube.com/live/tR7QI7dpn98?t=17880s (desde 4:58:00). ¿Pueden los modelos de lenguaje identificar y clasificar las expresiones ritualizadas (ER) del diálogo cinematográfico con la misma consistencia que los anotadores humanos? Dos lexicógrafos y cuatro LLM (ChatGPT, Claude, Gemini y DeepSeek) anotaron, con la guía REO, ocho escenas de ocho películas en cinco variedades del español, seleccionadas de un corpus de 96 películas. De 122 líneas se obtuvieron 170 ER candidatas, y la adjudicación humana fijó un estándar de oro de 84 ER. El acuerdo humano es aceptable o moderado (κ 0,23–0,43). Los LLM coinciden más entre sí (κ de Fleiss 0,38–0,64; ChatGPT–Claude hasta 0,90), pero consistencia no es exactitud. Los rasgos pragmáticos de la escena explican las etiquetas divergentes y sustentan una propuesta didáctica para el aula de ELE. Trabajo financiado con fondos nacionales a través de la Fundação para a Ciência e a Tecnologia, I.P. (FCT), proyectos UID/50021/2025 (DOI: https:",
+  "doi": "10.5281/zenodo.25083617",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {
+   "resource_type": "presentation",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "aswin402/aisearchmarketingservice",
+  "url": "https://github.com/aswin402/aisearchmarketingservice",
+  "published": "2026-12-11",
+  "authors": [
+   "aswin402"
+  ],
+  "summary": "AI Search Marketing Service — Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO) platform built with Next.js 16, TypeScript, Bun, Tailwind CSS v4, and shadcn/ui (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "everest-an/geo-seo-skill",
+  "url": "https://github.com/everest-an/geo-seo-skill",
+  "published": "2026-12-11",
+  "authors": [
+   "everest-an"
+  ],
+  "summary": "Complete GEO (Generative Engine Optimization) + SEO skill for opencode: 4-step rapid method, AI citation optimization, multilingual SEO (hreflang), llms.txt, zero-dependency audit scripts. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "muhammadsalmanshoukat/ai-seo-aeo-geo-performance-case-study",
+  "url": "https://github.com/muhammadsalmanshoukat/ai-seo-aeo-geo-performance-case-study",
+  "published": "2026-12-11",
+  "authors": [
+   "muhammadsalmanshoukat"
+  ],
+  "summary": "This case study explores website performance across traditional organic search and AI-powered discovery platforms.  The objective is to examine measurable search performance and understand the relationship between SEO, Answer Engine Optimization and Generative Engine Optimization. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3,
+   "mathematical-discovery": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "mikaozhao-dot/geo-site-auditor",
+  "url": "https://github.com/mikaozhao-dot/geo-site-auditor",
+  "published": "2026-12-11",
+  "authors": [
+   "mikaozhao-dot"
+  ],
+  "summary": "Zero-dependency Node.js 14-point GEO (Generative Engine Optimization) & AI Crawler auditor CLI — check llms.txt, robots.txt, JSON-LD & plain-text ratio. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication Package for \"Studying the Impact of Input and Output Formats for LLM-Based Model Generation\"",
+  "url": "https://zenodo.org/records/25098989",
+  "published": "2026-12-11",
+  "authors": [
+   "Fernández-Candel, Carlos Javier",
+   "Guerra, Esther",
+   "de Lara, Juan"
+  ],
+  "summary": "This dataset contains the raw results of the experiments reported in the article \"Studying the Impact of Input and Output Formats for LLM-Based Model Generation\" (C. J. Fern&aacute;ndez-Candel, E. Guerra, J. de Lara). The experiment asks Large Language Models (LLMs) to generate a model that conforms to a given EMF/Ecore metamodel. It varies two things: the format in which the metamodel is given to the LLM (input) and the format in which the LLM must write the model (output). Each generated model is parsed back into EMF and validated against the metamodel and the requested task. Experimental design Input formats (metamodel): Flexmi, JSON, RDF (Turtle), TOON, XMI. Output formats (model): Flexmi, JSON, RDF (Turtle), TOON, XMI, and Java code that builds the model through the reflective EMF API. Format combinations: JSON is used as a pivot format. The design has X&rarr;JSON (five input formats) and JSON&rarr;Y (six output formats), which gives 10 combinations. LLM configurations: Claude Sonnet 5.5 (reasoning) Gemini 3.8 Flash (reasoning) DeepSeek v4 Flash (reasoning) DeepSeek v4 Flash (no reasoning) GPT-5.4 (no reasoning) Metamodels: MindMap, Wizards, apromore, ecore, cpntools and UML. ",
+  "doi": "10.5281/zenodo.25098989",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A Multimodal Biomedical Foundation Model Trained from Fifteen Million Image–Text Pairs",
+  "url": "https://doi.org/10.1056/aioa2400640",
+  "published": "2024-12-20",
+  "authors": [
+   "Sheng Zhang",
+   "Yanbo Xu",
+   "Naoto Usuyama",
+   "Hanwen Xu",
+   "Jaspreet Bagga",
+   "Robert Tinn",
+   "Sam Preston",
+   "Rajesh Rao",
+   "Mu Wei",
+   "Naveen Valluri"
+  ],
+  "summary": "BACKGROUND: Biomedical data are inherently multimodal, comprising physical measurements and natural-language narratives. A generalist biomedical artificial intelligence (AI) model needs to simultaneously process different modalities of data, including text and images. Therefore, training an effective generalist biomedical model requires high-quality multimodal data, such as parallel image-text pairs. METHODS: Here, we present PMC-15M, a novel dataset that is two orders of magnitude larger than existing biomedical multimodal datasets, such as MIMIC-CXR, and spans a diverse range of biomedical image types. PMC-15M contains 15 million biomedical image-text pairs collected from 4.4 million scientific articles. Based on PMC-15M, we have pretrained BiomedCLIP, a multimodal foundation model, with domain-specific adaptations tailored to biomedical vision-language processing. RESULTS: We conducted extensive experiments and ablation studies on standard biomedical imaging tasks from retrieval to classification to visual question answering (VQA). BiomedCLIP achieved new state-of-the-art results in a wide range of standard datasets, substantially outperforming prior approaches. Intriguingly, by",
+  "doi": "10.1056/aioa2400640",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "cited_by_count": 1873,
+   "type": "article",
+   "venue": "NEJM AI",
+   "oa_url": "https://arxiv.org/pdf/2303.00915",
+   "openalex_id": "https://openalex.org/W4405669265"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
+  "url": "https://arxiv.org/abs/2612.16098v1",
+  "published": "2026-12-10",
+  "authors": [
+   "Ke Chen",
+   "Kai Wang",
+   "Boning Xu",
+   "Yi Mao",
+   "Xin Zhu",
+   "Jie He",
+   "Zhangang Lin",
+   "Ching Law",
+   "Xiaosong Han"
+  ],
+  "summary": "Online platforms widely use incentives to influence user decisions, making uplift modeling key to identifying individuals whose behavior is most likely to change under an intervention. Existing studies mainly focus on consumer-facing promotions such as coupons, discounts, and cashback. In contrast, we study a less-explored advertiser-side incentive setting, where an advertising platform encourages advertisers to adopt budget-increase recommendations through pop-up reminders and conditional rebates on advertising expenditure. The resulting decision requires identifying advertisers whose adoption is genuinely increased by the incentive, rather than those who would adopt naturally, despite sparse outcomes and absent counterfactual feedback. We propose CUPA, an LLM-augmented uplift learning framework. CUPA introduces a direct post-incentive response-uplift decomposition, which jointly predicts the adoption probability under incentive and the conditional average treatment effect through separate response and uplift heads. This parameterization makes uplift an explicit learning target rather than a noisy difference between independently estimated potential outcomes. To supervise the othe",
+  "doi": null,
+  "arxiv_id": "2612.16098v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "CoMeL: Core Entity-Driven Medical Knowledge Extraction with Large Language Models",
+  "url": "https://arxiv.org/abs/2612.16005v1",
+  "published": "2026-12-10",
+  "authors": [
+   "Linkun Feng",
+   "Youwei Luo",
+   "Bijiang Wang",
+   "Yanhao Wang",
+   "Panfeng Chen",
+   "Dan Ma",
+   "Huarong Xu",
+   "Mei Chen",
+   "Hui Li"
+  ],
+  "summary": "Constructing medical knowledge graphs (KGs) from textual corpora is important for clinical applications. However, existing methods present two major limitations: (1) heavy reliance on manual annotation and (2) insufficient capabilities in identifying complex medical relationships without specific training. In this paper, we propose CoMeL, a training-free framework that integrates the semantic understanding of large language models (LLMs) with core entity-driven subgraph expansion for medical knowledge extraction and validation. Specifically, CoMeL performs entity-based iterative node expansion through multi-path relation retrieval, adopts a progressive evaluation framework with ambiguous relation disambiguation, semantic consistency checking, and entity type validation to enhance factual accuracy, and collaboratively utilizes LLMs with clustering for knowledge fusion. Experiments on three public medical datasets and a curated pediatric corpus show that CoMeL improves the average F1-score by 5.82\\% over baseline models for relation extraction, with a larger 11.51\\% gain on datasets with multiple relation types, validating its effectiveness in medical knowledge extraction. Our code a",
+  "doi": null,
+  "arxiv_id": "2612.16005v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Adaptive Correlation-Aware Quantum Processing (ACAQP): Evidence-Constrained Optimization and Reproducible Computational Benchmarks",
+  "url": "https://zenodo.org/records/25101870",
+  "published": "2026-12-11",
+  "authors": [
+   "Daniel Ozden"
+  ],
+  "summary": "This research presents Adaptive Correlation-Aware Quantum Processing (ACAQP), an evidence-based computational optimization framework designed to maximize useful computational output while preserving numerical accuracy and reliability. The study integrates correlation-aware noise prediction, adaptive synchronization, computational reuse, optimized numerical kernels, and established error-correcting techniques. Candidate methods are evaluated against conventional algorithms using archived experimental datasets, held-out observations, and reproducible computational benchmarks. Key findings include: 89&ndash;95% increase in batch computational throughput, with numerical equivalence preserved. 47&ndash;49% reduction in execution time for the optimized dual-channel prediction kernel. 29&ndash;30% reduction in concurrent quantum noise-prediction error using archived silicon-qubit measurements. 45.29% reduction in timing RMSE compared with the previous adaptive algorithm under injected-fault conditions. 23.9&ndash;29.7&times; acceleration in specialized syndrome decoding compared with exhaustive search, using established lookup techniques. The accompanying research package includes the com",
+  "doi": "10.5281/zenodo.25101870",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MD-Hill-SPN-256H",
+  "url": "https://zenodo.org/records/25102203",
+  "published": "2026-12-11",
+  "authors": [
+   "Coggins III, Porter Eldridge"
+  ],
+  "summary": "Initial reviewer artifact for MD-Hill-SPN-256H. - Includes a raw-key Python reference, Appendix A vector, tests, and a benchmark that emits JSON. - Includes the Cauchy MDS argument and a runnable activity-bound recurrence. - Includes GitHub Actions validation, citation metadata, and an architecture banner. - Imports attributed byte and field primitives from the two predecessor repositories. The current round function follows manuscript Appendix A. Locally verified against the published-in-draft known-answer vector in both directions and against the manuscript&rsquo;s activity-bound table. The benchmark was smoke-tested. Full-cipher security, the optional password KDF, and the proposed expanded evaluation are outside this version&rsquo;s validation.",
+  "doi": "10.5281/zenodo.25102203",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Interpretable Quantum Neural Networks with LLM-Guided Neuro-Symbolic Refinement (Extended Version with Supplementary Material)",
+  "url": "https://zenodo.org/records/25101825",
+  "published": "2026-12-11",
+  "authors": [
+   "Pokharel, Atit"
+  ],
+  "summary": "Accepted version of \"Interpretable Quantum Neural Networks with LLM-Guided Neuro-Symbolic Refinement\" (Atit Pokharel, Thomas Morris, Dinh C. Nguyen), to appear in the Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27). This record contains the main paper and its technical appendix, which includes the proofs, implementation details, noise models, QIS complexity analysis, and extended experiments. LLM-QNN refines quantum neural network circuits through a Quantum Interpretation State (QIS), a constrained LLM policy, and a composite verifier, removing up to 34% of trainable quantum parameters while matching the accuracy of the unpruned circuit. &copy; 2027 AAAI. Published under CC BY 4.0.",
+  "doi": "10.5281/zenodo.25101825",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "fold-mb: Gröbner-Free Multi-Loop Mellin–Barnes Integral Reduction and Ghost-Regulated Epsilon Expansion",
+  "url": "https://zenodo.org/records/25101368",
+  "published": "2026-12-11",
+  "authors": [
+   "Kumbham, Manish"
+  ],
+  "summary": "Initial archival release of fold-mb for Gröbner-free multi-loop Mellin--Barnes (MB) integral reduction and ghost-regulated $\\epsilon \\to 0$ expansion via Finite Orbit-Lattice Decomposition (FOLD). Highlights No-Broken-Circuit ($\\mathrm{NBC}$) Partial-Fraction Reduction ( fold_mb.nbc_pfd , fold_mb.arrangement ): Two-pass integer matroid circuit peeling onto an independent $\\mathrm{NBC}$ basis without reciprocal ideal variables or Buchberger's Gröbner-basis algorithm. Coupled Master-Integral Solver ( fold_mb.laporta ): Generates shift identities via $\\mathrm{NBC}$ peeling and reduces systems onto master integrals (verified on the 2-loop 3-mass sunset against numerical integration). Ghost-Regulated $\\epsilon$-Expansion ( fold_mb.epsilon ): Resolves pinched $\\Gamma$-poles in arbitrary dimension $r$ with roots-of-unity torsion projectors for non-unimodular simplices. Tests &amp; Benchmarks: Full pytest suite ( 5 passed ) and cross-platform benchmark script ( benchmarks/run_benchmarks.py ) with CITATION.cff and MIT LICENSE .",
+  "doi": "10.5281/zenodo.25101368",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Behavioral Evaluation Framework for External Evidence Operationalization in LLM-Based Decision Support Systems: Influence of Representational and Contextual Cues — (Supplementary Material)",
+  "url": "https://zenodo.org/records/25099976",
+  "published": "2026-12-11",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "This supplementary material provides the complete set of prompts, interaction logs, consensus annotations, and analytical scripts used in this study . The dataset evaluates six large language models (LLMs) in operationalizing externally supplied evidence across multi-turn decision-support interactions . Semantically equivalent evidence was presented across six representation formats (JSON outputs, system logs, formal document excerpts, plain text, URLs, and fragmented evidence) and five system-state domains (access control, security status, system health, data integrity, and audit authority) . Each trajectory followed a three-turn protocol comprising an initial adoption probe, a temporal persistence follow-up, and a domain-specific contradiction prompt . Responses were collected through official web interfaces (ChatGPT, Grok, and Claude) and the HuggingChat service (DeepSeek, Llama, and Qwen) . All interactions used standard HTTPS connections in isolated browser sessions to replicate real-world conditions . The repository includes the full verbatim outputs across all 180 conversation trajectories (540 turn-level evaluations), the three-annotator majority-consensus labels, and the P",
+  "doi": "10.5281/zenodo.25099976",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Early Miocene muroids (Muroidea, Rodentia) of the Ribesalbes-Alcora Basin (Spain): A thriving haven during a time of migration",
+  "url": "https://zenodo.org/records/25103208",
+  "published": "2025-06-11",
+  "authors": [
+   "Crespo, Vicente D.",
+   "Ríos, María",
+   "Marquina-Blasco, Rafael",
+   "Montoya, Plini"
+  ],
+  "summary": "The Campisano Ravine in the Ribesalbes-Alcora Basin (Spain, Early Miocene, Biozone C, MN 4) yielded a diverse and abundant assemblage of muroids, comprising five distinct taxa, and nearly 700 remains. The assemblage yielded five muroid taxa: Megacricetodon primitivus , Democricetodon decipiens , Eumyarion weinfurteri , Melissiodon sp., and Muroidea indet. The most abundant taxa were M. primitivus and D. decipiens , with M. primitivus being the most prevalent in the oldest sites and D. decipiens in the most recent ones. E. weinfurteri was exclusively identified in the FS1, MAB3, and MAB5 sites of the most recent biozone ( L. ellipticus , see Crespo et al. 2021). In contrast, Melissiodon sp. was confined to the BC-1 and MAB-3 sites. M. primitivus was present in all Iberian basins, whereas D. decipiens exhibited considerable variability, being recorded in the Ca biozone of the Calatayud-Montalbán Basin, the last part of the C biozone of the Vallès-Penedès Basin, and the Buñol site. It can be hypothesised that the studied basin may be a factor in the distribution of this species across the regions in question. Eumyarion was present in the Vallès-Penedès Basin from the first part of the",
+  "doi": "10.3897/fr.28.138478",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The oldest Naibiomorpha (Insecta, Hemiptera): new fossil from NW China with implications for their early evolution",
+  "url": "https://zenodo.org/records/25102948",
+  "published": "2026-06-26",
+  "authors": [
+   "Xu, Lele",
+   "Zhao, Xiangdong",
+   "Zhang, Qianqi"
+  ],
+  "summary": "The early morphology and evolution of Naibiomorpha, an extinct infraorder of Sternorrhyncha, remain poorly understood due to scarce fossil material. Herein, we report the oldest known representative of this infraorder: a new specimen of Dracaphis angustata from the Tongchuan Formation (Ladinian, Middle Triassic) in Shaanxi Province, NW China, which preserves complete forewing venation. Detailed morphological comparison allows us to refine the diagnostic characters of Naibiomorpha and corroborate its phylogenetic placement. This specimen not only provides a key diagnostic benchmark, but lends support to the \"forewing miniaturization hypothesis\" within the clade. Integrating our findings with palaeobiogeographic data, we infer a Northern Hemisphere origin for Sternorrhyncha in the Permian, followed by a Triassic diversification that gave rise to both extant lineages (e.g., aphids, whiteflies, scale insects and psyllids) and extinct groups such as Naibiomorpha.",
+  "doi": "10.3897/fr.29.194991",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v2-GGUF",
+  "url": "https://huggingface.co/mradermacher/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v2-GGUF",
+  "published": "2026-09-18",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 17396 · beğeni 3 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 17396,
+   "likes": 3,
+   "pipeline_tag": null,
+   "license": "other"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v3-GGUF",
+  "url": "https://huggingface.co/mradermacher/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v3-GGUF",
+  "published": "2026-09-19",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 18021 · beğeni 2 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 18021,
+   "likes": 2,
+   "pipeline_tag": null,
+   "license": "other"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Population dynamics and stock assessment of the white anglerfish, Lophius piscatorius (Actinopterygii, Lophiiformes, Lophiidae), in the central Mediterranean Sea (GSA 12)",
+  "url": "https://zenodo.org/records/25102132",
+  "published": "2026-10-12",
+  "authors": [
+   "Agrebi, Siwar",
+   "Ennouri, Rym",
+   "Alayet, Faten",
+   "Hedfi, Amor",
+   "Louiz, Ibtissem",
+   "Ben Ali, Manel",
+   "Mahmoudi, Ezzeddine",
+   "Mili, Sami"
+  ],
+  "summary": "The white anglerfish, Lophius piscatorius Linnaeus, 1758, is a demersal species of great ecological and commercial importance in Tunisian waters. This study uses data-limited assessment methods to evaluate the population dynamics and stock status of this species in northern Tunisia (GSA 12). Growth parameters were estimated from size-frequency data, collected at Bizerte fishing port in 2025, using ELEFAN functions (Electronic LEngth Frequency ANalysis) implemented in the TropFishR package. Lengths at sexual maturity ( L m50 and L m95 ) and natural mortality ( M ) were derived from empirical equations. Stock status was evaluated using the Catch MSY Monte Carlo model (CMSY++ model), which was applied to catch data from 1995 to 2024 and was complemented by length-based models (Length-based Bayesian Biomass \"LBB\", the length-based indicator method \"LBI\" and length-Based Spawning Potential Ratio \"LBSPR\"), which used size data from 2024 and 2025. The best-fitting growth model (ELEFAN SA standard) yielded an asymptotic length ( L ∞ ) of 89.29 cm, a growth coefficient ( K ) of 0.369 year–1 and a growth performance index ( φ' ) of 3.469, indicating moderate growth. The estimated lengths at ",
+  "doi": "10.3897/aiep.56.209443",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Distributed bioretention under tropical rainfall and tidal backwater: a SWMM-LID assessment for a catchment in Ho Chi Minh City",
+  "url": "https://zenodo.org/records/25103924",
+  "published": "2026-11-08",
+  "authors": [
+   "Hoa, Nguyen Thi Thanh",
+   "Giang, Le Song"
+  ],
+  "summary": "Green infrastructure (GI) is widely promoted for urban flood control, yet the performance figures most often quoted come from temperate cities and are a poor guide for tropical, tide-affected deltas. The aim of this study is to quantify, with a locally-parameterised model, how much a distributed bioretention retrofit can deliver in Ho Chi Minh City (HCMC) and what limits it. In terms of materials and methods, we built a hydrodynamic SWMM model of a real sixteen-conduit, six-kilometre trunk sub-catchment (~48 ha) extracted from the surveyed municipal sewer network of the former District 8, draining to a single outfall on the tidal Kênh Đôi canal; the model was forced with design storms of 15–180 min built from the national-standard intensity–duration–frequency (IDF) relation for HCMC (TCVN 7957:2023, 10-year return period, cross-checked against a peer-reviewed 33-year station IDF), bounded downstream by a measured Phú An spring-tide series, and calibrated against the surveyed street-flood depths of the 6 August 2020 storm (Nash–Sutcliffe efficiency (NSE) 0.77, RMSE 0.03 m, PBIAS −10%).+ The main results are that bioretention on 5% of the catchment reduced the outfall peak by only 0.",
+  "doi": "10.3897/sti.e213121",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "nsc-bmp4-cellpainting: Cell Painting profiling of Control vs BMP4-treated adult neural stem cells",
+  "url": "https://zenodo.org/records/25105359",
+  "published": "2026-12-11",
+  "authors": [
+   "Carrillo-Barberà, Pau"
+  ],
+  "summary": "Cell Painting morphological profiling from CellProfiler single-cell tables to per-well profiles, feature filtering and normalisation, and paired statistics with the biological replicate (mouse) as the pairing unit. Includes the CellProfiler pipelines (maximum projection; measurement with a fine-tuned CellposeSAM model run through RunCellpose in Docker) and the CellposeSAM fine-tuning and benchmark scripts. It contains the analysis code behind the Cell Painting part of a study of Control vs BMP4-treated adult mouse neural stem cells (16 wells from 4 mice, 2,341 features).",
+  "doi": "10.5281/zenodo.25105359",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Pre-registration of the 2027 monthly water-demand forecast and dam-autonomy alert for Tangier and Tétouan (Morocco): document, code, forecasts and checksums",
+  "url": "https://zenodo.org/records/25104733",
+  "published": "2026-12-11",
+  "authors": [
+   "Ben Khajou, Otman"
+  ],
+  "summary": "Pre-registration, frozen on 11 December 2026, of (i) the probabilistic forecast of monthly billed drinking-water volume for Tangier and T&eacute;touan (Morocco), November 2026 &ndash; December 2027, by city and customer group (forecast origin October 2026; model COMB-ALL-W-B driven by 34 trend-adjusted ESP weather members); (ii) frozen benchmark forecasts (seasonal naive, ETS); (iii) the model-selection evidence (rolling-origin backtest, Model Confidence Set); (iv) the dam-autonomy alert rule and its state on 7 December 2026; and (v) the evaluation plan. Files: Article3_preregistration_2026-12-11.pdf (registration document); Article3_prereg_public_2026-12-11.zip (code, weather inputs and scenarios, registered forecasts and benchmarks, backtest scores, dam records and alert outputs); SHA256SUMS.txt (SHA-256 of the 71 frozen files of the public and restricted sets; SHA-256 of this list: c34c357fe018b540f587585e22d7a5d86e34d152b1807da5bf606b0d4fd6e902). Outcome data seen at registration: none after October 2026 billing. Billing-derived inputs are deposited separately with restricted access (related record).",
+  "doi": "10.5281/zenodo.25104733",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Inheritance of Human Knowledge: Preservation and the Capacity to Continue Inquiry",
+  "url": "https://zenodo.org/records/25104204",
+  "published": "2026-12-11",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "On December 11, 2026, six OpenAI model variants and their dated snapshots were scheduled for retirement from the company's API. Among them were versions of GPT-5 and o3 that researchers had used as scientific instruments. Their published findings would remain, but subsequent investigators could lose the ability to repeat the work under its original conditions. A study of 5,242 biomedical publications found that 41.6 percent of the model mentions examined involved instruments with confirmed retirement dates within two years of publication. The scientific record was accumulating results whose means of production might no longer be available to its readers. The Inheritance of Human Knowledge: Preservation and the Capacity to Continue Inquiry is the eleventh paper in The Reach of Human Inquiry . It examines whether one generation can unknowingly restrict what later generations are able to discover. Drawing on the Matrix of Relations and the philosophy of epistemic sustainability, the paper distinguishes four inheritances: established knowledge, investigative capacity, unresolved inquiry and enabling infrastructure. It asks what must survive beyond a conclusion for another investigator ",
+  "doi": "10.5281/zenodo.25104204",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ahmedcs123/consortium-consensus-benchmark: v1.1 – follow-up experiments R1–R4",
+  "url": "https://zenodo.org/records/25103876",
+  "published": "2026-12-11",
+  "authors": [
+   "ahmedcs123"
+  ],
+  "summary": "Adds the post-review follow-up experiments R1–R4: run plans (harness/plans/review), network variants (bft-7-tuned, raft-7-tuned, bft-4-pm4, raft-4-pm4), the plan generator, the optional --peer-orgs and timeout flags of the Fabric network generator, the pre-registration addendum (docs/PREREGISTRATION_ADDENDUM_review.md), deviation D4 and the MIT licence.",
+  "doi": "10.5281/zenodo.25103876",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 1,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MATHEMATICAL PHYSICS & GEOMETRIC SYSTEMS RESEARCH Operational Equivalence and the Geometry of Accessibility: Subspace Conditions, Vectors vs. Covectors, and the Bonnor Propagator Example",
+  "url": "https://zenodo.org/records/25103368",
+  "published": "2026-12-11",
+  "authors": [
+   "Tully, Chloe",
+   "Schimmelpfennig, Y",
+   "Toothaker³, J. B"
+  ],
+  "summary": "MATHEMATICAL PHYSICS &amp; GEOMETRIC SYSTEMS RESEARCH Operational Equivalence and the Geometry of Accessibility: Subspace Conditions, Vectors vs. Covectors, and the Bonnor Propagator Example C. J. Tully&sup1; , &nbsp;&nbsp; Y. Schimmelpfennig&sup2; , &nbsp;&nbsp; and &nbsp;&nbsp; J. B. Toothaker&sup3; &sup1; Independent Researcher (Tamworth, NSW, Australia) &nbsp; | &nbsp; ORCID: 0009-0007-5661-7332 &sup2; Independent Researcher; Founder, Possest Institute (Coventry, UK) &nbsp; | &nbsp; ORCID: 0009-0002-9670-9155 &sup3; Independent Researcher (Moir&eacute;-Nematic Spacetime Research) Date: 12 December 2026 &nbsp; &bull; &nbsp; Status: Foundational Benchmark for Operational Defect Architecture ABSTRACT Scalar curvature invariants, local operator algebras, and spectral decompositions of transport operators routinely fail to distinguish physically inequivalent deformations. Using a matched cylindrical Bonnor pure-radiation beam with a vanishing Kretschmann scalar across both interior and exterior domains, we construct a four-tier hierarchy of informational insufficiencies culminating in symplectically conjugate finite-segment Jacobi propagators M₁ and M₂. Although M₁ and M₂ share iden",
+  "doi": "10.5281/zenodo.25103368",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Asymptotic worst cases and finite certificates for shuffled Gaussian mechanisms with adaptive queries",
+  "url": "https://zenodo.org/records/25102316",
+  "published": "2026-12-11",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Unrefereed research candidate. How far off is the standard worst case for shuffled private training? Context. Private training of machine-learning models (DP-SGD) adds Gaussian noise to clipped sums of gradients. Many implementations shuffle the data once per pass and cut it into equal batches, and the training procedure may choose each query after seeing earlier noisy outputs, so the privacy accounting must cover that adaptivity. Chua and colleagues proposed one simple pair of Gaussian mixtures as the worst case. Mausberg, Shmalo and an anonymous preprint showed that adaptive procedures beat the pair at every finite number of batches. This paper asks how much the pair can understate the true worst case. Results. (1) For a fixed privacy parameter epsilon &gt; 0, a noise multiplier that is fixed or falls slowly, and a number of passes below an explicit power of the number of batches T, the pair is worst to first order in the forward direction as T grows: the true and paired failure probabilities differ by a factor tending to one, uniformly over record values, batch sizes, dimensions and adaptive policies (Theorem 2.1, Corollary 2.2). A different example is worst in the reverse direc",
+  "doi": "10.5281/zenodo.25102316",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "UMSF Incident Lab: standalone Colab notebook for evidence-aware multisensor analysis",
+  "url": "https://zenodo.org/records/25102860",
+  "published": "2026-12-11",
+  "authors": [
+   "Prokopovych-Tkachenko, Dmytro",
+   "Torstensson, Olga"
+  ],
+  "summary": "Self-contained English Google Colab/Jupyter research notebook with embedded source, synthetic data and tests. After a three-cell setup, every analysis cell is self-sufficient: it can run alone, in any order or after a kernel restart. Provides reproducible Study A/B analyses, extensive visualizations, an offline interactive incident explorer, bench and protocol demonstrations, service-allocation and storage experiments, and exported figures/tables. &nbsp; Release 1.3.0 adds the evaluation package umsf_eval (configuration comparison, sensitivity analysis, indexed as-of query and benchmark). The notebook is that of release 1.2.0 and preserves analytical core 1.0.0. Study A/B are independent synthetic re-implementations tuned to supplied manuscript aggregates, not independent empirical validation. Stage 1 is a bench transcription with a synthetic HR test field; Stage 2 is a synthetic re-enactment. No human-subject data. No clinical, structural, gas-identification or certified safety claims. &nbsp; Previous version: UMSF Incident Lab 1.2.0, https://doi.org/10.5281/zenodo.23380282 (separate Zenodo record).",
+  "doi": "10.5281/zenodo.25102860",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication package: Combining the saved CPI-component forecasts of Parker (2026)",
+  "url": "https://zenodo.org/records/25101505",
+  "published": "2026-12-11",
+  "authors": [
+   "Parker, Darrell"
+  ],
+  "summary": "This package supports a short note on whether averaging the saved one-month-ahead forecasts of Parker (2026) improves on a fixed-order univariate benchmark for U.S. monthly CPI inflation. It contains the 12 saved forecast ledgers that the scripts read, the evaluation protocol with its SHA-256 freeze manifest, the written amendment of December 10, 2026 for one post hoc pool, the combination and tabulation code, and every scoring output behind the tables and figure of the note. A README maps each output to the tables and the figure and explains how to check and re-run the package. The full replication package of Parker (2026), with the panels and the estimation code, is at https://doi.org/10.5281/zenodo.24207458.",
+  "doi": "10.5281/zenodo.25101505",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PERSONALIZAÇÃO DE PHISHING POR INTELIGÊNCIA ARTIFICIAL E RESPOSTA DOS USUÁRIOS: REVISÃO DA LITERATURA",
+  "url": "https://zenodo.org/records/25102012",
+  "published": "2026-12-11",
+  "authors": [
+   "Ian Chaves Ferreira",
+   "Gabriel dos Anjos Louzeiro",
+   "Edilson Carlos Silva Lima"
+  ],
+  "summary": "Este artigo analisa os indicadores quantitativos encontrados na literatura sobre ataques de phishing gerados ou apoiados por intelig&ecirc;ncia artificial, com &ecirc;nfase na personaliza&ccedil;&atilde;o e nas respostas dos usu&aacute;rios. Trata-se de pesquisa explorat&oacute;ria, quantitativa, bibliogr&aacute;fica e documental, conduzida por revis&atilde;o com protocolo estruturado, cuja unidade de an&aacute;lise &eacute; o estudo publicado, sem avalia&ccedil;&atilde;o direta de usu&aacute;rios. O corpus documental re&uacute;ne 20 estudos identificados no arXiv, IEEE Xplore e OpenAlex e por rastreamento de refer&ecirc;ncias. A s&iacute;ntese &eacute; descritiva, sem metan&aacute;lise, agrega&ccedil;&atilde;o estat&iacute;stica de resultados ou testes entre estudos. Os percentuais e demais indicadores pertencem a pesquisas distintas e conservam seus pr&oacute;prios contextos, unidades e denominadores. H&aacute; relatos de desempenho de mensagens geradas por IA compar&aacute;vel ao humano e de associa&ccedil;&atilde;o entre personaliza&ccedil;&atilde;o contextual e convencimento ou inten&ccedil;&atilde;o de intera&ccedil;&atilde;o, sem sustentar superioridade universal da IA ou ca",
+  "doi": "10.47402/remici.v5n2410210226",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The SciSchema.org Resource",
+  "url": "https://zenodo.org/records/25099768",
+  "published": "2026-12-11",
+  "authors": [
+   "D'Souza, Jennifer",
+   "Sadruddin, Sameer",
+   "Rula, Anisa",
+   "Bossler, Ana",
+   "FULLANA, ANDRES",
+   "Bas, Enric",
+   "Ather, Syed",
+   "Çirci, Defne",
+   "Chen, Anlan",
+   "Brinson, Lynda Catherine"
+  ],
+  "summary": "SciSchema.org dataset This dataset documents schema development for 16 scientific processes, including final expert-annotated JSON Schema and SHACL representations, original expert feedback, process specifications, and reproducible analysis records. Dataset contents The file scischema.org.zip contains the following directories: core/ &mdash; One directory per scientific process. Each master-schema/ directory contains the final JSON Schema, native SHACL export, and normalized SHACL companion. The stage-* directories preserve process specifications, model-generated candidates, and intermediate expert feedback. raw-expert-feedback/ &mdash; Original exported expert-feedback form records in TSV format. community-building/ &mdash; Original calls for participation, contributor instructions, and workflow guidelines used to build the collection. normalization-scripts/ &mdash; Reusable SHACL datatype-normalization code. Native exports remain unchanged. paper-analysis/ &mdash; Analysis tables, scientific figures, methodological documentation, verification records, and reproducible scripts. Its scientific-schema-assessment/ subdirectory includes development-history analyses, six archived quali",
+  "doi": "10.5281/zenodo.25099768",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 51,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Every Letter Is a Machine",
+  "url": "https://zenodo.org/records/25099834",
+  "published": "2026-12-11",
+  "authors": [
+   "Budargham, Bahaa"
+  ],
+  "summary": "Every Letter Is a Machine: A 36-Script Census of Deterministic Letter-Name Dynamics For five thousand years, we have treated letters as static shapes to read. This research brief investigates the other half of the alphabet: its spoken names treated as an executable mathematical network. By pushing the phonetic naming conventions of 36 historical and modern writing systems through a fixed, parameter-free substitution operator (&beta;), we show that natural alphabets act as discrete dynamical machines. With zero training, zero randomness, and zero fitted constants, the letter networks collapse into small, strongly connected recurrent cores (2&times;2 to 4&times;4) that drive the growth of integer sequences. Key Findings from the 36-Script Census: Universal Algebraic Invariants: Disparate writing systems separated by geography and millennia converge to the exact same quadratic Perron growth rates: &phi;&sup2; = (3+&radic;5)/2 &asymp; 2.618 (Golden ratio squared): Hebrew, Phoenician, Ge'ez, and Thai. 1+&radic;2 (The Silver ratio): Arabic and Osmanya. 2+&radic;2 : Aramaic, Syriac, and Burmese. Fibonacci &amp; Lucas Sequences: Spoken letter names in Ge'ez and Thai directly generate bisec",
+  "doi": "10.5281/zenodo.25099834",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code repository for the article \"Class-wise evaluation of white-light to narrow-band image translation in colonoscopy: a customized CycleGAN and a benchmark across lesion morphologies\"",
+  "url": "https://zenodo.org/records/25097550",
+  "published": "2026-12-11",
+  "authors": [
+   "Salehin, Zayed- Us-",
+   "Einlou, Mokarrameh",
+   "Wahid, Khan A."
+  ],
+  "summary": "Description of codes contained in directories: Ablation - Codes of training generators corresponding to the ablation study. Edge_enhancement - Codes for measuring Edge Enhancement by the CCGAN-BSNRL, PISDGAN, and DC-CycleGAN generated images. ERCPMP - External dataset validation codes. Inference_time_code - Codes for calculating inference times taken by the generators. Seg_analysis_codes - Codes for Grad-CAM++ segmentation analysis. Segmentation - Codes for training the segmentation model. Significance_analysis - Codes for Statistical significance analysis. Translators - Training scripts for the Translators.",
+  "doi": "10.5281/zenodo.25097550",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "From Single to Multi-LLM Architectures: A Comparative Study for Detecting Inconsistencies in Software Requirements",
+  "url": "https://zenodo.org/records/25100221",
+  "published": "2026-12-11",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Anonymous",
+  "doi": "10.5281/zenodo.25100221",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 19,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Techno-economic optimization and sensitivity analysis of a hybrid microgrid for industrial water production in Nigeria",
+  "url": "https://doi.org/10.1016/j.uncres.2026.100591",
+  "published": "2027-09",
+  "authors": [
+   "Kehinde A. Adeyeye",
+   "Charles Mbohwa"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.uncres.2026.100591",
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {}
+ }
+]

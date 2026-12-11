@@ -1,0 +1,585 @@
+{
+ "date": "2026-12-11",
+ "days": 7,
+ "projects": {
+  "ai-saasavran": [
+   {
+    "title": "Device-Aware Conjugate-Gradient Refinement of Holographic Optical Trap Arrays: Neither the Efficiency-Level Loss nor the Weight Update Improves on the Normalized-Error Loss of Schroff et al., the Safeguard Never Acts, and the Device Model in the Loop Carries the Gain, in Simulation",
+    "url": "https://zenodo.org/records/24889316",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-06",
+    "score": 12.97,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 9,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.97
+    },
+    "claims": [
+     {
+      "value": 0.031,
+      "unit": "%",
+      "metric": "quality",
+      "text": "the normalized-error loss of Schroff et al. gives 0.031 percent against 0.030 percent for the efficiency-level lo"
+     },
+     {
+      "value": 0.03,
+      "unit": "%",
+      "metric": "other",
+      "text": "oss of Schroff et al. gives 0.031 percent against 0.030 percent for the efficiency-level loss on a 10 x 10 lattic"
+     },
+     {
+      "value": 10.0,
+      "unit": "x",
+      "metric": "other",
+      "text": "0.030 percent for the efficiency-level loss on a 10 x 10 lattice behind a crosstalk device, and a lower"
+     },
+     {
+      "value": 0.242,
+      "unit": "%",
+      "metric": "other",
+      "text": "a lower median on the full device (0.222 against 0.242 percent): the efficiency-level loss adds nothing measurab"
+     },
+     {
+      "value": 7.0,
+      "unit": "x",
+      "metric": "other",
+      "text": "not act, and the weight update raises the spread 7 times. The gain belongs to the device model: the spread"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Adaptive Correlation-Aware Quantum Processing (ACAQP): Evidence-Constrained Optimization and Reproducible Computational Benchmarks",
+    "url": "https://zenodo.org/records/25101870",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-11",
+    "score": 11.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 7,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 95.0,
+      "unit": "%",
+      "metric": "speed",
+      "text": "tional benchmarks. Key findings include: 89&ndash;95% increase in batch computational throughput, with"
+     },
+     {
+      "value": 49.0,
+      "unit": "%",
+      "metric": "speed",
+      "text": "t, with numerical equivalence preserved. 47&ndash;49% reduction in execution time for the optimized dua"
+     },
+     {
+      "value": 30.0,
+      "unit": "%",
+      "metric": "other",
+      "text": "ptimized dual-channel prediction kernel. 29&ndash;30% reduction in concurrent quantum noise-prediction"
+     },
+     {
+      "value": 45.29,
+      "unit": "%",
+      "metric": "quality",
+      "text": "error using archived silicon-qubit measurements. 45.29% reduction in timing RMSE compared with the previo"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Closing the Computational Gap in Two-Sided Approximate Membership: Rate-Distortion Optimal Filters in Linear and Polynomial Time",
+    "url": "https://zenodo.org/records/24890010",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-06",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(1)",
+     "O(n (log log n)^2 / log n)",
+     "O(n^(1+c))"
+    ],
+    "novelty": [
+     "first"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Resilient On-Premise Medical Temperature and Humidity Monitoring with Dual-Path Store-and-Forward, Multi-Tier Sensor Self-Diagnosis, and Edge AI/LLM Analytics",
+    "url": "https://zenodo.org/records/25017893",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-09",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 6.58,
+      "unit": "x",
+      "metric": "energy",
+      "text": "ds in 11.7 s (13.8 days at 10-second intervals, a 6.58x improvement over 79-byte JSON), while a 5-hour li"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "rkparikh77/quantize-from-scratch",
+    "url": "https://github.com/rkparikh77/quantize-from-scratch",
+    "source": "github",
+    "reliability": "open-source-code",
+    "published": "2026-12-07",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 3.55,
+      "unit": "x",
+      "metric": "other",
+      "text": "ost-training quantization) on Qwen3-0.6B. 4-bit = 3.55x smaller with +7% perplexity vs +41% for naive rou"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "MDDP: Misclassification-Driven Dynamic Prompting for Ternary Sentiment Classification",
+    "url": "https://zenodo.org/records/24936871",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-07",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 1.9,
+      "unit": "pp",
+      "metric": "quality",
+      "text": "ree models, with average improvements of 1.39 and 1.9 percentage points over the best non-MDDP result for each model and"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Paid on Acceptance: Review Cost, Open Calls, and the Price of Independent Work When Submitting Costs Nothing",
+    "url": "https://zenodo.org/records/25019618",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-09",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 40.0,
+      "unit": "%",
+      "metric": "resource",
+      "text": "tting Costs Nothing. In September 2026, more than 40% of pull requests on GitHub began with a first dra"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Higher-Loop Unfolding of Degenerate Multiscalar Fixed Points in d = 4 - ε: Infinite B_m × B_n Families, Three-Loop O(4) Splits, and Six-Loop Extrapolation to d = 3",
+    "url": "https://zenodo.org/records/25068782",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-11",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(4)"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "DinHot: A Holographic Optical Trap Studio That Compares Hologram Methods at a One-Second Deadline on a Device Model, Where Most Benchmark Cells Tie",
+    "url": "https://zenodo.org/records/24889298",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-06",
+    "score": 4.95,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 1,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.95
+    },
+    "claims": [
+     {
+      "value": 0.38,
+      "unit": "%",
+      "metric": "other",
+      "text": "ighted Gerchberg-Saxton leaves a median spread of 0.38 percent against 17 percent for plain Gerchberg-Saxton. Th"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "A Learned Warm Start for Phase-Fixed Weighted Gerchberg-Saxton Does Not Beat an Early Phase Freeze: A Measured Negative Result on Holographic Optical Trap Arrays",
+    "url": "https://zenodo.org/records/24889418",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-06",
+    "score": 4.83,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 1,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.83
+    },
+    "claims": [
+     {
+      "value": 95.0,
+      "unit": "%",
+      "metric": "other",
+      "text": "k start needs a median of 8 iterations (bootstrap 95% interval 7 to 17) against 14 from a random start,"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ],
+  "future-technologies": [
+   {
+    "title": "rkparikh77/quantize-from-scratch",
+    "url": "https://github.com/rkparikh77/quantize-from-scratch",
+    "source": "github",
+    "reliability": "open-source-code",
+    "published": "2026-12-07",
+    "score": 9.0,
+    "score_parts": {
+     "relevance": 4,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 3.55,
+      "unit": "x",
+      "metric": "other",
+      "text": "ost-training quantization) on Qwen3-0.6B. 4-bit = 3.55x smaller with +7% perplexity vs +41% for naive rou"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Period-Engineered HfO$_2$/ZrO$_2$ Nanolaminates for BEOL-Compatible WO$_x$-Integrated Ferroelectric Capacitors",
+    "url": "https://arxiv.org/abs/2612.12871v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-12-08",
+    "score": 4.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 66.0,
+      "unit": "%",
+      "metric": "resource",
+      "text": "citive response: its capacitive memory window was 66% larger than that of SS at a common subcoercive bi"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ],
+  "mathematical-discovery": [
+   {
+    "title": "A Machine-Checked Closed-Form Renewal Proof of h(N) <= sqrt(N) + (2*sqrt(2)/3) N^(1/4) + 1 in Lean 4, the Universal Renewal Barrier (Psi = 0), and Cyclic Anti-Hyperuniformity",
+    "url": "https://zenodo.org/records/25064340",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-10",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(1)"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "A polynomial triangle-factor algorithm under the exact Li–Zhang degree sequence",
+    "url": "https://zenodo.org/records/25068351",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-10",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(n^9)"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Finite-Band Mixing, the alpha_c = ln 2 Local-Row-Space Phase Transition, and Query-Budget Thresholds in Banded F_2-Linear Retrieval",
+    "url": "https://zenodo.org/records/24890044",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-06",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(w)"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ],
+  "virtual-chip": [
+   {
+    "title": "EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data",
+    "url": "https://doi.org/10.48550/arxiv.2602.16710",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2026-02-18",
+    "score": 11.69,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 7.69
+    },
+    "claims": [
+     {
+      "value": 20.0,
+      "unit": "x",
+      "metric": "other",
+      "text": "action labeled egocentric human video, more than 20 times larger than prior efforts, and uncover a log line"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 206,
+    "evidence_class": "E"
+   },
+   {
+    "title": "HyperWeave: A Python-to-FPGA Framework for Composing Hyperdimensional Computing Applications",
+    "url": "https://arxiv.org/abs/2612.13618v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-12-08",
+    "score": 9.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 6,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 27.47,
+      "unit": "x",
+      "metric": "speed",
+      "text": "ross four applications, HyperWeave achieves up to 27.47x and 15.39x speedup over optimized CPU and GPU bas"
+     },
+     {
+      "value": 15.39,
+      "unit": "x",
+      "metric": "speed",
+      "text": "pplications, HyperWeave achieves up to 27.47x and 15.39x speedup over optimized CPU and GPU baselines, res"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "A Machine-Checked Closed-Form Renewal Proof of h(N) <= sqrt(N) + (2*sqrt(2)/3) N^(1/4) + 1 in Lean 4, the Universal Renewal Barrier (Psi = 0), and Cyclic Anti-Hyperuniformity",
+    "url": "https://zenodo.org/records/25064340",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-10",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(1)"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts",
+    "url": "https://arxiv.org/abs/2612.14014v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-12-08",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(1)",
+     "O(\\log L)"
+    ],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ]
+ }
+}
