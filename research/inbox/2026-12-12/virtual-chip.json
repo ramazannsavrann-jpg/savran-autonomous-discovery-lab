@@ -1,0 +1,309 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SLM Telemetry Benchmark: Multi-Architecture Longitudinal 1-Second OS Telemetry for Disentangling Local Small Language Model Inference from Hardware Faults and Cyber-Abuse",
+  "url": "https://zenodo.org/records/25131045",
+  "published": "2026-12-12",
+  "authors": [
+   "Şanslı, Ahmet"
+  ],
+  "summary": "This dataset and reproducibility package (v1.1.0) accompanies the manuscript \"Disentangling Local Small Language Model Inference from Hardware Faults and Cyber-Abuse via 1-Second OS Telemetry: A Cross-Architecture and Explainable Benchmark\". It provides 34,346 timestamp-aligned, 1-second Linux OS kernel telemetry rows (24,369 active workload rows; zero dropped timestamps) collected via Netdata across three heterogeneous nodes: an ARM64 Cloud VM (arm64_cloud_vm), an x86_64 VMware VM (x86_64_vmware_vm), and an x86_64 Bare-Metal workstation (x86_64_baremetal). The archive includes 5 T0 baseline repeats (27,390 rows; 18,914 active), a T+72 h longitudinal holdout repeat (5,058 rows; 3,818 active) spanning seven labeled workload classes (idle baseline, benign local Ollama qwen2.5:0.5b SLM inference, CPU/memory/I/O resource-exhaustion scenarios, SHA-256 cryptojacking, and loopback HTTP DoS), and a Phase-4 out-of-distribution (OOD) benign validation repeat (1,898 rows; 1,637 active) evaluating an unseen SLM family (Meta llama3.2:1b) and benign CPU-intensive zlib compression. The package includes all nine anonymized CSV files, reproducible Python ablation and OOD evaluation scripts, and an ",
+  "doi": "10.5281/zenodo.25131045",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 3
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quantum Agent Bench: Diagnosis and Repair under Simulated Hardware Drift",
+  "url": "https://zenodo.org/records/25131643",
+  "published": "2026-12-12",
+  "authors": [
+   "Mann, Logan",
+   "Reddy, Pranav"
+  ],
+  "summary": "Can an agent that identifies a change in a quantum device also repair it? Quantum Agent Bench scores a structured diagnosis and an executable surface-code decoder on hidden simulator outcomes. Four draws from each of 23 development-selected templates gave 85 eligible tasks. Across 23 Codex configurations and 1,955 selected episodes, 1,159 of 1,771 submitted reports gave a correct diagnosis. Of the 1,158 correct reports with a scorable decoder, 631 missed the recovery criterion. In total, 527 episodes (27.0%) met both requirements. The frozen scorer counted two additional passes through defaults on missing reports. The best configuration selected after evaluation passed 58 of 85 tasks with a report required. A fixed pipeline using a benchmark-specific hypothesis bank passed 26 of 85. A separate 20-case pilot includes pulse and readout repairs. None of its four decoder cases qualified for recovery credit. These results describe simulated performance within the selected templates. This revision includes nine figures, per-configuration results and a separate December 12, 2026 snapshot of the public 52-task benchmark. The later release includes a physical readout comparison on archived ",
+  "doi": "10.5281/zenodo.25131643",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "virtual-chip": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 18,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FABRICADOR META-ATÓMICO UNIVERSAL (CLASE DIFERENCIADA)",
+  "url": "https://zenodo.org/records/25134517",
+  "published": "2026-12-12",
+  "authors": [
+   "Ulaneo, Fermín"
+  ],
+  "summary": "NUEVA CLASE DE FABRICADOR FABRICADOR META-AT&Oacute;MICO UNIVERSAL FMAU &mdash; Universal Meta-Atomic Fabricator Arquitectura prospectiva Interdisciplinar de Investigaci&oacute;n y Desarrollo &nbsp; Sobre Tratado doctoral Ph.D./Post-Ph.D. en F&iacute;sica Te&oacute;rica, F&iacute;sica Te&oacute;rica Prospectiva, Ingenier&iacute;a Avanzada y Sistemas Integrados I. CONCEPTO FUNDAMENTAL El Fabricador Meta-At&oacute;mico Universal (FMAU) trasciende la fabricaci&oacute;n aditiva y molecular tradicional al pasar del ensamblaje qu&iacute;mico al ensamblaje de respuestas f&iacute;sicas efectivas por dise&ntilde;o . Para materializar esta arquitectura, es necesario reformular hardware, software, firwmare y f&iacute;sicas cruzadas provenientes de la litograf&iacute;a de &uacute;ltima generaci&oacute;n, la trampa de iones, la nanofot&oacute;nica y el control de plasmas. Architecture del Fabricador Meta-At&oacute;mico Universal (FMAU) &nbsp; [ FASE 1: SOFTWARE &amp; MODELADO ] &nbsp; Inverse Design Meta-Compiler (FEM/FDTD + Topo Optimization) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; │ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;",
+  "doi": "10.5281/zenodo.25134517",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Strategic Workforce Planning and Human Capital Optimization as Solutions to Staffing Shortages in the United States Healthcare Sector: A Supply Chain Perspective",
+  "url": "https://zenodo.org/records/25130795",
+  "published": "2025-11-20",
+  "authors": [
+   "Idele, Bosede Oluwatola"
+  ],
+  "summary": "The United States healthcare sector does not have a temporary hiring problem. It has a structural gap between the work that must be done and the people who are licensed, available, and willing to do it. Vacancies in nursing, allied health, pharmacy, laboratory, and behavioral health roles persist through economic cycles, and organizations fill the gap with overtime, travel nurses, agency contracts, and deferred care. These responses protect today's schedule and weaken next year's capacity, because they raise cost, exhaust the permanent workforce, and remove the pressure to plan. This paper argues that the shortage must be managed as a supply chain problem rather than as a recruitment problem. It develops a conceptual framework that joins strategic workforce planning (SWP) with human capital optimization (HCO) and treats labor as a managed flow with demand signals, supply pipelines, inventory buffers, lead times, and supplier relationships. SWP answers how many people with which skills are needed, where, and when. HCO answers how the available people are deployed, developed, scheduled, and retained so that the same headcount produces more care at lower cost and lower risk. The paper",
+  "doi": "10.5281/zenodo.25130795",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SHAP-Based Feature Selection for Multi-Algorithm DDoS Attack Detection: a Comparative Study Raxmatov Furqat Abdirazzoqovich¹, Toshtemirov Muxammadi Shokir o'g'li²",
+  "url": "https://zenodo.org/records/25130837",
+  "published": "2026-11-12",
+  "authors": [
+   "Raxmatov, Furqat Abdirazzoqovich",
+   "Toshtemirov, Muxammadi Shokir o'g'li"
+  ],
+  "summary": "Distributed Denial of Service (DDoS) attacks, which pose a significant threat to network security, have been increasing in both scale and complexity over time. This paper proposes a machine learning–based approach optimized using SHAP (SHapley Additive exPlanations) to address the problem of real-time DDoS attack detection. To the best of our knowledge, this study is among the first to apply SHAP-based feature selection consistently across three international benchmark datasets—CIC-DDoS2019, UNSW-NB15, and Network Intrusion (CIC-IDS2017)—and to conduct a comprehensive comparison using four algorithms: Random Forest, K-Nearest Neighbors (KNN), XGBoost, and LightGBM. Using SHAP analysis, the top 10 most important features were selected from each dataset, and the models were retrained. As a result, the number of features was reduced by 74–87% while achieving improved accuracy. Experimental results show that XGBoost achieved the highest accuracy (93.47%) on the CIC-DDoS2019 dataset, while LightGBM reached 99.92% on the Network Intrusion dataset. Based on computational efficiency analysis, Random Forest was identified as the most suitable algorithm for real-time DDoS detection systems: ",
+  "doi": "10.5281/zenodo.25130837",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "INGENIERÍA CIBERFÍSICA DE PLANTAS INDUSTRIALES COMPACTAS DE ULTRA-ALTA DENSIDAD (PROYECTO NEXUS-CORE Ω)",
+  "url": "https://zenodo.org/records/25133982",
+  "published": "2026-12-12",
+  "authors": [
+   "Ulaneo, Fermín"
+  ],
+  "summary": "TRATADO DOCTORAL FUNDACIONAL INDEPENDIENTE: INGENIER&Iacute;A CIBERF&Iacute;SICA DE PLANTAS INDUSTRIALES COMPACTAS DE ULTRA-ALTA DENSIDAD (PROYECTO NEXUS-CORE &Omega;) Temario del Tratado (NEXUS-CORE 𝚯) 𝟏. Compacidad 𝟒𝐃 y Postulados Fundamentales Intensificaci&oacute;n de procesos mediante arquitectura celular 𝟒𝐃 frente al escalado volum&eacute;trico tradicional y sus inercias t&eacute;rmicas o tiempos muertos. Postulados de localidad de actuaci&oacute;n y transporte, acoplamiento termodin&aacute;mico interno y determinismo en invariancia segura. Organizaci&oacute;n de la planta como matriz tridimensional de Unidades Funcionales de Proceso (UFP) acopladas t&eacute;rmicamente, hidr&aacute;ulicamente y el&eacute;ctricamente. 𝟐. Formalismo Matem&aacute;tico Multiescala de la UFP Tensor de estado 𝚿ᵤꜰₚ(𝐫, 𝐭) en el dominio espacial 𝛀ₚ &sub; ℝ&sup3; y ecuaci&oacute;n maestra de operadores acoplados. Operador de cin&eacute;tica, hidrodin&aacute;mica y transporte 𝓟ₚᵣₒ𝒸(𝐜, 𝐯, 𝐓) con fuerzas volum&eacute;tricas magnetohidrodin&aacute;micas y ac&uacute;sticas. Operador electroenerg&eacute;tico 𝓔ₑₙₑᵣ(𝐕ᵦᵤₛ, 𝐄ᵦᵤ𝒻, 𝐈) y operador termomec&aacute;nico e integridad estructural 𝓣ₛₑ𝓰(𝐓, 𝐩, 𝐃𝒻ₐₜ). Par&a",
+  "doi": "10.5281/zenodo.25133982",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "wqcomply 0.1.1: standard-compliant water-quality classification and class-shift diagnostics (R package, benchmark, and archived monitoring record)",
+  "url": "https://zenodo.org/records/25130263",
+  "published": "2026-12-12",
+  "authors": [
+   "Liu, Bolin",
+   "Liu, Shaobo",
+   "Tian, Yubo",
+   "Hu, Chaowen",
+   "Niu, Yuhan",
+   "Li, Shiyong",
+   "Chen, Yuxiao",
+   "Wang, Luqing"
+  ],
+  "summary": "wqcomply assigns surface-water quality classes exactly as a regulatory standard defines them, and then measures how far that assignment moves when the monitoring record is incomplete, when the water body is typed differently, or when another standard is applied. A regulatory class is not a property of the water: it is produced by a parameter subset, by type-specific thresholds and by a worst-of aggregation rule. The package makes each of those a replaceable object, so a jurisdiction's rule can be supplied as a data frame without touching the code. This deposit contains: wqcomply_0.1.0.tar.gz — the installable R package (base R only, no compiled code, no dependencies outside stats and utils); wqcomply_supplement.zip — source tree, tests, benchmark and figure scripts, the archived monitoring snapshot, and the CSV results that the manuscript figures are drawn from. Every number reported in the accompanying manuscript is regenerated by Rscript inst/benchmark/run_benchmark.R ; no network access is required and nothing is hard-coded. The archived snapshot is a public real-time release of the national automatic surface-water monitoring platform, captured on 2026-11-09 between 00:00 and 12",
+  "doi": "10.5281/zenodo.25130263",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 11,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "putriikrima2/Dhaka-AQI-Forecasting: Dhaka AQI Forecasting - Research Code and Dataset",
+  "url": "https://zenodo.org/records/25134096",
+  "published": "2026-12-12",
+  "authors": [
+   "putriikrima2"
+  ],
+  "summary": "Dhaka AQI Forecasting This release contains the research code and dataset accompanying the study: Incremental Value of Meteorological Predictors for Next-Day Air Quality Index Forecasting in Dhaka from Open CAMS Model Data. Contents Main research notebook ( Analysis_AQI_Dhaka.ipynb ) Dhaka air quality and meteorological dataset Python package dependencies ( requirements.txt ) Research documentation ( README.md ) Reproducibility The repository provides the complete research workflow, including data preprocessing, feature engineering, model development, statistical evaluation, robustness analyses, and figure generation. This release is archived to support research transparency and reproducibility.",
+  "doi": "10.5281/zenodo.25134096",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for: Understanding methane cleavage on medium-entropy oxides",
+  "url": "https://zenodo.org/records/25133395",
+  "published": "2026-12-12",
+  "authors": [
+   "Yuan, Shuai",
+   "Song, Haohong",
+   "Wu, Zili",
+   "Jiang, De-en"
+  ],
+  "summary": "This dataset accompanies the article \"Understanding methane cleavage on medium-entropy oxides\" by S. Yuan, H. Song, Z. Wu and D.-e. Jiang (Catalysis Science &amp; Technology, 2026). It provides site-resolved, DFT-computed adsorption energies and climbing-image nudged-elastic-band (CI-NEB) activation barriers for the first C-H bond cleavage of methane (CH4 -&gt; CH3 + H) on the (100) surface of a medium-entropy oxide, the equimolar quaternary oxide Mg0.25Ni0.25Cu0.25Zn0.25O. Version 2 adds the slab, adsorption and CI-NEB structures, the VASP input files, and the script and output files of the SISSO descriptor analysis, so that every number in the article can be traced to a structure and the machine-learning analysis can be reproduced directly. Version 3 adds the per-atom magnetic moments and Bader charges of the initial and final states of all reactions. CONTENTS activation.csv - 77 elementary C-H cleavage reactions (30 heterolytic, 21 homolytic-trans, 26 homolytic-cis), in 9 columns: a reaction identifier, the mechanism, the site indices and identities of the CH4-, CH3- and H-hosting sites, and the CI-NEB activation energy Ea. site_adsorption_energies.csv - single-fragment adsorpti",
+  "doi": "10.5281/zenodo.25133395",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 169,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data for \"Hackathons as a Strategy for Education and Engagement in the Energy Transition\"",
+  "url": "https://zenodo.org/records/25133886",
+  "published": "2026-12-12",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Supporting data for a single-case, mixed-methods study of a one-week hybrid hackathon embedded in an undergraduate energy transition course at a Brazilian public university (2025). The dataset contains: (1) anonymised individual responses to a questionnaire administered at the start of the course (n = 21 of 22 enrolled students) and after the hackathon (n = 12 of 22); (2) anonymised transcripts of voluntary testimonies from four participants (Participant 1 to Participant 4); (3) the coding framework and illustrative extracts of the thematic analysis; (4) aggregated results (pre-post comparison and post-event evaluation); and (5) the complete questionnaires, in English translation. Raw data are in Brazilian Portuguese. E-mail addresses, timestamps and direct identifiers were removed. Scales ran from 0 to 5 in the first instrument and from 1 to 5 in the second. Consent for the testimonies was obtained verbally.",
+  "doi": "10.5281/zenodo.25133886",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Peru LBTR settlement activity, monthly",
+  "url": "https://zenodo.org/records/25133779",
+  "published": "2026-12-12",
+  "authors": [
+   "Pay Tribune"
+  ],
+  "summary": "Monthly settlement activity in Peru&rsquo;s LBTR real-time gross settlement system: the published total, customer transfers and participants&rsquo; own transfers, in value and number of transactions. 198 observations, January 2024 to September 2026. Pay Tribune dataset page . Source: Banco Central de Reserva del Per&uacute; (BCRPData), Sistemas de pagos: LBTR, CCE y SLMV , series PN42215EM to PN42220EM. Reproduced under the BCRPData reproduction terms , which allow full or partial reproduction with source attribution. Values are amounts in millions of Peruvian soles (PEN) and counts in thousands of transactions. Total, customer transfers and participants&rsquo; own transfers are published separately; do not add the total to the component rows. LBTR is Peru&rsquo;s RTGS system for high-value interbank payments. It is distinct from the CCE retail clearing house covered by the CCE credit and instant transfer datasets , so LBTR and CCE figures should not be added together. This file covers January 2024 to September 2026, the latest month published across all six series at extraction. The source page header references October 2026, which is not included in this file. Source tables were ",
+  "doi": "10.5281/zenodo.25133779",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Anemia and thyroid dysfunction in women: bibliometric corpus and analysis code",
+  "url": "https://zenodo.org/records/25133637",
+  "published": "2026-12-12",
+  "authors": [
+   "Kuntari, Titik",
+   "Wijayanto, Muhammadiena Ramadhannisa",
+   "Wijayanto, Muhammadiena Nurul Aulia"
+  ],
+  "summary": "Companion dataset for the manuscript \"Anemia and hypothyroidism in women, 1971-2026: a Scopus-based bibliometric analysis of a scattered public-health literature\". Version 2 differs from version 1 in one respect only: the Scopus record export is no longer redistributed, because the Elsevier terms of use do not permit it. The deposit now carries the query strings, the term lists, the tier membership as Scopus EIDs, both raters' verdicts, the analysis code and the figures; Section 0 of the README explains how to re-harvest the records from Scopus and join them to the deposited identifiers. Contents: tier definitions (liberal 333, primary 60, validated core 45, strict 38); co-occurrence marginals with the exact one-sided hypergeometric test and the Poisson approximation; Cohen's kappa for the two-coder screen; the field-level association test with three negative and one positive control; co-word network; author and country counts. Every number in the manuscript is reproduced by a script in 03_code/, and README.md states which script produces which number. See README.md. &nbsp; Version 3.0 corrects two derived quantities; the corpus, tier membership and rater verdicts are unchanged. (1",
+  "doi": "10.5281/zenodo.25133637",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Response-dependent equivalent stiffness and applicability limits of ballast support at a bridge–embankment transition",
+  "url": "https://zenodo.org/records/25130880",
+  "published": "2026-12-13",
+  "authors": [
+   "Chen, Xianmai",
+   "Hu, Yanwen",
+   "You, Dingjian",
+   "Dong, Lin",
+   "Li, Bin",
+   "Han, Huabin",
+   "Zhang, Xiangmin"
+  ],
+  "summary": "Analysis code and synthetic benchmark cases for the manuscript \"Response-dependent equivalent stiffness and applicability limits of ballast support at a bridge–embankment transition\". The package contains: (i) the finite-difference solver for a prismatic Euler beam on a spatially variable Winkler foundation, with simply supported ends and a concentrated wheel load; (ii) the four equivalent-stiffness criteria (arithmetic mean, harmonic mean, influence-zone deflection weighting, energy equivalence) and the three-response back-calculation of D_eq from peak deflection, bending moment and sleeper force, reported in Section 3.3 and Table 5 of the manuscript; (iii) the dimensionless lambda–A error sweep of Section 4.5.1 (Table 8) and the first-order perturbation criterion of Section 4.5.2 (Tables 9 and 10); (iv) the bootstrap resampling of the eight-point measured sample of Section 4.5.3 (Table 11); (v) the measured-profile case of Section 5.2, including the three interpolation kernels of Table 13 and the load-phase scan; (vi) the allowable amplitude of the worst-phase criterion, recomputed with the reference stiffness taken as the mean over whole periods (Table 10, code/t4_fixed_protocol",
+  "doi": "10.5281/zenodo.25130880",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 3,
+   "license": "cc-by-4.0"
+  }
+ }
+]

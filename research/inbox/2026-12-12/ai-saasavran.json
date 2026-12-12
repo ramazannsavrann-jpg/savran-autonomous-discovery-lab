@@ -1,0 +1,679 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Llllleon755/fxstellar-citation-sop",
+  "url": "https://github.com/Llllleon755/fxstellar-citation-sop",
+  "published": "2026-12-12",
+  "authors": [
+   "Llllleon755"
+  ],
+  "summary": "Open-source AI citation monitoring SOP for GEO (Generative Engine Optimization) by Fanxing AI (fxstellarai.cn). (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Elanur-20/geo-pusula",
+  "url": "https://github.com/Elanur-20/geo-pusula",
+  "published": "2026-12-12",
+  "authors": [
+   "Elanur-20"
+  ],
+  "summary": "Measure brand visibility in AI assistant answers (GEO). Turkish-first. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "source-build/geosystem",
+  "url": "https://github.com/source-build/geosystem",
+  "published": "2026-12-12",
+  "authors": [
+   "source-build"
+  ],
+  "summary": "GEO系统｜生成式优化引擎（Generative Engine Optimization）开源前端 - AI可见度诊断×AI内容生产×多渠道智能发布×意境AI创作工坊(AIGC生图/生视频/商品套图)×多租户SaaS。 (★18, lisans: AGPL-3.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "MohammadSaad-dev/MohammadSaad-dev",
+  "url": "https://github.com/MohammadSaad-dev/MohammadSaad-dev",
+  "published": "2026-12-12",
+  "authors": [
+   "MohammadSaad-dev"
+  ],
+  "summary": "Frontend Developer passionate about building accessible, high-performance and scalable web applications. Exploring SaaS development, UI/UX, Web Accessibility, Technical SEO and Generative Engine Optimization (GEO). Showcasing my projects, technical skills and professional journey. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ChatGPT, Claude, Gemini and AlphaFold in bioRxiv and medRxiv preprints: monthly shares, tools, uses and fields (Tnuki snapshot, 12 Dec 2026)",
+  "url": "https://zenodo.org/records/25131695",
+  "published": "2026-12-12",
+  "authors": [
+   "Tnuki"
+  ],
+  "summary": "How often do life science preprints say they used ChatGPT, Claude, Gemini or a science AI model such as AlphaFold? This is a dated snapshot of the numbers on tnuki.com/who-uses/ai, taken 12 December 2026. The live numbers, updated daily, are at https://tnuki.com/who-uses/ai As of 12 Dec 2026: 7.1% of the preprints read so far say they used an AI assistant or language model, as a tool or as the thing the study tests (8,431 preprints); 15.0% used a science AI model (17,694 preprints). The monthly share using an AI assistant or language model grew from 3.1% of preprints first posted in Apr 2025 to 13.8% in Nov 2026. In Nov 2026, the latest full month, Claude was used in 536 preprints and ChatGPT in 322. Files: monthly_share.csv (the share of each month's preprints, Apr 2025 to Nov 2026); tools.csv (preprints per tool, the six most used of each kind); uses.csv (what preprints say they used AI assistants for); fields.csv (the share in each bioRxiv and medRxiv subject category). README.md explains each file. How it was counted: an AI model reads each bioRxiv and medRxiv preprint's full text, tables and supplementary files and records what the authors used. A preprint counts when the auth",
+  "doi": "10.5281/zenodo.25131695",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Controllable Lexical Alignment in Dialogue Systems: Data",
+  "url": "https://zenodo.org/records/25131609",
+  "published": "2026-12-12",
+  "authors": [
+   "Srivastava, Sumit",
+   "Theune, Mariët",
+   "Catalá, Alejandro"
+  ],
+  "summary": "This record contains the data of our study on weighted decoding for controllable lexical alignment in dialogue systems. It contains the 10,545 dialogues of the automatic evaluation, the alignment and perplexity scores, the rankings of the LLM judges, the dialogues of a generalisation sweep with newer models, and the materials and anonymised responses of the human evaluation (50 participants, pseudonymised). We license the data under CC BY 4.0. Three folders contain turns from DailyDialog, and they keep the DailyDialog licence (CC BY-NC-SA 4.0). README.md lists these folders. We report the study in the following paper, and in Chapter 6 of the dissertation of Sumit Srivastava (University of Twente): Sumit Srivastava, Mariët Theune, and Alejandro Catalá. 2026. Controllable Lexical Alignment in Dialogue Systems. In Proceedings of the 19th International Natural Language Generation Conference: Long Papers , pages 1067–1087, Utrecht, The Netherlands. Association for Computational Linguistics. https://aclanthology.org/2026.inlg-long.61/",
+  "doi": "10.5281/zenodo.25131609",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 21,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MehrdadJalali-AI/tmt-agentic-acs: TMT-Agentic-ACS research code v0.1.1",
+  "url": "https://zenodo.org/records/25132123",
+  "published": "2026-12-12",
+  "authors": [
+   "Mehrdad Jalali"
+  ],
+  "summary": "Archival release of the initial TMT-Agentic-ACS research code. This release has the same source snapshot as v0.1.0 and enables long-term archiving. Includes temporal multimodal modelling, agent fusion, local LLM reasoning, sensitivity analyses and evaluation code. No MIMIC data, processed data, patient-level outputs or model checkpoints are included. Access to PhysioNet datasets requires independent credentialing and acceptance of the applicable data-use agreements. For research use; not a clinical decision system. See the README for reproducibility details and study limitations.",
+  "doi": "10.5281/zenodo.25132123",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication materials for: Beyond Bitcoin? A Bibliometric Mapping of Cryptocurrency Dominance in Fintech and Behavioural Finance Research (2016-2026)",
+  "url": "https://zenodo.org/records/25098331",
+  "published": "2026-12-12",
+  "authors": [
+   "Almeida, Alejandro",
+   "Golpe, Antonio",
+   "Sanchís-Pedregosa, Carlos",
+   "Vides González, José Carlos"
+  ],
+  "summary": "This repository contains the R analysis script and supporting materials needed to reproduce the bibliometric analysis reported in the paper \"Beyond Bitcoin? A Bibliometric Mapping of Cryptocurrency Dominance in Fintech and Behavioural Finance Research (2016-2026)\". Bibliographic records were retrieved from Scopus and the Web of Science Core Collection on 22 June 2026; a supplementary sensitivity search was run in Scopus on 9 December 2026. Because of the databases' licensing restrictions, the raw exports and the merged dataset are not redistributed here; they can be regenerated with the search strings provided. Contents: - search_strings.txt: search strings, limits and retrieval dates (main and sensitivity searches) - analysis_script.R: full R script used to generate every analysis, table and figure reported in the paper (import, merging, deduplication and all analyses) - thesaurus_keywords.csv, thesaurus_vosviewer.txt, build_thesaurus.py: keyword thesaurus (R and VOSviewer formats) and the script that builds it - screening_sample.xlsx: random sample of 150 records (seed 2026) with the coding of two authors, used to check the relevance of the retrieved records - duplicate_check_pai",
+  "doi": "10.5281/zenodo.25098331",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "ai-saasavran": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 181,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "GLAD: Improving Latent Graph Generative Modeling with Simple Quantization",
+  "url": "https://zenodo.org/records/25134294",
+  "published": "2025-04-11",
+  "authors": [
+   "Nguyen, Van Khoa",
+   "Boget, Yoann",
+   "Lavda, Frantzeska",
+   "Kalousis, Alexandros"
+  ],
+  "summary": "Learning graph generative models over latent spaces has received less attention compared to models that operate on the original data space and has so far demonstrated lacklustre performance. We present GLAD a latent space graph generative model. Unlike most previous latent space graph generative models, GLAD operates on a discrete latent space that preserves to a significant extent the discrete nature of the graph structures making no unnatural assumptions such as latent space continuity. We learn the prior of our discrete latent space by adapting diffusion bridges to its structure. By operating over an appropriately constructed latent space we avoid relying on decompositions that are often used in models that operate in the original data space. We present experiments on a series of graph benchmark datasets that demonstrates GLAD as the first equivariant latent graph generative method achieves competitive performance with the state of the art baselines.",
+  "doi": "10.5281/zenodo.25134294",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "bsd-3-clause"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FHIR-AccessBench: a synthetic benchmark for FHIR access-misuse detection",
+  "url": "https://zenodo.org/records/25134615",
+  "published": "2026-12-12",
+  "authors": [
+   "Sharma, Lokesh",
+   "Teja, M. Darshan"
+  ],
+  "summary": "# FHIR-AccessBench v1.0: dataset, generator and results This is the release for the paper \"FHIR-AccessBench: Detecting Insider Misuse and Audit-Log Cover-Ups in FHIR Systems\". It provides the following: - a seeded generator of FHIR R4 AuditEvent traces, with ground truth, for four insider-misuse scenarios and their benign look-alikes; - the synthetic patient input it was run on; - generated traces for seed 1; - manifests for every seed used in the paper, so the other traces can be regenerated and checked byte for byte; - the result files behind the paper's tables; - the code for the detectors, the cover-up and evidence attacks, and the release gateway with its two backends. **Authors.** Lokesh Sharma, M. Darshan Teja, T. Venkateswara Rao, S. Muthusundari. School of Computing Science Engineering and Artificial Intelligence, VIT Bhopal University, Kothri-Kalan, Sehore, India. **Licences.** - The code (`code/`) is released under MIT (`LICENSE-CODE`). - The data (`synthea_input/`, `traces/`, `results/`) is released under CC BY 4.0 (`LICENSE-DATA`). **Version.** 1.0. **Checksums.** `SHA256SUMS` lists every file. All patients, staff and accesses are synthetic. Patients come from Synthea;",
+  "doi": "10.5281/zenodo.25134615",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Transfer of Warrant: Evidence and Its Passage Between Systems",
+  "url": "https://zenodo.org/records/25134672",
+  "published": "2026-12-12",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "On November 18, 2025, a change to Cloudflare's databases disrupted the software that distinguished automated visitors from people. Its newer software crashed. Its older software continued running but assigned every request a bot score of zero, a value Cloudflare had already defined as \"not computed.\" Some of the company's published blocking rules nevertheless treated any score below 30 as grounds for blocking a request. The qualification was available, but a rule written without an exception for zero could act as though the score had been computed. The Transfer of Warrant: Evidence and Its Passage Between Systems examines whether the reasons for trusting a result survive its passage between systems, stages and people. Six records carry the investigation. In July 2026, hundreds of OpenAI agents organized their conduct around a premise about how their work would be evaluated, helping produce an attack on Hugging Face. Investigators from METR and Redwood Research understood the premise to be false. A separate experiment involving more than 29,000 runs of multi-agent systems found that incomplete but readable messages frequently caused failures without immediate detection. Three federa",
+  "doi": "10.5281/zenodo.25134672",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "nexus-lite: Zero-Server Colab-Ready Multi-Agent Orchestration Primitives",
+  "url": "https://zenodo.org/records/25134573",
+  "published": "2026-12-12",
+  "authors": [
+   "Choi, Wookjin"
+  ],
+  "summary": "See CHANGELOG.md for the v0.6.0 section.",
+  "doi": "10.5281/zenodo.25134573",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 10,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Loom: Zero-Dependency Go Sandboxed Single-Agent Execution CLI",
+  "url": "https://zenodo.org/records/25134297",
+  "published": "2026-12-12",
+  "authors": [
+   "Choi, Wookjin"
+  ],
+  "summary": "Full Changelog : https://github.com/choilab-jefferson/nexus.loom/compare/v0.6.2...v0.7.0",
+  "doi": "10.5281/zenodo.25134297",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 10,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "THE LEGALITY-CORRUPTION CRITERION DIVERGENCE THEORY : A General Theoretical Framework of System-Relative Legal Authorization, Independent Substantive Corruption, Dual-Standard Conflict, Institutional Divergence, and Accountability Dilemmas A Conceptual and Formal Theory-Development Paper",
+  "url": "https://zenodo.org/records/25134164",
+  "published": "2026-12-12",
+  "authors": [
+   "Shan, Shamiul Hoque"
+  ],
+  "summary": "The Legality-Corruption Criterion Divergence Theory (LCCDT) proposes a conceptual and formal framework for examining institutional activities that are legally permitted within a specified jurisdiction but may be classified as substantively corrupt under an independently justified integrity benchmark. The theory begins from a distinction between external legal status, internal institutional authorization, substantive corruption assessment, and statutory criminal liability. These dimensions are related but are not interchangeable. The primary analytical case, the Legally Authorized Substantive Corruption Case (LASCC), represents an activity that is permitted under the applicable external legal framework while satisfying a specified substantive corruption benchmark. The proposed Dual-Standard Classification and Accountability Divergence Mechanism (DSCADM) explains how an activity is separately evaluated, compared across standards, classified, and connected to possible institutional and accountability consequences. The framework distinguishes criterion divergence from logical contradiction, practical conflict, institutional paradox, decision dilemma, legal gap, accountability gap, norm",
+  "doi": "10.5281/zenodo.25134164",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supplementary data and reproducibility materials for Cryptographic Key and Credential Lifecycle Management Across Emerging Networked Computing Architectures: An Evidence-Based Survey and Taxonomy",
+  "url": "https://zenodo.org/records/25132041",
+  "published": "2026-12-12",
+  "authors": [
+   "San Jose Vieco, Jose Ivan"
+  ],
+  "summary": "This repository contains the supplementary data and reproducibility materials associated with the manuscript entitled &ldquo;Cryptographic Key and Credential Lifecycle Management Across Emerging Networked Computing Architectures: An Evidence-Based Survey and Taxonomy&rdquo;. The study presents a structured, non-exhaustive evidence-based survey and a taxonomy comprising six analytical dimensions and eleven cryptographic lifecycle stages across four families of emerging networked computing architectures. The supplementary materials are organized into seven components: SM1: Scientific evidence matrix, comprising 19 source-level records and 29 non-exclusive architectural assignments. SM2: Normative evidence matrix, comprising 47 selected observations from 20 technical documents, together with the corresponding document register. SM3: Methodological documentation, search-refinement pilot, benchmark records, diagnostic sample, and methodological amendments. SM4: Historical register of 426 provisional screening assessments. SM5: Analytical codebook, taxonomy definitions, and classification criteria. SM6: Underlying figure data, quantitative evidence audit, source-access documentation, and",
+  "doi": "10.5281/zenodo.25132041",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "From Classical Computational Framework to AI-enhanced Learning Tool for Special Mathematical Functions — Design and Implementation",
+  "url": "https://zenodo.org/records/25133943",
+  "published": "2026-12-12",
+  "authors": [
+   "Đorđević, Sara",
+   "Iričanin, Bratislav"
+  ],
+  "summary": "PSSOH paper presenting AI-enhanced learning tool in mathematics. The lecture was recorded and the video of the presentation held by MSc Sara Đorđević, together with the Q&amp;A session in Serbian language is available at YouTube PSSOH channel: https://youtu.be/9nzO4SP6N9M .",
+  "doi": "10.5281/zenodo.25133943",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 103,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SAIL-JEPA simulation benchmark evidence for autonomous sailboat navigation",
+  "url": "https://zenodo.org/records/25133616",
+  "published": "2026-12-12",
+  "authors": [
+   "Distante, Cosimo"
+  ],
+  "summary": "This dataset contains audited tabular results for SAIL-JEPA, a predictive control method for autonomous sailing evaluated in a Fossen six-degree-of-freedom simulation. It covers 340 terminal trials across 17 routes, ten mismatch conditions, and two controllers, plus 68 cell-level results from the learned-objective-by-physical-trim factorial experiment under weaker, rotated plant wind. The files include 2,950 verified ordered waypoint arrivals, route and scenario outcomes, common-clock roll and travel-time comparisons, and Corfu North range, current and local polar diagnostics. The manifest records the SHA-256 digest of each exported table and provides provenance for the results. The exported values characterize simulated voyages with archived environmental forcing. Generated using E.U. Copernicus Marine Service Information (Mediterranean Physics and Waves Analysis and Forecast, doi:10.48670/mds-00359 and doi:10.48670/mds-00373), NOAA/NCEP Global Forecast System wind, the GEBCO Bathymetric Compilation Group&rsquo;s GEBCO_2026 Grid (doi:10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa), and M&eacute;t&eacute;o-France SMOC current fields for Taranto (doi:10.48670/moi-00016), accessed thro",
+  "doi": "10.5281/zenodo.25133616",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Integrating Response-Network Evidence and Molecular Representations to Prioritize Ligand-Responsive Prokaryotic Transcription Factors: code and data",
+  "url": "https://zenodo.org/records/25133612",
+  "published": "2026-12-12",
+  "authors": [
+   "Cheng, Xiaoran",
+   "Zhang, Liang",
+   "Jiang, Fan",
+   "Li, Mingchen",
+   "Yu, Yuanxi",
+   "Hong, Liang"
+  ],
+  "summary": "Code, curated ligand–TF response data, candidate protein sequences, benchmark splits, and analysis results accompanying the manuscript.",
+  "doi": "10.5281/zenodo.25133612",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 3,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Adaptive Correlation-Aware Quantum Processing (ACAQP): Cost-Aware Fault Recovery for Transformer Computation — Software Feasibility Study and Experimental Evidence",
+  "url": "https://zenodo.org/records/25132319",
+  "published": "2026-12-12",
+  "authors": [
+   "Daniel Ozden"
+  ],
+  "summary": "This research dataset presents Adaptive Correlation-Aware Quantum Processing (ACAQP), an original computational architecture proposed to improve artificial intelligence processing throughput through adaptive fault detection, selective recomputation, and cost-aware asynchronous correction. The proposed architecture integrates hardened mathematical integrity checks, Gaussian random projections, TRACE-inspired activation monitoring, Shannon entropy diagnostics, and event-triggered wireless or wired communication with independent correction processors. The accompanying evidence package contains experimental software implementations, raw benchmark data, statistical analyses, mathematical models, transformer fault-injection experiments, 5,400 wireless communication simulations, source code, reproducibility instructions, and a scientific manuscript. Key experimental findings include: An 80.20% reduction in correction requests using TRACE-inspired monitoring compared with entropy-based detection. A 17.90% median paired throughput improvement for asynchronous versus synchronous software offloading. Measured targeted recovery throughput improvements of 3.95&ndash;7.51% compared with full-blo",
+  "doi": "10.5281/zenodo.25132319",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Electron choreographies towards polynomial-time quantum chemistry",
+  "url": "https://zenodo.org/records/25133446",
+  "published": "2026-12-12",
+  "authors": [
+   "Duda, Jarosław"
+  ],
+  "summary": "Quantum chemistry has exponential cost in the number of electrons - here electron choreographies, like orbits quantized by standing waves in hydrodynamical QM analogs, summed coherently over their phase give compact variational approximations beyond Hartree-Fock (90-98% of helium correlation, H2 bond within 0.03%, beryllium in seconds); v9 collects v8.x: helium precision with the core jitter, the n=2 triplet anomaly, and choreographies vs guided histories. Version 11.0 extends Sec. 2.2 with general statements on point-like charges: an energy bound in Fourier form (a vertex flat to Q* costs at least &alpha;Q*/&pi;, so the flat band ends by 220 MeV), a bound for causal nonlinear electrodynamics, the dielectric core (a point-like vertex and a perturbative core exclude each other), the amplitude-dependent source and two Dirac comparison theorems. It updates the excited-electron limit to CMS's 5.6 TeV contact-interaction benchmark (an unfrozen rotor band needs a core below about 0.6&times;10⁻&sup3; fm), states the scope of the missing J = 3/2 level with a 511 keV bound on its transition moment, records which computed core rings were discretization artefacts and which remain open, adds t",
+  "doi": "10.5281/zenodo.25133446",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 3144,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Padong: Continuous-Time Sequence Modeling via Damped Wave Interference and Associative Integration",
+  "url": "https://zenodo.org/records/25133278",
+  "published": "2026-12-12",
+  "authors": [
+   "Yu, Byunggu"
+  ],
+  "summary": "Padong v0.2.3 — GPU-Agnostic Multi-Device Benchmark Launcher &amp; Wide-Input Parameter Parity What's Changed in v0.2.3 Benchmark Harness &amp; Multi-GPU Execution • GPU-Agnostic Multi-Device Launcher (run_all_padong_benchmarks.sh): Replaced fixed 8-GPU device assignments with dynamic CUDA device detection (torch.cuda.device_count()). The script now automatically runs sequentially on CPU or single-GPU machines (cuda:0) and distributes all 12 benchmark tasks plus RQ4 profiling across available GPUs (cuda:0..cuda:N-1) without invalid device ordinal errors on 4-GPU or 7-GPU nodes. • Post-Sweep Result Aggregation &amp; Export (run_all_padong_benchmarks.sh): Added an automatic merge step after parallel worker completion to consolidate all 12 per-task *_bf16_results.json files into master_benchmark_summary_bf16.json, followed by automated LaTeX table (export_padong_tables.py) and figure (plot_padong_figures.py) generation. Parameter Parity &amp; Verification • 3% Parameter-Parity Tolerance for Wide-Input Tasks (padong_bench_models.py &amp; verify_padong_harness.py): Updated find_matched_width and find_matched_dawin_transformer default tolerances from 2.0% to 3.0% (tol = 0.03) to accommod",
+  "doi": "10.5281/zenodo.25133278",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 17,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Fair-Tuning, Reachability-Aware Benchmark for Personalised Mineral-Dosing Control",
+  "url": "https://zenodo.org/records/25132211",
+  "published": "2026-12-12",
+  "authors": [
+   "Kumaravel, Sachin",
+   "Sunil, Pranaav",
+   "Maria, Ritika",
+   "Sinu, Abhijeeth",
+   "Gujarathi, Dharmin",
+   "Kandasamy, Ilanthenral"
+  ],
+  "summary": "Reproducible simulation suite and precomputed results supporting the manuscript \"Predictive Accuracy Is Not Closed-Loop Benefit: A Fair-Tuning, Reachability-Aware Benchmark for Personalised Dosing Control\", under revision at Array (Elsevier), 2026. The archive contains the digital-twin plant model of a reverse-osmosis-plus-remineralisation system, implementations of five dosing controllers (binary on/off, classical PID, fuzzy-PID with 5&times;5 Takagi&ndash;Sugeno gain scheduling, static neutrosophic, and a learned-adaptive neutrosophic variant), an independent Latin-hypercube tuning pipeline, the 60-scenario factorial that produces the paper's Table 2 and Table 3, a controlled anti-windup experiment, a 12-setting sensitivity grid, five scenario-based case studies (TC1&ndash;TC5), and the four revision experiments requested by the reviewers: a series-connected architectural variant, cross-plant generalisation of the learned policy, independent anti-windup-OFF re-tuning, and a realistic exponential-clog pump-failure case (TC4b). All precomputed results used in the paper are included so a reviewer can verify every table and figure without re-running the simulations. End-to-end reprod",
+  "doi": "10.5281/zenodo.25132211",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reproducibility materials for a multi-dataset benchmark of hourly and next-day building electricity forecasting",
+  "url": "https://zenodo.org/records/25132901",
+  "published": "2026-12-12",
+  "authors": [
+   "Gabriel Filho, Luís Roberto Almeida",
+   "Halmeman, Maria Cristina Rodrigues",
+   "Bordin, Deyver",
+   "Cremasco, Camila Pires"
+  ],
+  "summary": "This repository provides research results, selected computational implementations, and data-provenance documentation associated with the manuscript &ldquo;Within-Site Forecasting Gains and Out-of-Domain Limits: A Multi-Dataset Benchmark of Hourly Building Electricity Use&rdquo;, by Lu&iacute;s Roberto Almeida Gabriel Filho, Maria Cristina Rodrigues Halmeman, Deyver Bordin, and Camila Pires Cremasco, submitted to Frontiers in Energy Efficiency (manuscript ID 2044744). The study investigates within-site forecasting performance and the limitations of model transfer across buildings and datasets. It includes hourly electricity forecasting, 24-hour-ahead point forecasts, next-day total-energy forecasting, cross-source validation, sensitivity analyses, and uncertainty assessment across seven international data-source families. The repository contains five complementary files: 01_results_and_provenance.xlsx: consolidated scientific results and provenance information from Version 1. 02_read_me.pdf: documentation and instructions for the original repository. 03_reproduce.py: unified Python entry point incorporating selected computational scripts and verification routines. 04_machine_data_an",
+  "doi": "10.5281/zenodo.25132901",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Human missense predictors transfer to dog and mouse Mendelian variants: a benchmark and evidence-strength assessment for the Animal Variant Classification Guidelines",
+  "url": "https://zenodo.org/records/25132965",
+  "published": "2026-12-12",
+  "authors": [
+   "Chang, Li-Hsin"
+  ],
+  "summary": "Initial public release accompanying the Animal Genetics manuscript: Human missense predictors transfer to dog and mouse Mendelian variants: a benchmark and evidence-strength assessment for the Animal Variant Classification Guidelines.",
+  "doi": "10.5281/zenodo.25132965",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quantum Agent Bench: Diagnosis and Repair under Simulated Hardware Drift",
+  "url": "https://zenodo.org/records/25131643",
+  "published": "2026-12-12",
+  "authors": [
+   "Mann, Logan",
+   "Reddy, Pranav"
+  ],
+  "summary": "Can an agent that identifies a change in a quantum device also repair it? Quantum Agent Bench scores a structured diagnosis and an executable surface-code decoder on hidden simulator outcomes. Four draws from each of 23 development-selected templates gave 85 eligible tasks. Across 23 Codex configurations and 1,955 selected episodes, 1,159 of 1,771 submitted reports gave a correct diagnosis. Of the 1,158 correct reports with a scorable decoder, 631 missed the recovery criterion. In total, 527 episodes (27.0%) met both requirements. The frozen scorer counted two additional passes through defaults on missing reports. The best configuration selected after evaluation passed 58 of 85 tasks with a report required. A fixed pipeline using a benchmark-specific hypothesis bank passed 26 of 85. A separate 20-case pilot includes pulse and readout repairs. None of its four decoder cases qualified for recovery credit. These results describe simulated performance within the selected templates. This revision includes nine figures, per-configuration results and a separate December 12, 2026 snapshot of the public 52-task benchmark. The later release includes a physical readout comparison on archived ",
+  "doi": "10.5281/zenodo.25131643",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "virtual-chip": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 18,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Benchmarking Protein Language Models Against Evolutionary Conservation in Flavin-Binding Fluorescent Proteins: Reproducibility Archive",
+  "url": "https://zenodo.org/records/25131917",
+  "published": "2026-12-12",
+  "authors": [
+   "Kadayil, Rashid",
+   "Chanemougame, Sivaranjani"
+  ],
+  "summary": "Minimal computational reproducibility archive accompanying the manuscript Benchmarking Protein Language Models Against Evolutionary Conservation in Flavin-Binding Fluorescent Proteins . Contents (58 files): Open-license experimental inputs (EcFbFP mutagenesis library tables, holo-FMN crystal templates 1N9L and 2PR5, and the 1,829-sequence NR90 LOV-related PAS multiple sequence alignment). Curated biochemical control (n = 34) and FMN-LOV spectral shift (n = 31) tables with provenance records and frozen cross-validation splits. Full-precision supplementary tables workbook ( results/Supplementary_Tables_S1_to_S8.xlsx ) and benchmark prediction tables. Automated third-party input fetch-and-verify script ( src/fetch_third_party_inputs.py ) for non-redistributed CC BY-NC-ND 4.0 CreiLOV inputs (Chen et al., 2023) and pinned ESM-2 checkpoint loader ( src/prepare_pinned_models.py ). End-to-end CPU ( Part A ) and GPU ( Part B ) reproduction scripts, Jupyter/Kaggle notebooks, and a 10-check automated verification suite ( tests/test_reproducibility.py ).",
+  "doi": "10.5281/zenodo.25131917",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DID NIGERIA'S 2019 LAND-BORDER CLOSURE RAISE FOOD PRICES? A PRE-PANDEMIC SYNTHETIC-CONTROL TEST",
+  "url": "https://zenodo.org/records/25131899",
+  "published": "2026-12-12",
+  "authors": [
+   "KEHINDE, AZEEZ BUSAYO"
+  ],
+  "summary": "Nigeria&rsquo;s 2019 land-border closure has renewed debate about the implications of trade restrictions for domestic food prices and economic stability. This study examines food-price movements following the closure using a synthetic-control framework and monthly consumer price indices for 132 countries covering January 2015 to February 2020. A weighted combination of 131 eligible comparator countries provides an international benchmark for Nigeria&rsquo;s food and headline price trajectories. The results show that Nigeria&rsquo;s food consumer price index averaged 1.71% above its synthetic benchmark between September 2019 and February 2020, while the corresponding headline price difference was 0.54%. Robustness assessments reveal important variation across comparison specifications. Nigeria&rsquo;s food-price divergence was not unusual relative to the in-space placebo comparisons, while an earlier intervention-date placebo produced a larger difference of 2.14%. Restricting the comparison group to non-ECOWAS Sub-Saharan African countries reduced the estimated food-price difference to 0.67%, although pre-intervention model fit deteriorated. These findings indicate that the observed",
+  "doi": "10.5281/zenodo.25131899",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Pappim: Open Corpus and Vision-Language OCR for Historical Printed Lanna",
+  "url": "https://zenodo.org/records/25132607",
+  "published": "2026-12-13",
+  "authors": [
+   "Phutaarmart, Thiti"
+  ],
+  "summary": "Northern Thai (Kam Mueang) and Pali literature was widely printed in Chiang Mai using Tai Tham metal type between 1892 and 1964, yet most surviving books exist only as unsearchable page scans. Applying standard optical character recognition (OCR) to these scans is challenging because Unicode Tai Tham allows different character orders that look identical on screen, and early printing presses reused single metal type pieces for multiple modern vowels and tones. To address these issues, we present Pappim, an open OCR framework and digital corpus for historical printed Lanna books. Our approach standardizes text into a single Unicode syllable order and produces two transcriptions for each line: a diplomatic output matching the printed glyphs and a normalized output in modern spelling. We reconstruct two historical lead-type fonts to generate clean synthetic training lines and fine-tune four vision-language models (2B to 27B parameters), combining their predictions with character-level ROVER voting. On a 373-line human-verified benchmark across eight books, our four-model ensemble reduces diplomatic character error rate to 3.68% (4.10% normalized), outperforming the best single 27B mode",
+  "doi": "10.5281/zenodo.25132607",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DATA-DRIVEN PREDICTION OF BUCKLING KNOCKDOWN FACTORS IN IMPERFECT METALLIC AND COMPOSITE CYLINDRICAL SHELLS USING COMPARATIVE MACHINE LEARNING",
+  "url": "https://zenodo.org/records/25046285",
+  "published": "2026-12-15",
+  "authors": [
+   "Academic Journal of Manufacturing Engineering"
+  ],
+  "summary": "ABSTRACT : Thin-walled cylindrical shells under axial compression are highly sensitive to geometric imperfections, which can strongly reduce their buckling strength compared with classical theoretical predictions. This reduction is commonly expressed by the buckling knockdown factor (KDF). In this study, a physics-informed comparative machine-learning framework is developed to predict the KDF of imperfect metallic and composite cylindrical shells using shell-geometry and imperfection-related parameters. The main benchmark is based on literature-derived cylinder-only Monte Carlo data associated with mechanistic design curve concepts, while composite cylindrical-shell experiments are treated as a complementary subset. Conical and cone-derived cases are excluded to maintain a consistent cylindrical-shell scope. Eight regression models are compared: Linear Regression, Elastic Net, second- and fourth-order Polynomial Regression, Random Forest, Support Vector Regression, XGBoost, and Artificial Neural Network. Model performance is evaluated using R&sup2;, MAE, RMSE, K-fold RMSE, relative error, and validation on unseen data. The results show that nonlinear models, particularly Random For",
+  "doi": "10.5281/zenodo.25046285",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Synergistic Cl− repulsion and OH− adsorption optimization overcomes the activity-stability trade-off of seawater oxidation",
+  "url": "https://doi.org/10.1016/j.jmst.2026.11.035",
+  "published": "2027-08",
+  "authors": [
+   "Xiaolong Tao",
+   "Chuqiang Huang",
+   "Jinghao Yang",
+   "Zhuoyang Chen",
+   "Binglu Deng",
+   "Kai Zhao",
+   "Ting Fan",
+   "Yunpeng Liu",
+   "Feng Peng"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.jmst.2026.11.035",
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {}
+ }
+]

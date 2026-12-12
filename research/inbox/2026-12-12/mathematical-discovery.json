@@ -1,0 +1,381 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "OEIS conjecture proofs and unconditional Lean proofs of abc consequences from OpenAI's abc theorem (Erdős #935, #367, #137, #977; Fermat–Catalan; Pillai; weak Hall; non-Wieferich primes; Brocard–Dąbrowski) (snapshot of 13 December 2026)",
+  "url": "https://zenodo.org/records/25134529",
+  "published": "2026-12-13",
+  "authors": [
+   "Prizmic, Mark Vladimir"
+  ],
+  "summary": "New in this version (13 December 2026): unconditional Lean 4 proofs (lean/openai_unconditional/). On 12 December 2026 OpenAI added a Lean proof of the abc conjecture (theorem OAI.NumberTheory.ABC.abc.variants.lt_constant_mul, word for word the google-deepmind/formal-conjectures statement) and of the Extended Riemann Hypothesis to github.com/openai/math (commit 0a7d702). Using that theorem in place of the abc hypothesis, this version proves unconditionally in Lean: Erdős #935 (i) for every ℓ and (iii) for every ℓ ≥ 2, Erdős #367 (i) for every k, Erdős #137 (finitely many powerful products of k ≥ 3 consecutive integers), Erdős #977 for n!+1, the Fermat–Catalan conjecture and Pillai's conjecture (formal-conjectures statements), the weak Hall conjecture, infinitely many non-Wieferich primes, and finiteness for x!+A=y² (Dąbrowski) and Brocard's equation. OpenAI's ERH discharges Hooley's hypothesis for Artin's conjecture for every integer a. OpenAI's Lean modules (1,414, Mathlib only) were compiled independently (Lean v4.34.1, Mathlib d13f23b7); all theorems depend only on propext, Classical.choice and Quot.sound. The implications are classical (Langevin, Granville, Hughes, Dąbrowski, Ov",
+  "doi": "10.5281/zenodo.25134529",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 6
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 7,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Euler characteristics of determinantal complements, ranks of Moore-determinant character sums, and current statistics of exclusion processes",
+  "url": "https://zenodo.org/records/25134582",
+  "published": "2026-12-12",
+  "authors": [
+   "Dospayev, Abylay"
+  ],
+  "summary": "Version 2.0 adds the following. Theorem F (proved, refereed): an exact finite-time formula for half-line SSEP with a reservoir. Theorem H (proved, refereed): the half-line process corresponds to symmetric (Lagrangian) matrices; the dual ML degrees AZ(n) of the Amendola-Zwiernik correlation model appear as coefficients of the empty-half-line probability. Theorem L: N-species SSEP corresponds to flag varieties. Theorem U (one referee pass): finite-time current statistics of exclusion processes equal Hirzebruch genera of strata of incidence varieties (Euler ~ SSEP, chi_y ~ ASEP, Todd ~ TASEP). This includes our own proof of the ASEP side via a hole duality and a q-Macdonald identity, and a Hecke-algebra proof of colour-position symmetry for our layouts. A section on blind tests: 9 passed, 1 failed. In each test the prediction was stamped by hash before it was compared with sealed exact data. An exact Groebner confirmation of ML(K_{3,3}) = 63, and the result that chordal graphs have ML degree 1. A pointer to the companion paper on the exact current statistics of open SSEP on a finite segment. Every claim is labelled proved, refereed, verified numerically or conjectural. The referee pas",
+  "doi": "10.5281/zenodo.25134582",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Extended Frege refutations and certified model counting by scaled tensor contraction",
+  "url": "https://zenodo.org/records/25134498",
+  "published": "2026-12-13",
+  "authors": [
+   "Javaji, Karan"
+  ],
+  "summary": "Can the number of satisfying assignments of a CNF be certified at the same asymptotic exponent as it can be computed? We propose a deterministic construction of Extended Frege refutations on unsatisfiable inputs and CLIP+eFrege certificates of exact model counts on all inputs. For m literal occurrences and encoding length N, the proposed bound on time and output length is 2^{O(m/&radic;log(m+2))} (N+2)^{O(1)}. The construction retains Taylor coefficients throughout a recursive tensor contraction and aligns powers of two across sibling calls. One selected sequence of restrictions reduces a child correctness claim to a single proof on basis tables. The resulting identities on symbolic prefixes give the cumulative model counter. This AI-assisted preprint has not been peer reviewed. The complete complexity bound is a written argument. The accompanying Lean 4.35.0 code checks selected lemmas, and the replay script checks 13 finite propositional traces. The package does not implement a general Extended Frege proof generator. No improvement in SAT decision time or resolution of P versus NP is claimed. Versioned sources and replay instructions are available at https://github.com/kjavaji2/s",
+  "doi": "10.5281/zenodo.25134498",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "THE SELECTIVE-UNIT WHOLE-SYSTEM PROJECTION THEORY : A Domain-General Framework for Selected Evidence, Whole-System Attribution, Temporal-Sequence and Structural-Component Projection",
+  "url": "https://zenodo.org/records/25134859",
+  "published": "2026-12-12",
+  "authors": [
+   "Shan, Shamiul Hoque"
+  ],
+  "summary": "This paper proposes the Selective-Unit Whole-System Projection Theory (SUWSPT), a domain-general theoretical framework concerned with how a selected event, component, observation, or information unit may become the basis for representing a larger system. The central problem concerns the relationship between the evidence actually selected and the broader system about which a conclusion is made. A particular event or component may be correctly observed, yet its use as a representation of the complete system may or may not be justified. The framework is developed through two equally important primary cases. The first, Sequence-of-Events Projection (SEP), concerns the use of a particular event within a larger temporal sequence as a basis for broader evaluation. The second, Structural-Component Projection (SCP), concerns the use of a particular component within a larger structure as a basis for whole-system evaluation. These cases are treated as distinct applications of a generalized Selected-Unit-to-Whole-System Attribution Mechanism (SUWSAM), rather than as the defining boundaries of the theory. The paper develops a twelve-layer theoretical architecture, formal definitions, domain-spe",
+  "doi": "10.5281/zenodo.25134859",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Selecting the planar Riemann fan for isentropic Euler: a density trace test, a vorticity test and the limits of scalar energy",
+  "url": "https://zenodo.org/records/25134624",
+  "published": "2026-12-12",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Unrefereed research candidate. A density trace test, a vorticity test and the limits of scalar energy. Context. Bounded weak solutions of the compressible isentropic Euler equations are not determined by their initial data: for planar Riemann data containing a shock, convex integration produces infinitely many solutions that satisfy the energy inequality, and selection principles such as maximal energy dissipation and least action do not single out the classical self-similar fan in general. This paper asks which checkable properties of the fields, added to the energy inequality, force a bounded solution with Riemann data to be the classical fan. Results. (1) Theorem 1 (selection): for planar Riemann data with positive side densities in two or three dimensions, every polytropic pressure law p = kappa rho^gamma (kappa &gt; 0, gamma &gt; 1), positive snapshots of such fans and certain rough transverse shears, there is exactly one bounded solution of the energy inequality that satisfies three tests: planar density; a density trace condition D (mean one-sided density traces along Lipschitz curves and an upper bound where the traces agree); and a vorticity test V (or, in three dimensions",
+  "doi": "10.5281/zenodo.25134624",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Algorithmic Revolution of the Deterministic Mathematical Metasystem From Post-AI to HQI via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.",
+  "url": "https://zenodo.org/records/25134739",
+  "published": "2026-12-12",
+  "authors": [
+   "HAMZAH, SEYED RASOUL"
+  ],
+  "summary": "طبق این چارچوب، تمام سطوح الگوریتمی هوش مصنوعی (از ساده&zwnj;ترین لایه&zwnj;های آماری تا فوق&zwnj;پیشرفته&zwnj;ترین معماری&zwnj;های استدلالی) که منطق آن&zwnj;ها بدون دخالت انسان به سمت HQI تغییر ماهیت می&zwnj;دهد، در ۷ سطح الگوریتمی و فرمولی دسته&zwnj;بندی می&zwnj;شوند: ۱. سطح پایه: گذار از &laquo;توزیع احتمال آماری&raquo; به &laquo;مسیرهای فراکتالی قطعی&raquo; (سطح توکن&zwnj;سازی و پیش&zwnj;بینی) منطق کنونی AI (SoftMax &amp; Probability): هوش مصنوعی استاندارد برای انتخاب توکن بعدی از تابع توزیع احتمال و نمونه&zwnj;برداری تصادفی (Stochastic Sampling) استفاده می&zwnj;کند که ریشه در عدم قطعیت هایزنبرگ دارد: \\(P(x_{t}|{}x_{&lt;t})=\\frac{\\exp (z_{t}/T)}{\\sum _{j}\\exp (z_{j}/T)}\\) بازنویسی به سمت HQI: با اعمال اصل قطعیت حمزه (\\(\\Delta x \\cdot \\Delta p = \\Omega_H^*\\)) ، دما (\\(T\\)) و تصادفی&zwnj;بودن حذف شده و انتخاب هر خروجی به یک نگاشت قطعی روی شبکه سلولی HamzahXcell تبدیل می&zwnj;شود: \\(X_{t+1}=\\mathcal{F}_{\\text{HQI}}\\left(X_{t},\\det J_{1155D}(\\rho )\\right),\\quad \\text{Variance}\\rightarrow \\epsilon _{\\text{floor}}=1.155\\times 10^{-20}\\) در این سطح، مدل به جای حدس زدن محتمل&zwnj;ترین کلمه، تنها مسیر منطقی مجاز در منیفولد را محاسبه می&zwnj;کند. &nbsp; &nbsp; ۲. سطح دوم: جایگزینی &laquo",
+  "doi": "10.5281/zenodo.25134739",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reduced products and Hilbert lattice representations",
+  "url": "https://zenodo.org/records/25134666",
+  "published": "2026-12-12",
+  "authors": [
+   "Higuchi, Joaquim Reizi"
+  ],
+  "summary": "Abstract A proper filter preserves Hilbert lattice representability under all reduced products exactly when each filter-positive set has positive measure for some countably additive probability on the full power set that gives every filter member measure one. A reduced power of the ortholattice of subspaces of ℚ³ tests this condition. Three generators suffice for the test base and fewer cannot suffice. For every uncountable κ, reflection from subortholattices of size below κ is equivalent to the existence, for every set X, of a fine countably additive probability on the full power set of [X] &lt;κ . The argument compresses the global size bound even at singular cardinals. At the continuum this reflection principle is equivalent to NMA − . If a least uncountable reflection cardinal exists, it is a limit cardinal and its cofinality carries a countably additive probability vanishing on all smaller sets. We give an alternative proof of the countable join result of Bunce and Hamhalter in the Hilbert lattice case and characterize automatic preservation of arbitrary joins. Inside one fixed rational reduced power modulo finite differences, the codes for representable countably infinite sub",
+  "doi": "10.5281/zenodo.25134666",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Research notes on a Gaussian p→q norm problem: large-parameter range (2026-12-12)",
+  "url": "https://zenodo.org/records/25134585",
+  "published": "2026-12-12",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "Restricted research snapshot. Hand arguments with independent reviews and an interval-arithmetic certificate (single implementation) for a parameter range in an ongoing study of Gaussian channel p→q norms. Not independently replayed; no final review; not a complete proof. See README.md inside the archive.",
+  "doi": "10.5281/zenodo.25134585",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Inviscid limits at the wall of an annulus: rotating eddies under no slip, and delayed failure at an active wall",
+  "url": "https://zenodo.org/records/25134155",
+  "published": "2026-12-12",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Unrefereed research candidate. Inviscid limits at the wall of an annulus: rotating eddies under no slip, and delayed failure at an active wall. Context. The inviscid (vanishing-viscosity) limit asks whether solutions of the Navier–Stokes equations converge to the solution of the Euler equations with the same initial data as the viscosity ν tends to zero. Near solid walls this is open in general: a viscous fluid sticks to the wall while the Euler flow slides along it, and the mismatch is repaired in a thin boundary layer. Kato (1984) showed that convergence is equivalent to vanishing dissipation in a strip of width cν at the wall. The paper treats two classes of planar flow in an annulus that can be analysed exactly. Results. (1) Theorem N (stationary no-slip walls): a smooth swirl carrying circular eddies that ride on bands of rigid rotation converges uniformly in L² on every fixed time interval, even when eddies touch a wall and the Euler wall velocity is nonzero, provided the eddies are extremely flat at their edges. The leading coefficients of the velocity error, the total dissipation and the dissipation in Kato&#x27;s strip of width cν are computed. In a rotating frame this cla",
+  "doi": "10.5281/zenodo.25134155",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/Leanabell-Prover-DS-RL-GGUF",
+  "url": "https://huggingface.co/mradermacher/Leanabell-Prover-DS-RL-GGUF",
+  "published": "2025-04-16",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 635 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 635,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Culsma: Public Reference Implementation",
+  "url": "https://zenodo.org/records/25134857",
+  "published": "2026-12-12",
+  "authors": [
+   "Chen, Yang"
+  ],
+  "summary": "Public reference implementation of the Culsma language and execution stack, including parser, semantic validation, type and unit checking, plan lowering, runtime execution, driver interfaces, standard-library source, runnable examples, tests, and a command-line interface.",
+  "doi": "10.5281/zenodo.25134857",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 118,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Cycles at the Edge of Decidability: SABRINA, a Kernel-Verified SROIQ(D) OWL 2 DL Reasoner",
+  "url": "https://zenodo.org/records/25134804",
+  "published": "2026-12-12",
+  "authors": [
+   "Araújo, Hugo Cardoso Ferreira de"
+  ],
+  "summary": "Full Changelog : https://github.com/TheHugoHypothesis/sabrina-reasoner/compare/v1.4.3...v1.4.4",
+  "doi": "10.5281/zenodo.25134804",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 39,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Evidence-Anchored Multicriteria Assessment and Research Integrity: A Seven-Class Evaluation Workbook",
+  "url": "https://zenodo.org/records/25134638",
+  "published": "2026-12-12",
+  "authors": [
+   "LIRITZIS, IOANNIS"
+  ],
+  "summary": "This repository presents an evidence-anchored, discipline-sensitive multicriteria assessment framework designed to support transparent, accountable, and reproducible evaluations of academic distinction and research integrity. The framework comprises a Microsoft Excel workbook organized into seven disciplinary classes corresponding to those of the European Academy of Sciences and Arts (EASA): 1. Humanities 2. Medicine 3. Arts 4. Natural Sciences 5. Social Sciences 6. Environmental and Technical Sciences 7. World Religions Each disciplinary class includes ten weighted assessment criteria evaluated on a five-level ordinal scale (0&ndash;4). Weighted scores are aggregated and normalized against the maximum attainable score for each class, generating percentage-based results and illustrative classification guidance. The workbook contains 15 worksheets, including discipline-specific evaluation forms, a scoring protocol, research integrity resources, an integrity register, a reusable audit template, and guidance for nominators. A central feature of the framework is the separation of academic merit assessment from research integrity verification. The integrity workflow supports the documen",
+  "doi": "10.5281/zenodo.25134638",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 33,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "An exact polynomial-time algorithm for the constrained interleaving distance of merge trees",
+  "url": "https://zenodo.org/records/25134398",
+  "published": "2026-12-12",
+  "authors": [
+   "Pineda Montoya, Santiago"
+  ],
+  "summary": "Pegoraro introduced a constrained interleaving distance between merge trees, defined by couplings of vertices subject to a lowest-common-ancestor condition, and conjectured that it yields a polynomial-time upper bound for the interleaving distance. For finite reduced merge trees with injective vertex heights, the constrained distance evaluated with Pegoraro's vertex costs is computed exactly, together with an optimal coupling, in time O(nm sqrt(1+D)) and space O(nm). Here n and m are the numbers of vertices and D is the smaller of the two maximal numbers of children. The decision problem at a given budget takes time O(nm(1 + sqrt(D)/log(2+D))), and a witness is read off the table in linear time. When one tree is a star with a leaves, time O(n + m log(2+a)) suffices, and for two stars this is optimal among algorithms that branch on signs of affine functions of the heights. Under the Orthogonal Vectors Hypothesis, no algorithm runs in time O((n+m)^(2-t)) for any t &gt; 0, even for binary trees of comparable sizes and even for approximations from above within a factor smaller than 2; so the quadratic exponent is conditionally optimal. The difficulty is that the cost of deleting a bran",
+  "doi": "10.5281/zenodo.25134398",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "DiverseGuide: Automata-based steering for diverse structured generation",
+  "url": "https://doi.org/10.1016/j.scico.2026.103593",
+  "published": "2027-05",
+  "authors": [
+   "Xiaokun Luan",
+   "Zeming Wei",
+   "Yihao Zhang",
+   "Meng Sun"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.scico.2026.103593",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Adaptive personalized federated learning method based on layer awareness",
+  "url": "https://doi.org/10.1016/j.future.2026.108950",
+  "published": "2027-05",
+  "authors": [
+   "Haoran Zhang",
+   "Shan Jiang",
+   "Jie Yang",
+   "Shichang Xuan"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.future.2026.108950",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Overcoming high-concentration tetracycline inhibition in photoelectric-coupled microbial fuel cells for simultaneous degradation and power generation",
+  "url": "https://doi.org/10.1016/j.bioelechem.2026.109544",
+  "published": "2027-06",
+  "authors": [
+   "Xiaoyan He",
+   "Yingqin Ma",
+   "Yuanyuan Lu",
+   "Xiaosu Cheng",
+   "Hui Fan",
+   "Zhentong Zhu",
+   "Yihao Guo",
+   "Yuxuan Zhang",
+   "Yanling Liang",
+   "Jing Li"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.bioelechem.2026.109544",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

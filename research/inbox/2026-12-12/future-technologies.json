@@ -1,0 +1,571 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "embeddedos-org/eLLM",
+  "url": "https://github.com/embeddedos-org/eLLM",
+  "published": "2026-12-12",
+  "authors": [
+   "embeddedos-org"
+  ],
+  "summary": "On-device LLM inference engine in portable C99 (eAI LLM). Static library with a C ABI, CLI and local HTTP/SSE server. Experimental: greedy text generation from Llama/Qwen2-class GGUF models on POSIX with scalar, AVX2 and NEON kernels. (★5, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Effective models of topological vortices - line tension, reconnection and linking, from superfluids to nuclei",
+  "url": "https://zenodo.org/records/25134430",
+  "published": "2026-12-12",
+  "authors": [
+   "Duda, Jarosław"
+  ],
+  "summary": "Quantised vortex lines appear in superfluid helium, superconductors, liquid crystals, plasmas, the flux tubes of quantum chromodynamics and cosmology. This paper collects what is established about them and assembles it into a modular effective model of lines: tension (or none, for phase singularities of a coherent wave), coupling to the bulk, endings on charges, reconnection, conserved linking, breaking of confined lines, and a quantum layer of superposed regroupings. Line energies span about 60 orders of magnitude, each an energy density times a core area, checked independently for niobium and compared with measured line energies of helium, nematics, niobium and the QCD flux tube. Five conditional lemmas follow, each with its assumptions, including a bound on uncompensated links between bound electrons below 2.4e-13 eV/nm from helium Rydberg series. Applications cover nuclei, hadronisation, Cooper pairs and plasmas; a final section relates the model to the liquid-crystal field models of particles (Landau-de Gennes-Skyrme, LdGS) and to native calculations, and a test matrix lists observables and falsifiers. Contributions of the author and AI collaborators are summarised in the pape",
+  "doi": "10.5281/zenodo.25134430",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 107,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Electron choreographies towards polynomial-time quantum chemistry",
+  "url": "https://zenodo.org/records/25133446",
+  "published": "2026-12-12",
+  "authors": [
+   "Duda, Jarosław"
+  ],
+  "summary": "Quantum chemistry has exponential cost in the number of electrons - here electron choreographies, like orbits quantized by standing waves in hydrodynamical QM analogs, summed coherently over their phase give compact variational approximations beyond Hartree-Fock (90-98% of helium correlation, H2 bond within 0.03%, beryllium in seconds); v9 collects v8.x: helium precision with the core jitter, the n=2 triplet anomaly, and choreographies vs guided histories. Version 11.0 extends Sec. 2.2 with general statements on point-like charges: an energy bound in Fourier form (a vertex flat to Q* costs at least &alpha;Q*/&pi;, so the flat band ends by 220 MeV), a bound for causal nonlinear electrodynamics, the dielectric core (a point-like vertex and a perturbative core exclude each other), the amplitude-dependent source and two Dirac comparison theorems. It updates the excited-electron limit to CMS's 5.6 TeV contact-interaction benchmark (an unfrozen rotor band needs a core below about 0.6&times;10⁻&sup3; fm), states the scope of the missing J = 3/2 level with a 511 keV bound on its transition moment, records which computed core rings were discretization artefacts and which remain open, adds t",
+  "doi": "10.5281/zenodo.25133446",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 3144,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reproducibility materials for a multi-dataset benchmark of hourly and next-day building electricity forecasting",
+  "url": "https://zenodo.org/records/25132901",
+  "published": "2026-12-12",
+  "authors": [
+   "Gabriel Filho, Luís Roberto Almeida",
+   "Halmeman, Maria Cristina Rodrigues",
+   "Bordin, Deyver",
+   "Cremasco, Camila Pires"
+  ],
+  "summary": "This repository provides research results, selected computational implementations, and data-provenance documentation associated with the manuscript &ldquo;Within-Site Forecasting Gains and Out-of-Domain Limits: A Multi-Dataset Benchmark of Hourly Building Electricity Use&rdquo;, by Lu&iacute;s Roberto Almeida Gabriel Filho, Maria Cristina Rodrigues Halmeman, Deyver Bordin, and Camila Pires Cremasco, submitted to Frontiers in Energy Efficiency (manuscript ID 2044744). The study investigates within-site forecasting performance and the limitations of model transfer across buildings and datasets. It includes hourly electricity forecasting, 24-hour-ahead point forecasts, next-day total-energy forecasting, cross-source validation, sensitivity analyses, and uncertainty assessment across seven international data-source families. The repository contains five complementary files: 01_results_and_provenance.xlsx: consolidated scientific results and provenance information from Version 1. 02_read_me.pdf: documentation and instructions for the original repository. 03_reproduce.py: unified Python entry point incorporating selected computational scripts and verification routines. 04_machine_data_an",
+  "doi": "10.5281/zenodo.25132901",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exact current statistics of the open symmetric exclusion process at finite size from an inhomogeneous T-Q relation",
+  "url": "https://zenodo.org/records/25134601",
+  "published": "2026-12-12",
+  "authors": [
+   "Dospayev, Abylay"
+  ],
+  "summary": "We consider the symmetric simple exclusion process (SSEP) on {1,...,L}, coupled to two reservoirs with arbitrary rates. We determine its full current statistics at large times, that is, the scaled cumulant generating function mu_L(lambda) of the time-integrated current, exactly for every finite L. A local gauge transformation maps the tilted generator onto an open XXX chain. Its boundary matrices depend on the counting field only through the Derrida-Gerschenfeld variable omega, and the two boundaries are triangular in opposite directions. We show that mu_L = -q_1, where Q(u) = 1 + sum_{k=1..L} q_k (u(u+1))^k solves the inhomogeneous T-Q relation Lambda(u)Q(u) = alpha(u)Q(u-1) + alpha(-u-1)Q(u+1) + 4 omega q_L [u(u+1)]^{2L+1}, on the branch through Q = 1 at omega = 0. The proof uses only operator identities of the reflection algebra: the fusion relation and the quantum determinant in the inhomogeneous chain, together with a Jacobian lemma that we prove for all L. It does not assume completeness of the off-diagonal Bethe ansatz. The formula reproduces the three cumulants of Derrida, Doucot and Roche. Before any comparison, our prediction of the exact rational cumulants kappa_1..kappa",
+  "doi": "10.5281/zenodo.25134601",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Foundations II: Prelocal OT–GKSL as a Common Quantum Framework for Emergent Spacetime, Gravity, Dirac Matter and Gauge Interactions — Tensor Spectral Geometry, Symmetry-Selected Temporal Directions and Reconstruction of Hidden Quantum Correlations — Conditional Recovery of Einstein and Yang–Mills Dynamics — SPARC and Cosmological Tests (BAO, Planck, DESI, DES)",
+  "url": "https://zenodo.org/records/25134246",
+  "published": "2026-12-12",
+  "authors": [
+   "Bocquet, Gwenolé"
+  ],
+  "summary": "Foundations OTQG &amp; GKSL&nbsp; (Optimal transport Quantum Gravity and GKSL) (12 Preprints)&nbsp; The aim is not merely to make a metric emerge, but to make the physical possibility of reading a classical geometric world emerge. The framework does not merely seek to make a metric emerge from a quantum system. It seeks to bring about the physical conditions that allow a classical geometry to exist as an objectively measurable description. Geometry must not introduce a physical distinction that does not exist in the full structure of the records defining an event. The author does not seek to add new fundamental entities to explain each phenomenon, but rather to determine how many phenomena can emerge from a single native quantum architecture. Quantum-to-classical emergence and certified geometric descent: In quantum cosmology and studies of the quantum-to-classical transition, the recovery of an approximately classical domain commonly involves semiclassical approximations, decoherence and decoherent histories (Halliwell, 1989, 1995; Kiefer, 2012; Joos et al. , 2003). Prelocal OT&ndash;GKSL places the reconstruction of classical geometry itself at the centre of this problem. Rather ",
+  "doi": "10.5281/zenodo.25134246",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 2008,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quantum Markov types and autocrystals - when local rules force aperiodic quantum order",
+  "url": "https://zenodo.org/records/25132144",
+  "published": "2026-12-12",
+  "authors": [
+   "Duda, Jarosław"
+  ],
+  "summary": "Local 3&times;3 rules force unique, gapped, aperiodic quantum states on the Ammann&ndash;Labb&eacute; autocrystal: up to fifteen independent qubits and entangled pairs up to Bell states on an aperiodic point set, each pure choice exposed with exact certificates, while no stencil of at most seven sites suffices. Possible realizations range from Rydberg arrays and superconducting qubits to liquid-crystal plates and walking droplets.",
+  "doi": "10.5281/zenodo.25132144",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "RiemannBasins.jl: Visualisation of attraction basins of rational maps on the Riemann sphere",
+  "url": "https://zenodo.org/records/25134854",
+  "published": "2026-12-12",
+  "authors": [
+   "Hernández Paricio, Luis Javier"
+  ],
+  "summary": "RiemannBasins.jl is a Julia package for computing and visualising basins of attraction of rational maps on the Riemann sphere P 1 (C), using homogeneous coordinates throughout so that the point at infinity and its basin are always included. Features include: critical-orbit analysis and detection of attracting and superattracting p-cycles; basin portraits for p-cycles with perceptually uniform (LCHab) and colour-blind-safe colourings; spherical basin measures by a cubic subdivision of the sphere with exact solid-angle weights; certified stopping by trapping discs; Green functions, equipotentials and external rays; Leau&ndash;Fatou analysis of parabolic points; parameter planes of one-parameter families; certified cubical towers approximating the Julia set from outside, with estimates of its box dimension and uncertainty exponent, certified bounds for basin areas and Betti numbers of the approximating complexes; and 3-D relief surfaces. The repository also contains the scripts and data of the experiments of the accompanying articles, in particular the study of the spherical measure of non-convergent initial points of Newton's and Halley's methods on cubics ( scripts/cubic_*.jl , docs",
+  "doi": "10.5281/zenodo.25134854",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 6,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for 'Temporal steering with a positive state over time: robustness hierarchy of two-time correlations in qudits'",
+  "url": "https://zenodo.org/records/25134830",
+  "published": "2026-12-12",
+  "authors": [
+   "Bartkiewicz, Karol",
+   "Maskalaniec, Dawid"
+  ],
+  "summary": "Adds compute_zoom.py and data/curves_zoom.npz (panel (d) of Fig. 2) and replaces Fig. 2 by a four-panel figure with logarithmic axes. No number of v1.0.0 has changed.",
+  "doi": "10.5281/zenodo.25134830",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "THE RECIPROCAL CONTROL-EROSION LOOP THEORY",
+  "url": "https://zenodo.org/records/25134356",
+  "published": "2026-12-12",
+  "authors": [
+   "Shan, Shamiul Hoque"
+  ],
+  "summary": "The Reciprocal Control-Erosion Loop Theory (RCELT) proposes a conditional dynamic framework for analysing how repeated control competition between interacting components can produce reciprocal restrictions, strategic rule use, cumulative functional erosion and displacement of an original system purpose. The theory begins with a two-component configuration in which one component possesses a temporary control advantage. The controlling component may use that advantage to restrict the effective capacity of its counterpart. Following a change in control, the previously restricted component may respond with retaliatory restrictions. Repetition can transform ordinary rules, procedures and institutional arrangements into instruments of reciprocal competition. RCELT identifies five core mechanisms: Control-Advantage Compression (CAC), Alternation-Triggered Retaliatory Reversal (ATRR), Reciprocal Rule Weaponization (RRW), Formal-Shell Functional Erosion (FSFE), and Goal Displacement through Control Competition (GDCC). The theory is formally organized through ten analytical layers, a set of normalized variables, a conditional functional-erosion equation, two alternative recurrence branches a",
+  "doi": "10.5281/zenodo.25134356",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset of the Article: The determinants of young people's access to a significant job in Spain (journal: Applied Economics. 2026)",
+  "url": "https://zenodo.org/records/25134388",
+  "published": "2026-12-12",
+  "authors": [
+   "Carlos Usabiaga",
+   "Raquel Llorente",
+   "Fernando Núñez"
+  ],
+  "summary": "Dataset of the article: The determinants of young people&rsquo;s access to a significant job in Spain (journal: Applied Economics. 2026).&nbsp; Also: Explanation of the variables of the dataset. Keywords: Youth Spanish labour market, significant job, regional analysis, job heterogeneity, 2021 labour market reform. JEL Classification: J21, J81, R10. Elaboraci&oacute;n propia con datos extra&iacute;dos del sitio web del Instituto Nacional de Estad&iacute;stica (INE): microdatos de la Encuesta de Poblaci&oacute;n Activa (EPA); https://www.ine.es/dyngs/INEbase/en/operacion.htm?c=Estadistica_C&amp;cid=1254736176918&amp;menu=resultados&amp;secc=1254736030639&amp;idp=1254735976595#_tabs-1254736030639 Periodo: 2021:T1-2025:T4.",
+  "doi": "10.5281/zenodo.25134388",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data, code and model for \"Failing Over to HQC Without Collapsing the Gateway: Deadline Analysis, a Terminator Check and Prepared Secrets\"",
+  "url": "https://zenodo.org/records/25133854",
+  "published": "2026-12-12",
+  "authors": [
+   "Alfarajat, Mua'ad"
+  ],
+  "summary": "This archive holds the data, code, and model behind the article \"Failing Over to HQC Without Collapsing the Gateway: Deadline Analysis, a Terminator Check and Prepared Secrets\" and its supplementary material. It contains the measurement harnesses as they ran; the raw results of every reconnection-burst experiment, on an AArch64 virtual machine, x86-64 hosts, a bare-metal Raspberry Pi 5 and a direct cable between the Pi and an Apple M1 Pro; the inputs, predictions and stated tests hashed before each experiment, with RFC 3161 time-stamps from freetsa.org for every session from WX (19 October 2026) on; the event model of a fleet failover and the fluid threshold; the nginx, OpenSSL, HAProxy, Apache and oqs-provider patches; a map from each gateway build to its binary hash and to the results it produced; and a script that regenerates 46 of the data tables of the article and its supplement byte for byte from the raw results. Sessions excluded from the analysis, and starts that stopped at a check, are kept with the reason for each. Version 1.0 of this archive is included unchanged as the measurement base (primitives, TLS over emulated links, gateway capacity). README.md maps every section",
+  "doi": "10.5281/zenodo.25133854",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 19,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication materials for: Beyond Bitcoin? A Bibliometric Mapping of Cryptocurrency Dominance in Fintech and Behavioural Finance Research (2016-2026)",
+  "url": "https://zenodo.org/records/25098331",
+  "published": "2026-12-12",
+  "authors": [
+   "Almeida, Alejandro",
+   "Golpe, Antonio",
+   "Sanchís-Pedregosa, Carlos",
+   "Vides González, José Carlos"
+  ],
+  "summary": "This repository contains the R analysis script and supporting materials needed to reproduce the bibliometric analysis reported in the paper \"Beyond Bitcoin? A Bibliometric Mapping of Cryptocurrency Dominance in Fintech and Behavioural Finance Research (2016-2026)\". Bibliographic records were retrieved from Scopus and the Web of Science Core Collection on 22 June 2026; a supplementary sensitivity search was run in Scopus on 9 December 2026. Because of the databases' licensing restrictions, the raw exports and the merged dataset are not redistributed here; they can be regenerated with the search strings provided. Contents: - search_strings.txt: search strings, limits and retrieval dates (main and sensitivity searches) - analysis_script.R: full R script used to generate every analysis, table and figure reported in the paper (import, merging, deduplication and all analyses) - thesaurus_keywords.csv, thesaurus_vosviewer.txt, build_thesaurus.py: keyword thesaurus (R and VOSviewer formats) and the script that builds it - screening_sample.xlsx: random sample of 150 records (seed 2026) with the coding of two authors, used to check the relevance of the retrieved records - duplicate_check_pai",
+  "doi": "10.5281/zenodo.25098331",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "ai-saasavran": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 181,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Analysis code for: Bioelectrical impedance phase angle, training status and exercise capacity in masters recreational runners: a cross-sectional study",
+  "url": "https://zenodo.org/records/25134124",
+  "published": "2026-12-12",
+  "authors": [
+   "Sacharczuk, Wioletta",
+   "Dankowski, Rafał",
+   "Tritt, Dagmara",
+   "Szałek-Goralewska, Anna",
+   "Baszko, Artur"
+  ],
+  "summary": "Analysis code for the manuscript \"Bioelectrical impedance phase angle, training status and exercise capacity in masters recreational runners: a cross-sectional study\". The script reproduces every number reported in the manuscript, its supplementary information and its tables: the descriptive statistics of Table 1, the effect sizes with their bootstrap confidence intervals, the three planned regression models, the residual diagnostics, the robustness checks with heteroscedasticity-consistent (HC3) standard errors and a case-resampling bootstrap, and the exploratory sensitivity analyses of Supplementary Table S1. The individual participant data are not included: the cohort is small and single-centre, and participants did not consent to public release of their individual records. The dataset is available from the corresponding author on reasonable request. See README.md for the expected data structure and for notes on reproducibility.",
+  "doi": "10.5281/zenodo.25134124",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ponder-lab/ML: 0.52.125",
+  "url": "https://zenodo.org/records/25134399",
+  "published": "2026-12-12",
+  "authors": [
+   "Raffi Khatchadourian",
+   "Julian Dolby",
+   "shinnar",
+   "Sifis Lagouvardos",
+   "Xinze(Edward) Chen",
+   "Manu Sridharan",
+   "Tarun Gangadhar Vadaparthi"
+  ],
+  "summary": "What's Changed Fix Ariadne CLI file mode and document usage by @tarungangadhar in https://github.com/ponder-lab/ML/pull/1325 Flow a value stored into a list at an unread index into every element of the list, and read object catalogs through a filter that keeps their integer keys by @khatchad in https://github.com/ponder-lab/ML/pull/1340 Give tuple , any , all and a one-argument min or max summaries that iterate their argument (wala/ML#1129) by @khatchad in https://github.com/ponder-lab/ML/pull/1342 Order translation by the script that defines a base, so a base its package re-exports resolves in any module order by @khatchad in https://github.com/ponder-lab/ML/pull/1341 Read a list's length as unknown when something is appended to it, so a comprehension's list or a grown literal no longer takes the count of its constant indices (wala/ML#1404) by @khatchad in https://github.com/ponder-lab/ML/pull/1344 Read a Python number or bool of unknown value as a scalar of its type, so tf.fill([n], i) with an enumerate index over a list that may grow is int32 (wala/ML#780) by @khatchad in https://github.com/ponder-lab/ML/pull/1345 Read the elements of an np.concatenate operand whose positions ar",
+  "doi": "10.5281/zenodo.25134399",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 867,
+   "license": "epl-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Global Transit Fare Atlas (GTFA): Public Transport Fares in 161 Cities",
+  "url": "https://zenodo.org/records/25134324",
+  "published": "2026-12-12",
+  "authors": [
+   "Korkmaz, Ayberk"
+  ],
+  "summary": "The Global Transit Fare Atlas (GTFA) is a source-documented dataset of urban public transport fares in 161 cities : all 81 provinces of Türkiye and 80 cities in 56 other economies, with a reference cross-section date of 12 December 2026. For every city the dataset gives the standard adult single fare and a second rider class, together with the evidence status and source of each value. It also covers fare products and rules (passes, transfers, caps), distance-based fares, rider concessions (students, people aged 65 and over, people with disabilities), payment channels and card costs, special services, a 2015-2026 tariff history and annual panel, population and harmonised urban boundaries, transit infrastructure and ridership, and affordability indicators based on IMF purchasing power parities, exchange rates, minimum wages, average earnings and household income. The data are distributed as one Excel workbook ( veri/Global_Transit_Fare_Atlas_GTFA.xlsx , 26 sheets). The Sözlük sheet documents every column in Turkish and English with its field name, unit and coded values. An interactive website based on the dataset is available at https://ayberkrk.github.io/indi-bindi/ . Licensing: the",
+  "doi": "10.5281/zenodo.25134324",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "THE PROCESS-PURPOSE DIVERGENCE THEORY (PPDT)",
+  "url": "https://zenodo.org/records/25134266",
+  "published": "2026-12-12",
+  "authors": [
+   "Shan, Shamiul Hoque"
+  ],
+  "summary": "This manuscript presents the Process-Purpose Divergence Theory (PPDT), a proposed general theoretical framework concerned with the possibility that a process may comply with the applicable rules of a system while producing outcomes that contradict, reverse, or undermine the system's defining purposes. The foundational observation emerges from a democratic institutional scenario in which a legislative decision is adopted through established democratic procedures, yet the effective consequences of that decision may undermine the democratic character of the system itself. The case is retained as the permanent primary case of the theory, but it does not constitute the theory's general definition or restrict its application to political science. The central analytical distinction is between procedural conformity and purpose consistency. These are treated as independent dimensions that must be examined separately. The framework further distinguishes decision-level dilemmas, semantic divergence, systemic contradiction, paradoxical reversal, and functional nullification. The manuscript develops a system representation, operational definitions, multidimensional mathematical formalization, t",
+  "doi": "10.5281/zenodo.25134266",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Prescribing Bell Nonlocality of Wild Pure States with Fixed Marginals",
+  "url": "https://zenodo.org/records/25134235",
+  "published": "2026-12-12",
+  "authors": [
+   "Liu, Huayu"
+  ],
+  "summary": "A bipartite pure state is wild if no density operator on a tensor product of local representation spaces reproduces all its product expectations. We construct a fixed jointly irreducible pair of commuting type II₁ factors whose vector states are wild. For every integer m &ge; 1, there is an infinite-dimensional closed subspace on whose unit sphere both full marginals are the normalized traces. Every density operator supported on any of its tensor powers up to order m is local in every finite Bell test, even after arbitrary local filtering before the settings are chosen. The subspace may depend on m. We also prescribe the first copy number at which a violation occurs. Every positive integer occurs under either the ordinary (unfiltered) or filtered rule, and each fixed filtered order occurs with every sufficiently large ordinary order. Each prescription holds on the entire unit sphere of an infinite-dimensional closed subspace with the same marginals. For every fixed copy number and finite scenario, varying the vector with these marginals fixed gives sets of ordinary and filtered tables with the same closures as finite-dimensional tables from maximally entangled and arbitrary states,",
+  "doi": "10.5281/zenodo.25134235",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication package for 'Forecasting construction time in drill-and-blast tunnels from the rounds already executed: calibration, invariance, and a field evaluation over 2,454 rounds'",
+  "url": "https://zenodo.org/records/25134184",
+  "published": "2026-12-12",
+  "authors": [
+   "Vargas, Juan Pablo",
+   "Muñoz-Lagos, Angélica Patricia"
+  ],
+  "summary": "Replication package for the article \"Forecasting construction time in drill-and-blast tunnels from the rounds already executed: calibration, invariance, and a field evaluation over 2,454 rounds\" (Vargas and Mu&ntilde;oz-Lagos, submitted to RIE). It contains the derived per-cycle dataset from the Chuquicamata Underground Project air injection tunnels 11 and 12, the code implementing Gaussian anamorphosis, bootstrap resampling and the shift recursion, the scripts for all nine experiments reported in the article, and the result files from which every table is produced. The README lists every run setting (tail model and bounds, tie convention, random seed of each script) and FILE_GUIDE.txt states what each file contains and which table or figure it produces.",
+  "doi": "10.5281/zenodo.25134184",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Expert content validation data for a framework for designing fictional patient-voice narratives in physiotherapy education: a 2-round expert review",
+  "url": "https://zenodo.org/records/25134024",
+  "published": "2026-12-12",
+  "authors": [
+   "Clopés Garrell, Jordi",
+   "López-Morales, Mikaela",
+   "Gómez-Tomás, Cinta"
+  ],
+  "summary": "This dataset contains the anonymised expert ratings collected in a 2-round content validation study of a framework for designing fictional patient-voice narratives in physiotherapy education. The framework comprises six design criteria, a writing template, a 50-minute classroom sequence and a 3-level reflection rubric, developed for the course Physiotherapy Intervention Procedures II&nbsp; In November 2026, 4 physiotherapy and 5 literature university teachers rated the materials on a 4-point scale (1 = not at all to 4 = completely). Round 1 (n = 7) covered 26 framework items and 7 narrative-quality items; round 2 (n = 9) covered the revised narrative (9 literary items rated by literature experts and 4 clinical items rated by physiotherapy experts). Files: reviewers.csv: anonymised reviewer IDs (R1-R9), group, area, profile and participation in each round and in the rewriting of the narrative. - expert_ratings_long.csv: all ratings in long format (reviewer, group, round, block, item, dimension, score) with the experts' original comments in Spanish. - content_validity_index.csv: item-level content validity index (I-CVI) for each item, by round and expert group, with the number of rat",
+  "doi": "10.5281/zenodo.25134024",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "UX_Recorded_Biosignal",
+  "url": "https://zenodo.org/records/25134188",
+  "published": "2026-12-12",
+  "authors": [
+   "Liapis, Alexandros"
+  ],
+  "summary": "This dataset contains physiological recordings and personality-related information collected during a laboratory-based user experience (UX) evaluation of a web-based geographical information system. The experiment involved 24 participants who completed two interaction tasks involving geographical navigation and measurement operations. Physiological data were collected during task execution and include Blood Volume Pulse (BVP), Galvanic Skin Response (GSR), Heart Rate (HR), and Skin Temperature (ST). Participants also completed a Big Five personality questionnaire covering Extraversion, Agreeableness, Conscientiousness, Emotional Stability, and Openness to Experience. The dataset supports research on physiological responses during human&ndash;computer interaction, individual differences, personality-informed physiological modelling, and machine-learning evaluation. It can also be used to investigate the effects of different validation strategies, particularly the distinction between participant-inclusive and subject-independent evaluation. In addition to the original physiological recordings, the repository provides a processed dataset containing 1,230 task-derived physiological win",
+  "doi": "10.5281/zenodo.25134188",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 10,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Training and perceived preparedness to support students who stutter: Article dataset from two cohorts of educational professionals in Spain",
+  "url": "https://zenodo.org/records/25130013",
+  "published": "2026-12-12",
+  "authors": [
+   "Morales Sánchez, Celia",
+   "Jenaro, Cristina",
+   "García Mateos, María Montfragüe"
+  ],
+  "summary": "This dataset and accompanying reproducibility materials support the study of stuttering-specific training, direct experience with people who stutter and perceived preparedness among educational professionals in Spain. The anonymised analytical dataset comprises 248 educational professionals from two temporally distinct cross-sectional samples (2022&ndash;2023, n = 99; 2023&ndash;2024, n = 149). Version 2.0 This version extends the original deposit by providing a comprehensive set of computational reproducibility materials. It includes: An updated anonymised analytical dataset and variable codebook, incorporating one additional questionnaire item for psychometric and sensitivity analyses. All previously deposited participant-level values remain unchanged. A complete R analysis script. Detailed instructions for reproducing the analyses (README). Statistical results, model diagnostics and sensitivity analyses. Figures for the primary ordinal mixed-effects model and parallel analyses. Statistical software and package versions, package citations and session information. Numerical reproducibility checks against 30 reference results. The analytical procedures include ordinal psychometric ",
+  "doi": "10.5281/zenodo.25130013",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 17,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "IMMORTAL™ — Consolidated Commercial IP Software Portfolio: Structural Persistence Evaluator and Contract-Parameterized Licensing/Royalty Toolkit (V2.0.0 + V2.1.0 + V2.1.1 + V2.2.0)",
+  "url": "https://zenodo.org/records/25124283",
+  "published": "2026-12-13",
+  "authors": [
+   "Mazumdar, Bidyut"
+  ],
+  "summary": "IMMORTAL&trade; &mdash; CONSOLIDATED COMMERCIAL IP SOFTWARE PORTFOLIO Structural Persistence Evaluation Software, Mathematical Specification and Contract-Parameterized Commercial Licensing &amp; Royalty Toolkit Consolidated Release Family: V2.0.0 &middot; V2.1.0 &middot; V2.1.1 &middot; V2.2.0 Consolidated Software Version: 2.2.0 Author / Creator: Bidyut Mazumdar Rights Holder: Bidyut Mazumdar ORCID: https://orcid.org/0009-0007-5615-3558 Zenodo Record: https://zenodo.org/records/25124283 Reserved DOI: https://doi.org/10.5281/zenodo.25124283 Previous V1 Publication: https://doi.org/10.5281/zenodo.18343196 Resource Type: Software Publisher: Zenodo Copyright: &copy; 2026 Bidyut Mazumdar. All Rights Reserved, subject to applicable law and third-party rights. 1. COMMERCIAL IP ASSET IDENTITY AND POSITIONING IMMORTAL&trade; is a proprietary commercial software and intellectual-property technology portfolio. It is developed and maintained as a licensable software asset incorporating a deterministic mathematical evaluation model, executable software implementation, technical specifications, structured input validation, batch-processing capabilities, software verification materials and contr",
+  "doi": "10.5281/zenodo.25124283",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 257,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "北安普敦總醫院1807年度報告 / Report of the State of the General Infirmary at Northampton (1807) — Wellcome Collection, London",
+  "url": "https://zenodo.org/records/25134321",
+  "published": "2026-12-13",
+  "authors": [
+   "Chu, Chen-Yu"
+  ],
+  "summary": "《北安普敦總醫院1807年度報告》為英國 Northampton Infirmary 於1807年印行的年度折頁,記載1806年8月至1807年8月的院務,現藏倫敦 Wellcome Collection(EPH++82:3)。報告附1793年開院建築立面圖及說明、院務主管與治理規則、年度和累計收支、慈善捐助、訂閱人與教區名冊、原印欠款欄與歷史收治彙總。另有關於籌設精神醫療院的捐助及收治行政事項。可用於英國醫學史、醫院史、歷史慈善網絡、醫院財務、精神醫學行政史,亦可與不同年度(如1812年)院報進行比較。 本資料集依館方兩幅高解析度原圖完整轉錄四個印刷面,提供原貌與閱讀 TXT、逐圖 JSON、TEI P5、標記 TSV、引用及方法說明。按館方 IIIF 畫布及文字列定位,保留原印財務欄與疑讀,人工可直接查讀和引用。AI 輔助雙軌辨讀後回圖核對;未經人類全文雙校、專家審定或準確率量測。 A Report of the State of the General Infirmary (at Northampton), issued by Northampton Infirmary for the year 1 August 1806–1 August 1807, is held by Wellcome Collection, London (EPH++82:3). The folded annual report contains an engraving with the opening-date caption, an institutional public address and governance rules, annual and cumulative accounts, benefactions and subscriptions by individuals and parishes, arrears columns and historical aggregate inpatient and outpatient records. It documents charitable support for a proposed asylum and the administrative history of admission. The edition supports British medical history, voluntary hospitals, hospital finance, philanthropic networks and the history of psychiatric institutions; its distinct reporting year permits longitudinal comparison",
+  "doi": "10.5281/zenodo.25134321",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Mural image inpainting and visual expression integrating transformer",
+  "url": "https://doi.org/10.1016/j.sasc.2026.200705",
+  "published": "2027-06",
+  "authors": [
+   "Lu Yang"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.sasc.2026.200705",
+  "arxiv_id": null,
+  "query": "photonic computing accelerator",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ }
+]
