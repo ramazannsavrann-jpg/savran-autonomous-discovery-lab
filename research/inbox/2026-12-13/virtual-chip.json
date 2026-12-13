@@ -1,0 +1,436 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication package for: Technological instruments and generative AI for DST embroidery file generation: a systematic literature review",
+  "url": "https://zenodo.org/records/25161933",
+  "published": "2026-12-13",
+  "authors": [
+   "Díaz Uceda, Carlos Alonso",
+   "Cueva Chávez, Walter Manuel"
+  ],
+  "summary": "This replication package accompanies the systematic literature review \"Technological instruments and generative AI for DST embroidery file generation: a systematic literature review\" (D&iacute;az Uceda and Cueva Ch&aacute;vez), submitted to Visual Computing for Industry, Biomedicine, and Art . The review examines how software, stitch-path algorithms, embroidery hardware and generative AI models, including large language models for text-to-CAD and G-code synthesis, affect the generation of Tajima DST embroidery files, stitch quality and production efficiency compared with traditional digitization. It follows PRISMA 2020. The searches covered Scopus, Web of Science, ScienceDirect and the IEEE Computer Society Digital Library with 26 queries, which identified 1436 records. After deduplication, 791 unique records remained. Of these, 193 were sought in full text, 125 were assessed, and 111 studies were included. The package is a single ZIP file containing: the review protocol (in Spanish) and the log of all 26 searches (query strings, dates, filters and result counts); the review database with screening, eligibility and extraction fields for the 791 unique records, with abstracts remove",
+  "doi": "10.5281/zenodo.25161933",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "virtual-chip": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Postero-Xaos-256/256: A Table-Free Chaos-Based Wide-Block Cipher Candidate for the Quantum Era - Spectral Chaos X1--X4, Report I: permutation theorems, certified evaluation, and scalable FPGA architecture",
+  "url": "https://zenodo.org/records/25157121",
+  "published": "2026-12-13",
+  "authors": [
+   "Umeno, Ken"
+  ],
+  "summary": "**Spectral Chaos Program &mdash; SC-X I &mdash; Research Preprint, Release 1.2.** First research paper in the X1--X4 program, prepared for the 2026 Applied Chaos Forum (18 December 2026) at Kyoto, Japan. This release specifies a research candidate, establishes mathematical construction properties, and reports preliminary evaluation. It also defines the proof obligations for a prospective post-quantum chaos cipher. It is not a security certification, a deployment recommendation, or a claim of standardization. Section 3 fixes the executable reference interface; Section 10 sets out the four proof gates and their relation to G1--G4 and S1--S4. The numerical security and implementation evidence of Release 1.0 is retained unchanged. ## Abstract Grover's quantum search motivates increased symmetric-key lengths, while next-generation communication motivates high-throughput, resource-efficient encryption and wider blocks. Building on Vector Stream Cipher (VSC), this paper proposes Postero-Xaos-256/256 (PX), a table-free arithmetic block-cipher candidate with a 256-bit block and key, 26 rounds, and an eight-branch generalized Feistel network. Its four parallel 32-bit nonlinear functions are ",
+  "doi": "10.5281/zenodo.25157121",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Selected atomistic configurations and reconstruction workflow for Figure 8 of an Fe–Ni–Cr finite-track molecular dynamics study",
+  "url": "https://zenodo.org/records/25157364",
+  "published": "2026-12-13",
+  "authors": [
+   "Do, Ngoc-Tu",
+   "Nguyen, Duy-Khanh",
+   "Duong, Vu Minh",
+   "Hoang, Tien-Dat",
+   "Hoang Tien, Dung"
+  ],
+  "summary": "This dataset provides selected atomistic configurations and a reconstruction workflow supporting Figure 8 of a molecular dynamics study of transient melting, source-off retention and resolidification in an Fe&ndash;Ni&ndash;Cr powder bed. The archive contains six two-frame atomistic trajectories for the V20 and V80 simulation histories at three characteristic stages: peak liquid-like inventory, source-off, and 60 ps after source-off. Each frame contains 461,831 atoms. The reference and target frames in each pair are separated by 5 ps. The accompanying Python/OVITO workflow implements the combined structure&ndash;mobility classification based on polyhedral template matching (PTM) and the non-affine displacement measure D&sup2;min. The classification uses a PTM RMSD cutoff of 0.10, a neighbour cutoff of 3.25 &Aring;, and a D&sup2;min threshold of 11.595986909346502 &Aring;&sup2;. The archive includes the classification and rendering scripts, reference PNG panels, locked numerical results, software requirements, SHA-256 checksums, and verification records. Figure 8 can be reconstructed either by processing the supplied trajectory pairs using OVITO 3.16.1 or by assembling the archived ",
+  "doi": "10.5281/zenodo.25157364",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Computational reproducibility materials for finite-track melting and resolidification in an Fe–Ni–Cr powder bed",
+  "url": "https://zenodo.org/records/25156103",
+  "published": "2026-12-13",
+  "authors": [
+   "Do, Ngoc-Tu",
+   "Nguyen, Duy-Khanh",
+   "Duong, Vu Minh",
+   "Hoang, Tien-Dat",
+   "Hoang Tien, Dung"
+  ],
+  "summary": "This dataset provides computational reproducibility materials supporting a molecular dynamics study of transient melting, source-off retention and resolidification in an Fe&ndash;Ni&ndash;Cr powder bed with a moving energy source operating at a fixed energy-input rate. The archive contains LAMMPS production and diagnostic input decks, the exact common initial restart, available model-construction and analysis scripts, PTM&ndash;D&sup2;min classification workflows, first-capture, residence-sensitivity and source-off cohort analysis scripts, processed numerical data (80 tables with a data manifest and column dictionary), production logs, realization seeds, and associated verification and provenance records. The simulations were performed with LAMMPS (11 February 2026 development version, commit 50ce71e2e0) and analysed with OVITO 3.16.1. File inventories, SHA-256 checksums, execution instructions and reproducibility limitations are provided in the README, FILE_INDEX.tsv and associated documentation within the archive. Scope and limitations: Complete production and replicate trajectories are not included. Full-history classifier and first-capture analyses require the original trajecto",
+  "doi": "10.5281/zenodo.25156103",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Human femoral neck compact bone micropillars dataset",
+  "url": "https://zenodo.org/records/25094611",
+  "published": "2026-12-11",
+  "authors": [
+   "Bieri, Alex",
+   "Zysset, Philippe",
+   "Kochetkova, Tatiana"
+  ],
+  "summary": "Summary This dataset comprises the following geometrical, mechanical, and compositional data for 1050 micropillars from 40 human bone sections of the proximal femoral neck compact bone: Micropillar geometry Micropillar compression Raman&nbsp;spectroscopy Data merged_strength_raman_data.csv This file contains the combined evaluated micromechanical and Raman measurement values. Contained in this file are the following parameters: Parameter Value Unit Comment Donor Donor ID - &nbsp; Side left, right - Left or right femoral neck Site superior, inferior -&nbsp; Superolateral&nbsp;or inferomedial quadrant of the proximal femoral neck slice Age 57-96 years Donors' age Sex f, m -&nbsp; f: female, m: male Pillar Pillar number - Pillar number in its corresponding Site E-modulus value MPa Linear fit of unloading curve in the elastic region in the stress-strain curve Yield Stress value MPa Stress at 0.2% plastic deformation in the stress-strain curve Yield Strain value - Strain at 0.2% plastic deformation in the stress-strain curve Ultimate Stress value MPa Maximum stress in the stress-strain curve Ultimate Strain value - Strain at&nbsp;maximal stress in the stress-strain curve F-Type I, II, I",
+  "doi": "10.5281/zenodo.25094611",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "TysirAI",
+  "url": "https://zenodo.org/records/25157701",
+  "published": "2026-12-13",
+  "authors": [
+   "Bekhouche, Salah Eddine"
+  ],
+  "summary": "One framework for the datasets and models of a field: load, evaluate, train, compose.",
+  "doi": "10.5281/zenodo.25157701",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 14,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "sr-calibration: code, frozen calibrators, tests and benchmark for calibrating the saturating-removal model of aging from survival data",
+  "url": "https://zenodo.org/records/25157015",
+  "published": "2026-12-13",
+  "authors": [
+   "Raz, Naveh",
+   "Mayo, Avi",
+   "Alon, Uri"
+  ],
+  "summary": "Code, frozen calibrator versions, tests and benchmark data for the methods preprint \"Calibrating the saturating-removal model of aging from survival data: exact likelihood, identifiability and intervention effects\" (Raz, Mayo and Alon). The sraging package (exact Fokker-Planck likelihood, profile-likelihood calibrators J, H and W, leverage check, cohort generator), the calibrator versions the citing studies ran, the benchmark harness, and the preprint's scripts and number check. Each version is pinned in VERSIONS.toml and MANIFEST.lock.json. The data record (benchmark library, records, reports) is a separate, linked Zenodo record (doi:10.5281/zenodo.24555552).",
+  "doi": "10.5281/zenodo.25157015",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 5,
+   "license": "bsd-3-clause"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Post-Quantum Cryptography Market Readiness",
+  "url": "https://zenodo.org/records/25156799",
+  "published": "2026-12-13",
+  "authors": [
+   "Santos, Dheiver Francisco"
+  ],
+  "summary": "Measurements produced by mangaba-pqc, the Mangaba AI hybrid post-quantum cryptography toolkit (X25519+ML-KEM, Ed25519+ML-DSA, SLH-DSA; NIST FIPS 203/204/205): a TLS survey of public sites, performance benchmarks of the hybrid primitives and market interoperability tests. Files: data/tls_survey.csv, data/benchmark.csv, data/market_tests.csv (CSV) and README.md with the column descriptions. Mirror of the Hugging Face dataset. Maintained by Mangaba AI (https://huggingface.co/mangaba-ai).",
+  "doi": "10.5281/zenodo.25156799",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Filter Time-Constant Co-Design for Hybrid Battery–Supercapacitor Frequency Regulation",
+  "url": "https://zenodo.org/records/25156929",
+  "published": "2026-12-13",
+  "authors": [
+   "Sanchez, Elias",
+   "Kowalski, Adrian"
+  ],
+  "summary": "Frequency regulation is paid for movement rather than for energy, so a resource that follows every setpoint reversal earns more mileage than one that filters them. A battery asked to follow the full signal therefore accumulates throughput far out of proportion to the energy it delivers, which is the case for pairing it with a supercapacitor through a first-order high-pass filter. The filter constant, however, also sets the supercapacitor's energy excursion, and that coupling is usually left out of the sizing calculation. Treating the supercapacitor as an integrator with a finite window yields a feasible region bounded below by battery throughput and above by saturation, and the region's width depends on the signal spectrum and on the round-trip loss. Within it, a matched 20-second design halves battery throughput relative to a battery-only benchmark without violating the state-of-charge window. The resulting rule sets the time constant from usable energy rather than from the signal, and it explains why oversizing the supercapacitor buys almost nothing. (1) (2) (3) Battery only 0 100% Small supercapacitor 5 72% 18/year Matched supercapacitor 20 48% Oversized supercapacitor 47% Long ",
+  "doi": "10.5281/zenodo.25156929",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The retinal-protein conductance puzzle: why light-sensing protein films conduct across 6–60 nm: what is excluded, what survives, how to decide",
+  "url": "https://zenodo.org/records/25151996",
+  "published": "2026-12-13",
+  "authors": [
+   "Duda, Jarosław"
+  ],
+  "summary": "Films of retinal proteins, the light sensors of vision and of microbial photosynthesis, conduct electrons far better than tunnelling allows: 6 nm of halorhodopsin carries a current that varies less than twofold from 77 to 380 K, bacteriorhodopsin films of 9&ndash;60 nm lose current only as the fourth power of thickness, and a film of 20&ndash;24 nm stays nearly flat down to 0.2 K. A structure-based tunnelling model of the whole junction gives 14&ndash;19 orders of magnitude less current, though it also misses simpler benchmark junctions by about seven; cofactor-free albumin conducts too. We set twelve hypotheses against nine observations in one table (Table 1, page 1): eight from the literature and four proposed here. Our first proposal, a broad spread of path lengths, approximates the fourth-power law but fails the measured roughness, a protein-free blank and the device scatter. No candidate closes its row on independent evidence: contact states can set injection but not the thickness law; the tested sparse networks give the fourth-power law only 8&ndash;14 % below their lattice thresholds and then predict 9&ndash;17 pA at 100 nm instead of the 34 pA of the power law; interface ba",
+  "doi": "10.5281/zenodo.25151996",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for: Leaf photosynthetic capacity and radial growth show no decline toward the northern range boundary of yellow birch",
+  "url": "https://zenodo.org/records/23537628",
+  "published": "2026-12-13",
+  "authors": [
+   "Van Riel, Lukas"
+  ],
+  "summary": "This dataset supports the manuscript \"Leaf photosynthetic capacity and radial growth show no decline toward the northern range boundary of yellow birch\" examining performance of yellow birch ( Betula alleghaniensis ) across a latitudinal gradient at its northern range boundary in western Quebec, Canada. Gas-exchange measurements were collected using a LI-6800 portable photosynthesis system with the Rapid A-Ci Response (RACiR) technique, on excised branches from 150 trees (adults and saplings) across 15 plots. Raw curves were corrected against empty-chamber reference measurements and, for a subset of trees, cleaned of clearly erroneous points through an interactive process; the exact per-curve range and outlier decisions from this step were not logged. Corrected curves are provided as individual CSV files ( data/GasExchange/ ), along with an R script ( data/GasExchange/FitPhotosynthesis.R ) that performs the fully deterministic step of fitting each curve to extract Vc,max and Jmax using the photosynthesis R package. Tree-ring samples were collected via increment cores from 75 adult trees, crossdated, and measured for annual ring width. Ring-width series are provided in standard .rwl",
+  "doi": "10.5281/zenodo.23537628",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 53,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Gravity-informed machine learning improves prediction of global cereal virtual water trade",
+  "url": "https://zenodo.org/records/25161995",
+  "published": "2026-12-13",
+  "authors": [
+   "Farid, Muhammad Arsalan",
+   "Li, Xiaolong",
+   "Li, Fadong",
+   "Gao, Tian",
+   "Xie, Hongkai",
+   "Hu, Qi",
+   "Sun, Rui",
+   "Li, Hongle",
+   "Liu, Zongxi",
+   "Zhu, Yelin"
+  ],
+  "summary": "This dataset accompanies the manuscript \"Machine learning versus gravity models for bilateral cereal virtual water trade under leakage-free validation\" and contains the data and code needed to reproduce its results. It is built from the CWASI (Coping with Water Scarcity in a Globalized World) database and comprises a panel of all ordered pairs of 198 countries for 1993&ndash;2023 (1.21 million country pair-years, 16% non-zero). Variables cover bilateral cereal virtual water flows, trade costs, economic size, cereal production, water scarcity, and cropland-weighted drought and climate anomalies. The deposit includes the analysis-ready panel, derived variables, and the scripts implementing the PPML gravity models, Poisson XGBoost, gravity-informed hybrid and two-part models, evaluated under forward-chaining, country-blocked and random validation, together with the SHAP/ALE driver analyses and shock decompositions into tonnage and water per ton. It adds the revision analyses (RF, NN, crop-specific, policy and stock models, grouped SHAP). The accompanying README documents file contents, variable definitions, data sources and reproduction steps.&nbsp;",
+  "doi": "10.5281/zenodo.25161995",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 13,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "When One Digit Matters: Robustness of Open-Source OCR on Financial Documents for Visually Impaired Users",
+  "url": "https://zenodo.org/records/25160036",
+  "published": "2026-12-13",
+  "authors": [
+   "Aderoju, Abiola Mayokun",
+   "Etim, Great Linus",
+   "Mba, Odim"
+  ],
+  "summary": "Free OCR engines read the total on a receipt correctly only about 56% of the time on a clean image, and as little as 8&ndash;24% on a blurred or tilted one. This pilot tested Tesseract and EasyOCR on 95 public receipt images from the CORD-v2 dataset under five simulated phone-photo conditions, 950 paired readings in all. EasyOCR was significantly more reliable on dark photos (39% vs 24%, p = 0.013) and tilted photos (35% vs 8%, p &lt; 0.001), and about four times faster. OCR confidence scores separated right from wrong totals reasonably well (AUC 0.79&ndash;0.82), so an assistive app can warn the user instead of speaking a doubtful amount. A working speech module already reads naira amounts the way a person says them. The main conclusion: plain OCR is not yet safe enough to read money aloud for visually impaired users, so an assistive app must add photo-quality guidance, a confidence check and number verification. This work was prepared for the Data Science Nigeria AI for the Visually Impaired Hackathon.",
+  "doi": "10.5281/zenodo.25160036",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Room-level housing assessment from 50 visceral leishmaniasis-endemic villages in Bihar, Jharkhand and West Bengal, India (2023)",
+  "url": "https://zenodo.org/records/25160454",
+  "published": "2026-12-13",
+  "authors": [
+   "Greco, Manfredi",
+   "Coffeng, Luc Edgar",
+   "Coleman, Michael"
+  ],
+  "summary": "This repository contains room-level housing data used in the study on housing conditions and indoor Phlebotomus argentipes abundance in India [paper DOI]. The data describe housing in 50 villages in visceral leishmaniasis-endemic blocks of Bihar, Jharkhand and West Bengal, assessed in 2023. The dataset has 1055 records from 750 houses, of which 802 records are used in the analysis. It covers wall, floor and roof materials, night-time room occupancy, distances to cattle sheds and garbage, and dates of housing changes. Excluded records are retained, with the reason for exclusion. Files: housing_assessment.csv: housing data data_dictionary.csv: variable definitions sandfly_site_id_corrections.csv: site-number corrections for 11 trap records README.md: instructions for linking the datasets The matching sandfly data are published separately by Coffeng and Coleman ( https://doi.org/10.5281/zenodo.11066474 ), as described in Coffeng et al ( https://doi.org/10.1016/S1473-3099(24)00420-1 ). Apply the site-number corrections before linking the two datasets. Microdata on visceral leishmaniasis cases are not included. &nbsp;",
+  "doi": "10.5281/zenodo.25160454",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "From Pixel Stealing to Kitten Stealing: Recovering Semantics from Cross-Origin Content",
+  "url": "https://zenodo.org/records/25160930",
+  "published": "2026-12-13",
+  "authors": [
+   "Magen, Ron",
+   "Oren, Yossi"
+  ],
+  "summary": "Research artifact for the USENIX Security '27 paper. A compiler represents quantized vision models as native SVG filter graphs executed by the browser, shipped with the datasets, checkpoints, recorded measurements, and a one-command checker (review_results.py) that reproduces every table and figure. CelebA-derived face inputs are withheld under the dataset license.",
+  "doi": "10.5281/zenodo.25160930",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for \"Geodynamo regimes dependence on the heterogeneous core-mantle boundary heat flux\" by F. Terra-Nova and H. Amit",
+  "url": "https://zenodo.org/records/25160127",
+  "published": "2026-12-13",
+  "authors": [
+   "Terra-Nova, Filipe",
+   "Amit, Hagay"
+  ],
+  "summary": "Input files for reproducing all our dynamo runs (of Terra-Nova and Amit (2027) in jSEDI) in MagIC.",
+  "doi": "10.5281/zenodo.25160127",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 23,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data for \"Spatial tumor ecosystems link genetics, phenotype, and microenvironment in pancreatic cancer\": MIBI-TOF images and single-cell table",
+  "url": "https://zenodo.org/records/25158456",
+  "published": "2026-12-13",
+  "authors": [
+   "Elhanani, Ofer",
+   "Keren, Leeat"
+  ],
+  "summary": "This dataset contains the multiplexed ion beam imaging by time-of-flight (MIBI-TOF) data reported in Elhanani et al., \"Spatial tumor ecosystems link genetics, phenotype, and microenvironment in pancreatic cancer. Cohort and tissue. Primary tumor resections from 117 patients with stage I&ndash;III pancreatic ductal adenocarcinoma (PDAC). Tissue microarrays (TMAs) were built with six 0.6-mm cores per tumor, sampling the tumor center, invasive front and stroma-predominant regions as annotated by a pathologist specializing in PDAC. Imaging. TMA sections were stained with a panel of 40 metal-conjugated antibodies and imaged on a MIBIScope (Ionpath). The dataset includes 618 fields of view (FOVs), each 400 &times; 400 &micro;m at 1024 &times; 1024 pixels (about 0.39 &micro;m per pixel). Files images_part1.zip &ndash; images_part5.zip: one folder per FOV, containing: preprocessed single-channel TIFF images, one per marker, named by marker. Preprocessing included background subtraction, denoising and aggregate removal (MAUI) . segmentation_labels.tiff: the cell segmentation label image (DeepCell). Pixel values correspond to the cellID column of the cell table, and 0 is background. CellTabl",
+  "doi": "10.5281/zenodo.25158456",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Questionnaire Data on User-Generated Content, Affiliate Marketing, Consumer Trust, and Purchase Decisions of Indonesian Online Fashion Consumers (n = 242)",
+  "url": "https://zenodo.org/records/25160013",
+  "published": "2026-12-14",
+  "authors": [
+   "Phoebe, Eugenia",
+   "Gunawan, Donald Nathaniel",
+   "Sowarahardja, Rafael Marvin",
+   "Susanti, Leni",
+   "Veronica"
+  ],
+  "summary": "Anonymised responses from 242 Indonesian consumers who shop for fashion products through social media and e-commerce platforms, collected via an online questionnaire (29 September&ndash;25 October 2026) using convenience sampling. The dataset contains respondent profile variables and 17 five-point Likert items measuring user-generated content (UGC1&ndash;UGC5), affiliate marketing (AF1&ndash;AF4), consumer trust (CT1&ndash;CT4), and purchase decision (PD1&ndash;PD4). Eight straight-lining responses were removed from 250 collected responses. Respondent IDs (R001&ndash;R242) are artificial and timestamps were removed. The data support the PLS-SEM analysis reported in the associated paper.",
+  "doi": "10.5281/zenodo.25160013",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

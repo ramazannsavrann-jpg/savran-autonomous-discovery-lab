@@ -1,0 +1,477 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Analytic Bounds, Schatten-4 Matrix Estimates, and Lean 4 Formalization for the Reflected Least-Factor Rough-Möbius Strip",
+  "url": "https://zenodo.org/records/25163548",
+  "published": "2026-12-14",
+  "authors": [
+   "Chen, Chenshuo"
+  ],
+  "summary": "Motivated by parity-barrier reductions in the binary Goldbach problem, we investigate the reflected least-prime-factor rough-M&ouml;bius strip statistic L(N) := sum over primes s with N^(1/6) &lt; s &lt;= N^(1/5) of max(0, -sum over primes p in (N/3, 2N/3) with P^-(N-p) = s of mu(N-p)), for large even integers N, compared against the N^(1/5)-rough reflected prime count M(N). This preprint unifies our analytic estimates with an 18,227-line Lean 4.36.0 formalization corpus over Mathlib (11 files, 576 declarations, all compiling under -DwarningAsError=true with zero warnings, zero sorry, and standard axioms [propext, Classical.choice, Quot.sound] only). Our centerpiece artifact GrhRoughMobiusEndToEnd.lean (4,788 lines, pure Mathlib, zero wrapper hypotheses) proves end-to-end square-root cancellation O_{A,eps}((N/s)^(1/2+eps)) for power-rough M&ouml;bius character sums (P^-(b) &gt; s, s^5 &lt;= N &lt; s^6) and coprime arithmetic progressions up to m &lt;= (N/s)^A solely from raw Dirichlet GRH nonvanishing, formalizing complex-disk Borel-Carath&eacute;odory bounds, branch-cut-free giant-disk holomorphic logarithms, Mellin continuation, rectangular Cauchy shifts, truncated Perron formula",
+  "doi": "10.5281/zenodo.25163548",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Bulk Universality and the Four-Moment Theorem for Wigner Matrices",
+  "url": "https://zenodo.org/records/25163305",
+  "published": "2026-12-13",
+  "authors": [
+   "Bianchi, Felix",
+   "Dubois, Freya"
+  ],
+  "summary": "Two Wigner matrices whose entries have the same first four moments have the same local eigenvalue statistics in the bulk, and this four-moment theorem is the sharpest known form of universality. The proof combines a local semicircle law at the optimal scale N^{-1+ε}, a comparison argument that swaps entries one at a time while the resolvent remains rigid, and a short-time Dyson Brownian motion flow that relaxes local statistics to the sine kernel. The resulting sine-kernel limit covers generalized and sparse Wigner matrices and explains why no integrable structure is needed for bulk universality.",
+  "doi": "10.5281/zenodo.25163305",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Knot Floer Homology and the Detection of Fibered Knots",
+  "url": "https://zenodo.org/records/25162516",
+  "published": "2026-12-13",
+  "authors": [
+   "Park, Sofia",
+   "Castelli, Selma"
+  ],
+  "summary": "Knot Floer homology is a filtered refinement of the Alexander polynomial: its Euler characteristic recovers the polynomial, while the filtered structure knows the genus, the fiberedness, and the concordance class. The organising object is the bigraded complex CFK-infinity, a finitely generated module over the ring of Laurent polynomials in one variable. Ni's theorem reads fiberedness off the top Alexander grading: a knot is fibered exactly when that grading has rank one. This brief explains the analytic construction, states the theorem and the strategy of its proof, and follows the consequences through the tau and epsilon invariants to genus bounds and the Thurston norm.",
+  "doi": "10.5281/zenodo.25162516",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sharp Schatten p→q norms of Gaussian pure-loss channels and quantum-limited amplifiers for 3<p<q: a computer-assisted proof",
+  "url": "https://zenodo.org/records/25163864",
+  "published": "2026-12-13",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For all real 3&lt;p&lt;q&lt;∞ we prove the sharp thermal Schatten p→q norm formula for finite products of pure-loss channels and for finite products of quantum-limited amplifiers; a thermal product attains the norm in each case. The pure-loss proof is analytic. The amplifier proof is computer-assisted: an analytic reduction plus essential interval verification (Arb ball arithmetic, with an independent 160-bit replay and negative controls). Files: manuscript (116 pp.) and supplement_v7.tar.gz with the certificate records, replay code and receipts. Review status: all verification was carried out with AI systems (two independent AI referees and an independent replay of the interval computations); the manuscript has not undergone human peer review, and no part of the proof is formalized in Lean.",
+  "doi": "10.5281/zenodo.25163864",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Divisor Radical Bottleneck and Additive-Multiplicative Collapse in the \\(abc\\) Conjecture) Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.",
+  "url": "https://zenodo.org/records/25163744",
+  "published": "2026-12-13",
+  "authors": [
+   "HAMZAH, SEYED RASOUL"
+  ],
+  "summary": "معما و پارادوکس ۲۳ از ۳۰: گلوگاهِ رادیکالِ مقسوم&zwnj;علیه&zwnj;ها و انفجارِ جمع در حدس $abc$ حمزه (The Divisor Radical Bottleneck and Additive-Multiplicative Collapse in the $abc$ Conjecture via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements) شماره مقاله و جایگاه در سری: مقاله شماره ۲۳ از سری ۱۰۰تایی اثبات&zwnj;های بنیادین ریاضی و فیزیک (بر اساس معادله حمزه و فیزیک اطلاعات حمزه HIP-1155 &mdash; چارچوب Hamzah Quantum Intelligence). موضوع: اثبات قطعی کرانِ گلوگاهِ رادیکال مقسوم&zwnj;علیه&zwnj;ها و ناهم&zwnj;سازی جمعی-ضربی در حدس $abc$ حمزه، متصل به تحلیل مقسوم&zwnj;علیه&zwnj;های اول و رادیکال $\\operatorname{rad}(abc)$ ، همراه با راستی&zwnj;آزمایی صوری در Lean 4 بدون کوچک&zwnj;ترین عبارت sorry و بدون تساوی بدیهی rfl در پل&zwnj;های شمارش، محاسبات ۱۰۰ رقمی و بازه&zwnj;ای در Python، شبیه&zwnj;سازی ژاکوبین بلوکی ۴&times;۴ در C++، پل میان&zwnj;زبانی $\\mathbb{Q}\\leftrightarrow\\mathbb{R}$ و ۱۰ برهان خلف قطعی. در چارچوب فیزیک اطلاعات حمزه (HIP-1155) بر روی منیفولد ۱۱۵۵ بعدی ( $\\mathcal{L}_{\\text{HIP-1155}}$ ) و دترمینان ژاکوبین ۱۱۵۵ بعدی، هیچ مسئله&zwnj;ای بر پایه احتمالات مبهم یا دگم&zwnj;های رایج رها نمی&zwnj;شود. همان&zwnj;طور که منطق صوری و قضیه ناتمامیت گودل",
+  "doi": "10.5281/zenodo.25163744",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Algebraic Independence Bottleneck and Exponential Transcendence in Schanuel's Conjecture Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.",
+  "url": "https://zenodo.org/records/25162748",
+  "published": "2026-12-13",
+  "authors": [
+   "HAMZAH, SEYED RASOUL"
+  ],
+  "summary": "Hamzah Quantum Intelligence مقاله شماره ۱۶ از سری ۱۰۰تایی اثبات&zwnj;های بنیادین ریاضی و فیزیک (بر اساس معادله حمزه و فیزیک اطلاعات حمزه HIP-1155) عنوان مقاله: اثبات قطعی بن&zwnj;بست استقلال جبری و تعالی نمایی در حدس شانول (Schanuel's Conjecture) از طریق معادله حمزه، سوپر-لاگرانژی ۱۱۵۵ بعدی و دترمینان ژاکوبین ۱۱۵۵ بعدی، راستی&zwnj;آزمایی&zwnj;شده به صورت صوری در Lean 4 بدون کوچک&zwnj;ترین عبارت sorry ( Definitive Resolution of the Algebraic Independence Bottleneck and Exponential Transcendence in Schanuel's Conjecture via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements ) وضعیت در سری ۱۰۰تایی: مقاله شماره ۱۶ از مجموعه ۱۰۰ قسمتی اثبات&zwnj;های قطعی، جبری-تحلیلی و عددی-داده&zwnj;محور در چارچوب ابرلاگرانژی ۱۱۵۵ بعدی حمزه ( $\\mathcal{L}_{\\text{HIP-1155}}$ ) و دترمینان ژاکوبین ۱۱۵۵ بعدی &mdash; فارغ از تعصبات دگم کنونی آکادمیک، صرفاً بر پایه فرمول صریح، داده&zwnj;های عددی دقیق، راستی&zwnj;آزمایی چندزبانه و منطق صوری گودلی. مقدمه و منطق قطعی حل معما در چارچوب HIP-1155 معیار سنجش در این مجموعه، شهرت، قدمت مسئله یا داوری سنتی همتا نیست؛ بلکه دقت جبری، صراحت پارامتری، انطباق با داده&zwnj;های عددی و رصدی مرجع، تکرارپذیری در محاسبات ۱۰۰ رقمی و بازه&zwnj;ای، و راستی&",
+  "doi": "10.5281/zenodo.25162748",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quantum-Gravity Discretization & Spacetime Foam Collapse Paradox Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.",
+  "url": "https://zenodo.org/records/25162418",
+  "published": "2026-12-13",
+  "authors": [
+   "HAMZAH, SEYED RASOUL"
+  ],
+  "summary": "مقاله شماره ۲۲ از سری ۱۰۰تایی اثبات&zwnj;های بنیادین ریاضی و فیزیک (بر اساس معادله حمزه و فیزیک اطلاعات حمزه HIP-1155) عنوان مقاله: اثبات قطعی گسست بنیادی کوانتوم-گرانش و فروپاشی هندسه پیوسته در مقیاس پلانک (حـدس گسست پلانکی حمزه &mdash; Planck Discretization &amp; Spacetime Foam Closure Conjecture of Hamzah) از طریق معادله حمزه، متصل به شمارش گام&zwnj;های ماشین تورینگ و راستی&zwnj;آزمایی&zwnj;شده به صورت صوری در Lean 4 بدون کوچک&zwnj;ترین عبارت sorry (The Millennium &amp; Frontier Paradox #22: Definitive Solution to Quantum-Gravity Discretization and Continuum Collapse via the Hamzah Equation, Connected to Turing Step Extraction and Formally Verified in Lean 4 with Zero sorry Statements) وضعیت در سری ۱۰۰تایی: معما و پارادوکس ۲۲ از ۳۰ در مجموعه ۱۰۰ قسمتی اثبات&zwnj;های قطعی، جبری-تحلیلی و عددی-داده&zwnj;محور در چارچوب ابرلاگرانژی ۱۱۵۵ بعدی حمزه ( $\\mathcal{L}_{\\text{HIP-1155}}$ ) و دترمینان ژاکوبین ۱۱۵۵ بعدی &mdash; فارغ از تعصبات دگم کنونی آکادمیک، صرفاً بر پایه فرمول صریح، داده&zwnj;های عددی دقیق، راستی&zwnj;آزمایی چندزبانه (Lean 4 بدون sorry ، Python صدرقمی و بازه&zwnj;ای، ++C بلوکی ۴&times;۴ و پل میان&zwnj;زبانی) و منطق صوری گودلی. مقدمه و پاسخ صریح به ایراد داوران درباره پل شم",
+  "doi": "10.5281/zenodo.25162418",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A power saving for directed paths in planar dyadic fractal percolation",
+  "url": "https://zenodo.org/records/25164341",
+  "published": "2026-12-13",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "In planar dyadic fractal percolation with retention probability p&lt;1, let L_n be the largest number of retained depth-n squares met by an up-right lattice path between opposite corners. Ganguly, Ginsburg and Jing proved that L_n ≤ 2^n e^(-cn/log n) with probability at least 1-e^-c'n^(10) and predicted that the saving is in fact a power of 2^n. We prove that there is δ = δ(p)&gt;0 with L_n ≤ 2^((1-δ)n) with probability at least 1-2^(-n) for all large n; at p = 3/4 one may take δ = 1/(184· 2^(46)). The proof works across a sparse sequence of scales: a path that changes direction loses weight by convexity, and a path that keeps its direction crosses a square with no retained descendants. We also show that the bound of Ganguly, Ginsburg and Jing already implies a power saving with an inexplicit exponent, by comparing blocks of levels.",
+  "doi": "10.5281/zenodo.25164341",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Entropy and periodic points of sofic shifts modulo sofic equivalence relations",
+  "url": "https://zenodo.org/records/25164096",
+  "published": "2026-12-13",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "Kopra and Salo ask whether the entropy of a sofic shift modulo a sofic equivalence relation is computable and is always the logarithm of a root of a Perron number, and whether such a system has finitely many periodic points of each period and a rational zeta function. We answer both questions for two-sided shifts. The exponential of the entropy is the spectral radius of a nonnegative integer matrix computable from the presentations, so the entropies that occur are exactly those of shifts of finite type. Every iterate has finitely many fixed points, and the zeta function is ℕ-rational. The equivalence classes may be infinite: for the zeta function we choose, equivariantly and definably, boundedly many points in every class and apply Reutenauer's theorem on cyclic rational relations.",
+  "doi": "10.5281/zenodo.25164096",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Random Rauzy fractals as unions of deterministic Rauzy subtiles",
+  "url": "https://zenodo.org/records/25163988",
+  "published": "2026-12-13",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "Gohlke, Mitchell, Rust and Samuel attached a Rauzy fractal and its subtiles to every compatible irreducible Pisot random substitution, and asked whether these sets are the Rauzy fractal and unions of subtiles of a deterministic Pisot substitution. We show that they are. For a compatible, primitive, irreducible Pisot random substitution with Perron eigenvalue λ there is a primitive deterministic substitution τ with Perron eigenvalue λ^q for some q ≥ 1, together with a linear isomorphism between the contracting spaces, under which every subtile of the random substitution is a union of subtiles of τ. The substitution τ acts on the gaps between the cut points of all realisations at once, and the proof shows that only finitely many gap types occur.",
+  "doi": "10.5281/zenodo.25163988",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 5,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Total variation cutoff for activated random walk on balls under a density hypothesis",
+  "url": "https://zenodo.org/records/25163932",
+  "published": "2026-12-13",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "Assume that the stationary mass fraction of symmetric activated random walk on wired cubes converges in probability to the critical density ρ. On a lattice ball of radius R with N sites, we prove total variation cutoff at ρ N uniform additions in every dimension. In dimension one the cutoff, with exponential bounds on both sides, is a theorem of Hoffman, Johnson, Junge and Meisel, proved without the hypothesis. For fixed ε&gt;0, the distance from empty is at least 1-exp(-cN) up to (ρ-ε)N additions. After (ρ+ε)N additions the distance from every initial state is at most exp(-cR). At each fixed number of additions per site above ρ, the distance from empty is also bounded below by exp(-CR).",
+  "doi": "10.5281/zenodo.25163932",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication package for \"The narrative premium: why the most announced technology was the one that did not arrive\"",
+  "url": "https://zenodo.org/records/25163432",
+  "published": "2026-12-13",
+  "authors": [
+   "Restrepo-Morales, Jorge A."
+  ],
+  "summary": "VERSION 2. This version accompanies the revised manuscript. It adds an independent measure of narrative load (Google Trends search attention, April 2016 to April 2018, Colombia and worldwide) in data/search_attention_v1_terms.csv, search_attention_v21_topics.csv and search_attention_blockchain.csv; the scripts that retrieve it (scripts/01 to 03, pytrends) and the Spearman correlations with exact permutation p-values (scripts/04_spearman_permutation.py). The tables are renumbered to match the revised article: Table 3 is the new search-attention measure, the three waves of the supervisory series are now Table 5, and the perceived-risk table is Table B1 of the appendix (data/tableB1.csv). The search-attention series were retrieved in December 2026; all other figures are as of 16 September 2026. Replication package for the article \"The narrative premium: why the most announced technology was the one that did not arrive\", a study of technology expectations and observed adoption in Colombian finance between 2018 and 2026. WHAT THE ARTICLE DOES In April 2018 the Superintendent of Finance of Colombia presented the results of an innovation survey of 65 organisations, 45 supervised entities ",
+  "doi": "10.5281/zenodo.25163432",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 12,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "OFFICIAL EDITORIAL ANNOUNCEMENT: Conclusion of the 2026 Cycle of the «2026-3000» Series with the Release of Volume VI and Continuity Announcement for 2027",
+  "url": "https://zenodo.org/records/25162734",
+  "published": "2026-12-13",
+  "authors": [
+   "Robert, Dieudelin",
+   "International Institutional Academic Editorial Committee"
+  ],
+  "summary": "# AVISO EDITORIAL OFICIAL: CONCLUSI&Oacute;N DEL CICLO 2026 Y PROYECCI&Oacute;N 2027 DE LA SERIE ACAD&Eacute;MICA &laquo;2026-3000&raquo; &nbsp; **Limonade, Hait&iacute; &mdash; 13 de diciembre de 2026.** La editorial matriz **BSR Publishing**, junto con su divisi&oacute;n **TM3 Music Group** y el respaldo acad&eacute;mico de **IIAEC**, anuncia la conclusi&oacute;n formal del ciclo 2026 de su serie de investigaci&oacute;n en ciencias sociales y humanidades: **2026-3000: Art&iacute;culos cient&iacute;ficos, ciencias sociales y humanidades. Proyecci&oacute;n internacional y ling&uuml;&iacute;stica, evoluci&oacute;n cultural e innovaci&oacute;n continua desde el Sur Global**. &nbsp; Este ciclo concluye con la publicaci&oacute;n del **Volumen VI**, escrito por el Investigador Principal **Dr. Dieudelin Robert** (*Arcangel Legrand - Brotherswagg*). &nbsp; --- &nbsp; ## Acerca del Volumen VI y la Trayectoria de la Serie &nbsp; La sexta entrega examina el abandono y la soledad no deseada entre los ancianos rurales de Hait&iacute; mediante un dise&ntilde;o autoetnogr&aacute;fico que combina testimonios familiares con an&aacute;lisis sociol&oacute;gico. Con esta publicaci&oacute;n, la colecc",
+  "doi": "10.5281/zenodo.25162734",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Postero-Xaos-256/256: A Table-Free Chaos-Based Wide-Block Cipher Candidate for the Quantum Era - Spectral Chaos X1--X4, Report I: permutation theorems, certified evaluation, and scalable FPGA architecture",
+  "url": "https://zenodo.org/records/25157121",
+  "published": "2026-12-13",
+  "authors": [
+   "Umeno, Ken"
+  ],
+  "summary": "**Spectral Chaos Program &mdash; SC-X I &mdash; Research Preprint, Release 1.2.** First research paper in the X1--X4 program, prepared for the 2026 Applied Chaos Forum (18 December 2026) at Kyoto, Japan. This release specifies a research candidate, establishes mathematical construction properties, and reports preliminary evaluation. It also defines the proof obligations for a prospective post-quantum chaos cipher. It is not a security certification, a deployment recommendation, or a claim of standardization. Section 3 fixes the executable reference interface; Section 10 sets out the four proof gates and their relation to G1--G4 and S1--S4. The numerical security and implementation evidence of Release 1.0 is retained unchanged. ## Abstract Grover's quantum search motivates increased symmetric-key lengths, while next-generation communication motivates high-throughput, resource-efficient encryption and wider blocks. Building on Vector Stream Cipher (VSC), this paper proposes Postero-Xaos-256/256 (PX), a table-free arithmetic block-cipher candidate with a 256-bit block and key, 26 rounds, and an eight-branch generalized Feistel network. Its four parallel 32-bit nonlinear functions are ",
+  "doi": "10.5281/zenodo.25157121",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Transform C1 Column-Stochastic 3-Adic Operators and Mod-9 Zero-Drift Kirchhoff Laws, Dyadic Shell Telescoping and Post-Record Top-Trit Cascades, and Growing-Spread Polynomial-Valley Cycle Locks: Lean 4 Formalisation and Verification Suite",
+  "url": "https://zenodo.org/records/25164440",
+  "published": "2026-12-14",
+  "authors": [
+   "Pang, Ignatius"
+  ],
+  "summary": "collatz-lean4-draft-manuscripts provides standalone, self-contained Lean 4 ( v4.36.0 ) formalisation extracts and exact Python/SymPy/Rust verification suites distilled from collatz-lean4-verified . Release v1.19.0 spans two audited Lean 4 suites ( 597 total #print axioms -verified declarations across 361 Lean 4 files, zero sorryAx , zero Lean.ofReduceBool ): stern-brocot-delta2-cycles/ (261 files, 378 declarations, combining the Diophantine/entropy cycle-exclusion stack: unconditional Laurent p -adic two-log bounds, Beukers-Rhin kappa = 13 two-logarithm sharpening, arbitrary-block tandem-run finiteness vs solenoidal weak- * barriers, bi-directional subword collision super-linear height bounds, Witt-Frobenius barriers, Track 5C excursion-return pinch / halving excess, Track 6B lacunary repulsion and Pinsker KL deficit, closed-form Christoffel congruences mod D , effective finiteness of adjacent-swap, single-run-transposition, polynomial-width localised-defect, and k = o(sqrt(S)) multi-defect Christoffel cycles, 1D Beatty strip-entropy spread floors, Campaign 17 polynomial-box forward-Syracuse discrepancy lock and linear Sturmian defect exclusion d * H_2(2 * eta) &lt; 1 reaching k &l",
+  "doi": "10.5281/zenodo.25164440",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 87,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "A new flexible migrativity definition based on Galois connection requirements in formal concept analysis",
+  "url": "https://doi.org/10.1016/j.fss.2026.110213",
+  "published": "2027-04",
+  "authors": [
+   "M. Eugenia Cornejo",
+   "Jesús Medina",
+   "Francisco José Ocaña"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.fss.2026.110213",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "kingjones777/Ling-3.0-flash-ROCmFP4-STRIX_LEAN-GGUF",
+  "url": "https://huggingface.co/kingjones777/Ling-3.0-flash-ROCmFP4-STRIX_LEAN-GGUF",
+  "published": "2026-08-23",
+  "authors": [
+   "kingjones777"
+  ],
+  "summary": "model · text-generation · indirme 671 · beğeni 2 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 671,
+   "likes": 2,
+   "pipeline_tag": "text-generation",
+   "license": "mit"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "pugant/Qwen3.8-Flash-Next-ROCMFP4_STRIX_LEAN-GGUF",
+  "url": "https://huggingface.co/pugant/Qwen3.8-Flash-Next-ROCMFP4_STRIX_LEAN-GGUF",
+  "published": "2026-08-27",
+  "authors": [
+   "pugant"
+  ],
+  "summary": "model · text-generation · indirme 832 · beğeni 6 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 832,
+   "likes": 6,
+   "pipeline_tag": "text-generation",
+   "license": "other"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "nbKPS/Inkling-2-Small-Lean-GGUF",
+  "url": "https://huggingface.co/nbKPS/Inkling-2-Small-Lean-GGUF",
+  "published": "2026-12-09",
+  "authors": [
+   "nbKPS"
+  ],
+  "summary": "model · text-generation · indirme 765 · beğeni 1 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 765,
+   "likes": 1,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and reproducibility materials for rate-integrated residual feedback in earthquake point-process models",
+  "url": "https://zenodo.org/records/25164384",
+  "published": "2026-12-13",
+  "authors": [
+   "Madlazim"
+  ],
+  "summary": "This dataset contains the research data and reproducibility materials associated with the manuscript entitled &ldquo;Identifiability, estimation bias and predictive risk of rate-integrated residual feedback in earthquake point-process models&rdquo;. The repository includes 18 retrospective earthquake catalogue snapshots obtained from the USGS Comprehensive Earthquake Catalog (ComCat), catalogue provenance records, frozen mathematical and computational models, experimental protocols, empirical and synthetic simulation results, individual statistical analysis tables, numerical audit evidence, and publication-quality figures with corresponding reproduction scripts. The principal experiments investigate constrained local information geometry, reference-dependent residual shifts, feedback parameter estimation, regularization, martingale diagnostics, bootstrap-based detection power, and oracle-versus-fitted reference comparisons. The complete R100, BM2-E, Q2-P and Q2-PD result archives are included. An earlier incomplete fitted-null experiment is retained and explicitly distinguished from the completed experiments. The materials support transparent investigation of the distinction betwee",
+  "doi": "10.5281/zenodo.25164384",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "The acoustic channel in laser-induced breakdown spectroscopy: Generation, propagation, correction, and analytical applications",
+  "url": "https://doi.org/10.1016/j.talanta.2026.131098",
+  "published": "2027-05",
+  "authors": [
+   "Jiawei Rui",
+   "Dongdong Deng",
+   "Yu Xiang",
+   "Yu Zhang",
+   "Yuzhu Liu"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.talanta.2026.131098",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

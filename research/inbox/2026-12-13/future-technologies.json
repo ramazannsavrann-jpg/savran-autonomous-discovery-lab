@@ -1,0 +1,636 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "AdityaChuhan-bot/Saarthi",
+  "url": "https://github.com/AdityaChuhan-bot/Saarthi",
+  "published": "2026-12-13",
+  "authors": [
+   "AdityaChuhan-bot"
+  ],
+  "summary": "Saarthi — a native Android personal AI assistant with on-device LLM  inference (Gemma 3n via MediaPipe GenAI), voice/text interaction, and  a Liquid Glass UI. Built for Android 16, optimized for mid-range  devices (Moto G85). Work in progress. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Chirag-agg/Quorum-qualcomm-hack",
+  "url": "https://github.com/Chirag-agg/Quorum-qualcomm-hack",
+  "published": "2026-12-13",
+  "authors": [
+   "Chirag-agg"
+  ],
+  "summary": "Edge-first inference: a small on-device model answers first and escalates to a swarm of larger local devices only when its self-consistency confidence is low. Qualcomm hackathon. (★1, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Cosmological Constant Bottleneck and the Vacuum Energy Catastrophe at the Planck Scale Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.",
+  "url": "https://zenodo.org/records/25163650",
+  "published": "2026-12-13",
+  "authors": [
+   "HAMZAH, SEYED RASOUL"
+  ],
+  "summary": "مقاله شماره ۲۹ از سری ۱۰۰تایی اثبات&zwnj;های بنیادین ریاضی و فیزیک (بر اساس معادله حمزه، هوش کوانتومی حمزه و فیزیک اطلاعات حمزه HIP-1155) عنوان مقاله: حل قطعی معما و پارادوکس ۲۹ از ۳۰: گلوگاهِ ثابت کیهان&zwnj;شناختی و فاجعه انرژی خلأ در مقیاس پلانک ( $\\rho_{\\text{QFT}} \\approx 10^{113}\\,\\text{J/m}^3$ در برابر $\\rho_{\\text{obs}} \\approx 10^{-9}\\,\\text{J/m}^3$ ، اختلاف $10^{120}$ تا $10^{122}$ مرتبه بزرگی) از طریق معادله حمزه و ابرلاگرانژی ۱۱۵۵ بعدی، راستی&zwnj;آزمایی&zwnj;شده به صورت صوری در Lean 4 بدون کوچک&zwnj;ترین عبارت sorry (The Cosmological Constant Bottleneck and the Vacuum Energy Catastrophe at the Planck Scale: Definitive Solution via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements) وضعیت در سری ۱۰۰تایی: بخش بیست&zwnj;ونهم از مجموعه ۱۰۰ قسمتی اثبات&zwnj;های قطعی، جبری-تحلیلی و عددی-داده&zwnj;محور در چارچوب ابرلاگرانژی ۱۱۵۵ بعدی حمزه ( $\\mathcal{L}_{\\text{HIP-1155}}$ ) و دترمینان ژاکوبین ۱۱۵۵ بعدی در هوش کوانتومی حمزه (Hamzah Quantum Intelligence) &mdash; فارغ از تعصبات دگم کنونی آکادمیک و معیارهای صرفاً شهرت یا داوری سنتی همتا، صرفاً بر پایه فرمول صریح، داده&zwnj;های عددی دقیق، راستی&zwnj;آزمایی چندزبانه و منطق صوری گودلی. مقدمه و پاسخ صریح به ا",
+  "doi": "10.5281/zenodo.25163650",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for \"Does the adhesion-to-cleavage ratio order the failure plane? A closure audit of a 58-entry 2D-material table with an independent cleavage-energy recalculation\"",
+  "url": "https://zenodo.org/records/25159787",
+  "published": "2026-12-13",
+  "authors": [
+   "ZHOU, SIYUAN"
+  ],
+  "summary": "This deposit contains everything needed to reproduce the numerical content of the manuscript: (i) the 58-row audit table transcribed from the Supplementary Table 1 of Huang et al. (Nat. Commun. 11, 2453, 2020) with row-level provenance, closure diagnostics and derived ratios; (ii) the RPA benchmark and the outcome-documentation tables; (iii) the analysis, bootstrap, Monte Carlo and plotting scripts, with fixed seeds, that regenerate every number, table and figure from those tables; (iv) the Quantum ESPRESSO 7.6 inputs and pw.x outputs of an independent recalculation of the interlayer cleavage energy for six layered materials with two vdW-DF functionals, together with two control calculations on h-BN (20 &Aring; vacuum, 60 Ry cutoff) and the parsed result tables; and (v) crystallographic information files collected for the eight materials that were not recalculated, with database identifiers and a record of which layered polymorphs could not be sourced. The adhesion energy of the monolayer on Au(111) was not recomputed, and this limit is stated in the manuscript.",
+  "doi": "10.5281/zenodo.25159787",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Divisor Radical Bottleneck and Additive-Multiplicative Collapse in the \\(abc\\) Conjecture) Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.",
+  "url": "https://zenodo.org/records/25163744",
+  "published": "2026-12-13",
+  "authors": [
+   "HAMZAH, SEYED RASOUL"
+  ],
+  "summary": "معما و پارادوکس ۲۳ از ۳۰: گلوگاهِ رادیکالِ مقسوم&zwnj;علیه&zwnj;ها و انفجارِ جمع در حدس $abc$ حمزه (The Divisor Radical Bottleneck and Additive-Multiplicative Collapse in the $abc$ Conjecture via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements) شماره مقاله و جایگاه در سری: مقاله شماره ۲۳ از سری ۱۰۰تایی اثبات&zwnj;های بنیادین ریاضی و فیزیک (بر اساس معادله حمزه و فیزیک اطلاعات حمزه HIP-1155 &mdash; چارچوب Hamzah Quantum Intelligence). موضوع: اثبات قطعی کرانِ گلوگاهِ رادیکال مقسوم&zwnj;علیه&zwnj;ها و ناهم&zwnj;سازی جمعی-ضربی در حدس $abc$ حمزه، متصل به تحلیل مقسوم&zwnj;علیه&zwnj;های اول و رادیکال $\\operatorname{rad}(abc)$ ، همراه با راستی&zwnj;آزمایی صوری در Lean 4 بدون کوچک&zwnj;ترین عبارت sorry و بدون تساوی بدیهی rfl در پل&zwnj;های شمارش، محاسبات ۱۰۰ رقمی و بازه&zwnj;ای در Python، شبیه&zwnj;سازی ژاکوبین بلوکی ۴&times;۴ در C++، پل میان&zwnj;زبانی $\\mathbb{Q}\\leftrightarrow\\mathbb{R}$ و ۱۰ برهان خلف قطعی. در چارچوب فیزیک اطلاعات حمزه (HIP-1155) بر روی منیفولد ۱۱۵۵ بعدی ( $\\mathcal{L}_{\\text{HIP-1155}}$ ) و دترمینان ژاکوبین ۱۱۵۵ بعدی، هیچ مسئله&zwnj;ای بر پایه احتمالات مبهم یا دگم&zwnj;های رایج رها نمی&zwnj;شود. همان&zwnj;طور که منطق صوری و قضیه ناتمامیت گودل",
+  "doi": "10.5281/zenodo.25163744",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sharp tradeoffs for quantum state search with classical and quantum messages",
+  "url": "https://zenodo.org/records/25163683",
+  "published": "2026-12-13",
+  "authors": [
+   "Higuchi, Joaquim Reizi"
+  ],
+  "summary": "Abstract A sender knows the pure state marked by a controlled phase oracle. We determine, up to absolute constants, the optimal worst-target squared fidelity and decision query complexity as functions of the forward qubits, classical bits in both directions, angle and number of queries. The sharp costs distinguish arbitrary timing from sending the quantum register first with separable or purifying memory. A single classical question suffices. A random addressed quantum oracle then requires n minus O(log n) forward qubits even against nonuniform polynomial-size receivers with classical advice that need only outperform a fair guess on the fraction of inputs meeting the bounded-error specification. We give a separate uniform circuit family with tight search and decision bounds when both coherent probes to its description and clean verifier calls are allowed under the specified budgets. Verification scope This is a query and communication result. It does not settle unrelativized PromiseBQP versus PromiseQMA. Except in the expressly shared model the parties start in a product state. The early-message cut is taken at handoff, before the receiver processes the register. The search constru",
+  "doi": "10.5281/zenodo.25163683",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Local Equilibration of Dyson Brownian Motion at the Spectral Edge",
+  "url": "https://zenodo.org/records/25163397",
+  "published": "2026-12-13",
+  "authors": [
+   "Alvarez, Nadia",
+   "Nilsson, Tariq"
+  ],
+  "summary": "Dyson Brownian motion is the interacting diffusion whose invariant law is the β-ensemble, and its approach to local equilibrium is the dynamical mechanism behind random matrix universality. Global thermalization is fast, on time scale one, while local statistics relax on the much shorter scale N^{-1}; the separation is controlled by the logarithmic repulsion, which makes the local Dirichlet form strong even though the global spectral gap is weak. An entropy dissipation identity turns this picture into a quantitative statement, and a coupling to the Ornstein–Uhlenbeck flow transfers Gaussian estimates to the log-gas. At the edge the same mechanism produces the Airy process on a slower time scale.",
+  "doi": "10.5281/zenodo.25163397",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "When the Symmetry Yields: Quadratic Coupling and Finite Gaps at the Physical Sector-Four Tie",
+  "url": "https://zenodo.org/records/25163000",
+  "published": "2026-12-13",
+  "authors": [
+   "Davis, Bee Rosa"
+  ],
+  "summary": "What happens to a protected crossing when its symmetry breaks On Berger spheres an exact twisting mode, the twist (which I call Helike), is the lowest mode of the Yang&ndash;Mills Hessian over a region of fields. At one edge of that region, in sector four, she hands the floor to a rival mode of different charge, and the two levels cross exactly: nothing in the Hessian can connect modes of different charge. This paper asks what that crossing becomes when the symmetry protecting it is broken, by making the two transverse field strengths slightly unequal, 3/2&nbsp;+&nbsp; e and 3/2&nbsp;&minus;&nbsp; e , and compressing to the gauge-orthogonal slice as it moves with the split. Results No first-order change. The split carries charge &plusmn;2, so it cannot connect the three tied modes (charges &minus;4, 0, +4) at first order. Selective mixing at second order. A half-turn survives the split as an exact symmetry. It divides the twist pair into an even and an odd combination. Only the even one mixes with the rival; the odd one never does, at any order. A quarter-turn makes the problem even in e . The certified coupling. The second-order coupling norm lies in [0.167238233215, 0.16723823323",
+  "doi": "10.5281/zenodo.25163000",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Renormalized Stochastic Quantization of the Three-Dimensional Φ⁴ Measure",
+  "url": "https://zenodo.org/records/25163039",
+  "published": "2026-12-13",
+  "authors": [
+   "Conti, Hana",
+   "Silva, Tariq"
+  ],
+  "summary": "The Euclidean Φ⁴₃ theory has a natural stochastic quantization, but the equation is meaningless as written: the cube of a distribution is not a distribution. A mass counterterm diverging like the inverse mollification scale repairs the equation, and regularity structures provide the space in which the renormalized solutions live. The construction yields global well-posedness on the three-torus, a unique invariant measure, and Schwinger functions that satisfy reflection positivity. What emerges is a probabilistically controlled definition of a nontrivial Euclidean quantum field theory in three dimensions, together with a clear explanation of why the same strategy stops in four dimensions.",
+  "doi": "10.5281/zenodo.25163039",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Algebraic Independence Bottleneck and Exponential Transcendence in Schanuel's Conjecture Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.",
+  "url": "https://zenodo.org/records/25162748",
+  "published": "2026-12-13",
+  "authors": [
+   "HAMZAH, SEYED RASOUL"
+  ],
+  "summary": "Hamzah Quantum Intelligence مقاله شماره ۱۶ از سری ۱۰۰تایی اثبات&zwnj;های بنیادین ریاضی و فیزیک (بر اساس معادله حمزه و فیزیک اطلاعات حمزه HIP-1155) عنوان مقاله: اثبات قطعی بن&zwnj;بست استقلال جبری و تعالی نمایی در حدس شانول (Schanuel's Conjecture) از طریق معادله حمزه، سوپر-لاگرانژی ۱۱۵۵ بعدی و دترمینان ژاکوبین ۱۱۵۵ بعدی، راستی&zwnj;آزمایی&zwnj;شده به صورت صوری در Lean 4 بدون کوچک&zwnj;ترین عبارت sorry ( Definitive Resolution of the Algebraic Independence Bottleneck and Exponential Transcendence in Schanuel's Conjecture via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements ) وضعیت در سری ۱۰۰تایی: مقاله شماره ۱۶ از مجموعه ۱۰۰ قسمتی اثبات&zwnj;های قطعی، جبری-تحلیلی و عددی-داده&zwnj;محور در چارچوب ابرلاگرانژی ۱۱۵۵ بعدی حمزه ( $\\mathcal{L}_{\\text{HIP-1155}}$ ) و دترمینان ژاکوبین ۱۱۵۵ بعدی &mdash; فارغ از تعصبات دگم کنونی آکادمیک، صرفاً بر پایه فرمول صریح، داده&zwnj;های عددی دقیق، راستی&zwnj;آزمایی چندزبانه و منطق صوری گودلی. مقدمه و منطق قطعی حل معما در چارچوب HIP-1155 معیار سنجش در این مجموعه، شهرت، قدمت مسئله یا داوری سنتی همتا نیست؛ بلکه دقت جبری، صراحت پارامتری، انطباق با داده&zwnj;های عددی و رصدی مرجع، تکرارپذیری در محاسبات ۱۰۰ رقمی و بازه&zwnj;ای، و راستی&",
+  "doi": "10.5281/zenodo.25162748",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Filter Time-Constant Co-Design for Hybrid Battery–Supercapacitor Frequency Regulation",
+  "url": "https://zenodo.org/records/25156929",
+  "published": "2026-12-13",
+  "authors": [
+   "Sanchez, Elias",
+   "Kowalski, Adrian"
+  ],
+  "summary": "Frequency regulation is paid for movement rather than for energy, so a resource that follows every setpoint reversal earns more mileage than one that filters them. A battery asked to follow the full signal therefore accumulates throughput far out of proportion to the energy it delivers, which is the case for pairing it with a supercapacitor through a first-order high-pass filter. The filter constant, however, also sets the supercapacitor's energy excursion, and that coupling is usually left out of the sizing calculation. Treating the supercapacitor as an integrator with a finite window yields a feasible region bounded below by battery throughput and above by saturation, and the region's width depends on the signal spectrum and on the round-trip loss. Within it, a matched 20-second design halves battery throughput relative to a battery-only benchmark without violating the state-of-charge window. The resulting rule sets the time constant from usable energy rather than from the signal, and it explains why oversizing the supercapacitor buys almost nothing. (1) (2) (3) Battery only 0 100% Small supercapacitor 5 72% 18/year Matched supercapacitor 20 48% Oversized supercapacitor 47% Long ",
+  "doi": "10.5281/zenodo.25156929",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Zero-Trust Exact Rational Certification in Matrix Quantum Gravity: Emergent 3D Fuzzy-Sphere Geometry, Hilbert-17th Duality, and Degree-8 Planar Bootstraps",
+  "url": "https://zenodo.org/records/25162683",
+  "published": "2026-12-14",
+  "authors": [
+   "Henry, Kias"
+  ],
+  "summary": "We apply the exact rational conic optimization and proof-certification engine FacetEx v4.1 to upgrade five core problems of emergent 3D fuzzy-sphere geometry in Yang&ndash;Mills&ndash;Myers, BMN, IKKT, and O'Connor&ndash;Ydri matrix models from floating-point bootstrap heuristics to zero-trust, SHA-256-hashed mathematical proofs over Q : Universal &lambda; c = 1 Degree-4 SOS / Hilbert-17th Phase-Transition Duality (Theorem 2.1): For every matrix size N &ge; 2, the Yang&ndash;Mills&ndash;Myers potential admits a degree-4 commutative or non-commutative cyclic trace-SOS decomposition if and only if &lambda; &ge; 1. Below &lambda; c = 1 (the emergent fuzzy-sphere phase), naive degree-4 SOS bounds diverge to &minus;&infin;, and global non-negativity strictly requires rational Hilbert-17th Casimir denominators, realized explicitly on su(2) 3 by a closed-form Universal 5-Square Casimir Identity valid for all &lambda; &isin; [0, 1). General- N Multi-Sphere Gravitational Coalescence &amp; Exact 24D su(3) 3 Stability (Theorems 2.2&ndash;2.3): Exact rational SOS proofs of multi-sphere coalescence (&Delta;V = (|v * (&lambda;)|/8)(N 3 &minus; &Sigma;N a 3 ) &gt; 0) plus exact zero-square-root L",
+  "doi": "10.5281/zenodo.25162683",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AURA MACHINES. International Conference and Research Workshop — Atmospheric Storytelling Workshop 2026",
+  "url": "https://zenodo.org/records/25162174",
+  "published": "2026-12-12",
+  "authors": [
+   "Canepa, Elisabetta",
+   "Rapparini, Riccardo"
+  ],
+  "summary": "This dataset is an output of the &ldquo;Aura Machines&rdquo; international conference and research workshop, organized by Elisabetta Canepa and Riccardo Rapparini as part of the AURA project to investigate how the aura of a particular place can be sensed, described, mapped, and interpreted, and how these insights can inform architectural thinking and design. Bringing together architects, artists, and scholars from a range of disciplines, the event focused on a shared case-study area in Genoa (i.e., the Department of Architecture and Design on Stradone Sant&rsquo;Agostino), providing a common ground for fieldwork, reflection, and interdisciplinary exchange. The program was structured in two parts: [1] the first, held in Genoa on October 13&ndash;14, 2026, featured keynote lectures, panels on imaging and designing atmospheres, a collective visit to the case-study area, and field-based workshop sessions; [2] the second, held online on December 1, 2026, featured presentations by authors selected through a call for contributions who, building on the October activities, explored the concept of aura from multiple disciplinary perspectives, using the Genoa site to develop and apply their c",
+  "doi": "10.5281/zenodo.25162174",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Surface ozone photolysis rates at Hyytiälä and Beijing used in a study of new particle formation",
+  "url": "https://zenodo.org/records/25164101",
+  "published": "2026-12-13",
+  "authors": [
+   "Sundström, Anu-Maija"
+  ],
+  "summary": "This dataset contains the estimated surface ozone photolysis rates used in the manuscript Satellite-Based Detection of New Particle Formation: A Proxy for NPF Probability under Clean and Polluted Conditions. It includes one CSV file for Hyyti&auml;l&auml;, Finland, and one for Beijing, China. Each file contains a date column and the corresponding surface ozone photolysis rate used to calculate the new particle formation proxy.",
+  "doi": "10.5281/zenodo.25164101",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SaaS Pricing Evaluation Corpus for Temporal Representation & Analysis (SPECTRA)",
+  "url": "https://zenodo.org/records/25164165",
+  "published": "2026-12-13",
+  "authors": [
+   "García-Fernández, Alejandro",
+   "Parejo, José Antonio",
+   "Cavero, Francisco Javier",
+   "Ruiz-Cortés, Antonio"
+  ],
+  "summary": "SPECTRA 1.4.0 is a corrected and extended revision of SPECTRA 1.3.0 . It is based on the pricing dataset update originally prepared for Trends in Industry Support for Pricing-Driven DevOps in SaaS in IEEE Transactions on Services Computing. Version 1.3.0 contains 240 YAML files, including 238 copies from the TSC laboratory repository and two documented Shopify reconstructions. This revision contains 255 Pricing2Yaml 2.1 models for 37 SaaS products from 2019 to 2025. It adds 15 product-year models and corrects prices, usage limits, plan bundles, feature descriptions and classifications, and archived source URLs. The newly recovered annual models use official pricing snapshots and the archived files supplying their comparison tables, plan details and add-ons. The README documents the evidence and estimation for the Deskera 2020 month-to-month prices. The README, changelog and value-level register document source provenance and the revision. TSC article &middot; Pinned source dataset .",
+  "doi": "10.5281/zenodo.25164165",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 97,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Synthesized Auditory Warning Sounds: 24 Waveform–Spectrum Variants and Perceptual Assessment Data",
+  "url": "https://zenodo.org/records/25163109",
+  "published": "2026-12-13",
+  "authors": [
+   "Kullukcu, Berkay",
+   "Lee, Jin Wook",
+   "Atamer, Serkan",
+   "Altınsoy, M. Ercan"
+  ],
+  "summary": "This dataset comprises 24 synthesized auditory warning sounds and aggregate perceptual ratings from 23 listeners. Each recording lasts 1.5 seconds and contains two successive tones. Perceptual assessments cover annoyance, urgency, noticeability, and pleasantness on a 0&ndash;100 scale. The collection includes harmonic and beating signals with varying prominent frequency components and spectral structures. Acoustic characterization covers harmonic composition, frequency offsets, digital signal levels, temporal modulation, and psychoacoustic descriptors. Version 1.1 extends the acoustic characterization, introduces measured stimulus classifications and physical pair mappings, and provides updated aggregate perceptual contrasts. All 24 original WAV recordings and stimulus identifiers are preserved. The accompanying documentation includes a dataset guide, acoustic methods, variable definitions, statistical tables, version history, and file integrity checks. Audio format: mono, 44.1 kHz, 16-bit PCM WAV. Digital signal levels are expressed in dBFS. Historical playback levels and file-to-trial identity remain unconfirmed.",
+  "doi": "10.5281/zenodo.25163109",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 123,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sharp Schatten p→q norms of Gaussian pure-loss channels and quantum-limited amplifiers for 3<p<q: a computer-assisted proof",
+  "url": "https://zenodo.org/records/25163864",
+  "published": "2026-12-13",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "For all real 3&lt;p&lt;q&lt;∞ we prove the sharp thermal Schatten p→q norm formula for finite products of pure-loss channels and for finite products of quantum-limited amplifiers; a thermal product attains the norm in each case. The pure-loss proof is analytic. The amplifier proof is computer-assisted: an analytic reduction plus essential interval verification (Arb ball arithmetic, with an independent 160-bit replay and negative controls). Files: manuscript (116 pp.) and supplement_v7.tar.gz with the certificate records, replay code and receipts. Review status: all verification was carried out with AI systems (two independent AI referees and an independent replay of the interval computations); the manuscript has not undergone human peer review, and no part of the proof is formalized in Lean.",
+  "doi": "10.5281/zenodo.25163864",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data from \"Decentralized Proposer-as-a-Service (DPaaS): Improving Decentralization and Trustworthiness in Ethereum PBS\"",
+  "url": "https://zenodo.org/records/25163142",
+  "published": "2026-12-13",
+  "authors": [
+   "Liu, Chenyang",
+   "Jindal, Arnav",
+   "Abraham, Ittai",
+   "Lentz, Matthew",
+   "Nayak, Kartik"
+  ],
+  "summary": "This record contains relay's timestamps in 2024-01-07 and 2024-02-07 and full bids (including raw transactions built by Ethereum builders) for 3,000 randomly selected Ethereum slots from December 2023. The data are provided as zstd-compressed NDJSON files, with one file per slot. Each file preserves the bids recorded for that slot, including ReceivedAt timestamps used to reconstruct their arrival timing during experimental replay. Around 1TB storage space is required to decompress all the data. slots.ndjson.zst.tar , the tarred data files; slots_3000.csv , which lists the included slot IDs; README.txt , which provides dataset information and extraction and verification instructions; DATA_DICTIONARY.md , which explains the data fields and their meanings.",
+  "doi": "10.5281/zenodo.25163142",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 3,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CELIX: cell-level QTL mapping and context-dependent heritability estimation at pseudobulk cost (CELIX 1.0.0)",
+  "url": "https://zenodo.org/records/25163170",
+  "published": "2026-12-13",
+  "authors": [
+   "Nam, Kisung"
+  ],
+  "summary": "CELIX maps quantitative trait loci (QTLs) in single-cell data with mixed models. It fits the model to the individual cells but computes it in donor space: the cells of each donor are reduced to a few donor-level sums, so&nbsp;the cost of a test depends on the number of donors rather than on the number of cells. It provides cis and trans single-variant tests, conditional analysis, rare-variant set tests, tests of dynamic (genotype-by-context)&nbsp;QTLs, and cis-heritability estimation, static or along a cell state, for count, quantitative, binary and binomial traits. This record holds the source code of CELIX version 1.0.0, the version used for every analysis in the paper \"CELIX: cell-level QTL mapping and context-dependent heritability estimation at pseudobulk cost\". The archive&nbsp;includes the documentation, a small simulated example dataset, the tests and the Dockerfiles. README.md gives the installation steps.",
+  "doi": "10.5281/zenodo.25163170",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Certifying Idle-Timeout Tree Monitors under Gap Delay and Packet Buffering",
+  "url": "https://zenodo.org/records/25163596",
+  "published": "2026-12-13",
+  "authors": [
+   "Yavas, Cemil Emre"
+  ],
+  "summary": "Exact integer-time certification of specified idle-timeout tree monitors under noncompressing gap delay and ordered packet buffering. Separate implementations cover direction masks and scheduling slack for 12 duration-reducible features, buffering for those 12 features, and a 13th maximum-interarrival-gap feature under noncompressing all-gap delay. Includes grouped experiments, feature ablations, constructive witnesses, independent audits and exhaustive checks.",
+  "doi": "10.5281/zenodo.25163596",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Stablecoin DeFi Hourly Dataset - 2026-12-13",
+  "url": "https://zenodo.org/records/25163530",
+  "published": "2026-12-13",
+  "authors": [
+   "Chaffard, Owen"
+  ],
+  "summary": "Automatically uploaded weekly snapshot from the GitHub rolling release `data-latest`. Source release: https://github.com/MSCA-DN-Digital-Finance/stablecoin-onchain-data/releases/tag/data-latest Release created at: 2026-01-20T12:09:16Z Files included: README, DOI badge SVG, AAVE, Uniswap, Curve, ETH blocks mapping and Chainlink data ZIP archives.",
+  "doi": "10.5281/zenodo.25163530",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 12582,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Modeled Harvest Dates of Barley and Wheat (2005–2023) in Peninsular Spain, UTM 10×10 km Grid",
+  "url": "https://zenodo.org/records/25163546",
+  "published": "2026-12-13",
+  "authors": [
+   "Pinilla, Jesús",
+   "Arroyo, Beatriz"
+  ],
+  "summary": "Crop-specific Generalized Additive Models (GAMs) for wheat and barley were fitted with the bam() function of the mgcv package, using penalized regression splines and random-effect smooths, with smoothing parameters estimated by fast restricted maximum likelihood (fREML). Models were fitted with harvest data from 2012&ndash;2021 and used to predict harvest week across mainland Spain on a 10 &times; 10 km UTM grid (ETRS89 / UTM zone 30N) for the period 2005&ndash;2023. Each grid cell was assigned to the agricultural district occupying the largest area within that cell, and this assignment was used both for linking input data and for combining crop-specific predictions. Predictors were spatial coordinates, altitude and monthly precipitation in April and May (wheat) or April (barley), with random effects for agricultural district, year and district &times; year. For levels of these random effects not represented in the training data, predictions excluded the corresponding random effect. &nbsp; Predictor data Meteorological data sets were obtained from CHELSA (www.chelsa-climate.org) and the Spanish Meteorological Agency (www.aemet.es). Cartographic bases (administrative boundaries, ele",
+  "doi": "10.5281/zenodo.25163546",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 199,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SpectralDesign: A Python Package for Computing Spectral Designs",
+  "url": "https://zenodo.org/records/25163356",
+  "published": "2026-12-13",
+  "authors": [
+   "Kleywegt, Anton",
+   "Johannes Milz",
+   "Singh, Mohit",
+   "Xie, Weijun"
+  ],
+  "summary": "What's Changed Use one-sided Bendel--Mickey for design construction by @milzj in https://github.com/milzj/spectraldesign/pull/6 Feat/revised spectral design by @milzj in https://github.com/milzj/spectraldesign/pull/7 Full Changelog : https://github.com/milzj/spectraldesign/compare/v3...v4",
+  "doi": "10.5281/zenodo.25163356",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 123,
+   "license": "gpl-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Fine-Grained Dataset of Cellular and Wi-Fi Activity in Barcelona",
+  "url": "https://zenodo.org/records/25162668",
+  "published": "2026-12-13",
+  "authors": [
+   "Sanchez-Vital, Roger",
+   "Doria-Rubio, Pol",
+   "Lopez-Aguilera, Elena",
+   "Garcia-Villegas, Eduard"
+  ],
+  "summary": "This repository contains the datasets and processing scripts accompanying Barcelona Wireless Footprints: A Fine-Grained Dataset of Cellular and Wi-Fi Activity . The data were collected through pedestrian measurement campaigns conducted across Barcelona and its metropolitan area between January and June 2026. The campaigns covered more than 70 indoor and outdoor locations, including residential areas, healthcare facilities, educational institutions, commercial districts, transportation hubs, and high-density events such as Mobile World Congress (MWC) and Integrated Systems Europe (ISE). The measurements combine three complementary sources: Wi-Fi and cellular observations collected using SigCap on Android smartphones, passive Wi-Fi frame captures collected using Kismet on a Raspberry Pi equipped with a Wi-Fi 6E adapter, and detailed cellular modem diagnostics collected using Network Signal Guru (NSG). Wi-Fi measurements cover the 2.4, 5, and 6 GHz frequency bands, while cellular measurements include 4G LTE and 5G NR observations from three major Spanish mobile network operators, namely Movistar, Vodafone, and Orange. The SigCap and Kismet measurement campaigns were conducted between ",
+  "doi": "10.5281/zenodo.25162668",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 11,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "R code for predicting global lung impedance responses to incremental CPAP from respiratory signals",
+  "url": "https://zenodo.org/records/25162318",
+  "published": "2026-12-13",
+  "authors": [
+   "Alao, Jude Oluwapelumi"
+  ],
+  "summary": "This repository contains the R code for an independent secondary analysis investigating whether non-invasive respiratory measurements improve prediction of global electrical impedance tomography (EIT) responses to incremental continuous positive airway pressure (CPAP) beyond nominal positive end-expiratory pressure (PEEP).&nbsp;The analysis uses the publicly available Respiratory Dataset from PEEP Study with Expiratory Occlusion (version 1.0.0), collected by researchers at the University of Canterbury and distributed through PhysioNet.&nbsp;The code includes respiratory signal processing, EIT quality assessment, alternative approaches to estimating end-expiratory lung impedance, baseline normalisation, assessment of observation retention, predictive modelling, nested participant-level cross-validation and participant-level bootstrap analyses. Predictive models evaluate the incremental contribution of measured pressure, inspiratory flow and thoracoabdominal movement. The repository also provides methods for examining individual prediction performance and sensitivity to the definition of the EIT-derived outcome.&nbsp;The original dataset is available from PhysioNet at https://doi.org",
+  "doi": "10.5281/zenodo.25162318",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset: Technical performance of retrieval-augmented large language model assistants in human resources, occupational health and safety and logistics: a systematic literature review, 2020–2026",
+  "url": "https://zenodo.org/records/25133076",
+  "published": "2026-12-13",
+  "authors": [
+   "Castañeda Castillo, Estanis Vidal",
+   "Cueva Chávez, Walter Manuel"
+  ],
+  "summary": "Data supporting a PRISMA 2020 systematic literature review on the technical performance of retrieval-augmented large language model assistants in human resources, occupational health and safety and logistics. Includes the screening decision and reason for each of the 395 unique records, the data and coded categories of the 60 included studies (including their classification as systems with an explicit retrieval layer, comparators without retrieval, or reviews and frameworks with no specific system), the search log with the exact query strings executed on 21 November 2026 (Scopus, Web of Science, PubMed, Consensus), the completed PRISMA 2020 checklist and the flow diagram. See README.txt.",
+  "doi": "10.5281/zenodo.25133076",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "ai-saasavran": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quantum-Gravity Discretization & Spacetime Foam Collapse Paradox Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.",
+  "url": "https://zenodo.org/records/25162418",
+  "published": "2026-12-13",
+  "authors": [
+   "HAMZAH, SEYED RASOUL"
+  ],
+  "summary": "مقاله شماره ۲۲ از سری ۱۰۰تایی اثبات&zwnj;های بنیادین ریاضی و فیزیک (بر اساس معادله حمزه و فیزیک اطلاعات حمزه HIP-1155) عنوان مقاله: اثبات قطعی گسست بنیادی کوانتوم-گرانش و فروپاشی هندسه پیوسته در مقیاس پلانک (حـدس گسست پلانکی حمزه &mdash; Planck Discretization &amp; Spacetime Foam Closure Conjecture of Hamzah) از طریق معادله حمزه، متصل به شمارش گام&zwnj;های ماشین تورینگ و راستی&zwnj;آزمایی&zwnj;شده به صورت صوری در Lean 4 بدون کوچک&zwnj;ترین عبارت sorry (The Millennium &amp; Frontier Paradox #22: Definitive Solution to Quantum-Gravity Discretization and Continuum Collapse via the Hamzah Equation, Connected to Turing Step Extraction and Formally Verified in Lean 4 with Zero sorry Statements) وضعیت در سری ۱۰۰تایی: معما و پارادوکس ۲۲ از ۳۰ در مجموعه ۱۰۰ قسمتی اثبات&zwnj;های قطعی، جبری-تحلیلی و عددی-داده&zwnj;محور در چارچوب ابرلاگرانژی ۱۱۵۵ بعدی حمزه ( $\\mathcal{L}_{\\text{HIP-1155}}$ ) و دترمینان ژاکوبین ۱۱۵۵ بعدی &mdash; فارغ از تعصبات دگم کنونی آکادمیک، صرفاً بر پایه فرمول صریح، داده&zwnj;های عددی دقیق، راستی&zwnj;آزمایی چندزبانه (Lean 4 بدون sorry ، Python صدرقمی و بازه&zwnj;ای، ++C بلوکی ۴&times;۴ و پل میان&zwnj;زبانی) و منطق صوری گودلی. مقدمه و پاسخ صریح به ایراد داوران درباره پل شم",
+  "doi": "10.5281/zenodo.25162418",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Blockchain-assisted crowdsourced smart waste management using the Internet of Vehicles",
+  "url": "https://doi.org/10.1016/j.ijcce.2026.11.001",
+  "published": "2027-12",
+  "authors": [
+   "Abdullah Yousafzai",
+   "Ibrar Yaqoob"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.ijcce.2026.11.001",
+  "arxiv_id": null,
+  "query": "photonic computing accelerator",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ }
+]
