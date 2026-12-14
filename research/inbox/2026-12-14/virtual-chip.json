@@ -1,0 +1,434 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Auditing AI-generated Lean 4 formalizations: the audit bundle",
+  "url": "https://zenodo.org/records/25211435",
+  "published": "2026-12-14",
+  "authors": [
+   "Pajo, Paul"
+  ],
+  "summary": "The audit bundle behind 'Auditing AI-generated Lean 4 formalizations: a layered method, applied to two claimed counterexamples to the invariant subspace problem'. It holds the instrument of that paper: the concordance checker and its two manifests (artefact A: anthropics/formal-math at 6bb031d7ecd6f25331359cd20e5d4333f389da9b; artefact B: DaidipyaMathur/ISP-LP at 8412216e82c9f065ce9e0a5c9c1fd1cf2d9f6d03, whose paper is arXiv:2612.12033), the cards of our own kernel-checked propositions, the Lamport-style conversion, the ledgers of falsification probes, the kernel and variant logs, the SHA-256 integrity baseline, the compliance audit and its gate, the AI-use record, the manuscript source and PDF, and the two Hexagon upload archives exactly as deposited. Every claim in the paper that can be checked without a proof assistant comes with a checker that can fail, with negative controls that must fire. The archive ships a SHA-256 baseline over its own files, with paths relative to the bundle root, so a reader who extracts it can run 'sha256sum -c hodge_pause_baseline.sha256' and see the same answer the authors saw. The bundle claims nothing about the truth of either audited theorem, and c",
+  "doi": "10.5281/zenodo.25211435",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "tud03125/dsRNASeeker: dsRNASeeker v1.0.7 — Manuscript Reproducibility Update",
+  "url": "https://zenodo.org/records/25204965",
+  "published": "2026-12-14",
+  "authors": [
+   "tud03125"
+  ],
+  "summary": "dsRNASeeker v1.0.7 — Manuscript Reproducibility Update This release synchronizes dsRNASeeker with the revised December 2026 benchmark results and reproducibility materials. Updates Uniform Null-Z N=50 and IntaRNA-enabled principal and search-radius evaluations. Updated candidate-level ADPS scores and grouped supervised-ranking predictions. Reconciled five-study directed-transfer benchmarking and sequence-similarity screening. Updated evidence-panel, mapping-confidence, genomic-orientation and shared-locus sensitivity analyses. Revised publication figures, numerical tables and Extended Data S1–S5. Portable reproduction inputs, verification scripts and SHA-256 manifests. Updated interactive benchmark portal and Candidate Explorer. Reproducibility The archived processed inputs reproduce all nine radius-specific scoring evaluations, principal grouped supervised-ranking results and 20 directed cross-study transfer comparisons. The core dsRNASeeker scoring implementation remains unchanged. The reproduction materials support verification of the reported benchmark results without repeating upstream FASTQ alignment or original BLAST searches.",
+  "doi": "10.5281/zenodo.25204965",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 23,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "τ-Twin, gate 1: frozen protocol, analysis code, twin vocabularies and dated deviations",
+  "url": "https://zenodo.org/records/25202695",
+  "published": "2026-12-14",
+  "authors": [
+   "Chenna, Abdelbassette"
+  ],
+  "summary": "Pre-results record of the first study of \"Same Tools, Different Names: Do Function-Calling Leaderboard Gains Survive an Isomorphic Twin?\". It fixes the frozen protocol, the analysis script, the twin vocabularies and four dated deviations, before any output of the gate-1 runs was read. It contains no gate-1 output. Frozen protocol: tag protocole-v1, commit b890cd6cea57426e424f4d023270796932070b31, SHA-256 of protocole.md 1e0a2fb7615f0697e49e4e0ed518cec09c952518b07ed6f70d91521c34bea4b0, SHA-256 of twin/analyze.py c28749b836efc1c14918aeaf8e4dfb7bac5f5ce4febee57481dc84b5c895d0f2. Deviations 1 and 2: tag ecarts-1-2, commit f9088e8541deeb9bf7ddb2601195d6c726b9d736. Deviations 3 and 4: tag ecarts-3-4, commit e161fd6c0760b2c548de511d97862d36d700b5fe. Analysis script with deviations 1 to 4 implemented: commit 0dafcc9bca91c718052b5f188ca64f01a17e9aca, SHA-256 of twin/analyze.py 84bdf24983834866c9d043bced0545aa8bc32837a233b0193e091c3e98aad20e. The record holds the complete git history as a bundle, snapshots at the freeze and at commit 0dafcc9, the per-file digests at each step (FREEZE_RECORD.txt) and an offline checker (verify.py). The protocol and the deviation log are in French.",
+  "doi": "10.5281/zenodo.25202695",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AMPERE Summary Plot Movies (2014-Jan)",
+  "url": "https://zenodo.org/records/25210866",
+  "published": "2026-12-14",
+  "authors": [
+   "Chartier, Alex T.",
+   "Anderson, Brian J.",
+   "Vines, Sarah",
+   "Waters, Colin",
+   "Barnes, Robin J.",
+   "Wiker, Jordan R."
+  ],
+  "summary": "This record contains AMPERE summary-plot movies. V3 scientific generation. This generation was produced by the AMPERE Python pipeline using a different pseudo-data scheme and a joint fit whose basis extends the SCHA functions with spherical elementary current system (SECS) empirical orthogonal functions (EOFs). Provenance: V3 summary-plot movies matched by UTC date and hemisphere to the published V3 GRD/IRD dataset. Companion guide updated December 2026.",
+  "doi": "10.5281/zenodo.25210866",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 910,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AMPERE Summary Plot Movies (2013-Dec)",
+  "url": "https://zenodo.org/records/25210794",
+  "published": "2026-12-14",
+  "authors": [
+   "Chartier, Alex T.",
+   "Anderson, Brian J.",
+   "Vines, Sarah",
+   "Waters, Colin",
+   "Barnes, Robin J.",
+   "Wiker, Jordan R."
+  ],
+  "summary": "This record contains AMPERE summary-plot movies. V3 scientific generation. This generation was produced by the AMPERE Python pipeline using a different pseudo-data scheme and a joint fit whose basis extends the SCHA functions with spherical elementary current system (SECS) empirical orthogonal functions (EOFs). Provenance: V3 summary-plot movies matched by UTC date and hemisphere to the published V3 GRD/IRD dataset. Companion guide updated December 2026.",
+  "doi": "10.5281/zenodo.25210794",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1069,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AMPERE Summary Plot Movies (2013-Nov)",
+  "url": "https://zenodo.org/records/25210754",
+  "published": "2026-12-14",
+  "authors": [
+   "Chartier, Alex T.",
+   "Anderson, Brian J.",
+   "Vines, Sarah",
+   "Waters, Colin",
+   "Barnes, Robin J.",
+   "Wiker, Jordan R."
+  ],
+  "summary": "This record contains AMPERE summary-plot movies. V3 scientific generation. This generation was produced by the AMPERE Python pipeline using a different pseudo-data scheme and a joint fit whose basis extends the SCHA functions with spherical elementary current system (SECS) empirical orthogonal functions (EOFs). Provenance: V3 summary-plot movies matched by UTC date and hemisphere to the published V3 GRD/IRD dataset. Companion guide updated December 2026.",
+  "doi": "10.5281/zenodo.25210754",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 812,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AMPERE Summary Plot Movies (2013-Oct)",
+  "url": "https://zenodo.org/records/25210679",
+  "published": "2026-12-14",
+  "authors": [
+   "Chartier, Alex T.",
+   "Anderson, Brian J.",
+   "Vines, Sarah",
+   "Waters, Colin",
+   "Barnes, Robin J.",
+   "Wiker, Jordan R."
+  ],
+  "summary": "This record contains AMPERE summary-plot movies. V3 scientific generation. This generation was produced by the AMPERE Python pipeline using a different pseudo-data scheme and a joint fit whose basis extends the SCHA functions with spherical elementary current system (SECS) empirical orthogonal functions (EOFs). Provenance: V3 summary-plot movies matched by UTC date and hemisphere to the published V3 GRD/IRD dataset. Companion guide updated December 2026.",
+  "doi": "10.5281/zenodo.25210679",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1182,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AMPERE Summary Plot Movies (2013-Sep)",
+  "url": "https://zenodo.org/records/25210586",
+  "published": "2026-12-14",
+  "authors": [
+   "Chartier, Alex T.",
+   "Anderson, Brian J.",
+   "Vines, Sarah",
+   "Waters, Colin",
+   "Barnes, Robin J.",
+   "Wiker, Jordan R."
+  ],
+  "summary": "This record contains AMPERE summary-plot movies. V3 scientific generation. This generation was produced by the AMPERE Python pipeline using a different pseudo-data scheme and a joint fit whose basis extends the SCHA functions with spherical elementary current system (SECS) empirical orthogonal functions (EOFs). Provenance: V3 summary-plot movies matched by UTC date and hemisphere to the published V3 GRD/IRD dataset. Companion guide updated December 2026.",
+  "doi": "10.5281/zenodo.25210586",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 897,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "evader1981/ice40up5k-rlvr-verilog-sample",
+  "url": "https://huggingface.co/datasets/evader1981/ice40up5k-rlvr-verilog-sample",
+  "published": "2026-11-16",
+  "authors": [
+   "evader1981"
+  ],
+  "summary": "dataset · - · indirme 89 · beğeni 0 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 89,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
+  "url": "https://arxiv.org/abs/2612.18973v1",
+  "published": "2026-12-11",
+  "authors": [
+   "Chang Meng",
+   "Xiangfei Hu",
+   "Yuyang Ye",
+   "Nirvana Meratnia"
+  ],
+  "summary": "Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators. When AxMs are used in transformer models such as large language models (LLMs) and vision transformers (ViTs), AxM errors accumulate across layers and degrade model accuracy. Existing methods recover accuracy in ViTs through AxM-aware retraining, but retraining LLMs is prohibitively expensive. To address this, we propose TAME, a training-free AxM error compensation technique. TAME introduces scale and bias parameters for each approximate general matrix multiplication (GEMM) so that its output closely matches the exact GEMM output. We fit these parameters from a small calibration set using regularized closed-form regression, without gradient computation or weight updates. TAME is the first training-free error compensation method for integer AxMs in transformers and the first to enable integer AxMs in billion-parameter LLMs. On ViTs, TAME is 11.1x faster in average runtime than the state-of-the-art retraining method TransAxx, while achieving slightly higher average accuracy. On LLMs, TAME calibrates Llama-2-7B in 1.4 hours on an RTX 4090 GPU with almost no accuracy loss. Th",
+  "doi": null,
+  "arxiv_id": "2612.18973v1",
+  "query": "cat:cs.AR AND abs:\"systolic array\"",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DumboMix: Robust Asynchronous Anonymous Broadcast Made Practical",
+  "url": "https://zenodo.org/records/25148679",
+  "published": "2026-12-13",
+  "authors": [
+   "Tang, Wei"
+  ],
+  "summary": "This artifact accompanies the paper &ldquo;DumboMix: Robust Asynchronous Anonymous Broadcast Made Practical&rdquo; (USENIX Security 2027). It provides the prototype implementation of DumboMix, a practical MPC-based protocol for asynchronous anonymous broadcast. The artifact also includes baseline implementations, preprocessing protocols, and benchmarking scripts for both local and distributed experiments. Detailed instructions for environment setup, deployment, and benchmark execution are provided in the README.md file.",
+  "doi": "10.5281/zenodo.25148679",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Geneformer second-architecture results: protocol sensitivity of the gap between a single-cell foundation model and a PCA baseline",
+  "url": "https://zenodo.org/records/25203947",
+  "published": "2026-12-14",
+  "authors": [
+   "Liu, Bolin",
+   "Dai, Shulin",
+   "Tian, Yubo",
+   "Wei, Yan"
+  ],
+  "summary": "Per-configuration results for a second architecture. 18 datasets (4 human, 7 mouse, 7 pig), 8 Leiden resolutions, 3 neighbourhood sizes: 432 configurations, all with a negative gap between the Geneformer V1-10M embedding and a PCA baseline. Both Geneformer and UCE follow a saturating exponential in the number of clusters but with different parameters (asymptote 0.54 vs 0.44, characteristic scale 42 vs 65 clusters); Geneformer is worse than UCE in all 66 dataset-by-resolution pairs scored on identical cells. Gene coverage is reported on expression counts (0.79-0.91) because gene-level ratios (0.34-0.43) overstate the deficit attributable to the model. Includes the analysis scripts and the figure source.",
+  "doi": "10.5281/zenodo.25203947",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ReacherDelivery: A Continuous-Control Benchmark with Non-Markovian, Delayed, Terminal-Only Rewards",
+  "url": "https://zenodo.org/records/25203573",
+  "published": "2026-12-14",
+  "authors": [
+   "Saqur, Raeid"
+  ],
+  "summary": "Gymnasium and MuJoCo tasks with strict touch order and terminal rewards, adapted from SMIRL.",
+  "doi": "10.5281/zenodo.25203573",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Large errors of MACE foundation potentials for TiCl4 adsorption on MgCl2 edges: a small negative benchmark against PBE-D3 (interim draft, work in progress)",
+  "url": "https://zenodo.org/records/25202553",
+  "published": "2026-12-14",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "Interim, work-in-progress deposit of a short technical report on MgCl2/TiCl4 Ziegler-Natta precatalyst models. It benchmarks two universal machine-learned interatomic potentials (MACE-MP-0, MACE-MPA-0) against PBE-D3 for TiCl4 adsorption on MgCl2 edges, and diagnoses bond breaking in pre-relaxations of literature diester donors, which is traced mainly to clashing starting geometries; MACE vs PBE-D3 comparisons from clash-free starts are given. The donor analysis passed two independent internal verification rounds on 2026-12-14. The study as a whole is not finished: the final verdict on the main TiCl4 question awaits six PBE-D3 relaxations still running, and DFT numbers from those runs are unconverged last frames. Only donors from the public literature are used. Not peer reviewed. Files: draft PDF, LaTeX source, bond-topology check script, status README, SHA256SUMS.",
+  "doi": "10.5281/zenodo.25202553",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "edaphos: Digital Soil Mapping with Causal, Physics-Informed and Generative Methods",
+  "url": "https://zenodo.org/records/25202437",
+  "published": "2026-12-14",
+  "authors": [
+   "Rodrigues, Hugo"
+  ],
+  "summary": "edaphos is a research-oriented R package for digital soil mapping beyond regression-tree models, organised around ten methodological pillars: Causal inference &mdash; backdoor adjustment on pedogenetic directed acyclic graphs, instrumental variables with first-stage and Sargan diagnostics, Cinelli&ndash;Hazlett sensitivity analysis, and LLM-assisted causal-claim extraction. Physics-informed depth modelling &mdash; a closed-form pedogenetic ODE and Neural ODEs. 4D pedometry &mdash; stacked ConvLSTM forecasting and Ensemble Kalman Filter assimilation. Foundation models &mdash; SimCLR / MoCo-v2 contrastive pre-training on raster patches. Active learning &mdash; with physics-informed rejection gates. Quantum machine learning &mdash; a ZZFeatureMap kernel simulator and quantum kernel ridge regression. Bayesian hierarchical spatial models &mdash; Gibbs, RcppArmadillo and spBayes backends. Neural operators &mdash; DeepONet and the Fourier Neural Operator. Diffusion models &mdash; denoising diffusion for soil-map patches. Graph attention networks &mdash; over k-nearest-neighbour co-location graphs of profiles. A common edaphos_posterior class lets seven of the ten pillars be scored with th",
+  "doi": "10.5281/zenodo.25202437",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 70,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "mhostert/DarkNews-generator: DarkNews 1.1.0",
+  "url": "https://zenodo.org/records/25202432",
+  "published": "2026-12-14",
+  "authors": [
+   "Daniele Massaro",
+   "Matheus Hostert",
+   "Jaime Hoefken Zink",
+   "Nicholas Kamp",
+   "Mark Ross-Lonergan",
+   "Asli Abdullahi",
+   "Austin Schneider",
+   "Emilio Peláez",
+   "Emily Pan"
+  ],
+  "summary": "The matrix elements for upscattering and for three-body decays are now evaluated from the kernels derived in mathematica/Upscattering.nb and mathematica/DecayRates.nb . Public function and class names remain the same. What stays the same For the same couplings and form factors, every squared term and every $Z$-$Z^\\prime$ and scalar-vector term of version 1.0 is reproduced, for Dirac and Majorana HNLs, neutrinos and antineutrinos ( tests/test_kernels.py , against the frozen modules in tests/legacy ). The two-body decay rates are untouched. The dipole and scalar benchmarks of tests/test_physics.py did not move. Conventions that downstream code relies on are unchanged: amplitudes.upscattering_dxsec_dQ2([s, t, u], process, diagrams) returns $d\\sigma/dQ^2$ in cm$^2$ per target particle. h_upscattered = -1 is helicity conserving. For antineutrinos it is minus the helicity of the $\\overline{N}$. decay_rates.diff_gamma_Ni_to_Nj_ell_ell([t, u, v, c3, phi34], process, diagrams) and the attributes Cih , Dih , Sih , Tih , Cv , Ca , Dv , Da , Ds , Dp , and the on-shell flags of FermionDileptonDecay . The cosine of the two-body rates is that of the daughter neutrino. Corrections that change numb",
+  "doi": "10.5281/zenodo.25202432",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 19,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FJSPT-AGV benchmark audit package: original fixtures and checker contracts",
+  "url": "https://zenodo.org/records/25202555",
+  "published": "2026-12-15",
+  "authors": [
+   "The Authors"
+  ],
+  "summary": "Original code, fixtures, and expected outputs supporting a reproducibility audit of flexible job-shop benchmarks with automated guided vehicles. No third-party benchmark files are bundled.",
+  "doi": "10.5281/zenodo.25202555",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Integrating metaheuristic optimisation into techno-economic and environmental analysis for designing a hybrid renewable energy system in urban China",
+  "url": "https://doi.org/10.1504/ijetp.2028.10082860",
+  "published": "2028",
+  "authors": [
+   "Chunxun Xia",
+   "Weizhi Zhang"
+  ],
+  "summary": "",
+  "doi": "10.1504/ijetp.2028.10082860",
+  "arxiv_id": null,
+  "query": "SHA-256 ASIC energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {}
+ }
+]

@@ -1,0 +1,410 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "vincentkoc/awesome-proof-engineering",
+  "url": "https://github.com/vincentkoc/awesome-proof-engineering",
+  "published": "2026-12-14",
+  "authors": [
+   "vincentkoc"
+  ],
+  "summary": "Curated awesome list for proof engineering: proof assistants (Lean, Rocq, Isabelle, Agda), Mathlib, proof repair and automation, AI theorem provers and agents, verified projects, and learning resources. (★1, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "lean4 mathlib automation",
+  "projects": {
+   "mathematical-discovery": 5
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Auditing AI-generated Lean 4 formalizations: the audit bundle",
+  "url": "https://zenodo.org/records/25211435",
+  "published": "2026-12-14",
+  "authors": [
+   "Pajo, Paul"
+  ],
+  "summary": "The audit bundle behind 'Auditing AI-generated Lean 4 formalizations: a layered method, applied to two claimed counterexamples to the invariant subspace problem'. It holds the instrument of that paper: the concordance checker and its two manifests (artefact A: anthropics/formal-math at 6bb031d7ecd6f25331359cd20e5d4333f389da9b; artefact B: DaidipyaMathur/ISP-LP at 8412216e82c9f065ce9e0a5c9c1fd1cf2d9f6d03, whose paper is arXiv:2612.12033), the cards of our own kernel-checked propositions, the Lamport-style conversion, the ledgers of falsification probes, the kernel and variant logs, the SHA-256 integrity baseline, the compliance audit and its gate, the AI-use record, the manuscript source and PDF, and the two Hexagon upload archives exactly as deposited. Every claim in the paper that can be checked without a proof assistant comes with a checker that can fail, with negative controls that must fire. The archive ships a SHA-256 baseline over its own files, with paths relative to the bundle root, so a reader who extracts it can run 'sha256sum -c hodge_pause_baseline.sha256' and see the same answer the authors saw. The bundle claims nothing about the truth of either audited theorem, and c",
+  "doi": "10.5281/zenodo.25211435",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Antza: an open symmetry engine for pseudosymmetry and symmetry modes, certified with Lean",
+  "url": "https://zenodo.org/records/25211651",
+  "published": "2026-12-14",
+  "authors": [
+   "Igartua, Josu M."
+  ],
+  "summary": "An open, local engine that finds the supergroups a crystal structure lies close to, measures the displacements to each, follows the chain to the aristotype and decomposes the distortion into symmetry modes; every group-theoretical answer is a certificate checked by a verifier proved in the Lean proof assistant. Includes the PSEUDO-compatible mode, a Python package, a browser page (https://jmigartua.github.io/antza/) and a benchmark of observed phase transitions in the Crystallography Open Database. The code is under the MIT or the Apache 2.0 licence, at the user's choice; derived data under CC BY 4.0; CrysFML's tables (data/lgpl/) under the LGPL-3.",
+  "doi": "10.5281/zenodo.25211651",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 4,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Classification of uniform easy quantum groups",
+  "url": "https://zenodo.org/records/25211059",
+  "published": "2026-12-14",
+  "authors": [
+   "Banica, Teodor",
+   "GPT 6.3"
+  ],
+  "summary": "Preprint (36 pages, PDF and LaTeX source). We classify the easy quantum groups S N ⊂ G N ⊂ U N + for which fixing the last coordinate gives the same family in one dimension less. In terms of partitions, this means that we can erase any whole block. The classification reduces to liberations of reflection groups. We prove a lifting theorem at finite order and describe the parameters at prime order by normal subgroups and sets of words. At infinite order we construct continuum many distinct families with identical reductions at every finite order. We characterize uniformity by sections of orbits in the reflection case and by inequalities for the joint moments of truncated characters in general. The limiting increments on disjoint sets are freely independent precisely in the uniform free case.",
+  "doi": "10.5281/zenodo.25211059",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "pequalnp.com contributions by Alexander Richard Towell: Lean 4 proofs, certificate generators, and independent verification archive",
+  "url": "https://zenodo.org/records/25211537",
+  "published": "2026-12-14",
+  "authors": [
+   "Towell, Alexander Richard"
+  ],
+  "summary": "Version 6.0.0 of Alexander Richard Towell&#x27;s (queelius) pequalnp.com and OpenGoat pnp contributions archive under existing concept DOI 10.5281/zenodo.24694734 (superseding v5.0.0, doi:10.5281/zenodo.24894742). Preserves all 127 v1-v5 Lean 4.36.0 proofs and 12 open-source certificate generators intact, and adds 22 new OpenGoat pnp v2 Lean 4.36.0 proofs (plus 1 archived draft and campaign log) pinned at queelius/pequalnp-ledger commit 8ccf3d5ab49753277aa4623026487b2009351697, for 149 Lean 4.36.0 kernel-verified proofs total (zero sorry, zero native_decide, standard axioms [propext, Classical.choice, Quot.sound]). Strict status separation for newly added OpenGoat pnp v2 campaign (2026-12-14, Waves 1-4): (1) 16 judge-accepted settled tasks (15 proved, 1 refuted a75148f5cb29; 1,018p including 5 settled L3 proofs totaling 600p: 08e071ffe25d 150p matchgate tensor contraction, ea024cf55706 126p primitive gcd/Rat partial rank-1 rescaling, 131dc51889e4 108p AGL(2,5) pairwise 6-arc interference, 63a5e4e62d3c 108p nilpotent geometric-series inversion, and b2b3db3d31e9 108p functional-graph cycle-minimum bijection); (2) 3 submitted and queued proofs passing local og check (3c04195837cc L2 7",
+  "doi": "10.5281/zenodo.25211537",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 95,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Certified Zarankiewicz Number z(12,13;3,4) = 96 and Upper Bounds z(13,13;3,4) <= 103, z(12,12;3,4) <= 90",
+  "url": "https://zenodo.org/records/25211521",
+  "published": "2026-12-14",
+  "authors": [
+   "Towell, Alexander Richard"
+  ],
+  "summary": "Self-contained witness matrices, two independent DIMACS CNF encoders (zarankiewicz_degree_cnf.py and zarankiewicz_cnf_b.py), deterministic python3 -O verification scripts (verify_a12.py, verify_z13_bounds.py), House of Graphs candidate witness z12_13_34.g6, and full cake_lpr (LRAT) and drat-trim (DRAT) proof receipts pinned at queelius/oeis commit cfc5cb22970282fdeea2b4ae90f4bfd4325d1748 and queelius/hog-contrib commit 6bf484d21010ace24399fc1f9cfbfb84e29bc789. Certifies: (1) exact value z(12,13;3,4) = 96 (candidate OEIS A006622 term a(12) = 97) via two independently verified weight-96 witnesses (admissible in both (3,4) and (4,3) orientations) and direct unconditional UNSAT at weight 97 (a12x13w97_nodeg) certified by both cake_lpr and drat-trim and corroborated by Kissat 4.0.4, plus an independent 2-step derivation across Encoder A and Encoder B; (2) certified upper bound z(13,13;3,4) &lt;= 103 (A006615(13) &lt;= 104, bracketing 102 &lt;= z(13,13;3,4) &lt;= 103) via cake_lpr + drat-trim refutations of 13x13 weight 104 under --row-exact 8,...,8 and --row-min 8 across both encoders; and (3) independent unconditional re-certifications of z(12,12;3,4) &lt;= 90, z(11,13;3,4) &lt;= 89, a",
+  "doi": "10.5281/zenodo.25211521",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Actual root-cut counts under degree-targeted deletion",
+  "url": "https://zenodo.org/records/25211161",
+  "published": "2026-12-14",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Degree-targeted deletion produces fewer actual cuts than the number of high-degree vertices when an earlier deletion removes their entire branches. We determine the growth of the actual number of cuts before the root is selected, answering the first open question in Eslava, López and Ortiz, §4 . Build the random recursive tree on \\([n]\\), rooted at 1, by independent uniform parent choices \\(P_j\\in[j-1]\\) for \\(j\\ge2\\). Use this common growth coupling across all \\(n\\). Order vertices by decreasing number of children in the original tree. Break ties arbitrarily. A listed vertex is deleted only if it still belongs to the current root component, and after each deletion only the root component is retained. Let \\(K_n\\) count actual deletions strictly before selecting the root. Almost surely, eventually \\(K_n&gt;0\\), and simultaneously for every tie ordering, \\[ \\log K_n=(1-\\log2)\\log n +O\\!\\left(\\sqrt{\\log n\\,\\log\\log n}\\right). \\] All logarithms are natural. Consequently \\(\\log(1+K_n)/\\log n\\to1-\\log2\\) almost surely and in every finite positive moment, with the same limit under random ties. The proof first obtains concentration for high-degree counts. If \\(Z_d(m)\\) counts vertices with",
+  "doi": "10.5281/zenodo.25211161",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The background-dependent profile of the k-star transposition shuffle",
+  "url": "https://zenodo.org/records/25211131",
+  "published": "2026-12-14",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "The \\(k\\)-star transposition shuffle has a profile that depends on the number of noncentre positions. For \\(n\\ge2\\) and \\(1\\le k\\le n\\), take the last \\(k\\) labels as centres. At each step stay put with probability \\(1/n\\); otherwise choose uniformly from the unordered transpositions with at least one endpoint in the centre set. Let \\(d_{\\rm TV}(t)\\) compare the full labelled deck law with the uniform law on \\(S_n\\). Every starting deck gives the same distance by translation, so start at the identity and put \\[ s=\\frac{n(2n-k-1)}{2(n-1)},\\qquad t=\\lfloor s(\\log n+c)\\rfloor. \\] For \\(k/n\\to\\alpha&lt;1\\), let \\(b=1-\\alpha\\). The total-variation limit is \\[ d_{\\rm TV}({\\rm Pois}(b+be^{-c}),{\\rm Pois}(b)). \\] Arfaee and Nestoridi, *Shuffling via sums of Jucys–Murphy Elements*, Conjecture 1.5 asks instead for \\(d_{\\rm TV}(\\operatorname{Pois}(1+be^{-c}),\\operatorname{Pois}(1))\\). The result disproves that expression for general \\(\\alpha&lt;1\\) and gives the complete corrected curve for every fixed real \\(c\\). The equilibrium background is the proportion of noncentres, rather than a fixed Poisson mean of one. The discrepancy is visible inside the parameter range. When \\(\\alpha=1/2\\) and \\",
+  "doi": "10.5281/zenodo.25211131",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/Lean-conjecturer-GGUF",
+  "url": "https://huggingface.co/mradermacher/Lean-conjecturer-GGUF",
+  "published": "2025-09-02",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 621 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 621,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "O IMPACTO DA VIOLÊNCIA DOMÉSTICA NO RENDIMENTO ESCOLAR DE CRIANÇAS: UMA ANÁLISE JURÍDICA À LUZ DOS DIREITOS FUNDAMENTAIS DA CRIANÇA E DO ADOLESCENTE",
+  "url": "https://zenodo.org/records/24138087",
+  "published": "2026-11-11",
+  "authors": [
+   "Gabriela dos Santos LEAL",
+   "Karina Maria de SOUSA",
+   "Jocirley de OLIVEIRA"
+  ],
+  "summary": "RESUMO &nbsp; A viol&ecirc;ncia dom&eacute;stica contra crian&ccedil;as constitui grave viola&ccedil;&atilde;o de direitos fundamentais e repercute no desenvolvimento emocional, social, cognitivo e educacional. O estudo objetivou analisar os impactos da viol&ecirc;ncia dom&eacute;stica no rendimento escolar infantil, &agrave; luz da prote&ccedil;&atilde;o integral e dos direitos assegurados pela Constitui&ccedil;&atilde;o Federal de 1988 e pelo Estatuto da Crian&ccedil;a e do Adolescente. Desenvolveu-se pesquisa qualitativa, explorat&oacute;ria e descritiva, mediante procedimentos bibliogr&aacute;fico e documental. Foram examinados artigos, livros, disserta&ccedil;&otilde;es, teses e documentos normativos publicados entre 1990 e 2026, selecionados em bases cient&iacute;ficas e reposit&oacute;rios institucionais. O material foi submetido &agrave; an&aacute;lise de conte&uacute;do tem&aacute;tica, organizada em quatro eixos: formas de viol&ecirc;ncia dom&eacute;stica; impactos cognitivos, emocionais e comportamentais; direitos fundamentais relacionados &agrave; prote&ccedil;&atilde;o e &agrave; educa&ccedil;&atilde;o; e mecanismos jur&iacute;dicos e institucionais de enfrentamento. O",
+  "doi": "10.5281/zenodo.24138087",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "kingjones777/Cyber-Tiel-Coder-35B-A3B-MTP-ROCmFP4-STRIX_LEAN-GGUF",
+  "url": "https://huggingface.co/kingjones777/Cyber-Tiel-Coder-35B-A3B-MTP-ROCmFP4-STRIX_LEAN-GGUF",
+  "published": "2026-12-13",
+  "authors": [
+   "kingjones777"
+  ],
+  "summary": "model · - · indirme 831 · beğeni 0 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 831,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AMPERE Summary Plot Movies (2014-Oct)",
+  "url": "https://zenodo.org/records/25211515",
+  "published": "2026-12-14",
+  "authors": [
+   "Chartier, Alex T.",
+   "Anderson, Brian J.",
+   "Vines, Sarah",
+   "Waters, Colin",
+   "Barnes, Robin J.",
+   "Wiker, Jordan R."
+  ],
+  "summary": "This record contains AMPERE summary-plot movies. V3 scientific generation. This generation was produced by the AMPERE Python pipeline using a different pseudo-data scheme and a joint fit whose basis extends the SCHA functions with spherical elementary current system (SECS) empirical orthogonal functions (EOFs). Provenance: V3 summary-plot movies matched by UTC date and hemisphere to the published V3 GRD/IRD dataset. Companion guide updated December 2026.",
+  "doi": "10.5281/zenodo.25211515",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1621,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Recursive trees conditioned on unusually large height",
+  "url": "https://zenodo.org/records/25211149",
+  "published": "2026-12-14",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "A recursive tree conditioned to be much taller than its usual logarithmic scale has a simple metric limit but a non-trivial distribution of mass along it. We answer the height alternative in Hui He's Question 4 of Gu and Yuan, §5 . Start with root 1 and let each new vertex choose a uniformly random older parent. Let \\(H_n\\) be the maximum graph distance from the root in this unpercolated tree, and let integers \\(h_n\\le n-1\\) satisfy \\(h_n/\\log n\\to\\infty\\) and \\(h_n/n\\to\\rho\\in[0,1]\\). Under either conditioning \\(H_n=h_n\\) or \\(H_n\\ge h_n\\), the rooted tree, with distances divided by \\(h_n\\) and uniform probability on its vertices, converges in probability under the conditional law, in the rooted Gromov–Hausdorff–Prokhorov topology to \\([0,1]\\), rooted at zero. For \\(0&lt;\\rho&lt;1\\), the limiting mass distribution has cumulative distribution function \\[ F(y)=(1+c)\\bigl(1-e^{-\\rho y/c}\\bigr),\\quad 0\\le y\\le1, \\qquad c\\log(1+1/c)=\\rho, \\] where \\(c&gt;0\\) is uniquely determined. At \\(\\rho=1\\) the mass is uniform. At \\(\\rho=0\\) it is concentrated at the root, although the limiting metric space remains the whole interval. In this last regime the apparently collapsed mass has a finer s",
+  "doi": "10.5281/zenodo.25211149",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Degree-dependent site percolation and mass escape on recursive trees",
+  "url": "https://zenodo.org/records/25211147",
+  "published": "2026-12-14",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "This paper studies site percolation whose opening probability depends on the current degree of a vertex in the full, unpercolated recursive tree. It answers Question 5 in Gu and Yuan . The recursive tree attaches each new vertex to a uniformly chosen older vertex. Fix a non-decreasing function \\(g:\\mathbb N_0\\to[0,1]\\) and independent uniform marks \\(U_v\\), sampled once and retained for all observations. At time \\(n\\), vertex \\(v\\) is open when \\(U_v\\le g(\\deg_n v)\\), with undirected degree measured before percolation. Edges survive when both endpoints are open. Let \\(X_n(0)\\) count closed singletons and \\(X_n(k)\\) count open clusters of size \\(k\\ge1\\). Let \\(L_n^\\downarrow\\) list all cluster sizes in decreasing order, padded with zeros. The type index 0 records a closed singleton, not a cluster of size zero. Assume \\(p=\\lim_{d\\to\\infty}g(d)&gt;0\\), and define \\[ g_i(t)=\\mathbb E g(i+\\operatorname{Pois}(t)),\\quad a(t)=\\exp\\!\\left\\{\\int_0^t g_2(s)\\,ds\\right\\},\\quad I=\\int_0^\\infty\\frac{g_1(t)}{a(t)}\\,dt. \\] The constant \\(I\\) is finite and positive. Grow a Yule tree in which every vertex gives birth at rate one, with the same degree rule and independent fixed marks. Let \\(Y(t)\\) be ",
+  "doi": "10.5281/zenodo.25211147",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Explicit root-lead probabilities for site and bond percolation",
+  "url": "https://zenodo.org/records/25211139",
+  "published": "2026-12-14",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "For site and bond percolation on a random recursive tree, we compute the limiting probability that the root component is the largest component at a specified large time. This answers Michel Pain's Question 2 in Gu and Yuan, §5 . In the site model the root is conditioned to be open; closed vertices are singleton components. The tree grows by attaching each new vertex to a uniformly chosen older vertex. Site percolation marks vertices independently with probability \\(p\\), retaining an edge when both ends are open; bond percolation retains edges independently with probability \\(p\\). The parameter \\(p\\in(0,1)\\) is fixed. Put \\(\\lambda=(1-p)/p\\). For either model the limiting probability is \\(\\theta_g=e^{-q}\\), where \\(q&gt;0\\) is the unique solution of \\[ \\frac{q^{1+\\lambda}}{1+\\lambda} =\\int_q^\\infty t^\\lambda \\left[\\exp\\left\\{\\lambda\\int_t^\\infty\\frac{g(y)}y\\,dy\\right\\}-1\\right]dt. \\] The model enters through \\[ g_{\\rm bond}(y)=e^{-y},\\qquad g_{\\rm site}(y)=1-e^{-E_1(y)},\\qquad E_1(y)=\\int_y^\\infty e^{-s}\\frac{ds}{s}. \\] The equation gives a direct scalar specification of each probability and proves the strict comparison \\[ 0&lt;\\theta_{\\rm bond}&lt;\\theta_{\\rm site}&lt;1. \\] The pro",
+  "doi": "10.5281/zenodo.25211139",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Gaussian-chaos profile for the random-to-random shuffle",
+  "url": "https://zenodo.org/records/25211119",
+  "published": "2026-12-14",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "The random-to-random shuffle has a cutoff profile described by a Gaussian-chaos likelihood. At each step, remove a uniformly chosen card from a deck of \\(n\\) distinct cards and reinsert it at an independently chosen uniform rank. Let \\(U_n\\) be the uniform law on permutations and \\(d_{\\rm TV}(t)=d_{\\rm TV}(\\mathcal L(X_t),U_n)\\), with the walk started at the identity. Relabelling gives the same distance from every starting deck. Use the window \\[ t=\\left\\lfloor\\frac34n\\log n-\\frac14n\\log\\log n+cn\\right\\rfloor. \\] The full total-variation limit answers Nestoridi, Open Question 18 , also discussed in Teyssier, §5 . Let \\(B\\) be a Brownian bridge with covariance \\(\\tfrac32(\\min(x,y)-xy)\\), and let \\(p_{x_1,\\ldots,x_r}(z_1,\\ldots,z_r)\\) be its joint density at ordered times \\(0&lt;x_1&lt;\\cdots&lt;x_r&lt;1\\). Let \\(W\\) be white noise on \\((0,1)\\times\\mathbb R\\) with control measure \\(dx\\,dz\\). Define \\[ Z_c=1+\\sum_{r\\ge1}e^{-cr}\\int_{0&lt;x_1&lt;\\cdots&lt;x_r&lt;1}p_{x_1,\\ldots,x_r}(z_1,\\ldots,z_r)\\,\\prod_{j=1}^r W(dx_j\\,dz_j). \\] All spatial coordinates are integrated over \\(\\mathbb R^r\\). These are ordered multiple Wiener integrals: on separated, ordered time intervals their products",
+  "doi": "10.5281/zenodo.25211119",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "AperLumen/theorem-proving-corpus",
+  "url": "https://huggingface.co/datasets/AperLumen/theorem-proving-corpus",
+  "published": "2026-12-14",
+  "authors": [
+   "AperLumen"
+  ],
+  "summary": "dataset · - · indirme 0 · beğeni 0 · lisans cc0-1.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 0,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "cc0-1.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "SF-Font: A novel skeleton–fusion framework for font generation via component-matching training",
+  "url": "https://doi.org/10.1016/j.patcog.2026.115516",
+  "published": "2027-05",
+  "authors": [
+   "Yiwen Xu",
+   "Jiarong Chen",
+   "Liangtao Huang",
+   "Jielian Lin"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.patcog.2026.115516",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]
