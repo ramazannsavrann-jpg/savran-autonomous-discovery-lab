@@ -1,0 +1,815 @@
+{
+ "date": "2026-12-14",
+ "evidence_class": "E",
+ "seeds": [
+  {
+   "seed": "protein folding",
+   "a": {
+    "id": "protein-folding",
+    "name": "protein folding",
+    "n": 62867
+   },
+   "n_a": 56191,
+   "b": [
+    "protein stability",
+    "molecular chaperones",
+    "protein structure",
+    "protein aggregation",
+    "protein structure prediction",
+    "protein unfolding",
+    "protein misfolding",
+    "Escherichia coli",
+    "protein-protein interaction",
+    "folding intermediates"
+   ],
+   "siblings": [
+    "two-state folding",
+    "cooperative folding",
+    "co-translational folding"
+   ],
+   "candidates": 886,
+   "gaps": [
+    {
+     "a": "protein folding",
+     "c": "Staphylococcus aureus",
+     "n_a": 56191,
+     "n_c": 340479,
+     "observed": 58,
+     "path_predicted": 536.6,
+     "gap_ratio": 9.11,
+     "expected": 64.27,
+     "surprise": 1.106,
+     "path_score": 0.00955,
+     "via": [
+      "protein structure",
+      "Escherichia coli"
+     ],
+     "artifact_risk": null,
+     "question": "'protein folding' ile 'Staphylococcus aureus' dünya literatüründe yalnız 58 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 537 beklenirdi. Ortak bağlantılar: protein structure, Escherichia coli. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "zayıf (anlamlı değil)",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "two-state folding",
+       "cooperative folding",
+       "co-translational folding"
+      ],
+      "n_text_a": 41570,
+      "co_text": 82,
+      "baseline_rate": 0.0025,
+      "rate_a": 0.00197,
+      "expected_text": 104.1,
+      "text_ratio": 1.27,
+      "p_value": 0.0146
+     }
+    },
+    {
+     "a": "protein folding",
+     "c": "antibacterial activity",
+     "n_a": 56191,
+     "n_c": 311460,
+     "observed": 14,
+     "path_predicted": 317.2,
+     "gap_ratio": 21.22,
+     "expected": 58.79,
+     "surprise": 3.986,
+     "path_score": 0.00565,
+     "via": [
+      "Escherichia coli"
+     ],
+     "artifact_risk": null,
+     "question": "'protein folding' ile 'antibacterial activity' dünya literatüründe yalnız 14 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 317 beklenirdi. Ortak bağlantılar: Escherichia coli. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "two-state folding",
+       "cooperative folding",
+       "co-translational folding"
+      ],
+      "n_text_a": 41570,
+      "co_text": 36,
+      "baseline_rate": 0.0,
+      "rate_a": 0.00087,
+      "expected_text": 0.0,
+      "text_ratio": 0.03,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "protein folding",
+     "c": "ubiquitination",
+     "n_a": 56191,
+     "n_c": 41461,
+     "observed": 171,
+     "path_predicted": 440.2,
+     "gap_ratio": 2.57,
+     "expected": 7.83,
+     "surprise": 0.051,
+     "path_score": 0.00783,
+     "via": [
+      "protein stability",
+      "molecular chaperones",
+      "protein structure",
+      "protein aggregation",
+      "protein misfolding"
+     ],
+     "artifact_risk": null,
+     "question": "'protein folding' ile 'ubiquitination' dünya literatüründe yalnız 171 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 440 beklenirdi. Ortak bağlantılar: protein stability, molecular chaperones, protein structure. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "two-state folding",
+       "cooperative folding",
+       "co-translational folding"
+      ],
+      "n_text_a": 41570,
+      "co_text": 259,
+      "baseline_rate": 0.00085,
+      "rate_a": 0.00623,
+      "expected_text": 35.4,
+      "text_ratio": 0.14,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "protein folding",
+     "c": "Pseudomonas aeruginosa",
+     "n_a": 56191,
+     "n_c": 197666,
+     "observed": 100,
+     "path_predicted": 240.2,
+     "gap_ratio": 2.39,
+     "expected": 37.31,
+     "surprise": 0.379,
+     "path_score": 0.00427,
+     "via": [
+      "protein structure",
+      "Escherichia coli"
+     ],
+     "artifact_risk": null,
+     "question": "'protein folding' ile 'Pseudomonas aeruginosa' dünya literatüründe yalnız 100 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 240 beklenirdi. Ortak bağlantılar: protein structure, Escherichia coli. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "two-state folding",
+       "cooperative folding",
+       "co-translational folding"
+      ],
+      "n_text_a": 41570,
+      "co_text": 126,
+      "baseline_rate": 0.0,
+      "rate_a": 0.00303,
+      "expected_text": 0.0,
+      "text_ratio": 0.01,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "protein folding",
+     "c": "amyotrophic lateral sclerosis",
+     "n_a": 56191,
+     "n_c": 74360,
+     "observed": 169,
+     "path_predicted": 391.4,
+     "gap_ratio": 2.31,
+     "expected": 14.04,
+     "surprise": 0.088,
+     "path_score": 0.00697,
+     "via": [
+      "molecular chaperones",
+      "protein aggregation",
+      "protein misfolding"
+     ],
+     "artifact_risk": null,
+     "question": "'protein folding' ile 'amyotrophic lateral sclerosis' dünya literatüründe yalnız 169 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 391 beklenirdi. Ortak bağlantılar: molecular chaperones, protein aggregation, protein misfolding. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "two-state folding",
+       "cooperative folding",
+       "co-translational folding"
+      ],
+      "n_text_a": 41570,
+      "co_text": 235,
+      "baseline_rate": 0.00336,
+      "rate_a": 0.00565,
+      "expected_text": 139.5,
+      "text_ratio": 0.6,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "protein folding",
+     "c": "molecular docking",
+     "n_a": 56191,
+     "n_c": 150828,
+     "observed": 95,
+     "path_predicted": 206.8,
+     "gap_ratio": 2.16,
+     "expected": 28.47,
+     "surprise": 0.307,
+     "path_score": 0.00368,
+     "via": [
+      "protein stability",
+      "protein structure",
+      "protein aggregation",
+      "protein structure prediction",
+      "protein unfolding"
+     ],
+     "artifact_risk": null,
+     "question": "'protein folding' ile 'molecular docking' dünya literatüründe yalnız 95 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 207 beklenirdi. Ortak bağlantılar: protein stability, protein structure, protein aggregation. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "protein folding",
+     "c": "Huntington's disease",
+     "n_a": 56191,
+     "n_c": 43233,
+     "observed": 154,
+     "path_predicted": 294.2,
+     "gap_ratio": 1.9,
+     "expected": 8.16,
+     "surprise": 0.059,
+     "path_score": 0.00524,
+     "via": [
+      "molecular chaperones",
+      "protein aggregation",
+      "protein misfolding"
+     ],
+     "artifact_risk": null,
+     "question": "'protein folding' ile 'Huntington's disease' dünya literatüründe yalnız 154 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 294 beklenirdi. Ortak bağlantılar: molecular chaperones, protein aggregation, protein misfolding. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "protein folding",
+     "c": "neuroprotection",
+     "n_a": 56191,
+     "n_c": 300653,
+     "observed": 111,
+     "path_predicted": 200.0,
+     "gap_ratio": 1.8,
+     "expected": 56.75,
+     "surprise": 0.516,
+     "path_score": 0.00356,
+     "via": [
+      "molecular chaperones",
+      "protein aggregation",
+      "protein misfolding"
+     ],
+     "artifact_risk": null,
+     "question": "'protein folding' ile 'neuroprotection' dünya literatüründe yalnız 111 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 200 beklenirdi. Ortak bağlantılar: molecular chaperones, protein aggregation, protein misfolding. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "protein folding",
+     "c": "proteasomal degradation",
+     "n_a": 56191,
+     "n_c": 18984,
+     "observed": 190,
+     "path_predicted": 311.9,
+     "gap_ratio": 1.64,
+     "expected": 3.58,
+     "surprise": 0.024,
+     "path_score": 0.00555,
+     "via": [
+      "protein stability",
+      "molecular chaperones",
+      "protein aggregation",
+      "protein misfolding",
+      "protein-protein interaction"
+     ],
+     "artifact_risk": null,
+     "question": "'protein folding' ile 'proteasomal degradation' dünya literatüründe yalnız 190 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 312 beklenirdi. Ortak bağlantılar: protein stability, molecular chaperones, protein aggregation. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "protein folding",
+     "c": "ubiquitin-proteasome system",
+     "n_a": 56191,
+     "n_c": 20456,
+     "observed": 203,
+     "path_predicted": 304.6,
+     "gap_ratio": 1.5,
+     "expected": 3.86,
+     "surprise": 0.024,
+     "path_score": 0.00542,
+     "via": [
+      "protein stability",
+      "molecular chaperones",
+      "protein aggregation",
+      "protein misfolding",
+      "protein-protein interaction"
+     ],
+     "artifact_risk": null,
+     "question": "'protein folding' ile 'ubiquitin-proteasome system' dünya literatüründe yalnız 203 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 305 beklenirdi. Ortak bağlantılar: protein stability, molecular chaperones, protein aggregation. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "protein folding",
+     "c": "amyloid-beta",
+     "n_a": 56191,
+     "n_c": 64920,
+     "observed": 171,
+     "path_predicted": 256.4,
+     "gap_ratio": 1.5,
+     "expected": 12.25,
+     "surprise": 0.077,
+     "path_score": 0.00456,
+     "via": [
+      "molecular chaperones",
+      "protein aggregation",
+      "protein misfolding"
+     ],
+     "artifact_risk": null,
+     "question": "'protein folding' ile 'amyloid-beta' dünya literatüründe yalnız 171 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 256 beklenirdi. Ortak bağlantılar: molecular chaperones, protein aggregation, protein misfolding. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "protein folding",
+     "c": "homology modeling",
+     "n_a": 56191,
+     "n_c": 17126,
+     "observed": 194,
+     "path_predicted": 278.3,
+     "gap_ratio": 1.43,
+     "expected": 3.23,
+     "surprise": 0.022,
+     "path_score": 0.00495,
+     "via": [
+      "protein stability",
+      "protein structure",
+      "protein structure prediction",
+      "protein-protein interaction"
+     ],
+     "artifact_risk": null,
+     "question": "'protein folding' ile 'homology modeling' dünya literatüründe yalnız 194 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 278 beklenirdi. Ortak bağlantılar: protein stability, protein structure, protein structure prediction. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "protein folding",
+     "c": "transcriptional regulation",
+     "n_a": 56191,
+     "n_c": 197852,
+     "observed": 192,
+     "path_predicted": 273.7,
+     "gap_ratio": 1.42,
+     "expected": 37.35,
+     "surprise": 0.199,
+     "path_score": 0.00487,
+     "via": [
+      "protein stability",
+      "molecular chaperones",
+      "protein structure",
+      "Escherichia coli",
+      "protein-protein interaction"
+     ],
+     "artifact_risk": null,
+     "question": "'protein folding' ile 'transcriptional regulation' dünya literatüründe yalnız 192 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 274 beklenirdi. Ortak bağlantılar: protein stability, molecular chaperones, protein structure. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "protein folding",
+     "c": "reactive oxygen species",
+     "n_a": 56191,
+     "n_c": 393197,
+     "observed": 166,
+     "path_predicted": 219.3,
+     "gap_ratio": 1.32,
+     "expected": 74.22,
+     "surprise": 0.45,
+     "path_score": 0.0039,
+     "via": [
+      "protein stability",
+      "molecular chaperones",
+      "protein aggregation",
+      "protein misfolding",
+      "Escherichia coli"
+     ],
+     "artifact_risk": null,
+     "question": "'protein folding' ile 'reactive oxygen species' dünya literatüründe yalnız 166 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 219 beklenirdi. Ortak bağlantılar: protein stability, molecular chaperones, protein aggregation. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "protein folding",
+     "c": "E3 ubiquitin ligase",
+     "n_a": 56191,
+     "n_c": 30215,
+     "observed": 72,
+     "path_predicted": 205.1,
+     "gap_ratio": 2.82,
+     "expected": 5.7,
+     "surprise": 0.092,
+     "path_score": 0.00365,
+     "via": [
+      "protein stability",
+      "protein structure",
+      "protein misfolding",
+      "protein-protein interaction"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'protein folding' ile 'E3 ubiquitin ligase' dünya literatüründe yalnız 72 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 205 beklenirdi. Ortak bağlantılar: protein stability, protein structure, protein misfolding. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    }
+   ]
+  },
+  {
+   "seed": "topological insulators",
+   "a": {
+    "id": "topological-insulators",
+    "name": "topological insulators",
+    "n": 19064
+   },
+   "n_a": 17068,
+   "b": [
+    "Bi2Se3",
+    "surface states",
+    "spin-orbit coupling",
+    "spintronics",
+    "Bi2Te3",
+    "topological phase transition",
+    "quantum spin Hall effect",
+    "topological surface states",
+    "thin films",
+    "electronic band structure"
+   ],
+   "siblings": [
+    "topological crystalline insulators"
+   ],
+   "candidates": 835,
+   "gaps": [
+    {
+     "a": "topological insulators",
+     "c": "thermoelectric generators",
+     "n_a": 17068,
+     "n_c": 13892,
+     "observed": 6,
+     "path_predicted": 98.5,
+     "gap_ratio": 14.22,
+     "expected": 0.8,
+     "surprise": 0.257,
+     "path_score": 0.00577,
+     "via": [
+      "Bi2Te3"
+     ],
+     "artifact_risk": null,
+     "question": "'topological insulators' ile 'thermoelectric generators' dünya literatüründe yalnız 6 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 99 beklenirdi. Ortak bağlantılar: Bi2Te3. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "zayıf (anlamlı değil)",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "topological crystalline insulators"
+      ],
+      "n_text_a": 20697,
+      "co_text": 12,
+      "baseline_rate": 0.00106,
+      "rate_a": 0.00058,
+      "expected_text": 22.0,
+      "text_ratio": 1.77,
+      "p_value": 0.0153
+     }
+    },
+    {
+     "a": "topological insulators",
+     "c": "power factor",
+     "n_a": 17068,
+     "n_c": 26751,
+     "observed": 47,
+     "path_predicted": 170.2,
+     "gap_ratio": 3.57,
+     "expected": 1.53,
+     "surprise": 0.053,
+     "path_score": 0.00997,
+     "via": [
+      "Bi2Se3",
+      "Bi2Te3",
+      "electronic band structure"
+     ],
+     "artifact_risk": null,
+     "question": "'topological insulators' ile 'power factor' dünya literatüründe yalnız 47 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 170 beklenirdi. Ortak bağlantılar: Bi2Se3, Bi2Te3, electronic band structure. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "zayıf (anlamlı değil)",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "topological crystalline insulators"
+      ],
+      "n_text_a": 20697,
+      "co_text": 80,
+      "baseline_rate": 0.00743,
+      "rate_a": 0.00387,
+      "expected_text": 153.8,
+      "text_ratio": 1.91,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "topological insulators",
+     "c": "half-metallicity",
+     "n_a": 17068,
+     "n_c": 8031,
+     "observed": 10,
+     "path_predicted": 122.9,
+     "gap_ratio": 11.27,
+     "expected": 0.46,
+     "surprise": 0.133,
+     "path_score": 0.0072,
+     "via": [
+      "spin-orbit coupling",
+      "spintronics",
+      "electronic band structure"
+     ],
+     "artifact_risk": null,
+     "question": "'topological insulators' ile 'half-metallicity' dünya literatüründe yalnız 10 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 123 beklenirdi. Ortak bağlantılar: spin-orbit coupling, spintronics, electronic band structure. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "topological crystalline insulators"
+      ],
+      "n_text_a": 20697,
+      "co_text": 41,
+      "baseline_rate": 0.0,
+      "rate_a": 0.00198,
+      "expected_text": 0.0,
+      "text_ratio": 0.02,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "topological insulators",
+     "c": "electrodeposition",
+     "n_a": 17068,
+     "n_c": 73138,
+     "observed": 13,
+     "path_predicted": 89.7,
+     "gap_ratio": 6.48,
+     "expected": 4.19,
+     "surprise": 0.371,
+     "path_score": 0.00525,
+     "via": [
+      "Bi2Se3",
+      "Bi2Te3",
+      "thin films"
+     ],
+     "artifact_risk": null,
+     "question": "'topological insulators' ile 'electrodeposition' dünya literatüründe yalnız 13 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 90 beklenirdi. Ortak bağlantılar: Bi2Se3, Bi2Te3, thin films. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "topological crystalline insulators"
+      ],
+      "n_text_a": 20697,
+      "co_text": 16,
+      "baseline_rate": 0.0,
+      "rate_a": 0.00077,
+      "expected_text": 0.0,
+      "text_ratio": 0.06,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "topological insulators",
+     "c": "photoluminescence",
+     "n_a": 17068,
+     "n_c": 158998,
+     "observed": 29,
+     "path_predicted": 108.2,
+     "gap_ratio": 3.64,
+     "expected": 9.12,
+     "surprise": 0.337,
+     "path_score": 0.00634,
+     "via": [
+      "surface states",
+      "spin-orbit coupling",
+      "spintronics",
+      "thin films",
+      "electronic band structure"
+     ],
+     "artifact_risk": null,
+     "question": "'topological insulators' ile 'photoluminescence' dünya literatüründe yalnız 29 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 108 beklenirdi. Ortak bağlantılar: surface states, spin-orbit coupling, spintronics. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "topological crystalline insulators"
+      ],
+      "n_text_a": 20697,
+      "co_text": 65,
+      "baseline_rate": 0.00106,
+      "rate_a": 0.00314,
+      "expected_text": 22.0,
+      "text_ratio": 0.35,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "topological insulators",
+     "c": "figure of merit",
+     "n_a": 17068,
+     "n_c": 27400,
+     "observed": 42,
+     "path_predicted": 127.5,
+     "gap_ratio": 2.99,
+     "expected": 1.57,
+     "surprise": 0.06,
+     "path_score": 0.00747,
+     "via": [
+      "Bi2Se3",
+      "Bi2Te3",
+      "electronic band structure"
+     ],
+     "artifact_risk": null,
+     "question": "'topological insulators' ile 'figure of merit' dünya literatüründe yalnız 42 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 127 beklenirdi. Ortak bağlantılar: Bi2Se3, Bi2Te3, electronic band structure. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "topological insulators",
+     "c": "thermal conductivity",
+     "n_a": 17068,
+     "n_c": 176115,
+     "observed": 65,
+     "path_predicted": 183.0,
+     "gap_ratio": 2.79,
+     "expected": 10.1,
+     "surprise": 0.168,
+     "path_score": 0.01072,
+     "via": [
+      "Bi2Se3",
+      "Bi2Te3",
+      "thin films",
+      "electronic band structure"
+     ],
+     "artifact_risk": null,
+     "question": "'topological insulators' ile 'thermal conductivity' dünya literatüründe yalnız 65 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 183 beklenirdi. Ortak bağlantılar: Bi2Se3, Bi2Te3, thin films. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "topological insulators",
+     "c": "annealing",
+     "n_a": 17068,
+     "n_c": 176520,
+     "observed": 54,
+     "path_predicted": 142.3,
+     "gap_ratio": 2.61,
+     "expected": 10.12,
+     "surprise": 0.202,
+     "path_score": 0.00834,
+     "via": [
+      "Bi2Se3",
+      "surface states",
+      "spintronics",
+      "Bi2Te3",
+      "thin films"
+     ],
+     "artifact_risk": null,
+     "question": "'topological insulators' ile 'annealing' dünya literatüründe yalnız 54 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 142 beklenirdi. Ortak bağlantılar: Bi2Se3, surface states, spintronics. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "topological insulators",
+     "c": "optical absorption",
+     "n_a": 17068,
+     "n_c": 69610,
+     "observed": 53,
+     "path_predicted": 108.1,
+     "gap_ratio": 2.02,
+     "expected": 3.99,
+     "surprise": 0.092,
+     "path_score": 0.00634,
+     "via": [
+      "Bi2Se3",
+      "surface states",
+      "spin-orbit coupling",
+      "spintronics",
+      "thin films"
+     ],
+     "artifact_risk": null,
+     "question": "'topological insulators' ile 'optical absorption' dünya literatüründe yalnız 53 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 108 beklenirdi. Ortak bağlantılar: Bi2Se3, surface states, spin-orbit coupling. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "topological insulators",
+     "c": "magnetic anisotropy",
+     "n_a": 17068,
+     "n_c": 53116,
+     "observed": 51,
+     "path_predicted": 103.9,
+     "gap_ratio": 2.02,
+     "expected": 3.05,
+     "surprise": 0.078,
+     "path_score": 0.00609,
+     "via": [
+      "spin-orbit coupling",
+      "spintronics",
+      "thin films"
+     ],
+     "artifact_risk": null,
+     "question": "'topological insulators' ile 'magnetic anisotropy' dünya literatüründe yalnız 51 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 104 beklenirdi. Ortak bağlantılar: spin-orbit coupling, spintronics, thin films. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "topological insulators",
+     "c": "lattice thermal conductivity",
+     "n_a": 17068,
+     "n_c": 23339,
+     "observed": 47,
+     "path_predicted": 95.3,
+     "gap_ratio": 2.01,
+     "expected": 1.34,
+     "surprise": 0.049,
+     "path_score": 0.00558,
+     "via": [
+      "Bi2Se3",
+      "Bi2Te3",
+      "electronic band structure"
+     ],
+     "artifact_risk": null,
+     "question": "'topological insulators' ile 'lattice thermal conductivity' dünya literatüründe yalnız 47 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 95 beklenirdi. Ortak bağlantılar: Bi2Se3, Bi2Te3, electronic band structure. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "topological insulators",
+     "c": "Fermi arcs",
+     "n_a": 17068,
+     "n_c": 1562,
+     "observed": 53,
+     "path_predicted": 100.2,
+     "gap_ratio": 1.87,
+     "expected": 0.09,
+     "surprise": 0.02,
+     "path_score": 0.00587,
+     "via": [
+      "surface states",
+      "topological phase transition",
+      "quantum spin Hall effect",
+      "topological surface states"
+     ],
+     "artifact_risk": null,
+     "question": "'topological insulators' ile 'Fermi arcs' dünya literatüründe yalnız 53 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 100 beklenirdi. Ortak bağlantılar: surface states, topological phase transition, quantum spin Hall effect. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "topological insulators",
+     "c": "lattice parameters",
+     "n_a": 17068,
+     "n_c": 90027,
+     "observed": 68,
+     "path_predicted": 125.8,
+     "gap_ratio": 1.84,
+     "expected": 5.16,
+     "surprise": 0.089,
+     "path_score": 0.00737,
+     "via": [
+      "Bi2Se3",
+      "spin-orbit coupling",
+      "spintronics",
+      "Bi2Te3",
+      "thin films"
+     ],
+     "artifact_risk": null,
+     "question": "'topological insulators' ile 'lattice parameters' dünya literatüründe yalnız 68 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 126 beklenirdi. Ortak bağlantılar: Bi2Se3, spin-orbit coupling, spintronics. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "topological insulators",
+     "c": "charge transfer",
+     "n_a": 17068,
+     "n_c": 77570,
+     "observed": 64,
+     "path_predicted": 102.8,
+     "gap_ratio": 1.6,
+     "expected": 4.45,
+     "surprise": 0.084,
+     "path_score": 0.00602,
+     "via": [
+      "Bi2Se3",
+      "surface states",
+      "spin-orbit coupling",
+      "spintronics",
+      "topological surface states"
+     ],
+     "artifact_risk": null,
+     "question": "'topological insulators' ile 'charge transfer' dünya literatüründe yalnız 64 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 103 beklenirdi. Ortak bağlantılar: Bi2Se3, surface states, spin-orbit coupling. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "topological insulators",
+     "c": "Curie temperature",
+     "n_a": 17068,
+     "n_c": 47238,
+     "observed": 64,
+     "path_predicted": 93.9,
+     "gap_ratio": 1.46,
+     "expected": 2.71,
+     "surprise": 0.057,
+     "path_score": 0.0055,
+     "via": [
+      "spin-orbit coupling",
+      "spintronics",
+      "thin films",
+      "electronic band structure"
+     ],
+     "artifact_risk": null,
+     "question": "'topological insulators' ile 'Curie temperature' dünya literatüründe yalnız 64 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 94 beklenirdi. Ortak bağlantılar: spin-orbit coupling, spintronics, thin films. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    }
+   ]
+  }
+ ],
+ "errors": [
+  {
+   "seed": "reinforcement learning",
+   "error": "BudgetExceeded: istek sınırı doldu (150)"
+  }
+ ],
+ "requests": 150,
+ "store": {
+  "hits": 7,
+  "misses": 151,
+  "bytes": 2190557
+ }
+}
