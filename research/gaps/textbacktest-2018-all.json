@@ -1,0 +1,283 @@
+{
+ "hypothesis": "H-future-technologies-002",
+ "cutoff": 2018,
+ "post_end": 2025,
+ "updated": "2026-12-14",
+ "evidence_class": "B",
+ "method": "H-C1 — metin düzeyi boşluğun geriye dönük testi (kesim ≤ 2018, ölçüm 2019–2025).\n\nSoru: 2026-12-01'de etiket boşluğunun (keywords.id) büyük ölçüde OpenAlex etiketleme yapaylığı olduğu görüldü ve\n`gaps.text_check` eklendi: A–C'nin başlık+özette birlikte geçme oranı, A'nın KARDEŞ kavramlarının (aynı baş isim,\nör. '… batteries') C ile birlikte geçme oranıyla karşılaştırılır. Bu \"kardeş tabanlı metin boşluğu\" geleceği\n(boşluğun kapanmasını / A–C'nin hızlı büyümesini) öngörüyor mu?\n\nYöntem (sızıntısız; adaylar ve ölçütler yalnız publication_year ≤ kesim verisiyle):\n  1. Aday havuzu: gaps.backtest_seed ile aynı iki adımlı yürüyüş (kesim öncesi etiket ağı), yol puanına göre ilk `pool`.\n  2. Kardeşler: kesim öncesi komşu adlarından gaps.siblings (A ile aynı baş isim); en büyük n_sib tanesi (metin),\n     Σn(S) ≥ MIN_SIB_TEXT değilse tohum dışlanır (küçük taban = gürültü; ilk denemede Mg–S 44 eser → oranlar 0).\n  3. Her C için (başlık+özet, kesim öncesi): co(A,C), co(S,C) → beklenen = n(A)·Σ_S co(S,C)/Σ_S n(S) (havuzlu),\n     metin oranı = (beklenen+1)/(co+1), Poisson p.\n  4. Gruplar: `gap` = beklenen ≥ 3 olanlardan metin oranı en büyük k; `matched` = her gap çiftine kesim öncesi\n     co(A,C) sayısı en yakın, metin oranı < 1,5 olan aday (aynı başlangıç sayısı, ama kardeşlere göre eksik değil:\n     ortalamaya dönüş etkisini ayırır); `random` = havuzdan rastgele k.\n  5. Sonuç: ln büyüme = ln((co_post+1)/n_post(A)) − ln((co_pre+1)/n_pre(A)) (A'nın payı içinde A–C payının değişimi).\n\nÖnceden kayıtlı ölçüt (research/hypotheses/future-technologies/H-future-technologies-002-*.yaml):\n  birincil = tohum düzeyinde işaret-çevirme permütasyon testi, ort(gap − matched) ln büyüme > 0, p < 0,01\n  → ancak o zaman metin boşlukları \"öngörü\" diye sunulabilir. Aksi halde araştırma sorusu (E) olarak kalırlar.",
+ "seeds": [
+  {
+   "seed": "lithium-sulfur batteries",
+   "a": {
+    "id": "lithium-sulfur-batteries",
+    "name": "lithium-sulfur batteries",
+    "n": 23010
+   },
+   "cutoff": 2018,
+   "post_end": 2025,
+   "n_text_pre": 3812,
+   "n_text_post": 9572,
+   "siblings": {
+    "sodium-sulfur batteries": 495,
+    "room-temperature sodium-sulfur batteries": 46
+   },
+   "error": "kardeş tabanı küçük (Σn = 541 < 1000)"
+  },
+  {
+   "seed": "automated theorem proving",
+   "a": {
+    "id": "automated-theorem-proving",
+    "name": "automated theorem proving",
+    "n": 9440
+   },
+   "cutoff": 2018,
+   "post_end": 2025,
+   "n_text_pre": 1708,
+   "n_text_post": 523,
+   "siblings": {
+    "interactive theorem proving": 865,
+    "first-order theorem proving": 299
+   },
+   "pool": 16,
+   "rows": [
+    {
+     "c": "model theory",
+     "path_score": 0.01109,
+     "co_pre": 2,
+     "co_post": 1,
+     "sib_rate": 0.000859,
+     "expected_pre": 1.47,
+     "text_ratio": 0.822,
+     "p_pre": 0.817,
+     "log_growth": 0.778
+    },
+    {
+     "c": "formal semantics",
+     "path_score": 0.00516,
+     "co_pre": 8,
+     "co_post": 5,
+     "sib_rate": 0.012887,
+     "expected_pre": 22.01,
+     "text_ratio": 2.557,
+     "p_pre": 0.00057,
+     "log_growth": 0.778
+    },
+    {
+     "c": "functional programming",
+     "path_score": 0.00461,
+     "co_pre": 32,
+     "co_post": 7,
+     "sib_rate": 0.026632,
+     "expected_pre": 45.49,
+     "text_ratio": 1.409,
+     "p_pre": 0.02252,
+     "log_growth": -0.2336
+    },
+    {
+     "c": "operational semantics",
+     "path_score": 0.00419,
+     "co_pre": 5,
+     "co_post": 0,
+     "sib_rate": 0.017182,
+     "expected_pre": 29.35,
+     "text_ratio": 5.058,
+     "p_pre": 0.0,
+     "log_growth": -0.6083
+    },
+    {
+     "c": "program semantics",
+     "path_score": 0.00411,
+     "co_pre": 2,
+     "co_post": 2,
+     "sib_rate": 0.002577,
+     "expected_pre": 4.4,
+     "text_ratio": 1.801,
+     "p_pre": 0.1849,
+     "log_growth": 1.1835
+    },
+    {
+     "c": "quantifiers",
+     "path_score": 0.00386,
+     "co_pre": 93,
+     "co_post": 19,
+     "sib_rate": 0.060997,
+     "expected_pre": 104.18,
+     "text_ratio": 1.119,
+     "p_pre": 0.14718,
+     "log_growth": -0.3641
+    },
+    {
+     "c": "lambda calculus",
+     "path_score": 0.00375,
+     "co_pre": 10,
+     "co_post": 0,
+     "sib_rate": 0.011168,
+     "expected_pre": 19.08,
+     "text_ratio": 1.825,
+     "p_pre": 0.01762,
+     "log_growth": -1.2144
+    },
+    {
+     "c": "safety-critical systems",
+     "path_score": 0.00338,
+     "co_pre": 4,
+     "co_post": 0,
+     "sib_rate": 0.00945,
+     "expected_pre": 16.14,
+     "text_ratio": 3.428,
+     "p_pre": 0.00036,
+     "log_growth": -0.4259
+    },
+    {
+     "c": "deductive databases",
+     "path_score": 0.00336,
+     "co_pre": 4,
+     "co_post": 4,
+     "sib_rate": 0.003436,
+     "expected_pre": 5.87,
+     "text_ratio": 1.374,
+     "p_pre": 0.30292,
+     "log_growth": 1.1835
+    },
+    {
+     "c": "declarative programming",
+     "path_score": 0.00333,
+     "co_pre": 4,
+     "co_post": 2,
+     "sib_rate": 0.000859,
+     "expected_pre": 1.47,
+     "text_ratio": 0.493,
+     "p_pre": 0.98292,
+     "log_growth": 0.6727
+    },
+    {
+     "c": "proof nets",
+     "path_score": 0.00326,
+     "co_pre": 3,
+     "co_post": 1,
+     "sib_rate": 0.0,
+     "expected_pre": 0.0,
+     "text_ratio": 0.25,
+     "p_pre": 1.0,
+     "log_growth": 0.4903
+    },
+    {
+     "c": "programming languages",
+     "path_score": 0.00323,
+     "co_pre": 94,
+     "co_post": 21,
+     "sib_rate": 0.082474,
+     "expected_pre": 140.87,
+     "text_ratio": 1.493,
+     "p_pre": 2e-05,
+     "log_growth": -0.2793
+    },
+    {
+     "c": "logic programming languages",
+     "path_score": 0.00318,
+     "co_pre": 12,
+     "co_post": 1,
+     "sib_rate": 0.004296,
+     "expected_pre": 7.34,
+     "text_ratio": 0.641,
+     "p_pre": 0.96302,
+     "log_growth": -0.6883
+    },
+    {
+     "c": "abstract interpretation",
+     "path_score": 0.00303,
+     "co_pre": 7,
+     "co_post": 6,
+     "sib_rate": 0.003436,
+     "expected_pre": 5.87,
+     "text_ratio": 0.859,
+     "p_pre": 0.76175,
+     "log_growth": 1.05
+    },
+    {
+     "c": "semantic web",
+     "path_score": 0.00301,
+     "co_pre": 9,
+     "co_post": 1,
+     "sib_rate": 0.005155,
+     "expected_pre": 8.8,
+     "text_ratio": 0.98,
+     "p_pre": 0.6132,
+     "log_growth": -0.4259
+    },
+    {
+     "c": "expressiveness",
+     "path_score": 0.00275,
+     "co_pre": 76,
+     "co_post": 17,
+     "sib_rate": 0.047251,
+     "expected_pre": 80.7,
+     "text_ratio": 1.061,
+     "p_pre": 0.32512,
+     "log_growth": -0.2699
+    }
+   ],
+   "groups": {
+    "gap": [
+     "operational semantics",
+     "safety-critical systems",
+     "formal semantics",
+     "lambda calculus",
+     "program semantics"
+    ],
+    "matched": [
+     "declarative programming",
+     "deductive databases",
+     "semantic web",
+     "logic programming languages",
+     "model theory"
+    ],
+    "random": [
+     "model theory",
+     "programming languages",
+     "program semantics",
+     "expressiveness",
+     "proof nets"
+    ]
+   }
+  }
+ ],
+ "summary": {
+  "seeds_used": 1,
+  "_excluded": [
+   "lithium-sulfur batteries: kardeş tabanı küçük (Σn = 541 < 1000)"
+  ],
+  "gap": {
+   "pairs": 5,
+   "mean_log_growth": -0.0574
+  },
+  "matched": {
+   "pairs": 5,
+   "mean_log_growth": 0.304
+  },
+  "random": {
+   "pairs": 5,
+   "mean_log_growth": 0.3805
+  },
+  "primary": {
+   "test": "tohum düzeyi işaret-çevirme, ort(gap − matched) ln büyüme > 0",
+   "n_seeds": 1,
+   "mean_diff": -0.3614,
+   "p": 1.0,
+   "threshold": 0.01
+  },
+  "secondary": {
+   "pair_level_vs_matched": {
+    "n": 5,
+    "p": 0.8125
+   },
+   "seed_level_vs_random": {
+    "n": 1,
+    "p": 1.0,
+    "mean_diff": -0.4379
+   }
+  },
+  "spearman_mean": -0.209,
+  "verdict": "yetersiz veri (1 tohum < 8): karar verilmez"
+ }
+}
