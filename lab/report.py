@@ -171,6 +171,8 @@ def collect(lab: Lab, week: str) -> dict:
             "gaps": gap_runs, "lbd_backtest": backtest, "conjectures": conj, "conjecture_docs": conj_docs,
             "gap_backtest": next((json.loads(f.read_text(encoding="utf-8"))
                                   for f in sorted((R / "gaps").glob("backtest-*-all.json"))[-1:]), None),
+            "text_backtest": next((json.loads(f.read_text(encoding="utf-8"))
+                                   for f in sorted((R / "gaps").glob("textbacktest-*-all.json"))[-1:]), None),
             "competitors": comp, "opportunities": opp, "proposals": proposals, "stats": stats.all_groups(lab),
             "discoveries": sorted(p.name for p in (R / "discoveries").glob("*.md")),
             "failed": failed, "scans": scans, "runs": runs, "hypotheses": hyps,
@@ -263,6 +265,18 @@ def render(lab: Lab, c: dict, top: int = 10) -> str:
             L.append(f"| {g} | {r['pairs']} | {r['closed']} | {r['accelerated']} | {r['mean_log_growth']} | "
                      f"{r.get('p_vs_random_growth', '-')}{' (eşl. ' + str(r['p_vs_matched_growth']) + ')' if 'p_vs_matched_growth' in r else ''} |")
         L.append("")
+    tb = c.get("text_backtest")
+    if tb:
+        sm = tb.get("summary") or {}
+        pr = sm.get("primary") or {}
+        L += [f"**H-C1 — kardeş tabanlı metin boşluğu, geriye dönük test** ({tb.get('hypothesis')}, kesim "
+              f"{tb['cutoff']}, işlenen tohum {len(tb.get('seeds', []))}, kullanılabilir {sm.get('seeds_used')}, sınıf B)",
+              "", "| Grup | Çift | Ort. ln büyüme |", "|---|---|---|"]
+        for g in ("gap", "matched", "random"):
+            r = sm.get(g) or {}
+            L.append(f"| {g} | {r.get('pairs')} | {r.get('mean_log_growth')} |")
+        L += ["", f"Birincil test (önceden kayıtlı): {pr.get('n_seeds')} tohum, ort. fark {pr.get('mean_diff')}, "
+                  f"p = {pr.get('p')} (eşik {pr.get('threshold')}). **Karar: {sm.get('verdict')}**", ""]
     docs = c.get("conjecture_docs") or []
     if docs:
         L += ["**Formül avı profilleri ve literatür kontrolü** (Cohen 2026 PCF sözlüğü; \"sözlükte yok\" yenilik kanıtı değildir)", "",

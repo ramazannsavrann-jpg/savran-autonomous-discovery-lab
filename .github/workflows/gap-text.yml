@@ -1,0 +1,42 @@
+name: gap-text
+
+# H-C1: kardeş tabanlı metin boşluğunun geriye dönük testi (lab/gaps_text.py). Her gün bekleyen 2 tohum
+# (~150 OpenAlex araması ≈ ücretsiz anahtarın günlük hakkının %15'i). Bütün tohumlar bitince adım hemen biter.
+on:
+  schedule:
+    - cron: "23 6 * * *"   # her gün 06:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write   # yalnız research/ commit'i (scripts/commit_data.sh denetler)
+
+concurrency:
+  group: lab-data-writer
+  cancel-in-progress: false
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}   # ücretsiz anahtar; ödeme yöntemi yok → ücret çıkmaz
+    steps:
+      - run: echo "LAB_T0=$(date +%s)" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: H-C1 metin boşluğu geriye dönük testi (bekleyen tohumlar)
+        run: timeout 420 python -m lab gaps --text-backtest || true
+      - name: Çalışmayı kaydet ve commit'le
+        if: always()
+        env:
+          FINAL_STATUS: ${{ job.status }}
+        run: |
+          python -m lab log-run --workflow gap-text --status "$FINAL_STATUS" \
+            --seconds $(( $(date +%s) - LAB_T0 )) --url "$RUN_URL"
+          scripts/commit_data.sh "research: H-C1 metin boşluğu testi $(date -u +%F)"
