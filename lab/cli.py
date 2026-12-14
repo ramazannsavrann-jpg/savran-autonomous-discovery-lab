@@ -325,6 +325,28 @@ def cmd_gaps(lab, a) -> int:
         print("HATA: tohum kavram yok (config discovery.gap_seeds)", file=sys.stderr)
         return 2
     client = Client(cfg.get("gap_max_requests", 150), 1.0, lab.budget["http_timeout_seconds"])
+    if a.text_backtest:
+        from lab import gaps_text
+        cut = a.cutoff or int(cfg.get("gap_backtest_cutoff", 2018))
+        todo = a.seed or gaps_text.pending(lab, cfg.get("gap_seeds", []), cutoff=cut)[
+            :int(cfg.get("gap_textbacktest_seeds_per_run", 2))]
+        if not todo:
+            print("H-C1 metin boşluğu geriye dönük testi: bütün tohumlar işlendi")
+        out = gaps_text.run(lab, Client(cfg.get("gap_textbacktest_max_requests", 200), 1.0,
+                                        lab.budget["http_timeout_seconds"]), todo, cutoff=cut)
+        for e in out["errors"]:
+            print(f"HATA {e['seed']}: {e['error']}", file=sys.stderr)
+        sm = out["summary"]
+        print(f"H-C1 (kesim {cut}) · {out['requests']} istek · işlenen tohum {len(out['done'])} · kullanılabilir "
+              f"{sm['seeds_used']} (sınıf B)")
+        for x in sm["_excluded"]:
+            print(f"  dışlandı: {x}")
+        for g in ("gap", "matched", "random"):
+            print(f"  {g:8} çift {sm[g]['pairs']:3} · ort. ln büyüme {sm[g]['mean_log_growth']}")
+        pr = sm["primary"]
+        print(f"  birincil: {pr['n_seeds']} tohum · ort. fark {pr['mean_diff']} · p = {pr['p']} (eşik {pr['threshold']})")
+        print(f"  karar: {sm['verdict']}")
+        return 1 if out["errors"] and len(out["errors"]) >= len(todo) else 0
     if a.backtest:
         cut = a.cutoff or int(cfg.get("gap_backtest_cutoff", 2018))
         bseeds = a.seed or _rotation(cfg.get("gap_seeds", []), cfg.get("gap_backtest_seeds_per_run", 1), dt.date.today())
@@ -579,6 +601,8 @@ def build_parser() -> argparse.ArgumentParser:
     gp = sub.add_parser("gaps", help="Küresel boşluk madenciliği")
     gp.add_argument("--seed", action="append", metavar="KAVRAM")
     gp.add_argument("--backtest", action="store_true", help="geriye dönük test: kesime kadarki veriyle boşluk, sonra kapanma")
+    gp.add_argument("--text-backtest", action="store_true",
+                    help="H-C1: kardeş tabanlı metin boşluğunun geriye dönük testi (birikimli, bekleyen tohumlar)")
     gp.add_argument("--cutoff", type=int, default=None, help="kesim yılı (varsayılan config: 2018)")
     gp.set_defaults(fn=cmd_gaps)
     sub.add_parser("contests", help="Ödüllü denetim yarışmaları takipçisi (Code4rena, Cantina)").set_defaults(fn=cmd_contests)

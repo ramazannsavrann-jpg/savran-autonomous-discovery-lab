@@ -275,11 +275,36 @@ Not: `requirements.txt`'e `sympy` eklendi (ücretsiz; CI'da kuruluyor mu kontrol
   (ANALIZ dosyasında "1 − e²" yazımı hatalıydı, düzeltildi). Bu bir keşif değil, otomatik ispat süzgecinin doğrulanmasıdır.
 - sympy CI'da `requirements-dev.txt → requirements.txt` üzerinden kuruluyor; weekly-report de kuruyor.
 
+## 2026-12-14 — H-C1 başlatıldı: metin boşluğu geriye dönük testi (haftalık otonom oturum, dal `claude/h-c1-metin-boslugu-geriye-donuk`)
+
+Sıradaki iş (C devamı b) yapıldı; **sonuç henüz yok** (veri Actions'ta günlük birikecek).
+- **Önceden kayıtlı hipotez:** `research/hypotheses/future-technologies/H-future-technologies-002-*.yaml` (durum
+  testing, D). Birincil ölçüt veri görülmeden yazıldı: tohum düzeyi işaret-çevirme testi, ort(gap − matched) ln büyüme
+  > 0, p < 0,01, ≥ 8 kullanılabilir tohum (8 tohumda en küçük p = 1/256, eşik ulaşılabilir). 5 yaklaşım
+  değerlendirmesi dosyada (gömme ve atıf ağı yaklaşımları bütçe nedeniyle F).
+- **Kod:** `lab/gaps_text.py` (kesim ≤ 2018 etiket ağıyla aday havuzu, metinde en büyük 2 kardeş, havuzlu oran,
+  eşleştirilmiş taban = aynı başlangıç sayısı ama kardeşlere göre eksik değil), `python -m lab gaps --text-backtest`
+  (bekleyen tohumlar, birikimli `research/gaps/textbacktest-2018-all.json`), raporda "H-C1" bölümü.
+  Testler: `tests/test_gaps_text.py` (7). Toplam 247 passed · `security_check.py` temiz.
+- **Yeni workflow `gap-text`** (her gün 06:23 UTC + workflow_dispatch): günde 2 tohum, ~150 OpenAlex araması
+  (anahtarlı günlük ücretsiz hakkın ~%15'i; ödeme yöntemi yok → ücret çıkmaz). 18 tohum ≈ 9 gün. Bütün tohumlar
+  bitince adım hemen biter; sonuç alındıktan sonra workflow kaldırılabilir (dakika tasarrufu).
+  Neden ayrı workflow: `daily-research`'e eklemek 10 dk iş sınırını aşıyordu (tarama ~280 sn; güvenlik denetimi
+  15 dk'yı reddetti — doğru davrandı).
+- **Pilot (yerel, anahtarsız, 68 istek):** ilk tasarımda küçük kardeş (Mg–S, 44 eser) oranları sıfırladı; düzeltildi,
+  pilot sonucu silindi. `research/failed-attempts/ANALIZ-20261214-h-c1-pilot.md`. Li-S tohumu yeni kurala göre
+  dışlanır (Σ kardeş 539 < 1.000).
+- **Gözlem:** GitHub zamanlı işleri ~15 saat gecikmeli çalışıyor (04:17 cron'lu daily-research 19:00 UTC civarı).
+  2026-W50 haftalık raporu bu oturum sırasında henüz üretilmemişti (weekly-report bugün henüz çalışmadı).
+- Denetim yarışmaları: `research/contests/latest.json` (12-13) — açık yarışma yok.
+
 ## Sıradaki işler (sırayla)
-0. **Sıradaki iş (2026-12-07 sonrası):** C devamı (b) — `text_check` tabanlı boşluk geriye dönük testi (H-C1): kesim ≤2018
-   metin düzeyi boşluk, 2019–2025 büyüme; eşleştirilmiş tabana göre p < 0,01 değilse "öngörü" denmez. OpenAlex anahtarı
-   Actions'ta; istek sayısı tahmini PR açıklamasına yazılsın (günlük $1 sınırı). Ardından B devamı H-B1 (Bauer–Muir /
-   Richardson ile yavaş kesirler → Γ(1/4), Γ(1/3)); ispat süzgeci yeni adaylara otomatik uygulanır.
+0. **Sıradaki iş (2026-12-14 sonrası):** H-C1 sonucunu oku: `research/gaps/textbacktest-2018-all.json` →
+   `summary.verdict` (≈ 2026-12-23'e kadar 18 tohum). `gap-text` çalışmalarının başarılı olduğunu ve 429 olmadığını
+   kontrol et. Kullanılabilir tohum < 8 ise ölçütü değiştirme; H-C1b'yi (ara kavram tabanı, ayrı grup) yeni önceden
+   kayıtlı hipotez olarak ekle. Sonuca göre hipotez dosyasını supported/rejected yap, ANALIZ yaz, `gap-text`'i kaldır.
+   Beklerken: B devamı H-B1 (Bauer–Muir / Richardson ile yavaş kesirler → Γ(1/4), Γ(1/3)); ispat süzgeci yeni
+   adaylara otomatik uygulanır.
 1. ✓ **Panel yayında (2026-12-01 19:28 UTC):** sahip Pages kaynağını "GitHub Actions" yaptı; `pages` çalışması
    46726526438 başarılı, https://ramazannsavrann-jpg.github.io/savran-autonomous-discovery-lab/ 200 döndü.
 2. **Denetim yarışmaları:** `research/contests/latest.json`'a bak; uygunluk puanı > 1 olan yarışma varsa kapsamı oku,

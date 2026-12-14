@@ -1,0 +1,56 @@
+id: H-future-technologies-002
+project: future-technologies
+title: Kardes tabanli metin boslugu gelecekteki kavram baglantilarini ongorur mu (H-C1)
+status: testing
+evidence_class: D
+problem: Laboratuvarın boşluk motoru (lab/gaps.py) "olması beklenen ama olmayan" kavram bağlantılarını araştırma
+  sorusu olarak üretiyor. Etiket düzeyindeki boşluk oranının geleceği öngörmediği ölçüldü (16 tohum, eşleştirilmiş
+  tabana göre p = 0,067; ANALIZ-20261201-gaps-geriye-donuk-test.md) ve en büyük boşluk (Li-S ↔ asimetrik
+  süperkapasitör ×102) etiketleme yapaylığı çıktı. 2026-12-01'den beri boşluklar başlık+özet düzeyinde, A'nın kardeş
+  kavramlarına göre (text_check) süzülüyor; bu süzgecin öngörü gücü hiç test edilmedi.
+current_method: 'Etiket (keywords.id) ağında iki adımlı yürüyüş + boşluk oranı; metin kontrolü yalnız yapaylık
+  süzgeci olarak (sonuç sınıf E: araştırma sorusu).'
+proposed_method: 'Aynı süzgeç geriye dönük çalıştırılır: kesim ≤ 2018 verisiyle aday havuzu, kardeşler ve metin
+  boşluğu; 2019–2025''te A–C başlık+özet payının büyümesi ölçülür. Metin boşluğu en büyük k aday, kesim öncesi sayısı
+  eşleştirilmiş (ama kardeşlere göre eksik olmayan) adaylarla ve rastgele adaylarla karşılaştırılır.'
+rationale: 'Değerlendirilen 5 yaklaşım: (1) etiket boşluk oranı — test edildi, anlamlı değil (B, olumsuz);
+  (2) kardeş tabanlı metin boşluğu — bu hipotez (en ucuz, yapaylığa dayanıklı, sızıntısız uygulanabilir);
+  (3) Poisson GLM ile tohum yaşı/alan büyümesi normalizasyonu (H-C2) — model kurulumu daha pahalı, (2) olumsuz çıkarsa
+  sıradaki; (4) gömme (embedding) uzayında bağlantı tahmini — anahtar/ücretli model gerektirir (bütçe sıfır → F);
+  (5) atıf ağı köprü sayısı (OpenAlex referenced_works) — tohum başına binlerce istek, günlük hakkı aşar (şimdilik F).
+  Eşleştirilmiş taban zorunludur: düşük başlangıç sayıları ortalamaya dönüş ile "büyür" (12-01''de bu etki
+  boşluk grubunun ham üstünlüğünün çoğunu açıkladı).'
+expected_advantage: Ölçülmedi. Öngörü gücü varsa boşluk motorunun çıktısı "araştırma sorusu" (E) yerine "geçmişte
+  doğrulanmış öngörü yöntemiyle seçilmiş aday" olarak sunulabilir; yoksa motor yalnız keşif listesi olarak kalır.
+success_criterion: 'ÖNCEDEN KAYITLI (2026-12-14, veri görülmeden): birincil test = tohum düzeyinde işaret-çevirme
+  permütasyon testi, ortalama (gap − matched) ln büyüme > 0 ve p < 0,01; en az 8 kullanılabilir tohum. 8 tohumda en
+  küçük olası p = 1/256 ≈ 0,0039 (test eşiğe ulaşabilir). p ≥ 0,01 → "öngörü" denmez. İkincil (yalnız bilgi): çift
+  düzeyi test, rastgeleye göre test, havuz içi Spearman.'
+experiment_method: '`python -m lab gaps --text-backtest` (lab/gaps_text.py), günlük `gap-text` workflow''u bekleyen
+  2 tohumu işler; sonuç research/gaps/textbacktest-2018-all.json (birikimli). Tohum listesi config discovery.gap_seeds
+  (18 tohum). Parametreler sabit: kesim 2018, sonrası 2019–2025, m = 10, havuz 16, k = 5, 2 kardeş (metinde en büyük),
+  Σn(kardeş) ≥ 1000, n_text(A) ≥ 300.'
+failure_modes:
+- Kardeş tabanı küçük ya da yok (ör. 'CRISPR', 'protein folding' için '… batteries' gibi ortak baş isim yok) → tohum
+  dışlanır; kullanılabilir tohum < 8 kalırsa karar verilemez.
+- OpenAlex başlık+özet araması ifade/kök eşleşmesine bağlı ('lithium-sulfur' vs 'lithium–sulfur'); sayımlar eksik
+  olabilir — bütün gruplar için aynı olduğundan karşılaştırmayı bozmaz, mutlak oranları etkiler.
+- Pilot (2026-12-14, yerel, anahtarsız, tek tohum) ilk tasarımın kusurunu gösterdi; düzeltme sonrası parametreler
+  sabitlendi (research/failed-attempts/ANALIZ-20261214-h-c1-pilot.md).
+- Günlük ücretsiz hak (anahtarlı $1) aşılırsa 429; tohum sonraki güne kalır (ücret çıkmaz).
+algorithm:
+  definition: 'Metin boşluğu: beklenen = n_text(A, ≤kesim) · Σ_S co_text(S,C) / Σ_S n_text(S); oran = (beklenen+1) /
+    (co_text(A,C)+1). Büyüme = ln((co_sonra+1)/n_sonra(A)) − ln((co_önce+1)/n_önce(A)).'
+  pseudocode: 'havuz = ilk 16 C (kesim öncesi yol puanı); gap = beklenen ≥ 3 olanlardan oranı en büyük 5 (oran > 1,5)
+
+    matched_i = argmin_C |ln(co_önce(C)+1) − ln(co_önce(gap_i)+1)|, oran(C) < 1,5
+
+    d_tohum = ort(büyüme[gap]) − ort(büyüme[matched]); p = işaret-çevirme(d_tohum)'
+  prototype: null
+sources:
+- lab/gaps_text.py
+- research/failed-attempts/ANALIZ-20261201-gaps-geriye-donuk-test.md
+- https://api.openalex.org (title_and_abstract.search, publication_year)
+created: '2026-12-14'
+novelty: candidate
+origin: 'ANALIZ-20261201-gaps-geriye-donuk-test.md "Yeni hipotezler" H-C1; HANDOFF 2026-12-07 sıradaki iş'

@@ -51,6 +51,10 @@ discovery:
   gap_backtest_cutoff: 2018
   gap_backtest_seeds_per_run: 1
   gap_backtest_max_requests: 200
+  # H-C1 (lab/gaps_text.py): kardeş tabanlı METİN boşluğunun geriye dönük testi. Başlık+özet araması OpenAlex'te
+  # "arama" ($1/1.000): tohum başına ~75 istek; günlük ücretsiz anahtar hakkı $1. Bütün tohumlar bitince durur.
+  gap_textbacktest_seeds_per_run: 2
+  gap_textbacktest_max_requests: 200
   store_ttl_days: 90           # research/store/: bir kez alınan OpenAlex yanıtı 90 gün yeniden istenmez
   gap_seeds:
     - lithium-sulfur batteries
