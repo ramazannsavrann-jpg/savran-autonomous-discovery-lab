@@ -271,46 +271,472 @@
     "cooperative learning": 24864
    },
    "error": "kesimde metin eseri az (114 < 300)"
+  },
+  {
+   "seed": "perovskite solar cells",
+   "a": {
+    "id": "perovskite-solar-cells",
+    "name": "perovskite solar cells",
+    "n": 45446
+   },
+   "cutoff": 2018,
+   "post_end": 2025,
+   "n_text_pre": 8774,
+   "n_text_post": 31557,
+   "siblings": {
+    "dye-sensitized solar cells": 24591,
+    "thin-film solar cells": 12210
+   },
+   "pool": 16,
+   "rows": [
+    {
+     "c": "organic light-emitting diodes",
+     "path_score": 0.06329,
+     "co_pre": 27,
+     "co_post": 60,
+     "sib_rate": 0.002663,
+     "expected_pre": 23.36,
+     "text_ratio": 0.87,
+     "p_pre": 0.80665,
+     "log_growth": -0.5013
+    },
+    {
+     "c": "P3HT:PCBM",
+     "path_score": 0.0196,
+     "co_pre": 2,
+     "co_post": 9,
+     "sib_rate": 0.001386,
+     "expected_pre": 12.16,
+     "text_ratio": 4.386,
+     "p_pre": 0.00046,
+     "log_growth": -0.076
+    },
+    {
+     "c": "PC71BM",
+     "path_score": 0.0186,
+     "co_pre": 30,
+     "co_post": 23,
+     "sib_rate": 0.000625,
+     "expected_pre": 5.48,
+     "text_ratio": 0.209,
+     "p_pre": 1.0,
+     "log_growth": -1.5359
+    },
+    {
+     "c": "Alq3",
+     "path_score": 0.01715,
+     "co_pre": 4,
+     "co_post": 6,
+     "sib_rate": 0.000136,
+     "expected_pre": 1.19,
+     "text_ratio": 0.438,
+     "p_pre": 0.99246,
+     "log_growth": -0.9435
+    },
+    {
+     "c": "conjugated polymers",
+     "path_score": 0.01641,
+     "co_pre": 67,
+     "co_post": 152,
+     "sib_rate": 0.003043,
+     "expected_pre": 26.7,
+     "text_ratio": 0.407,
+     "p_pre": 1.0,
+     "log_growth": -0.4691
+    },
+    {
+     "c": "electroluminescence",
+     "path_score": 0.01459,
+     "co_pre": 54,
+     "co_post": 135,
+     "sib_rate": 0.002364,
+     "expected_pre": 20.74,
+     "text_ratio": 0.395,
+     "p_pre": 1.0,
+     "log_growth": -0.3747
+    },
+    {
+     "c": "bulk heterojunction solar cells",
+     "path_score": 0.01171,
+     "co_pre": 24,
+     "co_post": 30,
+     "sib_rate": 0.002473,
+     "expected_pre": 21.7,
+     "text_ratio": 0.908,
+     "p_pre": 0.73398,
+     "log_growth": -1.0649
+    },
+    {
+     "c": "optical band gap",
+     "path_score": 0.01102,
+     "co_pre": 46,
+     "co_post": 124,
+     "sib_rate": 0.010054,
+     "expected_pre": 88.21,
+     "text_ratio": 1.898,
+     "p_pre": 0.0,
+     "log_growth": -0.3018
+    },
+    {
+     "c": "HOMO energy level",
+     "path_score": 0.01096,
+     "co_pre": 21,
+     "co_post": 104,
+     "sib_rate": 0.001005,
+     "expected_pre": 8.82,
+     "text_ratio": 0.446,
+     "p_pre": 0.99987,
+     "log_growth": 0.2829
+    },
+    {
+     "c": "counter electrode",
+     "path_score": 0.00997,
+     "co_pre": 175,
+     "co_post": 257,
+     "sib_rate": 0.096927,
+     "expected_pre": 850.43,
+     "text_ratio": 4.838,
+     "p_pre": 0.0,
+     "log_growth": -0.8975
+    },
+    {
+     "c": "photoanodes",
+     "path_score": 0.00991,
+     "co_pre": 98,
+     "co_post": 123,
+     "sib_rate": 0.091981,
+     "expected_pre": 807.04,
+     "text_ratio": 8.162,
+     "p_pre": 0.0,
+     "log_growth": -1.0548
+    },
+    {
+     "c": "exciton dissociation",
+     "path_score": 0.0099,
+     "co_pre": 25,
+     "co_post": 70,
+     "sib_rate": 0.000734,
+     "expected_pre": 6.44,
+     "text_ratio": 0.286,
+     "p_pre": 1.0,
+     "log_growth": -0.2754
+    },
+    {
+     "c": "donor-acceptor polymers",
+     "path_score": 0.00954,
+     "co_pre": 0,
+     "co_post": 16,
+     "sib_rate": 8.2e-05,
+     "expected_pre": 0.72,
+     "text_ratio": 1.715,
+     "p_pre": 0.48907,
+     "log_growth": 1.5532
+    },
+    {
+     "c": "hole injection",
+     "path_score": 0.00949,
+     "co_pre": 48,
+     "co_post": 76,
+     "sib_rate": 0.001739,
+     "expected_pre": 15.26,
+     "text_ratio": 0.332,
+     "p_pre": 1.0,
+     "log_growth": -0.828
+    },
+    {
+     "c": "indium tin oxide",
+     "path_score": 0.00941,
+     "co_pre": 149,
+     "co_post": 449,
+     "sib_rate": 0.01519,
+     "expected_pre": 133.28,
+     "text_ratio": 0.895,
+     "p_pre": 0.9181,
+     "log_growth": -0.1814
+    },
+    {
+     "c": "power efficiency",
+     "path_score": 0.00853,
+     "co_pre": 12,
+     "co_post": 40,
+     "sib_rate": 0.001522,
+     "expected_pre": 13.35,
+     "text_ratio": 1.104,
+     "p_pre": 0.42505,
+     "log_growth": -0.1314
+    }
+   ],
+   "groups": {
+    "gap": [
+     "photoanodes",
+     "counter electrode",
+     "P3HT:PCBM",
+     "optical band gap"
+    ],
+    "matched": [
+     "conjugated polymers",
+     "indium tin oxide",
+     "Alq3",
+     "hole injection"
+    ],
+    "random": [
+     "photoanodes",
+     "organic light-emitting diodes",
+     "PC71BM",
+     "power efficiency",
+     "indium tin oxide"
+    ]
+   }
+  },
+  {
+   "seed": "spiking neural networks",
+   "a": {
+    "id": "spiking-neural-networks",
+    "name": "spiking neural networks",
+    "n": 19340
+   },
+   "cutoff": 2018,
+   "post_end": 2025,
+   "n_text_pre": 3018,
+   "n_text_post": 9343,
+   "siblings": {
+    "artificial neural networks": 123780,
+    "convolutional neural networks": 31850
+   },
+   "pool": 16,
+   "rows": [
+    {
+     "c": "long-term depression",
+     "path_score": 0.02085,
+     "co_pre": 13,
+     "co_post": 24,
+     "sib_rate": 7.7e-05,
+     "expected_pre": 0.23,
+     "text_ratio": 0.088,
+     "p_pre": 1.0,
+     "log_growth": -0.5502
+    },
+    {
+     "c": "NMDA receptor",
+     "path_score": 0.01063,
+     "co_pre": 5,
+     "co_post": 6,
+     "sib_rate": 4.5e-05,
+     "expected_pre": 0.14,
+     "text_ratio": 0.189,
+     "p_pre": 1.0,
+     "log_growth": -0.9759
+    },
+    {
+     "c": "resistive switching",
+     "path_score": 0.01025,
+     "co_pre": 13,
+     "co_post": 85,
+     "sib_rate": 0.000199,
+     "expected_pre": 0.6,
+     "text_ratio": 0.114,
+     "p_pre": 1.0,
+     "log_growth": 0.6853
+    },
+    {
+     "c": "learning and memory",
+     "path_score": 0.00616,
+     "co_pre": 22,
+     "co_post": 32,
+     "sib_rate": 0.000283,
+     "expected_pre": 0.85,
+     "text_ratio": 0.081,
+     "p_pre": 1.0,
+     "log_growth": -0.769
+    },
+    {
+     "c": "artificial intelligence",
+     "path_score": 0.00607,
+     "co_pre": 55,
+     "co_post": 780,
+     "sib_rate": 0.037384,
+     "expected_pre": 112.82,
+     "text_ratio": 2.033,
+     "p_pre": 0.0,
+     "log_growth": 1.5052
+    },
+    {
+     "c": "synaptic depression",
+     "path_score": 0.00512,
+     "co_pre": 7,
+     "co_post": 7,
+     "sib_rate": 1.3e-05,
+     "expected_pre": 0.04,
+     "text_ratio": 0.13,
+     "p_pre": 1.0,
+     "log_growth": -1.13
+    },
+    {
+     "c": "Hebbian plasticity",
+     "path_score": 0.00488,
+     "co_pre": 7,
+     "co_post": 20,
+     "sib_rate": 3.9e-05,
+     "expected_pre": 0.12,
+     "text_ratio": 0.14,
+     "p_pre": 1.0,
+     "log_growth": -0.165
+    },
+    {
+     "c": "neuroplasticity",
+     "path_score": 0.00468,
+     "co_pre": 1,
+     "co_post": 12,
+     "sib_rate": 5.8e-05,
+     "expected_pre": 0.17,
+     "text_ratio": 0.587,
+     "p_pre": 0.98643,
+     "log_growth": 0.7418
+    },
+    {
+     "c": "synapses",
+     "path_score": 0.00466,
+     "co_pre": 538,
+     "co_post": 1150,
+     "sib_rate": 0.004228,
+     "expected_pre": 12.76,
+     "text_ratio": 0.026,
+     "p_pre": 1.0,
+     "log_growth": -0.3714
+    },
+    {
+     "c": "dendritic spines",
+     "path_score": 0.00466,
+     "co_pre": 2,
+     "co_post": 10,
+     "sib_rate": 3.2e-05,
+     "expected_pre": 0.1,
+     "text_ratio": 0.366,
+     "p_pre": 0.99986,
+     "log_growth": 0.1692
+    },
+    {
+     "c": "crossbar arrays",
+     "path_score": 0.0045,
+     "co_pre": 20,
+     "co_post": 97,
+     "sib_rate": 0.000135,
+     "expected_pre": 0.41,
+     "text_ratio": 0.067,
+     "p_pre": 1.0,
+     "log_growth": 0.4104
+    },
+    {
+     "c": "paired-pulse facilitation",
+     "path_score": 0.00447,
+     "co_pre": 1,
+     "co_post": 14,
+     "sib_rate": 5.1e-05,
+     "expected_pre": 0.16,
+     "text_ratio": 0.578,
+     "p_pre": 0.98914,
+     "log_growth": 0.8849
+    },
+    {
+     "c": "pyramidal neurons",
+     "path_score": 0.00423,
+     "co_pre": 9,
+     "co_post": 23,
+     "sib_rate": 0.000109,
+     "expected_pre": 0.33,
+     "text_ratio": 0.133,
+     "p_pre": 1.0,
+     "log_growth": -0.2546
+    },
+    {
+     "c": "neural circuits",
+     "path_score": 0.00417,
+     "co_pre": 54,
+     "co_post": 105,
+     "sib_rate": 0.000508,
+     "expected_pre": 1.53,
+     "text_ratio": 0.046,
+     "p_pre": 1.0,
+     "log_growth": -0.4739
+    },
+    {
+     "c": "synaptic transmission",
+     "path_score": 0.00416,
+     "co_pre": 18,
+     "co_post": 21,
+     "sib_rate": 0.000135,
+     "expected_pre": 0.41,
+     "text_ratio": 0.074,
+     "p_pre": 1.0,
+     "log_growth": -0.9834
+    },
+    {
+     "c": "hippocampal CA1",
+     "path_score": 0.00382,
+     "co_pre": 0,
+     "co_post": 4,
+     "sib_rate": 1.9e-05,
+     "expected_pre": 0.06,
+     "text_ratio": 1.058,
+     "p_pre": 0.94348,
+     "log_growth": 0.4794
+    }
+   ],
+   "groups": {
+    "gap": [
+     "artificial intelligence"
+    ],
+    "matched": [
+     "neural circuits"
+    ],
+    "random": [
+     "synaptic transmission",
+     "NMDA receptor",
+     "resistive switching",
+     "synapses",
+     "synaptic depression"
+    ]
+   }
   }
  ],
  "summary": {
-  "seeds_used": 1,
+  "seeds_used": 3,
   "_excluded": [
    "federated learning: kesimde metin eseri az (114 < 300)",
    "lithium-sulfur batteries: kardeş tabanı küçük (Σn = 541 < 1000)",
    "quantum error correction: kardeş tabanı küçük (Σn = 0 < 1000)"
   ],
   "gap": {
-   "pairs": 5,
-   "mean_log_growth": -0.0574
+   "pairs": 10,
+   "mean_log_growth": -0.1112
   },
   "matched": {
-   "pairs": 5,
-   "mean_log_growth": 0.304
+   "pairs": 10,
+   "mean_log_growth": -0.1376
   },
   "random": {
-   "pairs": 5,
-   "mean_log_growth": 0.3805
+   "pairs": 15,
+   "mean_log_growth": -0.2852
   },
   "primary": {
    "test": "tohum düzeyi işaret-çevirme, ort(gap − matched) ln büyüme > 0",
-   "n_seeds": 1,
-   "mean_diff": -0.3614,
-   "p": 1.0,
+   "n_seeds": 3,
+   "mean_diff": 0.5469,
+   "p": 0.375,
    "threshold": 0.01
   },
   "secondary": {
    "pair_level_vs_matched": {
-    "n": 5,
-    "p": 0.8125
+    "n": 10,
+    "p": 0.4766
    },
    "seed_level_vs_random": {
-    "n": 1,
-    "p": 1.0,
-    "mean_diff": -0.4379
+    "n": 3,
+    "p": 0.375,
+    "mean_diff": 0.5736
    }
   },
-  "spearman_mean": -0.209,
-  "verdict": "yetersiz veri (1 tohum < 8): karar verilmez"
+  "spearman_mean": 0.178,
+  "verdict": "yetersiz veri (3 tohum < 8): karar verilmez"
  }
 }
