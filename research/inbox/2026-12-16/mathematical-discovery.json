@@ -1,0 +1,481 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Füredi–Kahn–Seymour conjecture on weighted hypergraph matchings",
+  "url": "https://zenodo.org/records/25255516",
+  "published": "2026-12-16",
+  "authors": [
+   "Su, Lide"
+  ],
+  "summary": "This preprint presents a proposed proof of the F&uuml;redi&ndash;Kahn&ndash;Seymour conjecture on weighted hypergraph matchings. For every fractional matching $x$ of a finite hypergraph without empty edges, we establish the existence of a random matching in which each edge $e$ of cardinality $k$ is selected with probability exactly $\\frac{x_e}{k-1+1/k}$. The proof combines local exchange arguments, intersection inequalities, convex geometry and polynomial certificates. We further derive the sharp additive integrality gap bound of $\\frac{4|V|}{21}$ for edge weights in $[0,1]$. For a simplicial complex $K$ on $n$ vertices, with $n$ positive, Section 10 bounds its nonlinearity gap by $\\lfloor 4n/21\\rfloor$. A complex with normalized gap $4/21$ exists exactly when $n$ is divisible by 21. Disjoint copies of the Fano plane give the equality examples. The supplement includes the manuscript source, Lean 4 proofs for the main results and Section 10, kernel replay logs for 41 modules, and exact arithmetic verification programs. The programs also enumerate matchings on one, two and three disjoint Fano planes. This manuscript has not yet undergone peer review. AI assistance. OpenAI Codex assis",
+  "doi": "10.5281/zenodo.25255516",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for \"New lower bounds for strength-two covering arrays\"",
+  "url": "https://zenodo.org/records/25096169",
+  "published": "2026-12-11",
+  "authors": [
+   "Smolen, Christopher"
+  ],
+  "summary": "Certificates, programs and logs for the computer-assisted parts of the paper \"New lower bounds for strength-two covering arrays\" by Christopher Smolen. The archive holds the exact Farkas certificates showing that no CA(53;2,9,7) exists, so CAN(2,9,7) &gt;= 54, three independent implementations of that check, the covering arrays used to test the conditions, step-by-step checks of the general inequality (Theorem 1) on real arrays, a reimplementation of the enumeration in the proof of Theorem 3.19 of B. Stevens's 1998 thesis, and a comparison of Theorem 1 with every strength-two entry of the ca-tools table (coveringarraytools.org). The README lists each folder and the commands that reproduce every log. Data are under CC BY 4.0 and code is under the MIT licence.",
+  "doi": "10.5281/zenodo.25096169",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "New Computational Bounds for Convex $k$-gons: AI-Assisted Search and Flag Algebras",
+  "url": "https://arxiv.org/abs/2612.20719v1",
+  "published": "2026-12-13",
+  "authors": [
+   "Ilkyoo Choi",
+   "Bernard Lidický",
+   "Jeong Han Kim",
+   "Weonyoung Joo"
+  ],
+  "summary": "Using two computational approaches, \\emph{evolutionary AI coding agents} and \\emph{flag algebras}, we study the problem of determining the minimum number $μ_k(n)$ of convex $k$-gons determined by $n$ points in general position in the plane, a problem by Erdős and Guy. For $k=4$, this problem is equivalent to determining the \\emph{rectilinear crossing number} of the complete graph $K_n$. Using the evolutionary AI coding agent \\texttt{AlphaEvolve} (and an open-source framework \\texttt{OpenEvolve}), we search for explicit point sets with few convex 4-gons. Among the 72 undetermined values for $n\\leq 100$, we improve the best known upper bounds for 55 values of $n$ and rediscover the best known upper bounds for 11 others. To the best of our knowledge, these are the first improvements to these bounds in over a decade. For $k\\in\\{5,6\\}$, we use flag algebras to improve the best known asymptotic lower bounds on the minimum proportion of $k$ points in convex position. Namely, we prove $c_5\\geq\\fiveLower$ and $c_6\\geq\\sixLower$ where $c_k=\\lim_{n\\to\\infty}\\frac{μ_k(n)}{\\binom{n}{k}}$. In particular, the new lower bound for $c_6$ is an improvement by more than $72\\%$. We also give an explici",
+  "doi": null,
+  "arxiv_id": "2612.20719v1",
+  "query": "abs:\"FunSearch\" OR abs:\"AlphaEvolve\"",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Chromatic Zeros Below 3.84(Delta - 1), Degree Four Below 10, and Sharp Zero-Free Regions by Phase-Fixed Complex Box Induction",
+  "url": "https://zenodo.org/records/25260609",
+  "published": "2026-12-15",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "Every chromatic root of a finite simple graph of maximum degree Delta &gt;= 2 has modulus strictly less than (96/25)(Delta - 1) = 3.84(Delta - 1), improving both the 4.25 Delta bound of Bencs and Regts and the closed-form centering bound 4(Delta - 1)/log(63/23) &lt; 3.97(Delta - 1) of Edition 1.0. For triangle-free graphs the bound improves to (191/50)(Delta - 1) = 3.82(Delta - 1). Both bounds hold for the multivariate antiferromagnetic Potts partition function with real edge weights -1 &lt;= w_e &lt;= 0 and nonzero q. At small maximum degrees, we certify chromatic zero-free bounds |q| &lt; 6.15 for Delta = 3, |q| &lt; 9.99 for Delta = 4 (the first bound below 10), |q| &lt; 13.82 for Delta = 5, and |q| &lt; 17.65 for Delta = 6, extending circle certification to the full exterior by an Argument-Principle edge interpolation. The proof combines exact Kruskal sign alternation, coefficient-by-coefficient formal power series domination, an exact star-subtraction identity, an affine centering lemma, and a phase-fixed complex box induction with decoupled neighbor coupling. We also retain the elementary closed-form centering proofs (including complex weights |1 + w_e| &lt;= 1 for |q| &gt; 3",
+  "doi": "10.5281/zenodo.25260609",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Extreme adjacency eigenvalues of triangle-free graphs and the square energy of triangulations",
+  "url": "https://zenodo.org/records/25261422",
+  "published": "2026-12-16",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "For every triangle-free graph on n &gt;= 1 vertices, regular or irregular, the sum of the largest and least adjacency eigenvalues is strictly below 0.15821n &lt; 4n/25. The proof uses Perron sampling and six exact integer positive semidefinite matrices. For maximal planar graphs, positive square energy exceeds 3(n-2) for n &lt;= 25 or maximum degree at most 19. It exceeds 3n for 10 &lt;= n &lt;= 14 and for every n &gt;= 10 with maximum degree at most 10. For k &gt;= 2 hubs and t outside vertices without exactly two hub neighbors, the lower bound is 3n + 2 sqrt(2n) - 111k - 16t. Bipyramids show optimality of the square-root coefficient when k + t = o(sqrt(n)). This preprint gives an all-orders adjacency estimate and partial answers to Elphick and Linz Question 3 and Akbari et al. Conjecture 9.5(i). The unrestricted planar questions and the irregular 7/50 adjacency bound remain open here. The standalone verifier contains all six integer matrices, checks the 38 triangle-free isomorphism classes on six positions, certifies degree estimates and enumerates triangulations through order 14. The deposit includes the PDF, LaTeX source and verify_planar_brandt.py. Run python3 -I -B verify_pla",
+  "doi": "10.5281/zenodo.25261422",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Positive square energy, spectral asymmetry and the spectral clique bound",
+  "url": "https://zenodo.org/records/25261405",
+  "published": "2026-12-16",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "For every simple graph with m edges, the sum s^+(G) of squared positive adjacency eigenvalues satisfies s^+(G) &gt;= (2m/3)^(6/7), settling Zhang&#x27;s Conjecture 7.5. A weighted entrywise cube improves the asymptotic lower bound to (c_0 - o(1))(2m)^(6/7), where c_0 &gt; 1.9796. Affine polar graphs give an upper constant of 2 for the minimum. The maximum of s^-/s^+ over n-vertex graphs with an edge is (1/2 + o(1))n^(1/4). The paper gives stability conditions and adapts Hu&#x27;s construction to show that the least number k_* of positive eigenvalues sufficient to violate the spectral clique bound of Elphick, Linz and Wocjan is at most 735,587,265. The sharp ratio is asymptotic, with no error rate asserted. The rank bound follows from a finite probabilistic existence proof. The standalone verifier checks probability and residual bounds with outward rounding and exact fractions, constructs small strongly regular graphs and checks all labelled graphs with an edge on up to six vertices. Run python3 -I -B verify_spectral_bn.py on Linux with Python 3.10 or later. No third-party packages are required. Edition 2.0 notes: Re-typeset to standard AMS journal (amsart) monochrome typography mat",
+  "doi": "10.5281/zenodo.25261405",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3,
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A doubly logarithmic entropy-influence bound for read-k decision trees, biased inputs, and the read-once constant to ten digits",
+  "url": "https://zenodo.org/records/25261357",
+  "published": "2026-12-16",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "The Fourier entropy-influence (FEI) conjecture of Friedgut and Kalai asserts that the spectral entropy H[f_hat^2] of every Boolean function is at most an absolute constant times its total influence I[f]. For functions computed by read-k decision trees, the sharpest published bounds grow like O(k) (Wan, Wright, and Wu) and O(sqrt(k)) (Shalev). We prove an exponential improvement: H[f_hat^2] / I[f] &lt;= log2(2 + log2 k) + 4.79 for every read-k decision tree. The proof combines an exact determination of the extremal tree covariance D(k) (attained for every k, with c_min = 0) with a sharp moment-to-entropy inequality. We also disprove the read-3 variance conjecture (203/128), pin the read-once decision tree supremum C_* to ten certified digits (4.2491015205754 &lt; C_* &lt; 4.2491015205999 &lt; 17/4) with finite nonattainment, establish a bias-independent O(log log k) product-measure FEI+ bound (26 + log2(1 + 24 log2 k)), and prove the exact product-measure read-once FEI+ supremum 2 + 4 log2(e). All finite certificates and interval bounds are machine-checked in standalone exact-arithmetic scripts bundled with this release. Edition 2.0 notes: Re-typeset to standard AMS journal (amsart)",
+  "doi": "10.5281/zenodo.25261357",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Two sharp coefficients in Weaver's r-partition problem",
+  "url": "https://zenodo.org/records/25261336",
+  "published": "2026-12-16",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "For r &gt;= 3, the worst optimal largest part norm W_r(a) of a finite Parseval frame with squared vector norms at most a satisfies W_r(a) &lt;= 1/r + (2 sqrt(r-1)/r) sqrt(a) + ((r-2)/r) a. This is the curve of Leake and Ravichandran&#x27;s Conjecture 3.11 with sqrt(1-a) replaced by 1 in the expanded cross term. It gives the sharp two-term expansion beyond 1/r as a tends to zero, with error O_r(a^(3/2)). The r = 2 bound is due to Song and Yue. An inverse gradient inequality controls the largest root of the average characteristic polynomial. A lower bound from real random frames approaches the Wachter edge as the number of columns grows. The paper also proves a variance bound for rank-one summands with arbitrary sum. The proof includes the rank induction for the mixed determinant signature lemma. The lower construction is asymptotic in the frame length. The fixed-diagonal conjectural upper curve is not proved here. The standalone verifier checks polynomial identities, exterior signs and signatures, moment counts and both matrix inequalities near the largest root for r = 2, 3, 4 and 5. Run python3 -I -B verify_algcomb.py on Linux with Python 3.10 or later. No third-party packages are ",
+  "doi": "10.5281/zenodo.25261336",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A 29/100 balance bound for neighbors in expected rank order",
+  "url": "https://zenodo.org/records/25260430",
+  "published": "2026-12-15",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "In every finite nonchain, some consecutive pair in any ordering by expected rank occurs in each relative order with probability greater than 29/100. The proof combines marked insertions, an ideal count and two fixed-size rational calculations. The preprint includes a proof of the positive-distance inequality and a Python verifier for the displacement recurrence, a 160 by 160 rational prefix certificate and separate finite poset experiments. Edition 2.0 notes: Re-typeset to standard AMS journal (amsart) monochrome typography matching our unified preprint house standard. All mathematical results, proofs, and the standalone verify_poset_balance.py certificate script remain unchanged from Edition 1.0. Canonical research page and public repository and verification files . AI-assisted mathematical development, verification, and exposition; the author takes full responsibility for the published work.",
+  "doi": "10.5281/zenodo.25260430",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Rainbow-free zero sums in prime fields with four or more colors",
+  "url": "https://zenodo.org/records/25261333",
+  "published": "2026-12-16",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "For families of zero-sum rows of k vectors in F_p^n, each column is injective and no solution uses k distinct row indices. For four colors and every prime p, the maximum size is at most 25 Gamma_(p,4)^n and has exact exponential rate Gamma_(p,4). For every k &gt; 4 the optimized upper base Lambda_(p,k) lies strictly below sqrt(p Gamma_(p,k)). The general rate lies between max(sqrt(p), Gamma_(p,k)) and Lambda_(p,k). It remains undetermined in general. This preprint proves a forced-pair slice rank bound over arbitrary coefficient fields and uses unequal polynomial degree cutoffs for additional colors. The strict improvement applies to Sauermann&#x27;s Theorem 5.1 for primes at least five and to the analogous benchmark derived here for primes two and three. The standalone verifier checks exact rational bounds, finite tensors, deletion costs, small families and obstructions to a universal standard rate. The deposit includes the PDF, LaTeX source and verify_rainbow_zerosum.py. Run python3 -I -B verify_rainbow_zerosum.py on Linux with the Python standard library. Edition 2.0 notes: Re-typeset to standard AMS journal (amsart) monochrome typography matching our unified preprint house stand",
+  "doi": "10.5281/zenodo.25261333",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Minimal Weakly Reversible Bimolecular Hopf Oscillators",
+  "url": "https://zenodo.org/records/25261419",
+  "published": "2026-12-16",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "We determine the componentwise minimal size (3 species, 5 complexes, 5 reactions) of an open weakly reversible bimolecular mass-action chemical reaction network admitting a positive Andronov-Hopf bifurcation, and we completely classify all networks attaining this bound. First, we give a self-contained proof that every weakly reversible bimolecular network with stoichiometric rank at most two has strictly negative trace at every positive equilibrium and strictly negative weighted planar divergence, ruling out both Hopf bifurcations and periodic orbits for arbitrary reaction counts. Second, we exhaustively classify all 912 isomorphism classes of open rank-three (3, 5, 5) weakly reversible bimolecular networks with zero undecided cases: exactly 901 are unconditionally Hurwitz-stable at every positive equilibrium and exactly 11 admit Hopf bifurcations. All 11 Hopf classes admit supercritical Hopf bifurcations with explicit exact rational witnesses, and exactly 2 admit nondegenerate Bautin (generalized Hopf) bifurcations with certified second Lyapunov coefficients. Finally, we exhibit an exact integer mass-conserving closed (4, 5, 5) weakly reversible bimolecular Hopf oscillator witness",
+  "doi": "10.5281/zenodo.25261419",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Binary counterexamples to the Merino–Welsh inequalities and sharp growth of the Tutte quotient",
+  "url": "https://zenodo.org/records/25261346",
+  "published": "2026-12-16",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "An explicit connected binary matroid of rank 80 on 160 elements has T(1,1) strictly larger than both T(2,0) and T(0,2). All three Merino-Welsh inequalities fail. This witness is neither self-dual nor 3-connected. A separate probabilistic proof gives self-dual binary counterexamples of arbitrarily high Tutte connectivity, with complementary bases and girth and cogirth equal to the connectivity parameter. The 124-element and 3,072-element bounds are existence certificates only. The maximum squared basis count divided by the product of the axial evaluations has order Theta((9/8)^(N/2)/N) at size N and Theta((2/(sqrt(8)-1))^(2H)/H) for cyclic-flat chains with at most H members, both over all loopless coloopless matroids and over binary ones. This preprint separates the explicit band matrix from the random symmetric form construction. The latter combines binary representability, self-duality and arbitrarily high Tutte connectivity on the same matroid. The standalone verifier computes the three Tutte evaluations, checks connectivity, complementary bases and a Fano minor, and verifies the finite counting bounds. The matching asymptotic estimates are proved in the manuscript. The deposit i",
+  "doi": "10.5281/zenodo.25261346",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Complete EFX for values 1, 2, 3 and a sharp two-type maximin share bound for four agents",
+  "url": "https://zenodo.org/records/25261309",
+  "published": "2026-12-16",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "For up to four agents with values 1, 2, 3 up to row scaling, a polynomial-time algorithm gives complete EFX for any number of goods. For four agents with at most two additive types and at most eleven goods, the sharp maximin share guarantee is 20/21. Includes a complete allocation algorithm, a finite selection lemma and an exact branching proof over real rows. The standalone verifier can export and replay the full branching proof using 1,770 Farkas certificates. The upper example is due to Ezra and Garbuz. Edition 2.0 notes: Re-typeset to standard AMS journal (amsart) monochrome typography matching our unified preprint house standard. All mathematical results, proofs, and standalone exact verification scripts remain unchanged from Edition 1.0. Canonical research page and public repository and verification files . AI-assisted mathematical development, verification, and exposition; the author takes full responsibility for the published work.",
+  "doi": "10.5281/zenodo.25261309",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Positive square energy beyond the unicyclic threshold",
+  "url": "https://zenodo.org/records/25261308",
+  "published": "2026-12-16",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "If a connected simple graph has n vertices and at least n + 1 edges, its positive square energy is strictly greater than n + 1/25. A connected graph containing a triangle has positive square energy strictly greater than n. The quantitative bound also holds for negative square energy under the edge hypothesis for triangle-free graphs. The proof combines a fixed spectral measure with pointwise elimination of pendant trees. This preprint proves strict forms of Conjectures 1.2 and 9.4 of Akbari, Kumar, Mohar, Pragada and Zhang (arXiv:2506.07264). The argument allows arbitrary tree attachments. The deposit includes the LaTeX source, PDF and a standalone Python verifier for algebraic estimates and finite graph tests. The analytic proof is given in the paper. Edition 2.0 notes: Re-typeset to standard AMS journal (amsart) monochrome typography matching our unified preprint house standard. All mathematical results, proofs, and standalone exact verification scripts remain unchanged from Edition 1.0. Canonical research page and public repository and verification files . AI-assisted mathematical development, verification, and exposition; the author takes full responsibility for the published w",
+  "doi": "10.5281/zenodo.25261308",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "On the Decidability of the Strong Goldbach Conjecture and the Unsoundness of ZFC and PA",
+  "url": "https://zenodo.org/records/25261190",
+  "published": "2026-12-16",
+  "authors": [
+   "Ralf Wüsthofen"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25261190",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 28803,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "When bitcoin blocks come slower, fees rise (v1)",
+  "url": "https://zenodo.org/records/25260716",
+  "published": "2026-12-15",
+  "authors": [
+   "The Economic Node"
+  ],
+  "summary": "Study 20, version 1. Between consecutive Bitcoin difficulty periods in 2016–2024, how does the change in block-space fee rates (10th, 50th and 90th percentiles) relate to the change in blocks per day, controlling for the bitcoin price return, and does the response strengthen with block fullness or with mining-pool concentration as a capacity-restriction explanation predicts? Yes, strongly: when blocks came 10% slower, the median fee rate was about 36% higher (2016–2024), most at the cheap end. Whether fullness or pool concentration changes that response was not settled. What this evidence cannot tell us: Fee rates, not people: block percentile fee rates over all transactions, not what any user paid or why. Associational: block supply is set by mining, which also responds to the bitcoin price; the price return is controlled, other common influences are not ruled out. Not blind and not held out: the point estimates were seen in exploration on the same blocks before the test was frozen; the materiality bars were also set after exploration. Only a 2027 test is out of sample. No multiplicity adjustment: each hypothesis is judged on its own 95% interval. Fullness also tracks demand, and ",
+  "doi": "10.5281/zenodo.25260716",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A universal 1/16 bound for the vector Tomaszewski problem in Hilbert space and lower bounds for oriented percolation",
+  "url": "https://zenodo.org/records/25260415",
+  "published": "2026-12-15",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "Each strict sign of a nonzero finite real symmetric zero-diagonal Rademacher quadratic form has probability greater than 1/16. For closed root-mean-square balls in arbitrary real or complex Hilbert space the universal lower bound is 1/16, with a rank-four upper example at 3/16. For oriented percolation on the square lattice, the bond and site critical probabilities are at least 5440000/8499343 and 40228125/57468037, respectively. The preprint gives independent proofs for random signs and oriented percolation. The standalone verifier checks the spectral inequalities by rational subdivision and both percolation witnesses by integer matrix comparisons covering all 2^36 rows per model. The two witnesses are embedded in verify_prob.py. Run python3 -I -B verify_prob.py on Linux with Python 3.10 or later. Edition 2.0 notes: Re-typeset to standard AMS journal (amsart) monochrome typography matching our unified preprint house standard. All mathematical results, proofs, and the standalone verify_prob.py certificate script remain unchanged from Edition 1.0. Canonical research page and public repository and verification files . AI-assisted mathematical development, verification, and exposition",
+  "doi": "10.5281/zenodo.25260415",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Fifteen local cycles in competitive Lotka-Volterra dynamics and a strict lattice Rellich gap in dimension nine",
+  "url": "https://zenodo.org/records/25260766",
+  "published": "2026-12-16",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "Two computer-assisted and analytic results in nonlinear dynamics and discrete spectral inequalities: (1) A four-species strictly competitive quadratic Lotka-Volterra system has a positive equilibrium of exact local cyclicity 15 (14 on the Hopf hypersurface) with maximum transverse rank 15, an explicit rational unfolding into fifteen coexisting hyperbolic interior limit cycles (eight saddles, seven attracting) with fourteen simple folds, and a matching 17-reaction minimal bimolecular mass-action realization (with 23-reaction weakly reversible and 26-reaction fully reversible enlargements). (2) For the nearest-neighbor lattice Laplacian on Z^d pinned at zero, the optimal squared-Laplacian Rellich constant satisfies mu_9 &lt; 4049/32 &lt; 2025/16, resolving dimension nine, with strict loss, positivity, attainment, and converging two-sided finite-matrix bounds for every d &gt;= 9. This release includes the LaTeX source, PDF, and standalone verifier. On Linux with Python 3.10 or later, run python3 -I -B verify_dyn_func.py to certify the 544-bit complex interval/jet Hopf focus and unfolding bounds, the 17/23/26-arrow mass-action network properties, the 18,426-orbit Z^9 Rellich core and t",
+  "doi": "10.5281/zenodo.25260766",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "MKFR-C2S: Enhancing heterogeneous workload scheduling performance in container-based systems through multiview knowledge fusion representation",
+  "url": "https://doi.org/10.1016/j.future.2026.108978",
+  "published": "2027-05",
+  "authors": [
+   "Lilu Zhu",
+   "Kai Huang",
+   "Yang Wang",
+   "Yingze Su"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.future.2026.108978",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "A hybrid cloud model based PSO with machine learning integration",
+  "url": "https://doi.org/10.1016/j.future.2026.108974",
+  "published": "2027-05",
+  "authors": [
+   "Shweta Kalson",
+   "Anjana Gupta"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.future.2026.108974",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Interpretable multi-source spectroscopic classification of sweet orange varieties for varietal authentication and identity verification",
+  "url": "https://doi.org/10.1016/j.foodcont.2026.112851",
+  "published": "2027-05",
+  "authors": [
+   "Rili Zha",
+   "Francisco J. Rodríguez-Pulido",
+   "Dolores Hernanz",
+   "Berta Baca-Bocanegra"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.foodcont.2026.112851",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Sensitivity of Core Damage, Hydrogen Generation, and Radionuclide Release to Steam Generator Nodalization in SGTR Accident: A MELCOR Simulation of VVER-1000 with Factorial Analysis",
+  "url": "https://doi.org/10.24200/jonra.2026.2162.1277",
+  "published": "2027-09-01",
+  "authors": [
+   "Farshad Faghihi",
+   "Fatemeh Rousta",
+   "Ataollah Rabiee"
+  ],
+  "summary": "",
+  "doi": "10.24200/jonra.2026.2162.1277",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

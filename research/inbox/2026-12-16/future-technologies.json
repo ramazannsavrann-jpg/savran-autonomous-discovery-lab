@@ -1,0 +1,699 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Conkist/Conkist.GDK.AI",
+  "url": "https://github.com/Conkist/Conkist.GDK.AI",
+  "published": "2026-12-14",
+  "authors": [
+   "Conkist"
+  ],
+  "summary": "Embodied AI agents for Unity — on-device LLM inference, local RAG, lip-sync and voice (Conkist GDK) (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "ibaibing/tujia-llm",
+  "url": "https://github.com/ibaibing/tujia-llm",
+  "published": "2026-12-15",
+  "authors": [
+   "ibaibing"
+  ],
+  "summary": "Release hub for Tujia language models: LoRA adapters, 4-bit on-device models, inference scripts and evaluation protocol. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Desert-Ant-Labs/desert-ant-core",
+  "url": "https://github.com/Desert-Ant-Labs/desert-ant-core",
+  "published": "2026-12-15",
+  "authors": [
+   "Desert-Ant-Labs"
+  ],
+  "summary": "On-device AI SDKs for Apple, Android, Linux, Windows, and the web. Specialized models and local LLMs that run offline in Swift, Kotlin, and JavaScript on Ant Kernels, Core ML, WebGPU, and WebAssembly. (★479, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Weighted SWAP bounds and approximation algorithms for SU(d) Quantum Max-Cut",
+  "url": "https://zenodo.org/records/25260472",
+  "published": "2026-12-15",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "Weighted negative SWAP sums admit simple (d-1)-matching bounds in several regimes and a scaled bound on all graphs. Without assuming the unrestricted inequality, polynomial-time algorithms attain an expected ratio of 0.67355 for qutrits and deterministic ratios above 1/2 in every higher dimension. The preprint combines spectral and matching bounds with approximation algorithms. Two standalone Python programs check a unit-weight spectral census through seven vertices, the reduced blossom cases through eight sites and finite certificates for the stated approximation ratios. Edition 2.0 notes: Re-typeset to standard AMS journal (amsart) monochrome typography matching our unified preprint house standard. All mathematical results, proofs, and standalone verification scripts remain unchanged from Edition 1.0. Canonical research page and public repository and verification files . AI-assisted mathematical development, verification, and exposition; the author takes full responsibility for the published work.",
+  "doi": "10.5281/zenodo.25260472",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "量子地缘经济学(Quantum Geoeconomics)",
+  "url": "https://zenodo.org/records/25261450",
+  "published": "2026-12-16",
+  "authors": [
+   "Zhao, Huilin"
+  ],
+  "summary": "内容概要: 本书是量子经济学学派在地缘经济领域的体系化原创教材。针对地理决定论与霸权范式的失效,作者提 出从经典质点地缘观向量子场域地缘观的根本转向:以地缘空间波函数为数理基底,建立量子地缘公理与国家效用理论,将地缘博弈从零和静态纳什均衡推进到相干叠加的动态博弈,重新阐释边界作为相干概率膜、比较优势作为概率叠加态、贸易流作为地缘场概率振幅等命题,并覆盖产业链、能源、货币纠缠与系统性风险。 本书率先把算力、数据、模型确立为新一代地缘权力要素,重构全球治理,推演 2030 至 2070 年地缘场的长期演化路径。在这一框架下,大国博弈不再是给定实体间的零和争夺,而是观测权、相干性与共识在开放场域中的动态生成,传统地缘理论则作为退相干极限被保留。 全书二十四章,依次展开古典困局、世界观转向、体系建构逻辑与公理体系,进而深入地缘空间波函数、国家效用与偏好、动态博弈、边界理论、比较优势、贸易、产业链、区域一体化、能源、大宗商品与粮食、货币纠缠、跨境资本、新权力要素、系统性风险、战略干预、同盟制衡中立、全球治理、范式谱系对比、长期演化推演与研究纲领。理论严谨、原创性强、数理与案例并重。本书适合国际关系与世界经济研究者、外交与宏观决策部门、企业战略人员、金融机构及高校师生阅读,是理解未来全球格局、大国博弈与全球治理重构的基础著作,也为研判产业链安全、货币竞争与算力时代的权力转移提供了全新工具。",
+  "doi": "10.5281/zenodo.25261450",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 28,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "量子观测经济学(Quantum Measurement Economics)",
+  "url": "https://zenodo.org/records/25261150",
+  "published": "2026-12-16",
+  "authors": [
+   "Zhao, Huilin"
+  ],
+  "summary": "内容概要: 本书是学派第一部把观测提升为内生第一原生变量的原创教材。针对主流经济学假定主体是稳定决策者、把情景变化当作噪声的缺陷,作者提出观测不是行为的外部取景,而是偏好与判断生成的原生变量,观测者与装置内生于系统。本书以五条核心公理、两条派生公理为骨架,把&ldquo;情景&rdquo;严格定义为场所、时点、他人在场、信息到达、制度约束与预期参照六项条件成立的场合, 系统阐述叠加态、观测坍缩、观测者效应、情景边界、偏好不稳定、随机性与经济纠缠等机制,以情景博弈重构纳什博弈,把市场、价格、通胀通缩、泡沫、危机、政策与周期重述为可扰动的情景系统,并延伸至消费、投资与产业决策。在这一框架下,不存在脱离情景的固定偏好,所谓&ldquo;理性&rdquo;只是特定情景下的坍缩结果。 全书三十章,先立公理与新旧范式对比,再依次展开叠加态、坍缩原理、观测者效应、情景边界、偏好不稳定性、量子随机性、经济纠缠、群体情景坍缩、信息情景、预期情景、时空情景、情景博弈,以及市场、通胀通缩、泡沫、危机、政策、周期、微观决策、消费、投资、产业等应用,最后给出传统模型的量子情景修正方案与学科展望。所有命题都可落到情景条件上证伪,方法论上强调可检验、可复现,经典理论被保留为退相干极限。本书适合经济学研究者、分析师、政策制定者、企业与金融实务人员及高校师生阅读,是理解情景、观测与决策生成机理的开创性著作,也为市场研判、政策评估与行为分析提供了新的底层框架。",
+  "doi": "10.5281/zenodo.25261150",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 34,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "量子经济学通识课(Quantum Economics: A General Course)",
+  "url": "https://zenodo.org/records/25261030",
+  "published": "2026-12-16",
+  "authors": [
+   "Zhao, Huilin"
+  ],
+  "summary": "内容概要 :自亚当 &middot; 斯密以来,经济学便建立在牛顿机械论地基之上:人是精于计算的理性原子,资源是属性固定的稀缺存量,价格趋向均衡,市场自动出清。行为经济学粉碎了 &ldquo; 经济人 &rdquo; 神话,而 2008 年金融危机、平台经济、免费商品、资产泡沫与通胀 &mdash; 预期拉锯战,一再暴露古典框架解释力的限度;问题不在某条结论需要修补,而在整个世界观需要更新。本书是世界上第一部面向普通读者、以 量子思维系统重写经济学底层逻辑的通识著作,也是量子经济学教材系列中面向大众与入门读者的导读之卷。作者主张,量子力学为经济学贡献的不是时髦隐喻,而是一套严格处理多重共存可能性、参与生成的观察、先于实体的关系与大于部分之和的整体的思想结构:资源是等待认知激活的可能性概率云,稀缺是观察坍缩的结果;人性是理性与非理性的叠加态;决策是测量而非揭示;供需相互纠缠,价格相干振荡而非静止于均衡;货币是信任纠缠的价值载体,制度是经济系统的相干涌现。 全书由导论与六部分共四十二讲构成。第一部分完成从牛顿到量子的世界观跃迁;第二部分重释个体选择与成本;第三部分解剖供需价格的纠缠机制;第四部分考察货币、周期与市场网络;第五部分重建价值与福利理论;第六部分通向产权、政策与制度文明的涌现图景。每一讲先破后立,拆解一个古典迷思,再在量子框架内给出更有解释力的回答,辅以贯通古今中外的案例、思想实验、对照图表与延伸阅读。本书论述透彻、无需高深数学即可阅读,既可用作经济学、管理学、金融学及决策科学研究者与研究生的入门读物,也适合希望看透财富、市场与社会运行机理的普通读者、企业家与投资者,是通往量子经济学新世界的大众向导。",
+  "doi": "10.5281/zenodo.25261030",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 16,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Working files: bounds on a Fock-state population constant for Wigner-nonnegative states",
+  "url": "https://zenodo.org/records/25260971",
+  "published": "2026-12-16",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "Computational and analytic study of the maximal Fock-state population of single-mode quantum states with non-negative Wigner function. Files are restricted. Results will be made public after completion of independent verification. Author: Yi Yu, New York University. Computations and checks were carried out with AI assistance (Claude).",
+  "doi": "10.5281/zenodo.25260971",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "量子人工智能经济学(Quantum AI Economics)",
+  "url": "https://zenodo.org/records/25260965",
+  "published": "2026-12-16",
+  "authors": [
+   "Zhao, Huilin"
+  ],
+  "summary": "内容概要: 本书是系统阐释人工智能时代经济运行规律的量子经济学原创教材,直面智能技术引发的范式突变,揭示理性人、均衡与供需三大基石在AI时代的失效。作者指出, 当算法定价、毫秒级交易、零边际成本复制与预测者&mdash;定价者合一成为常态,建立在工业经济慢速演化之上的经典假设从根本上动摇。全书以算力、数据、模型、共识四维新底座为支撑,提出叠加态、纠缠、坍缩、共识因果、量子预期、算力非对称、量子稀缺等十大公理,构建市场波函数与AI不确定性原理等原创模型,进而重塑效用理论,建立以算力、模型、数据资本为核心的量子企业理论,分析人机混合博弈,把价格定义为共识波函数的坍缩态,破解AI增长悖论,提出智能通缩与共识通胀交织的理论。 全书二十四章,依次展开现代经济学的危机、从经典粒子观到量子智能观的转向、范式建构逻辑、核心公理与市场波函数,进而重建效用与消费者、智能企业、人机博弈、价格形成、经济增长、通胀通缩、就业与劳动价值、周期与危机,以及算力经济、数据资产、智能资本、量子预期资产定价、有效市场新假说、智能货币、系统性风险、宏观调控新范式、人机共生秩序、范式谱系对比与未来百年图景。本书思想前瞻、体系完整、数理与现实议题并重,把经典理论保留为退相干极限。它适合AI与数字经济从业者、平台企业、经济研究者、政策制定者及高校师生,是把握智能文明经济逻辑、研判算力与数据要素价值及人机关系的奠基之作。",
+  "doi": "10.5281/zenodo.25260965",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 48,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "量子高级微观经济学(Quantum Advanced Microeconomics)",
+  "url": "https://zenodo.org/records/25260910",
+  "published": "2026-12-16",
+  "authors": [
+   "Zhao, Huilin"
+  ],
+  "summary": "内容概要: 微观经济学研究个体如何选择、如何互动、市场如何协调。然而在长达一个半世纪的时间里,主流微观经济学把选择想象成对既定偏好的如实读取,把互动想象成独立策略的机械组合,把市场想象成原子化买家卖家的集会。阿莱悖论、埃尔斯伯格悖论、偏好反转、合取谬误与顺序效应等大量实验异象,反复冲击着这套图景;行为经济学虽以偏误清单修补了裂缝,却未能提供统一的、可形式化的替代逻辑。 本书主张从理性的公理基础处重建微观经济学:选择不是对既定偏好的读取,而是对叠加态的测量;互动不是独立策略的组合,而是策略的纠缠;市场不是独立个体的集会,而是相干态的自组织。从这三个转换出发,作者以量子概率的冯 &middot;诺依曼公理、密度矩阵表示定理、张量积博弈空间与算符不动点理论,重建需求、生产、博弈、一般均衡、福利、机制设计与契约理论的全部基础,让经典结论作为可对易、可因子化极限下的定理而非前提被重新导出。 全书自下而上展开为六篇、三十章。第一篇 &ldquo;量子理性&rdquo;从理性选择范式的危机出发,以非分配格与非交换偏好重建理性公理,给出密度矩阵表示偏好的严格定理;第二篇&ldquo;量子选择&rdquo;重建需求、不确定性、跨期与生产理论;第三篇&ldquo;量子互动&rdquo;发展张量积博弈、量子纳什均衡、相关均衡、重复博弈与演化博弈,是全书最具原创性的部分;第四篇&ldquo;量子交换与市场&rdquo;证明量子一般均衡的存在性与性质,把价格重新定义为去中心化测量的结果;第五篇&ldquo;量子福利与机制设计&rdquo;重建社会选择、福利度量、激励相容与契约理论;第六篇探讨量子计算、实验经济学、人工智能与学科未来。本书以公理彻底性、数学严谨性与经验可检验性为抱负,面向经济学及相关专业的研究生与博士研究生,也适用于对决策科学、博弈论与量子认知有兴趣的读者,是通往微观理论前沿的高阶著作。",
+  "doi": "10.5281/zenodo.25260910",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 21,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "量子人本经济学(Quantum Humanistic Economics)",
+  "url": "https://zenodo.org/records/25260837",
+  "published": "2026-12-16",
+  "authors": [
+   "Zhao, Huilin"
+  ],
+  "summary": "内容概要: 本书是量子经济学在人本方向上的体系化著作,以一场彻底的 &ldquo;本体革命&rdquo;为起点:万物皆表象,唯人是本源。作者依次提出本体、规律、存在与时间四重革命, 主张经济世界没有独立于人的物质定律,唯有内生于人心的量子规律;经济实在并非预先固定的实体,而是人心在观测与共识中生成的虚实;时间也不是机械因果的单向刻度,而由人的预期与行动塑造。在此基础上,本书以量子因果论、心智量子论与价值创世论为骨架,阐明因果并非定数而由观测塑造,行为并非偏差而本具量子结构,财富并无定值而由共识定夺;信息与价格在观测坍缩中生成,消费与投资本是同一决策的叠加两面,人力资本则是人的能力的量子积累。全书把人重新置于经济分析的原点,强调一切经济范畴&mdash;&mdash;价值、货币、资本、制度、周期、增长、分配与福利&mdash;&mdash;归根结底都是人的关系与信念的外化。 全书三十章,沿 &ldquo;立本&mdash;重构&mdash;致用&rdquo;的逻辑展开:在奠定本体论与心智论之后,依次重建博弈与合作、组织涌现、技术创新、产权制度、市场秩序、货币信念与货币锚、金融市场与危机、经济周期与增长、公共财政与政府、收入分配、信任与预期、人口与家庭、全球贸易、数字平台、量子计量与量子福利,终章回到不确定性、方法论与人类未来。每章先破后立,既与主流经济学对话,又明确量子框架的可检验推论,把经典理论保留为退相干极限。本书思想鲜明、结构完整、语言兼具锋芒与温度,适合经济学、管理学、社会学与哲学方向的研究生、教师、研究者,也可供政策制定者、企业管理者与关注人本议题的读者阅读,是理解&ldquo;以人为本&rdquo;的经济学新范式的系统著作。",
+  "doi": "10.5281/zenodo.25260837",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 133,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Weak additivity of coherent information for depolarizing channels in dimensions 2, 3 and 4",
+  "url": "https://zenodo.org/records/25260795",
+  "published": "2026-12-16",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "For depolarizing channels in dimensions 2, 3 and 4, the maximally mixed input maximizes coherent information at every block length up to total nonidentity Weyl error probabilities of at least 0.054303918779, 0.051524139572 and 0.051744696258, respectively. The unassisted quantum capacity equals the hashing rate throughout these intervals. The qubit proof uses an explicit rational certificate. In higher dimensions a spectral inequality yields a sharp constant for a quadratic comparison. The paper includes the complete certificate data and derives the endpoint comparisons with Mao and Fang, arXiv:2612.20522v1. Edition 2.0 notes: Re-typeset to standard AMS journal (amsart) monochrome typography matching our unified preprint house standard. All mathematical results, proofs, and standalone exact verification scripts remain unchanged from Edition 1.0. Canonical research page and public repository and verification files . AI-assisted mathematical development, verification, and exposition; the author takes full responsibility for the published work.",
+  "doi": "10.5281/zenodo.25260795",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Positive square energy, spectral asymmetry and the spectral clique bound",
+  "url": "https://zenodo.org/records/25261405",
+  "published": "2026-12-16",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "For every simple graph with m edges, the sum s^+(G) of squared positive adjacency eigenvalues satisfies s^+(G) &gt;= (2m/3)^(6/7), settling Zhang&#x27;s Conjecture 7.5. A weighted entrywise cube improves the asymptotic lower bound to (c_0 - o(1))(2m)^(6/7), where c_0 &gt; 1.9796. Affine polar graphs give an upper constant of 2 for the minimum. The maximum of s^-/s^+ over n-vertex graphs with an edge is (1/2 + o(1))n^(1/4). The paper gives stability conditions and adapts Hu&#x27;s construction to show that the least number k_* of positive eigenvalues sufficient to violate the spectral clique bound of Elphick, Linz and Wocjan is at most 735,587,265. The sharp ratio is asymptotic, with no error rate asserted. The rank bound follows from a finite probabilistic existence proof. The standalone verifier checks probability and residual bounds with outward rounding and exact fractions, constructs small strongly regular graphs and checks all labelled graphs with an edge on up to six vertices. Run python3 -I -B verify_spectral_bn.py on Linux with Python 3.10 or later. No third-party packages are required. Edition 2.0 notes: Re-typeset to standard AMS journal (amsart) monochrome typography mat",
+  "doi": "10.5281/zenodo.25261405",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3,
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Positive square energy beyond the unicyclic threshold",
+  "url": "https://zenodo.org/records/25261308",
+  "published": "2026-12-16",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "If a connected simple graph has n vertices and at least n + 1 edges, its positive square energy is strictly greater than n + 1/25. A connected graph containing a triangle has positive square energy strictly greater than n. The quantitative bound also holds for negative square energy under the edge hypothesis for triangle-free graphs. The proof combines a fixed spectral measure with pointwise elimination of pendant trees. This preprint proves strict forms of Conjectures 1.2 and 9.4 of Akbari, Kumar, Mohar, Pragada and Zhang (arXiv:2506.07264). The argument allows arbitrary tree attachments. The deposit includes the LaTeX source, PDF and a standalone Python verifier for algebraic estimates and finite graph tests. The analytic proof is given in the paper. Edition 2.0 notes: Re-typeset to standard AMS journal (amsart) monochrome typography matching our unified preprint house standard. All mathematical results, proofs, and standalone exact verification scripts remain unchanged from Edition 1.0. Canonical research page and public repository and verification files . AI-assisted mathematical development, verification, and exposition; the author takes full responsibility for the published w",
+  "doi": "10.5281/zenodo.25261308",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Phenotypic delimitation supports a new rupicolous species of Cattleya (Orchidaceae: Laeliinae) from the Diamantina Plateau, Minas Gerais, Brazil",
+  "url": "https://zenodo.org/records/25260790",
+  "published": "2026-05-06",
+  "authors": [
+   "Menezes, Euler Da Luz Fernandes",
+   "Viotti, Julia",
+   "Giordani, Samuel Cunha Oliveira",
+   "Pinheiro, Rodrigo Almeida",
+   "Machado, Evandro Luiz Mendonça",
+   "Neves, Danilo Rafael Mesquita"
+  ],
+  "summary": "Menezes, Euler Da Luz Fernandes, Viotti, Julia, Giordani, Samuel Cunha Oliveira, Pinheiro, Rodrigo Almeida, Machado, Evandro Luiz Mendonça, Neves, Danilo Rafael Mesquita (2026): Phenotypic delimitation supports a new rupicolous species of Cattleya (Orchidaceae: Laeliinae) from the Diamantina Plateau, Minas Gerais, Brazil. Phytotaxa 754 (3): 247-260, DOI: 10.11646/phytotaxa.754.3.1, URL: https://doi.org/10.11646/phytotaxa.754.3.1",
+  "doi": "10.11646/phytotaxa.754.3.1",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sesamum albidiflorum (Pedaliaceae), a new species from the savanna, Nigeria",
+  "url": "https://zenodo.org/records/25260506",
+  "published": "2026-05-07",
+  "authors": [
+   "Zhigila, Daniel A.",
+   "Abdul, Suleiman D.",
+   "Sawa, Fatima B.J."
+  ],
+  "summary": "Zhigila, Daniel A., Abdul, Suleiman D., Sawa, Fatima B.J. (2026): Sesamum albidiflorum (Pedaliaceae), a new species from the savanna, Nigeria. Phytotaxa 755 (1): 85-94, DOI: 10.11646/phytotaxa.755.1.5, URL: https://www.mendeley.com/catalogue/1205bfac-51cb-3a0f-b267-2d1cfd9845af/",
+  "doi": "10.11646/phytotaxa.755.1.5",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Morphology and multi-locus phylogeny reveal a new Rhamphoriopsis species from Guizhou Province, China",
+  "url": "https://zenodo.org/records/25260779",
+  "published": "2026-05-14",
+  "authors": [
+   "Liu, Xiang-Fu",
+   "Chen, Meng",
+   "Ye, Si-Ya",
+   "Zhao, Chang-Lin",
+   "Shen, Shan"
+  ],
+  "summary": "Liu, Xiang-Fu, Chen, Meng, Ye, Si-Ya, Zhao, Chang-Lin, Shen, Shan (2026): Morphology and multi-locus phylogeny reveal a new Rhamphoriopsis species from Guizhou Province, China. Phytotaxa 756 (2): 138-150, DOI: 10.11646/phytotaxa.756.2.3, URL: https://doi.org/10.11646/phytotaxa.756.2.3",
+  "doi": "10.11646/phytotaxa.756.2.3",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FIGURE 1 in Molecular reassessment of Pseudomurilentithecium species reveals Pseudomurilentitheciaceae fam. nov., in Pleosporales (Dothideomycetes, Ascomycota)",
+  "url": "https://zenodo.org/records/25260538",
+  "published": "2026-05-14",
+  "authors": [
+   "Mapook, Ausana",
+   "Huanraluek, Naruemon",
+   "Camporesi, Erio",
+   "Hyde, Kevin D."
+  ],
+  "summary": "FIGURE 1. Phylogram generated from maximum likelihood analysis based on combined dataset of LSU, ITS, SSU, tef1-α, and rpb2 sequence data. Bootstrap support values for ML equal to or greater than 65% and Bayesian posterior probabilities (BYPP) equal to or greater than 0.90 are given near the nodes. Newly generated sequences are in red bold and type species are in black bold. Capnodium coffeae (CBS 147.52) is used as outgroup taxon.",
+  "doi": "10.5281/zenodo.25260538",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "image",
+   "downloads": 0,
+   "license": "notspecified"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Molecular reassessment of Pseudomurilentithecium species reveals Pseudomurilentitheciaceae fam. nov., in Pleosporales (Dothideomycetes, Ascomycota)",
+  "url": "https://zenodo.org/records/25260534",
+  "published": "2026-05-14",
+  "authors": [
+   "Mapook, Ausana",
+   "Huanraluek, Naruemon",
+   "Camporesi, Erio",
+   "Hyde, Kevin D."
+  ],
+  "summary": "Mapook, Ausana, Huanraluek, Naruemon, Camporesi, Erio, Hyde, Kevin D. (2026): Molecular reassessment of Pseudomurilentithecium species reveals Pseudomurilentitheciaceae fam. nov., in Pleosporales (Dothideomycetes, Ascomycota). Phytotaxa 756 (2): 151-161, DOI: 10.11646/phytotaxa.756.2.4, URL: https://doi.org/10.11646/phytotaxa.756.2.4",
+  "doi": "10.11646/phytotaxa.756.2.4",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Morpho-phylogenetic characterisation of Hypoxylon kaiyangense: a novel species from the phosphogypsum habitats from Kaiyang, Guizhou, China",
+  "url": "https://zenodo.org/records/25261558",
+  "published": "2026-05-29",
+  "authors": [
+   "Liu, Hanyan",
+   "Li, Junfu",
+   "Wang, Longbo",
+   "Di, Xiaoman",
+   "Hu, Yu",
+   "Kou, Mingyang",
+   "Peng, Yongsheng",
+   "Zuo, Dingjun",
+   "Li, Wangjun",
+   "Yan, Kai"
+  ],
+  "summary": "Liu, Hanyan, Li, Junfu, Wang, Longbo, Di, Xiaoman, Hu, Yu, Kou, Mingyang, Peng, Yongsheng, Zuo, Dingjun, Li, Wangjun, Yan, Kai, Jeewon, Rajesh (2026): Morpho-phylogenetic characterisation of Hypoxylon kaiyangense: a novel species from the phosphogypsum habitats from Kaiyang, Guizhou, China. Phytotaxa 759 (3): 201-221, DOI: 10.11646/phytotaxa.759.3.1, URL: https://doi.org/10.11646/phytotaxa.759.3.1",
+  "doi": "10.11646/phytotaxa.759.3.1",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FIGURE 5 in Taxonomic reassessment of Hypericum austroyunnanicum (Hypericaceae) supports its synonymy with H. wightianum",
+  "url": "https://zenodo.org/records/25261251",
+  "published": "2026-06-30",
+  "authors": [
+   "Bai, Rui-Zhu",
+   "Yu, Jia-Xin",
+   "Xiang, Chun-Lei"
+  ],
+  "summary": "FIGURE 5. Maximum likelihood phylogenetic tree of Hypericum inferred from the nrDNA dataset (BS ≥ 50% are shown above the branches).",
+  "doi": "10.5281/zenodo.25261251",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "image",
+   "downloads": 0,
+   "license": "notspecified"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FIGURE 4 in Taxonomic reassessment of Hypericum austroyunnanicum (Hypericaceae) supports its synonymy with H. wightianum",
+  "url": "https://zenodo.org/records/25261247",
+  "published": "2026-06-30",
+  "authors": [
+   "Bai, Rui-Zhu",
+   "Yu, Jia-Xin",
+   "Xiang, Chun-Lei"
+  ],
+  "summary": "FIGURE 4. Maximum likelihood phylogenetic tree of Hypericum inferred from the CDS dataset (BS ≥ 50% are shown above the branches).",
+  "doi": "10.5281/zenodo.25261247",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "image",
+   "downloads": 0,
+   "license": "notspecified"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "On the non-homologous nature of the 'cavum' in Achnanthidiaceae (Bacillariophyta) as illustrated by Xenobennettella moai sp. nov., a marine benthic diatom from Easter Island (Rapa Nui, South Pacific)",
+  "url": "https://zenodo.org/records/25253144",
+  "published": "2026-08-14",
+  "authors": [
+   "Riaux-Gobin, Catherine",
+   "Jordan, Richard W.",
+   "Delrieu-Trottin, Erwan",
+   "Williams, David",
+   "Burns, Ludovic",
+   "Valenzuela, Tomás Standen"
+  ],
+  "summary": "Riaux-Gobin, Catherine, Jordan, Richard W., Delrieu-Trottin, Erwan, Williams, David, Burns, Ludovic, Valenzuela, Tomás Standen (2026): On the non-homologous nature of the 'cavum' in Achnanthidiaceae (Bacillariophyta) as illustrated by Xenobennettella moai sp. nov., a marine benthic diatom from Easter Island (Rapa Nui, South Pacific). Phytotaxa 770 (1): 1-19, DOI: 10.11646/phytotaxa.770.1.1, URL: https://doi.org/10.11646/phytotaxa.770.1.1",
+  "doi": "10.11646/phytotaxa.770.1.1",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dwell-aware GHZ memory compression and memory-preparation-conditioned Bell phase metrology on a superconducting processor",
+  "url": "https://zenodo.org/records/25259815",
+  "published": "2026-12-15",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "AI-assisted research directed, audited, and supervised by Robert Kadlec (Masaryk University, Brno, Czech Republic; ORCID: 0009-0003-9245-8130; executed with Antigravity/Gemini and subjected to independent multi-round pre-submission adversarial cross-reviews and ZERO-P0 sign-offs using OpenAI ChatGPT 6 Pro and Anthropic Claude Fable 5.2 Extra). The author assumes full scholarly responsibility for the content of this preprint. Dual-licensed release bundle: manuscript and documentation under CC BY 4.0; companion scripts and raw lossless archives under Apache-2.0. Human journal peer review has not yet been performed on this preprint. Reports unmitigated gate-level benchmarks across 33 measurement-protocol jobs (540,672 raw shots) plus 3 separate readout-calibration jobs (49,152 shots; 36 unique jobs, 589,824 total shots) on physical QuTech Tuna-9 (backend_type_id=6): dwell-aware compression of a known GHZ memory target onto anchor q6 under symmetric two-pulse XX echoes alongside a four-CNOT bridge router across shared wire q2 (positive paired witness contrasts in 20/20 time-interleaved single-basis jobs; equal-job-weighted five-context GHZ fidelity gains of +7.79 pp at 1.24 us [explora",
+  "doi": "10.5281/zenodo.25259815",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "ai-saasavran": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reset-amortized IQP sampling and DQC1 trace estimation on a superconducting processor with gate-level access",
+  "url": "https://zenodo.org/records/25259742",
+  "published": "2026-12-15",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "AI-assisted research directed, audited, and supervised by Robert Kadlec (Masaryk University, Brno, Czech Republic; ORCID: 0009-0003-9245-8130; executed with Antigravity/Gemini and subjected to independent multi-round pre-submission adversarial cross-reviews and ZERO-P0 sign-offs using OpenAI ChatGPT 6 Pro and Anthropic Claude Fable 5.2 Extra). The author assumes full scholarly responsibility for the content of this preprint. Dual-licensed release bundle: manuscript and documentation under CC BY 4.0; companion scripts and raw lossless archives under Apache-2.0. Human journal peer review has not yet been performed on this preprint. Demonstrates classical frame-tracked within-shot reset-free execution for two diagonal non-Clifford primitives on physical QuTech Tuna-9 (backend_type_id=6, 7 lossless SHA-256 archives, 65 jobs, 1,064,960 physical shots): single-job Block A0 screening (rejecting a 4.08% q4-&gt;q2 excitation-transfer signature on {4,2,5}, 3.74 pp residual; selecting {4,6,8} at 0.42 pp residual), five-step Echo-IQP (theta=55 deg) achieving 4.54x higher QPU sampling rate (4.53x wall-clock, VIF_L2=0.9985) and 3.15x lower mitigated production variance coefficient per QPU-second",
+  "doi": "10.5281/zenodo.25259742",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "ai-saasavran": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Operational costs and short-term outcomes of mechanical control of Acacia longifolia in a protected coastal dune system: two case studies from Argentina",
+  "url": "https://zenodo.org/records/25260335",
+  "published": "2026-12-15",
+  "authors": [
+   "Tettamanti, Germán",
+   "Fortunato, Damián Marcelo",
+   "Vera, David Gustavo",
+   "De los Santos, Facundo Leonel",
+   "Rolón, Melisa Celia Jazmín",
+   "Calvo, Rodrigo",
+   "Álvarez, Tomás",
+   "Harkes, Micaela",
+   "Latorre, Catalina",
+   "Di Salvo, Magdalena"
+  ],
+  "summary": "This dataset supports the manuscript \"Operational costs and short-term outcomes of mechanical control of Acacia longifolia in a protected coastal dune system: two case studies from Argentina\". It has two files. Supplementary_material_S1.xlsx Case 1 (dense stand, 0.54 ha). Daily records for six campaigns of ground-level chainsaw cutting (September 2023 to July 2025), covering 28 field days. For each day it lists the number of people, effective working hours, refills of fuel mixture (0.47 L tank) and of chain oil (0.2 L tank), and the volumes derived from them, plus field notes. Two of the 28 days were lost to rain and are recorded with zero people and zero hours, so work was done on 26 days. Totals are 235 person-days, 602.25 effective person-hours, 57.1 L of fuel mixture and 24.3 L of chain oil. Case 2 (scattered individuals). Cutting time (min) and canopy perimeter for each of 61 plants cut by two operators in April 2026. Perimeter was measured in paces by a single observer and converted to metres using that observer's mean pace length on the dune terrain (0.8 m). Both values are given. Cutting time was measured with a stopwatch. Supplementary_material_S2.xlsx Methods. On 10 April",
+  "doi": "10.5281/zenodo.25260335",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 15,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Finite-size gap thresholds for frustration-free spin chains and the sharp five-site criterion",
+  "url": "https://zenodo.org/records/25261373",
+  "published": "2026-12-16",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "For a cyclic sum of orthogonal projections commuting at distances of at least two, a common gap of at least 5.964/[n(n+1)] on all open patches of n &gt;= 4 sites gives a uniform positive periodic gap on rings of at least 2n sites. For k = n - 1 &gt;= 58 the guaranteed gap is only 10^(-5)/k^2, establishing positivity in the thermodynamic limit for fixed k. At four and five sites the best uniform bound from a patch gap lower bound g in [0,1] is max{0, 1 - (1-g)/cos(pi/n)}. In particular the sharp five-site threshold is (3 - sqrt(5))/4. The proof uses polynomial Gram matrices, a third moment estimate and averages of shifted support projections. The paper compares the thresholds with those of Gosset and Mozgunov, Hughes and the public Foundation-0 calculation. The standard-library verifier checks exact polynomial certificates, 53 intermediate thresholds, the long-patch estimates and matrix inequalities on invariant sectors of noncommuting 12-site qubit and qutrit rings. Run python3 -I -B verify_mathphys.py on Linux with Python 3.9 or later. Edition 2.0 notes: Re-typeset to standard AMS journal (amsart) monochrome typography matching our unified preprint house standard. All mathematical",
+  "doi": "10.5281/zenodo.25261373",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ASAP CRN Cloud PMDBS Multi-Ome Seq Collection",
+  "url": "https://zenodo.org/records/24815072",
+  "published": "2026-12-16",
+  "authors": [
+   "ASAP CRN"
+  ],
+  "summary": "The ASAP CRN Cloud is pleased to present the PMDBS Single Cell Multiome Seq Collection as part of the v6.0.0 ASAP CRN Cloud Release . &nbsp; There is currently a single Multiome Seq dataset from Team Voet, but additional Multiome Seq contributions are expected to be released in the near future.&nbsp; Stay tuned! The raw scATACseq data has been processed and harmonized to create a harmonized database of chromatin accessibility data.&nbsp; The platformed data is summarized below as Raw Data, Curated Data, and QC Summaries below.&nbsp; Code, explanations, and schematics for processing the platformed data can be found at the ASAP-CRN sc-atacseq-wf repo. Collection details Sc Multiome seq Workflow Release - v1.0.0 Release date: &nbsp;2026-10-30 GitHub release link Pipeline version: v1.0.0 Cellranger Arc: v1.0.0 [Cellranger version?] Cellbender v1.0.0 RNA demux counts v1.0.0 RNA demux adata v1.0.0 ATAC demux fragments v1.0.0 ATAC demux adata v1.0.0 RNA counts to adata v1.0.0 ATAC counts to adata v1.0.0 Cohort analysis v1.0.0 sc RNA-seq cohort analysis v5.0.0 sc ATAC-seq cohort analysis pre-release of v1.1.0 Collection Datasets list voet-pmdbs-sn-multimodal, DOI: 10.5281/zenodo.18988753 C",
+  "doi": "10.5281/zenodo.24815072",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Einstein Field Theory of Electromagnetic Unification – EM Sol Mapping for Calibration Testing 2",
+  "url": "https://zenodo.org/records/25260106",
+  "published": "2026-12-16",
+  "authors": [
+   "Gheuens, Jacqueline"
+  ],
+  "summary": "This record provides the empirical calibration, falsification ledger, and reproducible Google Colab verification suite for Model 234.2 (v9.4) under Gheuens Causal Field Information Theory of Interaction Geometry (GCFIT), extending Model 234: Einstein Field Theory of Electromagnetic Unification (v9.4) (DOI: 10.5281/zenodo.24141174; Master Repository DOI: 10.5281/zenodo.20120451) and Supplement 234.1 (DOI: 10.5281/zenodo.25168578 / post-test DOI: 10.5281/zenodo.25173204) from photospheric-coronal emergence across 1 AU heliospheric solar-wind propagation and magnetopause coupling. Premise: Classical space-weather physics models the interplanetary magnetic field (IMF), solar-wind plasma, and terrestrial ring-current storms as separate fluids on a passive Euclidean stage. Model 234.2 (v9.4) maps 1 AU heliospheric-to-magnetospheric coupling onto a single 10D pseudo-Riemannian statistical informational product manifold [ M_234 = Product_Space( M_microscopic, M_macroscopic ) ] (D_234 = [ 10 ], D_boundary = [ 9 ]). Evaluated against 8,760 hourly telemetry records from NASA GSFC SPDF OMNI2_2025.DAT (omni2.text 55-word schema; 63,615 '9'-fill sentinels masked, 0 remaining) under zero artifici",
+  "doi": "10.5281/zenodo.25260106",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "zenodo-freetoread-1.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Corpus, institutional data and model sensitivity dataset for the book Gobernanza feminicida (v0.1)",
+  "url": "https://zenodo.org/records/25260323",
+  "published": "2026-12-16",
+  "authors": [
+   "Molina González, María del Rosario",
+   "García Lirios, Cruz"
+  ],
+  "summary": "Dataset for the documentary book manuscript v0.1 &laquo;Gobernanza feminicida. Bio&eacute;tica, justicia epist&eacute;mica y pol&iacute;ticas p&uacute;blicas frente a la violencia contra las mujeres en M&eacute;xico y Am&eacute;rica Latina&raquo; by Mar&iacute;a del Rosario Molina Gonz&aacute;lez, edited by UAP-H and CEPS (Centro de Estudios Pol&iacute;ticos y Sociales), ISBN 970-945-16-2-X, with prologue by Juan Guillermo Mansilla Sep&uacute;lveda. No new human participants. The package contains a pilot systematic-review corpus harvested 2026-12-15 from Europe PMC and DOAJ (243 unique records, 119 narrow core; Crossref returned HTTP 429 and SciELO HTTP 403), a content-analysis matrix with codebook (one declared bilingual dictionary of 12 categories), a semantic network scheme, 15 verifiable institutional indicators (SESNSP, INEGI ENDIREH, CONAVIM, INMUJERES, CEPAL, UN Women/UNODC) with an 8-row contrast, a 40-item documentary instrument (8 constructs), a sensitivity simulation with 1,000 synthetic agents (simulation only; synthetic agents are not people, not a sample and do not validate any instrument), a NetLogo-type automaton replica simulation in Python with governance scenario",
+  "doi": "10.5281/zenodo.25260323",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

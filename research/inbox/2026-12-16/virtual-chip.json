@@ -1,0 +1,566 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Remote Procedure Call Accelerator Scheduling for Hyperscale Workloads",
+  "url": "https://arxiv.org/abs/2612.20499v1",
+  "published": "2026-12-13",
+  "authors": [
+   "Abraham Gonzalez",
+   "Junsun Choi",
+   "Sagar Karandikar",
+   "Jichuan Chang",
+   "Yakun Sophia Shao",
+   "Parthasarathy Ranganathan",
+   "Borivoje Nikolić",
+   "Krste Asanović"
+  ],
+  "summary": "The remote procedure call (RPC) is a key inter-process communication mechanism in modern microservice-based hyperscale applications. At many hyperscale providers, the \"RPC tax\" of processing calls is growing faster than compute, driving the adoption of bespoke silicon to optimize RPCs. As contention for such hardware is expected to increase, new scheduling techniques for better hardware utilization are required, including online preemptive scheduling of payloads across CPUs and accelerators. To address this problem, we use extensive profiling information to optimize the scheduling of RPC payloads across CPUs and RPC accelerators under high accelerator contention. We describe and implement novel work-stealing scheduling policies that move payloads from a CPU to an accelerator, potentially redoing work to improve end-to-end latencies. To assess these methods, we built HyperRPCBench, an open-source stress-testing benchmark suite representative of RPC traffic at Google. Using its payloads on both a modern Xeon-based server and accelerators implemented and tested with an open-source RISC-V system, we conduct a design space exploration of accelerator scheduling strategies using an accele",
+  "doi": null,
+  "arxiv_id": "2612.20499v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "virtual-chip": 5
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication data for: How Reanalysis Temperature Choice Affects Hourly Electricity Demand Models in the United States",
+  "url": "https://zenodo.org/records/24982859",
+  "published": "2026-12-08",
+  "authors": [
+   "ZHANG, SISI"
+  ],
+  "summary": "Input data for the replication package of \"How Reanalysis Temperature Choice Affects Hourly Electricity Demand Models in the United States\" (Sisi Zhang, University of Hawaiʻi at Mānoa). Code: https://github.com/Sisihawaii/reanalysis-temperature-demand The zip holds the balancing-authority (BA) level inputs for 31 U.S. regions: hourly electricity demand (cleaned EIA-930 data) and population-weighted temperature and degree hours from ERA5-Land, NARR and MERRA-2 for 2016&ndash;2018, the ERA5 series used as a benchmark, the 2019&ndash;2020 inputs of the out-of-period validation, the BA-level intermediate of the warming analysis, BA polygons, a population grid and an elevation crop. Unzip it into the repository's data/ folder. MANIFEST_sha256.txt in the zip gives a SHA-256 checksum for each data file, and README.md (also outside the zip) documents the layout, sources and licences of every file. Licence: CC BY 4.0. Third-party sources and their terms are listed in README.md under \"Licences and attribution\". ERA5-Land: doi:10.24381/cds.e2161bac; ERA5: doi:10.24381/cds.adbb2d47. Contains modified Copernicus Climate Change Service information 2026. Neither the European Commission nor ECMWF ",
+  "doi": "10.5281/zenodo.24982859",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 3
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Eisenstein Norm Fibers and Constant-Free Straight-Line Programs with Many Integer Roots",
+  "url": "https://zenodo.org/records/25177697",
+  "published": "2026-12-15",
+  "authors": [
+   "Guillot, B.J."
+  ],
+  "summary": "The Shub&ndash;Smale &tau;-conjecture asks whether the number of distinct integer roots z(f) of a non-zero polynomial f &isin; ℤ[x] is polynomially bounded in its constant-free straight-line program (SLP) complexity &tau;(f). While division-free fast multipoint evaluation yields superlinear asymptotic lower bounds on z_max(G) (z_max(G) = &Omega;̃(G&sup2;)), an illustrative Karatsuba cost model suggests substantial finite-budget overhead at G &le; 1024, motivating explicit constructions with transparent gate accounting. Using canonical Eisenstein norm representations a = u&sup2; + uv + v&sup2; (u &gt; v &gt; 0, w = u + v), we pack six distinct integer roots into degree-6 Eisenstein norm fibers F_{a,Y}(x) = x&sup2;(x&sup2; &minus; a)&sup2; &minus; Y&sup2; = (x&sup2; &minus; u&sup2;)(x&sup2; &minus; v&sup2;)(x&sup2; &minus; w&sup2;) with single-variable constant synthesis Y = v(a &minus; v&sup2;), odd-part collision filtering, and a shared constant-DAG heuristic. Monic constant-scaling (3M + 4 gates/level; family envelope 2.0 roots/gate) achieves 155 certified roots in 128 gates (1.2109 r/G) and 1,669 roots in 1,024 gates (1.6299 r/G). Shifting scaling onto the variable via non-monic ",
+  "doi": "10.5281/zenodo.25177697",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FIGURE 1. RAxML tree inferred from a in Laburnicola haloxyloni sp. nov., a new endophytic species isolated from roots of Haloxylon persicum in Iran",
+  "url": "https://zenodo.org/records/25260217",
+  "published": "2026-05-05",
+  "authors": [
+   "Mehrabi, Mehdi"
+  ],
+  "summary": "FIGURE 1. RAxML tree inferred from a combined ITS, LSU and SSU dataset. Bootstrap support values for ML ≥ 50% and Bayesian posterior probabilities for BI ≥ 0.90 are shown as ML/ BI above or below the nodes. Newly described taxa are shown in red typeface. The scale bar shows the expected number of changes per site. The tree is rooted with Stemphylium botryosum and S. herbarum (Pleosporaceae). (T), ex-type strain; (ET), ex-epitype strain; (NT), ex-neotype strain.",
+  "doi": "10.5281/zenodo.25260217",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "image",
+   "downloads": 0,
+   "license": "notspecified"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FIGURE 1. A in A new shrubby species of Euphorbia sect. Scatorhizae (E. subg. Chamaesyce; Euphorbiaceae) from southeastern Ethiopia",
+  "url": "https://zenodo.org/records/25259832",
+  "published": "2026-05-20",
+  "authors": [
+   "Zinabu, Dejene",
+   "Ratsiferanarivo, Ranto Tiana",
+   "Qiu, Xiang-Dong",
+   "Eshetu, Girma",
+   "Wondafrash, Melaku",
+   "Wang, Sheng-Wei",
+   "Wei, Neng",
+   "Wang, Qing-Feng"
+  ],
+  "summary": "FIGURE 1. A. The maximum likelihood (ML) tree based on the ITS dataset of Euphorbia, which shows the phylogenetic placement of E. leleensis. The bootstrap values and posterior probability values are indicated below the branches. The new Euphorbia species is highlighted in red. B. The same tree as A showing branch lengths proportional to nucleotide substitutions per site.",
+  "doi": "10.5281/zenodo.25259832",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "image",
+   "downloads": 0,
+   "license": "notspecified"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FIGURE 2 in Two new species of Trichoderma from (Hypocreaceae, Hypocreales) Jilin Province, China",
+  "url": "https://zenodo.org/records/25259941",
+  "published": "2026-07-01",
+  "authors": [
+   "Wang, Yu",
+   "Bau, Tolgor"
+  ],
+  "summary": "FIGURE 2. Phylogeny of Psychrophila clade by ML analysis based on the rpb2 + tef1-α dataset. Branches are labeled with Bayesian posterior probabilities ≥ 0.9 and maximum likelihood bootstrap ≥ 90%, respectively. Sequences generated in this study are highlighted in red, and type sequences are labeled with a \"T\".",
+  "doi": "10.5281/zenodo.25259941",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "image",
+   "downloads": 0,
+   "license": "notspecified"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FIGURE 1 in Two new species of Trichoderma from (Hypocreaceae, Hypocreales) Jilin Province, China",
+  "url": "https://zenodo.org/records/25259939",
+  "published": "2026-07-01",
+  "authors": [
+   "Wang, Yu",
+   "Bau, Tolgor"
+  ],
+  "summary": "FIGURE 1. Phylogeny of Polysporum clade by ML analysis based on the rpb2 + tef1-α dataset. Branches are labeled with Bayesian posterior probabilities ≥ 0.9 and maximum-likelihood bootstrap values≥ 90%, respectively. Sequences generated in this study are highlighted in red, and type sequences are labeled with a \"T\".",
+  "doi": "10.5281/zenodo.25259939",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "image",
+   "downloads": 0,
+   "license": "notspecified"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Molecular phylogeny and morphology reveal a new wood-inhabiting fungal species in Crustodontia (Meruliaceae, Polyporales) from China",
+  "url": "https://zenodo.org/records/25260325",
+  "published": "2026-07-14",
+  "authors": [
+   "Li, Quan",
+   "Fang, Zeyu",
+   "Yang, Jiafeng",
+   "Zhou, Hongmin"
+  ],
+  "summary": "Li, Quan, Fang, Zeyu, Yang, Jiafeng, Zhou, Hongmin (2026): Molecular phylogeny and morphology reveal a new wood-inhabiting fungal species in Crustodontia (Meruliaceae, Polyporales) from China. Phytotaxa 766 (3): 230-240, DOI: 10.11646/phytotaxa.766.3.2, URL: https://doi.org/10.11646/phytotaxa.766.3.2",
+  "doi": "10.11646/phytotaxa.766.3.2",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FIGURE 2 in Four new species of Hygrocybe sect. Pseudofirmae (Hygrocybaceae, Agaricales) from the Cristalino basin in the Southern Brazilian Amazon",
+  "url": "https://zenodo.org/records/25259888",
+  "published": "2026-08-11",
+  "authors": [
+   "Cardoso, Juli Simon",
+   "Lodge, D. Jean",
+   "Moncalvo, Jean-Marc",
+   "Margaritescu, Simona",
+   "Neves, Maria Alice",
+   "Oliveira, Jadson J. S."
+  ],
+  "summary": "FIGURE 2. ML phylogenetic trees of the ITS Dataset 2 composed of the sect. Pseudofirmae clade. Branches in black bold are those with pp ≥ 0.97 and bootstrap ≥ 80 %, branches in grey bold are those with pp 0.95–0.97 and bootstrap 70–80%.",
+  "doi": "10.5281/zenodo.25259888",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "image",
+   "downloads": 0,
+   "license": "notspecified"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FIGURE 1 in Four new species of Hygrocybe sect. Pseudofirmae (Hygrocybaceae, Agaricales) from the Cristalino basin in the Southern Brazilian Amazon",
+  "url": "https://zenodo.org/records/25259886",
+  "published": "2026-08-11",
+  "authors": [
+   "Cardoso, Juli Simon",
+   "Lodge, D. Jean",
+   "Moncalvo, Jean-Marc",
+   "Margaritescu, Simona",
+   "Neves, Maria Alice",
+   "Oliveira, Jadson J. S."
+  ],
+  "summary": "FIGURE 1. ML phylogenetic tree of concatenated ITS and LSU Dataset 1. Branches in black bold are those with pp ≥ 0.97 and bootstrap ≥ 80 %, branches in grey bold are those with pp 0.95–0.97 and bootstrap 70–80%.",
+  "doi": "10.5281/zenodo.25259886",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "image",
+   "downloads": 0,
+   "license": "notspecified"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ArTCGAfact",
+  "url": "https://zenodo.org/records/25060474",
+  "published": "2026-12-10",
+  "authors": [
+   "dos Santos Marques, João Pedro",
+   "Vieira, Ana Beatriz",
+   "Oliveira, Arlindo"
+  ],
+  "summary": "Dataset Overview This dataset contains paired histopathology image tiles and pixel-level artifact segmentation masks derived from Whole Slide Images (WSIs) in The Cancer Genome Atlas (TCGA), covering the ACC (Adrenocortical Carcinoma), BLCA (Bladder Urothelial Carcinoma), and CESC (Cervical Squamous Cell Carcinoma and Endocervical Adenocarcinoma) cohorts. Image Tiles: Extracted at 1000 &times; 1000 pixels and downsampled to 10&times; magnification (approx. 1.0 &micro;m/pixel). Segmentation Masks: Initial artifact masks were generated using GrandQC (Weng et al., 2024) and subsequently manually reviewed, corrected, and refined by the authors to improve boundary accuracy and artifact labeling.&nbsp; Classes (7): Tissue, Background, Folds, Dark spot, Out of Focus, Bubble (and edge), pen marker. Licensing &amp; Attribution This dataset is distributed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) license, in compliance with the ShareAlike terms of the upstream GrandQC masks, and is intended strictly for non-commercial academic and research purposes. Image Tiles (TCGA): Source WSIs were obtained from the NCI Genomic Data Commons (GDC) ",
+  "doi": "10.5281/zenodo.25060474",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Direct long-read RNA sequencing uncovers functional variation affecting transcript production and RNA modifications.",
+  "url": "https://zenodo.org/records/25071315",
+  "published": "2026-12-10",
+  "authors": [
+   "Réal, Aline",
+   "Viñuela, Ana"
+  ],
+  "summary": "The production of multiple transcripts per gene is a process regulated by inherited genetic variants and epitranscriptomic modifications and plays a prominent role in modulating complex traits and diseases. To simultaneously characterize the effect of genetic variants on transcript abundance and N6-methyladenosine (m⁶A) modifications, we produced direct, long-read native poly(A) RNA-seq data for 60 genetically different lymphoblastoid cell lines (LCLs) from the 1000 Genomes/Geuvadis project. We identified a high diversity of both annotated (40.2%) and unannotated (59.8%) transcripts, with only a small proportion expressed across individuals (35% and 18.4%, respectively). In a genome-wide genetic analysis on transcripts, we identified 87 trQTLs (transcript quantitative trait loci), of which 55 were not detected as eQTLs using a larger published short-read RNAseq dataset (317 samples). A population wide characterization of m⁶A methylation DRACH motifs (canonical m⁶A consensus sequence) identified an average of 4.05 m⁶A modifications on 4,325 genes. Genetic association analysis of highly variable modifications from 1,272 genes identified m⁶A modification quantitative trait loci (m⁶A-Q",
+  "doi": "10.5281/zenodo.25071315",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 3426,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "When Does Spiking Computation Save Energy? A Comparison Ladder from MLPs to Transformers",
+  "url": "https://zenodo.org/records/25254901",
+  "published": "2026-12-15",
+  "authors": [
+   "Bose, Joy"
+  ],
+  "summary": "Does spiking computation use less energy than a functionally matched conventional implementation, and does the answer change with the architecture? A dense floating-point baseline cannot settle this, because a conventional network can also use fewer bits, skip zeros, shrink to the size its task needs and pass on only what has changed. We therefore test the apparent spiking advantage with a comparison ladder, which gives the conventional side these savings at matched quality, and a break-even condition, w&rho; &lt; 1, where w compares the amount of work and &rho; the energy of each operation. On a recurrent network for text, a spiking version performed a third of the operations of a conventional network of the same width, but 1.7 times those of the smallest 8-bit network at least as accurate, and was slower than it. Across multilayer perceptrons and convolutional and recurrent networks, no run-time advantage held against every baseline we timed. Two run-time leads survived at equal accuracy, in trained spiking convolutional networks without vector instructions and in one recurrent pair under a strict reading. Against unpruned conventional networks, modelled chip energy favours some ",
+  "doi": "10.5281/zenodo.25254901",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 38,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "khanlab/SPIMprep: spimprep-core 0.1.1",
+  "url": "https://zenodo.org/records/25251469",
+  "published": "2026-12-15",
+  "authors": [
+   "Ali Khan",
+   "Arshya Pooladi-Darvish",
+   "Ben Gros",
+   "Dhananjhay Bansal"
+  ],
+  "summary": "Changes spimprep_core: read the source TIFFs in place on local storage, no raw.zarr copy (import.mode, #119) @akhanf (#127) spimprep_core: register during the import (import.overlap, S3) (#118) @akhanf (#125) spimprep_core: fusion decodes each input chunk ~1.14x instead of 2.8x (#116, re-land of #122) @akhanf (#124) spimprep_core: tile gains decode each chunk once (#117) @akhanf (#121) spimprep_core: read benchmark and per-step read accounting @akhanf (#113) spimprep_core: faster reads before registration (background check, stack opening, registration pairs) @akhanf (#112) spimprep_core: apply flatfield and tile gains on the GPU in the translation fuser @akhanf (#110) spimprep_core: spimprep serve update endpoint, browser docs, site end-to-end test @akhanf (#108) spimprep_core: spimprep serve runs: queue, events, cancel, QC @akhanf (#107) spimprep_core: spimprep serve helper: server, security, config, files, check @akhanf (#106) spimprep_core: structured progress events ( --events FILE ) @akhanf (#105) spimprep_core: API for a local helper ( spimprep serve ) + browser spike @akhanf (#99) spimprep_core: spimprep update and a daily new-release notice @akhanf (#96) spimprep_core: appl",
+  "doi": "10.5281/zenodo.25251469",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 24,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Secreted tryptophan metabolites mediate reductive iron acquisition by Rhodanobacter in a heavy metal contaminated aquifer",
+  "url": "https://zenodo.org/records/25254441",
+  "published": "2026-12-15",
+  "authors": [
+   "Hung, Allison",
+   "Kazakov, Alexey",
+   "Kosina, Suzanne",
+   "Hernandez, Chelsea",
+   "Northen, Trent",
+   "Arkin, Adam"
+  ],
+  "summary": "Supplementary dataset to accompany the preprint entitled \"Secreted tryptophan metabolites mediate reductive iron acquisition by Rhodanobacter in a heavy metal contaminated aquifer\"",
+  "doi": "10.5281/zenodo.25254441",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Qualitative data supporting \"Caring, Attending, and Accompanying: Experiences and Challenges in the Care of Children with Autism Spectrum Disorder from the Perspective of Caregivers, Health Personnel, and Community Leaders in Peru\"",
+  "url": "https://zenodo.org/records/25209468",
+  "published": "2026-12-15",
+  "authors": [
+   "Contreras, Carmen"
+  ],
+  "summary": "This dataset supports a qualitative study examining experiences and challenges in the care of children and adolescents with autism spectrum disorder (ASD) in Carabayllo, northern Lima, Peru. Data were collected in September&ndash;December 2025 through two caregiver focus groups and ten individual interviews with healthcare workers and community leaders. The qualitative sample comprised 23 participants: six regular caregivers, seven irregular caregivers, five healthcare workers and five community leaders. The dataset includes an English-language codebook, a bilingual Spanish&ndash;English analysis matrix of de-identified excerpts with original code assignments and documentation of the six themes and 28 quotations reported in the manuscript. The full excerpt translations are draft translations for research-team review. Operational coding definitions and retrospective code-to-theme and domain mappings are identified as proposed where applicable. The dataset excludes raw recordings, identifiable transcripts and the anonymization key.&nbsp;",
+  "doi": "10.5281/zenodo.25209468",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Seasonal performance of tropical forage species, soil fertility associations, and livestock-system typologies in the Peruvian Amazon: Supporting dataset",
+  "url": "https://zenodo.org/records/25258610",
+  "published": "2026-12-15",
+  "authors": [
+   "Farje Alva, Kennedy P.",
+   "Cesar Demasco, Julio",
+   "Paucar, Ysai",
+   "Mejía, Flor L.",
+   "Vásquez Pérez, Héctor V.",
+   "Durand-Chavez, Luz Marlene",
+   "Saucedo-Uriarte, José Américo"
+  ],
+  "summary": "This dataset supports the manuscript entitled &ldquo;Seasonal performance of tropical forage species, soil fertility associations, and livestock-system typologies in the Peruvian Amazon.&rdquo; The study was conducted between August 2023 and October 2024 to evaluate the seasonal performance of four tropical forage species: Cratylia argentea, Leucaena leucocephala, Morus alba, and Brachiaria brizantha cv. Marand&uacute;. The dataset includes meteorological records, green forage production, dry matter yield, crude protein content, in vitro dry matter digestibility, energy content, and soil physicochemical properties under contrasting dry and rainy season conditions. The dataset provides supporting information for the assessment of seasonal forage performance, associations between soil properties and forage nutritional characteristics in the Peruvian Amazon. These data are made available to promote scientific transparency, reproducibility, and further research on tropical forage resources and sustainable livestock production systems.",
+  "doi": "10.5281/zenodo.25258610",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "models and data for transcript isoform quantification with MPAQT",
+  "url": "https://zenodo.org/records/25222147",
+  "published": "2026-12-15",
+  "authors": [
+   "Najafabadi, Hamed",
+   "Apostolides, Michael",
+   "Wang, Jichen",
+   "Saberi, Ali"
+  ],
+  "summary": "Each RDS file contains a ranger object, trained on transcripts after removing those associated with the held-out genes in one of the five cross-validation folds. The day and replicate number in the file name corresponds to the neuronal differentiation sample on which the model was trained. The file gene_folds.txt indicates the fold from which each gene was excluded during model training. The file transcript_gene_associations.txt contains transcript-gene associations. The file predictors.RDS contains the matrix of predictor variables. The file gtex_PCA_output.csv.gz contains the PC scores for each transcript in the GTEx data (needs to be extracted by gunzip). The file combined_gtex_utr.rds contains the combined matrix of GTEx PC scores and UTR predictor variables used to fit the prior in MPAQT. The file neurodiff_index_gencode-v38_75bp.rds contains the MPAQT index generated using GENCODE v38 and a read length of 75 bp for the neuronal differentiation dataset. The file h146_index_gencode-v44_90bp.rds contains the MPAQT index generated using GENCODE v44 and a read length of 90 bp for the LongBench dataset. The file h146_prequant_3p-bias.rds contains the MPAQT prequantification object ",
+  "doi": "10.5281/zenodo.25222147",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 3716,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "NIGPV-2026: Solar PV SHM and RUL Research Datasets and Experimental Results",
+  "url": "https://zenodo.org/records/25261477",
+  "published": "2026-12-16",
+  "authors": [
+   "Oyebola, Blessed Olalekan",
+   "Emmanuel, Babatunde S."
+  ],
+  "summary": "Selected SHM registries (image registry, source-group map, leakage-audit groups and grouped re-split manifests) and experimental outputs, Site 1 and Site 2 RUL workbooks, RUL model evaluation outputs and supporting methodology notes for the NIGPV-2026 solar PV SHM and RUL research. Image files, trained model checkpoints, TFLite files and the literature corpus are not included; images are available to qualified researchers on request under a data-use agreement. Limitations (short field records, rule-derived RUL labels, site/age confounding, representative town-level coordinates, registry provenance and benchmark overlap) are documented in README.md. Version 1.0.1 corrects the Site 1 coordinate cell, which is now given to two decimal places only. Version 1.0.2 adds the supplementary numerical results of the model-weight sensitivity analysis reported in the associated JKSUES manuscript. The file weight_sensitivity_results.csv provides the corresponding results for research transparency and reproducibility. &nbsp;",
+  "doi": "10.5281/zenodo.25261477",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 28,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Anonymised sales dataset of a Peruvian small retailer for customer churn prediction (RFM, BG/NBD and machine learning)",
+  "url": "https://zenodo.org/records/25259559",
+  "published": "2026-12-16",
+  "authors": [
+   "Injante, Richard",
+   "Valles-Coral, Miguel Angel",
+   "Ruiz Trigozo, Elmer",
+   "Vidaurre-Rojas, Pierre",
+   "Flores-Tananta, Cesar Augusto"
+  ],
+  "summary": "Receipt-level sales records (October 2021 &ndash; December 2026) of an anonymous micro and small enterprise selling motorcycle spare parts, lubricants and accessories in Tarapoto, Peru, together with the customer&ndash;cut-off modelling dataset used in the article \"Explainable machine learning for customer churn prediction in a small retail enterprise: A comparison with RFM scoring and the BG/NBD model\". Files: - receipts.csv: 12,342 receipts of 2,263 identified customers (date, customer code, customer type, number of lines and categories, amount in PEN). - receipt_categories.csv: product categories purchased in each receipt. - modelling_dataset.csv: 1,728 customer&ndash;cut-off observations (2022&ndash;2026) with RFM and complementary features, BG/NBD inputs, K-means segment and 90-day churn label. - reproduce_analysis.py: Python script that reproduces the main results of the article. - README.md: data dictionary and instructions. Anonymisation: customers carry new random codes; no names, identity or tax numbers, products, prices, costs or profits are included. The firm's identity is withheld at its request.",
+  "doi": "10.5281/zenodo.25259559",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PowerGenome Renewable Resource Profiles",
+  "url": "https://zenodo.org/records/25256813",
+  "published": "2026-12-16",
+  "authors": [
+   "Schivley, Greg",
+   "Mantegna, Gabe"
+  ],
+  "summary": "PowerGenome Renewable Resource Profiles: PowerGenome input data assembled from public sources. This release corresponds to a PowerGenome-data manifest at data version 2026.12.15 and code tag v2026.12.15 . Files added in this release: offshorewind_rev_profiles_tidy.parquet Version 2026-12-15 : What changed: Replaces offshorewind_rev_profiles_20240801_tidy.parquet. All 15 weather years (2007-2013 and 2016-2023) for the same 41,840 sites use the NREL ATB 15 MW offshore turbine with about 11% total losses, instead of the NREL 12 MW reference turbine with 1.7% losses. On the same 2007-2013 weather, capacity factors are about 0.905 of the previous values per site (fleet mean 0.389 vs 0.430). Stored with Zstandard (level 9) and a delta-encoded time_index; the schema and row order are unchanged. Why: Adds the 15 ReEDS weather years with one turbine and loss budget for every year, matching current ATB offshore technology. What to do: Use the new file name in settings. Expect lower offshore output than with the previous file. offshorewind_site_mapping.parquet Version 2026-12-15 : What changed: Replaces offshorewind_site_mapping_20240801.parquet. The mapping (CPA_ID, Site, profile_dist) is id",
+  "doi": "10.5281/zenodo.25256813",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 51,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "R code and dataset for Figure 2: Genomic epidemiology of poultry-associated Salmonella enterica across Latin America",
+  "url": "https://zenodo.org/records/25259473",
+  "published": "2026-12-16",
+  "authors": [
+   "Yauyo, Alex",
+   "Ayzanoa, Brenda",
+   "Barreto, Alexandra",
+   "Santana, Cirene",
+   "Cuicapuza, Diego",
+   "Salvatierra, Guillermo"
+  ],
+  "summary": "This repository contains the R code and dataset used to generate Figure 2 of the manuscript entitled &ldquo;Regional genomic epidemiology reveals the dissemination of antimicrobial-resistant clonal lineages of poultry-associated Salmonella enterica across Latin America&rdquo;. The study analyzed 679 publicly available genomes using a standardized bioinformatics workflow to characterize the population structure, geographic distribution, and antimicrobial resistance profiles of poultry-associated Salmonella enterica . Figure 2 illustrates the geographic distribution of genomes, predicted serotypes (inner ring), and sample sources (outer ring) across Latin America. Country shading indicates the number of genomes included from each country. The files are provided to facilitate computational reproducibility and research transparency.",
+  "doi": "10.5281/zenodo.25259473",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "A convolutional neural network approach for short-term meteorological disaster warning in power systems using multimodal weather and grid data",
+  "url": "https://doi.org/10.1504/ijetp.2028.10082865",
+  "published": "2028",
+  "authors": [
+   "Changlong Gao",
+   "Saipeng Zhang",
+   "Yufeng Tai",
+   "Junbo Liu",
+   "Jingyao Luan",
+   "Chunshen Wang",
+   "Yufeng Liu"
+  ],
+  "summary": "",
+  "doi": "10.1504/ijetp.2028.10082865",
+  "arxiv_id": null,
+  "query": "SHA-256 ASIC energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {}
+ }
+]

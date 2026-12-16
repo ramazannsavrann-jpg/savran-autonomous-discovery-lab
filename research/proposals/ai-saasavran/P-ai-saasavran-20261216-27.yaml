@@ -1,0 +1,38 @@
+id: P-ai-saasavran-20261216-27
+project: ai-saasavran
+status: proposed
+evidence_class: E
+created: '2026-12-16'
+source:
+  title: gkmsvm-lite
+  url: https://zenodo.org/records/25259535
+  reliability: open-dataset
+  published: '2026-12-16'
+  cited_by_count: 0
+claim:
+  text: ', T=3 ) instead of [N, 4, L] int8 one-hot arrays (4× less memory and direct ingestion into all scoring'
+  value: 4.0
+  unit: x
+  metric: resource
+opportunity_score: 12.72
+score_parts:
+  relevance: 1
+  claims: 9
+  complexity: 0
+  novelty: 0
+  reproducible: 2
+  impact: 0.72
+question: Kaynaktaki iddia (4× (resource)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine uyarlanabilir
+  mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 4× (resource) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile
+  ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: python -m lab hypothesis new ai-saasavran "gkmsvm-lite" --source https://zenodo.org/records/25259535
