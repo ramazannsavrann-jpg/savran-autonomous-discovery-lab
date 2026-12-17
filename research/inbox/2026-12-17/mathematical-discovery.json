@@ -1,0 +1,198 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Artificial Intelligence for Mathematical Reasoning: An Integrated Survey of Language Models, Neuro-symbolic Systems, and Verified Discovery",
+  "url": "https://arxiv.org/abs/2606.08728v5",
+  "published": "2026-06-07",
+  "authors": [
+   "Syed Rifat Raiyan",
+   "Mohsinul Kabir",
+   "Hasan Mahmud",
+   "Md Kamrul Hasan",
+   "Sophia Ananiadou"
+  ],
+  "summary": "Mathematical reasoning has become a central frontier of artificial intelligence (AI), yet a correct answer is weak evidence that a problem was understood: a word-problem solver can reach the right number through the wrong equation, and a proof assistant can certify a theorem that mistranslates the question. This survey organizes six decades of AI for mathematics around one question: how do systems fuse evidence from problem text, diagrams, formal libraries, sampled candidates, tools, and verifiers into a result that can be trusted? We analyze every system through a comprehension-generation-verification framework and a supervision ladder of increasingly checkable artifacts, from expression trees and programs to kernel-checked proofs and evaluated constructions. Across math word problems, geometry and visual mathematics, formal theorem proving and autoformalization, and mathematical discovery, we argue that each stronger checker certifies more of a derivation while moving the remaining uncertainty to the interfaces where a problem enters (grounding quantities, parsing diagrams, formalizing statements) and where a result is judged (selecting answers, establishing novelty and priority)",
+  "doi": null,
+  "arxiv_id": "2606.08728v5",
+  "query": "abs:\"mathematical discovery\" AND abs:\"language model\"",
+  "projects": {
+   "mathematical-discovery": 5
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A lower bound of −9.1773 for the Lennard-Jones energy per particle in three dimensions, verified in Lean",
+  "url": "https://zenodo.org/records/25323818",
+  "published": "2026-12-17",
+  "authors": [
+   "Pérez-Sánchez, Horacio"
+  ],
+  "summary": "For the Lennard-Jones potential V(r) = r⁻&sup1;&sup2; &minus; 2r⁻⁶ we prove that any N distinct points of ℝ&sup3; have energy at least &minus;9.1773 N. The best published constant we know of is &minus;14.316 (Yuhjtman, 2015). The hexagonal close-packed crystal attains &minus;8.6111 per particle, so the remaining gap is less than 0.57. The proof uses the linear programming method of Cohn, Elkies and Kumar. An explicit function of positive type lies below V, and its value at the origin gives the constant. The two inequalities it must satisfy become the non-negativity of two integer polynomials. The complete proof, including the Fourier analysis, is formalized in Lean 4 with Mathlib and uses only the three standard axioms. The PDF is the paper. The ZIP file contains the Lean sources, the certificate and the script that converts it to integers (version 1.0.1). The paper is licensed under CC BY 4.0 and the code under the MIT license. The exploration was conceived and directed by the author. Claude (Anthropic), an AI system, proposed the bound and the method, computed the certificate, wrote the Lean proof and drafted the paper under that direction. The work has not been peer reviewed. Ve",
+  "doi": "10.5281/zenodo.25323818",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 3,
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Scale-Invariant Evolutionary Dispatching for the Job Shop Scheduling Problem: Population Audit, Fair Regime Benchmark, Rollout Search, and CP-SAT Warm-Starting",
+  "url": "https://zenodo.org/records/25322237",
+  "published": "2026-12-17",
+  "authors": [
+   "Agudo Moreno, Pablo"
+  ],
+  "summary": "Reproducible code, data, and manuscript for an audit of a genetically evolved dispatching rule for the job shop scheduling problem (JSSP). The release includes: (i) a population audit of 2,983 programs and a 25-node equivalent of the 39-node record; (ii) an exact-arithmetic scale-invariance theorem with explicit finite-precision scope, an empirical scale-invariance audit, and diagnosis of the legacy integer-truncation failure; (iii) a fair 138-instance JSPLIB benchmark of nine classical rules across five Giffler-Thompson regimes with paired Wilcoxon and Holm corrections; (iv) Rollout/Pilot and Beam-Rollout on 120 LA+TA instances; and (v) CP-SAT warm-start experiments on all 80 Taillard instances. Code is MIT-licensed; a pytest suite enforces 100% line coverage of the core package. Wall-clock-budgeted CP-SAT results are host-load dependent; a load-stressed audit rerun is archived with the code.",
+  "doi": "10.5281/zenodo.25322237",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Every theory about reality is a constraint theory",
+  "url": "https://zenodo.org/records/25323343",
+  "published": "2026-12-17",
+  "authors": [
+   "Swanson, David T."
+  ],
+  "summary": "Question. What does a theory about reality say about it? The paper argues that a theory says something about reality only by excluding ways reality could be, so every theory about reality is a constraint theory, and that a substance or force posited to carry a constraint is then a further claim, owing an account of its own. Six theories, from mechanics to grammar, come first, set side by side before any definition: mechanics in its action form, the second law, natural selection, asset pricing, a statute, and generative grammar. Object. A formal theory: a grain on a set X of candidates, the kernel of a description d, the pairs it records alike, together with a verdict v that depends on a candidate only through its block; its admitted class is A = v⁻¹(1). The constraint a theory states is the quotient X/ker d with the relations its formalizations induce on the blocks, taken up to isomorphism, and a theory is proper, about reality, when its rejected set is not empty. What a theory's makers posited to carry its exclusion is its carrier, and how the posit has fared is its ledger. The apparatus is finite combinatorics, on the partition lattice. Results. (1) Every theory about reality is ",
+  "doi": "10.5281/zenodo.25323343",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Implementation and verification of a novel laser electro-stream hybrid drilling method with hollow annular optical fiber",
+  "url": "https://doi.org/10.1016/j.optlastec.2026.117441",
+  "published": "2027-05",
+  "authors": [
+   "Han Hu",
+   "Yao Yao",
+   "Yong Li",
+   "Hao Tong",
+   "Yu Qin",
+   "Yichun Shen"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.optlastec.2026.117441",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Orbital-relayed trimetallic synergy in expanded covalent organic frameworks for superior reactive oxygen species generation",
+  "url": "https://doi.org/10.1016/j.apcatb.2026.127927",
+  "published": "2027-06",
+  "authors": [
+   "Zhinan Xia",
+   "Chunhuang Fan",
+   "Yang Deng",
+   "Pengfei Li",
+   "Jingping Lu",
+   "Xu Wu"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.apcatb.2026.127927",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Robustness analysis in networked automated manufacturing systems with observation delays and losses using Petri nets",
+  "url": "https://doi.org/10.1016/j.ress.2026.114035",
+  "published": "2027-06",
+  "authors": [
+   "Zijian Zhang",
+   "Hesuan Hu"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.ress.2026.114035",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "MDANet: A Multi-View Differentiation and Aggregation Network for short-utterance speaker verification",
+  "url": "https://doi.org/10.1016/j.csl.2026.102089",
+  "published": "2027-07",
+  "authors": [
+   "Xiaohua Huang",
+   "Li Zhang",
+   "Lihong Deng"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.csl.2026.102089",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Quiet quitting among generation Z employees in the banking sector: The role of work–life balance and perceived managerial support",
+  "url": "https://doi.org/10.1016/j.sbr.2026.100344",
+  "published": "2027-12",
+  "authors": [
+   "Lamiya Mehjabeen",
+   "Kazi Tahsina Ahmed",
+   "Noyon Biswas"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.sbr.2026.100344",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

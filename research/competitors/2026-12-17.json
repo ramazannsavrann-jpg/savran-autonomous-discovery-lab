@@ -1,0 +1,232 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  {
+   "name": "LangChain",
+   "project": "ai-saasavran",
+   "kind": "alternative",
+   "github": "langchain-ai/langchain",
+   "huggingface": null,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "LlamaIndex",
+   "project": "ai-saasavran",
+   "kind": "alternative",
+   "github": "run-llama/llama_index",
+   "huggingface": null,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "CrewAI",
+   "project": "ai-saasavran",
+   "kind": "alternative",
+   "github": "crewAIInc/crewAI",
+   "huggingface": null,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "AutoGen",
+   "project": "ai-saasavran",
+   "kind": "alternative",
+   "github": "microsoft/autogen",
+   "huggingface": null,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "n8n",
+   "project": "ai-saasavran",
+   "kind": "alternative",
+   "github": "n8n-io/n8n",
+   "huggingface": null,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "Qwen2.5-Coder",
+   "project": "ai-saasavran",
+   "kind": "alternative",
+   "github": null,
+   "huggingface": "Qwen/Qwen2.5-Coder-7B-Instruct",
+   "hf_downloads": 1153636,
+   "hf_likes": 875,
+   "hf_last_modified": "2025-01-12"
+  },
+  {
+   "name": "llama.cpp",
+   "project": "future-technologies",
+   "kind": "alternative",
+   "github": "ggml-org/llama.cpp",
+   "huggingface": null,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "Qiskit",
+   "project": "future-technologies",
+   "kind": "alternative",
+   "github": "Qiskit/qiskit",
+   "huggingface": null,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "Cirq",
+   "project": "future-technologies",
+   "kind": "alternative",
+   "github": "quantumlib/Cirq",
+   "huggingface": null,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "Lava",
+   "project": "future-technologies",
+   "kind": "alternative",
+   "github": "lava-nc/lava",
+   "huggingface": null,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "mathlib4",
+   "project": "mathematical-discovery",
+   "kind": "alternative",
+   "github": "leanprover-community/mathlib4",
+   "huggingface": null,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "FunSearch",
+   "project": "mathematical-discovery",
+   "kind": "alternative",
+   "github": "google-deepmind/funsearch",
+   "huggingface": null,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "LeanDojo",
+   "project": "mathematical-discovery",
+   "kind": "alternative",
+   "github": "lean-dojo/LeanDojo",
+   "huggingface": null,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "AlphaGeometry",
+   "project": "mathematical-discovery",
+   "kind": "alternative",
+   "github": "google-deepmind/alphageometry",
+   "huggingface": null,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "DeepSeek-Prover-V2",
+   "project": "mathematical-discovery",
+   "kind": "alternative",
+   "github": null,
+   "huggingface": "deepseek-ai/DeepSeek-Prover-V2-7B",
+   "hf_downloads": 8312,
+   "hf_likes": 150,
+   "hf_last_modified": "2025-04-30"
+  },
+  {
+   "name": "Yosys",
+   "project": "virtual-chip",
+   "kind": "alternative",
+   "github": "YosysHQ/yosys",
+   "huggingface": null,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "OpenROAD",
+   "project": "virtual-chip",
+   "kind": "alternative",
+   "github": "The-OpenROAD-Project/OpenROAD",
+   "huggingface": null,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "Verilator",
+   "project": "virtual-chip",
+   "kind": "alternative",
+   "github": "verilator/verilator",
+   "huggingface": null,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "cgminer",
+   "project": "virtual-chip",
+   "kind": "alternative",
+   "github": "ckolivas/cgminer",
+   "huggingface": null,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  }
+ ],
+ "errors": [
+  {
+   "name": "LangChain",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "LlamaIndex",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "CrewAI",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "AutoGen",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "n8n",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "llama.cpp",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "Qiskit",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "Cirq",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "Lava",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "mathlib4",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "FunSearch",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "LeanDojo",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "AlphaGeometry",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "Yosys",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "OpenROAD",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "Verilator",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+   "name": "cgminer",
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  }
+ ],
+ "requests": 19
+}

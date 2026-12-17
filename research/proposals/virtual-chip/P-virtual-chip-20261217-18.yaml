@@ -1,0 +1,38 @@
+id: P-virtual-chip-20261217-18
+project: virtual-chip
+status: proposed
+evidence_class: E
+created: '2026-12-17'
+source:
+  title: 'AIOS: LLM Agent Operating System'
+  url: https://doi.org/10.52202/087201-0412
+  reliability: indexed-publication
+  published: '2025-01-01'
+  cited_by_count: 291
+claim:
+  text: lts demonstrate that using AIOS can achieve up to 2.1x faster execution for serving agents built by vari
+  value: 2.1
+  unit: x
+  metric: speed
+opportunity_score: 13.19
+score_parts:
+  relevance: 1
+  claims: 3
+  complexity: 0
+  novelty: 1
+  reproducible: 0
+  impact: 8.19
+question: Kaynaktaki iddia (2.1× (speed)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine uyarlanabilir
+  mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 2.1× (speed) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile ölçülür
+  (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: 'python -m lab hypothesis new virtual-chip "AIOS: LLM Agent Operating System" --source https://doi.org/10.52202/087201-0412'

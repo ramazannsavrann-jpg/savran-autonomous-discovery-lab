@@ -1,0 +1,293 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "QICK-KAN: automated generation of QICK-compatible KAN-based qubit readout systems",
+  "url": "https://zenodo.org/records/25321127",
+  "published": "2026-12-17",
+  "authors": [
+   "Farooq, Muhammad Ali",
+   "Vashi, Vedant",
+   "Moline, Caleb",
+   "Rajagopala, Abhi",
+   "Di Guglielmo, Giuseppe",
+   "Sussman, Sara",
+   "Harris, Philip",
+   "Tran, Nhan",
+   "Arora, Aman"
+  ],
+  "summary": "Artifact of \"QICK the KAN: An Automated Framework for Generating QICK-Compatible KAN-Based Qubit Readout Systems\" (ISFPGA '27). QICK-KAN generates FPGA qubit-state discriminators: a matched filter per qubit feeding a quantized Kolmogorov-Arnold network, compiled to lookup tables. A hardware-priced design-space search chooses the design for a given dataset, FPGA part, clock and area/latency targets; the flow retrains the winner, scores it on the test split, emits SystemVerilog/VHDL, optionally simulates it bit-exactly (GHDL, Verilator) and builds a Vivado implementation bundle. The archive contains the flow, one config per experiment of the paper (scripts/run_flow.sh), and the RTL and memory files of the paper's seven headline designs (designs/). Start with ARTIFACT_EVALUATION.md: claims, experiments, expected results and tolerances.",
+  "doi": "10.5281/zenodo.25321127",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 4
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "An Absorbing Problem: Second-Order Key Recovery from the Masked Keccak Absorption of a Unified ML-KEM/ML-DSA FPGA Implementation",
+  "url": "https://zenodo.org/records/25195575",
+  "published": "2026-12-14",
+  "authors": [
+   "Urrutibeaskoa, Peio",
+   "Munuera, Diego",
+   "Dobias, Patrik",
+   "Malina, Lukas",
+   "Rioja, Unai"
+  ],
+  "summary": "Source code for the anonymous submission \"An Absorbing Problem: Second-Order Key Recovery from the Masked Keccak Absorption of a Unified ML-KEM/ML-DSA FPGA Implementation\". It extends the unified masked ML-KEM and ML-DSA hardware of Two Birds, One Mask with a countermeasure against leakage while masked Keccak absorbs a message. Readme.md lists the changes and explains how to run the tests. As with the base design, it is released for non-commercial use only (see LICENSE ). &nbsp; Dataset Power traces of the ChipWhisperer CW305 board during ML-KEM-768 Decapsulation. The traces contain the operation of the sec_decoder, sec_converse, and keccak absorb. For the acquisition CW305's clock was set to 25MHz, sampled at 500MS/s, and finally resampled to 2 samples/clock cycle. We provide the following files: One profiling dataset with random keys and random messages (cw305_masked_diky_profiling.h5) Three datasets for the CCA attack; one per polynomial of the secret key (cw305_masked_diky_CCA_poly_{0,1,2}.h5) One dataset for the CCA attack with the countermeasure, for the first polynomial of the secret key (cw305_masked_diky_countermeasure_CCA_poly_0.h5) Data format and structure The datasets ",
+  "doi": "10.5281/zenodo.25195575",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "virtual-chip": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Protocol addendum 1.3: change position, a time-aware baseline and ensemble composition in learning to combine process drift detectors",
+  "url": "https://zenodo.org/records/25319413",
+  "published": "2026-12-17",
+  "authors": [
+   "Madera, Michal"
+  ],
+  "summary": "Addendum 1.3 to a frozen study protocol (version 1.1.1, frozen 12-13 Dec 2026; addendum 1.2: 10.5281/zenodo.25213692) for an evaluation of an ensemble of process concept drift detectors trained on synthetic event logs. The addendum fixes, before they are run, exploratory analyses of (A) the position of changes in the benchmark, with a position-only baseline and an evaluation on random crops of the test logs, (B) the published CVDrift method as a baseline and its synthetic time-drift logs as a second collection, and (C) the composition of the ensemble. It lists all preliminary results known at the time of freezing. It does not change the hypotheses, measures or tests of protocol 1.1.1. FROZEN_1.3.sha256 lists SHA-256 checksums of the addendum and of the files it refers to; all listed files are included.",
+  "doi": "10.5281/zenodo.25319413",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "virtual-chip": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "other",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Evidence Archive for \"Whose State Is It? A Systematization of Cross-Tenant Security Boundaries in LLM Inference Serving\"",
+  "url": "https://zenodo.org/records/24631803",
+  "published": "2026-12-17",
+  "authors": [
+   "Ramim, Md Noushad Jahan"
+  ],
+  "summary": "Open evidence archive accompanying the systematization manuscript \"Whose State Is It? A Systematization of Cross-Tenant Security Boundaries in LLM Inference Serving\" (search window: 1 January 2024 to 7 November 2026; correction and withdrawal checks completed 16 December 2026 UTC). This archive contains the working protocol documents, deterministic prescreen rules, search logs with exact arXiv and OpenAlex query strings, raw API responses for the first-round searches and the integrity strand, query definitions and parsed hit tables for the availability and confidentiality strands, the batch and hardware query log, and search trails for the defenses and surveys strands. It also provides title-and-abstract screening decisions with reason codes, the merged second-round candidate pool of 1,136 distinct records with strand candidate tables, the final corpus table covering 62 core reports (C01&ndash;C62), 35 grey-layer advisories, issue reports and documentation pages (G01&ndash;G35), 18 shared-accelerator and trusted-execution stratum reports (H01&ndash;H18), and full-text exclusions (E01&ndash;E19), alongside extraction rows, the structured evidence matrix, appraisal codes, SHA-256 fil",
+  "doi": "10.5281/zenodo.24631803",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 3,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+  "url": "https://doi.org/10.52202/087201-0007",
+  "published": "2025-01-01",
+  "authors": [
+   "Nathan Lambert",
+   "Jacob Morrison",
+   "Valentina Pyatkin",
+   "Shengyi Huang",
+   "Hamish Ivison",
+   "Faeze Brahman",
+   "Lester James V. Miranda",
+   "Alisa Liu",
+   "Nouha Dziri",
+   "Shane Lyu"
+  ],
+  "summary": "Language model post-training is applied to refine behaviors and unlock new skills across a wide range of recent language models, but open recipes for applying these techniques lag behind proprietary ones. The underlying training data and recipes for post-training are simultaneously the most important pieces of the puzzle and the portion with the least transparency. To bridge this gap, we introduce Tulu 3, a family of fully-open state-of-the-art post-trained models, alongside its data, code, and training recipes, serving as a comprehensive guide for modern post-training techniques. Tulu 3, which builds on Llama 3.1 base models, achieves results surpassing the instruct versions of Llama 3.1, Qwen 2.5, Mistral, and even closed models such as GPT-4o-mini and Claude 3.5-Haiku. The training algorithms for our models include supervised finetuning (SFT), Direct Preference Optimization (DPO), and a novel method we call Reinforcement Learning with Verifiable Rewards (RLVR). With Tulu 3, we introduce a multi-task evaluation scheme for post-training recipes with development and unseen evaluations, standard benchmark implementations, and substantial decontamination of existing open datasets on ",
+  "doi": "10.52202/087201-0007",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 1987,
+   "type": "conference-paper",
+   "venue": "",
+   "oa_url": "https://arxiv.org/pdf/2411.15124",
+   "openalex_id": "https://openalex.org/W4404987838"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "AIOS: LLM Agent Operating System",
+  "url": "https://doi.org/10.52202/087201-0412",
+  "published": "2025-01-01",
+  "authors": [
+   "Kai Mei",
+   "Xi Zhu",
+   "Wujiang Xu",
+   "Mingyu Jin",
+   "Wenyue Hua",
+   "Zelong Li",
+   "Shuyuan Xu",
+   "Ruosong Ye",
+   "Yingqiang Ge",
+   "Yongfeng Zhang"
+  ],
+  "summary": "LLM-based intelligent agents face significant deployment challenges, particularly related to resource management. Allowing unrestricted access to LLM or tool resources can lead to inefficient or even potentially harmful resource allocation and utilization for agents. Furthermore, the absence of proper scheduling and resource management mechanisms in current agent designs hinders concurrent processing and limits overall system efficiency. To address these challenges, this paper proposes the architecture of AIOS (LLM-based AI Agent Operating System) under the context of managing LLM-based agents. It introduces a novel architecture for serving LLM-based agents by isolating resources and LLM-specific services from agent applications into an AIOS kernel. This AIOS kernel provides fundamental services (e.g., scheduling, context management, memory management, storage management, access control) for runtime agents. To enhance usability, AIOS also includes an AIOS SDK, a comprehensive suite of APIs designed for utilizing functionalities provided by the AIOS kernel. Experimental results demonstrate that using AIOS can achieve up to 2.1x faster execution for serving agents built by various ag",
+  "doi": "10.52202/087201-0412",
+  "arxiv_id": null,
+  "query": "SHA-256 hardware implementation",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 291,
+   "type": "conference-paper",
+   "venue": "",
+   "oa_url": "https://arxiv.org/pdf/2403.16971",
+   "openalex_id": "https://openalex.org/W4393247776"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Human-AI agency in the age of generative AI",
+  "url": "https://doi.org/10.1016/j.infoandorg.2025.100560",
+  "published": "2025-03-01",
+  "authors": [
+   "Sebastian Maximillian Krakowski"
+  ],
+  "summary": "The rapid emergence of generative artificial intelligence (GenAI) is profoundly transforming the nature of work and organizations, challenging prevalent views of AI as primarily enabling prediction and optimization. This paper argues that GenAI represents a qualitative shift that necessitates a fundamental reassessment of AI's role in management and organizations. By identifying and analyzing four critical dimensions (i) GenAI's broad applicability as a general-purpose technology; (ii) its ability to catalyze exploratory and combinatorial innovation; (iii) its capacity to enhance cognitive diversity and decision-making; and (iv) its democratizing effect on AI adoption and value creation the paper highlights GenAI's potential to augment and scale human creativity, learning, and innovation. Building on insights from the AI and management literature, as well as on theory of human-AI agency, the paper develops a novel perspective that challenges the dominant efficiency-oriented narrative. It proposes that a human-complementary approach to GenAI development and implementation, leveraging it as a generative catalyst for exploration, can enable radically increased creativity, innovation, ",
+  "doi": "10.1016/j.infoandorg.2025.100560",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 298,
+   "type": "article",
+   "venue": "Information and Organization",
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S1471772725000065/pdf",
+   "openalex_id": "https://openalex.org/W4408070694"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ChemLit-Eval: A chemistry-literature LLM evaluation kit (v3.7)",
+  "url": "https://zenodo.org/records/25093644",
+  "published": "2026-12-12",
+  "authors": [
+   "Shim, Jae Ho",
+   "Kim, Kyoung Hoon",
+   "Lee, Ji Yeon",
+   "Ahn, Byung Kook"
+  ],
+  "summary": "ChemLit-Eval is a chemistry-literature evaluation kit for large language models measuring condition sensitivity, evidence-sufficiency gating, and comparability judgment, distinct from exact-match knowledge benchmarks. This release (v3.7) contains: the data card; the battery items (basics D01-D64, perturbed P01-P08, paraphrase R01-R08, hard V01-V12, holdout H01-H20); item-generation scripts; templates and instructions; scoring scripts; releasable answer keys (public-corpus O01-O20, perturbed, paraphrase, and unsealed holdout items); and summary logs. The release layout isolates sealed answer keys (sealed_keys/) from the response workspace. Source PDFs and thesis excerpts are excluded for copyright and answer-exposure reasons. The B1 human-baseline kit and its data were removed from this release on 2026-12-17 and are no longer part of the package. Both holdout batches (H01-H20, H21-H40) were consumed in the reported final model comparisons and are released unsealed after use; future blind testing requires a newly sealed holdout batch.",
+  "doi": "10.5281/zenodo.25093644",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ERIES - TLTB dataset: Thunderstorm Loading on Tall Buildings",
+  "url": "https://zenodo.org/records/25292199",
+  "published": "2026-12-16",
+  "authors": [
+   "Aldereguía Sánchez, Camila",
+   "Ruffini, Edoardo",
+   "Torre, Stefano",
+   "Hankin, David",
+   "Tubino, Federica",
+   "Piccardo, Giuseppe",
+   "Repetto, Maria Pia",
+   "Bagnara, Anna"
+  ],
+  "summary": "This dataset corresponds to the data measured in an experimental campaign carried out in the Giovanni Solari wind tunnel aimed to investigate thunderstorm-induced loads on tall buildings. Both logarithmic and the nose-shaped mean wind speed profiles are simulated to enable comparison between synoptic and thunderstorm winds. Thunderstorm profiles are reproduced using two special grids: a passive one and an active one. Wind loads and pressures are measured under different flow conditions and varying angle of attack on two tall buildings, the CAARC benchmark building, and a real project, called Project X. The CAARC model was tested in isolation using both High-Frequency Force Balance (HFFB) and High-Frequency Pressure Integration (HFPI) techniques. In contrast, the Project X model included the surrounding built environment and measurements were carried out using the HFPI technique only. \" General description_v2.doc \" describes the organization of the database. Version 02 provides the data of version 01 converted to the open HDF5 format (.h5).",
+  "doi": "10.5281/zenodo.25292199",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 508,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "QDash",
+  "url": "https://zenodo.org/records/25318947",
+  "published": "2026-12-17",
+  "authors": [
+   "Miyanaga, Takafumi"
+  ],
+  "summary": "&lt;!-- Release notes generated using configuration in .github/release.yaml at v1.12.0 --&gt; What's Changed New Feature 🎉 feat(workflow): unify calibration units and align Qubex parameters by @orangekame3 in https://github.com/oqtopus-team/qdash/pull/2045 feat(workflow): convert compatible DB input units in QubexTask by @orangekame3 in https://github.com/oqtopus-team/qdash/pull/2049 feat(workflow): add Qubex parameter registry and declarative spec DSL by @orangekame3 in https://github.com/oqtopus-team/qdash/pull/2050 feat(api): normalize mixed metric units and unify UI display scaling by @orangekame3 in https://github.com/oqtopus-team/qdash/pull/2051 feat(workflow): store frequency metrics in MHz and kHz by @orangekame3 in https://github.com/oqtopus-team/qdash/pull/2052 feat(workflow): add CR classical crosstalk metric by @ikegai-qiqb in https://github.com/oqtopus-team/qdash/pull/2020 feat(workflow): add paired IRB v2 calibration tasks by @ikegai-qiqb in https://github.com/oqtopus-team/qdash/pull/2019 feat(workflow): add fixed EF and FH chevron tasks by @ikegai-qiqb in https://github.com/oqtopus-team/qdash/pull/2061 feat(workflow): overlay all measured drive powers in mapping grid",
+  "doi": "10.5281/zenodo.25318947",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 4911,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Precise power metering technology based on frequent power flow direction switching in new energy grid-connected environments",
+  "url": "https://doi.org/10.1504/ijetp.2028.10082903",
+  "published": "2028",
+  "authors": [
+   "Qinghui Chen",
+   "Zhiyi Qu",
+   "Junrong Wang",
+   "Hongwei Xu",
+   "Qiang Song"
+  ],
+  "summary": "",
+  "doi": "10.1504/ijetp.2028.10082903",
+  "arxiv_id": null,
+  "query": "SHA-256 ASIC energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {}
+ }
+]

@@ -1,0 +1,669 @@
+[
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Advancements in photovoltaic technology: A comprehensive review of recent advances and future prospects",
+  "url": "https://doi.org/10.1016/j.ecmx.2025.100952",
+  "published": "2025-03-03",
+  "authors": [
+   "Abdelrahman O. Ali",
+   "Abdelrahman T. Elgohr",
+   "Mostafa H. El-Mahdy",
+   "Hossam M. Zohir",
+   "Ahmed Z. Emam",
+   "Mostafa G. Mostafa",
+   "Muna Al‐Razgan",
+   "Hossam Mohamed Kasem",
+   "Mohamed S. Elhadidy"
+  ],
+  "summary": "Photovoltaic (PV) technology has become a cornerstone in the global transition to renewable energy. This review provides a comprehensive analysis of recent advancements in PV technology and presents forward-looking insights into future trends. Beginning with a historical overview and the fundamental principles of photovoltaic conversion, the paper traces the evolution of commercial PV cells, such as crystalline silicon and thin-film technologies. Special attention is given to emerging materials, including perovskite, multi-junction, and organic photovoltaic cells, which hold significant promise for boosting solar energy conversion efficiency. The paper also explores cutting-edge innovations in PV device architectures, such as tandem cells, quantum dot cells, bifacial panels, flexible PV, and transparent solar cells, highlighting their potential in diverse applications. Key manufacturing processes and efficiency enhancement techniques, including silicon wafer production and thin-film deposition, are thoroughly examined. The review further explores the integration of PV systems into smart grids and building management systems, supported by real-world case studies. Economic and enviro",
+  "doi": "10.1016/j.ecmx.2025.100952",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 5
+  },
+  "meta": {
+   "cited_by_count": 284,
+   "type": "review",
+   "venue": "Energy Conversion and Management: X",
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S2590174525000844/pdf",
+   "openalex_id": "https://openalex.org/W4408107668"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "OrihuelaConde/LiteRtLmSharp",
+  "url": "https://github.com/OrihuelaConde/LiteRtLmSharp",
+  "published": "2026-12-17",
+  "authors": [
+   "OrihuelaConde"
+  ],
+  "summary": "Unofficial .NET bindings for Google's LiteRT-LM — on-device LLM inference (Gemma) for Windows, Linux, Android, macOS & MAUI (★15, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "hung-yueh/react-native-litert-lm",
+  "url": "https://github.com/hung-yueh/react-native-litert-lm",
+  "published": "2026-12-17",
+  "authors": [
+   "hung-yueh"
+  ],
+  "summary": "High-performance on-device LLM inference for React Native, powered by LiteRT-LM and Nitro Modules (★68, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs",
+  "url": "https://arxiv.org/abs/2612.27039v1",
+  "published": "2026-12-16",
+  "authors": [
+   "Abhishek Tyagi",
+   "Bharadwaj Veeravalli",
+   "Xuanyao Fong"
+  ],
+  "summary": "Mixture-of-Experts (MoE) models reduce inference computation through sparse expert activation, but loading expert weights remains a performance bottleneck. Small expert footprints and predictable routing create an opportunity to prefetch weights into on-chip caches before execution. Yet existing software prefetching primarily targets CPU-GPU transfers, leaving this on-chip opportunity under-exploited. We propose ExpertFetch, an autonomous caching unit alongside GPU L2 that coordinates expert prediction, prefetching, and residency management. A compact neural predictor anticipates future expert selections and supports online adaptation through near-memory computation. A prefetch controller limits interference between prefetch traffic and memory accesses from executing inference kernels, while kernel metadata ensures that expert weights remain resident until the kernels finish and triggers cache-space reclamation upon completion. Trace-driven simulations of real BurstGPT workloads show reductions in mean time-to-first-token (TTFT), time-per-output-token (TPOT), and end-to-end (E2E) latency of 29.4%, 40.2%, and 37.5%, respectively.",
+  "doi": null,
+  "arxiv_id": "2612.27039v1",
+  "query": "abs:\"in-memory computing\"",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Numerical certificates for optical channel discrimination with shared detection loss",
+  "url": "https://zenodo.org/records/25322448",
+  "published": "2026-12-17",
+  "authors": [
+   "Chiang, Po-Jui"
+  ],
+  "summary": "This dataset contains numerical certificates and reproduction software for comparing photon counting with preset coherent probes under shared detection loss. It covers the exchange-channel phase theorem, exact number-state risk, fixed arm losses, four passive-array operating points, optimized prices and nine combinations of mode count and grid resolution. The 81-mode comparison assumes a specified source law, energy budget and cycle time. No experimental measurements are included. In version 1.4, the full driver passed all 31 stages in one uninterrupted run of 2,542.852 s. The classical stage took 753.133 s. Both source propagations completed all 8,192 cells. The run recomputed the roots and residues, checked all coarse and refined cell pairs, optimized the two price families and regenerated all nine grids. Timings depend on the host. The separate replay and exchange runs passed all 8 and 17 stages, respectively. The accompanying verification JSON lists the stage results, elapsed times, program digests and checks against the archived values. The full run used the frozen source tree. All files extracted from this ZIP matched that tree. The two shorter runs used a clean extraction of",
+  "doi": "10.5281/zenodo.25322448",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A lower bound of −9.1773 for the Lennard-Jones energy per particle in three dimensions, verified in Lean",
+  "url": "https://zenodo.org/records/25323818",
+  "published": "2026-12-17",
+  "authors": [
+   "Pérez-Sánchez, Horacio"
+  ],
+  "summary": "For the Lennard-Jones potential V(r) = r⁻&sup1;&sup2; &minus; 2r⁻⁶ we prove that any N distinct points of ℝ&sup3; have energy at least &minus;9.1773 N. The best published constant we know of is &minus;14.316 (Yuhjtman, 2015). The hexagonal close-packed crystal attains &minus;8.6111 per particle, so the remaining gap is less than 0.57. The proof uses the linear programming method of Cohn, Elkies and Kumar. An explicit function of positive type lies below V, and its value at the origin gives the constant. The two inequalities it must satisfy become the non-negativity of two integer polynomials. The complete proof, including the Fourier analysis, is formalized in Lean 4 with Mathlib and uses only the three standard axioms. The PDF is the paper. The ZIP file contains the Lean sources, the certificate and the script that converts it to integers (version 1.0.1). The paper is licensed under CC BY 4.0 and the code under the MIT license. The exploration was conceived and directed by the author. Claude (Anthropic), an AI system, proposed the bound and the method, computed the certificate, wrote the Lean proof and drafted the paper under that direction. The work has not been peer reviewed. Ve",
+  "doi": "10.5281/zenodo.25323818",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 3,
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Living with the fossa: spatial co-occurrence and temporal niche differentiation among Madagascar's endemic carnivores",
+  "url": "https://zenodo.org/records/25295582",
+  "published": "2026-12-17",
+  "authors": [
+   "Avesani Zaborra, Federica"
+  ],
+  "summary": "This dataset contains the detection histories and site covariates used in the occupancy models of the fossa ( Cryptoprocta ferox ) and four native small carnivores in the Maromizaha New Protected Area, eastern Madagascar. Data were collected at 41 camera-trap stations between March and May 2025. Files 1. Matrix_fossa.csv : weekly detection history of the fossa. Rows are camera-trap stations ( site ) and columns are 14 seven-day sampling occasions ( week_1 to week_14 ). 1 = detected; 0 = not detected; NA = camera not operating. 2. Matrix_others_carnivores.csv : weekly detection history of the native small carnivores, in the same format. Detections of four species are pooled: ring-tailed vontsira ( Galidia elegans ), spotted fanaloka ( Fossa fossana ), eastern falanouc ( Eupleres goudotii ) and broad-striped vontsira ( Galidictis fasciata ). 3. Variable.csv : covariates for each station ( Siti = station ID, matching site in the other files). Tree_cover : tree canopy cover within a 100 m buffer (%) Dist_edge : distance to the nearest forest edge (m) Elev : elevation (m a.s.l.) Dist_build : distance to the nearest human settlement (m) TRI : Terrain Ruggedness Index (not used in the mod",
+  "doi": "10.5281/zenodo.25295582",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PIVA-DB: visual quality assessment database for immersive video",
+  "url": "https://zenodo.org/records/25043414",
+  "published": "2026",
+  "authors": [
+   "Dziembowski, Adrian",
+   "Grzelka, Adam",
+   "Klóska, Dominika",
+   "Mieloch, Dawid",
+   "Stankowski, Jakub",
+   "Szydełko, Błażej"
+  ],
+  "summary": "PIVA-DB is a subjective visual quality database of coded natural multiview immersive video. It contains six Full HD natural multiview sequences (Carpark - E02, Street - E03, Hall - E04, Fencing - L01, MartialArts - L03, Choreo - L04; 65 frames, 25 fps) processed with 11 coding and view-synthesis configurations: the MPEG Immersive Video (MIV) Main profile (TMIV 3.1, 11.2 and 24.0), MIV with decoder-side depth estimation, and VVC simulcast coding with two view synthesizers. Each configuration was evaluated at three bitrates (45, 15 and 5 Mbps, denoted QP1-QP3), which gives 198 test conditions. The record contains: - the reconstructed views at all source camera positions for every test condition (2,310 sequences) and the 70 uncompressed reference views, which allow full-reference metrics to be computed; - the 594 rendered viewing trajectories (posetraces, 8 s each) that were rated by the participants; - mean opinion scores (MOS, 0-10 scale) from 160 viewers, obtained with the absolute category rating method on a 2D monitor (piva-db-mos.json); - SHA-256 hashes and Python scripts for preparing the data and computing objective metrics. All videos are YUV 4:2:0 10-bit, stored as lossless ",
+  "doi": "10.5281/zenodo.25043414",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Unified Genomic Model with OmniDNA-20M and ITS for better Fungal classification",
+  "url": "https://zenodo.org/records/24560937",
+  "published": "2026-11-26",
+  "authors": [
+   "Madhuanand, Logambal",
+   "Pershukova, Anna",
+   "Desmond, Colin",
+   "Pomirleanu, Lidia",
+   "Harteveld, Arno",
+   "Heijke, Victor",
+   "Vos, Rutger",
+   "Kresa, Dominika"
+  ],
+  "summary": "This deposit provides the fine-tuned Omni-DNA-20M ( zehui127/Omni-DNA-20M ) fungal ITS2 taxonomic classification model checkpoint ( .pt ), serialized class mappings ( labelencoders.json ), and preprocessing/training configuration files. The omnidna_ITS.pt (version 1) file is a PyTorch checkpoint (compatible with Python 3.10 , torch&gt;=2.2,&lt;2.5 , transformers&gt;=4.46 , accelerate&gt;=1.1 , and einops ) saved as a dictionary with keys model_state_dict , encoder_name , num_classes_per_level , and encoder_revision . Because the classifier wraps Omni-DNA-20M in a custom multi-head architecture ( MultiHeadTaxonomyModel ) requiring trust_remote_code=True , weights must be loaded into the model class defined in the naturalis-taxonomy-classifier-mlops . import json import torch from transformers import AutoTokenizer # Import MultiHeadTaxonomyModel from naturalis-taxonomy-classifier-mlops checkpoint = torch.load(\"omnidna_ITS.pt\", map_location=\"cpu\", weights_only=True) revision = checkpoint.get(\"encoder_revision\") tokenizer = AutoTokenizer.from_pretrained( checkpoint[\"encoder_name\"], revision=revision, trust_remote_code=True, ) model = MultiHeadTaxonomyModel( encoder_name=checkpoint[\"enc",
+  "doi": "10.5281/zenodo.24560937",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "model",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Unified Genomic Model with OmniDNA-20M and CO1 for better Insecta classification",
+  "url": "https://zenodo.org/records/24779002",
+  "published": "2026-12-03",
+  "authors": [
+   "Madhuanand, Logambal",
+   "Pershukova, Anna",
+   "Desmond, Colin",
+   "Pomirleanu, Lidia",
+   "Harteveld, Arno",
+   "Heijke, Victor",
+   "Vos, Rutger",
+   "Kresa, Dominika"
+  ],
+  "summary": "This deposit provides the fine-tuned Omni-DNA-20M ( zehui127/Omni-DNA-20M ) metazoan (animal) mitochondrial COI (CO1) taxonomic classification model checkpoint ( .pt ), serialized class mappings ( label_encoders.json ), and preprocessing/training configuration files. The omnidna_co1.pt (version 1) file is a PyTorch checkpoint (compatible with Python 3.10 , torch&gt;=2.2,&lt;2.5 , transformers&gt;=4.46 , accelerate&gt;=1.1 , and einops ) saved as a dictionary with keys model_state_dict , encoder_name , num_classes_per_level , and encoder_revision . Because the classifier wraps Omni-DNA-20M in a custom multi-head architecture ( MultiHeadTaxonomyModel ) requiring trust_remote_code=True , weights must be loaded into the model class defined in the naturalis-taxonomy-classifier-mlops repository. import json import torch from transformers import AutoTokenizer # Import MultiHeadTaxonomyModel from naturalis-taxonomy-classifier-mlops checkpoint = torch.load(\"omnidna_co1.pt\", map_location=\"cpu\", weights_only=True) revision = checkpoint.get(\"encoder_revision\") tokenizer = AutoTokenizer.from_pretrained( checkpoint[\"encoder_name\"], revision=revision, trust_remote_code=True, ) model = MultiHeadTa",
+  "doi": "10.5281/zenodo.24779002",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "model",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin",
+  "url": "https://arxiv.org/abs/2612.23081v1",
+  "published": "2026-12-13",
+  "authors": [
+   "Keqin Xie"
+  ],
+  "summary": "Standard autoregressive models tie context reading and target computation in one uniform stack, forcing memory/compute to scale symmetrically over long histories and prediction frontiers. Homogeneous looped Transformers relax fixed depth via weight reuse but repeat full-sequence passes and overwrite shared residual workspace. We introduce Asymmetric Two-Sweep Architecture (ATSA), a backbone-agnostic paradigm separating linear-time reading and exclusive prefix maintenance from target-selective latent refinement. Pass 1 processes all N tokens once via a linear-time recurrent encoder, a dense latent sweep over a shared procedure library, and exclusive FP32 prefix memory; Pass 2 gathers only M<<N targets and re-executes same procedure weights conditioned on prefix memory plus Pass-2-only sparse Mixture-of-Experts bank. We prove a bfloat16 stagnation bound requiring FP32 prefix-memory accumulation, and show convexly pooled shared-weight multi-workspace branches incur collinear terminal gradients; a collapse confirmed empirically (W=3 cosine similarity 0.99895). In matched 124M from-scratch study (1.0B FineWeb-Edu tokens), ATSA outperforms modernized Transformer by 1.67 FineWeb-Edu PPL, ",
+  "doi": null,
+  "arxiv_id": "2612.23081v1",
+  "query": "abs:\"in-memory computing\"",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "An Absorbing Problem: Second-Order Key Recovery from the Masked Keccak Absorption of a Unified ML-KEM/ML-DSA FPGA Implementation",
+  "url": "https://zenodo.org/records/25195575",
+  "published": "2026-12-14",
+  "authors": [
+   "Urrutibeaskoa, Peio",
+   "Munuera, Diego",
+   "Dobias, Patrik",
+   "Malina, Lukas",
+   "Rioja, Unai"
+  ],
+  "summary": "Source code for the anonymous submission \"An Absorbing Problem: Second-Order Key Recovery from the Masked Keccak Absorption of a Unified ML-KEM/ML-DSA FPGA Implementation\". It extends the unified masked ML-KEM and ML-DSA hardware of Two Birds, One Mask with a countermeasure against leakage while masked Keccak absorbs a message. Readme.md lists the changes and explains how to run the tests. As with the base design, it is released for non-commercial use only (see LICENSE ). &nbsp; Dataset Power traces of the ChipWhisperer CW305 board during ML-KEM-768 Decapsulation. The traces contain the operation of the sec_decoder, sec_converse, and keccak absorb. For the acquisition CW305's clock was set to 25MHz, sampled at 500MS/s, and finally resampled to 2 samples/clock cycle. We provide the following files: One profiling dataset with random keys and random messages (cw305_masked_diky_profiling.h5) Three datasets for the CCA attack; one per polynomial of the secret key (cw305_masked_diky_CCA_poly_{0,1,2}.h5) One dataset for the CCA attack with the countermeasure, for the first polynomial of the secret key (cw305_masked_diky_countermeasure_CCA_poly_0.h5) Data format and structure The datasets ",
+  "doi": "10.5281/zenodo.25195575",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "virtual-chip": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
+  "url": "https://arxiv.org/abs/2612.25084v1",
+  "published": "2026-12-15",
+  "authors": [
+   "Ribka Tiruneh",
+   "Joseph A. Kilgore",
+   "Gina C. Adam"
+  ],
+  "summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed to support associative memory through recurrent excitation, inhibitory regulation, and synaptic plasticity. Although full-scale CA3 models have demonstrated robust cell-assembly formation and retrieval, whether these functions persist in highly reduced networks with severe size and connectivity constraints remains unclear. We investigate associative memory and pattern completion in CA3-inspired spiking neural networks with three cell types, reduced by scale factors of 1:100, 1:1,000 and 1:10,000 and compare them with a full-scale model of 84,053 neurons. We propose a joint optimization of resting activity, firing rates and memory, and use it to tune the network parameters. We evaluate retrieval with a correlation-based reconstruction score. We also report other memory measures precision, recall, and the specificity of recall to the cued assembly. When half of an assembly was cued, the reduced networks completed patterns on held-out random seeds a",
+  "doi": null,
+  "arxiv_id": "2612.25084v1",
+  "query": "abs:\"neuromorphic\" AND abs:\"energy efficiency\"",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Factorized Fast Memories for Linearizing Vision Transformers",
+  "url": "https://arxiv.org/abs/2612.23861v1",
+  "published": "2026-12-15",
+  "authors": [
+   "Yuxin Mao",
+   "Yuting He",
+   "Zhen Qin",
+   "Jinxing Zhou",
+   "Yuchao Dai",
+   "Yonghong Tian"
+  ],
+  "summary": "Linearizing pretrained Vision Transformers into test-time training (TTT) layers replaces softmax attention with fast memories updated on the current image. A single fast memory superimposes the associations of all patches, so queries from different regions retrieve similar responses, while replicating complete fast learners repeats feature adaptation for every copy. Since the adapted feature map describes the whole image, we propose Factorized Fast Memories (FFM), which factorize a fast learner into one image-adaptive feature map shared within each head and multiple bank-specific associative states. Each additional bank adds only an associative matrix and reuses query features computed once. Learned write assignments distribute patches across banks and summarize each bank's keys into an image-dependent address, through which each query reads a content-based mixture of banks. The same assignments define bank-level relational distillation, which aggregates teacher attention into query-to-bank targets that supervise these reads. Memory computation remains linear in token count for a fixed bank count and feature dimension. By linearizing pretrained Transformers, FFM achieves 72.19/79.4",
+  "doi": null,
+  "arxiv_id": "2612.23861v1",
+  "query": "abs:\"in-memory computing\"",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Demonstrating the dynamics of bark beetle outbreaks with the individual-based model SIMBEETLE",
+  "url": "https://zenodo.org/records/25323938",
+  "published": "2026-12-15",
+  "authors": [
+   "Hossfeld, Marten",
+   "Meyer, Katrin M."
+  ],
+  "summary": "Mass outbreaks of bark beetles cause significant economic damage in forests. It is thus crucial to understand the complex interactions involved in bark beetle outbreaks. We therefore developed the individual-based, spatially explicit model SIMBEETLE to simulate the local population and infestation dynamics of the European spruce bark beetle ( Ips typographus ). We used SIMBEETLE as a demonstration model for illustrating and better understanding the spatiotemporal processes and patterns involved in bark beetle infestations in an unmanaged stand. The model captures the effects of climate, forest density, the whole beetle life cycle, individual beetle behavior, and different sources of beetle mortality on bark beetle population dynamics. To enable rapid, interactive simulations, bark beetles are represented as super-individuals. We implemented a super-individual as a collective of a dynamic number of individual beetle cohorts with similar properties. This significantly increased simulation speed. Model scenarios indicated that the most extensive beetle infestations occurred in the presence of both windthrow and drought. Sensitivity analysis using Morris screening showed that beetle po",
+  "doi": "10.3897/ibe.2.225340",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and derived data for: Warming and regulated disinfection by-products in US public water systems (TTHM and HAA5, EPA SYR4 2012–2019)",
+  "url": "https://zenodo.org/records/25294149",
+  "published": "2026-12-16",
+  "authors": [
+   "Uzun, Halil Ibrahim"
+  ],
+  "summary": "This archive contains the code, preregistration, deviation log and derived analysis files that reproduce every number, table and figure of the article \"Warming and regulated disinfection by-products in US public water systems: within-location temperature sensitivity of TTHM and HAA5 from eight years of compliance monitoring\". The analysis links total trihalomethane (TTHM) and haloacetic acid (HAA5) compliance samples from the US EPA Six-Year Review 4 dataset (2012&ndash;2019) to daily county air temperature and estimates within-location temperature sensitivity with sampling-point and year fixed effects, separating a day-of-year climatology from a 14-day anomaly. The confirmatory analysis followed a plan fixed after a five-state pilot. Further analyses cover replication on 2006&ndash;2011 samples, same-sample water temperature (DBP ICR, Georgia, New York City, California), negative-control outcomes, comparison with SDWIS violations, and locational running annual average (LRAA) exceedances under warming. Contents: Python code (run_all.py and scripts 01&ndash;35), shared functions (su1/), preregistration with SHA-256 hash and deviation log, results tables, figures, and derived analysi",
+  "doi": "10.5281/zenodo.25294149",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Example Dataset for PointMLP+",
+  "url": "https://zenodo.org/records/25311587",
+  "published": "2026-12-17",
+  "authors": [
+   "xxx"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25311587",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "biodiversitydata-se/mol-mod: v10.6.5",
+  "url": "https://zenodo.org/records/25324899",
+  "published": "2026-12-17",
+  "authors": [
+   "Maria Prager",
+   "Martin Norling",
+   "Matti Andreas Kähäri",
+   "Pontus Freyhult",
+   "Mats Bovin",
+   "Manash Shah"
+  ],
+  "summary": "v10.6.5 Patch release: processing scripts and docs. Changed One email to the provider before publication: the handover email lists the changes from output/changes.txt (field in italics), and the separate changes email ( changes-email-generator.R , changes-email-template.html , section 16 call) is removed. The import no longer waits for the provider; objections are fixed in the database (#100). handover-email-generator.R can be run from the dataset folder after import: it falls back to the dataset sheet of output/&lt;datasetID&gt;-adm.xlsx , and links to the lowercase IPT short name (#100). Provider emails: the submitted file reference is in italics, and the emails end with one short sign-off (name, team) (#100). docs/data-management.md : IPT metadata steps before the handover (title, licence, inferred coverage, auto-generated citation; an existing provider account is only added as resource manager) (#100). Fixed Second pass of asv-input-processing.R failed in section 16 with object 'taxonomy_dt' not found (#100). Section 8 no longer warns about type coercion when building emof from mixed numeric and text Sample columns; output unchanged (#100). Deployment: no configuration changes;",
+  "doi": "10.5281/zenodo.25324899",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 469,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supplementary_Data_S1_CiteSpace_Project_Files.zip",
+  "url": "https://zenodo.org/records/25324338",
+  "published": "2026-12-17",
+  "authors": [
+   "HE, MINWEN",
+   "Zhai, Wenya",
+   "Pan, Yanbin",
+   "Wang, Siwen",
+   "Yao, Chonghuai"
+  ],
+  "summary": "CiteSpace Data Source and File Description Following the initial screening, a total of 2,117 bibliographic records were exported from the Web of Science (WoS). CiteSpace was subsequently used to identify and remove 789 duplicate records, resulting in a final dataset of 1,328 unique bibliographic records for analysis. The CiteSpace project files are organized into four folders: 1. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; input: Contains the original bibliographic records exported from WoS before deduplication. 2. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; output: Contains the 1,328 unique bibliographic records retained after deduplication. 3. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; data: Contains the same 1,328 bibliographic records organized by publication year for subsequent bibliometric analysis. This folder also includes the list of WoS accession numbers and the deduplication log. 4. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; project: Contains the CiteSpace project configuration files, keyword co-occurrence network data, clustering results, and associated visualization outputs, including the keyword co-occurrence network, keyword clustering map, and keyword cluster timeline. These files are provid",
+  "doi": "10.5281/zenodo.25324338",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "other",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "microICING",
+  "url": "https://zenodo.org/records/25094950",
+  "published": "2026-12-17",
+  "authors": [
+   "Ciciani, Matteo",
+   "Valkiers, Sebastiaan",
+   "Mengoni, Claudia",
+   "Cereseto, Anna",
+   "Segata, Nicola"
+  ],
+  "summary": "microICING is a dataset of 9,008,672 insertion clusters (ICs) identified through large-scale comparative genomics of 1.35 million isolate genomes and metagenome-assembled genomes (MAGs), capturing a huge diversity of prokaryotic mobile genetic elements (MGEs). It includes sequence representatives, genomic context, functional annotations, and scripts to profile the ICs present in a genome.&nbsp;",
+  "doi": "10.5281/zenodo.25094950",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "COVID-ARE-Konsultationsinzidenz",
+  "url": "https://zenodo.org/records/25324574",
+  "published": "2026-12-17",
+  "authors": [
+   "Goerlitz, Luise",
+   "Tolksdorf, Kristin",
+   "Prahm, Kerstin",
+   "Preuß, Ute",
+   "Krupka, Simon",
+   "Wunderlich, Juliane",
+   "Gvaladze, Tamar",
+   "Haas, Walter",
+   "Buda, Silke"
+  ],
+  "summary": "Im Datensatz \"COVID-ARE-Konsultationsinzidenz\" des Robert Koch-Instituts werden wöchentliche Inzidenzen von ambulanten Konsultationen mit akuter respiratorischer Erkrankung (ARE) und zusätzlicher COVID-19-Diagnose in Deutschland bereitgestellt. Über das syndromische Surveillance-Modul SEED-ARE werden aus Sentinelpraxen Daten von gesetzlich versicherten Patientinnen und Patienten mit einer akuten Atemwegserkrankung inklusive der jeweiligen ICD-10-Diagnosecodes elektronisch übermittelt. Die COVID-ARE-Konsultationsinzidenz wird pro 100.000 Einwohner und nach Altersgruppen ausgewiesen. Der Datensatz ermöglicht eine zeitnahe Einschätzung der Krankheitslast und unterstützt evidenzbasierte Entscheidungen im Infektionsgeschehen mit COVID-19.",
+  "doi": "10.5281/zenodo.25324574",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 25374,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Hot-wet strength retention of aerospace composites versus wet Tg margin: dataset and analysis code",
+  "url": "https://zenodo.org/records/25324185",
+  "published": "2026-12-17",
+  "authors": [
+   "Sahin, Oguzhan"
+  ],
+  "summary": "This record contains the dataset and the analysis code behind the article \"Wet glass-transition margin as a predictor of hot-wet design knockdowns for aerospace composite structures: evidence from 57 qualified material systems\" (O. Sahin, submitted for publication). Data. Summary statistics were transcribed from 35 NCAMP statistical analysis reports and 21 AGATE/NIAR material-allowables reports published by the National Institute for Aviation Research (Wichita State University). They cover 57 material systems: 51 thermosets (mostly epoxy prepregs, plus wet lay-up, resin-infusion and braided RTM systems with carbon, E-glass, S2-glass and quartz fibres) and 6 thermoplastics (PEEK and LM-PAEK). For each property, environment and data basis the archive gives the mean and, where reported, the standard deviation, coefficient of variation, specimen and batch counts and B-basis value, together with the dry and wet glass-transition temperatures and the conditioning of each system. Every value carries its source report, table and text line, so it can be checked against the original report. The reports themselves are not included; data/sources.csv lists them with their public links. Code. The",
+  "doi": "10.5281/zenodo.25324185",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 9,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Fractal Ladder of Prime Density: Quadratic Scale and Linear Error",
+  "url": "https://zenodo.org/records/25323491",
+  "published": "2026-12-17",
+  "authors": [
+   "Skrynnik, Sergey"
+  ],
+  "summary": "The work continues the geometric model of the distribution of primes [2] and the work &ldquo;The Number Arrow and the Line 1/2&rdquo; [1]. The geometric formula for the number of odd composites up to p&sup2;, N(p) = 1 + 3(p &minus; 1)(p &minus; 3)/8, is treated as the first level of a ladder in which the scale is squared at each step: 5&sup2; &rarr; 5⁴ &rarr; 5⁸ &rarr; 5&sup1;⁶. It is shown that this formula is the best quadratic formula for the level up to 5⁴: it is exact everywhere except for one compensating pair of misses (p = 15 and p = 17). The quadratic lattice of a level holds up to the basis 7 inclusive and breaks down right after it. The error of the formula splits into two superimposed tables: a smooth level correction and an oscillation which, in the explicit formula, is a sum of cosines over the zeros of the zeta function. The main result is a law of levels, checked on exact values of &pi; (x) up to 3&sup3;&sup2; &asymp; 1.9 &middot; 10&sup1;⁵: when the scale is squared, the relative error of the prime count is squared, and the error itself is inverse to the linear scale p = &radic;x obtained from the difference of squares: &epsilon; &middot; p stays of order one at al",
+  "doi": "10.5281/zenodo.25323491",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 1882,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for letter \"Biexciton binding energies and exciton-exciton interaction strengths in Transition-Metal Dichalcogenide Monolayers\"",
+  "url": "https://zenodo.org/records/25323516",
+  "published": "2026-12-17",
+  "authors": [
+   "Wegerhoff, Max",
+   "Linden, Stefan",
+   "Bergschneider, Andrea"
+  ],
+  "summary": "The .zip file contains the data depicted in the figures of the letter \"Biexciton binding energies and exciton-exciton interaction strengths in Transition-Metal Dichalcogenide Monolayers\" and its Supplemental Material, accepted for publication in Phys. Rev. B. Preprint: arXiv:2612.05474. The data for each figure is given as a .csv file with a ',' as the delimiter. The first row contains a header that specifies the variable and its unit for each column. We include a Jupyter notebook that generates minimal versions of the figures in the Letter and the Supplemental Material using the provided .csv files.",
+  "doi": "10.5281/zenodo.25323516",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Every theory about reality is a constraint theory",
+  "url": "https://zenodo.org/records/25323343",
+  "published": "2026-12-17",
+  "authors": [
+   "Swanson, David T."
+  ],
+  "summary": "Question. What does a theory about reality say about it? The paper argues that a theory says something about reality only by excluding ways reality could be, so every theory about reality is a constraint theory, and that a substance or force posited to carry a constraint is then a further claim, owing an account of its own. Six theories, from mechanics to grammar, come first, set side by side before any definition: mechanics in its action form, the second law, natural selection, asset pricing, a statute, and generative grammar. Object. A formal theory: a grain on a set X of candidates, the kernel of a description d, the pairs it records alike, together with a verdict v that depends on a candidate only through its block; its admitted class is A = v⁻¹(1). The constraint a theory states is the quotient X/ker d with the relations its formalizations induce on the blocks, taken up to isomorphism, and a theory is proper, about reality, when its rejected set is not empty. What a theory's makers posited to carry its exclusion is its carrier, and how the posit has fared is its ledger. The apparatus is finite combinatorics, on the partition lattice. Results. (1) Every theory about reality is ",
+  "doi": "10.5281/zenodo.25323343",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Milestones No 08 - Requirements for ESGF-EAST Website and Platform Defined",
+  "url": "https://zenodo.org/records/25322948",
+  "published": "2026-12-17",
+  "authors": [
+   "Lawrence, Bryan",
+   "HOUDMAYER, MARION",
+   "Nuzzo, Alessandra",
+   "Pagé, Christian",
+   "Peters-von Gehlen, Karsten",
+   "Spinuso, Alessandro"
+  ],
+  "summary": "This FUTURA project milestone defines requirements for a new ESGF-EAST Portal, conceived as an evolution of&nbsp;existing Earth System Grid Federation (ESGF) portal capabilities from a predominantly download-oriented service&nbsp;towards an integrated platform for information about available simulations, and discovery, access, and analysis which&nbsp;lowers barriers to learning, and exploits remote access. This activity builds on existing ESGF infrastructure and&nbsp;experience gained through Climate4Impact, Climate Explorer, ENES, IRISCC, EXPECT and related European&nbsp;initiatives. The objective is not to replace these services, but to provide a coherent framework with direct ESGF&nbsp;access, with which users can move seamlessly between discovery, scientific understanding, processing, and analysis -&nbsp;and do so with minimal data movement.",
+  "doi": "10.5281/zenodo.25322948",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Stable and conserving dynamics of correlated electrons at linear cost",
+  "url": "https://zenodo.org/records/25322634",
+  "published": "2026-12-17",
+  "authors": [
+   "Tuovinen, Riku",
+   "Pavlyukh, Yaroslav"
+  ],
+  "summary": "This data supports numerical results in Figures 1 and 2 of our manuscript.&nbsp;",
+  "doi": "10.5281/zenodo.25322634",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Analysis code and results for: Neutrophil-to-lymphocyte ratio and tumour mutational burden in checkpoint-inhibitor response",
+  "url": "https://zenodo.org/records/25323558",
+  "published": "2026-12-17",
+  "authors": [
+   "Abdalrazak, Hanen"
+  ],
+  "summary": "Python and R code, model estimates, tables and figures for a re-analysis of the public cohort of Valero et al. (2,037 patients with eighteen cancer types treated with immune checkpoint inhibitors). The analysis tests whether the neutrophil-to-lymphocyte ratio modifies the association between tumour mutational burden and objective response, and examines overall and progression-free survival. No patient-level data are included; the code downloads the public dataset (10.5281/zenodo.4293814, CC BY 4.0). Code is released under the MIT licence; results, tables and figures under CC BY 4.0.",
+  "doi": "10.5281/zenodo.25323558",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]
