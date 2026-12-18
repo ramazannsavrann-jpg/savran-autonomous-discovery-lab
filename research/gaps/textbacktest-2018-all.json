@@ -2,7 +2,7 @@
  "hypothesis": "H-future-technologies-002",
  "cutoff": 2018,
  "post_end": 2025,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "evidence_class": "B",
  "method": "H-C1 — metin düzeyi boşluğun geriye dönük testi (kesim ≤ 2018, ölçüm 2019–2025).\n\nSoru: 2026-12-01'de etiket boşluğunun (keywords.id) büyük ölçüde OpenAlex etiketleme yapaylığı olduğu görüldü ve\n`gaps.text_check` eklendi: A–C'nin başlık+özette birlikte geçme oranı, A'nın KARDEŞ kavramlarının (aynı baş isim,\nör. '… batteries') C ile birlikte geçme oranıyla karşılaştırılır. Bu \"kardeş tabanlı metin boşluğu\" geleceği\n(boşluğun kapanmasını / A–C'nin hızlı büyümesini) öngörüyor mu?\n\nYöntem (sızıntısız; adaylar ve ölçütler yalnız publication_year ≤ kesim verisiyle):\n  1. Aday havuzu: gaps.backtest_seed ile aynı iki adımlı yürüyüş (kesim öncesi etiket ağı), yol puanına göre ilk `pool`.\n  2. Kardeşler: kesim öncesi komşu adlarından gaps.siblings (A ile aynı baş isim); en büyük n_sib tanesi (metin),\n     Σn(S) ≥ MIN_SIB_TEXT değilse tohum dışlanır (küçük taban = gürültü; ilk denemede Mg–S 44 eser → oranlar 0).\n  3. Her C için (başlık+özet, kesim öncesi): co(A,C), co(S,C) → beklenen = n(A)·Σ_S co(S,C)/Σ_S n(S) (havuzlu),\n     metin oranı = (beklenen+1)/(co+1), Poisson p.\n  4. Gruplar: `gap` = beklenen ≥ 3 olanlardan metin oranı en büyük k; `matched` = her gap çiftine kesim öncesi\n     co(A,C) sayısı en yakın, metin oranı < 1,5 olan aday (aynı başlangıç sayısı, ama kardeşlere göre eksik değil:\n     ortalamaya dönüş etkisini ayırır); `random` = havuzdan rastgele k.\n  5. Sonuç: ln büyüme = ln((co_post+1)/n_post(A)) − ln((co_pre+1)/n_pre(A)) (A'nın payı içinde A–C payının değişimi).\n\nÖnceden kayıtlı ölçüt (research/hypotheses/future-technologies/H-future-technologies-002-*.yaml):\n  birincil = tohum düzeyinde işaret-çevirme permütasyon testi, ort(gap − matched) ln büyüme > 0, p < 0,01\n  → ancak o zaman metin boşlukları \"öngörü\" diye sunulabilir. Aksi halde araştırma sorusu (E) olarak kalırlar.",
  "seeds": [
@@ -728,10 +728,432 @@
     "convolutional neural networks": 31850
    },
    "error": "kesimde metin eseri az (176 < 300)"
+  },
+  {
+   "seed": "homomorphic encryption",
+   "a": {
+    "id": "homomorphic-encryption",
+    "name": "homomorphic encryption",
+    "n": 12285
+   },
+   "cutoff": 2018,
+   "post_end": 2025,
+   "n_text_pre": 3375,
+   "n_text_post": 9582,
+   "siblings": {
+    "data encryption": 5903,
+    "public-key encryption": 3404
+   },
+   "pool": 16,
+   "rows": [
+    {
+     "c": "big data",
+     "path_score": 0.01075,
+     "co_pre": 104,
+     "co_post": 406,
+     "sib_rate": 0.011927,
+     "expected_pre": 40.25,
+     "text_ratio": 0.393,
+     "p_pre": 1.0,
+     "log_growth": 0.3114
+    },
+    {
+     "c": "cloud service providers",
+     "path_score": 0.01015,
+     "co_pre": 83,
+     "co_post": 137,
+     "sib_rate": 0.007521,
+     "expected_pre": 25.38,
+     "text_ratio": 0.314,
+     "p_pre": 1.0,
+     "log_growth": -0.5471
+    },
+    {
+     "c": "data anonymization",
+     "path_score": 0.00902,
+     "co_pre": 1,
+     "co_post": 33,
+     "sib_rate": 0.000645,
+     "expected_pre": 2.18,
+     "text_ratio": 1.588,
+     "p_pre": 0.36051,
+     "log_growth": 1.7897
+    },
+    {
+     "c": "data sharing",
+     "path_score": 0.0087,
+     "co_pre": 44,
+     "co_post": 428,
+     "sib_rate": 0.012141,
+     "expected_pre": 40.98,
+     "text_ratio": 0.933,
+     "p_pre": 0.71513,
+     "log_growth": 1.2113
+    },
+    {
+     "c": "distributed computing",
+     "path_score": 0.00842,
+     "co_pre": 24,
+     "co_post": 55,
+     "sib_rate": 0.003331,
+     "expected_pre": 11.24,
+     "text_ratio": 0.49,
+     "p_pre": 0.99973,
+     "log_growth": -0.237
+    },
+    {
+     "c": "information-theoretic security",
+     "path_score": 0.00681,
+     "co_pre": 6,
+     "co_post": 11,
+     "sib_rate": 0.000967,
+     "expected_pre": 3.26,
+     "text_ratio": 0.609,
+     "p_pre": 0.9514,
+     "log_growth": -0.5045
+    },
+    {
+     "c": "virtualization",
+     "path_score": 0.00675,
+     "co_pre": 41,
+     "co_post": 132,
+     "sib_rate": 0.020415,
+     "expected_pre": 68.9,
+     "text_ratio": 1.664,
+     "p_pre": 0.0002,
+     "log_growth": 0.1092
+    },
+    {
+     "c": "electoral technology",
+     "path_score": 0.00671,
+     "co_pre": 0,
+     "co_post": 0,
+     "sib_rate": 0.0,
+     "expected_pre": 0.0,
+     "text_ratio": 1.0,
+     "p_pre": 1.0,
+     "log_growth": -1.0435
+    },
+    {
+     "c": "personal data",
+     "path_score": 0.00582,
+     "co_pre": 48,
+     "co_post": 158,
+     "sib_rate": 0.004298,
+     "expected_pre": 14.51,
+     "text_ratio": 0.316,
+     "p_pre": 1.0,
+     "log_growth": 0.1336
+    },
+    {
+     "c": "software as a service",
+     "path_score": 0.0058,
+     "co_pre": 8,
+     "co_post": 6,
+     "sib_rate": 0.000967,
+     "expected_pre": 3.26,
+     "text_ratio": 0.474,
+     "p_pre": 0.99354,
+     "log_growth": -1.2948
+    },
+    {
+     "c": "encryption",
+     "path_score": 0.00569,
+     "co_pre": 3375,
+     "co_post": 9582,
+     "sib_rate": 1.0,
+     "expected_pre": 3375.0,
+     "text_ratio": 1.0,
+     "p_pre": 0.0,
+     "log_growth": -0.0002
+    },
+    {
+     "c": "data availability",
+     "path_score": 0.00558,
+     "co_pre": 9,
+     "co_post": 49,
+     "sib_rate": 0.002256,
+     "expected_pre": 7.62,
+     "text_ratio": 0.862,
+     "p_pre": 0.76307,
+     "log_growth": 0.5659
+    },
+    {
+     "c": "k-anonymity",
+     "path_score": 0.00481,
+     "co_pre": 12,
+     "co_post": 47,
+     "sib_rate": 0.000967,
+     "expected_pre": 3.26,
+     "text_ratio": 0.328,
+     "p_pre": 0.99996,
+     "log_growth": 0.2628
+    },
+    {
+     "c": "Infrastructure as a Service",
+     "path_score": 0.00474,
+     "co_pre": 6,
+     "co_post": 7,
+     "sib_rate": 0.000537,
+     "expected_pre": 1.81,
+     "text_ratio": 0.402,
+     "p_pre": 0.99733,
+     "log_growth": -0.91
+    },
+    {
+     "c": "secure protocols",
+     "path_score": 0.00463,
+     "co_pre": 46,
+     "co_post": 63,
+     "sib_rate": 0.003868,
+     "expected_pre": 13.05,
+     "text_ratio": 0.299,
+     "p_pre": 1.0,
+     "log_growth": -0.7348
+    },
+    {
+     "c": "security threats",
+     "path_score": 0.00455,
+     "co_pre": 33,
+     "co_post": 134,
+     "sib_rate": 0.010315,
+     "expected_pre": 34.81,
+     "text_ratio": 1.053,
+     "p_pre": 0.42256,
+     "log_growth": 0.3354
+    }
+   ],
+   "groups": {
+    "gap": [
+     "virtualization"
+    ],
+    "matched": [
+     "data sharing"
+    ],
+    "random": [
+     "information-theoretic security",
+     "big data",
+     "data sharing",
+     "data anonymization",
+     "cloud service providers"
+    ]
+   }
+  },
+  {
+   "seed": "protein folding",
+   "a": {
+    "id": "protein-folding",
+    "name": "protein folding",
+    "n": 62867
+   },
+   "cutoff": 2018,
+   "post_end": 2025,
+   "n_text_pre": 29112,
+   "n_text_post": 9819,
+   "siblings": {
+    "RNA folding": 2287,
+    "peptide folding": 749
+   },
+   "pool": 16,
+   "rows": [
+    {
+     "c": "Staphylococcus aureus",
+     "path_score": 0.00776,
+     "co_pre": 48,
+     "co_post": 28,
+     "sib_rate": 0.001976,
+     "expected_pre": 57.53,
+     "text_ratio": 1.195,
+     "p_pre": 0.11474,
+     "log_growth": 0.5623
+    },
+    {
+     "c": "alpha-synuclein",
+     "path_score": 0.00747,
+     "co_pre": 48,
+     "co_post": 24,
+     "sib_rate": 0.0,
+     "expected_pre": 0.0,
+     "text_ratio": 0.02,
+     "p_pre": 1.0,
+     "log_growth": 0.4139
+    },
+    {
+     "c": "ubiquitination",
+     "path_score": 0.00644,
+     "co_pre": 145,
+     "co_post": 87,
+     "sib_rate": 0.001976,
+     "expected_pre": 57.53,
+     "text_ratio": 0.401,
+     "p_pre": 1.0,
+     "log_growth": 0.5806
+    },
+    {
+     "c": "proteasomal degradation",
+     "path_score": 0.0055,
+     "co_pre": 102,
+     "co_post": 51,
+     "sib_rate": 0.000988,
+     "expected_pre": 28.77,
+     "text_ratio": 0.289,
+     "p_pre": 1.0,
+     "log_growth": 0.4033
+    },
+    {
+     "c": "amyotrophic lateral sclerosis",
+     "path_score": 0.00541,
+     "co_pre": 124,
+     "co_post": 91,
+     "sib_rate": 0.000659,
+     "expected_pre": 19.18,
+     "text_ratio": 0.161,
+     "p_pre": 1.0,
+     "log_growth": 0.7803
+    },
+    {
+     "c": "homology modeling",
+     "path_score": 0.00538,
+     "co_pre": 190,
+     "co_post": 56,
+     "sib_rate": 0.003294,
+     "expected_pre": 95.89,
+     "text_ratio": 0.507,
+     "p_pre": 1.0,
+     "log_growth": -0.1224
+    },
+    {
+     "c": "ubiquitin-proteasome system",
+     "path_score": 0.00499,
+     "co_pre": 123,
+     "co_post": 65,
+     "sib_rate": 0.000329,
+     "expected_pre": 9.59,
+     "text_ratio": 0.085,
+     "p_pre": 1.0,
+     "log_growth": 0.4562
+    },
+    {
+     "c": "Huntington's disease",
+     "path_score": 0.00475,
+     "co_pre": 162,
+     "co_post": 82,
+     "sib_rate": 0.000988,
+     "expected_pre": 28.77,
+     "text_ratio": 0.183,
+     "p_pre": 1.0,
+     "log_growth": 0.4119
+    },
+    {
+     "c": "antibacterial activity",
+     "path_score": 0.00427,
+     "co_pre": 11,
+     "co_post": 19,
+     "sib_rate": 0.001647,
+     "expected_pre": 47.94,
+     "text_ratio": 4.079,
+     "p_pre": 0.0,
+     "log_growth": 1.5977
+    },
+    {
+     "c": "Pseudomonas aeruginosa",
+     "path_score": 0.0041,
+     "co_pre": 81,
+     "co_post": 38,
+     "sib_rate": 0.001318,
+     "expected_pre": 38.36,
+     "text_ratio": 0.48,
+     "p_pre": 1.0,
+     "log_growth": 0.3437
+    },
+    {
+     "c": "transcriptional regulation",
+     "path_score": 0.0039,
+     "co_pre": 144,
+     "co_post": 83,
+     "sib_rate": 0.009552,
+     "expected_pre": 278.08,
+     "text_ratio": 1.925,
+     "p_pre": 0.0,
+     "log_growth": 0.5409
+    },
+    {
+     "c": "amyloid-beta",
+     "path_score": 0.00386,
+     "co_pre": 51,
+     "co_post": 36,
+     "sib_rate": 0.002306,
+     "expected_pre": 67.12,
+     "text_ratio": 1.31,
+     "p_pre": 0.02455,
+     "log_growth": 0.7465
+    },
+    {
+     "c": "protein folding kinetics",
+     "path_score": 0.00377,
+     "co_pre": 276,
+     "co_post": 30,
+     "sib_rate": 0.000659,
+     "expected_pre": 19.18,
+     "text_ratio": 0.073,
+     "p_pre": 1.0,
+     "log_growth": -1.1032
+    },
+    {
+     "c": "proteasome",
+     "path_score": 0.0037,
+     "co_pre": 508,
+     "co_post": 250,
+     "sib_rate": 0.002635,
+     "expected_pre": 76.71,
+     "text_ratio": 0.153,
+     "p_pre": 1.0,
+     "log_growth": 0.3798
+    },
+    {
+     "c": "bovine serum albumin",
+     "path_score": 0.00347,
+     "co_pre": 58,
+     "co_post": 33,
+     "sib_rate": 0.0,
+     "expected_pre": 0.0,
+     "text_ratio": 0.017,
+     "p_pre": 1.0,
+     "log_growth": 0.5357
+    },
+    {
+     "c": "unfolding kinetics",
+     "path_score": 0.00334,
+     "co_pre": 112,
+     "co_post": 14,
+     "sib_rate": 0.002306,
+     "expected_pre": 67.12,
+     "text_ratio": 0.603,
+     "p_pre": 1.0,
+     "log_growth": -0.9325
+    }
+   ],
+   "groups": {
+    "gap": [
+     "antibacterial activity",
+     "transcriptional regulation"
+    ],
+    "matched": [
+     "Staphylococcus aureus",
+     "ubiquitination"
+    ],
+    "random": [
+     "alpha-synuclein",
+     "bovine serum albumin",
+     "transcriptional regulation",
+     "ubiquitination",
+     "proteasomal degradation"
+    ]
+   }
   }
  ],
  "summary": {
-  "seeds_used": 3,
+  "seeds_used": 5,
   "_excluded": [
    "CRISPR: kardeş tabanı küçük (Σn = 0 < 1000)",
    "federated learning: kesimde metin eseri az (114 < 300)",
@@ -740,36 +1162,36 @@
    "quantum error correction: kardeş tabanı küçük (Σn = 0 < 1000)"
   ],
   "gap": {
-   "pairs": 10,
-   "mean_log_growth": -0.1112
+   "pairs": 13,
+   "mean_log_growth": 0.0874
   },
   "matched": {
-   "pairs": 10,
-   "mean_log_growth": -0.1376
+   "pairs": 13,
+   "mean_log_growth": 0.0753
   },
   "random": {
-   "pairs": 15,
-   "mean_log_growth": -0.2852
+   "pairs": 25,
+   "mean_log_growth": 0.0183
   },
   "primary": {
    "test": "tohum düzeyi işaret-çevirme, ort(gap − matched) ln büyüme > 0",
-   "n_seeds": 3,
-   "mean_diff": 0.5469,
-   "p": 0.375,
+   "n_seeds": 5,
+   "mean_diff": 0.2073,
+   "p": 0.3438,
    "threshold": 0.01
   },
   "secondary": {
    "pair_level_vs_matched": {
-    "n": 10,
-    "p": 0.4766
+    "n": 13,
+    "p": 0.4836
    },
    "seed_level_vs_random": {
-    "n": 3,
-    "p": 0.375,
-    "mean_diff": 0.5736
+    "n": 5,
+    "p": 0.2812,
+    "mean_diff": 0.3904
    }
   },
-  "spearman_mean": 0.178,
-  "verdict": "yetersiz veri (3 tohum < 8): karar verilmez"
+  "spearman_mean": 0.243,
+  "verdict": "yetersiz veri (5 tohum < 8): karar verilmez"
  }
 }
