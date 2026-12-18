@@ -1,0 +1,323 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Three range guards do not give the strong quotient of the Case4 orthomodular table",
+  "url": "https://zenodo.org/records/25377255",
+  "published": "2026-12-18",
+  "authors": [
+   "Higuchi, Joaquim Reizi"
+  ],
+  "summary": "抄録 In the 50-element orthomodular table Case4, the previously studied quotient by three one-sided range guards is strictly larger than the quotient detected by all strong Hilbert charts. Three two-sided coatom polynomials vanish in every strong chart, over either field. Each has norm exactly one in the old guarded quotient, norm zero in the strong quotient, and is independent of the other two modulo the old guards. The proof uses the two exhaustive projection decompositions and the exact closed joins of the three source pairs. A compression estimate also excludes strong approximation of particular guarded weak probes without any pad or rank hypotheses. We retain more detailed local results on moving guard intervals, exact source recoupling, and prescribed scalar and noncommuting lifts. Whether the three additional identities suffice to give the strong quotient remains open. This is not a new embedding result for the bare table. 検証範囲(Lean で形式検証した範囲と未検証部分) The paper proves strict separation of the old three-guard quotient from the quotient detected by all strong charts of this particular table, and does not claim equality after adding the new identities. The nine bundled finite repla",
+  "doi": "10.5281/zenodo.25377255",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Magnetic nanoparticle dynamics outcomes in Guatemala: evidence from postdoctoral research",
+  "url": "https://zenodo.org/records/25378650",
+  "published": "2003-08-01",
+  "authors": [
+   "Turner1, Samir"
+  ],
+  "summary": "Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation. The research design uses a laboratory validation, chosen because it permits a structured reading of evidence under the conditions that characterize Guatemala. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable Evans and Brown (1984). The study treats magnetic nanoparticle dynamics as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. For researchers, the study offers a reproducible account of how magnetic nanoparticle dynamics can be investigated in a setting where data are partial and context is consequential. Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (Meyer and Kelly, 1969). The evidence base combines field notes spanning 1993-1999 with around 120 sites, allowing the ana",
+  "doi": "10.83842/1aq3a496",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Tamralipta and Korea: Buddhist Pilgrimage, Maritime Networks and Cultural Connections across Asia",
+  "url": "https://zenodo.org/records/25378711",
+  "published": "2026",
+  "authors": [
+   "Prof. Mukul Basu"
+  ],
+  "summary": "Long before the modern nation-state, formal diplomacy and industrial shipping, the connected waters of the Indian Ocean, the Bay of Bengal and the South China Sea formed a layered oceanic highway linking South, Southeast and East Asia (Chaudhuri, 1985; Ray, 2003). Within this premodern world, two distant regions took part in overlapping circuits of Buddhist pilgrimage, intellectual and textual exchange, and indirect trade: Tamralipta, ancient Bengal&rsquo;s foremost estuarine emporium, and the kingdoms of the Korean Peninsula, above all during the Three Kingdoms and Unified Silla periods (Chakrabarti, 2001; Sen, 2003). Separated by open sea and ruled by the seasonal reversal of the monsoon winds, Korea and eastern India were nevertheless joined by scholar-monks, Sanskrit manuscripts, relics, beads and prestige goods (Bopearachchi, 2014; Tripati, 2011). Careful history, however, must keep two kinds of statements apart. One kind is well supported by texts and material remains. The other consists of hypotheses, such as a direct, unmediated voyage between Korea and Tamralipta, that are plausible but unproven. Why does this connection deserve study? There are at least three reasons. Fir",
+  "doi": "10.5281/zenodo.25378711",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Equality and Exclusive Recognition in Stochastic, Quantum and Affine Finite Automata: Lean 4 formalization",
+  "url": "https://zenodo.org/records/25378502",
+  "published": "2026-12-18",
+  "authors": [
+   "Combarro, Elías F.",
+   "Rúa, Ignacio F."
+  ],
+  "summary": "Lean 4 formalization of the main mathematical results of Equality and Exclusive Recognition in Stochastic, Quantum and Affine Finite Automata . The source distribution contains 21 Lean modules, including proofs of four auxiliary results from the literature and a unary supplement extending Corollary 5.3 to every finite nonempty alphabet and every interior cutpoint. The four-state unary witness is not claimed to be minimal. Independent local compilation on 18 December 2026 verified all 21 source modules and all 36 reported axiom checks using Lean 4.33.1 and Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474 . The accompanying report records the exact source hash, environment and verification transcript. The unary supplement is an extension of the formalization; it does not modify the submitted manuscript.",
+  "doi": "10.5281/zenodo.25378502",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "El retorno a la educación formal y su relación con las oportunidades de empleabilidad y emprendimiento en adultos con escolaridad inconclusa en Ecuador",
+  "url": "https://zenodo.org/records/25378232",
+  "published": "2026-12-18",
+  "authors": [
+   "Tuquinga Cercado, Mariuxi Alexandra",
+   "Enríquez Loaiza, Guillermo Daniel",
+   "Tuquinga Cercado, Alexis Edison"
+  ],
+  "summary": "El retorno a la educaci&oacute;n formal puede mejorar las oportunidades de los adultos que interrumpieron su escolaridad, pero los registros educativos, laborales y empresariales miden poblaciones distintas. El objetivo fue analizar qu&eacute; relaciones pueden sostenerse entre el retorno educativo, la empleabilidad y el emprendimiento en adultos con escolaridad inconclusa en Ecuador. Se realiz&oacute; un an&aacute;lisis documental comparativo de cuatro fuentes focales ecuatorianas de acceso p&uacute;blico, con normativa y estudios complementarios. Se contrastaron recuentos administrativos, tasas nacionales y un estudio local; las diferencias se calcularon en puntos porcentuales sin combinar denominadores. El Ministerio inform&oacute; 127.278 personas matriculadas y 39.237 tituladas en ofertas flexibles 2024&ndash;2025, sin identificar una misma cohorte de seguimiento. En el mercado laboral, la brecha de empleo adecuado entre bachillerato y educaci&oacute;n b&aacute;sica pas&oacute; de 15,0 puntos en 2024 a 16,2 en 2025. En el &aacute;mbito empresarial, la actividad temprana baj&oacute; de 33,37% a 29,63%, y los negocios establecidos representaron 6,52% en 2025. En Ventanas, el est",
+  "doi": "10.5281/zenodo.25378232",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Improved effective bounds for the concentration of the runs of unit valuations in nontrivial 3x+1 cycles",
+  "url": "https://zenodo.org/records/25377640",
+  "published": "2026-12-18",
+  "authors": [
+   "Cerdá Bennassar, Miguel"
+  ],
+  "summary": "In a nontrivial cycle of the accelerated Collatz map on odd integers, the exponents equal to 1 form maximal cyclic runs. An earlier paper obtained an exact identity that measures, through certain penalties, how far several runs fall short of the elementary bound for their concentration, and posed the problem of bounding these penalties with effective constants. This paper solves it. We prove a local lemma for two consecutive chosen runs that bounds their penalties from below in terms of the length of the first one, with an explicit logarithmic error. The proof combines an equation between the two runs with Pad&eacute; approximants to the powers of 1 &minus; z evaluated at &minus;8. The common factor of their coefficients is bounded by factorial ratios, without bounds for the Chebyshev function, so there are no height thresholds. A linear recurrence transfers the lemma to any number of runs and gives a family of positive effective constants. It follows that, in every nontrivial cycle, any two runs contain less than 58.629 % of the exponents equal to 1, any three less than 73.793 % and any four less than 82.878 %. For every number of runs, the leading coefficient obtained is smaller ",
+  "doi": "10.5281/zenodo.25377640",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 8,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Cellular senescence markers and institutional choice in Equatorial Guinea: postdoctoral evidence",
+  "url": "https://zenodo.org/records/25378836",
+  "published": "2003-08-01",
+  "authors": [
+   "Yamamoto1, Sofia",
+   "Mensah2, Elena",
+   "Powell1, Jonas"
+  ],
+  "summary": "Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations. The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value. The evidence base combines archival documents spanning 1994-1999 with around 480 firms, allowing the analysis to connect documented patterns with interpretive judgement. The research design uses a bench-to-field translation study, chosen because it permits a structured reading of evidence under the conditions that characterize Equatorial Guinea. For researchers, the study offers a reproducible account of how cellular senescence markers can be investigated in a setting where data are partial and context is consequential. Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (Koch and Kelly 1988). Attention is given to quality, which serves as the main evaluative lens for interpreting the evidence and ",
+  "doi": "10.83842/y3payf68",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Child behavioral interventions outcomes in Lesotho: evidence from postdoctoral research",
+  "url": "https://zenodo.org/records/25378755",
+  "published": "2003-08-01",
+  "authors": [
+   "Mensah1, Owen",
+   "Turner2, Bruno"
+  ],
+  "summary": "The central objective is to explain how child behavioral interventions is shaped by local institutions, resource conditions, and practical implementation choices in Lesotho. For practitioners and decision-makers in Lesotho, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible. The results also indicate that small operational adjustments can matter substantially when they target clearly identified bottlenecks and when responsibilities are unambiguous. The argument is intentionally specific to Lesotho and psychology, because generic prescriptions risk hiding the mechanisms that matter most in practice. For researchers, the study offers a reproducible account of how child behavioral interventions can be investigated in a setting where data are partial and context is consequential. Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (Garcia et al., 1980). The research design uses a survey and scale validation study, chosen because it permits a structured readin",
+  "doi": "10.83842/sx6nav69",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Uruguay under pressure: a postdoctoral study of assessment feedback quality",
+  "url": "https://zenodo.org/records/25378705",
+  "published": "2003-08-01",
+  "authors": [
+   "Bennett1, Elif",
+   "Peterson2, Sana",
+   "Hoffman3, Sven",
+   "Barnes1, Diego"
+  ],
+  "summary": "The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value. Overall, the study provides a large, context-sensitive account of assessment feedback quality that can inform future research, policy refinement, and professional practice in comparable settings. The research design uses a quasi-experimental classroom study, chosen because it permits a structured reading of evidence under the conditions that characterize Uruguay. For practitioners and decision-makers in Uruguay, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible. The evidence base combines monitoring logs spanning 1996-2000 with around 48 records, allowing the analysis to connect documented patterns with interpretive judgement. The results also indicate that small operational adjustments can matter substantially when they target clearly identified bottlenecks and when responsibilities are unambiguous. By comparing observed patterns with documented expectations, the study identifies where prog",
+  "doi": "10.83842/jz4vhe24",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "kaiyuy/leandojo-lean4-tacgen-byt5-small",
+  "url": "https://huggingface.co/kaiyuy/leandojo-lean4-tacgen-byt5-small",
+  "published": "2023-06-25",
+  "authors": [
+   "kaiyuy"
+  ],
+  "summary": "model · - · indirme 695 · beğeni 15 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 695,
+   "likes": 15,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Tamralipta and Sri Lanka: Shared Maritime and Cultural Heritage",
+  "url": "https://zenodo.org/records/25378237",
+  "published": "2026",
+  "authors": [
+   "Yen Sokne, Cambodia"
+  ],
+  "summary": "This chapter examines Tamralipta and Sri Lanka within a shared maritime history in which the sea connected religious communities, commercial settlements, and royal courts. Their relationship extended beyond the exchange of commodities. Ships also carried travellers, sacred objects, diplomatic gifts, and knowledge, creating connections that shaped religious and cultural life across the Indian Ocean. Sri Lankan historical traditions associate Tamralipta with significant encounters between the island and the Indian mainland. The Chinese pilgrim Faxian&rsquo;s account also presents it as a centre of Buddhist activity and a departure point for Sri Lanka. Read together, these sources highlight Tamralipta&rsquo;s importance as a maritime gateway through which commerce, Buddhist learning, and cultural exchange linked the two regions (Ray, 1994). This chapter argues that the shared heritage of Tamralipta and Sri Lanka rests on three related processes: maritime communication, Buddhist transmission, and historical remembrance. A royal embassy described in a chronicle cannot be assessed in precisely the same manner as a journey narrated by a participant. Similarly, the religious meaning attach",
+  "doi": "10.5281/zenodo.25378237",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "kingjones777/Ling-3.0-flash-Research-ROCmFP4-STRIX_LEAN-GGUF",
+  "url": "https://huggingface.co/kingjones777/Ling-3.0-flash-Research-ROCmFP4-STRIX_LEAN-GGUF",
+  "published": "2026-08-23",
+  "authors": [
+   "kingjones777"
+  ],
+  "summary": "model · text-generation · indirme 709 · beğeni 0 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 709,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "mit"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Online Reconstruction of Mean Arterial Pressure from Sparse Clinical Measurements",
+  "url": "https://zenodo.org/records/25377805",
+  "published": "2026-12-18",
+  "authors": [
+   "Nenadović, Miloš",
+   "Janev, Valentina",
+   "Wittenstein, Jakob"
+  ],
+  "summary": "Although vital signs in intensive care are usually monitored continuously, often only hourly values are stored in the patient documentation system, so clinical systems and models relying on documented data frequently lack current values of key variables. This paper investigates online reconstruction, in which an unobserved vital sign is estimated using only past measurements and other observations available at the prediction timestamp. The proposed model extends set-based and continuousvalue embedding approaches for irregular clinical time series: a time-aware recurrent state is combined with learned corrections through which information is exchanged between heart rate and mean arterial pressure (MAP). The model is developed on 8,637 mechanically ventilated ICU stays from MIMIC-IV and evaluated on HiRID, where 2-min recordings are downsampled to simulate charting intervals of up to 180 minutes. When simultaneous systolic and diastolic pressures are unavailable or withheld, a MAP mean absolute error of 6.86 mmHg is achieved, compared with 8.43 mmHg for carry-forward and 7.43 mmHg for nearest-neighbor estimation. The cross-variable corrections account for one quarter of the improveme",
+  "doi": "10.5281/zenodo.25377805",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Response surface optimization of entropy generation in Eyring-Powell hybrid nanofluid flow using the Levenberg-Marquardt algorithm",
+  "url": "https://doi.org/10.1016/j.nxnano.2026.100997",
+  "published": "2027-06",
+  "authors": [
+   "Priyanka Pavuldass",
+   "P. Bala Anki Reddy"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.nxnano.2026.100997",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

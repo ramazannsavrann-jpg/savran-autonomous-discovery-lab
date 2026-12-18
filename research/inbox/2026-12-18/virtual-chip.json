@@ -1,0 +1,325 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SOC Cognitive: From Alerts to Actions with HITL Playbooks — Code, Data, and Results",
+  "url": "https://zenodo.org/records/25368630",
+  "published": "2026-12-17",
+  "authors": [
+   "Ortiz-Garcés, Iván",
+   "Andrade, Roberto",
+   "Miño-Ayala, Jorge"
+  ],
+  "summary": "Replication package for the manuscript SOC Cognitive: From Alerts to Actions with HITL Playbooks (Future Internet, under revision). It contains the pre-registration and amendment log of a scripted, exploratory replay evaluation on DDoS-AT-2022 captures (constructed attack-over-background overlays; programmed decision policies; no human participants), the evaluation and analysis code, SHA-256 digests of the 45 input captures (not redistributed), derived per-second header records, constructed episodes, episode-level outputs, an independent re-run, and a LangGraph reference implementation with an Ansible playbook and a system-level benchmark conducted during the revision. Code is released under the MIT licence; derived data and results under CC BY-NC-SA 4.0, the licence of the source dataset (Mittal, Kumar and Behal, 2023, doi:10.1007/s43538-023-00159-9).",
+  "doi": "10.5281/zenodo.25368630",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 8,
+   "license": "cc-by-nc-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication Package for: 'Resource-Aware Scheduling and Performance Evaluation of Multi-Omics Network Pipelines on Heterogeneous HPC Clusters'",
+  "url": "https://zenodo.org/records/25260368",
+  "published": "2026-12-16",
+  "authors": [
+   "Mitrevski, Pece",
+   "Ristevski, Blagoj",
+   "Savoska, Snezana"
+  ],
+  "summary": "This replication package contains the Python source code, cluster topology specifications, trace calibration audit logs, summary benchmark tables, and publication figures for: Mitrevski, P., Ristevski, B., &amp; Savoska, S. &ldquo;Resource-Aware Scheduling and Performance Evaluation of Multi-Omics Network Pipelines on Heterogeneous HPC Clusters&rdquo; Archive Contents preprocess_workload.py: Normalizes Slurm accounting logs (MIT Supercloud / KIT ForHLR II) across strictly non-overlapping 14-day windows, calibrates per-partition background load to target occupancy, logs clamping/rescaling statistics, and injects parameterized 3-stage multi-omics DAGs simulator.py: Discrete-event Slurm cluster simulator supporting multi-dimensional TRES (CPU, RAM, GPU), dependency chains, single-allocation bundle baselines, stage-decomposed policies, and background-only verification run_sensitivity.py: Automates disjoint two-week replications across 10%, 25%, and 40% foreground workload shares, runs background-only occupancy verification and milder hardware-mismatch penalty sensitivity checks, and generates sensitivity table analyze_results.py: Computes paired replication summaries with 95% Student-t",
+  "doi": "10.5281/zenodo.25260368",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Interleaver benchmark suite: campaign data, primary RS(15,9) campaign and five further campaigns",
+  "url": "https://zenodo.org/records/25362197",
+  "published": "2026-12-17",
+  "authors": [
+   "Sirmen, Refik Tanju"
+  ],
+  "summary": "Campaign data for R. T. Sirmen, \"A Code-Aware Evaluation Framework for Interleavers Under Burst Errors: Metric Taxonomy, Validation, and Parameter Provenance,\" arXiv:2612.25157, 2026. Version 2.1.0 holds the campaigns of version 2.0.0, unchanged, and adds scorecard_v120.zip, the scorecard of all thirty metrics as computed by code release 1.2.0, and the current Supplementary Material. The primary campaign is RS(15,9) under four burst regimes on two length grids (1.02 million records). The five further campaigns of Section 8.8 are RS(31,21), RS(24,16) (RS(31,23) shortened), RS(15,11), RS(15,7), and RS(15,9) with the error density below capacity, each in campaign_&lt;code&gt;.zip; 4.97 million trial records in all. DATA_README.md describes every file and how to reproduce the article with the code record.",
+  "doi": "10.5281/zenodo.25362197",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 991,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Four-Bit Quantization at High Noise and Fixed-Size Quantization at Low Noise",
+  "url": "https://zenodo.org/records/25361397",
+  "published": "2026-12-17",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "For a uniform binary input X in {-1,1}^n, noisy channel output Y obtained via independent flips of probability p in [0, 1/2] (correlation rho = 1 - 2p), and any deterministic quantizer Q with at most 2^k labels (allowing unequal cell masses and unused labels), we establish five theorems on the multibit Courtade-Kumar problem. First, using an exact integer-certified trigonometric majorant on 23 parameter boxes and a concentrated-moment rigidity bound, we prove the single-cell level-one Fourier inequality W_1(1_A) &lt;= (12/5)a^2 + a/10 (for a = Pr(A)) with quantitative stability and equality only at codimension-four subcubes, giving B(Q) &lt;= 4 for all 16-label quantizers. Second, we prove the sharp Shannon mutual information bound I(Q(X);Y) &lt;= k C(p) for 2 &lt;= k &lt;= 4, all n &gt;= k, and 0 &lt;= rho &lt;= 1/400, with equality only for codimension-k subcube tilings. Third, via clipped entropy dissipation, two-scale Fourier approximation, and a rare-slice lower bound, we prove I(Q(X);Y) &lt;= k C(p) for every fixed k &gt;= 2 and every n &gt;= k on an explicit dimension-independent low-noise interval 0 &lt;= p &lt;= 2^{-4P}. Fourth, we prove that no Gaussian partition into 32,",
+  "doi": "10.5281/zenodo.25361397",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "sparq: source code at the ESWC 2027 resource paper revisions (d7c95d3; benchmarked builds d366b0f, 98fe5bb and 8d2fade), with conformance and benchmark records",
+  "url": "https://zenodo.org/records/25367838",
+  "published": "2026-12-18",
+  "authors": [
+   "Wright, Jesse"
+  ],
+  "summary": "Source archives of sparq, an open-source RDF triple store and SHACL validation engine written in Rust, as described in the ESWC 2027 Resources-track paper by J. Wright, J. Zhao and N. Shadbolt. sparq-d7c95d3-source.zip : git archive of commit d7c95d30fd661d67de2277eaa837c1913ce99cf2 (version 0.1.8 line, 16 December 2026), the revision the paper describes and the conformance results refer to. sparq-d366b0f-source.zip : git archive of commit d366b0fe276d5ef88a999dd3ae396c2f79ddee79, the build measured in the paper's performance section. It adds seven commits to d7c95d3, including the benchmark harness and the change that runs equality FILTER joins as hash joins by default in the server (pull request 7578). sparq-eswc2027-supplementary.zip : per-case outcomes of the conformance test-suite reruns cited in the paper, the records of both 16 December SPARQL benchmark runs (in the second, QLever ran with its result cache enabled), the SP2Bench reference-answer checker and the benchmark harness. sparq-d366b0f-to-98fe5bb.patch.gz : git patch from commit d366b0f to commit 98fe5bba16c2eb8526e2cb2708d0c6f574ee17d7, the build measured in the 17 December runs. Applied to sparq-d366b0f-source.zip ",
+  "doi": "10.5281/zenodo.25367838",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "santaandria/mevpy: mevpy v2",
+  "url": "https://zenodo.org/records/25366278",
+  "published": "2026-12-18",
+  "authors": [
+   "Santa Andria",
+   "Enrico Zorzetto",
+   "Miniussi, Arianna"
+  ],
+  "summary": "mevpy is a Python package for extreme value analysis using the Metastatistical Extreme Value Distribution (MEVD) . The MEVD derives the distribution of block maxima from the underlying ordinary events, accounting for variability between blocks in event counts and distribution parameters. The package provides MEVD estimation, quantiles and return levels with user-specified ordinary-event distributions, including built-in support for Weibull distributions fitted by probability-weighted moments and Gamma distributions fitted by L-moments. Additional features include multi-annual estimation windows, bootstrap confidence intervals, a Generalized Extreme Value (GEV) benchmark, and tools and worked examples for daily rainfall and flood frequency analysis. Version 2 is a rewrite and extension of the original mevpy package developed by Enrico Zorzetto . The rewrite and integration were carried out by Santa Andria , with flood-analysis routines contributed by Arianna Miniussi .",
+  "doi": "10.5281/zenodo.25366278",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 9,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Architecture of Intelligent Succession: Artificial Intelligence and the Redistribution of Inherited Responsibilities",
+  "url": "https://zenodo.org/records/25363857",
+  "published": "2026-12-18",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "Artificial intelligence systems increasingly depend on models whose developers may retire or replace them independently of the institutions that use them. A company relying on a particular model must then select a successor while preserving the services and obligations its customers have come to depend upon. The replacement may offer superior general capabilities without satisfying every requirement of the original arrangement. Conversely, a model that performs less well on some measures may form part of a more effective system when other components compensate for its limitations. This creates a problem distinct from selecting the highest-performing successor: how can the responsibilities entrusted to an intelligent system remain fulfilled when the components carrying them change? The Architecture of Intelligent Succession: Artificial Intelligence and the Redistribution of Inherited Responsibilities examines the relationship between technological replacement and the continuity of institutional responsibility. Its central proposition is that a successor need not inherit every capability of its predecessor if the new arrangement adequately preserves the legitimate functions those cap",
+  "doi": "10.5281/zenodo.25363857",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Interleaver Benchmark Suite: parameter provenance, metric taxonomy and validated metrics (code)",
+  "url": "https://zenodo.org/records/25363701",
+  "published": "2026-12-18",
+  "authors": [
+   "Sirmen, Refik Tanju"
+  ],
+  "summary": "MATLAB implementation of the interleaver evaluation suite of 'A Code-Aware Evaluation Framework for Interleavers Under Burst Errors: Metric Taxonomy, Validation, and Parameter Provenance' (arXiv:2612.25157): canonical interleaver implementations with declared parameter rules, the length-grid generator, precomputed permutation tables, the metric implementations, the simulation harness, the drivers of the five further campaigns, and the analysis scripts that regenerate every table and figure of the article and its Supplementary Material. Six optional Python 3 scripts re-derive selected claims independently of the harness. Release 1.2.0 scores thirty metrics: it adds excessLoad and four metrics from the literature, each in its own file, extends every supplementary analysis to all of them, redraws Figures 2, 4 and 5, and removes every third-party file. No campaign number changes. The campaign data are archived separately (see related identifiers).",
+  "doi": "10.5281/zenodo.25363701",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 17,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The loss of informed prophet gains under realisation-dependent ordering",
+  "url": "https://zenodo.org/records/25363132",
+  "published": "2026-12-18",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "Banerjee, Jiang and Munagala, §7, final paragraph ask whether one stopping rule, chosen without knowing the utility function, can retain a positive fraction of the informed prophet ratio above one half when the adversary sees all draws before ordering them. Keep the source's informed benchmark, the worst fixed-order informed ratio. The retained fraction can tend to zero even with independent identically distributed draws. For \\(n\\ge2\\), each draw equals two with probability \\(1/n^2\\) and otherwise is equally likely to be zero or one. The two threshold utilities, reaching one and reaching two, generate the increasing utility comparisons on this support. In any fixed order accept the first draw of value 2, also accepting a draw of value 1 in the last \\(b=\\lceil\\sqrt n\\rceil\\) positions. The respective ratios are at least \\(1-2^{-b}\\) and \\(1-b/n\\). The informed excess therefore tends to \\(1/2\\). Now put all ones first, then twos, then zeros, uniformly shuffling labels within each value. This ordering uses no private randomness of the rule. Let \\(a\\) be the probability of taking a one conditional on no twos. Conditional on exactly one two, the number of opening ones changes from \\(\\op",
+  "doi": "10.5281/zenodo.25363132",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Price indexability and computation for finite AIMD models",
+  "url": "https://zenodo.org/records/25363096",
+  "published": "2026-12-18",
+  "authors": [
+   "He, Zixuan"
+  ],
+  "summary": "An additive-increase multiplicative-decrease router admits a window \\(i\\) and moves to \\(u(i)=\\min(i+1,N)\\), earning \\(r_i-\\nu w_i\\) at work price \\(\\nu\\). Rejection earns zero and moves to \\(d(i)\\le i\\). Avrachenkov et al., §6.1 after Definition 2 and Proposition 2 ask whether admission is governed by a statewise price cutoff. It is, for finite rewards, positive nondecreasing work and reset increments \\(d(i+1)-d(i)\\in\\{0,1\\}\\). For any stationary binary rule with discounted work vector \\(W\\), the additional work from admitting once is \\[ G_i=w_i+\\beta(W_{u(i)}-W_{d(i)})&gt;0\\qquad(0\\le\\beta&lt;1). \\] A first zero as the discount increases would violate the work comparison along the unit upward steps. Consequently the optimal admission advantage decreases through zero with price in each state. The cutoffs have limits as \\(\\beta\\uparrow1\\). This is a price order within each state. It imposes no ordering of the states by window size, and average gain alone need not distinguish a single initial action. The computational question in the conclusion concerns finding the indices efficiently. For \\(d(i)=\\max(1,\\lfloor\\gamma i\\rfloor)\\), \\(0\\le\\gamma&lt;1\\), and \\(w_i=i\\), the entire list t",
+  "doi": "10.5281/zenodo.25363096",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Chernobyl ¹³⁷Cs and neoplasm mortality across Türkiye — data and analysis code",
+  "url": "https://zenodo.org/records/25376428",
+  "published": "2026-12-18",
+  "authors": [
+   "Etli, Yasin"
+  ],
+  "summary": "This archive contains the province-level analytic dataset and the analysis code for the article \"Distinguishing spatial confounding from radiation effects in ecological studies through an apparent Chernobyl&ndash;neoplasm mortality gradient across T&uuml;rkiye\" (Etli, Y., Korkmaz Yal&ccedil;ın, D., Kartal, E. &amp; Aşırdizer, M.). The study is an ecological analysis of the 81 provinces of T&uuml;rkiye. It examines whether the apparent association between modelled Chernobyl 137Cs exposure and neoplasm mortality (2018&ndash;2024) reflects radiation or spatially structured confounding, using dose reconciliation, negative-control outcomes, sequential adjustment with a Shapley decomposition, penalized regression, explicit spatial models and quantitative bias analysis. Contents - data/province_data.csv: analytic dataset (81 provinces), with data/data_dictionary.csv giving the definition, unit, reference period and source of every variable. - data/province_boundaries.geojson: province polygons used to draw the maps in Figure 1 (Natural Earth 5.1.2, public domain). - code/chernobyl_analysis.py: a single Python script that regenerates every table and figure of the article and of its Supplem",
+  "doi": "10.5281/zenodo.25376428",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 296,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Effect of substrate material and screw length on the thread-stripping torque of Confirmat screws in wood-based panels and Scots pine. Dataset",
+  "url": "https://zenodo.org/records/25376409",
+  "published": "2026-12-18",
+  "authors": [
+   "Zasuwik, Adam",
+   "Sydor, Maciej"
+  ],
+  "summary": "Data and analysis code for the article: Sydor, M.; Zasuwik, A.: Effect of substrate material and screw length on the thread-stripping torque of Confirmat screws in wood-based panels and Scots pine. Drvna industrija (manuscript DRVIND.0424, revised version). The thread-stripping torque (M_sz) of 7-mm Confirmat screws (50 and 60 mm long) was measured in the edge of 18-mm MDF and particleboard and in the end grain of Scots pine: 3 &times; 2 factorial design, 6 groups &times; 30 joints = 180 observations. The torque was applied with a click-type torque wrench in 2-Nm steps; the recorded value is the wrench setting at which the thread stripped, so the actual stripping torque of a joint lies in the interval (M_sz &minus; 2 Nm, M_sz]. Files 1. Raw_experimental_data.xlsx &ndash; raw data (sheet Stripping_torque, 180 joints), material properties, annual rings of the pine wood, descriptive statistics, two-way ANOVA and rank tests, characteristic values, and the interval-censored analysis (sheets IC_*). The sheet README describes every sheet and variable. 2. confirmat_interval_censored.py &ndash; interval-censored maximum-likelihood regression used in the revised article (Weibull model; logno",
+  "doi": "10.5281/zenodo.25376409",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 20,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Firm-size panel of AI adoption and ICT skills in 34 European economies, 2021–2025 (Eurostat ICT usage survey)",
+  "url": "https://zenodo.org/records/25376564",
+  "published": "2026-12-18",
+  "authors": [
+   "Nuril, Muhammad Hayyu Hani",
+   "Tampubolon, Liosten Rianna Roosida Ully",
+   "Suyanto",
+   "Augustinah, Fedianty",
+   "Sutarmin"
+  ],
+  "summary": "Analysis-ready panel on enterprise use of artificial intelligence (AI) and digital human capital by firm-size class, built from the Eurostat Community survey on ICT usage and e-commerce in enterprises. It covers 34 European economies (EU member states, Norway, Serbia and four other EU candidate countries), the AI waves 2021, 2023, 2024 and 2025, and ICT skill measures from the preceding year. This dataset supports the preprint From cost to competence (Nuril et al., 2026). Files EU_AI_adoption_panel_processed.zip: panel_ukuran.csv (country × size class × wave, 404 rows: AI use overall and by technology, AI considered, ICT specialists, ICT training of staff and of specialists, recruitment of ICT specialists, hard-to-fill vacancies, each with Eurostat flags), panel_nace.csv (country × industry × wave, 1,632 rows), hambatan.csv (reasons for not using AI, 7,276 rows), eurostat_long.csv (every downloaded cell with flags) and data_hilang.csv (missing cells) EU_AI_adoption_panel_raw_Eurostat.zip: original Eurostat API responses (JSON-stat 2.0) for tables isoc_eb_ai, isoc_eb_ain2, isoc_ske_itspe, isoc_ske_itts, isoc_ske_itrcrs, isoc_ske_itspen2 and isoc_ske_ittn2, with a download log (query",
+  "doi": "10.5281/zenodo.25376564",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset on Urban Sprawl in Austria, 100m resolution, 1975-2020",
+  "url": "https://zenodo.org/records/25183666",
+  "published": "2026-12-18",
+  "authors": [
+   "Brenner, Anna-Katharina",
+   "Krüger, Tobias",
+   "Haberl, Helmut",
+   "Stoeglehner, Gernot",
+   "Behnisch, Martin"
+  ],
+  "summary": "This dataset provides a multi-temporal representation of urban sprawl in Austria for the period 1975&ndash;2020, at 100 m spatial resolution and five-year intervals. Urban sprawl is here defined as the decentralization of housing, employment and economic activities which spatially manifest in scattered, low-density settlement patterns with considerable land take. To quantify sprawl we applied a modified version of the Weighted Urban Proliferation Metric (Jaeger &amp; Schwick, 2014) using the Global Human Settlement Layer( GHSL) Data Package 2023 (European Commission Joint Research Centre, 2023). The application of the method is described in the underlying paper (Brenner et al. 2026).&nbsp; The raster values represent the following categories: Value Description 0 No buildings 1 Low urban sprawl 2 Moderate urban sprawl 3 High urban sprawl -9999 NoData&nbsp; &nbsp; References Brenner, A.-K., Kr&uuml;ger, T., Haberl, H., St&ouml;glehner, G., &amp; Behnisch, M. (2026). Mapping long-term urban&ndash;rural sprawl trajectories at 100 m spatial resolution: Austria&rsquo;s transition from low to high sprawl, 1975&ndash;2020. Journal of Land Use Science, 21 (1), 468&ndash;483. https://doi.org",
+  "doi": "10.5281/zenodo.25183666",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

@@ -1,0 +1,677 @@
+{
+ "date": "2026-12-18",
+ "days": 7,
+ "projects": {
+  "ai-saasavran": [
+   {
+    "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+    "url": "https://doi.org/10.1073/pnas.2422633122",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2025-06-25",
+    "score": 15.67,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 10.67
+    },
+    "claims": [
+     {
+      "value": 48.0,
+      "unit": "%",
+      "metric": "quality",
+      "text": "ving problems significantly improves performance (48% improvement in grades for GPT Base and 127% for G"
+     },
+     {
+      "value": 17.0,
+      "unit": "%",
+      "metric": "other",
+      "text": "ly perform worse than those who never had access (17% reduction in grades for GPT Base)-i.e., unfettere"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 1632,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Reset-amortized IQP sampling and DQC1 trace estimation on a superconducting processor with gate-level access",
+    "url": "https://zenodo.org/records/25259742",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-15",
+    "score": 13.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 9,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 4.54,
+      "unit": "x",
+      "metric": "other",
+      "text": "ual), five-step Echo-IQP (theta=55 deg) achieving 4.54x higher QPU sampling rate (4.53x wall-clock, VIF_L"
+     },
+     {
+      "value": 4.53,
+      "unit": "x",
+      "metric": "other",
+      "text": "55 deg) achieving 4.54x higher QPU sampling rate (4.53x wall-clock, VIF_L2=0.9985) and 3.15x lower mitiga"
+     },
+     {
+      "value": 3.15,
+      "unit": "x",
+      "metric": "other",
+      "text": "mpling rate (4.53x wall-clock, VIF_L2=0.9985) and 3.15x lower mitigated production variance coefficient p"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "gkmsvm-lite",
+    "url": "https://zenodo.org/records/25259535",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-16",
+    "score": 12.72,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 9,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.72
+    },
+    "claims": [
+     {
+      "value": 4.0,
+      "unit": "x",
+      "metric": "resource",
+      "text": ", T=3 ) instead of [N, 4, L] int8 one-hot arrays (4× less memory and direct ingestion into all scoring"
+     },
+     {
+      "value": 3.7,
+      "unit": "x",
+      "metric": "other",
+      "text": "× 300 bp .npz model files from 14.69 to 3.96 MiB (3.7× smaller; unpacks in ~1.0 ms). load_npz() remains"
+     },
+     {
+      "value": 1.25,
+      "unit": "x",
+      "metric": "speed",
+      "text": "er window packing and RC on CPU (Numba; pack_both 1.25× faster on 9800X3D) and single-launch CUD"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "fold-mb: Unified Gröbner-Free Multi-Loop Reduction via Finite Orbit-Lattice Decomposition (Matroid NBC, Algebraic-Matroid Lifts, Blueprint C Rank-Orbit Syzygies, and Tropical Lee–Pomeransky Expansions)",
+    "url": "https://zenodo.org/records/25252546",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-15",
+    "score": 10.24,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 6,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 0.24
+    },
+    "claims": [
+     {
+      "value": 911.0,
+      "unit": "x",
+      "metric": "speed",
+      "text": "Scientific &amp; Computational Breakthroughs: 1. 911x to 1,065x Faster Linear Multivariate PFD (Class I"
+     },
+     {
+      "value": 1065.0,
+      "unit": "x",
+      "metric": "speed",
+      "text": "fic &amp; Computational Breakthroughs: 1. 911x to 1,065x Faster Linear Multivariate PFD (Class I) Solves t"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "breakthrough"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "The Underperformance of the University of Illinois Foundation Endowment, Fiscal Years 2016–2026",
+    "url": "https://zenodo.org/records/25160912",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-13",
+    "score": 8.44,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 1.44
+    },
+    "claims": [
+     {
+      "value": 6.94,
+      "unit": "%",
+      "metric": "other",
+      "text": "public documents, we find that the pool returned 6.94% a year against&nbsp;9.09% for its benchmark and t"
+     },
+     {
+      "value": 25.0,
+      "unit": "%",
+      "metric": "other",
+      "text": "the pool&nbsp;would have been about $771 million (25%) larger on June 30, 2026 had it earned the benchm"
+     },
+     {
+      "value": 6.68,
+      "unit": "%",
+      "metric": "other",
+      "text": "the lowest return of the 16 Big Ten public pools, 6.68% a year against a median of 8.09% for the others,&"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Adaptive Correlation-Aware Quantum Processing (ACAQP): Cost-Aware Fault Recovery for Transformer Computation — Software Feasibility Study and Experimental Evidence",
+    "url": "https://zenodo.org/records/25132319",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-12",
+    "score": 8.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 5,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 80.2,
+      "unit": "%",
+      "metric": "other",
+      "text": "manuscript. Key experimental findings include: An 80.20% reduction in correction requests using TRACE-insp"
+     },
+     {
+      "value": 17.9,
+      "unit": "%",
+      "metric": "speed",
+      "text": "nitoring compared with entropy-based detection. A 17.90% median paired throughput improvement for asynchro"
+     },
+     {
+      "value": 7.51,
+      "unit": "%",
+      "metric": "speed",
+      "text": "ed recovery throughput improvements of 3.95&ndash;7.51% compared with full-blo"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Pappim: Open Corpus and Vision-Language OCR for Historical Printed Lanna",
+    "url": "https://zenodo.org/records/25132607",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-13",
+    "score": 8.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 4,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 3.68,
+      "unit": "%",
+      "metric": "quality",
+      "text": "semble reduces diplomatic character error rate to 3.68% (4.10% normalized), outperforming the best single"
+     },
+     {
+      "value": 4.1,
+      "unit": "%",
+      "metric": "quality",
+      "text": "reduces diplomatic character error rate to 3.68% (4.10% normalized), outperforming the best single 27B mo"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "outperforming"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Reduced-load constants and pointwise comparisons of heavy delay tails",
+    "url": "https://zenodo.org/records/25257315",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-15",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(F(at))"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Unified Gröbner-Free Multi-Loop Reduction via Finite Orbit-Lattice Decomposition Matroid 𝒩ℬ𝒞, Algebraic-Matroid Lifts, Blueprint C Rank-Orbit Syzygies, and Tropical Lee–Pomeransky Expansions",
+    "url": "https://zenodo.org/records/25252321",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-15",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(1)"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ],
+  "future-technologies": [
+   {
+    "title": "Reset-amortized IQP sampling and DQC1 trace estimation on a superconducting processor with gate-level access",
+    "url": "https://zenodo.org/records/25259742",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-15",
+    "score": 12.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 9,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 4.54,
+      "unit": "x",
+      "metric": "other",
+      "text": "ual), five-step Echo-IQP (theta=55 deg) achieving 4.54x higher QPU sampling rate (4.53x wall-clock, VIF_L"
+     },
+     {
+      "value": 4.53,
+      "unit": "x",
+      "metric": "other",
+      "text": "55 deg) achieving 4.54x higher QPU sampling rate (4.53x wall-clock, VIF_L2=0.9985) and 3.15x lower mitiga"
+     },
+     {
+      "value": 3.15,
+      "unit": "x",
+      "metric": "other",
+      "text": "mpling rate (4.53x wall-clock, VIF_L2=0.9985) and 3.15x lower mitigated production variance coefficient p"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Sharp tradeoffs for quantum state search with classical and quantum messages",
+    "url": "https://zenodo.org/records/25163683",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-13",
+    "score": 8.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 2,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(log n)"
+    ],
+    "novelty": [
+     "first",
+     "outperform"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ],
+  "mathematical-discovery": [
+   {
+    "title": "A doubly logarithmic entropy-influence bound for read-k decision trees, biased inputs, and the read-once constant to ten digits",
+    "url": "https://zenodo.org/records/25261357",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-16",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(k)",
+     "O(log log k)",
+     "O(sqrt(k))"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Extended Frege refutations and certified model counting by scaled tensor contraction",
+    "url": "https://zenodo.org/records/25134498",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-13",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(1)",
+     "O(m/&radic;log(m+2))"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Improved effective bounds for the concentration of the runs of unit valuations in nontrivial 3x+1 cycles",
+    "url": "https://zenodo.org/records/25377640",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-18",
+    "score": 6.48,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 1,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 0.48
+    },
+    "claims": [
+     {
+      "value": 73.793,
+      "unit": "%",
+      "metric": "other",
+      "text": "of the exponents equal to 1, any three less than 73.793 % and any four less than 82.878 %. For every number"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "An exact polynomial-time algorithm for the constrained interleaving distance of merge trees",
+    "url": "https://zenodo.org/records/25134398",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-12",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O((n+m)^(2-t))",
+     "O(n + m log(2+a))",
+     "O(nm sqrt(1+D))"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "When bitcoin blocks come slower, fees rise (v1)",
+    "url": "https://zenodo.org/records/25260716",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-15",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 10.0,
+      "unit": "%",
+      "metric": "other",
+      "text": "anation predicts? Yes, strongly: when blocks came 10% slower, the median fee rate was about 36% higher"
+     },
+     {
+      "value": 36.0,
+      "unit": "%",
+      "metric": "other",
+      "text": "ks came 10% slower, the median fee rate was about 36% higher (2016–2024), most at the cheap end. Whethe"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ],
+  "virtual-chip": [
+   {
+    "title": "AIOS: LLM Agent Operating System",
+    "url": "https://doi.org/10.52202/087201-0412",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2025-01-01",
+    "score": 13.19,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 8.19
+    },
+    "claims": [
+     {
+      "value": 2.1,
+      "unit": "x",
+      "metric": "speed",
+      "text": "lts demonstrate that using AIOS can achieve up to 2.1x faster execution for serving agents built by vari"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "novel"
+    ],
+    "code_available": false,
+    "cited_by_count": 291,
+    "evidence_class": "E"
+   },
+   {
+    "title": "When One Digit Matters: Robustness of Open-Source OCR on Financial Documents for Visually Impaired Users",
+    "url": "https://zenodo.org/records/25160036",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-13",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 4,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 35.0,
+      "unit": "%",
+      "metric": "speed",
+      "text": "photos (39% vs 24%, p = 0.013) and tilted photos (35% vs 8%, p &lt; 0.001), and about four times faster"
+     },
+     {
+      "value": 8.0,
+      "unit": "%",
+      "metric": "speed",
+      "text": "(39% vs 24%, p = 0.013) and tilted photos (35% vs 8%, p &lt; 0.001), and about four times faster. OCR"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "SHAP-Based Feature Selection for Multi-Algorithm DDoS Attack Detection: a Comparative Study Raxmatov Furqat Abdirazzoqovich¹, Toshtemirov Muxammadi Shokir o'g'li²",
+    "url": "https://zenodo.org/records/25130837",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-11-12",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 74.0,
+      "unit": "%",
+      "metric": "quality",
+      "text": "s a result, the number of features was reduced by 74–87% while achieving improved accuracy. Experimental r"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
+    "url": "https://arxiv.org/abs/2612.18973v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-12-11",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 2,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 11.1,
+      "unit": "x",
+      "metric": "speed",
+      "text": "AxMs in billion-parameter LLMs. On ViTs, TAME is 11.1x faster in average runtime than the state-of-the-a"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first",
+     "state-of-the-art"
+    ],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ]
+ }
+}

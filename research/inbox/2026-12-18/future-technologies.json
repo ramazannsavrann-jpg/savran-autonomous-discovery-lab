@@ -1,0 +1,742 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration",
+  "url": "https://arxiv.org/abs/2612.28330v1",
+  "published": "2026-12-17",
+  "authors": [
+   "Ziming Dai"
+  ],
+  "summary": "Device-edge collaborative LLM inference under KV-only interfaces, where an on-device small language model shares precomputed key-value caches from long, noisy private histories with a stronger edge LLM while raw text remains local, has become an important paradigm for personalized assistants. Within this collaboration, directly transferring precomputed caches avoids redundant edge prefilling while keeping raw histories on-device. However, through disjoint-donor counterfactual tests and device-unique subset stratification, we reveal that existing cross-model KV baselines readily degenerate into content-insensitive soft prompts on noisy histories, a phenomenon we term faithfulness collapse, while device-edge KV collaboration also faces cross-hop retrieval blind spots and constrained wireless bandwidth. We propose FaithKV, a framework for frozen heterogeneous LLMs centered on restoring faithful, content-dependent KV collaboration. Asymmetric dual-view handshaking and bandwidth-adaptive sparse low-bit uploading deliver relevant cross-hop evidence within wireless budgets, while a manifold-locked anti-shortcut edge translator combining ridge warm-start, native-projection subspace locking",
+  "doi": null,
+  "arxiv_id": "2612.28330v1",
+  "query": "abs:\"small language model\" AND abs:\"on-device\"",
+  "projects": {
+   "future-technologies": 4,
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning",
+  "url": "https://arxiv.org/abs/2612.28168v1",
+  "published": "2026-12-17",
+  "authors": [
+   "Zinan Liu",
+   "Soumyaratna Debnath",
+   "Zhaolin Men",
+   "Lin Wang"
+  ],
+  "summary": "Artificial intelligence has achieved remarkable progress in multimodal understanding through large Vision-Language Models (VLMs), which map visual and linguistic concepts into shared, continuous semantic spaces. However, the immense computational cost of the dense, synchronous matrix multiplications underlying these models fundamentally restricts their deployment in real-time, resource-constrained environments. By contrast, biological nervous systems process complex sensory streams with exceptional energy efficiency using sparse, event-driven temporal spikes. While Spiking Neural Networks (SNNs) replicate this biological efficiency, bridging the representational gap between the continuous, high-dimensional embeddings of modern VLMs and the discrete temporal dynamics of SNNs remains a formidable scientific challenge. Here, we introduce SpikeVLM, an end-to-end spike-guided knowledge distillation framework that translates continuous multimodal representations into a compact, event-driven spiking architecture. By stabilizing temporal spiking dynamics across hierarchical layers and explicitly aligning temporally aggregated spike tokens with the visual and linguistic manifolds of a teach",
+  "doi": null,
+  "arxiv_id": "2612.28168v1",
+  "query": "abs:\"neuromorphic\" AND abs:\"energy efficiency\"",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "tanm-sys/nimittam",
+  "url": "https://github.com/tanm-sys/nimittam",
+  "published": "2026-12-17",
+  "authors": [
+   "tanm-sys"
+  ],
+  "summary": "Privacy-first on-device LLM inference for Android. Real-time AI conversations without data leaving your phone. Powered by MLC-LLM. (★1, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "skg7on/EdgeLLM",
+  "url": "https://github.com/skg7on/EdgeLLM",
+  "published": "2026-12-17",
+  "authors": [
+   "skg7on"
+  ],
+  "summary": "An lightweight C++20 runtime for on-device LLM inference, designed with pluggable xPU backends (CPU, GPU, NPU), configurable memory budgets, concurrent sessions, and prompt prefix reuse. (★1, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "rushigulumkar/LocalSLM",
+  "url": "https://github.com/rushigulumkar/LocalSLM",
+  "published": "2026-12-18",
+  "authors": [
+   "rushigulumkar"
+  ],
+  "summary": "On-device LLM inference for Android using llama.cpp via JNI (★3, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quantum Free Space Optics, AI, and Terabit: Advancing Optical Hybrid MMF/FSO Links for 6G Networks",
+  "url": "https://zenodo.org/records/25055966",
+  "published": "2026-12-10",
+  "authors": [
+   "E. Elsayed, Ebrahim"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25055966",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "On-Device AI for Data Cleaning, Standardisation, and Exploration in Collections Management",
+  "url": "https://zenodo.org/records/25374016",
+  "published": "2026-12-16",
+  "authors": [
+   "Hollister, Jack",
+   "Dupont, Steen"
+  ],
+  "summary": "Natural history collections contain missing and inconsistently structured information that can be difficult to repair at scale. Large language models (LLMs) can help structure specimen records (Guralnick et al. 2024, Austin et al. 2025). We evaluated locally hosted LLMs for country inference, article title recovery and georeferencing, assessing prediction accuracy and processing throughput. Georeferencing was subsequently extended to millions of specimen records to investigate scalability. Following preliminary model comparisons, we selected NVIDIA Nemotron 3 Super 120B-A12B, an open-weight reasoning model with 120 billion parameters and 12 billion active per token (NVIDIA 2026), running across two Dell Pro Max with GB10 systems (Dell Technologies 2026a). Task-specific prompts and harnesses prepared records, submitted them to the model and extracted its responses. All three tasks were evaluated using records with known target values withheld from the model, allowing predictions to be compared with the recorded answers. Throughput was 4,055 country records, 2,287 bibliography records and 6,576 locality records. Country recovery proposed values for 2,231 of 3,649 missing countries (6",
+  "doi": "10.3897/biss.10.227842",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Equality and Exclusive Recognition in Stochastic, Quantum and Affine Finite Automata: Lean 4 formalization",
+  "url": "https://zenodo.org/records/25378502",
+  "published": "2026-12-18",
+  "authors": [
+   "Combarro, Elías F.",
+   "Rúa, Ignacio F."
+  ],
+  "summary": "Lean 4 formalization of the main mathematical results of Equality and Exclusive Recognition in Stochastic, Quantum and Affine Finite Automata . The source distribution contains 21 Lean modules, including proofs of four auxiliary results from the literature and a unary supplement extending Corollary 5.3 to every finite nonempty alphabet and every interior cutpoint. The four-state unary witness is not claimed to be minimal. Independent local compilation on 18 December 2026 verified all 21 source modules and all 36 reported axiom checks using Lean 4.33.1 and Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474 . The accompanying report records the exact source hash, environment and verification transcript. The unary supplement is an extension of the formalization; it does not modify the submitted manuscript.",
+  "doi": "10.5281/zenodo.25378502",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Accelerated data-driven materials science with the Materials Project",
+  "url": "https://doi.org/10.1038/s41563-025-02272-0",
+  "published": "2025-07-03",
+  "authors": [
+   "Matthew K. Horton",
+   "Patrick Huck",
+   "Ruoxi Yang",
+   "Jason M. Munro",
+   "Shyam Dwaraknath",
+   "Alex M. Ganose",
+   "Ryan S. Kingsbury",
+   "Mingjian Wen",
+   "Jimmy X. Shen",
+   "Tyler S. Mathis"
+  ],
+  "summary": "",
+  "doi": "10.1038/s41563-025-02272-0",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 689,
+   "type": "review",
+   "venue": "Nature Materials",
+   "oa_url": "https://research.dial.uclouvain.be/bitstreams/db5e8761-f0b1-4e27-b837-d5ebc34e8c14/download",
+   "openalex_id": "https://openalex.org/W4412008160"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "When glaciers retreat ashore: consequences for benthic life in Arctic fjords?",
+  "url": "https://zenodo.org/records/23424857",
+  "published": "2026-10-16",
+  "authors": [
+   "Maier, Sandra"
+  ],
+  "summary": "R code, raw data files and rasters used for all analyses. Please note that high-resolution multibeam bathymetry from Nuup Kangerlua cannot be made publicly available due to Danish regulations governing the distribution of high-resolution bathymetric data from national coastal waters. A 50 m gridded bathymetric product derived from these data is available under Krawczyk (2026).",
+  "doi": "10.5281/zenodo.23424857",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dual Academic Cycles and Lifelong Intellectual Reciprocity in Higher Education: Research Data, Documentary Evidence and Supplementary Scientific Materials (2026)",
+  "url": "https://zenodo.org/records/24933407",
+  "published": "2026-12-07",
+  "authors": [
+   "Mahajan, Prashant"
+  ],
+  "summary": "This research repository accompanies the monograph Beyond Alumni Engagement: Dual Academic Cycles and Lifelong Intellectual Reciprocity in Higher Education &mdash; The Theory, Academic Architecture and Prospective Establishment of the Alumni Intellectual Doctorate (AID) . The supplementary materials comprise historical institutional documentary evidence (DEC1), contemporary institutional documentary evidence (DEC2), institutional classification matrices, source registers, secondary statistical calculations, academic assessment instruments and prospective scientific validation materials. The DEC2 dataset covers the NIRF 2025 Overall Top 100 institutional frame, comprising 100 institutions, 12 documentary indicators and 1,200 potential institution&ndash;indicator observations. It contains 166 affirmative classifications, including 146 documented implementations and 20 published opportunities, alongside 19 insufficient-record classifications and 1,015 unassessed observations. The repository supports documentary traceability and computational reproducibility of the reported descriptive findings. It does not establish comprehensive institutional prevalence, independently validated causa",
+  "doi": "10.5281/zenodo.24933407",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A COMPARATIVE STUDY OF WORKING CAPITAL ADEQUACY AND LIQUIDITY IN HERO MOTOCORP LIMITED AND BAJAJ AUTO LIMITED (FINANCIAL YEARS 2021-22 AND 2025-26)",
+  "url": "https://zenodo.org/records/25290710",
+  "published": "2026-12-16",
+  "authors": [
+   "SHARDA MEENA",
+   "DR. MAHENDER KUMAR KHARDIYA"
+  ],
+  "summary": "Context: This paper examines and contrasts the short - term liquidity and working capital standing of two leading Indian two - wheeler manufacturers , Hero MotoCorp Limited and Bajaj Auto Limited . During FY 2021 - 22 , Bajaj Auto recorded a current ratio of 2 .13 , outpacing Hero MotoCorp&rsquo;s figure of 1 .99 . Four years later , in FY 2025 - 26 , Hero MotoCorp held steady at 1 .98 , whereas Bajaj Autos current ratio moderated to 1 .71 . Although net working capital expanded across both enterprises over this span , Hero MotoCorp retained a larger net working capital buffer in 2025 - 26 , while Bajaj Auto converted operations into higher net operating cash flows . Methods: The analysis relies exclusively on audited standalone financial statements , capturing two distinct fiscal periods for each firm to form a four - observation dataset . Core liquidity indicators include net working capital , the current ratio and the inventory - adjusted quick ratio . To standardize across business scale , net working capital is also scaled per ₹100 of operating revenue , while net operating cash flow is assessed both in absolute rupee terms and as a share of revenue from operations .",
+  "doi": "10.5281/zenodo.25290710",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The impact of ankle immobility on sprint cycling performance: A musculoskeletal modelling approach to para-cycling classification research",
+  "url": "https://zenodo.org/records/25303596",
+  "published": "2026-12-17",
+  "authors": [
+   "Boot, R. Ilse",
+   "Bobbert, Maarten F.",
+   "Kouwijzer, Ingrid",
+   "de Groot, Sonja",
+   "Kistemaker, Dinant A."
+  ],
+  "summary": "This repository contains the model solutions and all processed data, as well as analysis code for Boot et al. (2026, preprint) , \"The impact of ankle immobility on sprint cycling performance: A musculoskeletal modelling approach to para-cycling classification research\".&nbsp;doi: 10.64898/2026.12.16.774621 Investigating the impact of impairments on cycling performance facilitates developing an evidence-based para-cycling classification system. Previously, experimental investigation of the impact of ankle immobility on cycling performance showed that the resulting decrease in ankle joint power was accompanied by an unexplained increase in hip joint power. To identify the mechanisms underlying this increase, we employed forward dynamics musculoskeletal modelling to investigate the impact of ankle immobility on sprint cycling performance, quantified by the maximal average mechanical power output (AMPO) over one crank revolution relative to that without ankle immobility. The dataset contains the model solutions (.mat), the MATLAB code used to process these solutions (.m), and the processed data (.mat, .tiff, .mp4). The latter includes data concerning: muscle excitation; cycling kinemat",
+  "doi": "10.5281/zenodo.25303596",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Organic equivalence agreements of Switzerland (2002-2026)",
+  "url": "https://zenodo.org/records/25054590",
+  "published": "2026-12-17",
+  "authors": [
+   "Engemann, Helena"
+  ],
+  "summary": "This dataset (swiss_organic_recognition_hs6_monthly.csv) provides monthly information on Switzerland's recognition of organic equivalence by partner country and product (HS 2022, 6-digit, chapters 01&ndash;23) from January 2002 to December 2026. It covers Switzerland's mutual organic equivalence agreements and arrangements with the EU, the UK, Canada, Japan, the USA and Chile, and the countries that Switzerland unilaterally recognises as equivalent on its country list (SR 910.181, Annex 4, until 2020; SR 910.184, Annex 1, from 2021). Recognition was coded version by version from the dated legal texts, using dates of entry into force, first by official product category and then mapped to HS6 codes. The main file contains five variables: country - partner country (ISO3), year, month, hs6 - product (HS 2022, 6-digit code), recognition_type - \"OEA\" = mutual recognition based on a bilateral agreement or arrangement; \"uni\" = unilateral recognition based on the Swiss country list only. Each row is a country-product-month combination in which recognition was in force on at least one day of that month. All combinations not listed have no recognition. The README documents the coding rules (e",
+  "doi": "10.5281/zenodo.25054590",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Resources for building capacities to work with justice in land use contexts and collaborative sustainability research",
+  "url": "https://zenodo.org/records/25378579",
+  "published": "2026-12-18",
+  "authors": [
+   "Knickel, Marina",
+   "Caniglia, Guido",
+   "Hein, Nora"
+  ],
+  "summary": "PLUS Change ( Planning Land Use Strategies: Meeting biodiversity, climate and social objectives in a changing world) is a project funded by the Horizon Europe programme that aims to develop strategies and decision-making processes for land use that effectively address challenges related to climate change , biodiversity , and human well-being . The project encompasses interventions across diverse political, economic, societal, material, and cultural contexts, involving actors at multiple decision-making levels including the individual, land management, planning, and policy levels. Its objective is to generate knowledge and drive transformative change towards a sustainable world. This dataset contains the slides from the three interactive Ethics Webinars held in PLUS Change,&nbsp; as well as the reflexive questions document developed to support partners&rsquo; reflection on justice. The second series of interactive ethics webinars, held after two years of project work, provided space for partners to exchange experiences and reflect on their learning, the use and usefulness of Equity and Justice Plans, and the recognition of ethically important moments in land-use decision-making, sus",
+  "doi": "10.5281/zenodo.25378579",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "presentation",
+   "downloads": 102,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Minimal dataset - Designing a compartmental model structure accounting for the complexity of grapevine berry rots",
+  "url": "https://zenodo.org/records/25377866",
+  "published": "2026-12-18",
+  "authors": [
+   "Salotti, Irene",
+   "Ji, Tao",
+   "Xu, Jing",
+   "Fedele, Giorgia",
+   "Rossi, Vittorio",
+   "Caffi, Tito"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25377866",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PopGLen—a Snakemake pipeline for performing population genomic analyses using genotype likelihood-based methods",
+  "url": "https://zenodo.org/records/25378737",
+  "published": "2026-12-18",
+  "authors": [
+   "Nolen, Zachary J."
+  ],
+  "summary": "Fixes a few minor bugs, mainly affecting specific situations: (1) qualimap failing on some clusters due to memory (qualimap will likely be replaced in a future update), (2) bamlists now list the symlinks inside the dataset dir, this prevents some index mismatches in certain situations where you use bams from a previous popglen run as input, (3) fixes failure to assess depth if extra angsd params that require the reference genome are included. !!! Updating to this version from a previous version will potentially trigger reruns of some early running rules: qualimap , qualimap_userprovided , ind_mapQ_baseQ_depth , angsd_makeBamlist . While the code for these rules has changed, the output is identical to previous versions, so reruns due to the code change can be safely ignored with --cleanup-metadata or --rerun-triggers mtime . angsd_makeBamlist is especially important to consider as it is upstream of almost all other analyses and will trigger reruns of pretty much the whole workflow. What's Changed Minor fixes for qualimap and job resources by @zjnolen in https://github.com/zjnolen/PopGLen/pull/77 Fix: Bamlists should point to the .bam file in results/datasets/{dataset}/bams/ by @zjno",
+  "doi": "10.5281/zenodo.25378737",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 178,
+   "license": "gpl-3.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Meta-Modeling of Composite Beam Deflection using Finite-Element Analysis and Machine Learning",
+  "url": "https://zenodo.org/records/25378550",
+  "published": "2026-12-18",
+  "authors": [
+   "Shaik Naseer Ahamed",
+   "Muchakala Suresh"
+  ],
+  "summary": "Laminated fibre-reinforced composite beams are increasingly used in weight-sensitive structures because their stiffness and strength can be tailored through material selection and ply orientation. Predicting their transverse deflection over a wide design space, however, can require repeated finite-element analysis (FEA), particularly when geometry, laminate thickness, stacking sequence, boundary conditions and loading are varied simultaneously. This paper presents an FEA-driven machine-learning (ML) metamodeling framework intended to estimate the maximum transverse deflection of composite beams. The proposed workflow combines design-of-experiments sampling, parametric layered FEA, data cleaning and feature preparation, supervised regression, and validation using the coefficient of determination (R&sup2;), root-mean-square error (RMSE) and mean absolute error (MAE). Candidate algorithms include artificial neural networks, random forest, support-vector regression and gradient-boosting methods. The project report also documents a software prototype for analysing exported stress, strain and displacement probe data using Python, scikit-learn and Streamlit. However, the actual multi-case",
+  "doi": "10.66710/ijersem.v2i12.12",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Predictive Maintenance Model for Press Brake Components using FEA Data and Machine Learning",
+  "url": "https://zenodo.org/records/25378162",
+  "published": "2026-12-18",
+  "authors": [
+   "Mekala Hemanth",
+   "Muchakala Suresh"
+  ],
+  "summary": "Press brake machines operate under repeated bending loads that can cause stress concentration, elastic deformation and fatigue damage in the ram, bed, side frames and tooling. Finite Element Analysis (FEA) can quantify structural response for defined load cases, while supervised machine learning (ML) can provide rapid surrogate estimates when trained on a sufficiently broad and traceable simulation dataset. This paper organizes the proposed FEA-to-ML predictive-maintenance workflow described in the project report, including parametric CAD modelling, structural/fatigue simulation, dataset preparation, regression training and maintenance decision support. An important source limitation must be stated: although the report title and opening abstract refer to press-brake components, its detailed CAD/FEA result section describes an automotive disc-brake assembly, and the ML implementation section explicitly identifies its probe plots as demonstration data rather than measured simulation results. The reported stress, displacement and strain values are therefore presented only as disc-brake results and are not treated as press-brake validation. The document does not provide verified press-",
+  "doi": "10.66710/ijersem.v2i12.11",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Research Code and Supporting Data for Patient-Level Mammography Classification",
+  "url": "https://zenodo.org/records/25375529",
+  "published": "2026-12-18",
+  "authors": [
+   "P, Saravanaraghul",
+   "Yadav, Anil Kumar",
+   "Shukla, Shiv Shankar Prasad"
+  ],
+  "summary": "This repository contains the research code and supporting materials associated with the study titled \"Evaluating Class-Weighted Learning, Probability Calibration, and Generalization in Patient-Level Mammography Classification.\" The study investigates the performance of original and class-weighted convolutional neural network models using the CBIS-DDSM mammography dataset. The experimental work includes patient-level data splitting, image preprocessing, model training, validation-based threshold selection, independent test evaluation, probability calibration analysis, and patient-level bootstrap confidence intervals. The repository includes the experimental Jupyter Notebook ( journal.ipynb ), validation prediction results comparing the original and class-weighted models, final test predictions, and supporting documentation in the README file. Authors: Saravanaraghul P Anil Kumar Yadav Shiv Shankar Prasad Shukla Affiliations: Saravanaraghul P and Anil Kumar Yadav: School of Computing Science, Engineering and Artificial Intelligence, VIT Bhopal University, Kothrikalan, Sehore, Madhya Pradesh, India. Shiv Shankar Prasad Shukla: Bennett University, India. Dataset: CBIS-DDSM, publicly av",
+  "doi": "10.5281/zenodo.25375529",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data extraction table for: \"Mapping Whole-Room Indirect Calorimetry Research and Reporting Practices, 2016-2026: A Systematic Scoping Review\"",
+  "url": "https://zenodo.org/records/25378008",
+  "published": "2026-12-18",
+  "authors": [
+   "Ziegenbein, Nina",
+   "Jens Hohwü Voigt",
+   "Selma E. Fogh Rubenius",
+   "Mary M. Maleckar",
+   "Kristian Løkke Funck",
+   "Paolo Piaggi",
+   "Kong Y. Chen",
+   "Adam Hulman",
+   "Niels Jessen"
+  ],
+  "summary": "This dataset contains the full data extraction table for the scoping review \"Mapping Whole-Room Indirect Calorimetry Research and Reporting Practices, 2016-2026: A Systematic Scoping Review\".&nbsp; An interactive version for easy exploration and visualization of this table is available at https://ninaziegenbein.github.io/wric_research_2016-2026/ .",
+  "doi": "10.5281/zenodo.25378008",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Ceny transakcyjne mieszkań w gminach 2017-2025 / Housing transaction prices in Polish municipalities 2017-2025",
+  "url": "https://zenodo.org/records/25333824",
+  "published": "2026-12-18",
+  "authors": [
+   "Błażewski, Rafał"
+  ],
+  "summary": "PL. Ceny transakcyjne mieszkań w gminach, wersja 2026-12-18: liczba transakcji, mediana i kwartyle ceny 1 m² mieszkań sprzedanych na wolnym rynku, osobno dla rynku wtórnego i pierwotnego, dla gmin, powiatów, województw i Polski w latach 2017-2025, z pliku krajowego Rejestru Cen Nieruchomości (GUGiK, akty notarialne zgłoszone do starostw). W 2025 roku 240 544 mieszkań z medianą 8 936 zł za m² (GUS: 8 774 zł). Mediana jest dla 1 505 gmin z co najmniej trzema transakcjami, liczba transakcji dla 1 875 gmin; przy 1-2 transakcjach zbiór podaje tylko liczbę. Każdy powiat i rok porównany z Bankiem Danych Lokalnych GUS (w 2025 roku mediana w 5% od GUS w 349 z 377 powiatów). Rejestr zawiera oznaczenia aktów notarialnych, dlatego zbiór podaje tylko liczby zbiorcze. EN. Housing transaction prices in Polish municipalities, version 2026-12-18: number of transactions, median and quartiles of the price per m² of flats sold on the open market, secondary and primary market separately, for municipalities, counties, voivodeships and Poland, 2017-2025, from the national file of the Real Estate Price Register (GUGiK, notarial deeds reported to county offices). In 2025: 240,544 flats, median PLN 8,936 pe",
+  "doi": "10.5281/zenodo.25333824",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Fatigue Life Prediction of an Automotive Lever Arm using Finite Element Simulation and Machine-Learning Surrogate Models",
+  "url": "https://zenodo.org/records/25377886",
+  "published": "2026-12-18",
+  "authors": [
+   "Vankayala Vasu",
+   "Manneli Talpagiri"
+  ],
+  "summary": "Automotive suspension control arms transfer vertical, longitudinal, and lateral loads between the wheel assembly and vehicle chassis and are therefore exposed to cyclic loading that can initiate fatigue damage. This study documents a CAD&ndash;finite element analysis (FEA) workflow for a lower suspension lever arm and outlines a data-preparation and machine-learning (ML) surrogate workflow intended to accelerate repeated design evaluation. The component geometry is represented in the project using SOLIDWORKS, while structural and fatigue outputs are reported from SOLIDWORKS Simulation. The project document reports a maximum von Mises stress of 264.3 Pa, maximum resultant displacement of 9.861 &times; 10⁻⁸ mm, maximum equivalent strain of 1.058 &times; 10⁻⁹, a minimum fatigue load factor of 5.241, and a fatigue-life range of 1.000 &times; 10⁷&ndash;1.001 &times; 10⁷ cycles. These numerical values are reproduced as reported, but the load magnitude, units, material definition, mesh convergence, and solver settings are not fully documented in the supplied report; the very small stress and displacement magnitudes require verification before engineering acceptance. The report describes M",
+  "doi": "10.66710/ijersem.v2i12.10",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Aquifer-level database of the Groundwater Depletion Pressure Index (GDPI) screen: GRACE trends, well declines and population exposure",
+  "url": "https://zenodo.org/records/25376670",
+  "published": "2026-12-18",
+  "authors": [
+   "Santos, Eleonora"
+  ],
+  "summary": "This dataset accompanies the article &ldquo;Where to Look First for Groundwater Depletion: A Withdrawal-Free Screen Built on Agreeing Satellite and Well Signals&rdquo; by Eleonora Santos (submitted to Water, MDPI, manuscript water-4718433). It contains the processed aquifer-level database behind the Groundwater Depletion Pressure Index (GDPI) screen. &nbsp; The screen combines three signals for each aquifer: the GRACE/GRACE-FO terrestrial water storage trend (T), the decline of groundwater levels in monitoring wells (I) and population density above the aquifer (E). The proposed rule flags an aquifer only when T and I, which come from independent observing systems, both reach 0.5. The index measures depletion pressure; it is a conservative screening step and not an independently validated detection method. &nbsp; Files: &nbsp; 1. data_v5.xlsx &ndash; processed database, including the per-aquifer results table (sheet Aquifers_scored) with the components (T, I, E), score, class, response type, probability of belonging to the upper class (P_upper) and low-confidence flag. &nbsp; 2. gwbi_T_2003_2022.csv &ndash; storage trend T recomputed for January 2003 to December 2022 from the monthl",
+  "doi": "10.5281/zenodo.25376670",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Applicability boundaries of NMF detrital-zircon unmixing — reproducibility package",
+  "url": "https://zenodo.org/records/25377788",
+  "published": "2026-12-18",
+  "authors": [
+   "Pan, Lujia"
+  ],
+  "summary": "Code and data accompanying Pan, L., \"Practical identifiability of mixing weights with overlapping known components: a KS-distance criterion and a large-scale Monte Carlo study, with application to detrital-zircon provenance\" (manuscript prepared for Computational Statistics). Reproduces the CompStat figures: synthetic data generator; single-axis scan harness; calibration (sigma_err) harness; joint atlas generator; KKT-certified supervised KL solver (Algorithm 2 and floor-free v2 certificate/repair); convergence diagnosis; recomputed single-axis and calibration outputs; certified joint-atlas cell summary from D107 job 269547 (1,541,100 configurations; 1618 observed cells; postprocess COMPLETE; 1 uncertified row in 1 config); plotting scripts; and the real-sample a-priori screen (fifteen Cretaceous / Jurassic–Lower Cretaceous samples). Also retains the archived Algorithm-1 outputs of v1.2.2 for comparison. Code and synthetic results: MIT licence. Real age samples redistributed under original CC BY 4.0 licences (OneDZ Zenodo 10.5281/zenodo.15522949; Puetz et al. Figshare 10.6084/m9.figshare.24852987.v1) with per-sample attribution; not re-licensed as MIT. The full per-seed atlas raw (",
+  "doi": "10.5281/zenodo.25377788",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 21,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication data and code for \"Monitoring emergency oil stocks by holder and fuel in the European Union\"",
+  "url": "https://zenodo.org/records/25376796",
+  "published": "2026-12-18",
+  "authors": [
+   "Gao, Tianji",
+   "Zha, Lei",
+   "hantang, chen"
+  ],
+  "summary": "This dataset and Python code support the study \"Monitoring emergency oil stocks by holder and fuel in the European Union\". The archive contains a harmonised monthly panel for 27 EU Member States from January 2017 to December 2025, a filtered Eurostat extract, derived tables, sensitivity checks and reproducible figure scripts. The analysis measures how reported emergency stock changes are distributed between obligated industry and public holders and how changes in crude oil and other inputs coincide with product declines. The Spanish case uses documented loan dates and allocations. The README provides replication instructions, variable definitions and source attribution. Original CORES workbooks are excluded, with direct source links supplied for optional verification. Third-party materials retain their own terms.",
+  "doi": "10.5281/zenodo.25376796",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Andean Glacierized Catchment (Andean-GC) dataset",
+  "url": "https://zenodo.org/records/25377448",
+  "published": "2026-12-18",
+  "authors": [
+   "Aguayo, Rodrigo"
+  ],
+  "summary": "A streamflow dataset for glacierized basins across the Andes (glacier area &gt; 0.1%), integrating institutional records from Chile, Peru and Argentina with topographic, climatic, glacier and land cover basin attributes, historical ERA5 climate time series and the CAMELS hydrological signature set.",
+  "doi": "10.5281/zenodo.25377448",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 31,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "An ultra-high-throughput sensitive and versatile affinity enrichment platform for static and dynamic interactome profiling",
+  "url": "https://zenodo.org/records/25377215",
+  "published": "2026-12-18",
+  "authors": [
+   "Grauvogel, Louisa",
+   "Zollbrecht, Elisabeth",
+   "Heymann, Tim",
+   "Wallmann, Georg",
+   "Brennsteiner, Vincenth",
+   "Pensl, Christian",
+   "Basquin, Jérôme",
+   "Glassman, Caleb R.",
+   "Michaelis, André Clemens",
+   "Elledge, Stephen J."
+  ],
+  "summary": "Processed data accompanying the manuscript \"An ultra-high-throughput sensitive and versatile affinity enrichment platform for static and dynamic interactome profiling\" (HIP-MS). The record holds one consolidated AnnData object per dataset (quantification layers, sample annotation and differential-enrichment results): the benchmarking screens in HEK293F and HEK293T at 500 and 100 samples per day, the whole-proteome lysates, the edge-effect plate, the EMC2 and three-bait input titrations, the stable-versus-transient comparison, the rapamycin/autophagy time course, the TNF receptor time course and the plate-versus-bead capture. It also holds the TNF and rapamycin phosphoproteomics objects and the two tables their figure panels read. Each file is named after its path in a checkout of the code repository, with \"/\" replaced by \"__\". The analysis code that reads these files and reproduces the figures is available at https://github.com/MannLabs/HIP-MS ; its data/deposit/MANIFEST.csv lists every file with its SHA-256 checksum, and data/deposit/fetch_data.py places the files into a checkout. Raw mass spectrometry data and DIA-NN/Spectronaut search outputs are deposited at ProteomeXchange/PRI",
+  "doi": "10.5281/zenodo.25377215",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 10,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication data and code for \"Diminishing Returns to Finance in Asia? Financial Development and Sustained Growth\"",
+  "url": "https://zenodo.org/records/25367593",
+  "published": "2026-12-18",
+  "authors": [
+   "Wareesri, Prapassorn",
+   "Ieamvijarn, Subunn"
+  ],
+  "summary": "Replication package (Online Resource S1) for the article \"Diminishing Returns to Finance in Asia? Financial Development and Sustained Growth\" by Prapassorn Wareesri and Subunn Ieamvijarn, accepted for publication in Sustainability (MDPI), 2026. The package contains the compiled country-level datasets (five-year averages and annual data for 163 countries, 1981&ndash;2020), the script that rebuilds them from the public sources, and the R scripts that reproduce every table and figure in the article (scripts 1&ndash;6, run_all.R), together with their output files and a verification script (verify_outputs.R). See README.md for instructions. The data are derived from public sources: the IMF Financial Development Index database and the World Bank World Development Indicators. Users of the data should also cite these original sources. The annual dataset (world_annual_1980_2020.csv) is provided in compressed form as world_annual_1980_2020.zip; extract it into the same folder before running the scripts.",
+  "doi": "10.5281/zenodo.25367593",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "pyEMAPS",
+  "url": "https://zenodo.org/records/25376880",
+  "published": "2026-12-18",
+  "authors": [
+   "Zhu, Sharon"
+  ],
+  "summary": "pyEMAPS is a Python package for transmission electron diffraction simulations and crystallographic computing, for all crystal systems. It simulates kinematical and dynamical (Bloch wave) electron diffraction: selected area diffraction, Kikuchi and higher order Laue zone lines, convergent beam electron diffraction including large-angle CBED, and electron powder diffraction, with Bloch wave runs on NVIDIA GPUs. It also computes crystal structure factors, stereodiagrams, electron probes, Ronchigrams, contrast transfer functions and HREM images, imports CIF files, and reads experimental diffraction patterns. The core features are free; 4D-STEM analysis, diffraction pattern databases and multislice simulations need a license. pyEMAPS is licensed under GPL-3.0-or-later, with an additional permission to combine it with its backend, emaps (license-exception.txt).",
+  "doi": "10.5281/zenodo.25376880",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "gpl-3.0-or-later"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "nikopartanen/Partanen-Finnish-Journal-of-Linguistics-2026: Dataset Summary (layout version, v0.9)",
+  "url": "https://zenodo.org/records/25376865",
+  "published": "2026-12-18",
+  "authors": [
+   "Niko Partanen"
+  ],
+  "summary": "This is an initial Dataset Summary version released in Zenodo, in order to get the DOI and other details set up for the final version. In case there are needed for revisions and checks (i.e. translations subtly change at the proofs stage), the dataset will be updated accordingly to match the published version (expected in January 2027).",
+  "doi": "10.5281/zenodo.25376865",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Diamagnetically Levitated Balance with Inertial Dissipation Suppression for Precision Measurement",
+  "url": "https://zenodo.org/records/25376829",
+  "published": "2026-12-18",
+  "authors": [
+   "Chen, Yiming"
+  ],
+  "summary": "README TEMPLATE &ndash; DATASET Dataset Title: ------------------------------------- A Diamagnetically Levitated Balance with Inertial Dissipation Suppression for Precision Measurement Dataset Authors / Contributors: ------------------------------------- Yiming Chen,1 Rui Li,1 Lei Wang,1 Yuanji Sheng,1 Han Xie,1&nbsp; Hao Wang,1 Dingjiang Long,1&nbsp; Ruoyu Ding,1&nbsp; Peiran Yin1,1 &dagger; and Pu Huang,1 &dagger; 1 National Laboratory of Solid State Microstructures and Department of Physics, Nanjing University, Nanjing 210093, China Date of Creation: ------------------------------------- [2026-5-25] Related Publication(s): ------------------------------------- submitted Description of the Dataset: ------------------------------------- Subset of the raw data to Figures.",
+  "doi": "10.5281/zenodo.25376829",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 52,
+   "license": "cc-by-4.0"
+  }
+ }
+]
