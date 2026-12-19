@@ -2,7 +2,7 @@
  "hypothesis": "H-future-technologies-002",
  "cutoff": 2018,
  "post_end": 2025,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "evidence_class": "B",
  "method": "H-C1 — metin düzeyi boşluğun geriye dönük testi (kesim ≤ 2018, ölçüm 2019–2025).\n\nSoru: 2026-12-01'de etiket boşluğunun (keywords.id) büyük ölçüde OpenAlex etiketleme yapaylığı olduğu görüldü ve\n`gaps.text_check` eklendi: A–C'nin başlık+özette birlikte geçme oranı, A'nın KARDEŞ kavramlarının (aynı baş isim,\nör. '… batteries') C ile birlikte geçme oranıyla karşılaştırılır. Bu \"kardeş tabanlı metin boşluğu\" geleceği\n(boşluğun kapanmasını / A–C'nin hızlı büyümesini) öngörüyor mu?\n\nYöntem (sızıntısız; adaylar ve ölçütler yalnız publication_year ≤ kesim verisiyle):\n  1. Aday havuzu: gaps.backtest_seed ile aynı iki adımlı yürüyüş (kesim öncesi etiket ağı), yol puanına göre ilk `pool`.\n  2. Kardeşler: kesim öncesi komşu adlarından gaps.siblings (A ile aynı baş isim); en büyük n_sib tanesi (metin),\n     Σn(S) ≥ MIN_SIB_TEXT değilse tohum dışlanır (küçük taban = gürültü; ilk denemede Mg–S 44 eser → oranlar 0).\n  3. Her C için (başlık+özet, kesim öncesi): co(A,C), co(S,C) → beklenen = n(A)·Σ_S co(S,C)/Σ_S n(S) (havuzlu),\n     metin oranı = (beklenen+1)/(co+1), Poisson p.\n  4. Gruplar: `gap` = beklenen ≥ 3 olanlardan metin oranı en büyük k; `matched` = her gap çiftine kesim öncesi\n     co(A,C) sayısı en yakın, metin oranı < 1,5 olan aday (aynı başlangıç sayısı, ama kardeşlere göre eksik değil:\n     ortalamaya dönüş etkisini ayırır); `random` = havuzdan rastgele k.\n  5. Sonuç: ln büyüme = ln((co_post+1)/n_post(A)) − ln((co_pre+1)/n_pre(A)) (A'nın payı içinde A–C payının değişimi).\n\nÖnceden kayıtlı ölçüt (research/hypotheses/future-technologies/H-future-technologies-002-*.yaml):\n  birincil = tohum düzeyinde işaret-çevirme permütasyon testi, ort(gap − matched) ln büyüme > 0, p < 0,01\n  → ancak o zaman metin boşlukları \"öngörü\" diye sunulabilir. Aksi halde araştırma sorusu (E) olarak kalırlar.",
  "seeds": [
@@ -1150,48 +1150,283 @@
      "proteasomal degradation"
     ]
    }
+  },
+  {
+   "seed": "topological insulators",
+   "a": {
+    "id": "topological-insulators",
+    "name": "topological insulators",
+    "n": 19064
+   },
+   "cutoff": 2018,
+   "post_end": 2025,
+   "n_text_pre": 9629,
+   "n_text_post": 9437,
+   "siblings": {
+    "topological crystalline insulators": 401
+   },
+   "error": "kardeş tabanı küçük (Σn = 401 < 1000)"
+  },
+  {
+   "seed": "reinforcement learning",
+   "a": {
+    "id": "reinforcement-learning",
+    "name": "reinforcement learning",
+    "n": 112534
+   },
+   "cutoff": 2018,
+   "post_end": 2025,
+   "n_text_pre": 28188,
+   "n_text_post": 136502,
+   "siblings": {
+    "online learning": 31714,
+    "blended learning": 17852
+   },
+   "pool": 16,
+   "rows": [
+    {
+     "c": "distance education",
+     "path_score": 0.00367,
+     "co_pre": 1,
+     "co_post": 4,
+     "sib_rate": 0.037687,
+     "expected_pre": 1062.32,
+     "text_ratio": 531.662,
+     "p_pre": 0.0,
+     "log_growth": -0.6612
+    },
+    {
+     "c": "model-free reinforcement learning",
+     "path_score": 0.00333,
+     "co_pre": 346,
+     "co_post": 1353,
+     "sib_rate": 0.000101,
+     "expected_pre": 2.84,
+     "text_ratio": 0.011,
+     "p_pre": 1.0,
+     "log_growth": -0.2159
+    },
+    {
+     "c": "multilayer perceptron",
+     "path_score": 0.00262,
+     "co_pre": 60,
+     "co_post": 242,
+     "sib_rate": 0.000807,
+     "expected_pre": 22.75,
+     "text_ratio": 0.389,
+     "p_pre": 1.0,
+     "log_growth": -0.1953
+    },
+    {
+     "c": "deep reinforcement learning",
+     "path_score": 0.00236,
+     "co_pre": 1648,
+     "co_post": 43118,
+     "sib_rate": 0.000282,
+     "expected_pre": 7.96,
+     "text_ratio": 0.005,
+     "p_pre": 1.0,
+     "log_growth": 1.6864
+    },
+    {
+     "c": "educational technology",
+     "path_score": 0.00215,
+     "co_pre": 1,
+     "co_post": 53,
+     "sib_rate": 0.016786,
+     "expected_pre": 473.16,
+     "text_ratio": 237.078,
+     "p_pre": 0.0,
+     "log_growth": 1.7184
+    },
+    {
+     "c": "TD(lambda)",
+     "path_score": 0.00202,
+     "co_pre": 25,
+     "co_post": 13,
+     "sib_rate": 4e-05,
+     "expected_pre": 1.14,
+     "text_ratio": 0.082,
+     "p_pre": 1.0,
+     "log_growth": -2.1965
+    },
+    {
+     "c": "off-policy learning",
+     "path_score": 0.00196,
+     "co_pre": 60,
+     "co_post": 196,
+     "sib_rate": 0.0,
+     "expected_pre": 0.0,
+     "text_ratio": 0.016,
+     "p_pre": 1.0,
+     "log_growth": -0.4051
+    },
+    {
+     "c": "particle swarm optimization",
+     "path_score": 0.00191,
+     "co_pre": 94,
+     "co_post": 857,
+     "sib_rate": 0.000646,
+     "expected_pre": 18.2,
+     "text_ratio": 0.202,
+     "p_pre": 1.0,
+     "log_growth": 0.6233
+    },
+    {
+     "c": "stochastic games",
+     "path_score": 0.00189,
+     "co_pre": 102,
+     "co_post": 122,
+     "sib_rate": 2e-05,
+     "expected_pre": 0.57,
+     "text_ratio": 0.015,
+     "p_pre": 1.0,
+     "log_growth": -1.4
+    },
+    {
+     "c": "virtual learning environments",
+     "path_score": 0.00184,
+     "co_pre": 1,
+     "co_post": 13,
+     "sib_rate": 0.017371,
+     "expected_pre": 489.65,
+     "text_ratio": 245.324,
+     "p_pre": 0.0,
+     "log_growth": 0.3685
+    },
+    {
+     "c": "higher education",
+     "path_score": 0.00166,
+     "co_pre": 2,
+     "co_post": 92,
+     "sib_rate": 0.11871,
+     "expected_pre": 3346.21,
+     "text_ratio": 1115.736,
+     "p_pre": 0.0,
+     "log_growth": 1.8565
+    },
+    {
+     "c": "BP neural network",
+     "path_score": 0.00164,
+     "co_pre": 20,
+     "co_post": 41,
+     "sib_rate": 0.000343,
+     "expected_pre": 9.67,
+     "text_ratio": 0.508,
+     "p_pre": 0.99894,
+     "log_growth": -0.8843
+    },
+    {
+     "c": "linear function approximation",
+     "path_score": 0.0016,
+     "co_pre": 105,
+     "co_post": 293,
+     "sib_rate": 0.000121,
+     "expected_pre": 3.41,
+     "text_ratio": 0.042,
+     "p_pre": 1.0,
+     "log_growth": -0.5573
+    },
+    {
+     "c": "simulated annealing",
+     "path_score": 0.00158,
+     "co_pre": 91,
+     "co_post": 338,
+     "sib_rate": 0.000262,
+     "expected_pre": 7.39,
+     "text_ratio": 0.091,
+     "p_pre": 1.0,
+     "log_growth": -0.2732
+    },
+    {
+     "c": "cooperative learning",
+     "path_score": 0.00145,
+     "co_pre": 74,
+     "co_post": 121,
+     "sib_rate": 0.004943,
+     "expected_pre": 139.33,
+     "text_ratio": 1.871,
+     "p_pre": 0.0,
+     "log_growth": -1.0909
+    },
+    {
+     "c": "hierarchical reinforcement learning",
+     "path_score": 0.00138,
+     "co_pre": 448,
+     "co_post": 1448,
+     "sib_rate": 0.000161,
+     "expected_pre": 4.55,
+     "text_ratio": 0.012,
+     "p_pre": 1.0,
+     "log_growth": -0.4058
+    }
+   ],
+   "groups": {
+    "gap": [
+     "higher education",
+     "distance education",
+     "virtual learning environments",
+     "educational technology",
+     "cooperative learning"
+    ],
+    "matched": [
+     "BP neural network",
+     "TD(lambda)",
+     "multilayer perceptron",
+     "off-policy learning",
+     "simulated annealing"
+    ],
+    "random": [
+     "particle swarm optimization",
+     "hierarchical reinforcement learning",
+     "simulated annealing",
+     "virtual learning environments",
+     "cooperative learning"
+    ]
+   }
   }
  ],
  "summary": {
-  "seeds_used": 5,
+  "seeds_used": 6,
   "_excluded": [
    "CRISPR: kardeş tabanı küçük (Σn = 0 < 1000)",
    "federated learning: kesimde metin eseri az (114 < 300)",
    "graph neural networks: kesimde metin eseri az (176 < 300)",
    "lithium-sulfur batteries: kardeş tabanı küçük (Σn = 541 < 1000)",
-   "quantum error correction: kardeş tabanı küçük (Σn = 0 < 1000)"
+   "quantum error correction: kardeş tabanı küçük (Σn = 0 < 1000)",
+   "topological insulators: kardeş tabanı küçük (Σn = 401 < 1000)"
   ],
   "gap": {
-   "pairs": 13,
-   "mean_log_growth": 0.0874
+   "pairs": 18,
+   "mean_log_growth": 0.1848
   },
   "matched": {
-   "pairs": 13,
-   "mean_log_growth": 0.0753
+   "pairs": 18,
+   "mean_log_growth": -0.1653
   },
   "random": {
-   "pairs": 25,
-   "mean_log_growth": 0.0183
+   "pairs": 30,
+   "mean_log_growth": -0.0107
   },
   "primary": {
    "test": "tohum düzeyi işaret-çevirme, ort(gap − matched) ln büyüme > 0",
-   "n_seeds": 5,
-   "mean_diff": 0.2073,
-   "p": 0.3438,
+   "n_seeds": 6,
+   "mean_diff": 0.3776,
+   "p": 0.2031,
    "threshold": 0.01
   },
   "secondary": {
    "pair_level_vs_matched": {
-    "n": 13,
-    "p": 0.4836
+    "n": 18,
+    "p": 0.1303
    },
    "seed_level_vs_random": {
-    "n": 5,
-    "p": 0.2812,
-    "mean_diff": 0.3904
+    "n": 6,
+    "p": 0.1719,
+    "mean_diff": 0.4244
    }
   },
-  "spearman_mean": 0.243,
-  "verdict": "yetersiz veri (5 tohum < 8): karar verilmez"
+  "spearman_mean": 0.233,
+  "verdict": "yetersiz veri (6 tohum < 8): karar verilmez"
  }
 }
