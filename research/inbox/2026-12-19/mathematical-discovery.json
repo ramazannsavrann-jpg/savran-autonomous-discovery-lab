@@ -1,0 +1,564 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Deterministic rainbow matchings in multiplicative intervals",
+  "url": "https://zenodo.org/records/25412700",
+  "published": "2026-12-19",
+  "authors": [
+   "Li, Derong",
+   "Feng, Zixuan"
+  ],
+  "summary": "Authors: Li Derong (Hohai University) and Feng Zixuan (South China Normal University) contributed equally as co-first authors. Let W be an interval of k consecutive nonzero residues (under addition modulo p) inside the multiplicative group of an odd prime p, and let B be any k-element subset of nonzero residues mod p. Main results (14-page preprint, main.pdf): 1. Prime fields (Theorem 1.1): There is a bijection pi : W -&gt; B with pairwise distinct products x * pi(x) whenever k &gt;= 2^2048 and h = 1 - k/(p - 1) &gt;= k^(-1/64). Up to 3 * h^2 * k / 2^36 rows may be replaced by other nonzero residues (keeping all rows distinct). The bound is uniform in the factorization of p - 1 and imposes no hypothesis on the sum of B. 2. Sparse tables (Corollary 4.3): For sparser tables with k/q &lt;= 0.42 and up to 3k/1024 row replacements, k &gt;= 2^64 suffices. 3. Finite abelian groups and inverse step (Theorem 1.2 and Section 8): An analogous theorem for finite abelian groups under explicit cyclic Sylow and character-sum hypotheses at small index. Weighting excluded colours by the reciprocal of the subgroup index yields a fixed truncation scale across all subgroups. The proof uses no graph re",
+  "doi": "10.5281/zenodo.25412700",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Effective near-full transversals in finite abelian groups",
+  "url": "https://zenodo.org/records/25412451",
+  "published": "2026-12-19",
+  "authors": [
+   "Li, Derong",
+   "Feng, Zixuan"
+  ],
+  "summary": "Authors: Li Derong (Hohai University) and Feng Zixuan (South China Normal University) contributed equally as co-first authors. Let A and B be arbitrary sets of size k = N - t in a finite abelian group G of order N. We count bijections f : A -&gt; B for which the sums a + f(a) are pairwise distinct (rainbow transversals). Main results (21-page preprint, main.pdf): 1. Prescribed colours (Theorem 1.1): For a prescribed balanced set of colours whose complement has small Fourier coefficients, the count divided by (k!)^2 * N^(1 - k) differs from e^(-1/2) by less than 2e-6 whenever N &gt;= 2^358 and 1 &lt;= t &lt;= N^0.577. A second explicit window covers every fixed exponent below 5/8. 2. Free colours (Theorem 1.2): Allowing the output palette to vary, we prove existence for 1 &lt;= t &lt;= N^(18/25) whenever N &gt;= 2^50000, outside the unique two-hole obstruction (2G = {0}, t = 2, and sum(G) - sum(A) - sum(B) = 0). For t &gt;= sqrt(N), the relative error in the stated energy-dependent count is below 1e-6. The proof isolates connected configurations with up to sixteen positions and uses two inverse gamma moments to retain their signs. Included code and evidence (li-feng-paper-a-v1-code-",
+  "doi": "10.5281/zenodo.25412451",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Finiteness of integer shifts taking five factorials to squares",
+  "url": "https://zenodo.org/records/25412145",
+  "published": "2026-12-19",
+  "authors": [
+   "Ma, Qiyuan"
+  ],
+  "summary": "For an integer A, let N(A) be the number of positive integers n for which n! + A is a positive square. The manuscript presents a proof that only finitely many integers A have N(A) &ge; 5. Combining this with Ulas, Theorem 2.3, gives 3 &le; lim sup_{|A|&rarr;&infin;} N(A) &le; 4. Whether any shift gives four positive solutions remains open in this work. The argument supplies no numerical cutoff for the finite exceptional set. The new arguments are mathematical proofs in prose and have not been formally verified or independently refereed. OpenAI's Codex generated the proof strategy, derivations and text in an interactive session; a human posed the question and directed the investigation. The manuscript contains the full disclosure.",
+  "doi": "10.5281/zenodo.25412145",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Mapping fairness auditing in classifiers in Kiribati: postdoctoral findings and implications",
+  "url": "https://zenodo.org/records/25413554",
+  "published": "2003-09-01",
+  "authors": [
+   "Nelson1, Elena",
+   "Richter1, Aya",
+   "Brooks1, Owen",
+   "Garcia1, Leila"
+  ],
+  "summary": "The central objective is to explain how fairness auditing in classifiers is shaped by local institutions, resource conditions, and practical implementation choices in Kiribati. The analysis finds that outcomes for fairness auditing in classifiers in Kiribati are uneven rather than uniform, with performance shaped by coordination quality, technical capacity, and the reliability of information systems. The evidence base combines monitoring logs spanning 1997-2000 with around 120 households, allowing the analysis to connect documented patterns with interpretive judgement. Attention is given to feasibility, which serves as the main evaluative lens for interpreting the evidence and organizing the argument. The study treats fairness auditing in classifiers as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. A recurring pattern is that implementation quality mediates the relationship between formal design and practical results, so apparently similar policies can generate different outcomes (Kiribati Data Commission, 1965; Walker &amp; Reed, 1972). This postdoctoral study examines fairness auditing in class",
+  "doi": "10.83842/8z8r8x30",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Primary care access in Nepal: a postdoctoral field investigation",
+  "url": "https://zenodo.org/records/25413431",
+  "published": "2003-09-01",
+  "authors": [
+   "Brooks1, Luca",
+   "Johnson2, Pavel"
+  ],
+  "summary": "Background: Attention is given to risk, which serves as the main evaluative lens for interpreting the evidence and organizing the argument. Background: The study treats primary care access as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. Background: This postdoctoral study examines primary care access in Nepal, situating the problem within the broader field of public health. Objective: The evidence base combines field notes spanning 1998-2000 with around 1200 records, allowing the analysis to connect documented patterns with interpretive judgement. Objective: The central objective is to explain how primary care access is shaped by local institutions, resource conditions, and practical implementation choices in Nepal. Objective: The research design uses a household survey analysis, chosen because it permits a structured reading of evidence under the conditions that characterize Nepal. Methods: By comparing observed patterns with documented expectations, the study identifies where progress is plausible in the short term and where deeper structural change would be required. Methods: Where informatio",
+  "doi": "10.83842/565tkj20",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Mapping SME export readiness in Finland: postdoctoral findings and implications",
+  "url": "https://zenodo.org/records/25412741",
+  "published": "2003-09-01",
+  "authors": [
+   "Mensah1, Bianca"
+  ],
+  "summary": "Background: This postdoctoral study examines SME export readiness in Finland, situating the problem within the broader field of business and management. Background: The study treats SME export readiness as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. Background: Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (Richter and Hill 2002). Objective: The central objective is to explain how SME export readiness is shaped by local institutions, resource conditions, and practical implementation choices in Finland. Objective: The research design uses a multiple-case study, chosen because it permits a structured reading of evidence under the conditions that characterize Finland. Objective: The evidence base combines archival documents spanning 1998-2000 with around 52 sites, allowing the analysis to connect documented patterns with interpretive judgement. Methods: Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit atte",
+  "doi": "10.83842/j34w8n45",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "dfbench: Run Archives for a Black-Box Benchmark of Gravitational Wave Detector Optimization (A100 runs)",
+  "url": "https://zenodo.org/records/24632968",
+  "published": "2026-12-01",
+  "authors": [
+   "Sefa, Laurin"
+  ],
+  "summary": "This record contains the run archives of the bachelor's thesis \"dfbench: A Black-Box Benchmark for Computational Gravitational Wave Detector Discovery with 77 Diverse Baselines\". The thesis compares 77 optimization algorithms and Random Search on the JAX-based Differometor simulator. Every run optimizes about 200 continuous parameters of a fixed 3&times;3 Quasi-Universal Interferometer (UIFO) topology for four A100-equivalent hours. Each algorithm has 20 runs, which gives 1,560 runs in total. This record holds the 460 runs of the 22 algorithms and Random Search that ran on NVIDIA A100 GPUs. The other 1,100 runs, from 55 algorithms on NVIDIA H100 GPUs, are in a second record ( 10.5281/zenodo.24632974 ). There is one zip file per algorithm. It contains one .npz file per run with every logged loss, the parameters, and the timestamps. The timestamps in this record need no conversion. Those of the H100 runs are multiplied by 1.081 in the analysis to get A100-equivalent time. The file run_references.csv lists all 1,560 runs, including those of the other record, with algorithm, seed, hardware, time factor, and file size. Its column data_path says where each file belongs once the zip files",
+  "doi": "10.5281/zenodo.24632968",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 2,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "dfbench: Run Archives for a Black-Box Benchmark of Gravitational Wave Detector Optimization (H100 runs)",
+  "url": "https://zenodo.org/records/24632974",
+  "published": "2026-12-01",
+  "authors": [
+   "Sefa, Laurin"
+  ],
+  "summary": "This record contains the run archives of the bachelor's thesis \"dfbench: A Black-Box Benchmark for Computational Gravitational Wave Detector Discovery with 77 Diverse Baselines\". The thesis compares 77 optimization algorithms and Random Search on the JAX-based Differometor simulator. Every run optimizes about 200 continuous parameters of a fixed 3&times;3 Quasi-Universal Interferometer (UIFO) topology for four A100-equivalent hours. Each algorithm has 20 runs, which gives 1,560 runs in total. This record holds the 1,100 runs of the 55 algorithms that ran on NVIDIA H100 GPUs. The other 460 runs, from 22 algorithms and Random Search on NVIDIA A100 GPUs, are in a second record ( 10.5281/zenodo.24632968 ). There is one zip file per algorithm. It contains one .npz file per run with every logged loss, the parameters, and the timestamps. The timestamps in this record are the raw H100 times. The analysis multiplies them by 1.081 to get A100-equivalent time. The file run_references.csv lists all 1,560 runs, including those of the other record, with algorithm, seed, hardware, time factor, and file size. Its column data_path says where each file belongs once the zip files are unpacked inside ",
+  "doi": "10.5281/zenodo.24632974",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 2,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Mathematical proof discovery with Gemini",
+  "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+  "published": "2026-12-18",
+  "authors": [
+   "research.google"
+  ],
+  "summary": "Algorithms & Theory",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://research.google/blog/rss/",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "feed": "https://research.google/blog/rss/"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "RNS Circuit Depth Barriers and Spectral Parity Detection for Primorial Sieve Filters",
+  "url": "https://zenodo.org/records/25413638",
+  "published": "2026-12-19",
+  "authors": [
+   "RUSIASHVILI, GIORGI"
+  ],
+  "summary": "Abstract This paper investigates the circuit and information-entropy complexity of computing the multiplicative M&ouml;bius function &mu;(n) and distinguishing prime from semiprime integers (1 prime factor versus 2 prime factors) in parallel Residue Number Systems (RNS) with bounded channel bit-width. Combining our previously developed overflow-free 10-bit RNS basis with Selberg&rsquo;s classical parity barrier in sieve theory and the Razborov&ndash;Smolensky theorem on low-degree polynomial approximations of Boolean functions, we prove the strict nonlinearity of the mapping between additive primorial filters and multiplicative factor parity &Omega;(n) mod 2. We demonstrate that any constant-depth Boolean circuit over the basis {AND, OR, NOT, MOD_m} (the complexity class ACC⁰[m]) taking the residue vector (n mod m ₁ , &hellip;, n mod m_k) in an RNS basis as input requires an exponential number of logic gates exp(&Omega;(B^(1/(2d)))) to evaluate &mu;(n) exactly or separate RSA semiprime moduli N = p &middot; q from prime numbers of the same bit-length B (Theorem 1). We establish a lower bound on the threshold depth TC⁰ and the communication entropy of Chinese Remainder Theorem (CRT)",
+  "doi": "10.5281/zenodo.25413638",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 34,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Improved bounds for the Erdős–Szemerédi sunflower problem",
+  "url": "https://zenodo.org/records/25411724",
+  "published": "2026-12-19",
+  "authors": [
+   "Della Fiore, Stefano"
+  ],
+  "summary": "Let $s_k(n)$ denote the maximum size of a family of subsets of an $n$-element set containing no sunflower with $k$ distinct members. We prove that, for every fixed $k\\geq3$, \\[ &nbsp;s_k(n)\\leq(n+1)\\left(1+\\left(1-\\frac{2}{k} &nbsp;\\left(1-\\frac{2}{k}\\right)^{(k-2)/2}\\right)^{1/k}\\right)^n. \\] For $k=3$ the exponential base is $1.850449\\ldots$, improving the bound of Naslund and Sawin. As $k\\to\\infty$, the base is $2-2/(ek^2)+O(k^{-3})$, improving the bound of&nbsp;Bucić, He and Lee. The proof uses minimum-degree polynomial separators on intervals of the Boolean lattice. We also refine the connection with cap sets, showing that $s_3(n)\\leq(n+1)((1+\\mu)/2)^n$ whenever $\\mu$ is an upper bound on the cap-set capacity.",
+  "doi": "10.5281/zenodo.25411724",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Working notes on a degenerate parabolic equation",
+  "url": "https://zenodo.org/records/25413326",
+  "published": "2026-12-19",
+  "authors": [
+   "Yu, Yi"
+  ],
+  "summary": "Working notes, scripts and proof sketches. Restricted draft, revision 2. Author: Yi Yu, New York University.",
+  "doi": "10.5281/zenodo.25413326",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Borodin-Kostochka Inequality for Correspondence Coloring from Maximum Degree 473",
+  "url": "https://zenodo.org/records/25412735",
+  "published": "2026-12-19",
+  "authors": [
+   "Correia, Tomás"
+  ],
+  "summary": "Borodin and Kostochka conjectured in 1977 that every finite simple graph with maximum degree Delta &gt;= 9 and clique number omega satisfies chi &lt;= max{omega, Delta - 1}. Extending this bound to list coloring (chi_l) and correspondence coloring (chi_DP, also called DP-coloring) requires substantially harder local arguments because independent sets cannot be assigned a single global color. Choi, Kierstead, and Rabern (2023) established the list-coloring version for Delta &gt;= 10^20, and Dvorak, Kang, and Miksanik (March 2026) proved the correspondence-coloring version for Delta &gt;= 3 * 10^9. We prove unconditionally and self-containedly that chi &lt;= chi_l &lt;= chi_DP &lt;= max{omega, Delta - 1} holds uniformly for every finite simple graph with Delta &gt;= 473, lowering the correspondence-coloring threshold by a factor exceeding 6.34 * 10^6 (and improving even the prior December 2026 ordinary-coloring threshold of 750 for the strictly stronger correspondence parameter). The proof combines DP-valid local reductions (a six-universal-vertex obstruction, a two-outsider restriction for cliques of order m &gt;= 10, multiplicity at most 8 at a (Delta - 1)-clique, and a two-root ne",
+  "doi": "10.5281/zenodo.25412735",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Photometric Discrimination of Two Candidate HSH Light-Curve Laws: A Synthetic Design and Power Study",
+  "url": "https://zenodo.org/records/25412312",
+  "published": "2026-12-19",
+  "authors": [
+   "Tully, Chloe"
+  ],
+  "summary": "Photometric Discrimination of Two Candidate HSH Light-Curve Laws: A Synthetic Design and Power Study Chloe Tully &nbsp; &bull; &nbsp; ORCID: 0009-0007-5661-7332 &nbsp; &bull; &nbsp; 19 December 2026 Plain-Language Preface Phenomenon &amp; Model: Two symmetric rounded pulse shapes (F2 and F3) differ only in their exponent (2 versus 3/2), each fitted with free amplitude, background, timing, and width. Simulation &amp; Thresholds: About 190,000 synthetic encounters with noise and dropped frames are fitted on training frames and scored on withheld frames, with cutoffs calibrated so ordinary shapes falsely match about 5% of the time (up to ~7% for the trapezoid). Findings &amp; Limits: At 24 frames per nominal half-duration and 20% dropout, one event separates F2 from F3 ~97% of the time at 2% noise, 50&ndash;57% at 5%, and ~20% at 10%; 12 same-law curves reach 87&ndash;90% at 5%. This is a simulation with no real camera data, and a shape match is not proof of HSH origin. &nbsp; Abstract We ask whether two candidate light-curve laws, F2 and F3, from an audited HSH translating-four-ball section geometry can be told apart, and told apart from ordinary pulse shapes, using a fixed camera pi",
+  "doi": "10.5281/zenodo.25412312",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Hypertension management outcomes in Rwanda: evidence from postdoctoral research",
+  "url": "https://zenodo.org/records/25413321",
+  "published": "2003-09-01",
+  "authors": [
+   "Coleman1, Hugo",
+   "Murphy1, Mina"
+  ],
+  "summary": "The central objective is to explain how hypertension management is shaped by local institutions, resource conditions, and practical implementation choices in Rwanda. The research design uses a comparative clinical evaluation, chosen because it permits a structured reading of evidence under the conditions that characterize Rwanda. The evidence base combines interviews and records spanning 1994-1999 with around 52 stations, allowing the analysis to connect documented patterns with interpretive judgement. Where information is incomplete, the paper relies on transparent assumptions and bounded claims, distinguishing what the evidence supports from what remains plausible but untested. Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (Clark and Cox 2002). The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (United Nations Development Programme 1995). For practitioners and decision-makers in Rwanda, the analysis identifies actionable priorities: c",
+  "doi": "10.83842/99tyd718",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Canada under pressure: a postdoctoral study of water-splitting electrocatalysts",
+  "url": "https://zenodo.org/records/25413320",
+  "published": "2003-09-01",
+  "authors": [
+   "Jenkins1, Hassan"
+  ],
+  "summary": "This postdoctoral study examines water-splitting electrocatalysts in Canada, situating the problem within the broader field of chemistry. Attention is given to feasibility, which serves as the main evaluative lens for interpreting the evidence and organizing the argument. For practitioners and decision-makers in Canada, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible. Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation. For researchers, the study offers a reproducible account of how water-splitting electrocatalysts can be investigated in a setting where data are partial and context is consequential. The research design uses a analytical validation study, chosen because it permits a structured reading of evidence under the conditions that characterize Canada. The results also indicate that small operational adjustments can matter substantially when they target clearly identified bottlenecks and when responsibilities are unambiguous. The study treat",
+  "doi": "10.83842/ybam1679",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Curriculum alignment outcomes in Algeria: evidence from postdoctoral research",
+  "url": "https://zenodo.org/records/25412784",
+  "published": "2003-09-01",
+  "authors": [
+   "Ramirez1, Theo",
+   "Rivera2, Jun"
+  ],
+  "summary": "The central objective is to explain how curriculum alignment is shaped by local institutions, resource conditions, and practical implementation choices in Algeria. The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value. The analysis finds that outcomes for curriculum alignment in Algeria are uneven rather than uniform, with performance shaped by coordination quality, technical capacity, and the reliability of information systems. Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations. The argument is intentionally specific to Algeria and education, because generic prescriptions risk hiding the mechanisms that matter most in practice. The results also indicate that small operational adjustments can matter substantially when they target clearly identified bottlenecks and when responsibilities are unambiguous. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine ",
+  "doi": "10.83842/kthz1x16",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Labor movements and reform and institutional choice in El Salvador: postdoctoral evidence",
+  "url": "https://zenodo.org/records/25412781",
+  "published": "2003-09-01",
+  "authors": [
+   "Rogers1, Hassan",
+   "Torres1, Jun",
+   "Becker1, Sven",
+   "Wilson1, Samir"
+  ],
+  "summary": "This postdoctoral study examines labor movements and reform in El Salvador, situating the problem within the broader field of history. Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made Ivanov (1974). The evidence base combines survey responses spanning 1997-2000 with around 620 records, allowing the analysis to connect documented patterns with interpretive judgement. For practitioners and decision-makers in El Salvador, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible. Overall, the study provides a large, context-sensitive account of labor movements and reform that can inform future research, policy refinement, and professional practice in comparable settings. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable National Bureau of Statistics El Salvador (1996). The findings contribute to postdoctoral scholarship by linking detailed coun",
+  "doi": "10.83842/y00qgh09",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Digital payment adoption and institutional choice in Malaysia: postdoctoral evidence",
+  "url": "https://zenodo.org/records/25412744",
+  "published": "2003-09-01",
+  "authors": [
+   "Brown1, Dmitri"
+  ],
+  "summary": "This postdoctoral study examines digital payment adoption in Malaysia, situating the problem within the broader field of economics. Attention is given to risk, which serves as the main evaluative lens for interpreting the evidence and organizing the argument. The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value. Overall, the study provides a large, context-sensitive account of digital payment adoption that can inform future research, policy refinement, and professional practice in comparable settings. The central objective is to explain how digital payment adoption is shaped by local institutions, resource conditions, and practical implementation choices in Malaysia. By comparing observed patterns with documented expectations, the study identifies where progress is plausible in the short term and where deeper structural change would be required. The results also indicate that small operational adjustments can matter substantially when they target clearly identified bottlenecks and when responsibilities are unambiguous. Data interpretation proceeded ",
+  "doi": "10.83842/tz142n11",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Measuring AI Ability to Complete Long Software Tasks",
+  "url": "https://doi.org/10.52202/085713-3086",
+  "published": "2025-01-01",
+  "authors": [
+   "Thomas Kwa",
+   "Ben West",
+   "Joël Becker",
+   "Amy Deng",
+   "Katharyn Garcia",
+   "Max Hasin",
+   "Sami Jawhar",
+   "Megan Kinniment",
+   "Nate Rush",
+   "Sydney von Arx"
+  ],
+  "summary": "Despite rapid progress on AI benchmarks, the real-world meaning of benchmark performance remains unclear. To quantify the capabilities of AI systems in terms of human capabilities, we propose a new metric: 50%-task-completion time horizon. This is the time humans typically take to complete tasks that AI models can complete with 50% success rate. We first timed humans with relevant domain expertise on a combination of RE-Bench, HCAST, and 66 novel shorter tasks. On these tasks, current frontier AI models such as Claude 3.7 Sonnet have a 50% time horizon of around 50 minutes. Furthermore, frontier AI time horizon has been doubling approximately every seven months since 2019, though the trend may have accelerated in 2024. The increase in AI models' time horizons seems to be primarily driven by greater reliability and ability to adapt to mistakes, combined with better logical reasoning and tool use capabilities. We discuss the limitations of our results -- including their degree of external validity -- and the implications of increased autonomy for dangerous capabilities. If these results generalize to real-world software tasks, extrapolation of this trend predicts that within 5 years,",
+  "doi": "10.52202/085713-3086",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 715,
+   "type": "conference-paper",
+   "venue": "neural information processing systems",
+   "oa_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/85069585133c4c168c865e65d72e9775-Paper-Conference.pdf",
+   "openalex_id": "https://openalex.org/W7197039518"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "On the Topological Necessity of Toroidal Attractors in Compact, Dissipative-Driven Dynamical Systems",
+  "url": "https://doi.org/10.5281/zenodo.22821227",
+  "published": "2026-09-18",
+  "authors": [
+   "Marlon Bulaqueña"
+  ],
+  "summary": "This monograph presents a rigorous topological derivation proving that compact, dissipative-driven continuous dynamical systems undergoing sustained non-equilibrium recirculation uniquely select toroidal attractor geometry (M ≅ T²). While toroidal structures ubiquitously emerge across astrophysical accretion disks, atmospheric cyclones, tokamak fusion plasmas, and quantum superfluid vortices, their geometric selection has historically remained an empirical ansatz without first-principles mathematical justification. Grounded in Poincaré-Hopf index theory and Kupka-Smale structural stability (C¹-Whitney topology), the work demonstrates via dynamical contradiction that persistent non-gradient recirculation dynamically enforces an exact index balance between vortex centers and hyperbolic saddles (V = S). Excess sinks collapse circulation into static equilibria, violating continuous driving, whereas excess saddles violate Kupka-Smale transversality by forcing non-transverse heteroclinic connections on higher-genus surfaces (g ≥ 2). Consequently, the global index sum strictly vanishes, mandating an Euler characteristic χ(M) = 0 and uniquely selecting the 2-torus M ≅ T². Under continuous ",
+  "doi": "10.5281/zenodo.22821227",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 1785,
+   "type": "preprint",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "oa_url": "https://zenodo.org/records/22821228/files/marlon-bulaquena-toroidal-proof.pdf",
+   "openalex_id": "https://openalex.org/W7213493103"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reproducibility Code, Simulation Data, and CAD Models for S/X-Band Shared-Aperture Phased Arrays",
+  "url": "https://zenodo.org/records/25400123",
+  "published": "2026-12-18",
+  "authors": [
+   "Räsänen, Mohamed",
+   "Ala-Laurinaho, Juha",
+   "NDIMUBANDI, SAMUEL DE JESUS",
+   "Cano Muñoz, Eugenio",
+   "Xiaoliang, SUN",
+   "Muriel-Barrado, Alfonso-Tomas",
+   "Di Giovanni, Andrea",
+   "Di Bari, Raffaele",
+   "Alessandrini, Marco",
+   "Fernandez Gonzalez, José Manuel"
+  ],
+  "summary": "This record supports reproducibility of the results reported in &ldquo;Modular Polarization-Reconfigurable S/X-Band Shared-Aperture Phased Array With Ultra-Low Scanned Axial Ratio.&rdquo; It includes STEP-format CAD models of the as-built 3&times;4 and 1&times;8 prototypes for mechanical inspection and reuse of the prototype geometries. It also provides a MATLAB example and simulated embedded fields for the four S-band ports of the 3&times;4 prototype at three frequencies. The example computes polarization-domain zero-forcing (PD-ZF) weights and plots the resulting desired-hand realized gain and axial ratio.",
+  "doi": "10.5281/zenodo.25400123",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "physicalobject",
+   "downloads": 59,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "HERI: hypothesis-mediated evidence reinterpretation for grounded multimodal manipulation verification",
+  "url": "https://doi.org/10.1016/j.eswa.2026.135502",
+  "published": "2027-04",
+  "authors": [
+   "Luu Van Nhat Hao",
+   "Huynh Ly Tan Khoa",
+   "Minh Y Nguyen",
+   "Tieu Phung Mai Suong",
+   "Thien Khai Tran"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.eswa.2026.135502",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Mission reliability optimization of heterogeneous UAV swarms: An integrated OODA loop generation and resource allocation framework",
+  "url": "https://doi.org/10.1016/j.ress.2026.114062",
+  "published": "2027-06",
+  "authors": [
+   "Jingru Zhang",
+   "Qin Zhang",
+   "Jun Wu",
+   "Yu Liu"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.ress.2026.114062",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

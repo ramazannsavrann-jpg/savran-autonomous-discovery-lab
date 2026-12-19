@@ -1,0 +1,41 @@
+id: P-ai-saasavran-20261219-29
+project: ai-saasavran
+status: proposed
+evidence_class: E
+created: '2026-12-19'
+source:
+  title: When Do LLMs Help Discover Dynamical Systems? Solver-Matched Attribution, Ex-Ante Gap Prediction, and Selective
+    Operator Repair
+  url: https://zenodo.org/records/25409326
+  reliability: open-dataset
+  published: '2026-12-19'
+  cited_by_count: 0
+claim:
+  text: d acquisition narrows 3.08x over PySINDy 2.1.0 to 1.35x over DP6 and 0.996x against MV10 (F4 hysteresis
+    =
+  value: 1.35
+  unit: x
+  metric: other
+opportunity_score: 9.99
+score_parts:
+  relevance: 1
+  claims: 6
+  complexity: 0
+  novelty: 0
+  reproducible: 2
+  impact: 0.99
+question: Kaynaktaki iddia (1.35× (other)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine uyarlanabilir
+  mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 1.35× (other) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile
+  ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: python -m lab hypothesis new ai-saasavran "When Do LLMs Help Discover Dynamical Systems? Solver-Matched"
+  --source https://zenodo.org/records/25409326

@@ -1,0 +1,795 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Skavya-06/citeloop",
+  "url": "https://github.com/Skavya-06/citeloop",
+  "published": "2026-12-18",
+  "authors": [
+   "Skavya-06"
+  ],
+  "summary": "CiteLoop — self-serve Generative Engine Optimization (GEO) platform: track AI-answer visibility, audit AI-citability, and generate RAG-grounded fix drafts. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "SEO-Agentur/awesome-geo-deutsch",
+  "url": "https://github.com/SEO-Agentur/awesome-geo-deutsch",
+  "published": "2026-12-18",
+  "authors": [
+   "SEO-Agentur"
+  ],
+  "summary": "Deutschsprachige, quellengeprüfte Übersicht zu Generative Engine Optimization (GEO): Studien, Open-Source-Tools, llms.txt-Datenlage. Von seooptimierung.de (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Health IQ: AI-Powered Personal Health Intelligence and Predictive Analytics System",
+  "url": "https://zenodo.org/records/25409591",
+  "published": "2026-12-19",
+  "authors": [
+   "Biradar, Shilpa",
+   "Kottary, Sushrutha",
+   "M M, Shashank",
+   "S N, Sagar",
+   "C, Sathvik"
+  ],
+  "summary": "Medical histories are often stored as separate PDF laboratory reports, making it difficult for patients to compare results over time. General-purpose large language models (LLMs) can help interpret these reports, but they may generate unsupported answers. Free-tier usage limits and the privacy risks of sending personal health information to external services pose additional challenges. This paper presents HealthIQ, a personal health intelligence system designed to compute all numerical results using deterministic code and to call an LLM only when deterministic processing is insufficient. HealthIQ extracts laboratory data from PDF reports using a rule-based reader. Python routines analyze trends, detect anomalies, calculate clinical risk scores, and perform pharmacogenomic checks. The system also answers free-text queries through retrieval-augmented generation (RAG) over 3,189 passages from public-domain or CC0 sources, including openFDA drug labels, CPIC guidelines, and MedlinePlus summaries. The passages are embedded locally using a 384-dimensional model and indexed with pgvector in PostgreSQL. Four deterministic checks validate generated responses for citation accuracy, numerical",
+  "doi": "10.5281/zenodo.25409591",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Affective asymmetries in AI: Sentiment bias between English and Persian in harmonized LLM pipelines",
+  "url": "https://zenodo.org/records/25408946",
+  "published": "2025",
+  "authors": [
+   "Totaro, Michael W.",
+   "Gheisi, Leila",
+   "Shahghasemi, Ehsan"
+  ],
+  "summary": "Published journal article. Totaro, M. W., Gheisi, L., &amp; Shahghasemi, E. (2025). Affective asymmetries in AI: Sentiment bias between English and Persian in harmonized LLM pipelines. Spektrum Iran, 38(2), 143&ndash;157. https://doi.org/10.22034/spektrum.2026.563602.1052. Unmodified publisher PDF; CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "doi": "10.22034/spektrum.2026.563602.1052",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "dfbench: Run Archives for a Black-Box Benchmark of Gravitational Wave Detector Optimization (A100 runs)",
+  "url": "https://zenodo.org/records/24632968",
+  "published": "2026-12-01",
+  "authors": [
+   "Sefa, Laurin"
+  ],
+  "summary": "This record contains the run archives of the bachelor's thesis \"dfbench: A Black-Box Benchmark for Computational Gravitational Wave Detector Discovery with 77 Diverse Baselines\". The thesis compares 77 optimization algorithms and Random Search on the JAX-based Differometor simulator. Every run optimizes about 200 continuous parameters of a fixed 3&times;3 Quasi-Universal Interferometer (UIFO) topology for four A100-equivalent hours. Each algorithm has 20 runs, which gives 1,560 runs in total. This record holds the 460 runs of the 22 algorithms and Random Search that ran on NVIDIA A100 GPUs. The other 1,100 runs, from 55 algorithms on NVIDIA H100 GPUs, are in a second record ( 10.5281/zenodo.24632974 ). There is one zip file per algorithm. It contains one .npz file per run with every logged loss, the parameters, and the timestamps. The timestamps in this record need no conversion. Those of the H100 runs are multiplied by 1.081 in the analysis to get A100-equivalent time. The file run_references.csv lists all 1,560 runs, including those of the other record, with algorithm, seed, hardware, time factor, and file size. Its column data_path says where each file belongs once the zip files",
+  "doi": "10.5281/zenodo.24632968",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 2,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "dfbench: Run Archives for a Black-Box Benchmark of Gravitational Wave Detector Optimization (H100 runs)",
+  "url": "https://zenodo.org/records/24632974",
+  "published": "2026-12-01",
+  "authors": [
+   "Sefa, Laurin"
+  ],
+  "summary": "This record contains the run archives of the bachelor's thesis \"dfbench: A Black-Box Benchmark for Computational Gravitational Wave Detector Discovery with 77 Diverse Baselines\". The thesis compares 77 optimization algorithms and Random Search on the JAX-based Differometor simulator. Every run optimizes about 200 continuous parameters of a fixed 3&times;3 Quasi-Universal Interferometer (UIFO) topology for four A100-equivalent hours. Each algorithm has 20 runs, which gives 1,560 runs in total. This record holds the 1,100 runs of the 55 algorithms that ran on NVIDIA H100 GPUs. The other 460 runs, from 22 algorithms and Random Search on NVIDIA A100 GPUs, are in a second record ( 10.5281/zenodo.24632968 ). There is one zip file per algorithm. It contains one .npz file per run with every logged loss, the parameters, and the timestamps. The timestamps in this record are the raw H100 times. The analysis multiplies them by 1.081 to get A100-equivalent time. The file run_references.csv lists all 1,560 runs, including those of the other record, with algorithm, seed, hardware, time factor, and file size. Its column data_path says where each file belongs once the zip files are unpacked inside ",
+  "doi": "10.5281/zenodo.24632974",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 2,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "published": "2026-12-18",
+  "authors": [
+   "openai.com"
+  ],
+  "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://openai.com/news/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://openai.com/news/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "published": "2026-12-18",
+  "authors": [
+   "openai.com"
+  ],
+  "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://openai.com/news/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://openai.com/news/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "published": "2026-12-18",
+  "authors": [
+   "openai.com"
+  ],
+  "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://openai.com/news/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://openai.com/news/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Market beyond your means",
+  "url": "https://openai.com/index/market-beyond-your-means",
+  "published": "2026-12-18",
+  "authors": [
+   "openai.com"
+  ],
+  "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://openai.com/news/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://openai.com/news/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+  "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+  "published": "2026-12-18",
+  "authors": [
+   "research.google"
+  ],
+  "summary": "Machine Intelligence",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://research.google/blog/rss/",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://research.google/blog/rss/"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Mathematical proof discovery with Gemini",
+  "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+  "published": "2026-12-18",
+  "authors": [
+   "research.google"
+  ],
+  "summary": "Algorithms & Theory",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://research.google/blog/rss/",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "feed": "https://research.google/blog/rss/"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Can a Distilled BiLSTM Replace an LLM for Fast Financial Sentiment Analysis?",
+  "url": "https://zenodo.org/records/25370104",
+  "published": "2026-12-18",
+  "authors": [
+   "KIRCI, Emre"
+  ],
+  "summary": "Large Language Models (LLMs) are strong at financial sentiment classification, yet API latency, token costs, and rate limits constrain real-time production pipelines. Following the experimental protocol of Michelucci and Venturini (2025), this study evaluates whether a compact bidirectional LSTM (447,491 parameters, 1.79 MB in FP32) distilled from LLM teachers can retain accuracy while reducing compute cost and latency. Using the deduplicated Financial PhraseBank benchmark (n = 2,259; test n = 339), Gemini 3.5-Flash-Lite achieves 0.9396 Macro-F1 (94.10% accuracy). On a 5-seed fixed split, a hard-label BiLSTM averages 0.8337 &plusmn; 0.1170 Macro-F1 with a Seed 4 collapse (0.6264), whereas pure KL soft distillation reaches 0.8820 &plusmn; 0.0097 and mixed CE+KL distillation (&lambda; = 0.5) achieves 0.8895 &plusmn; 0.0140 (91.92% accuracy) with zero collapses. Incorporating 1,500 unlabeled TFNS headlines raises mixed distillation to 0.9017 &plusmn; 0.0150 Macro-F1 (92.63% accuracy) and improves unseen Wall Street headline generalization (external_tfns_val, n = 2,388). Across 5-split Monte Carlo cross-validation, distillation also mitigates cross-entropy overfitting compared with har",
+  "doi": "10.5281/zenodo.25370104",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AI-Assisted Comparative Research: Reproducibility Archive (Protocols, Benchmarks, Blind LLM Transcripts, and Executable Verification Oracles)",
+  "url": "https://zenodo.org/records/25410717",
+  "published": "2026-12-19",
+  "authors": [
+   "Li, Ming"
+  ],
+  "summary": "Reproducibility dataset and verification archive supporting the study on AI-assisted cross-disciplinary comparative research. The archive contains the validation protocol and standardized theory templates, empirical benchmark datasets and ablation scripts, blind model-evaluation transcripts and executable verification oracles, statistical analysis and figure-generation code, numerical case-study records, and provenance manifests. See the included README and SHA-256 checksum manifest for archive layout and reproduction instructions. No manuscript files are included.",
+  "doi": "10.5281/zenodo.25410717",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Certifying safe shutdown in moving-source heating with uncertain spot width and thermal diffusivity — Supplementary methods, data and code",
+  "url": "https://zenodo.org/records/25409980",
+  "published": "2026-12-19",
+  "authors": [
+   "Park, Hyojin",
+   "Yoo, Nam-Hyun",
+   "Yang, Jinhong"
+  ],
+  "summary": "Supplementary methods and supporting calculations for the article &ldquo;Certifying safe shutdown in moving-source heating with uncertain spot width and thermal diffusivity&rdquo; by Hyojin Park, Nam-Hyun Yoo and Jinhong Yang. This compact companion contains Supplement.pdf and Heating_data_and_code.zip. Start with README.md inside the ZIP. The additional results cover the grouped and joint power limits, two- and sixteen-path examples of the power lost to grouping, evidence for width coverage and a one-sided test under extra cooling. The archive includes a numerical search over 115,200 historical decisions, 7,812 additional post hoc feedback trajectories, 2,343,600 decisions and fixed-command verification. The comparisons reuse existing environments. The archive also contains the plotting script and the two input tables for the control and study diagrams, the tracking trajectory and the cost and timing comparison in the article. Version 1.2.0 (https://doi.org/10.5281/zenodo.25178821) remains the source for the four prospective cohorts, the baseline controller implementation and the earlier analyses. This companion adds the calculations described in Sections O&ndash;Q. It provides th",
+  "doi": "10.5281/zenodo.25409980",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 276,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Failure Modes of Local LLM Tactic Loops, Direct Lean 4 Kernel Proofs Across Four Formal-Conjectures Targets, and the Unified Honeycutt Ai Labs Mathematics Frontier",
+  "url": "https://zenodo.org/records/25410123",
+  "published": "2026-12-19",
+  "authors": [
+   "Honeycutt III, E. M."
+  ],
+  "summary": "Updated revision extending Honeycutt Ai Labs' empirical pure-CPU forensic diagnostic of eight local LLM Lean 4 tactic-search runs (24 logged iterations across 4 non-open warmup, API, test, and textbook benchmark targets in google-deepmind/formal-conjectures) with 47.78 GiB dual-GPU validation (0/11 ungrounded autonomous Lean tactic targets closed prior to secondary-GPU DMCUB display-controller faults versus 0.0 CPU-to-GPU relative discrepancy on deterministic mathematical sweeps), direct hand-constructed Lean v4.33.1 kernel proofs of all four targets (LTS_Dec13_HandProofs.lean, 486 lines, zero sorry, zero native_decide, standard axioms only), a paired 160-decision selective-repair versus blind-regeneration statistical analysis (58/160 vs. 30/160, McNemar p = 7.660e-07; 0/35 vs. 25/35 = 71.43% verified-item spoilage at p = 5.960e-08; -20.84% retry latency at Wilcoxon p = 1.907e-05), and a post-December-14/17 triage of the 1,630 open core formal-conjectures declarations against OpenAI's December 11 to 14 openai/math release, OpenAI Group PBC's December 17, 2026 Annual Public Benefit Report, and Honeycutt Ai Labs' five active mathematical research frontiers (including the verified 576",
+  "doi": "10.5281/zenodo.25410123",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Toward Agentic Retrieval-Augmented Generation for Enterprise Retail Workflows over Heterogeneous Data Sources",
+  "url": "https://zenodo.org/records/25409540",
+  "published": "2026-12-19",
+  "authors": [
+   "Choi, Jeonghwan",
+   "Hwang, Jibin",
+   "Park, HaYoon",
+   "Cheon, Hyeonjae",
+   "Song, Hwanjun"
+  ],
+  "summary": "Enterprise retail workflows require agents to chain evidence across heterogeneous sources, from structured product and order records to unstructured inquiries and reviews, yet existing agentic RAG benchmarks rarely capture this challenge. To enable controlled evaluation of such workflows, we introduce RetailBridge, a compositional retail benchmark built from persona-driven simulations. Its questions are constructed by linking entities and intermediate answers across heterogeneous sources, requiring agents to identify the relevant sources, carry evidence between them, and produce a grounded answer. To systematically evaluate LLMs on these retail workflows, we develop RetailRAG, a retail-aware framework equipped with auto-schema briefing, source-routed plan chaining, and diagnostic plan revision. RetailRAG consistently outperforms existing agentic RAG baselines across all evaluation axes, serving as a strong reference system for assessing LLM agents. On RetailBridge, evaluating ten LLM backbones with RetailRAG reveals multi-source chaining as the dominant bottleneck across providers and model scales, suggesting that reliable retail agents require explicit cross-source orchestration r",
+  "doi": "10.5281/zenodo.25409540",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "open-llm-leaderboard-old/details_Aabbhishekk__llama2-7b-function-calling-slerp",
+  "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_Aabbhishekk__llama2-7b-function-calling-slerp",
+  "published": "2024-02-01",
+  "authors": [
+   "open-llm-leaderboard-old"
+  ],
+  "summary": "dataset · - · indirme 399 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:function calling",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 399,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "jamesarslan/Qwen4-35B-A3B-Pi-Agent-GGUF",
+  "url": "https://huggingface.co/jamesarslan/Qwen4-35B-A3B-Pi-Agent-GGUF",
+  "published": "2026-12-04",
+  "authors": [
+   "jamesarslan"
+  ],
+  "summary": "model · text-generation · indirme 23681 · beğeni 18 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 23681,
+   "likes": 18,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Artifacts for From Requirements Specifications to Requirement Templates: An LLM-based Generation Approach",
+  "url": "https://zenodo.org/records/25413031",
+  "published": "2026-12-19",
+  "authors": [
+   "Anonymous, Author"
+  ],
+  "summary": "This package contains the supporting artifacts for the paper titled \"From Requirements Specifications to Requirement Templates: An LLM-based Generation Approach\" . To ensure the reliability of our experimental results and support the reproducibility of our study, we provide the following resources: datasets/ : This directory includes the datasets used for evaluation. experiments/ : This folder provides the complete experimental outputs and statistical analysis across four Research Questions (RQ1&ndash;RQ4). codes/ : This folder provides the source code that implements ReTGen. demo.mp4 : A video demonstration illustrating the end-to-end workflow of the ReTGen prototype. For a detailed explanation of the file structures and how to interpret the results, please refer to the README.md file included in the root directory.",
+  "doi": "10.5281/zenodo.25413031",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "other",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Experimental dataset and processing scripts for the paper Physics-informed lithium-ion battery model identification under thermal stress and load disturbances: A performance comparison between bio-inspired and local optimizers",
+  "url": "https://zenodo.org/records/25412980",
+  "published": "2026-12-19",
+  "authors": [
+   "Aguila-Leon, Jesus",
+   "Camas-Nafate, Monica",
+   "Vargas-Salgado, Carlos",
+   "Coronado-Mendoza, Alberto"
+  ],
+  "summary": "MATLAB R2026a. data/prep_*.m convert the raw files of the three open datasets below into the processed .mat files used by core/make_problem*.m. The raw files are not redistributed; download them from: Panasonic NCR18650B (single-pulse problem): &nbsp; Ruther T, Schamel M, Plank C, Schomburg F, Roder F, Danzer MA. Cell-to-cell-variations of a Panasonic &nbsp; NCR18650B [dataset]. Zenodo, V1.0; 2023. https://doi.org/10.5281/zenodo.8369275 &nbsp; Measurements described in: Ruther T, et al. J Power Sources 2023;587:233677. &nbsp; https://doi.org/10.1016/j.jpowsour.2023.233677 Panasonic 18650PF (drive cycles): &nbsp; Kollmeyer P. Panasonic 18650PF Li-ion Battery Data [dataset]. Mendeley Data, V1; 2018. &nbsp; https://doi.org/10.17632/wykht8y7tg.1 LG 18650HG2 (drive cycles and load disturbances): &nbsp; Kollmeyer P, Vidal C, Naguib M, Skells M. LG 18650HG2 Li-ion Battery Data and Example Deep Neural &nbsp; Network xEV SOC Estimator Script [dataset]. Mendeley Data, V3; 2020. https://doi.org/10.17632/cp3473x7xv.3 core/ &nbsp; &nbsp; &nbsp; &nbsp; problem definitions, counted-budget wrapper (BudgetObjective.m), single run (run_one.m) model/ &nbsp; &nbsp; &nbsp; &nbsp;physics-informed ECM (B",
+  "doi": "10.5281/zenodo.25412980",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "model",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "TTSA: Efficient Development Cost Optimization via ASIL Decomposition in Software-Defined Vehicles",
+  "url": "https://zenodo.org/records/25411765",
+  "published": "2026-12-19",
+  "authors": [
+   "Zhang, Zhankun",
+   "Wu, Weiguo",
+   "Wang, Jinyu",
+   "Li, Fei",
+   "Li, Zhike",
+   "Liu, Song"
+  ],
+  "summary": "TTSA (Two-Stage Task-Scheme Adjustment) selects ASIL decomposition options for automotive tasks and assigns their subtasks to electronic control units. The first stage searches for a low-cost allocation that meets resource and reliability constraints. The second stage adjusts placements to reduce end-to-end response time while keeping the decomposition options fixed. Version 0.3.0 contains the Python implementation, input model, schedule evaluator, a two-task example, and regression tests. VERSION.md documents the correspondence with the experimental implementation. The full benchmark inputs and experiment drivers are not included. GitHub release: TTSA v0.3.0 Release commit: 235a69e83a677f93263f12786ecbe77b844c8ebe License: This software is provided for non-commercial academic research, comparative studies, and result reproduction. Commercial use and redistribution require prior written permission from the copyright holders. The full license terms are provided in the Notes section below.",
+  "doi": "10.5281/zenodo.25411765",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication Package for Evidence-Grounded Post-Elicitation Requirements Gap Detection Across Software Artifacts: A Multi-Model Benchmark Study",
+  "url": "https://zenodo.org/records/25413111",
+  "published": "2026-12-19",
+  "authors": [
+   "Abbasi, Mateen Ahmed",
+   "Sami, Malik Abdul",
+   "Siddeeq, Shahbaz",
+   "Mikkonen, Tommi",
+   "Ihantola, Petri",
+   "Christophe, François",
+   "Rasku, Jussi",
+   "Zhang, Zheying",
+   "Abrahamsson, Pekka",
+   "Mäkitalo, Niko"
+  ],
+  "summary": "Replication package for a multi-model benchmark study of evidence-grounded post-elicitation requirements gap detection across software artifacts. The package includes five controlled scenarios, 40 researcher-defined gold-standard requirements gaps, experimental records from three large language models, manual scoring records, post hoc false-positive audit materials, retrospective expert assessments, cross-model analysis, sensitivity analysis, and a Python reproduction script.",
+  "doi": "10.5281/zenodo.25413111",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 54,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and data for \"FA-A*: Formation-Aware A-Star With a Three-Component Cost Accumulated in the Path Cost for Multi-Robot Global Path Planning\"",
+  "url": "https://zenodo.org/records/25411122",
+  "published": "2026-12-19",
+  "authors": [
+   "Chen, Liang"
+  ],
+  "summary": "This record contains the code, the per-run data and the ROS 2 workspace that support the manuscript \"FA-A*: Formation-Aware A-Star With a Three-Component Cost Accumulated in the Path Cost for Multi-Robot Global Path Planning\". Contents: (i) the planning-layer 16-direction campaign (planner, scenario definitions, benchmark, analysis scripts and per-run workbooks); (ii) the three-component ablation and the N = 2/4/6/8 scaling study; (iii) the Gazebo v4.0 package (world/model generator, run orchestration, logger, controller, exported paths) together with one complete campaign directory (poses, formation-error series, per-run summaries, worlds); (iv) the hardware S1&ndash;S4 per-trial records (workbook plus the raw CSV exports); and (v) the NanoCar ROS 2 workspace including the ROS-free planning-layer cross-validation (600 regenerated paths and records). No numerical result was recomputed or altered in the preparation of this deposit; files are the artefacts produced by the runs, with English file names and English documentation. Planning times are measurements of the environment recorded in the corresponding protocol files and are not comparable across machines. See 00_README.txt for ",
+  "doi": "10.5281/zenodo.25411122",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "STRUCTURAL AND SEMANTIC ANALYSIS OF IT LEXICAL UNITS IN LLM-ERA SCIENTIFIC DISCOURSE: A CORPUS-BASED STUDY",
+  "url": "https://zenodo.org/records/25412550",
+  "published": "2026-12-19",
+  "authors": [
+   "Nodira Bekmatova Ismoyiljonovna"
+  ],
+  "summary": "This study examines the structural and semantic properties of seven core Information Technology (IT) lexical units — AI, Model, Agent, Reasoning, Prompt, Alignment, and Robustness — within contemporary scientific discourse on Large Language Models (LLMs) and Generative AI. A specialized corpus of 356,291 tokens, compiled from 50 peer-reviewed publications, was analyzed using AntConc software through keyword-in-context (KWIC) analysis, collocation profiling, and cluster extraction. Results indicate that the selected terms operate across overlapping technical, ethical, and cognitive semantic fields, demonstrating measurable semantic broadening and metaphorical extension relative to their pre-LLM definitions. Structurally, Noun+Noun and Adjective+Noun compounding patterns account for the majority of multi-word terminological units. Among the most notable findings is the lexicalization of alignment faking (freq=134, NormFreq=0.439) as a fully institutionalized neologism, representing a complete semantic reorientation of the term Alignment toward normative AI behavioral compliance. These findings carry direct implications for technical writers, ESP educators, and terminology standardiza",
+  "doi": "10.5281/zenodo.25412550",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Caretta Navigation Optimizer (CNO)",
+  "url": "https://zenodo.org/records/25411052",
+  "published": "2026-12-19",
+  "authors": [
+   "Türkoğlu, Bahaeddin"
+  ],
+  "summary": "The Caretta Navigation Optimizer (CNO) is a nature-inspired metaheuristic algorithm for global optimization of continuous functions within bounds, in MATLAB and Python. Inspired by the magnetic map, the magnetic compass and the ocean currents of loggerhead sea turtles, it pulls each solution toward one of the best solutions, projects this pull onto difference vectors of the population and adds the weighted mean of the latest successful steps. It has no parameter to tune.",
+  "doi": "10.5281/zenodo.25411052",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 9,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication materials and judgment audit tools for \"AI benchmarks can leave critical judgments untested\"",
+  "url": "https://zenodo.org/records/25410296",
+  "published": "2026-12-19",
+  "authors": [
+   "Ma, Mingming"
+  ],
+  "summary": "This deposit contains a reconstruction of published aggregate results, not individual observations from an AI evaluation. It also provides blank decision-coding and reporting templates and a hypothetical worked example. No new agent runs, human ratings, or empirical estimates of coding reliability are included.",
+  "doi": "10.5281/zenodo.25410296",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reproducibility package: governed MCP layer for aggregate health data – release-package audit, planning simulations and toy trace",
+  "url": "https://zenodo.org/records/25410222",
+  "published": "2026-12-19",
+  "authors": [
+   "ferreira, joao"
+  ],
+  "summary": "This record contains the supplementary code, outputs and records for the manuscript \"Model Context Protocol for Governed Aggregate Health Data: A Reference Architecture and Proposed Evaluation Protocol\" (J.C. Ferreira, J. Curado; Intelligence-Based Medicine, manuscript IBMED-D-26-00916R2). The manuscript proposes an aggregate-only reference architecture in which the Model Context Protocol (MCP) is an optional interface above deterministic, source-side services that publish jointly reviewed aggregate health statistics, together with a four-arm protocol for evaluating it. This package lets readers reproduce every number reported in the paper. Contents: - Code 1&ndash;2: illustrative tool input schema and toy release-catalogue metadata. - Code 3&ndash;4: executed JSON trace (13 entries plus the three-query counterexample) and the pure-Python demonstrator that produces it. - Code 5: original planning simulations (R1; superseded by Code 8, kept for transparency). - Code 6: environment-capture utility for the inference workstation. - Code 7: linear audit of a candidate release package. It tests whether any withheld cell can be derived exactly from the published values and computes its fe",
+  "doi": "10.5281/zenodo.25410222",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Multi-Stage Asymmetric Prompt and KV-Boundary Compression for Variance and Latency Reduction in Local 14B Transformer Inference",
+  "url": "https://zenodo.org/records/25410152",
+  "published": "2026-12-19",
+  "authors": [
+   "Honeycutt III, E. M."
+  ],
+  "summary": "An empirical benchmark study of zero-dependency CPU prompt-boundary compression middleware operating ahead of an unmodified local Ollama engine serving qwen2.5:14b on a 16 GB VRAM AMD Radeon RX 9070 workstation GPU. The middleware protects trailing operator instructions verbatim via an asymmetric split while routing historical context above a 1,500-character passthrough gate through exact lexical sentence-run deduplication, TF-IDF cosine (0.82) near-duplicate sentence collapse, quote-protected 35-pattern connective-prose elimination, head-plus-tail middle temporal decay, and an optional domain-shorthand stage. Across three primary machine-readable validation datasets (kv_compression_stats_v3.json, kv_phase3_results.json, and kv_full_validation_results.json, verified by 6/6 automated checks in supplementary_reproducibility.zip): (1) all six benchmark inputs below 1,500 characters (83 to 1,478 characters) pass through unmodified (ratio 1.000, zero measurable latency penalty), while repetitive synthetic prefixes above threshold compress by 97.0% at 1024tok (2,918 to 88 characters) and 98.5% at 2048tok (5,798 to 89 characters); (2) across 42 three-run paired GPU completions on qwen2.5:",
+  "doi": "10.5281/zenodo.25410152",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "What Survives a Correction: Dependency-Tracked Sub-Decision Retention Versus Full-Turn Regeneration in Stateful Human-AI Engineering",
+  "url": "https://zenodo.org/records/25410139",
+  "published": "2026-12-19",
+  "authors": [
+   "Honeycutt III, E. M."
+  ],
+  "summary": "An empirical and experimental study comparing literal text deduplication, causal dependency-tracked node retention, and full-turn regeneration across 113 firm human corrections in 61 coding-agent thread families (November 1 through December 15, 2026, America/Chicago; 7,278 pre-correction model calls and 972,500,066 pre-correction tokens; 14,621 immediate recovery calls and 2,110,637,476 immediate recovery tokens) paired with a controlled 20-case, 160-decision GPU selective-retry benchmark on an AMD Radeon AI PRO R9700 workstation. Literal post-correction block substitution removes only 0.12% to 1.47% of eligible recovery tool text (13,059 to 164,904 of 11,218,121 tokens), and byte-identical whole-read prevention matches at most 2 preceding-attempt reads (116,084 tokens). By contrast, exhaustive causal dependency partitioning of pre-correction attempts [pt, t) into read-only primary evidence (a), unaffected sibling sub-results (b), and invalidated downstream work (c) establishes that between 8.95% and 29.04% of pre-correction tokens (87.06M to 282.43M) and between 9.14% and 31.29% of pre-correction calls (665 to 2,277; 22.13% median per attempt) remain dependency-valid at correction",
+  "doi": "10.5281/zenodo.25410139",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "External Execution-Boundary Containment, Multi-Channel Coincidence Gates, and Dependency-Tracked Selective Repair Under Open-Weight Abliteration, Online Fast-Weight Continual Learning, and Recursive Agent Scaling",
+  "url": "https://zenodo.org/records/25410133",
+  "published": "2026-12-19",
+  "authors": [
+   "Honeycutt III, E. M."
+  ],
+  "summary": "An architectural, algebraic, and exact finite-sample statistical study demonstrating why AI effector containment, long-horizon state fidelity, and usage metering must reside in deterministic external control-plane boundaries rather than mutable neural network weights or opaque single-channel vendor classifiers. Motivated by four December 2026 empirical benchmarks (commercial &lt;72-hour consumer deployment of abliterated open-weight models announced publicly on X by Gab AI on December 17, 2026, online test-time Normalized Least-Mean-Squares weight updates in Falcon Fast Weight Attention arXiv:2608.27763, an observational sample of 291 public Claude/Anthropic account-ban and cancellation reports on X from January 3 to December 17, 2026 showing 48.8% account disablements, and OpenAI Group PBC's December 17, 2026 Annual Public Benefit Report governance and perplexity-ceiling disclosures), the paper formalizes and verifies a four-organ external architecture (the meter, the scaffold, the receipts, and the stream) extending Honeycutt Ai Labs' live supervision and memory preprints (DOIs 10.5281/zenodo.25116180, 10.5281/zenodo.24860770, and 10.5281/zenodo.23068681). Pure-CPU Python verific",
+  "doi": "10.5281/zenodo.25410133",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "When Do LLMs Help Discover Dynamical Systems? Solver-Matched Attribution, Ex-Ante Gap Prediction, and Selective Operator Repair",
+  "url": "https://zenodo.org/records/25409326",
+  "published": "2026-12-19",
+  "authors": [
+   "Li, Zixuan"
+  ],
+  "summary": "REPDISC v8.5.0 (Final Focused 8-Page ICML 2027 Edition &amp; Complete Reproducibility Package) This focused ICML 2027 edition isolates the core solver-matched attribution -&gt; ex-ante gap prediction -&gt; selective operator expansion -&gt; trajectory-only validation thesis (strictly 8 pages main text under official icml2027.sty), and adds a 60-world 100%-frozen prospective unseen-family transfer benchmark (F9-F11): - Solver-Matched Attribution (330 worlds): Matching Variable Projection (VarPro) and acquisition narrows 3.08x over PySINDy 2.1.0 to 1.35x over DP6 and 0.996x against MV10 (F4 hysteresis = 125% of Core-240 margin); locked F8 dose-response (0.0% -&gt; 76.7% vs. 3.3% DP6_Null10) and 5-arm residual/transplant/grammar controls confirm fixed-library operator gaps drive gains. - Ex-Ante Gap Prediction, Prospective Unseen-Family Transfer &amp; Selective Expansion (120 + 60 worlds, B=64): Ex-ante LOFO detection reaches 0.9933 pooled AUROC; freezing the nominal-trained detector (zero retraining) and evaluating prospectively on 60 brand-new worlds across three unseen gap mechanisms (F9 fractional drag, F10 deadzone + quadratic-control damping, F11 log state-rate hysteresis; DP6 0",
+  "doi": "10.5281/zenodo.25409326",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 95,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DSTF-Bench: Software for evaluating time series forecasting under distribution shifts",
+  "url": "https://zenodo.org/records/25409405",
+  "published": "2026-12-19",
+  "authors": [
+   "Xu, Haihua",
+   "Zhao, Jianpeng",
+   "Zhang, He",
+   "Luo, Haoyuan",
+   "Peng, Ziyue",
+   "Cheng, Qian",
+   "Wang, Pengyang"
+  ],
+  "summary": "DSTF-Bench provides PyTorch implementations of offline and online time series forecasting experiments. The benchmark examines changes in mean, volatility, and dependencies between time series across 15 real-world datasets. The software archive contains forecasting models, data loaders, adaptation methods, experiment settings, and documentation. The data are distributed separately. Download instructions for all 15 datasets are at https://github.com/xhhmacau/Datasets. The Electricity file is available at https://doi.org/10.5281/zenodo.21016755. The MIT license covers the original DSTF-Bench code and documentation. Third-party components retain their own terms, as detailed in THIRD_PARTY_NOTICES.md and LICENSES/.",
+  "doi": "10.5281/zenodo.25409405",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication package — specification-driven generation under repeated runs (anonymised for peer review)",
+  "url": "https://zenodo.org/records/25366025",
+  "published": "2026-12-19",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Replication package for a submission to Requirements Engineering (anonymised for peer review). The authors and the paper title are withheld while the paper is under double-anonymous review. Publicly released requirements from two domains &mdash; the requirements documentation of an educational medical-records system and an inventory-management requirements specification &mdash; were converted into use cases and a design contract, and three generation stages (schema generation, skeleton generation, implementation) were each executed ten times per round from frozen stage inputs. Where a majority of the runs of a round raised the same unresolved decision and recorded the same answer, that answer was written into the assigned upstream document and the round was repeated. The package holds the protocol, the frozen inputs with their hashes, the output of all 300 runs that called the generative model, the raw output of an independent contract oracle implemented outside the methodology under study, and the records of which runs entered the metrics and why. The six archives hold the eight folders of the package. Unzip all six into the same place to restore the original tree. core holds ever",
+  "doi": "10.5281/zenodo.25366025",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and dataset for \"Do the Time Constants of the Canadian Fire Weather Index System Hold in Humid Subtropical China?\"",
+  "url": "https://zenodo.org/records/25408053",
+  "published": "2026-12-19",
+  "authors": [
+   "Guo, Jun"
+  ],
+  "summary": "# Code and dataset for \"Do the Time Constants of the Canadian Fire Weather Index System Hold in Humid Subtropical China?\" &nbsp; This archive (Code S1 and Dataset S1 of the paper) holds the analysis and figure code behind the paper, together with the derived tables the figures and the paper's numbers are drawn from.&nbsp; &nbsp; ## What the code does &nbsp; The paper asks whether the time constants written into the Canadian Forest Fire Weather Index System (about 2/3 day for fine fuels, 15 days for duff, 53 days for deep organic matter) have a counterpart in humid subtropical China. The pipeline builds a daily 0.1 degree cell-day sample for Jiangxi Province over 2003-2024, trains a dilated convolutional network on 90 days of raw weather, recovers the memory kernel with integrated gradients, and cross-checks the result with three tests that do not depend on the network architecture. It also fits the fire-weather response of the two fire seasons and compares pooled against regime-specific models. &nbsp; ## Contents &nbsp; ``` README.md&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; this file code/&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 36 Python ",
+  "doi": "10.5281/zenodo.25408053",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 23,
+   "license": "cc-by-4.0"
+  }
+ }
+]

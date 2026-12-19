@@ -1,0 +1,349 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reproducibility Materials for Latency and Resource Tradeoffs in FPGA Correlation of Sparse Binary Cyclic References",
+  "url": "https://zenodo.org/records/25406660",
+  "published": "2026-12-19",
+  "authors": [
+   "Duraklar, Kazım"
+  ],
+  "summary": "This dataset contains the reproducibility materials for the study of latency and resource tradeoffs in FPGA correlation of sparse binary cyclic references. The archive includes mathematical verification scripts, SystemVerilog source code, experimental input vectors, raw UART captures, FPGA synthesis and implementation reports, vendor FFT configuration files, independent validation scripts, and SHA-256 integrity records. The materials support reproduction of the reported mathematical, simulation, hardware implementation, and physical FPGA validation results.",
+  "doi": "10.5281/zenodo.25406660",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 6
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Measurement of reactor neutrino oscillation with the first JUNO data",
+  "url": "https://doi.org/10.1038/s41586-026-10538-z",
+  "published": "2026-06-10",
+  "authors": [
+   "A. C. Abusleme Hoffman",
+   "Thomas Adam",
+   "Kai Adamowicz",
+   "David Adey",
+   "Shakeel Ahmad",
+   "Rizwan Ahmed",
+   "Timo Ahola",
+   "Sebastiano Aiello",
+   "Fengpeng An",
+   "Guangpeng An"
+  ],
+  "summary": "",
+  "doi": "10.1038/s41586-026-10538-z",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "cited_by_count": 366,
+   "type": "article",
+   "venue": "Nature",
+   "oa_url": "https://arxiv.org/pdf/2511.14593",
+   "openalex_id": "https://openalex.org/W7164149531"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Two centuries of mammalian taxonomy in Ecuador: type localities, collections, and the changing geography of taxonomic research",
+  "url": "https://zenodo.org/records/25410305",
+  "published": "2026-12-17",
+  "authors": [
+   "Brito, Jorge"
+  ],
+  "summary": "Type specimens and their associated localities connect zoological nomenclature with the historical geography of collecting, scientific institutions, and natural-history collections. We reconstructed the history of mammalian nomenclature based on name-bearing material originating from present-day Ecuador by integrating original descriptions, subsequent taxonomic literature, museum records, historical geographic evidence, and institutional information. The dataset comprises 302 species-group nomenclatural acts spanning 1812–2026. Nomenclatural activity was strongly concentrated between 1890 and 1929, when 66.2% of all acts were established. Of the complete historical record, 43.7% of names are currently treated as synonyms, underscoring the information lost when historical analyses are restricted to currently valid taxa. Only 53 acts (17.5%) retained coordinates directly recoverable from original evidence, whereas documentary reconstruction enabled defensible modern spatial representations for 284 acts (94.0%), including contextual geographic anchors. Name-bearing material remains predominantly documented in repositories outside Ecuador, particularly in the United Kingdom and United ",
+  "doi": "10.3897/evolsyst.10.217662",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A New Standard for Restricted Access (Sensitive) Species Data",
+  "url": "https://zenodo.org/records/25410294",
+  "published": "2026-12-17",
+  "authors": [
+   "Laity, Tania",
+   "Strong, Mieke",
+   "Sherrin, Simon"
+  ],
+  "summary": "There is growing concern among many organisations and researchers about so-called sensitive species or restricted access species data (RASD) (Atlas of Living Australia 2023,Chapman 2007), that is, data that needs to be modified or withheld from the general public. This data is intrinsically difficult to share or display and the existing Darwin Core (DwC) terms (Darwin Core - TDWG) doesn't give data managers the flexibility to deal with the diverse array of emerging issues that managers encounter. Following a workshop in 2023, a Sensitive Species Extension Task Group was established under the Darwin Core Maintenance Group. The Task Group has developed a suite of reasons and treatments and an underlying vocabulary that enables data managers to communicate what has happened to restrict the data and why, in line with Findable, Accessible, Interoperable and Resusable (FAIR) principles (Wilkinson et al. 2016). The Task Group has been working on ways to protect the importance of this kind of data but still allow the data to be accessible in some form to people who need to see it. This includes people like researchers and decision and policy makers. The goal is to make RASD more transparen",
+  "doi": "10.3897/biss.10.227969",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Notulae to the Italian flora of algae, bryophytes, fungi and lichens: 22",
+  "url": "https://zenodo.org/records/25410292",
+  "published": "2026-12-17",
+  "authors": [
+   "Isocrono, Deborah",
+   "Vizzini, Alfredo",
+   "Cogoni, Annalena",
+   "Totti, Cecilia",
+   "Aleffi, Michele",
+   "Azzella, Mattia Martin",
+   "Bajona, Enrico",
+   "Benesperi, Renato",
+   "Boccardo, Fabrizio",
+   "Bonini, Ilaria"
+  ],
+  "summary": "In this contribution, new data concerning algae, bryophytes, fungi and lichens of the Italian flora are presented. It includes new records and confirmations for the algal genus Chara , the bryophyte genera Bruchia , Buxbaumia , Codonoblepharon , Moerckia , Syntrichia , Sciuro-hypnum , Sphagnum , Tortella , the fungal genera Abrothallus , Bachmanniomyces , Biatoropsis , Cortinarius , Hebeloma , Naucoria , Phlegmacium , Pluteus , Polystigma , Strobiloscypha , Vouauxiella , and the lichen genera Bacidia , Candelariella , Crespoa , Lapismalleus , Lecanora , Lecanoropsis , Physcia , Placynthium , Psoroglaena , Sclerophora , Scytinium and Vezdaea .",
+  "doi": "10.3897/italianbotanist.22.223443",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Can a Distilled BiLSTM Replace an LLM for Fast Financial Sentiment Analysis?",
+  "url": "https://zenodo.org/records/25370104",
+  "published": "2026-12-18",
+  "authors": [
+   "KIRCI, Emre"
+  ],
+  "summary": "Large Language Models (LLMs) are strong at financial sentiment classification, yet API latency, token costs, and rate limits constrain real-time production pipelines. Following the experimental protocol of Michelucci and Venturini (2025), this study evaluates whether a compact bidirectional LSTM (447,491 parameters, 1.79 MB in FP32) distilled from LLM teachers can retain accuracy while reducing compute cost and latency. Using the deduplicated Financial PhraseBank benchmark (n = 2,259; test n = 339), Gemini 3.5-Flash-Lite achieves 0.9396 Macro-F1 (94.10% accuracy). On a 5-seed fixed split, a hard-label BiLSTM averages 0.8337 &plusmn; 0.1170 Macro-F1 with a Seed 4 collapse (0.6264), whereas pure KL soft distillation reaches 0.8820 &plusmn; 0.0097 and mixed CE+KL distillation (&lambda; = 0.5) achieves 0.8895 &plusmn; 0.0140 (91.92% accuracy) with zero collapses. Incorporating 1,500 unlabeled TFNS headlines raises mixed distillation to 0.9017 &plusmn; 0.0150 Macro-F1 (92.63% accuracy) and improves unseen Wall Street headline generalization (external_tfns_val, n = 2,388). Across 5-split Monte Carlo cross-validation, distillation also mitigates cross-entropy overfitting compared with har",
+  "doi": "10.5281/zenodo.25370104",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for Two Bits of Irreversibility",
+  "url": "https://zenodo.org/records/25413928",
+  "published": "2026-12-19",
+  "authors": [
+   "Limkumnerd, Surachate"
+  ],
+  "summary": "This archive contains the numerical data and Python code for &ldquo;Two Bits of Irreversibility&rdquo; by Surachate Limkumnerd. It reproduces Figures 1&ndash;3, Supplemental Table S1 and the numerical checks for the paper. A particle on a driven ring can circulate or linger near a slow link. The rare trajectories that lead to errors determine how much of each movie an observer must save. Version 1.1.0 adds three tests for the revised Letter. They check how well two separately recorded movies identify opposite drives, the probability of selecting at least one forward movie from a mixture of forward and reversed movies, and how a third bit changes the loss in error exponent at localization and coexistence. The original data, figures and programs that generate them are unchanged. The package includes results for rings with 20, 100 and 500 sites, the limiting ring, a Gaussian benchmark and a counter with two stops. It includes 26 tests, pinned dependencies and instructions for reproducing the calculations and figures. The data, figures and documentation are licensed under CC BY 4.0. The Python and shell code is licensed under the MIT License.",
+  "doi": "10.5281/zenodo.25413928",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 9,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Hydrogen Brush: Reducing Images to Semantically Tagged JSON, with a Language Model Editing and a Deterministic Engine Rendering",
+  "url": "https://zenodo.org/records/25407556",
+  "published": "2026-12-19",
+  "authors": [
+   "Zhang, Mingge"
+  ],
+  "summary": "网页版(无需下载或打开 PDF) : https://covid-19godie.github.io/hydrogen-brush/paper/zh.html Hydrogen Brush reduces an image to a compact, semantically tagged Scene IR serialized as JSON and decouples the language model from rendering: the model only edits a small JSON plan (diagnosis, geometry_share, dct_quant_step and up to three ROI boxes), while a deterministic engine owns every coordinate, every byte and the final render. Most image generators write pixels directly, as a dense raster or as patch tokens, which makes them expensive to edit and hard to audit. Hydrogen Brush takes a different route: the language model allocates, and a deterministic engine draws. The model reads a compact observation and answers with four JSON fields; the engine fits every primitive, spends the payload budget and renders the image. The open-source system (Apache-2.0) is built on four ideas: staged dimensionality reduction from pixel matrix to Scene IR, to a 4x4 error grid of 64 scalars (or two thumbnails), to a four-field decision; an explicit, audited boundary between model and engine; a hard executor budget of 171,008 bytes of gzip split between local geometry and a sparse DCT residual; and a fresh context pe",
+  "doi": "10.5281/zenodo.25407556",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DUSTstreaks: A Stratospheric Star-Tracker Dataset and Detection Benchmark for Space Situational Awareness",
+  "url": "https://zenodo.org/records/25406188",
+  "published": "2026-12-19",
+  "authors": [
+   "Suthakar, Vithurshan",
+   "Ackerley, Shane",
+   "Saini, Sourav",
+   "Lee, Regina S. K."
+  ],
+  "summary": "DUSTstreaks contains 625 stacked images with 1,574 manually annotated resident space object (RSO) streaks across 203 observed transits, acquired during the 2022 RSONAR stratospheric balloon campaign using a wide-field star tracker. This release comprises three complementary archives: DUSTstreaks_dataset.zip: Preprocessed images, COCO-format annotations, five-fold image-level cross-validation partitions, derived morphological measurements, clustering summaries, astrometric WCS solutions and fold-level detection results. DUSTstreaks_mean_FITS.zip: 625 reconstructed, uncalibrated 32-bit floating-point arithmetic mean stacks at the original 1024 &times; 1024 pixel resolution, including embedded WCS solutions for 622 images. Absolute UTC acquisition timestamps are omitted because they could not be independently verified. DUSTstreaks_weights.zip: 20 retrained detector checkpoints covering YOLOX-tiny, RetinaNet, FCOS and Faster R-CNN across five cross-validation folds, accompanied by a checkpoint manifest. This revision incorporates reconstructed image stacks, recomputed morphological measurements and updated detection benchmarks. All three archives should be extracted into a common empty",
+  "doi": "10.5281/zenodo.25406188",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 6,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SliferSkyd/iqtree2: hPartition: An Efficient and Robust Alignment Partitioning Framework for Large-Scale DNA and Protein Phylogenomics",
+  "url": "https://zenodo.org/records/25406475",
+  "published": "2026-12-19",
+  "authors": [
+   "Bui Quang Minh",
+   "Lam-Tung Nguyen",
+   "Nhan Ly-Trong",
+   "Dominik Schrempf",
+   "Thomas Wong",
+   "Olga Chernomor",
+   "James Barbetti",
+   "Huy Hoang",
+   "diepthihoang",
+   "Michael Woodhams"
+  ],
+  "summary": "hPartition is a partitioning framework implemented natively inside IQ-TREE 2, which builds a partitioning scheme from site rates rather than from predefined gene or codon boundaries, and does so at a fraction of the time and memory that wrapper-based methods need. 🔄 Changes since hPartition-v1.3 Three faults in the partitioning were fixed. They change the schemes hPartition builds, so every result in the revised manuscript was obtained again with this version: the number of seed subsets was computed as floor(m/100) instead of ceil(m/100), and as zero for alignments shorter than 100 sites; after the subsets were sorted by size, Stage 5 reassigned sites using the likelihoods of the wrong subset; the correlation filter on candidate models ran on every non-protein alignment (codon and binary included) instead of on nucleotide data only. hPartition is also faster and leaner: the site log-likelihoods of each candidate model are computed in memory and stored once per site pattern rather than per site, and the nested likelihood runs no longer set up PLL. These changes leave the schemes unchanged. -hPartition-pf now also writes the scheme before its merge step as &lt;prefix&gt;.hPar.partiti",
+  "doi": "10.5281/zenodo.25406475",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 59,
+   "license": "gpl-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Input data and results for architectural paint PFAS flow and stock modeling in US residential buildings (2000–2060)",
+  "url": "https://zenodo.org/records/25413542",
+  "published": "2026-12-19",
+  "authors": [
+   "Chen, Mingming"
+  ],
+  "summary": "This dataset contains the input data, processed inputs, spatial layers, model outputs, uncertainty and sensitivity results, and figures supporting: Chen, M., Gazmeh, H., Berrill, P., Qian, X., and Jiang, D. (2026). Delayed emissions dominate per- and polyfluoroalkyl substances' release from architectural coatings in US residential buildings. Chem Circularity 1, 100076. https://doi.org/10.1016/j.checir.2026.100076 The folder structure matches the code repository (https://doi.org/10.5281/zenodo.17969574, version 2.0.0 or later): data/ (inputs, including shapefiles and county precipitation, and processed inputs), results/ (national, county and landfill-level outputs, Monte Carlo and Sobol results, figures), and corrected_manuscript_figures/. See README_data.md in the archive for contents and units. Version 2.0.0: data and results of the model used in the published article (2000&ndash;2060), with the corrected average waste mass per unit landfill surface area (1.4 &times; 10^5 t/ha instead of 140 t/ha). Landfill gas and leachate emissions are 1,000-fold lower than reported in the originally published article; landfill accumulation and all other results are unchanged. The paint mass in ",
+  "doi": "10.5281/zenodo.25413542",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 12,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Vascular mural cells are the main source of ACTA2 in peri-implantitis: a single-cell and bulk transcriptomic re-analysis dataset",
+  "url": "https://zenodo.org/records/25410603",
+  "published": "2026-12-19",
+  "authors": [
+   "Mavros, Alexandros"
+  ],
+  "summary": "Python and R scripts and result tables for a re-analysis of public single-cell and bulk transcriptomic data on ACTA2 in peri-implantitis. The original data are not included",
+  "doi": "10.5281/zenodo.25410603",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Commodity-driven deforestation, associated carbon emissions and trade 2001-2024",
+  "url": "https://zenodo.org/records/25410316",
+  "published": "2026-12-19",
+  "authors": [
+   "Singh, Chandrakant",
+   "Persson, U. Martin",
+   "Croft, Simon",
+   "Kastner, Thomas",
+   "West, Christopher D."
+  ],
+  "summary": "This dataset contains estimates of commodity-driven deforestation and associated carbon emissions for the period 2001-2024, estimated by the Deforestation Driver and Carbon Emission (DeDuCE) model (Singh &amp; Persson 2026, https://doi.org/10.1038/s43016-026-01305-4), which combines remote sensing data on forest loss and land-use with agricultural statistics to identify and attribute deforestation across the world to expansion of cropland, pastures and forest plantation, and the commodities produced on this land. This also contains data on deforestation embodied in the production, exports, imports, and consumption of agricultural and forestry commodities by country, year, and commodity for the time period 2005-2023 derived using physical and monetary trade models. For the possibility to interact with the data, selecting subsets of producer countries, commodities, and trade partners, seeing the data visualized, and being able to download the data of your choice, please visit the DeDuCE data dashboard . Here you can also learn more about the DeDuCE data, browse Frequently Asked Questions, and subscribe to update notifications.",
+  "doi": "10.5281/zenodo.25410316",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 12511,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Microbial Biomass and Necromass in Subtropical Chinese Fir Plantations: Interactive Effects of Stand Age, Soil Depth, and Soil Properties",
+  "url": "https://zenodo.org/records/25409608",
+  "published": "2026-12-19",
+  "authors": [
+   "Liu, Shenping"
+  ],
+  "summary": "This dataset comprises the primary field and laboratory measurement data (dataset.csv; n = 27) supporting the study \"Microbial Biomass and Necromass in Subtropical Chinese Fir Plantations: Interactive Effects of Stand Age, Soil Depth, and Soil Properties\". Experimental design and sampling: Soil samples were collected in November 2024 from subtropical Chinese fir [Cunninghamia lanceolata (Lamb.) Hook.] plantations in Kaihua County, western Zhejiang Province, China (28&deg;54&prime;&ndash;29&deg;30&prime; N, 118&deg;01&prime;&ndash;118&deg;37&prime; E). Using a split-plot chronosequence design, three developmental stand ages (9-year-old young, 20-year-old mid-aged, and 40-year-old over-mature stands) were selected on comparable hillslopes, with three independent 20 m &times; 20 m permanent replicate plots established per stand age (nine plots in total). Within each plot, three soil profiles were excavated and composited by layer across three soil depth layers: 0&ndash;20 cm (topsoil), 20&ndash;40 cm (midsoil), and 40&ndash;60 cm (subsoil), yielding 27 composite soil observations (3 stand ages &times; 3 soil depth layers &times; 3 independent replicate plots) with no missing values. A",
+  "doi": "10.5281/zenodo.25409608",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

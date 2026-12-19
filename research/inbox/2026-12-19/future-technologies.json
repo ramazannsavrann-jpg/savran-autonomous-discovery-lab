@@ -1,0 +1,748 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "johnmoses/edge-llm-lab",
+  "url": "https://github.com/johnmoses/edge-llm-lab",
+  "published": "2026-12-18",
+  "authors": [
+   "johnmoses"
+  ],
+  "summary": "A hands-on lab for on-device / edge LLM inference with [llama.cpp](https://github.com/ggml-org/llama.cpp) and GGUF, on Apple Silicon (★1, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "synheart-ai/syni-swift",
+  "url": "https://github.com/synheart-ai/syni-swift",
+  "published": "2026-12-18",
+  "authors": [
+   "synheart-ai"
+  ],
+  "summary": "Swift SDK for Syni — adaptive on-device LLM inference with hybrid local/cloud chat, structured persona conditioning, and a streaming chat API for iOS / macOS. (★0, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Fruitydrops/AGX-Xavier-on-device-deployment",
+  "url": "https://github.com/Fruitydrops/AGX-Xavier-on-device-deployment",
+  "published": "2026-12-18",
+  "authors": [
+   "Fruitydrops"
+  ],
+  "summary": "On-device speech inference on NVIDIA Jetson AGX Xavier. Fully offline ASR, LLM and TTS deployment with hardware-specific CUDA optimizations and resource-aware scheduling for real-time voice interaction. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Cybersecurity Solutions for Industrial Internet of Things–Edge Computing Integration: Challenges, Threats, and Future Directions",
+  "url": "https://doi.org/10.3390/s25010213",
+  "published": "2025-01-02",
+  "authors": [
+   "Tamara Kokenovna Zhukabayeva",
+   "Lazzat Zholshiyeva",
+   "Nurdaulet Karabayev",
+   "Shafiullah Khan",
+   "Noha Alnazzawi"
+  ],
+  "summary": "This paper provides the complete details of current challenges and solutions in the cybersecurity of cyber-physical systems (CPS) within the context of the IIoT and its integration with edge computing (IIoT-edge computing). We systematically collected and analyzed the relevant literature from the past five years, applying a rigorous methodology to identify key sources. Our study highlights the prevalent IIoT layer attacks, common intrusion methods, and critical threats facing IIoT-edge computing environments. Additionally, we examine various types of cyberattacks targeting CPS, outlining their significant impact on industrial operations. A detailed taxonomy of primary security mechanisms for CPS within IIoT-edge computing is developed, followed by a comparative analysis of our approach against existing research. The findings underscore the widespread vulnerabilities across the IIoT architecture, particularly in relation to DoS, ransomware, malware, and MITM attacks. The review emphasizes the integration of advanced security technologies, including machine learning (ML), federated learning (FL), blockchain, blockchain-ML, deep learning (DL), encryption, cryptography, IT/OT convergen",
+  "doi": "10.3390/s25010213",
+  "arxiv_id": null,
+  "query": "neuromorphic computing",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 237,
+   "type": "article",
+   "venue": "Sensors",
+   "oa_url": "https://www.mdpi.com/1424-8220/25/1/213/pdf?version=1735807010",
+   "openalex_id": "https://openalex.org/W4405993426"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Andong Kwŏn Genealogy of 1476",
+  "url": "https://zenodo.org/records/25413437",
+  "published": "2025-07-07",
+  "authors": [
+   "Cha, Javier"
+  ],
+  "summary": "This repository contains the first public release of a critical scholarly edition of the Andong Kwŏn Genealogy of 1476 (Andong Kwŏn ssi Sŏnghwabo 安東權氏成化譜), the oldest extant comprehensive genealogy in Korea. Of particular historical interest is the extent to which the compilers of the genealogy documented the kinship ties of the Andong Kwŏn clan, tracing the descendants of its daughters over multiple generations. The genealogy is particularly well suited to the study of extended affinal ties and the practice of endogamy among the medieval Korean aristocracy. Every effort has been made to reproduce as faithfully as possible the 1929 lithographic reprint of the 1476 original, digitized by the Academy of Korean Studies. The project leader, Javier Cha, conceived and planned the project and undertook the data entry, editing, and verification. Two research assistants, Thomas Xiyan Ye and Kwai Nam Marvin Tai, independently verified the data and made corrections. The present release contains the July 7, 2025 edition of the dataset. The release includes node and edge tables in TSV format, high-resolution facsimiles of the genealogy, and a series of Jupyter notebooks for data preprocessing a",
+  "doi": "10.5281/zenodo.25413437",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Easy quantum groups in positive characteristic",
+  "url": "https://zenodo.org/records/25413534",
+  "published": "2026-12-19",
+  "authors": [
+   "Banica, Teodor",
+   "Astra 6.3",
+   "Opus 5.5"
+  ],
+  "summary": "Paper (24 pages, PDF and LaTeX source) and the Python programs behind its computations. The easy quantum groups are defined by relations with integer coefficients, so they make sense over any field. Over a field of characteristic p &gt; 0 the partition maps can still give all the intertwiners, even when there is no normalized Haar functional. We prove this for the group-theoretical families and for the free orthogonal groups, and we determine exactly when the Temperley-Lieb endomorphism algebras are semisimple. For the quantum permutation group S N + with N &ge; 4 we obtain reconstruction in total degree at most N + 1 over every field, and in all degrees for N = 4 in characteristic different from 2. As an application, we give a negative answer to Bichon's question on universal cosemisimple coactions, on 4 points for all primes p &gt; 4, and on N points for a range of primes p &gt; N.",
+  "doi": "10.5281/zenodo.25413534",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Development of a Chromatographic Process for the Simultaneous Purification and Size-Selective Separation of Quantum Dots",
+  "url": "https://zenodo.org/records/25413070",
+  "published": "2026-12-19",
+  "authors": [
+   "Keune, Jan-Christoph",
+   "Seitz, Laurin",
+   "Rezvani, Azita",
+   "Wegner, Karl David",
+   "Shah, Heer T.",
+   "Kichigin, Alexander",
+   "Di Forti, Riccardo",
+   "Spruck, Christina",
+   "Wisser, Florian M.",
+   "Wieczorek, Johannes"
+  ],
+  "summary": "This is the preprint of the manuscript \"Development of a Chromatographic Process for the Simultaneous Purification and Size-Selective Separation of Quantum Dots\"",
+  "doi": "10.5281/zenodo.25413070",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 44,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Kinematic-Graviton Gravity (KGG): Foundations, Post-Newtonian Consistency, and Radiative Dynamics",
+  "url": "https://zenodo.org/records/25411897",
+  "published": "2026-12-19",
+  "authors": [
+   "Arbona, Antonio"
+  ],
+  "summary": "We formulate Kinematic-Graviton Gravity (KGG), a two-sector classical&ndash;quantum theory of gravity on flat Euclidean space ℝ&sup3; with absolute time t, in which the constrained (non-radiative) gravitational potentials emerge from a strictly trace-free (zero-bulk-modulus, c_L/c_T = 2/&radic;3) classical elastic medium scattering on a quenched arena stiffness texture Z(x), while the radiative spin-2 transverse-traceless (TT) graviton &Ecirc;_ij is canonically quantized. We establish all four weak-field pillars of the framework analytically and numerically: (1) recovery of all ten 1PN parameterized post-Newtonian (PPN) parameters of General Relativity, Einstein&ndash;Infeld&ndash;Hoffmann two-body dynamics, and maximal slicing (K = 0) with reversible, sink-free compression; (2) 2.5PN Peters&ndash;Mathews quadrupole gravitational-wave radiation reaction; (3) broadband 3D radiative transport across the ballistic-to-diffusive crossover, predicting short-range fractional power-law tails r^&minus;(p+5)/4 at 10&ndash;100 &mu;m; and (4) a linear-operator completely positive, trace-preserving (CPTP) classical&ndash;quantum master equation that predicts zero Newtonian gravitational entangl",
+  "doi": "10.5281/zenodo.25411897",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Whitebody-like aperiodic photonic multilayers for infrared intensity-polarization camouflage",
+  "url": "https://doi.org/10.1016/j.jmst.2026.11.074",
+  "published": "2027-08",
+  "authors": [
+   "Rui Qin",
+   "Huanzheng Zhu",
+   "Pintu Ghosh",
+   "Weidong Shen",
+   "Yuanfang Lin",
+   "Min Qiu",
+   "Qiang Li"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.jmst.2026.11.074",
+  "arxiv_id": null,
+  "query": "photonic computing accelerator",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Applying Deep Learning Techniques for Sentiment Analysis to Assess Sustainable Transport",
+  "url": "https://zenodo.org/records/25412943",
+  "published": "2021-02-23",
+  "authors": [
+   "Serna, Ainhoa",
+   "Soroa, Aitor",
+   "Agerri, Rodrigo"
+  ],
+  "summary": "Users voluntarily generate large amounts of textual content by expressing their opinions, in social media and specialized portals, on every possible issue, including transport and sustainability. In this work we have leveraged such User Generated Content to obtain a high accuracy sentiment analysis model which automatically analyses the negative and positive opinions expressed in the transport domain. In order to develop such model, we have semiautomatically generated an annotated corpus of opinions about transport, which has then been used to fine-tune a large pretrained language model based on recent deep learning techniques. Our empirical results demonstrate the robustness of our approach, which can be applied to automatically process massive amounts of opinions about transport. We believe that our method can help to complement data from official statistics and traditional surveys about transport sustainability. Finally, apart from the model and annotated dataset, we also provide a transport classification score with respect to the sustainability of the transport types found in the use case dataset.",
+  "doi": "10.3390/su13042397",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Direct neutrino-mass measurement based on 259 days of KATRIN data",
+  "url": "https://doi.org/10.1126/science.adq9592",
+  "published": "2025-04-10",
+  "authors": [
+   "M. Aker",
+   "Dominic Batzler",
+   "Armen Beglarian",
+   "J. Behrens",
+   "J. Beisenkötter",
+   "Matteo Biassoni",
+   "Benedikt Bieringer",
+   "Yanina Biondi",
+   "Fabian Block",
+   "Steffen Bobien"
+  ],
+  "summary": "That neutrinos carry a nonvanishing rest mass is evidence of physics beyond the Standard Model of elementary particles. Their absolute mass holds relevance in fields from particle physics to cosmology. We report on the search for the effective electron antineutrino mass with the KATRIN experiment. KATRIN performs precision spectroscopy of the tritium β-decay close to the kinematic endpoint. On the basis of the first five measurement campaigns, we derived a best-fit value of [Formula: see text] eV2, resulting in an upper limit of mν < 0.45 eV at 90% confidence level. Stemming from 36 million electrons collected in 259 measurement days, a substantial reduction of the background level, and improved systematic uncertainties, this result tightens KATRIN's previous bound by a factor of almost two.",
+  "doi": "10.1126/science.adq9592",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 625,
+   "type": "article",
+   "venue": "Science",
+   "oa_url": "https://publikationen.bibliothek.kit.edu/1000177736/156351017",
+   "openalex_id": "https://openalex.org/W4399912888"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "CODATA recommended values of the fundamental physical constants: 2022",
+  "url": "https://doi.org/10.1103/revmodphys.97.025002",
+  "published": "2025-04-30",
+  "authors": [
+   "Peter J. Mohr",
+   "David B. Newell",
+   "Barry N. Taylor",
+   "Eite Tiesinga"
+  ],
+  "summary": "This review contains the 2022 self-consistent set of values of the constants and conversion factors of physics and chemistry recommended by the Committee on Data for Science and Technology (CODATA). The CODATA values are based on a least-squares adjustment that takes into account all data available up to the end of 2022. Details of the data selection and methodology are described.",
+  "doi": "10.1103/revmodphys.97.025002",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 1211,
+   "type": "article",
+   "venue": "Reviews of Modern Physics",
+   "oa_url": "https://arxiv.org/pdf/2409.03787",
+   "openalex_id": "https://openalex.org/W4409994302"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Adversarial testing of global neuronal workspace and integrated information theories of consciousness",
+  "url": "https://doi.org/10.1038/s41586-025-08888-1",
+  "published": "2025-04-30",
+  "authors": [
+   "Oscar Ferrante",
+   "Urszula Górska",
+   "Simon E. Henin",
+   "Rony Hirschhorn",
+   "Aya F. Khalaf",
+   "Alex Lepauvre",
+   "Ling Liu",
+   "David Richter",
+   "Yamil Vidal",
+   "Niccolò Bonacchi"
+  ],
+  "summary": "Different theories explain how subjective experience arises from brain activity1,2. These theories have independently accrued evidence, but have not been directly compared3. Here we present an open science adversarial collaboration directly juxtaposing integrated information theory (IIT)4,5 and global neuronal workspace theory (GNWT)6-10 via a theory-neutral consortium11-13. The theory proponents and the consortium developed and preregistered the experimental design, divergent predictions, expected outcomes and interpretation thereof12. Human participants (n = 256) viewed suprathreshold stimuli for variable durations while neural activity was measured with functional magnetic resonance imaging, magnetoencephalography and intracranial electroencephalography. We found information about conscious content in visual, ventrotemporal and inferior frontal cortex, with sustained responses in occipital and lateral temporal cortex reflecting stimulus duration, and content-specific synchronization between frontal and early visual areas. These results align with some predictions of IIT and GNWT, while substantially challenging key tenets of both theories. For IIT, a lack of sustained synchroniz",
+  "doi": "10.1038/s41586-025-08888-1",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 640,
+   "type": "article",
+   "venue": "Nature",
+   "oa_url": "https://doi.org/10.1038/s41586-025-08888-1",
+   "openalex_id": "https://openalex.org/W4410019332"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "The anomalous magnetic moment of the muon in the Standard Model: an update",
+  "url": "https://doi.org/10.1016/j.physrep.2025.08.002",
+  "published": "2025-09-10",
+  "authors": [
+   "Riccardo Aliberti",
+   "Tatsumi Aoyama",
+   "Elisa Balzani",
+   "Adnan Bashir",
+   "Genessa Benton",
+   "Johan Bijnens",
+   "Volodymyr Biloshytskyi",
+   "Thomas Blum",
+   "Diogo Boito",
+   "Mattia Bruno"
+  ],
+  "summary": "We present the current Standard Model (SM) prediction for the muon anomalousmagnetic moment, aμ, updating the first White Paper (WP20) [1]. The pure QED andelectroweak contributions have been further consolidated, while hadronic contributionscontinue to be responsible for the bulk of the uncertainty of the SM prediction. Signifi-cant progress has been achieved in the hadronic light-by-light scattering contributionusing both the data-driven dispersive approach as well as lattice-QCD calculations,leading to a reduction of the uncertainty by almost a factor of two. The most importantdevelopment since WP20 is the change in the estimate of the leading-order hadronic-vacuum-polarization (LO HVP) contribution. A new measurement of the $e^+e^− →π^+π^−$ cross section by CMD-3 has increased the tensions among data-driven dispersiveevaluations of the LO HVP contribution to a level that makes it impossible to combinethe results in a meaningful way. At the same time, the attainable precision of lattice-QCD calculations has increased substantially and allows for a consolidated lattice-QCDaverage of the LO HVP contribution with a precision of about 0.9%. Adopting the latter inthis update has resu",
+  "doi": "10.1016/j.physrep.2025.08.002",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "cited_by_count": 566,
+   "type": "article",
+   "venue": "Physics Reports",
+   "oa_url": "https://doi.org/10.1016/j.physrep.2025.08.002",
+   "openalex_id": "https://openalex.org/W4414150669"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "BARK: window-level entropy and background-aware compositional bias scores for a non-redundant Swiss-Prot protein dataset",
+  "url": "https://zenodo.org/records/25394912",
+  "published": "2026-12-18",
+  "authors": [
+   "de Brevern, Alexandre G."
+  ],
+  "summary": "This dataset contains window-level compositional scores calculated for a non-redundant set of reviewed UniProtKB/Swiss-Prot protein sequences. The file 08_all_windows_scores.tsv reports sequence-level and window-level statistics, including amino-acid compositional entropy, normalized complexity and background-aware Kullback-Leibler divergence. The dataset was generated as part of the development and evaluation of BARK, a background-aware framework for detecting compositional bias and low-complexity regions in proteins. The analysis used a window length of 12 amino acids. The associated BARK source code and analysis scripts are available at: https://github.com/alexdb27/BARK The associated manuscript, &ldquo;BARK: a background-aware framework for detecting low-complexity compositionally biased regions in proteins&rdquo;, is in preparation.",
+  "doi": "10.5281/zenodo.25394912",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Historical 3D Reconstruction of Kattenburg, Amsterdam, 1960-1971",
+  "url": "https://zenodo.org/records/25384646",
+  "published": "2026-12-18",
+  "authors": [
+   "Lanjouw, Tijm"
+  ],
+  "summary": "The dataset comprises a historical 3D reconstruction of selected areas of the former Kattenburg neighbourhood in Amsterdam, as well as the archival and other sources on which the reconstruction is based. It resulted from the project \"Kattenburg Virtual Memories\", supported by a CLICKNL grant (TKI2306-CI25013). The project explored how xR technologies can be used to visualise the neighbourhood's past and to stimulate personal narratives about everyday life there. The 3D models in this dataset were used for the creation of two different xR experiences.",
+  "doi": "10.5281/zenodo.25384646",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for \"Mucosal expression of genes annotated to perfluorooctane sulfonate across inflammatory states in ulcerative colitis\"",
+  "url": "https://zenodo.org/records/25390533",
+  "published": "2026-12-18",
+  "authors": [
+   "Wu, Yuxi",
+   "Zhang, Fan",
+   "Ren, Guilin"
+  ],
+  "summary": "This dataset accompanies the study &ldquo;Mucosal expression of genes annotated to perfluorooctane sulfonate across inflammatory states in ulcerative colitis&rdquo;. Version 2.0.0 includes code, derived data, model specifications, statistical results and source information for the analyses, ten main figures, seven supplementary figures and the graphical abstract. The colonic mucosal analyses use GEO series GSE47908, GSE36807, GSE87466, GSE48958, GSE38713 and GSE75214 and donor-level profiles from the SCP259 single-cell atlas. They examine chemical annotation overlap, sensitivity to the reference gene set, inflammatory activity and paired donor contrasts. Chemical annotations from the Comparative Toxicogenomics Database do not measure individual exposure. A separate analysis uses serum PFAS measurements and self-reported ulcerative colitis in NHANES 2009&ndash;2010. Survey participants were not linked to biopsy donors. The archive includes survey analysis code, summary estimates and references to the public CDC files. The extended figures archive includes six post hoc docking searches against the S100P biological dimer, a comparison with archived monomer poses and derived molecular ",
+  "doi": "10.5281/zenodo.25390533",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 55,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and scripts for: Reversed axial size effect of geopolymer aggregate concrete in split Hopkinson pressure bar tests: rate-slope scaling and end displacement",
+  "url": "https://zenodo.org/records/25413517",
+  "published": "2026-12-19",
+  "authors": [
+   "Çambay, Ertuğrul"
+  ],
+  "summary": "This dataset accompanies the manuscript \"Reversed axial size effect of geopolymer aggregate concrete in split Hopkinson pressure bar tests: rate-slope scaling and end displacement\" by Ertuğrul &Ccedil;ambay (Bitlis Eren University). It contains the extracted data, the simulation inputs and results, and the analysis scripts used in the study. The study re-analyses published split Hopkinson pressure bar (SHPB) tests to examine why longer concrete specimens appear stronger than shorter ones at equal nominal strain rate. It separates the effects of end friction, of the different strain-rate ranges of short and long specimens, and of an end displacement that does not scale with specimen length. Data sources: the experimental data were not measured by the author; they were extracted from the figures of two publications. Wang et al. (https://doi.org/10.1016/j.conbuildmat.2026.149140): geopolymer aggregate concrete (70 mm diameter, lengths 21, 35, 70 and 105 mm) and natural-aggregate concrete (length 35 mm). Li et al. (https://doi.org/10.1016/j.conbuildmat.2017.11.069): high-strength and regular-strength concrete (50 mm diameter, lengths 25 and 50 mm). Software: the digitisation, statistic",
+  "doi": "10.5281/zenodo.25413517",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "RNS Circuit Depth Barriers and Spectral Parity Detection for Primorial Sieve Filters",
+  "url": "https://zenodo.org/records/25413638",
+  "published": "2026-12-19",
+  "authors": [
+   "RUSIASHVILI, GIORGI"
+  ],
+  "summary": "Abstract This paper investigates the circuit and information-entropy complexity of computing the multiplicative M&ouml;bius function &mu;(n) and distinguishing prime from semiprime integers (1 prime factor versus 2 prime factors) in parallel Residue Number Systems (RNS) with bounded channel bit-width. Combining our previously developed overflow-free 10-bit RNS basis with Selberg&rsquo;s classical parity barrier in sieve theory and the Razborov&ndash;Smolensky theorem on low-degree polynomial approximations of Boolean functions, we prove the strict nonlinearity of the mapping between additive primorial filters and multiplicative factor parity &Omega;(n) mod 2. We demonstrate that any constant-depth Boolean circuit over the basis {AND, OR, NOT, MOD_m} (the complexity class ACC⁰[m]) taking the residue vector (n mod m ₁ , &hellip;, n mod m_k) in an RNS basis as input requires an exponential number of logic gates exp(&Omega;(B^(1/(2d)))) to evaluate &mu;(n) exactly or separate RSA semiprime moduli N = p &middot; q from prime numbers of the same bit-length B (Theorem 1). We establish a lower bound on the threshold depth TC⁰ and the communication entropy of Chinese Remainder Theorem (CRT)",
+  "doi": "10.5281/zenodo.25413638",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 34,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AnnZarro",
+  "url": "https://zenodo.org/records/25413487",
+  "published": "2026-12-19",
+  "authors": [
+   "Otto, Dominik J.",
+   "Baasri, Siddharth",
+   "Setty, Manu"
+  ],
+  "summary": "A read-only browser viewer for AnnData in zarr (or h5ad), except, if enabled, for storing panel sets in a dataset, built around the matrices other viewers leave out: cell x cell kernels and distances (obsp) and gene x gene similarities (varp), explored one focused cell or gene at a time and linked to the cell x gene layers. It reads only the chunks behind what is on screen, locally or from S3, GCS and HTTP, and never writes to the data or runs code. Documentation: https://annzarro.readthedocs.io",
+  "doi": "10.5281/zenodo.25413487",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 88,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Verified unit-error correction and operating-window audit of 479 records from a single oxygen-ion conductor dataset: derived data and code",
+  "url": "https://zenodo.org/records/25412820",
+  "published": "2026-12-19",
+  "authors": [
+   "Yadav, Niteshkumar"
+  ],
+  "summary": "Derived data and code for a verified unit-error correction and operating-window audit of 479 records from a single oxygen-ion conductor dataset. This deposit is derived from DOI 10.5281/zenodo.18947543.",
+  "doi": "10.5281/zenodo.25412820",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supplementary Datasets for Regional Wintertime SOA Regimes in PM2.5 across Five Northeast Asian Cities",
+  "url": "https://zenodo.org/records/25409896",
+  "published": "2026-12-19",
+  "authors": [
+   "Kim, Min Sung",
+   "Choi, Mira",
+   "Wang, Yujue",
+   "Jang, Hyemi",
+   "Lee, Ji Yi",
+   "Song, Mijung",
+   "Changhyuk, Kim",
+   "Lee, Kwangyul",
+   "Ahn, Junyoung",
+   "Matsuki, Atsushi"
+  ],
+  "summary": "README Zenodo Supplementary Dataset Package (S1-S8) Dataset version 3.0 | December 2026 Manuscript title WSOC-Based SOC Estimates and FT-ICR MS Fingerprints Differentiate Regional Wintertime SOA Regimes in PM2.5 across Five Northeast Asian Cities 1. Dataset package description This release contains eight machine-readable supplementary datasets (S1-S8) associated with the study. The datasets document daily PM2.5 composition, WSOC-based secondary organic carbon (SOC) estimates, source-diagnostic correlations, FT-ICR MS molecular-formula annotations, putative molecular-transformation patterns, HYSPLIT trajectory-cluster analysis, sensitivity and reproducibility analyses, and field-blank characterization. The associated article and Supporting Information, including supplementary tables, figures and methodological descriptions, provide scientific context for interpreting these data. The workbooks contain sheet-level descriptions in their README worksheets. 2. Sampling sites and campaign period UB: Ulaanbaatar, Mongolia BJ: Beijing, China SS: Seosan, Republic of Korea SE: Seoul, Republic of Korea NT: Noto, Japan Campaign period: 15 December 2020 to 14 January 2021. The daily bulk-chemist",
+  "doi": "10.5281/zenodo.25409896",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 359,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "leakaudit: random-label audit of feature-selection leakage, with code for the liver perfusion transcriptome analysis",
+  "url": "https://zenodo.org/records/25412583",
+  "published": "2026-12-19",
+  "authors": [
+   "Mugaanyi, Joseph"
+  ],
+  "summary": "leakaudit is an open-source Python tool that audits feature-selection leakage in predictive models built from small omics cohorts. Selecting features on all samples before cross-validation can make a model look accurate even when there is no signal. leakaudit makes this visible for a given dataset in three steps: It runs each modelling pipeline with features selected on all samples and with features selected inside each training fold. It reruns both versions on random labels, refitting every step, to give a null distribution for the exact pipeline. It translates the leak-free effect into the sample size needed to detect it. Contents leakaudit/ : the Python package (version 1.0.0), with a command-line tool, unit tests, documentation and an MIT licence. examples/gse263614_6h.py : worked example that reproduces the liver perfusion analysis from public GEO data (GSE263614, 38 livers, 6 h biopsies). Analysis code for the accompanying manuscript: the notebook, gene-level analysis and robustness scripts, sample sheets and result tables. Quick start &nbsp; pip install ./leakaudit leakaudit --expr expression.csv --labels labels.csv --out results/ Data. All data are public and downloaded fro",
+  "doi": "10.5281/zenodo.25412583",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 1,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SUN'IY NUTQNI ANIQLASH UCHUN INFORMATIV AKUSTIK PARAMETRLAR VEKTORINI SHAKLLANTIRISHNING INTELLEKTUAL ALGORITMI",
+  "url": "https://zenodo.org/records/25412542",
+  "published": "2026-12-19",
+  "authors": [
+   "Abdirazakov, Faxriddin"
+  ],
+  "summary": "Mazkur maqolada sun'iy nutqni aniqlash samaradorligini oshirishga qaratilgan informativ akustik parametrlar vektorini shakllantirishning intellektual algoritmi taklif etilgan. Tadqiqotning asosiy maqsadi tabiiy, emotsional va sun'iy nutq signallarining farqlovchi akustik xususiyatlarini matematik jihatdan ifodalash hamda ularni yagona informativ belgilar fazosida shakllantirishdan iborat. Tadqiqot doirasida nutq signallarining spektral-kepstral, prosodik, energetik va statistik xususiyatlari tahlil qilinib, MFCC, ΔMFCC, asosiy ton chastotasi (F₀), logarifmik energiya, Jitter, HNR, ZCR hamda spektral entropiya parametrlarini hisoblashning matematik usullari yoritilgan. Taklif etilgan algoritm nutq signallariga dastlabki raqamli ishlov berish, shovqin ta'sirini kamaytirish, kadrlarga ajratish, akustik parametrlarni hisoblash va filtrlash, informativlik darajasini baholash, normallashtirish hamda yagona belgilar vektorini shakllantirish bosqichlarini o'z ichiga oladi. Akustik parametrlarning sinflararo farqlash qobiliyatini baholashda Fisher mezonidan, ularni yagona belgilar fazosiga keltirishda esa Z-score normallashtirish usulidan foydalanish taklif etilgan. Tadqiqotning ilmiy yangi",
+  "doi": "10.5281/zenodo.25412542",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Deteksi Situs Phishing Berbasis Fusi Fitur URL dan HTML: Kinerja, Penjelasan Model, dan Generalisasi Lintas-Dataset (Tinjauan Pustaka Sistematis)",
+  "url": "https://zenodo.org/records/25412052",
+  "published": "2026-12-19",
+  "authors": [
+   "Handjoyo, Wisnu Firmansyah"
+  ],
+  "summary": "Artikel ini menyajikan tinjauan pustaka sistematis (SLR) terhadap 14 studi primer (2022&ndash;2026) mengenai deteksi situs phishing berbasis fusi fitur URL dan HTML, mengikuti panduan Kitchenham dan Charters serta PRISMA 2020. Tinjauan memetakan modalitas dan strategi fusi, dataset dan kinerja, ketahanan adversarial serta generalisasi temporal (drift), dan explainability (SHAP). Sepuluh studi (71%) bersifat multimodal dengan tren ke arah graf DOM dan Transformer, tujuh studi (50%) menguji serangan adversarial secara eksplisit, satu studi (7%) menguji drift temporal, dan empat studi (29%) melaporkan explainability secara jelas. Celah utama mencakup evaluasi terkontrol unimodal vs fusi lintas-dataset, adversarial training pada fusi URL&ndash;DOM ringan, serta kestabilan atribusi SHAP di bawah serangan. English Abstract: This systematic literature review synthesizes 14 primary studies (2022&ndash;2026) on URL and HTML feature fusion for phishing website detection following Kitchenham and Charters and PRISMA 2020 guidelines, examining modalities and fusion strategies, cross-dataset performance, adversarial and temporal robustness, and SHAP explainability.",
+  "doi": "10.5281/zenodo.25412052",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "INFORMATION SECURITY CHALLENGES IN THE INDUSTRIAL INTERNET OF THINGS: A CRITICAL REVIEW OF THREATS, DETECTION APPROACHES, AND RESEARCH GAPS",
+  "url": "https://zenodo.org/records/25412089",
+  "published": "2026-12-19",
+  "authors": [
+   "Ganijonov, Muhammadali Shavkatbek ugli",
+   "Boymatov, Mekhrojiddin"
+  ],
+  "summary": "Dolzarbligi: Sanoat buyumlari interneti (SBI) ilgari izolyatsiya qilingan sensorlar, kontrollerlar, chekka shlyuzlar va korporativ platformalarni birlashtiradi; bu nosozliklar xavfsizlik va ishlab chiqarish oqibatlariga olib keladigan sanoat tizimlarining hujum yuzasini kengaytiradi. Korxona tarmoqlaridan meros bo'lib o'tgan monitoring yondashuvlari SBI sharoitlariga yomon mos keladi (heterogen protokollar, real vaqt talablari, qurilmalarning uzoq hayot sikli, cheklangan resurslar), ko'rib chiqilgan manbalar esa tahdidlar tahlili, aniqlash paradigmalari va sanoat talablarini kamdan-kam uyg'unlashtiradi. Maqsad: SBI axborot xavfsizligi tahdidlarini, an'anaviy, mashina o'rganishga va sun'iy immunitet tizimlari (SIT) asosidagi monitoring yondashuvlarini tanqidiy ko'rib chiqish hamda moslashuvchan, hisoblash jihatidan samarali SIT asosidagi monitoringni asoslovchi tadqiqot bo'shliqlarini shakllantirish. Usullar: 40 ta manbaning tuzilgan tanqidiy (narrativ) adabiyotlar sharhi; bu tizimli sharh emas va ma'lumotlar bazalari bo'ylab skrining statistikasi keltirilmaydi. Tahdidlar SBI qatlamlari bo'yicha tasniflandi, monitoring paradigmalari yetti sifat mezoni bo'yicha taqqoslandi. Natijalar",
+  "doi": "10.5281/zenodo.25412089",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Mixe-Zoquean Voices Media Files",
+  "url": "https://zenodo.org/records/25411928",
+  "published": "2026-12-19",
+  "authors": [
+   "Ana Kondić",
+   "Paul Heggarty",
+   "Darja Dërmaku-Appelganz"
+  ],
+  "summary": "Mixe-Zoquean Voices Media Files (wav) - Supplement to dataset Mixe-Zoquean Voices Mixe-Zoquean Voices presents primary recordings of languages from the Mixe-Zoque language family. Available online at: https://mixezoqueanvoices.clld.org",
+  "doi": "10.5281/zenodo.25411928",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 344,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Unified Software Maintenance Request Priority Dataset (Apache Jira and Mozilla Bugzilla) and Code for a Hybrid NLP Prioritization Framework",
+  "url": "https://zenodo.org/records/25410995",
+  "published": "2026-12-19",
+  "authors": [
+   "Safdar, Talha"
+  ],
+  "summary": "This record accompanies the paper \"An Intelligent Hybrid Machine Learning Framework for Prioritizing Software Maintenance Requests Using Natural Language Processing\". It provides a unified, cleaned priority dataset of 96,393 public bug reports from eight open source projects (Apache Jira: Cassandra, Hadoop, HBase, Spark; Mozilla Bugzilla: Firefox, Thunderbird, SeaMonkey, Mozilla Core), derived from the GitBugs collection (CC BY 4.0). Tracker-specific priorities are mapped to a common P1-P5 scale and to three levels (High, Medium, Low). The record includes the fixed stratified train/validation/test split (67,475 / 14,459 / 14,459, seed 42) used for all experiments, the label mapping, and Google Colab notebooks to rebuild the dataset from its sources, run the TF-IDF and DistilBERT baselines, and reproduce the hybrid stacking framework with ablations and significance tests. The NLBSE'24 issue-type data used by one feature branch is not redistributed; a download script is provided. See README.md for columns, cleaning rules and reproduction steps.",
+  "doi": "10.5281/zenodo.25410995",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "NovaFabric: replayable, verifiable execution evidence for AI agents",
+  "url": "https://zenodo.org/records/25411661",
+  "published": "2026-12-19",
+  "authors": [
+   "Seyedkazemi Ardebili, Mohsen"
+  ],
+  "summary": "NovaFabric is self-hosted, open-source replay and evidence infrastructure for AI agents and agentic systems. It captures agent executions as portable, secret-scanned Run Capsules and provides replay, behavioral and structural diff, lineage, cryptographic provenance, assurance, and audit around those executions. The same capture layer can wrap general commands and runs entirely in the user's own infrastructure, from local environments through Kubernetes to SLURM/HPC, with no accounts and no telemetry. It is built around five primitives &mdash; Asset Registry, Run Capsule, Replay, Lineage, and Evidence Bundle &mdash; with two replay modes (mocked and the experimental intervention mode) and three capsule checks (forensic, exact, semantic). Run Capsules can be sealed with the user&rsquo;s own key; sealing is opt-in. Evidence bundles verify offline using only sha256sum and an ed25519 verifier, with no NovaFabric installation required. Interoperates with established specifications rather than inventing formats: OpenTelemetry GenAI semantic conventions, in-toto/DSSE, RFC 3161 timestamping, W3C PROV, OpenLineage, and CycloneDX.",
+  "doi": "10.5281/zenodo.25411661",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 41,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Daily Solar Irradiation and Weather Data for 24 Indonesian Locations (2022–2025)",
+  "url": "https://zenodo.org/records/25410352",
+  "published": "2026-12-19",
+  "authors": [
+   "Dewabharata, Anindhita",
+   "Vernando",
+   "Zulvia, Ferani Eva",
+   "Santoso, Bagus Jati",
+   "Aryuni, Mediana"
+  ],
+  "summary": "This dataset contains daily solar irradiation and meteorological data for 24 locations across Indonesia from January 2022 to December 2025, obtained through the Open-Meteo Historical Weather API using ERA5 reanalysis data. The dataset comprises 35,064 location-day records, including 26,304 historical records for 2022&ndash;2024 and 8,760 additional records for 2025. Variables include global horizontal irradiation (GHI), temperature, precipitation, cloud cover, relative humidity, and wind speed. This version extends the previous dataset by incorporating additional 2025 weather records, prepared input datasets, original 2025 API responses, and associated acquisition metadata. The original historical data files are retained from Version 1. The meteorological values represent gridded reanalysis estimates rather than direct ground-based measurements. Historical weather and solar irradiation data are provided by Open-Meteo, based on ERA5 reanalysis (Copernicus Climate Change Service / ECMWF).",
+  "doi": "10.5281/zenodo.25410352",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 32,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Remnants of Empire",
+  "url": "https://doi.org/10.1163/9789004791121",
+  "published": "2027-06-28",
+  "authors": [
+   "Nadeschda Bachem"
+  ],
+  "summary": "",
+  "doi": "10.1163/9789004791121",
+  "arxiv_id": null,
+  "query": "analog in-memory computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ }
+]
