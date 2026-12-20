@@ -1,0 +1,341 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Footprint-weighting gains in a maize GPP benchmark depend on tens of metres of footprint-to-grid alignment: data, predictions and results",
+  "url": "https://zenodo.org/records/25439155",
+  "published": "2026-12-20",
+  "authors": [
+   "Ko, Jonghan"
+  ],
+  "summary": "Data for the manuscript \"Footprint-weighting gains in a maize GPP benchmark depend on tens of metres of footprint-to-grid alignment\", submitted to Environmental Research Communications on 20 December 2026. The analysis compares equal weights, equal weights with a 10% cutoff and footprint-core weights for averaging 500 m MODIS reflectance as input to random-forest GPP models at seven maize site-seasons (1,079 site-days, US-Ne1, US-Ne3 and US-Ro1). Footprints were then moved relative to the MODIS grid by constant shifts of 25 to 100 m or by a new random offset for every 8-day image, and the models were refitted. The record holds daily GPP references and predictors, MODIS windows, footprint maps and cell shares, all offsets, stored predictions and scores, result tables and figures. The submitted Tables S1, S2 and S9 report selected RMSE contrasts to eight decimal places. The archived supplementary CSV files use four. For sign counts, use the full-precision results in the data archive. In WP3b/run01/summary.csv, the 50 m per-axis scenario (scene_50) gives 30 of 60 draws with negative mean_CB for each reference. In the rounded S2 file, VUT configuration 40 appears as &minus;0.0000, so a",
+  "doi": "10.5281/zenodo.25439155",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 17,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Gscorreia89/power-analysis-simulations: power-simulator v.0.2.0",
+  "url": "https://zenodo.org/records/25438585",
+  "published": "2026-12-20",
+  "authors": [
+   "gscorreia89"
+  ],
+  "summary": "Code library for generation of artificial data and simulation of statistical effects for power analysis and algorithm benchmark.",
+  "doi": "10.5281/zenodo.25438585",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Per-animal data, analysis code and source micrographs for \"Subacute oral glyphosate and the murine myocardium\" (male mice, 28 days)",
+  "url": "https://zenodo.org/records/25438360",
+  "published": "2026-12-20",
+  "authors": [
+   "Elbeeh, Mohamed E.",
+   "Filfilan, Wessam M.",
+   "Filfilan, Weam M. M.",
+   "Filfilan, Reham M."
+  ],
+  "summary": "Per-animal data, analysis code and source photomicrographs for the cardiac arm of a 28-day oral glyphosate study in male Swiss albino mice (vehicle, 10, 50 and 100 mg/kg/day technical-grade glyphosate by gavage; n = 10 per group). Ethics approval: Bioethics Committee of Umm Al-Qura University, HAPO-02-K-012-2025-04-2781. Files Heart_PerAnimal_RawData.xlsx — every measured value for all 40 animals (body and heart weights, serum cardiac-injury markers, myocardial redox markers, histological lesion grades) and the assay log (kits, catalogue numbers, instruments, intra-assay CVs). Sheet WITHDRAWN_fibrosis keeps the interstitial-fibrosis grades that were withdrawn. Heart_Analysis_Code.zip — Python code that reproduces every statistic, table, benchmark dose and figure, with the analysis log. Its benchmark-dose part ( bmd.py , bmd_run.py , BMD_Heart.csv ) is the first analysis, which fitted a single best model per endpoint; it is kept unchanged and is superseded by the model-averaged analysis below. HE##_HE_grade#_*.jpg — all haematoxylin–eosin captures of the study (×20 objective, field 0.407 mm², 0.5 µm/pixel); the file name carries the lesion grade (0–3). The deposit holds 39 image fil",
+  "doi": "10.5281/zenodo.25438360",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 9,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "teixml: TEI XML validation against RELAX NG schemas, in pure Rust",
+  "url": "https://zenodo.org/records/25437779",
+  "published": "2026-12-20",
+  "authors": [
+   "Bilby, Mark G."
+  ],
+  "summary": "teixml 0.1.4: validate TEI XML documents against RELAX NG schemas, in pure Rust. Release archived on Zenodo. https://crates.io/crates/teixml Standalone ISO Schematron: .sch files are validated directly (tei-rs --schematron), alongside the rules embedded in RELAX NG schemas. Verdicts agree with SchXslt 1.10.1 on Saxon-HE 12.5 across every document of the benchmark corpus and the rule fixtures. A schema store: tei-rs schemas sync/add/check keeps 39 TEI schema families locally (tei_all, TEI Simple, EpiDoc, PTA, papyri.info and more), with sha256-pinned upstream sources; validation resolves declared schemas from it. XPath hardening: a parse-time panic on one-argument tokenize() is fixed, and every rule of every store schema is exercised by the test suite (papyri.info is 80 rules now). A bigger, cleaner corpus: 58 projects (new: Patristic Text Archive, Homer Multitext), with per-file licence classification; only permissively licensed data is committed, the rest is fetched by scripts and excluded from the public export automatically. Benchmarks re-measured on the same machine as October 2026: tei-rs is 17–27× faster than Jing (RELAX NG) and Jing + SchXslt (RELAX NG + Schematron) on every",
+  "doi": "10.5281/zenodo.25437779",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 8,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "RAPL",
+  "url": "https://zenodo.org/records/25436509",
+  "published": "2026-12-20",
+  "authors": [
+   "Anonymized creator"
+  ],
+  "summary": "This record contains a minimal core-implementation reference package for the Reasoning-Aware Adaptive Prompt Learning (RAPL) framework for aspect-based sentiment analysis. The package supports inspection of the included RAPL components and, where the required dependencies and data are available, execution of the provided entry points. The package includes: - RU generation code and the associated prompt templates; - RU graph data structures and edge-type definitions (entailment, contradiction, and similarity), together with an offline graph-builder entry point that loads the cached reasoning units and computes node embeddings; NLI-based edge construction is specified in Appendix G.2 and is not included as executable source; - aspect-specific reasoning-chain construction; - the reasoning-aware selector and the adaptive prompt controller, together with the available training entry points for the contrastive selector objective and the policy-gradient prompt adaptation; - training and evaluation command-line entry points, and an intervention command-line interface that documents the protocol; - configuration files for the hyperparameters in Table 4 and the search ranges and final values",
+  "doi": "10.5281/zenodo.25436509",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Iraq NO2 gap-filling benchmark: TROPOMI tropospheric NO2 in Basra, Baghdad and Erbil (code, cell grids and results), v1.2",
+  "url": "https://zenodo.org/records/25437244",
+  "published": "2026-12-20",
+  "authors": [
+   "Mohammed, Nawzad Rasul"
+  ],
+  "summary": "Version 1.2 adds the code and result tables for the manuscript \"Nearby clear pixels, not borrowed models: filling cloud gaps in Sentinel-5P tropospheric NO2 over three Iraqi cities\". New material (folder Iraq_NO2_v1.2_additions): the 2026 confirmation test, four cross-city transfer strategies and five sensitivity variants, the same-day neighbour and hybrid gap-filling models, real-cloud-patch, whole-window and leave-one-out scenarios, kriging and DINEOF baselines, spatial decorrelation of daily NO2 anomalies, monthly-mean sensitivity, and the figure script. Inputs are the daily cell tables produced by the Earth Engine export script in v1.1, run for 2019-2026. Seed 20261203; LightGBM 4.6.0. This archive provides the reproducible code, input tables, and benchmark outputs accompanying the manuscript \"Cross-city transfer does not improve covariate-only prediction of withheld Sentinel-5P tropospheric NO₂ retrievals in three Iraqi city windows.\" Contents: Google Earth Engine (GEE) export script for daily TROPOMI Level-3 NO₂ columns and 27 meteorological, land-surface, and retrieval-context covariates (2019&ndash;2025) Python analysis, modeling, and figure-generation scripts (LightGBM, ra",
+  "doi": "10.5281/zenodo.25437244",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 9,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Pandia: rotating and orienting circular genomes for multiple sequence alignment by progressive circular alignment",
+  "url": "https://zenodo.org/records/25436956",
+  "published": "2026-12-20",
+  "authors": [
+   "Balicki, Alexandra",
+   "Jørgensen, André",
+   "Vogel, Nicola Alexandra",
+   "Rubin, Joshua D.",
+   "Sackett, Peter Wad",
+   "Renaud, Gabriel"
+  ],
+  "summary": "Pandia rotates and reverse-complements a set of circular genomes (such as mitochondrial genomes) so that all start at the same homologous position and lie on the same strand before multiple sequence alignment. It orders the sequences along a neighbor-joining tree of strand- and rotation-invariant k-mer distances. In this order, each genome is aligned with Pandia's own circular pairwise aligner to its closest already placed relatives and mapped onto the coordinates of a founder genome; the common start is projected through these progressive coordinate maps, and every sequence is cut at the position homologous to it, in a common orientation. Version 1.0.0 is a self-contained C++17 program that depends only on the C++ standard library and zlib and calls no external program. This archive contains the code, the benchmark scripts and the analysis scripts used in the accompanying article.",
+  "doi": "10.5281/zenodo.25436956",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 1,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Benchmark Suite of Reddit-Derived Datasets for Mental Health Detection",
+  "url": "https://zenodo.org/records/25436273",
+  "published": "2026-12-20",
+  "authors": [
+   "Hasan, Khalid",
+   "Saquer, Jamil"
+  ],
+  "summary": "The previous version of the General Mental Health dataset had some issues with empty labels for a few rows, those were fixed in this version.",
+  "doi": "10.5281/zenodo.25436273",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1205,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linked collectors and determiners for: Bumble bees (Apidae: Bombus) and hover flies (Syrphidae) from the summits of the Gaspésie National Park, Québec.",
+  "url": "https://zenodo.org/records/25446978",
+  "published": "2026-12-20",
+  "authors": [
+   "Bionomia"
+  ],
+  "summary": "Natural history specimen data linked to collectors and determiners held within, \"Bumble bees (Apidae: Bombus) and hover flies (Syrphidae) from the summits of the Gaspésie National Park, Québec\". Claims or attributions were made on Bionomia by volunteer Scribes, https://bionomia.net/dataset/b6958443-978c-4f7e-bd88-80d89a229d39 using specimen data from the dataset aggregated by the Global Biodiversity Information Facility, https://gbif.org/dataset/b6958443-978c-4f7e-bd88-80d89a229d39 . Formatted as a Frictionless Data package.",
+  "doi": "10.5281/zenodo.25446978",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 194,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linked collectors and determiners for: University of Illinois, Illinois Natural History Survey Fungarium - Lichens.",
+  "url": "https://zenodo.org/records/25446975",
+  "published": "2026-12-20",
+  "authors": [
+   "Bionomia"
+  ],
+  "summary": "Natural history specimen data linked to collectors and determiners held within, \"University of Illinois, Illinois Natural History Survey Fungarium - Lichens\". Claims or attributions were made on Bionomia by volunteer Scribes, https://bionomia.net/dataset/afa2cc98-be44-4aa1-8e03-30db333a38e6 using specimen data from the dataset aggregated by the Global Biodiversity Information Facility, https://gbif.org/dataset/afa2cc98-be44-4aa1-8e03-30db333a38e6 . Formatted as a Frictionless Data package.",
+  "doi": "10.5281/zenodo.25446975",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 213,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linked collectors and determiners for: Herbarium specimens of lichens and mosses deposited at the Slovak National Museum - Natural History Museum in Bratislava, Slovakia (BRA) from the period 1856 - 2008 from the Slovak territory.",
+  "url": "https://zenodo.org/records/25446971",
+  "published": "2026-12-20",
+  "authors": [
+   "Bionomia"
+  ],
+  "summary": "Natural history specimen data linked to collectors and determiners held within, \"Herbarium specimens of lichens and mosses deposited at the Slovak National Museum - Natural History Museum in Bratislava, Slovakia (BRA) from the period 1856 - 2008 from the Slovak territory\". Claims or attributions were made on Bionomia by volunteer Scribes, https://bionomia.net/dataset/abf165e8-a9ec-48dc-a0f9-021a5b0ec6e8 using specimen data from the dataset aggregated by the Global Biodiversity Information Facility, https://gbif.org/dataset/abf165e8-a9ec-48dc-a0f9-021a5b0ec6e8 . Formatted as a Frictionless Data package.",
+  "doi": "10.5281/zenodo.25446971",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 238,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linked collectors and determiners for: A new species of Namib Day Gecko (Gekkonidae: Rhoptropus Peters, 1869) from the Serra da Neve inselberg, southwestern Angola.",
+  "url": "https://zenodo.org/records/25446970",
+  "published": "2026-12-20",
+  "authors": [
+   "Bionomia"
+  ],
+  "summary": "Natural history specimen data linked to collectors and determiners held within, \"A new species of Namib Day Gecko (Gekkonidae: Rhoptropus Peters, 1869) from the Serra da Neve inselberg, southwestern Angola\". Claims or attributions were made on Bionomia by volunteer Scribes, https://bionomia.net/dataset/8fa6b29e-51f8-4d10-bbb5-c0a0b00a0a86 using specimen data from the dataset aggregated by the Global Biodiversity Information Facility, https://gbif.org/dataset/8fa6b29e-51f8-4d10-bbb5-c0a0b00a0a86 . Formatted as a Frictionless Data package.",
+  "doi": "10.5281/zenodo.25446970",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 184,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linked collectors and determiners for: Review of the genus Rhyparus Westwood, 1845 (Coleoptera: Scarabaeidae: Aphodiinae) in the Solomon Islands with description of two new species.",
+  "url": "https://zenodo.org/records/25446969",
+  "published": "2026-12-20",
+  "authors": [
+   "Bionomia"
+  ],
+  "summary": "Natural history specimen data linked to collectors and determiners held within, \"Review of the genus Rhyparus Westwood, 1845 (Coleoptera: Scarabaeidae: Aphodiinae) in the Solomon Islands with description of two new species\". Claims or attributions were made on Bionomia by volunteer Scribes, https://bionomia.net/dataset/8987e8bf-025d-4492-bb27-8cf2ca525e1e using specimen data from the dataset aggregated by the Global Biodiversity Information Facility, https://gbif.org/dataset/8987e8bf-025d-4492-bb27-8cf2ca525e1e . Formatted as a Frictionless Data package.",
+  "doi": "10.5281/zenodo.25446969",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 107,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linked collectors and determiners for: On the taxonomy of the genus Miltochrista Hübner with descriptions of six new species from the Oriental Realm (Lepidoptera: Erebidae: Arctiinae: Lithosiini).",
+  "url": "https://zenodo.org/records/25446968",
+  "published": "2026-12-20",
+  "authors": [
+   "Bionomia"
+  ],
+  "summary": "Natural history specimen data linked to collectors and determiners held within, \"On the taxonomy of the genus Miltochrista Hübner with descriptions of six new species from the Oriental Realm (Lepidoptera: Erebidae: Arctiinae: Lithosiini)\". Claims or attributions were made on Bionomia by volunteer Scribes, https://bionomia.net/dataset/862ad75d-c92c-4a23-ae7c-19649b0c9ea0 using specimen data from the dataset aggregated by the Global Biodiversity Information Facility, https://gbif.org/dataset/862ad75d-c92c-4a23-ae7c-19649b0c9ea0 . Formatted as a Frictionless Data package.",
+  "doi": "10.5281/zenodo.25446968",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 182,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linked collectors and determiners for: Douglas fir (Pseudotsuga menziesii [Mirb.] Franco) trees from old-growth Italian plantations (IBBR-DOUGLAS-FIR).",
+  "url": "https://zenodo.org/records/25446957",
+  "published": "2026-12-20",
+  "authors": [
+   "Bionomia"
+  ],
+  "summary": "Natural history specimen data linked to collectors and determiners held within, \"Douglas fir (Pseudotsuga menziesii [Mirb.] Franco) trees from old-growth Italian plantations (IBBR-DOUGLAS-FIR)\". Claims or attributions were made on Bionomia by volunteer Scribes, https://bionomia.net/dataset/75544569-5617-418a-9349-4217049d6938 using specimen data from the dataset aggregated by the Global Biodiversity Information Facility, https://gbif.org/dataset/75544569-5617-418a-9349-4217049d6938 . Formatted as a Frictionless Data package.",
+  "doi": "10.5281/zenodo.25446957",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 171,
+   "license": "cc-zero"
+  }
+ }
+]

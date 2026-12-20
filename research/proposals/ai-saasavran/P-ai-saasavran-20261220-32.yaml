@@ -1,0 +1,40 @@
+id: P-ai-saasavran-20261220-32
+project: ai-saasavran
+status: proposed
+evidence_class: E
+created: '2026-12-20'
+source:
+  title: 'Paid First, Paid Least: Central-Bank Losses Outside the Euro Area'
+  url: https://zenodo.org/records/25441234
+  reliability: open-dataset
+  published: '2026-12-20'
+  cited_by_count: 0
+claim:
+  text: banks of Czechia, Hungary, Poland and Sweden lost 1.4 to 7.3 percent of GDP, more than any large euro-area
+    central ban
+  value: 1.4
+  unit: '%'
+  metric: resource
+opportunity_score: 6.79
+score_parts:
+  relevance: 1
+  claims: 2
+  complexity: 0
+  novelty: 1
+  reproducible: 2
+  impact: 0.79
+question: Kaynaktaki iddia (1.4 % (resource)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine
+  uyarlanabilir mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 1.4 % (resource) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile
+  ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: 'python -m lab hypothesis new ai-saasavran "Paid First, Paid Least: Central-Bank Losses Outside the Euro"
+  --source https://zenodo.org/records/25441234'

@@ -1,0 +1,233 @@
+[
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "nbKPS/Inkling-2-Mini-Lean-GGUF",
+  "url": "https://huggingface.co/nbKPS/Inkling-2-Mini-Lean-GGUF",
+  "published": "2026-12-07",
+  "authors": [
+   "nbKPS"
+  ],
+  "summary": "model · text-generation · indirme 825 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 825,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "headroomlabs/LeanQwen-35B-A3B-Basalt",
+  "url": "https://huggingface.co/headroomlabs/LeanQwen-35B-A3B-Basalt",
+  "published": "2026-12-12",
+  "authors": [
+   "headroomlabs"
+  ],
+  "summary": "model · - · indirme 995 · beğeni 1 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 995,
+   "likes": 1,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linked collectors and determiners for: A new Amazonian species, description of male of Isanopus sahlbergi Bernhauer, 1917, and a revised key to species of Isanopus Sharp, 1876 (Coleoptera: Staphylinidae).",
+  "url": "https://zenodo.org/records/25446958",
+  "published": "2026-12-20",
+  "authors": [
+   "Bionomia"
+  ],
+  "summary": "Natural history specimen data linked to collectors and determiners held within, \"A new Amazonian species, description of male of Isanopus sahlbergi Bernhauer, 1917, and a revised key to species of Isanopus Sharp, 1876 (Coleoptera: Staphylinidae)\". Claims or attributions were made on Bionomia by volunteer Scribes, https://bionomia.net/dataset/795782c0-8106-4c93-85c4-303e6d0b59c9 using specimen data from the dataset aggregated by the Global Biodiversity Information Facility, https://gbif.org/dataset/795782c0-8106-4c93-85c4-303e6d0b59c9 . Formatted as a Frictionless Data package.",
+  "doi": "10.5281/zenodo.25446958",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 104,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linked collectors and determiners for: Reassessment of the concept of Calomera decemguttata (Fabricius) with a description of Calomera paradecemguttata sp. nov. (Coleoptera: Cicindelidae).",
+  "url": "https://zenodo.org/records/25446951",
+  "published": "2026-12-20",
+  "authors": [
+   "Bionomia"
+  ],
+  "summary": "Natural history specimen data linked to collectors and determiners held within, \"Reassessment of the concept of Calomera decemguttata (Fabricius) with a description of Calomera paradecemguttata sp. nov. (Coleoptera: Cicindelidae)\". Claims or attributions were made on Bionomia by volunteer Scribes, https://bionomia.net/dataset/6995d398-ecde-4702-badd-c362f5328f76 using specimen data from the dataset aggregated by the Global Biodiversity Information Facility, https://gbif.org/dataset/6995d398-ecde-4702-badd-c362f5328f76 . Formatted as a Frictionless Data package.",
+  "doi": "10.5281/zenodo.25446951",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 121,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linked collectors and determiners for: The Eucnemidae (Coleoptera) of the Maritime Provinces of Canada: new records, observations on composition and zoogeography, and comments on the rarity of saproxylic beetles.",
+  "url": "https://zenodo.org/records/25446949",
+  "published": "2026-12-20",
+  "authors": [
+   "Bionomia"
+  ],
+  "summary": "Natural history specimen data linked to collectors and determiners held within, \"The Eucnemidae (Coleoptera) of the Maritime Provinces of Canada: new records, observations on composition and zoogeography, and comments on the rarity of saproxylic beetles\". Claims or attributions were made on Bionomia by volunteer Scribes, https://bionomia.net/dataset/69649f28-9eac-4da2-aaa0-04ab99b4e3be using specimen data from the dataset aggregated by the Global Biodiversity Information Facility, https://gbif.org/dataset/69649f28-9eac-4da2-aaa0-04ab99b4e3be . Formatted as a Frictionless Data package.",
+  "doi": "10.5281/zenodo.25446949",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 142,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linked collectors and determiners for: University of Illinois Fungarium - Lichens.",
+  "url": "https://zenodo.org/records/25446945",
+  "published": "2026-12-20",
+  "authors": [
+   "Bionomia"
+  ],
+  "summary": "Natural history specimen data linked to collectors and determiners held within, \"University of Illinois Fungarium - Lichens\". Claims or attributions were made on Bionomia by volunteer Scribes, https://bionomia.net/dataset/60ff4907-8727-4302-b6e2-80ac3a62ef47 using specimen data from the dataset aggregated by the Global Biodiversity Information Facility, https://gbif.org/dataset/60ff4907-8727-4302-b6e2-80ac3a62ef47 . Formatted as a Frictionless Data package.",
+  "doi": "10.5281/zenodo.25446945",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 202,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linked collectors and determiners for: First record of Hyperaspis concavus Watson in Canada and a key to selected species of Hyperaspis of eastern North America (Coleoptera, Coccinellidae, Hyperaspidini).",
+  "url": "https://zenodo.org/records/25446944",
+  "published": "2026-12-20",
+  "authors": [
+   "Bionomia"
+  ],
+  "summary": "Natural history specimen data linked to collectors and determiners held within, \"First record of Hyperaspis concavus Watson in Canada and a key to selected species of Hyperaspis of eastern North America (Coleoptera, Coccinellidae, Hyperaspidini)\". Claims or attributions were made on Bionomia by volunteer Scribes, https://bionomia.net/dataset/5dfaaac0-ab46-4bc1-b095-9b98001fa24f using specimen data from the dataset aggregated by the Global Biodiversity Information Facility, https://gbif.org/dataset/5dfaaac0-ab46-4bc1-b095-9b98001fa24f . Formatted as a Frictionless Data package.",
+  "doi": "10.5281/zenodo.25446944",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 123,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Linked collectors and determiners for: Nylanderia of the World, Part IV: Taxonomic contributions to the American Clade I of New World Nylanderia (Hymenoptera: Formicidae).",
+  "url": "https://zenodo.org/records/25446943",
+  "published": "2026-12-20",
+  "authors": [
+   "Bionomia"
+  ],
+  "summary": "Natural history specimen data linked to collectors and determiners held within, \"Nylanderia of the World, Part IV: Taxonomic contributions to the American Clade I of New World Nylanderia (Hymenoptera: Formicidae)\". Claims or attributions were made on Bionomia by volunteer Scribes, https://bionomia.net/dataset/5c5b991e-e18e-4399-8957-689bf1581cb3 using specimen data from the dataset aggregated by the Global Biodiversity Information Facility, https://gbif.org/dataset/5c5b991e-e18e-4399-8957-689bf1581cb3 . Formatted as a Frictionless Data package.",
+  "doi": "10.5281/zenodo.25446943",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 80,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Long-term retrospective verification of sulfur mustard exposure by hair analysis using liquid chromatography-tandem mass spectrometry",
+  "url": "https://doi.org/10.1016/j.talanta.2026.131103",
+  "published": "2027-05",
+  "authors": [
+   "Yeasmin Akter",
+   "Md Shamim Akter",
+   "Alana Moe",
+   "Livia A. Veress",
+   "Jacqueline Rioux",
+   "Emily N. Overley",
+   "Mohamed Basiouny",
+   "Brian A. Logue"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.talanta.2026.131103",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Heterostructure-engineered Fe2O3/MoS2 synchronizes proton generation and nitrogen hydrogenation for efficient electrocatalytic N2 reduction",
+  "url": "https://doi.org/10.1016/j.apcatb.2026.127947",
+  "published": "2027-06",
+  "authors": [
+   "Yuanze Li",
+   "Ting Wang",
+   "Ming Xu",
+   "Yutong Bu",
+   "Guilian Li",
+   "Dandan Wang",
+   "Yubo Liu",
+   "Rui Han",
+   "Ming Feng"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.apcatb.2026.127947",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

@@ -1,0 +1,670 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Amino-101/rank-bot-backend",
+  "url": "https://github.com/Amino-101/rank-bot-backend",
+  "published": "2026-12-18",
+  "authors": [
+   "Amino-101"
+  ],
+  "summary": "GEO visibility audits: runs your prompts on ChatGPT, Claude, Gemini and Perplexity and scores how your brand shows up. FastAPI, SQLAlchemy, PostgreSQL. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 7
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "erwantanguy/geo-authority-suite-v1.2",
+  "url": "https://github.com/erwantanguy/geo-authority-suite-v1.2",
+  "published": "2026-12-19",
+  "authors": [
+   "erwantanguy"
+  ],
+  "summary": "WordPress plugin for Generative Engine Optimization (GEO) - Manage Schema.org entities, JSON-LD, llms.txt, AI indexing directives (noai/nollm), and AI-friendly sitemaps for ChatGPT, Claude, Perplexity and other AI search engines. (★1, lisans: GPL-3.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 6
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Ipsita-Mondal/Cyted",
+  "url": "https://github.com/Ipsita-Mondal/Cyted",
+  "published": "2026-12-18",
+  "authors": [
+   "Ipsita-Mondal"
+  ],
+  "summary": "Cyted: multi-LLM AI visibility (AEO) analytics. Compares how ChatGPT, Claude, Gemini and Grok recommend a brand. Next.js, BullMQ, Redis, Postgres (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 5
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Answerlens01/answerlens",
+  "url": "https://github.com/Answerlens01/answerlens",
+  "published": "2026-12-18",
+  "authors": [
+   "Answerlens01"
+  ],
+  "summary": "Full-stack AI visibility platform: tracks brand mentions across LLMs and uses a RAG engine to generate grounded fixes. Next.js, Express, MongoDB Atlas Vector Search, BullMQ. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "miaoxiannv/GEO-Bench-CN",
+  "url": "https://github.com/miaoxiannv/GEO-Bench-CN",
+  "published": "2026-12-19",
+  "authors": [
+   "miaoxiannv"
+  ],
+  "summary": "Empirical benchmark measuring how Chinese and global AI search engines resist GEO (Generative Engine Optimization) data poisoning — 232 verified citations + Nature-style figures. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "hyraxdata/apify-examples",
+  "url": "https://github.com/hyraxdata/apify-examples",
+  "published": "2026-12-18",
+  "authors": [
+   "hyraxdata"
+  ],
+  "summary": "Copy-paste Python examples for Apify Actors: App Store & Google Play reviews with AI insights, AI brand visibility, keyword research, ATS jobs (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "907jyj-jung/repogeo",
+  "url": "https://github.com/907jyj-jung/repogeo",
+  "published": "2026-12-19",
+  "authors": [
+   "907jyj-jung"
+  ],
+  "summary": "Generative Engine Optimization (GEO) auditor, Okapi BM25 RAG chunk simulator, Awesome-List radar & AST-backed llms.txt / AGENTS.md / Schema.org JSON-LD compiler for GitHub repos (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Validating LLM-Extracted Morphological Character Descriptions to Preserve Scientific Meaning",
+  "url": "https://zenodo.org/records/25444172",
+  "published": "2026-12-18",
+  "authors": [
+   "Long-Fox, Brooke",
+   "Berardini, Tanya"
+  ],
+  "summary": "Background In a morphological character matrix, a numerical score such as 0, 1, or 2 is interpretable only through the corresponding character and state descriptions. These are often published or stored separately from the matrix they describe. Large language models (LLMs) can extract these descriptions from publications and merge them into matrices. Errors in LLM extraction can produce a structurally valid NEXUS file (a standard file format for phylogenetic data; Maddison et al. 1997) in which state labels are assigned to the wrong codes, changing the meaning of every score for an affected character. Here, we describe where misrepresentation enters LLM extraction of character descriptions and how human validation against the source is designed to detect it. MorphoBank MorphoBank (https://www.morphobank.org), a repository for morphological phylogenetic matrices, images, and associated metadata (O'Leary and Kaufman 2011), received 595 NEXUS files lacking character and state descriptions during transfer of matrices from the Paleobiology Database (Long-Fox et al. 2024). The MorphoBank team developed an LLM-based tool to extract character and state descriptions from source publications",
+  "doi": "10.3897/biss.10.228217",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Healthcare Lighthouse Benchmark: raw reports, data and code",
+  "url": "https://zenodo.org/records/23458633",
+  "published": "2026-12-18",
+  "authors": [
+   "Devi, Suman",
+   "Kaur, Satinder"
+  ],
+  "summary": "Raw Google Lighthouse reports, scores and analysis code for the paper \"A Reproducible Framework for Multi-Dimensional Quality Assessment and Fuzzy Ranking of Healthcare Websites Using Google Lighthouse\"",
+  "doi": "10.5281/zenodo.23458633",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and per-target scores: control-cell-only propagation baseline versus CellOracle in seven Perturb-seq screens",
+  "url": "https://zenodo.org/records/25444147",
+  "published": "2026-12-20",
+  "authors": [
+   "Yu, Huajun",
+   "Shi, Liuzhi"
+  ],
+  "summary": "Analysis code, per-target and per-guide score tables and figure scripts for a comparison of a control-cell-only co-expression propagation baseline against the CellOracle virtual knockout simulation in seven published Perturb-seq screens (225 guides, 192 targets). Scoring runs on Python 3.11 with numpy and scipy; loading the published screens additionally requires pandas, h5py, scanpy and anndata. Every number in the manuscript is regenerated by the scripts listed in INDEX.txt; the truth definitions, permutation nulls, expression-residual re-scoring and paired tests are implemented without a modelling dependency. Contents: scripts/ (146 Python scripts, numbered in execution order), tables/ (14 exported result tables, including the per-target and per-guide AUROC scores), INDEX.txt (script-to-figure mapping), README.md, CITATION.cff. Licence: MIT. No training, no pretrained weights and no GPU are required; the full scoring pipeline runs on a laptop CPU.",
+  "doi": "10.5281/zenodo.25444147",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Plant Life Algorithm (PLA) and measurement-dependence study: source code, raw experimental results and analysis scripts",
+  "url": "https://zenodo.org/records/25443315",
+  "published": "2026-12-20",
+  "authors": [
+   "Özarslan, Ali",
+   "balcı, orhan"
+  ],
+  "summary": "Version 2.0.0 adds the data and code of the article \"How much does the ranking of metaphor-based metaheuristics depend on how they are measured? Four measurement decisions examined on one published comparison\" (&Ouml;zarslan &amp; Balcı, submitted). The study takes the published comparison of the Plant Life Algorithm (PLA) with nine other metaheuristics (version 1.0.0 of this record) and changes one measurement decision at a time: the location of the optimum, the test suite, the evaluation budget and the set of reference algorithms. New in this version 15,120 runs of 14 algorithms on the 24 noiseless BBOB functions of the COCO platform (D = 5, 10, 20; instances 1&ndash;15; budget 10⁴&middot;D evaluations), with full convergence traces. 18,768 runs of four established methods (IPOP-CMA-ES, L-SHADE, jSO and DE/rand/1/bin) on the plain, shifted and shifted-rotated classic functions and on CEC 2017 and CEC 2022 at D = 10. These runs use the same budgets and seeds as the original runs, 51 runs per function. Python code for the BBOB harness and the established methods. IPOP-CMA-ES uses pycma 4.6.0; L-SHADE, jSO and DE are our own implementations, validated against published CEC 2017 resu",
+  "doi": "10.5281/zenodo.25443315",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "KATTA TIL MODELLARIDA INGLIZ IDIOMALARINING TALQINI: NAZARIY ASOSLAR VA MUAMMOLAR",
+  "url": "https://zenodo.org/records/25440923",
+  "published": "2026-12-20",
+  "authors": [
+   "Nurmamatov.M.Sh, Otamurodova O.B, Baxtiyorov I.A, Abdullayeva A.A"
+  ],
+  "summary": "Maqolada katta til modellarining (LLM) ingliz tilidagi idiomalarni talqin qilish imkoniyatlari va cheklovlari so&lsquo;nggi xalqaro tadqiqotlar asosida tahlil qilinadi. Idiomalar nazariyasi (Fernando, Moon) va konseptual metafora nazariyasi (Lakoff, Johnson) idiomalarni baholash uchun yaratilgan ma&rsquo;lumotlar to&lsquo;plamlari (MAGPIE, IdioTS, MIDAS, DICE) bilan bog&lsquo;lanadi. DICE natijalari modellar alohida gaplarni yuqori aniqlikda tasniflasa ham, bir idiomaning ko&lsquo;chma va to&lsquo;g&lsquo;ri ma&rsquo;nodagi qo&lsquo;llanilishini izchil ajrata olmasligini ko&lsquo;rsatadi. Maqolada idiomalar turi bo&lsquo;yicha farazlar ilgari suriladi, ma&rsquo;lumotlar sifati masalasi muhokama qilinadi hamda ingliz tili ta&rsquo;limi va tarjimasi uchun amaliy tavsiyalar beriladi.",
+  "doi": "10.5281/zenodo.25440923",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CLIQ-R: Data and code for cross-language legal retrieval evaluation in Peru",
+  "url": "https://zenodo.org/records/25440778",
+  "published": "2026-12-20",
+  "authors": [
+   "Lv, changhong",
+   "Zeng, Xiangkun"
+  ],
+  "summary": "CLIQ-R provides data and code for evaluating cross-language retrieval of Peruvian legal information. The benchmark links 12 tasks and 24 Spanish&ndash;Chinese query pairs to 39 legal records and 468 task&ndash;record reference grades. The audit examines how output policies, text representation, and relevance judgments affect retrieval scores. External analyses use SciFact and published English-to-Chinese NeuCLIRTech rankings. Version 3.4 preserves Data 1&ndash;4 from version 3.3, updates the comparison of evaluation measures in Data 5, and adds three components. Data 6 covers text representation and cross-language retrieval. Data 7 contains two separate assessments of 24 query pairs and 62 task&ndash;record pairs, source checks, and analyses of how query selection and alternative grades affect fixed rankings. Data 8 examines extraction method and text extent in eight legal files. The retrieval metrics use content grades. The temporal labels are reported separately. The accompanying manuscript describes the division of work as follows. The authors used DeepSeek-V4-Pro (DeepSeek) to help draft tasks and queries, check task specifications against the protocol and queries against the t",
+  "doi": "10.5281/zenodo.25440778",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 32,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MEDIATION PLACEMENT ALGORITHMS AND THEIR EFFICIENCY FOR PROTECTING LLM AGENTS AGAINST INDIRECT PROMPT INJECTION",
+  "url": "https://zenodo.org/records/25439796",
+  "published": "2026-12-20",
+  "authors": [
+   "Mirxon Muhammadovich Nurullayev"
+  ],
+  "summary": "Agents built on large language models (LLMs) read e-mails, web pages and documents and then call tools with real side effects, which exposes them to indirect prompt injection. Defences based on information-flow control require every flow from untrusted data to a privileged action to pass a mediation step – human approval, quarantined processing or exclusion – and each step consumes a scarce resource. This paper studies where to place such mediation in an agent's plan. Modelling the plan as a dependency graph, it shows that the cheapest complete placement is a minimum source–sink cut, computable exactly in polynomial time. Under a hard attention budget the problem becomes NP-hard; the proposed Lagrangian parametric minimum-cut algorithm (LPMC) then returns a feasible plan with a certified bound on its distance from the optimum. On synthetic plans of three families, fixed rules that confirm every privileged action or endorse every document cost 1.2–15 times the optimum, and LPMC matched the exact optimum in 79 % of 630 budgeted instances. Manipulated relevance never left a path unmediated. The guarantee is complete mediation of every modelled path, not immunity: approvals are assumed",
+  "doi": "10.5281/zenodo.25439796",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Clinical Trial Matching: Archived Rankings and Evaluation Code",
+  "url": "https://zenodo.org/records/25436853",
+  "published": "2026-12-20",
+  "authors": [
+   "Saha, Bireshwar"
+  ],
+  "summary": "Archived model-ranking outputs and reproducible offline evaluation for clinical trial matching across TREC 2021&ndash;2023. Includes 56 study ranking datasets and two published reference datasets, harmonized metrics, topic-bootstrap confidence intervals, and paired statistical analyses. The published reference inputs are attributed to https://doi.org/10.5281/zenodo.15045515; original notices and component-level provenance are retained inside the ZIP. The record comprises one data/code ZIP and ten separate bulk files: six compressed shards of the May 8, 2023 clinical-trial corpus, a dense trial embedding matrix and its identifier index, and a query embedding matrix and its topic identifiers. The ZIP contains 309 embedded inputs. Six NIST qrels/topic files are excluded from redistribution; acquisition URLs and pinned SHA-256 checksums are supplied inside the ZIP. The bulk corpus and embedding files are separate attachments, not embedded in the ZIP. Corpus source: ClinicalTrials.gov (U.S. National Library of Medicine), https://clinicaltrials.gov/. The six tar.gz files preserve the retained XML file contents byte for byte; packaging and lossless compression do not update the underlying",
+  "doi": "10.5281/zenodo.25436853",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Study on Quantitative and Qualitative Analysis of Audience Engagement of Feminist Memes on Instagram",
+  "url": "https://zenodo.org/records/25442103",
+  "published": "2025-09-25",
+  "authors": [
+   "Kesarkar, Utkarsha"
+  ],
+  "summary": "Today social media has become a daily part of our life which has led to internet memes proliferating very quickly and reaching more people. A Meme is much more than a picture with a funny caption. A meme is an idea that could successfully replicate and jump from one mind to the next. Apart from entertainment, memes can be effectively utilized to share perceptions and information on an event or idea. Memes therefore can be identified as digital snapshots of our culture. A new wave of feminist memes have sprung up on Instagram which are bringing feminism oriented discussions to the mainstream. This genre of memes has become popular due to their ability to satirize sexism, gender stereotypes and toxic masculinity. The basic nature of memes allow them to be an efficient medium to educate on feminism with wordplay and illustrations. Instagram is a popular social network with a growing number of active users. The research attempts to explore audience behaviour and perception in response memes posted on Instagram that carry feminist messages from one person to another.",
+  "doi": "10.51879/PIJSSL/080902",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "An Introduction to SCRIBE: Structured Collection Record Interpretation and Bio-entity Extraction",
+  "url": "https://zenodo.org/records/25444201",
+  "published": "2026-12-18",
+  "authors": [
+   "Salili-James, Arianna",
+   "Schular, Al",
+   "Ahmed, Ahmed",
+   "Burns, Ginger",
+   "Wiles, Rachel",
+   "Hartley, Ben"
+  ],
+  "summary": "There are over 120 million items housed in natural history collections across the United Kingdom. Thus came the launch of DiSSCo UK (Distributed System of Scientific Collections UK), a 10-year national programme. With DiSSCo UK, 90+ institutions will be coming together, in order to make over 50% of UK natural history collections digitally available and accessible (Smith et al. 2022). As well as specimen imaging, a crucial digitisation goal amongst institutions is the building of datasets extracted from millions of textual records. These records can include labels and index cards associated with specimens, collection registers and other text-based records. Our aim is to provide a service to aid the automatic extraction of structured data from collection and biodiversity records. SCRIBE (Structured Collection Record Interpretation and Bio-entity Extraction) is a new platform, being developed by a team at the Natural History Museum UK (NHM) for automatic data extraction. The proposed software has the potential to revolutionise data extraction, for curation, collection management, as well as ecological analysis, by utilising artificial intelligence (AI), and providing an easy-to-use in",
+  "doi": "10.3897/biss.10.228022",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A preliminary assessment of plastic particles in the gastrointestinal tracts and gills of fish from the Bulgarian section of the Danube River",
+  "url": "https://zenodo.org/records/25444120",
+  "published": "2026-12-18",
+  "authors": [
+   "Zaharieva, Zornitsa"
+  ],
+  "summary": "Microplastic contamination is increasingly recognized as an environmental concern in freshwater ecosystems, although information on its occurrence in fish from the Bulgarian section of the Danube River remains limited. This study provides an initial assessment of suspected plastic particles in the gastrointestinal tracts (GITs) and gills of five freshwater fish species: Rutilus rutilus , Sander lucioperca , Chondrostoma nasus , Vimba vimba , and Aspius aspius . A total of 33 fish were collected from two sites, Belene and Vetren, during summer and autumn 2024, yielding 42 analytical organ samples. GIT and gill tissues were digested with 10% KOH, and the resulting digests were filtered through glass microfiber filters with a nominal particle retention of 1.2 μm. Recovered particles were visually examined, counted, classified by size, shape, and color, and further screened using the hot-needle test. Suspected plastic particles were detected in 57.1% of the analyzed organ samples. Of the 86 particles recovered, 83 (96.5%) were within the microplastic size range, and three (3.5%) were within the mesoplastic size range. The highest mean abundance was recorded in C. nasus (4.30 items ind−",
+  "doi": "10.3897/biorisk.24.216131",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reproducibility package for Occupancy sensor fusion for building services: clock baselines, fault mixtures and decision-threshold stability",
+  "url": "https://zenodo.org/records/25445538",
+  "published": "2026-12-20",
+  "authors": [
+   "Duraklar, Kazım"
+  ],
+  "summary": "Reproducibility software and derived results supporting a clock-inclusive occupancy fusion evaluation on Danish office and residential datasets, plus an external chronological check on ROBOD (one additional Singapore building). Includes three-seed tests, calibration, conditional block bootstrap, fault-mixture analyses, a primary isolated-worker Pi 4 benchmark (9,360 timed calls), a complementary four-session shared-process benchmark (7,800 calls), input SHA-256 manifests, and scripts. No original third-party sensor data redistributed. The ROBOD validation was retrospective and used a distinct scikit-learn environment. The offline reproduction report documents which training and packaging audits were executed. Code MIT; derived original results, figures and documentation CC BY 4.0.",
+  "doi": "10.5281/zenodo.25445538",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Uncertainty-Aware Deep Learning and Geometric Calibration for Real-Time Archery Scoring: A Synthetic Benchmark of the Scoring Core",
+  "url": "https://zenodo.org/records/25445403",
+  "published": "2026-12-20",
+  "authors": [
+   "Chen, Yih-Chang"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25445403",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Gating by Intent: Authenticated Intent Issuance and Intent-Triggered Step-Up in Gated Computation",
+  "url": "https://zenodo.org/records/25391291",
+  "published": "2026-12-20",
+  "authors": [
+   "Matijašević, Ivo"
+  ],
+  "summary": "Part XIII of the gated-computation series asks how an organization can gate high-stakes commands by what its principals intend, when the intents themselves are a target. First, authenticated intent issuance. A statement becomes an intent only when an intent ledger admits a domain-separated envelope that a principal signed in a ceremony on a trusted path. Quoted text, model output and accepted interpretations stay proposals, and no hole can issue. Every transition that can weaken an intent is gated. Grants that authorize acts on controlled objects descend from issued intents. A founding act places the first root version and control grants in a genesis state, which ends the regress of control. Second, intent as a gate condition. A command that contradicts a standing intent gets a response from a grade table: none, or step-up with an authentication factor, a delay or a second party. The intent grade only adds friction. A conservative classifier marks every change after which some grade can fall as a weakening, and a weakening needs at least the factor. The halves compose. Given the ceremony schedule, a session thief without an issuance key cannot add, reinterpret, weaken or replay an ",
+  "doi": "10.5281/zenodo.25391291",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MP4ARM - Benchmark Datasets for Top-K Association Rule Mining",
+  "url": "https://zenodo.org/records/25440892",
+  "published": "2026-12-20",
+  "authors": [
+   "Yan, Kedong"
+  ],
+  "summary": "This collection contains nine benchmark datasets derived from the Constraint Programming for Itemset Mining (CP4IM) repository, namely Anneal, Audiology, Heart-cleveland, Hepatitis, Kr-vs-kp, Lymph, Primary-tumor, Soybean, and Zoo-1. For each dataset, the class labels were removed, and the remaining transaction data were converted into a binary matrix in CSV format, where each row represents a transaction and each column represents an item. An entry of 1 indicates the presence of an item in a transaction, whereas 0 indicates its absence.",
+  "doi": "10.5281/zenodo.25440892",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Where Do Viewpoints Die? Perspective Attrition from Evidence to Answer in Bangla and English RAG",
+  "url": "https://zenodo.org/records/25443155",
+  "published": "2026-12-20",
+  "authors": [
+   "Chowdhury, Shoumya",
+   "Das, Anmita"
+  ],
+  "summary": "A controlled study of which viewpoints survive from retrieved evidence into the answer of a retrieval-augmented system, and whether this depends on the language of the question. 120 contested questions with 450 planted viewpoints in English and Bangla, six answering models, 11 evidence conditions and 39,360 answers, labelled by model judges. Draft analysis, not peer reviewed, not yet validated against human labels.",
+  "doi": "10.5281/zenodo.25443155",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MowafaqAlzboon/MS-2026-003-misleading-threat-text-llm-triage: v1.1.0 - corrected rerun (Kaggle version 4)",
+  "url": "https://zenodo.org/records/25443067",
+  "published": "2026-12-20",
+  "authors": [
+   "MowafaqAlzboon"
+  ],
+  "summary": "Code and result tables of the corrected rerun (Kaggle notebook llm-attack-003, version 4, 20/12/2026). The only change from v1.0.0 is the cleaning of the CVE descriptions: Oracle-style CVSS sentences are now removed and the in-the-wild rule removes only the clause and its date. The paper reports the tables of this release. SHA-256 of every file in SHA256SUMS.json.",
+  "doi": "10.5281/zenodo.25443067",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Applied Open Data: A French Deontological Drift",
+  "url": "https://zenodo.org/records/25442749",
+  "published": "2026-12-20",
+  "authors": [
+   "s0lydman"
+  ],
+  "summary": "Abstract This note describes how the script fp_c0_refs.sh turns a folder of openly published French court decisions (DILA, Licence Ouverte 2.0) into purely descriptive observations. It finds people named with the titles M. or Mme, the legal references cited (CC, Cass., CE, CEDH, CJUE) and the political parties named. It links people who are listed side by side, groups them into communities by label, and computes for each person a duty position and an equilibrium position, using a Friedkin&ndash;Johnsen model. Each person is then labelled as staying, drifting or captured by C0. The script uses no randomness, so results are repeatable. Because the resources for a random benchmark were not available, the analysis is neither explanatory nor predictive. Every figure shown carries a source on a gouv.fr address.",
+  "doi": "10.5281/zenodo.25442749",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "model",
+   "downloads": 44,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Complete 20-Component Non-Vacuum 4D Curvature and Stress-Energy Reconstruction, Simultaneous Charged Black-Hole Weighing, and a Kleitman-Rothschild-Suppressing Concyclicity Action in Discrete Causal Sets",
+  "url": "https://zenodo.org/records/25442090",
+  "published": "2026-12-20",
+  "authors": [
+   "Henry, Kias"
+  ],
+  "summary": "Direct non-vacuum sequel to our 4D vacuum Weyl causal-set reconstruction preprint (doi:10.5281/zenodo.25425294). We solve two foundational open problems in discrete causal set quantum gravity with exact algebraic theorems, triple zero-float machine verification, and 64-bit C11+OpenMP discrete causal-set simulations: Complete 20/20 Non-Vacuum 4D Riemann &amp; Stress-Energy Reconstruction: Summing 4-clock Volume Reverse Ptolemy over spatial triads or 18-arm cuboctahedron spherical 3-designs cancels all 10 Weyl components identically (0/1 leakage). Using 10 Pythagorean-boosted triads and 10 directional arms yields universal closed-form inversion of all 20 independent 4D Riemann components (10 Einstein stress-energy T ab + 10 Weyl E ij , B ij ), with exact rational SDP normal-matrix coercivity bounds &lambda; min (M Ric T M Ric ) &ge; 1/18 and &lambda; min (M 20 T M 20 ) &ge; 1/60. 100% Coordinate-Free Boosted-Monopole NEC, Energy/Pressure, &amp; Poynting Flux Laws: Exact inversion of 8&pi;&rho;, 8&pi;p, R, the Null Energy Condition 8&pi;(&rho;+p) (identically zero on dS 4 ), and electromagnetic Poynting flux 8&pi;T 0k (zero gravitomagnetic mixing), verified at 4.8&sigma;&ndash;12.2&si",
+  "doi": "10.5281/zenodo.25442090",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Paired 73 and 140 GHz Channel Snapshots and Uplink SINR for Cell-Free MIMO with a UAV-Mounted RIS",
+  "url": "https://zenodo.org/records/25414540",
+  "published": "2026-12-20",
+  "authors": [
+   "Achiaa, Akua",
+   "Agyemang, Justice Owusu",
+   "Gadze, James Dzisi"
+  ],
+  "summary": "This dataset pairs simulated radio channels at 73 GHz and 140 GHz for a cell-free multiple-input multiple-output (MIMO) network. An unmanned aerial vehicle (UAV) carries a 256 &times; 256-cell reconfigurable intelligent surface (RIS). Each of 300 scenes contains 16 access points and 40 users. Matching each access point&ndash;user link across the two frequencies gives 192,000 link pairs for comparing delay spread, angular spread and received power. Each scene and frequency has one HDF5 channel snapshot and one companion JSON cluster record. The snapshots cover two instants in frame 0, at 0 and 40.96 &micro;s. The 150-frame trajectory describes geometry only. For scenes 0&ndash;269, the dataset also provides simulated uplink signal-to-interference-plus-noise ratios (SINRs) for 10,800 user observations per band. The receiver benchmark covers eight receiver configurations, four or sixteen elements per access point, and 16 pilot-noise draws, with and without the RIS branch. It uses the true simulated channels to evaluate SINR at the carrier tone at 40.96 &micro;s, including when the combining vectors are based on estimated channels. At 140 GHz, the model extrapolates selected urban macr",
+  "doi": "10.5281/zenodo.25414540",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Paid First, Paid Least: Central-Bank Losses Outside the Euro Area",
+  "url": "https://zenodo.org/records/25441234",
+  "published": "2026-12-20",
+  "authors": [
+   "Filsecker, Thomas"
+  ],
+  "summary": "Between 2021 and 2025 the central banks of Czechia, Hungary, Poland and Sweden lost 1.4 to 7.3 percent of GDP, more than any large euro-area central bank, and none of their treasuries was paid for 2022&ndash;25. Two things decide what follows. A statutory clause sets the wait: for uncovered losses of 2.5 to 4 percent of GDP, the profit a treasury must wait for ranges from zero in Poland to about 4 percent of GDP in Czechia and Hungary. Hence the paradox: the Polish treasury is paid first because its central bank&rsquo;s statute keeps least of each profit to repay losses. The interest margin on sterilisation sets the size: at euro-area rates and with unchanged balance sheets, Czech and Hungarian results would have been close to balance, while pooling of monetary income would have changed little. The Treaty&rsquo;s benchmark of financial independence fixes an order but no clock, and cannot tell these rules apart. JEL codes: E58, E63, F31, F45, H27 Version 0.2 is a condensed and corrected revision of version 0.1.1. Pooled monetary income is now measured from the national central banks' audited accounts, which roughly halves the cost of pooling; net interest income is reported beside g",
+  "doi": "10.5281/zenodo.25441234",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 37,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Scientific-code audit benchmark v0.6 (30 FLAWED/SOUND cases) and methodological note: graph-Laplacian descriptors vs. geometric baselines in proteins",
+  "url": "https://zenodo.org/records/25440805",
+  "published": "2026-12-20",
+  "authors": [
+   "Suarez Sarquez, Juan Camilo"
+  ],
+  "summary": "Two frozen, independently audited deliverables. 1. Scientific-code audit benchmark v0.6. 30 anonymized raw Python snippets (15 FLAWED + 15 SOUND) with ground-truth labels, expected audit findings and provenance, plus a frozen isolated evaluation (one case per archived session) of one model: 28/30 = 93.33% balanced accuracy (TP 14, TN 14, FP 1 on SND-08, FN 1 on FLAW-01). 2. Biophysics methodological note (negative result). Across 11 public RCSB PDB entries clustered into 8 sequence-independent protein families (FireProtDB; 514 unique residue positions, 2,151 unique mutations), symmetric-normalized and combinatorial graph-Laplacian descriptors do not outperform elementary geometric baselines (contact degree, distance to centroid, packing density) for static mutational sensitivity (|ddG|) or crystallographic C-alpha B-factors. Licensing: code PolyForm Noncommercial 1.0.0; benchmark data CC BY-NC 4.0; biophysics note CC BY-NC-ND 4.0. Non-commercial use with attribution is permitted; commercial use requires a separate written license.",
+  "doi": "10.5281/zenodo.25440805",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "KORPORATIV MA'LUMOTLAR TAHLILINI SIFAT, VAQT VA RESURS SARFI BO'YICHA BAHOLASH",
+  "url": "https://zenodo.org/records/25439847",
+  "published": "2026-12-20",
+  "authors": [
+   "Zaynidin Abduvaliyevich Karshiyev"
+  ],
+  "summary": "Korporativ monitoringda tahlil modelini tanlashga nosozliklarni aniqlash sifati, hisoblash vaqti va modelni joylashtirish hajmi birga ta'sir qiladi. Maqolada avval majburiy sifat va resurs shartlarini tekshiradigan, so'ng ruxsat etilgan variantlarni vaznli mezonlar orqali qiyoslaydigan baholash usuli berildi. Usul AI4I 2020 to'plamidagi 10 000 yozuv, jumladan, 339 ta nosozlik holatida tekshirildi. Besh model konfiguratsiyasi bir xil besh stratifikatsiyalangan bo'linishda baholandi. Qaror chegaralari validatsiyada tanlandi, prognoz sifati ajratilgan sinov qismida baholandi. Uchta fizik belgi qo'shilgan XGBoost konfiguratsiyasi sinovda 0,8539 median o'rtacha precision va 0,8125 median F1 qiymatini oldi. Sifat ustuvor profilda ushbu konfiguratsiya besh bo'linishning barchasida tanlandi. Model fayli 60 KiB bilan chegaralangan profilda logistik regressiya tanlandi. Qat'iy sifat va hajm shartlari birgalikda qo'yilganda ruxsat etilgan variant qolmadi. Ushbu natijalar tahliliy modelning sifati bilan tashkilotdagi ishlov samarasini o'z vazifasiga mos o'lchash kerakligini ko'rsatadi.",
+  "doi": "10.5281/zenodo.25439847",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Footprint-weighting gains in a maize GPP benchmark depend on tens of metres of footprint-to-grid alignment: code",
+  "url": "https://zenodo.org/records/25439167",
+  "published": "2026-12-20",
+  "authors": [
+   "Ko, Jonghan"
+  ],
+  "summary": "Code for the manuscript \"Footprint-weighting gains in a maize GPP benchmark depend on tens of metres of footprint-to-grid alignment\", submitted to Environmental Research Communications on 20 December 2026. The analysis compares equal weights, equal weights with a 10% cutoff and footprint-core weights for averaging 500 m MODIS reflectance as input to random-forest GPP models at seven maize site-seasons (1,079 site-days, US-Ne1, US-Ne3 and US-Ro1). Footprints were then moved relative to the MODIS grid by constant shifts of 25 to 100 m or by a new random offset for every 8-day image, and the models were refitted. The scripts reproduce the archived tables from stored scores, rebuild the inputs and refit the models. The data record of the same version ( 10.5281/zenodo.25439155 ) is needed. The submitted Tables S1, S2 and S9 report selected RMSE contrasts to eight decimal places. The archived supplementary CSV files use four. For sign counts, use the full-precision results in the data archive. In WP3b/run01/summary.csv, the 50 m per-axis scenario (scene_50) gives 30 of 60 draws with negative mean_CB for each reference. In the rounded S2 file, VUT configuration 40 appears as &minus;0.0000",
+  "doi": "10.5281/zenodo.25439167",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 8,
+   "license": "mit-license"
+  }
+ }
+]
