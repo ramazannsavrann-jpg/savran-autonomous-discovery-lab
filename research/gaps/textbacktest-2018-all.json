@@ -2,7 +2,7 @@
  "hypothesis": "H-future-technologies-002",
  "cutoff": 2018,
  "post_end": 2025,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "evidence_class": "B",
  "method": "H-C1 — metin düzeyi boşluğun geriye dönük testi (kesim ≤ 2018, ölçüm 2019–2025).\n\nSoru: 2026-12-01'de etiket boşluğunun (keywords.id) büyük ölçüde OpenAlex etiketleme yapaylığı olduğu görüldü ve\n`gaps.text_check` eklendi: A–C'nin başlık+özette birlikte geçme oranı, A'nın KARDEŞ kavramlarının (aynı baş isim,\nör. '… batteries') C ile birlikte geçme oranıyla karşılaştırılır. Bu \"kardeş tabanlı metin boşluğu\" geleceği\n(boşluğun kapanmasını / A–C'nin hızlı büyümesini) öngörüyor mu?\n\nYöntem (sızıntısız; adaylar ve ölçütler yalnız publication_year ≤ kesim verisiyle):\n  1. Aday havuzu: gaps.backtest_seed ile aynı iki adımlı yürüyüş (kesim öncesi etiket ağı), yol puanına göre ilk `pool`.\n  2. Kardeşler: kesim öncesi komşu adlarından gaps.siblings (A ile aynı baş isim); en büyük n_sib tanesi (metin),\n     Σn(S) ≥ MIN_SIB_TEXT değilse tohum dışlanır (küçük taban = gürültü; ilk denemede Mg–S 44 eser → oranlar 0).\n  3. Her C için (başlık+özet, kesim öncesi): co(A,C), co(S,C) → beklenen = n(A)·Σ_S co(S,C)/Σ_S n(S) (havuzlu),\n     metin oranı = (beklenen+1)/(co+1), Poisson p.\n  4. Gruplar: `gap` = beklenen ≥ 3 olanlardan metin oranı en büyük k; `matched` = her gap çiftine kesim öncesi\n     co(A,C) sayısı en yakın, metin oranı < 1,5 olan aday (aynı başlangıç sayısı, ama kardeşlere göre eksik değil:\n     ortalamaya dönüş etkisini ayırır); `random` = havuzdan rastgele k.\n  5. Sonuç: ln büyüme = ln((co_post+1)/n_post(A)) − ln((co_pre+1)/n_pre(A)) (A'nın payı içinde A–C payının değişimi).\n\nÖnceden kayıtlı ölçüt (research/hypotheses/future-technologies/H-future-technologies-002-*.yaml):\n  birincil = tohum düzeyinde işaret-çevirme permütasyon testi, ort(gap − matched) ln büyüme > 0, p < 0,01\n  → ancak o zaman metin boşlukları \"öngörü\" diye sunulabilir. Aksi halde araştırma sorusu (E) olarak kalırlar.",
  "seeds": [
@@ -1384,10 +1384,444 @@
      "cooperative learning"
     ]
    }
+  },
+  {
+   "seed": "solid-state batteries",
+   "a": {
+    "id": "solid-state-batteries",
+    "name": "solid-state batteries",
+    "n": 9001
+   },
+   "cutoff": 2018,
+   "post_end": 2025,
+   "n_text_pre": 2052,
+   "n_text_post": 10089,
+   "siblings": {
+    "lithium-ion batteries": 48975,
+    "lithium batteries": 12269
+   },
+   "pool": 16,
+   "rows": [
+    {
+     "c": "yttria-stabilized zirconia",
+     "path_score": 0.0288,
+     "co_pre": 2,
+     "co_post": 1,
+     "sib_rate": 0.000147,
+     "expected_pre": 0.3,
+     "text_ratio": 0.434,
+     "p_pre": 0.99635,
+     "log_growth": -1.9981
+    },
+    {
+     "c": "solid oxide fuel cells",
+     "path_score": 0.02847,
+     "co_pre": 21,
+     "co_post": 32,
+     "sib_rate": 0.001747,
+     "expected_pre": 3.59,
+     "text_ratio": 0.208,
+     "p_pre": 1.0,
+     "log_growth": -1.1872
+    },
+    {
+     "c": "oxygen ion conductivity",
+     "path_score": 0.01675,
+     "co_pre": 3,
+     "co_post": 0,
+     "sib_rate": 3.3e-05,
+     "expected_pre": 0.07,
+     "text_ratio": 0.267,
+     "p_pre": 1.0,
+     "log_growth": -2.9789
+    },
+    {
+     "c": "sol-gel synthesis",
+     "path_score": 0.01671,
+     "co_pre": 6,
+     "co_post": 13,
+     "sib_rate": 0.002253,
+     "expected_pre": 4.62,
+     "text_ratio": 0.803,
+     "p_pre": 0.81488,
+     "log_growth": -0.8995
+    },
+    {
+     "c": "solid solutions",
+     "path_score": 0.01387,
+     "co_pre": 39,
+     "co_post": 116,
+     "sib_rate": 0.009634,
+     "expected_pre": 19.77,
+     "text_ratio": 0.519,
+     "p_pre": 0.99996,
+     "log_growth": -0.5193
+    },
+    {
+     "c": "dye-sensitized solar cells",
+     "path_score": 0.01332,
+     "co_pre": 0,
+     "co_post": 1,
+     "sib_rate": 0.002433,
+     "expected_pre": 4.99,
+     "text_ratio": 5.992,
+     "p_pre": 0.00679,
+     "log_growth": -0.8995
+    },
+    {
+     "c": "ethylene carbonate",
+     "path_score": 0.01296,
+     "co_pre": 12,
+     "co_post": 40,
+     "sib_rate": 0.018549,
+     "expected_pre": 38.06,
+     "text_ratio": 3.005,
+     "p_pre": 0.0,
+     "log_growth": -0.444
+    },
+    {
+     "c": "oxygen ion conductors",
+     "path_score": 0.01188,
+     "co_pre": 1,
+     "co_post": 3,
+     "sib_rate": 3.3e-05,
+     "expected_pre": 0.07,
+     "text_ratio": 0.534,
+     "p_pre": 0.99785,
+     "log_growth": -0.8995
+    },
+    {
+     "c": "proton conductivity",
+     "path_score": 0.01172,
+     "co_pre": 3,
+     "co_post": 7,
+     "sib_rate": 0.000425,
+     "expected_pre": 0.87,
+     "text_ratio": 0.468,
+     "p_pre": 0.98792,
+     "log_growth": -0.8995
+    },
+    {
+     "c": "propylene carbonate",
+     "path_score": 0.0112,
+     "co_pre": 14,
+     "co_post": 33,
+     "sib_rate": 0.012524,
+     "expected_pre": 25.7,
+     "text_ratio": 1.78,
+     "p_pre": 0.00884,
+     "log_growth": -0.7743
+    },
+    {
+     "c": "oxygen vacancies",
+     "path_score": 0.01103,
+     "co_pre": 6,
+     "co_post": 64,
+     "sib_rate": 0.002482,
+     "expected_pre": 5.09,
+     "text_ratio": 0.87,
+     "p_pre": 0.74849,
+     "log_growth": 0.6358
+    },
+    {
+     "c": "proton conduction",
+     "path_score": 0.01034,
+     "co_pre": 2,
+     "co_post": 4,
+     "sib_rate": 0.000163,
+     "expected_pre": 0.34,
+     "text_ratio": 0.445,
+     "p_pre": 0.99511,
+     "log_growth": -1.0818
+    },
+    {
+     "c": "intermediate temperature solid oxide fuel cells",
+     "path_score": 0.00996,
+     "co_pre": 1,
+     "co_post": 1,
+     "sib_rate": 4.9e-05,
+     "expected_pre": 0.1,
+     "text_ratio": 0.55,
+     "p_pre": 0.99527,
+     "log_growth": -1.5926
+    },
+    {
+     "c": "gadolinium-doped ceria",
+     "path_score": 0.00984,
+     "co_pre": 0,
+     "co_post": 1,
+     "sib_rate": 1.6e-05,
+     "expected_pre": 0.03,
+     "text_ratio": 1.034,
+     "p_pre": 0.96705,
+     "log_growth": -0.8995
+    },
+    {
+     "c": "sintering temperature",
+     "path_score": 0.0092,
+     "co_pre": 23,
+     "co_post": 118,
+     "sib_rate": 0.002743,
+     "expected_pre": 5.63,
+     "text_ratio": 0.276,
+     "p_pre": 1.0,
+     "log_growth": 0.0084
+    },
+    {
+     "c": "specific capacitance",
+     "path_score": 0.00901,
+     "co_pre": 2,
+     "co_post": 12,
+     "sib_rate": 0.003804,
+     "expected_pre": 7.81,
+     "text_ratio": 2.936,
+     "p_pre": 0.01599,
+     "log_growth": -0.1263
+    }
+   ],
+   "groups": {
+    "gap": [
+     "dye-sensitized solar cells",
+     "ethylene carbonate",
+     "specific capacitance",
+     "propylene carbonate"
+    ],
+    "matched": [
+     "gadolinium-doped ceria",
+     "solid oxide fuel cells",
+     "proton conduction",
+     "sintering temperature"
+    ],
+    "random": [
+     "dye-sensitized solar cells",
+     "solid solutions",
+     "propylene carbonate",
+     "ethylene carbonate",
+     "sintering temperature"
+    ]
+   }
+  },
+  {
+   "seed": "post-quantum cryptography",
+   "a": {
+    "id": "post-quantum-cryptography",
+    "name": "post-quantum cryptography",
+    "n": 21734
+   },
+   "cutoff": 2018,
+   "post_end": 2025,
+   "n_text_pre": 372,
+   "n_text_post": 4496,
+   "siblings": {
+    "public-key cryptography": 4894,
+    "elliptic curve cryptography": 4116
+   },
+   "pool": 16,
+   "rows": [
+    {
+     "c": "digital certificates",
+     "path_score": 0.01203,
+     "co_pre": 1,
+     "co_post": 15,
+     "sib_rate": 0.009656,
+     "expected_pre": 3.59,
+     "text_ratio": 2.296,
+     "p_pre": 0.12648,
+     "log_growth": -0.4126
+    },
+    {
+     "c": "RSA algorithm",
+     "path_score": 0.01136,
+     "co_pre": 0,
+     "co_post": 26,
+     "sib_rate": 0.024861,
+     "expected_pre": 9.25,
+     "text_ratio": 10.248,
+     "p_pre": 0.0001,
+     "log_growth": 0.8038
+    },
+    {
+     "c": "data integrity",
+     "path_score": 0.01075,
+     "co_pre": 1,
+     "co_post": 126,
+     "sib_rate": 0.016204,
+     "expected_pre": 6.03,
+     "text_ratio": 3.514,
+     "p_pre": 0.01694,
+     "log_growth": 1.659
+    },
+    {
+     "c": "non-repudiation",
+     "path_score": 0.01061,
+     "co_pre": 0,
+     "co_post": 30,
+     "sib_rate": 0.022198,
+     "expected_pre": 8.26,
+     "text_ratio": 9.257,
+     "p_pre": 0.00026,
+     "log_growth": 0.9419
+    },
+    {
+     "c": "mutual authentication",
+     "path_score": 0.00958,
+     "co_pre": 0,
+     "co_post": 33,
+     "sib_rate": 0.034961,
+     "expected_pre": 13.01,
+     "text_ratio": 14.006,
+     "p_pre": 0.0,
+     "log_growth": 1.0343
+    },
+    {
+     "c": "public-key cryptanalysis",
+     "path_score": 0.00939,
+     "co_pre": 0,
+     "co_post": 0,
+     "sib_rate": 0.0,
+     "expected_pre": 0.0,
+     "text_ratio": 1.0,
+     "p_pre": 1.0,
+     "log_growth": -2.492
+    },
+    {
+     "c": "modular exponentiation",
+     "path_score": 0.00939,
+     "co_pre": 1,
+     "co_post": 6,
+     "sib_rate": 0.013762,
+     "expected_pre": 5.12,
+     "text_ratio": 3.06,
+     "p_pre": 0.03658,
+     "log_growth": -1.2393
+    },
+    {
+     "c": "access control",
+     "path_score": 0.00896,
+     "co_pre": 3,
+     "co_post": 83,
+     "sib_rate": 0.027303,
+     "expected_pre": 10.16,
+     "text_ratio": 2.789,
+     "p_pre": 0.00921,
+     "log_growth": 0.5525
+    },
+    {
+     "c": "e-commerce",
+     "path_score": 0.0077,
+     "co_pre": 1,
+     "co_post": 21,
+     "sib_rate": 0.015205,
+     "expected_pre": 5.66,
+     "text_ratio": 3.328,
+     "p_pre": 0.02326,
+     "log_growth": -0.0942
+    },
+    {
+     "c": "confidentiality",
+     "path_score": 0.00704,
+     "co_pre": 11,
+     "co_post": 407,
+     "sib_rate": 0.077469,
+     "expected_pre": 28.82,
+     "text_ratio": 2.485,
+     "p_pre": 0.00014,
+     "log_growth": 1.0343
+    },
+    {
+     "c": "data security",
+     "path_score": 0.00695,
+     "co_pre": 2,
+     "co_post": 167,
+     "sib_rate": 0.022752,
+     "expected_pre": 8.46,
+     "text_ratio": 3.155,
+     "p_pre": 0.00955,
+     "log_growth": 1.5333
+    },
+    {
+     "c": "structural attacks",
+     "path_score": 0.00695,
+     "co_pre": 3,
+     "co_post": 8,
+     "sib_rate": 0.000555,
+     "expected_pre": 0.21,
+     "text_ratio": 0.302,
+     "p_pre": 0.99994,
+     "log_growth": -1.6811
+    },
+    {
+     "c": "chosen-plaintext attack",
+     "path_score": 0.00692,
+     "co_pre": 1,
+     "co_post": 13,
+     "sib_rate": 0.002109,
+     "expected_pre": 0.78,
+     "text_ratio": 0.892,
+     "p_pre": 0.81437,
+     "log_growth": -0.5461
+    },
+    {
+     "c": "chosen-ciphertext security",
+     "path_score": 0.0066,
+     "co_pre": 1,
+     "co_post": 0,
+     "sib_rate": 0.000999,
+     "expected_pre": 0.37,
+     "text_ratio": 0.686,
+     "p_pre": 0.9459,
+     "log_growth": -3.1852
+    },
+    {
+     "c": "modular arithmetic",
+     "path_score": 0.00639,
+     "co_pre": 1,
+     "co_post": 44,
+     "sib_rate": 0.014206,
+     "expected_pre": 5.28,
+     "text_ratio": 3.142,
+     "p_pre": 0.03185,
+     "log_growth": 0.6215
+    },
+    {
+     "c": "algebraic cryptanalysis",
+     "path_score": 0.00634,
+     "co_pre": 0,
+     "co_post": 5,
+     "sib_rate": 0.0,
+     "expected_pre": 0.0,
+     "text_ratio": 1.0,
+     "p_pre": 1.0,
+     "log_growth": -0.7003
+    }
+   ],
+   "groups": {
+    "gap": [
+     "mutual authentication",
+     "RSA algorithm",
+     "non-repudiation",
+     "data integrity",
+     "e-commerce"
+    ],
+    "matched": [
+     "public-key cryptanalysis",
+     "algebraic cryptanalysis",
+     "chosen-plaintext attack",
+     "chosen-ciphertext security",
+     "structural attacks"
+    ],
+    "random": [
+     "RSA algorithm",
+     "mutual authentication",
+     "modular exponentiation",
+     "access control",
+     "data integrity"
+    ]
+   }
   }
  ],
  "summary": {
-  "seeds_used": 6,
+  "seeds_used": 8,
   "_excluded": [
    "CRISPR: kardeş tabanı küçük (Σn = 0 < 1000)",
    "federated learning: kesimde metin eseri az (114 < 300)",
@@ -1397,36 +1831,36 @@
    "topological insulators: kardeş tabanı küçük (Σn = 401 < 1000)"
   ],
   "gap": {
-   "pairs": 18,
-   "mean_log_growth": 0.1848
+   "pairs": 27,
+   "mean_log_growth": 0.201
   },
   "matched": {
-   "pairs": 18,
-   "mean_log_growth": -0.1653
+   "pairs": 27,
+   "mean_log_growth": -0.546
   },
   "random": {
-   "pairs": 30,
-   "mean_log_growth": -0.0107
+   "pairs": 40,
+   "mean_log_growth": -0.0035
   },
   "primary": {
    "test": "tohum düzeyi işaret-çevirme, ort(gap − matched) ln büyüme > 0",
-   "n_seeds": 6,
-   "mean_diff": 0.3776,
-   "p": 0.2031,
+   "n_seeds": 8,
+   "mean_diff": 0.6356,
+   "p": 0.0938,
    "threshold": 0.01
   },
   "secondary": {
    "pair_level_vs_matched": {
-    "n": 18,
-    "p": 0.1303
+    "n": 27,
+    "p": 0.0068
    },
    "seed_level_vs_random": {
-    "n": 6,
-    "p": 0.1719,
-    "mean_diff": 0.4244
+    "n": 8,
+    "p": 0.125,
+    "mean_diff": 0.3522
    }
   },
-  "spearman_mean": 0.233,
-  "verdict": "yetersiz veri (6 tohum < 8): karar verilmez"
+  "spearman_mean": 0.333,
+  "verdict": "zayıf sinyal (0,01 ≤ p < 0,1): öngörü denmez (B)"
  }
 }
