@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-21",
  "source": "Erdős problem database (github.com/teorth/erdosproblems, Apache-2.0); erdosproblems.com",
  "source_url": "https://raw.githubusercontent.com/teorth/erdosproblems/main/data/problems.yaml",
  "evidence_class": "E",
@@ -312,6 +312,22 @@
    "attack_score": 2.0
   },
   {
+   "number": "712",
+   "url": "https://www.erdosproblems.com/712",
+   "prize_usd": 500,
+   "status": "open",
+   "tags": [
+    "graph theory",
+    "turan number",
+    "hypergraphs"
+   ],
+   "oeis": [
+    "A403844"
+   ],
+   "forum_posts": 0,
+   "attack_score": 2.0
+  },
+  {
    "number": "101",
    "url": "https://www.erdosproblems.com/101",
    "prize_usd": 100,
@@ -329,7 +345,7 @@
    "number": "588",
    "url": "https://www.erdosproblems.com/588",
    "prize_usd": 100,
-   "status": "open",
+   "status": "open (Lean)",
    "tags": [
     "geometry"
    ],
@@ -503,20 +519,6 @@
    "attack_score": 1.5
   },
   {
-   "number": "712",
-   "url": "https://www.erdosproblems.com/712",
-   "prize_usd": 500,
-   "status": "open",
-   "tags": [
-    "graph theory",
-    "turan number",
-    "hypergraphs"
-   ],
-   "oeis": [],
-   "forum_posts": 0,
-   "attack_score": 1.5
-  },
-  {
    "number": "99",
    "url": "https://www.erdosproblems.com/99",
    "prize_usd": 100,
@@ -679,7 +681,7 @@
    "number": "132",
    "url": "https://www.erdosproblems.com/132",
    "prize_usd": 100,
-   "status": "open",
+   "status": "open (Lean)",
    "tags": [
     "distances"
    ],
