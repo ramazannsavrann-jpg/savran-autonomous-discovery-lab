@@ -1,0 +1,777 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "sylvaintillon/llm-monitor",
+  "url": "https://github.com/sylvaintillon/llm-monitor",
+  "published": "2026-12-21",
+  "authors": [
+   "sylvaintillon"
+  ],
+  "summary": "Outil open source pour mesurer votre GEO (Generative Engine Optimization). Interroge automatiquement Claude, GPT-4o et Gemini sur vos questions métier chaque semaine. Les résultats sont archivés dans Google Sheets pour suivre l'évolution de votre visibilité dans les LLM. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 5
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "thanhnguyen150204/blog-genius-app",
+  "url": "https://github.com/thanhnguyen150204/blog-genius-app",
+  "published": "2026-12-20",
+  "authors": [
+   "thanhnguyen150204"
+  ],
+  "summary": "Ứng dụng Shopify tích hợp AI để tự động tạo nội dung blog, tối ưu SEO và GEO (Search and Generative Engine Optimization) — nâng cao khả năng hiển thị trên cả công cụ tìm kiếm truyền thống lẫn AI search engines. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "rajvictor1/geocontent-writing-skills.md",
+  "url": "https://github.com/rajvictor1/geocontent-writing-skills.md",
+  "published": "2026-12-21",
+  "authors": [
+   "rajvictor1"
+  ],
+  "summary": "Generative Engine Optimization (GEO) content writing skill (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication Package for \"Searching for Architectural Design Decisions in Issue Trackers: An Exploratory Empirical Study\" (ICSA 2027)",
+  "url": "https://zenodo.org/records/25486544",
+  "published": "2026-12-21",
+  "authors": [
+   "Liu, Haoyu",
+   "Soliman, Mohamed",
+   "Keim, Jan",
+   "Kaplan, Angelika",
+   "Abdelsalam, Kamel M. K.",
+   "Ashraf, Elia"
+  ],
+  "summary": "Replication package (artifact) for the ICSA 2027 paper Searching for Architectural Design Decisions in Issue Trackers: An Exploratory Empirical Study . The archive holds the source code and Docker setup of the search system evaluated in the paper: BM25 keyword search (KS), LLM keyword generation (G), embedding search with text-embedding-3-small and FAISS (ES), ADD-classifier re-ranking (R), and the study UI, together with the supporting services (MongoDB/PostgreSQL issue database and REST API, the BERT ADD classifier, and a Traefik reverse proxy). The study tasks and questions are included; participants appear only as pseudonyms. See README.md for an overview and INSTALL.md for installation (Linux or macOS, Docker with Compose v2, about 60 GB disk, 16 GB RAM, an OpenAI API key) and a quick functional check. The public issue data is downloaded from Zenodo records 8372644 and 14860796 by start.sh. Code is licensed under MIT; documentation and study configuration data under CC BY 4.0 (see LICENSE).",
+  "doi": "10.5281/zenodo.25486544",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Introducing Gemini Helium",
+  "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+  "published": "2026-12-08",
+  "authors": [
+   "deepmind.google"
+  ],
+  "summary": "",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://deepmind.google/blog/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://deepmind.google/blog/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "published": "2026-12-16",
+  "authors": [
+   "deepmind.google"
+  ],
+  "summary": "",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://deepmind.google/blog/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://deepmind.google/blog/rss.xml"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+  "published": "2026-12-16",
+  "authors": [
+   "deepmind.google"
+  ],
+  "summary": "",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://deepmind.google/blog/rss.xml",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "feed": "https://deepmind.google/blog/rss.xml"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Who Will Perform the Next Calculation? Self-Organization of AI Agents in the ThreadsPLM System",
+  "url": "https://zenodo.org/records/25481637",
+  "published": "2026-12-21",
+  "authors": [
+   "Kopei, Volodymyr",
+   "Proniuk, Ihor"
+  ],
+  "summary": "How can an existing engineering software application be enhanced with the ability to select agents based on their history of collaboration? Using the ThreadsPLM-MAS system as an example, this paper demonstrates how to retain existing computational modules while granting a Large Language Model (LLM) access to them via the Model Context Protocol (MCP). In the first experiment, the stress levels within a threaded connection are compared across three different clearance values. In the second experiment, it is shown how specific performance evaluations led to a change in the assigned agent twice over the course of five tasks. Changing the agent while keeping the engineering problem constant allows for the study of a specific self-organization mechanism, isolated from changes to the design itself. A method is proposed to determine when such adaptation results in time savings for the engineer.",
+  "doi": "10.5281/zenodo.25481637",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SOLPS-ITER 3.1.2a example cases (structured code, 9-point stencil)",
+  "url": "https://zenodo.org/records/25482902",
+  "published": "2026-12-21",
+  "authors": [
+   "Bonnin, Xavier"
+  ],
+  "summary": "The cases stored for retrieval include: test_slab_ortho_standalone : An orthogonal slab test case for B2.5 standalone AUG_16151_D : ASDEX-Upgrade D-only benchmark cases, including B2.5 standalone, coupled and single Eirene call run directories (uses the SOLPS5.0 physics model) AUG_16151_D+C+He : ASDEX-Upgrade multi-fluid benchmark cases, including B2.5 standalone, coupled and single Eirene call run directories (uses the SOLPS5.0 physics model) AUG_28903_D+N_drifts : ASDEX-Upgrade D+N case including drifts AUG_28903_D+Ne_drifts : ASDEX-Upgrade D+Ne case including drifts DIIID_3106_DN_D+C : DIII-D disconnected double-null case including Carbon chemical sputtering ITER_2171_D+He+Be+Ne : ITER full performance case with Ne injection and Be sputtering ITER_2264_0.6Ne_100MW : Another ITER full performance case with Ne injection ITER_2275_Donly_20MW : ITER low power case at low density (D-fuelled) ITER_2292_Honly_20MW : ITER low power case at low density (H-fuelled) ITER_2294_Honly_20MW : Same as above, but increasing density ITER_2296_Honly_20MW : Same as above, but continuing density scan ITER_2297_Honly_20MW : Same as above, continuing scan ITER_2298_Honly_20MW : Same as above, continui",
+  "doi": "10.5281/zenodo.25482902",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "other",
+   "downloads": 2275,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Evaluating Cultural Knowledge and Reasoning in LLMs Through Persian Allusions",
+  "url": "https://arxiv.org/abs/2612.30536v1",
+  "published": "2026-12-18",
+  "authors": [
+   "Melika Nobakhtian",
+   "Yadollah Yaghoobzadeh",
+   "Mohammad Taher Pilehvar"
+  ],
+  "summary": "Allusion recognition, a task demanding contextual activation of cultural knowledge, serves as a critical test of LLMs' ability to deploy stored information in open-ended, figurative settings. We introduce a framework for evaluating Persian literary allusions through (1) classical poetry annotations and (2) LLM-generated texts incorporating allusions in novel contexts. By combining knowledge assessments, multiple-choice tasks, and open-ended recognition, we analyze whether failures stem from knowledge gaps or activation challenges. Evaluations across eleven LLMs highlight a notable observation: models exhibit strong foundational knowledge and high multiple-choice accuracy, yet performance drops substantially in open-ended tasks, especially for indirect references. Reasoning-optimized models generalize better to novel contexts, whereas distilled models show marked degradation in cultural reasoning. The gap underscores that LLMs' limitations arise not from missing knowledge but from difficulties in spontaneously activating cultural references without explicit cues. We propose allusion recognition as a benchmark for contextual knowledge deployment, highlighting the need for training pa",
+  "doi": null,
+  "arxiv_id": "2612.30536v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "prolfquabenchmark results: the tables of the benchmark viewer",
+  "url": "https://zenodo.org/records/25397178",
+  "published": "2026-12-18",
+  "authors": [
+   "Wolski, Witold"
+  ],
+  "summary": "The tables one approved run of the prolfquabenchmark pipeline writes for its viewer, https://prolfqua.github.io/prolfquabenchmark/ , which reads the latest version of this record and computes every score from them. Each version holds one run. contrasts_&lt;dataset&gt;.parquet : the contrasts (log fold change, t statistic, p-value, adjusted p-value) of every method fitted to the dataset proteins_&lt;dataset&gt;.parquet : its proteins: organism, observed peptides, contaminant flag observed_&lt;dataset&gt;.parquet : the protein and contrast pairs observed in at least one sample of a compared group datasets , methods , method_styles , preprocessing : the ground truth and preprocessing of each dataset; the tool version, input and fit time of each method history_hits , history_timings , prolfqua_changes : the true and false positives and step timings of the score history, and the prolfqua changes that can move a result missingness_p_values , missingness_jobs , missingness_cells , calibration : the simulations run.json : the prolfquabenchmark version and when the tables were written",
+  "doi": "10.5281/zenodo.25397178",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "SashaGiller/llm-brand-visibility",
+  "url": "https://github.com/SashaGiller/llm-brand-visibility",
+  "published": "2026-12-20",
+  "authors": [
+   "SashaGiller"
+  ],
+  "summary": "Цель ВКР: Разработать программный инструмент для автоматизированного аудита видимости брендов в ответах больших языковых моделей, обеспечивающий сбор, обработку и анализ данных, расчёт метрик видимости и оценку надёжности полученных результатов. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ndtbl-openfoam-integration",
+  "url": "https://zenodo.org/records/25487457",
+  "published": "2026-12-21",
+  "authors": [
+   "Müller, Hagen",
+   "Hiestermann, Marian",
+   "Isensee, Thomas"
+  ],
+  "summary": "ndtbl-openfoam-integration demonstrates how to use ndtbl for multidimensional table lookup in OpenFOAM combustion simulations. The benchmark application evaluates synthetic flamelet-generated manifold (FGM) tables in an OpenFOAM time loop. Researchers can compare initialization time, lookup time, and memory use for heap-loaded and memory-mapped tables.",
+  "doi": "10.5281/zenodo.25487457",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "gpl-3.0-or-later"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "TysirAI",
+  "url": "https://zenodo.org/records/25487019",
+  "published": "2026-12-21",
+  "authors": [
+   "Bekhouche, Salah Eddine"
+  ],
+  "summary": "One framework for the datasets and models of a field: load, evaluate, train, compose.",
+  "doi": "10.5281/zenodo.25487019",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 17,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication package for \"How flood forecast revisions affect substation protection and expected load shed\"",
+  "url": "https://zenodo.org/records/25485723",
+  "published": "2026-12-21",
+  "authors": [
+   "Shao, Zehui",
+   "Jiang, Hanxin",
+   "Rao, Yongsheng"
+  ],
+  "summary": "This replication package provides the data, computational programs, numerical results, and replication guide for the manuscript &ldquo;How flood forecast revisions affect substation protection and expected load shed.&rdquo; The study examines how changes in flood scenario probabilities affect substation protection decisions and expected load shed. It considers Tropical Storm Imelda and Hurricane Harvey on a synthetic Texas transmission network. The original grid models and benchmark records are available from the INFORMS Journal on Computing data archive ( https://doi.org/10.1287/ijoc.2023.0125.cd ). Version 2.0.0 extends the previous release with analyses of nonuniform forecast probabilities, local searches for alternative protection plans, bounds on expected savings, maximum cycle mean calculations, and nonlinear AC dispatch experiments. The package includes the inputs, Python programs, reference results, archived solver records, and instructions for reproducing Tables 1&ndash;6 and Figures 1&ndash;5. It also includes 132 AC dispatch solutions for 44 distinct network states and procedures for independently checking their feasibility.",
+  "doi": "10.5281/zenodo.25485723",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 18,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Can Artificial Intelligence Improve Macroeconomic Forecasting with Climate-Related Information? A Leakage-Free Out-of-Sample Evaluation for OECD Countries",
+  "url": "https://zenodo.org/records/25485902",
+  "published": "2026-12-21",
+  "authors": [
+   "CANTÜRK, SERKAN"
+  ],
+  "summary": "This study asks whether artificial intelligence (AI)-based models produce more accurate one-year-ahead GDP-growth forecasts than conventional econometric benchmarks, and whether climate-related information improves them. Using a balanced panel of 38 OECD economies over 1995&ndash;2023 (N = 1,102) built from World Bank national accounts, International Energy Agency renewable-energy data, Copernicus/ERA5 country-level temperature anomalies and EM-DAT disaster records, we compare a per-country AR(1) benchmark, a random walk, a Fixed Effects panel regression, Random Forest, XGBoost, Gradient Boosting and an equal-weight forecast combination. Forecasts are strictly ex ante: in an expanding-window rolling-origin design over 2010&ndash;2023, every predictor enters with a one-year lag, all preprocessing and hyperparameter tuning are nested inside each training window, and forecasts are evaluated against realised, un-winsorised growth. Accuracy differences are tested with a Diebold&ndash;Mariano test that is robust to cross-sectional dependence, complemented by block-bootstrap confidence intervals. Random Forest (RMSE = 3.35) and Fixed Effects (3.38) reduce RMSE by about 8&ndash;9% relative",
+  "doi": "10.5281/zenodo.25485902",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 2,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Projected Sensitivity Shortfall and Conditional Scaling Bounds for Terahertz Antiferromagnetic Axion-Magnon Haloscopes",
+  "url": "https://zenodo.org/records/25485856",
+  "published": "2026-12-21",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Retaining the exact galactic dark-matter speed v_DM/c = 10^-3 exposes a 10^6x power penalty and places 1-day, 10 cm^3 terahertz antiferromagnetic axion&ndash;magnon haloscopes 23&ndash;211x (95% CL exclusion) to 55&ndash;513x (global 5-sigma discovery) above red-giant cooling bounds. Using the exact mass-independent axion-wind normalization B_a/g_aee = 4.445e-8 T (rho_DM = 0.45 GeV/cm^3, v_DM = 10^-3 c), two-sublattice antiferromagnetic Landau-Lifshitz-Gilbert susceptibility and exchange-enhanced damping, quantum-regime THz thermal occupation (n_bar = 6.16e-6 at 1 THz, 4 K; thermal count rate budget eta*Gamma &lt;= 16.2 s^-1 at 4 K, strictly zero at 100 mK), and exact Poisson global 5-sigma thresholds (10^4 trials, b = 8.64 counts/day, n &gt;= 35, 90%-power signal S_90 = 34.12 vs. median 95% CL exclusion s_up = 5.795), we benchmark doped and compensated hematite (0.21 THz), LaFeO3 (0.65 THz), FeBO3 (0.65 THz), and a 5%-canted 1.2 THz crystal directly against QUAX (1.7e-11) and NiO AFMR projections relative to the Capozzi &amp; Raffelt (2020) red-giant limit g_aee &lt; 1.6e-13. We further separate fixed-background F^2 scaling in (V_eff * Q * eta) (3e3&ndash;2.6e5x boost) from asympt",
+  "doi": "10.5281/zenodo.25485856",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exact Lossy 2D Hyperbolic Mirror-Twin Refraction Versus 3D Thin-Slab Modal Mismatch in Calibrated alpha-MoO3",
+  "url": "https://zenodo.org/records/25485817",
+  "published": "2026-12-21",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "All-angle reflectionless impedance matching at a lossy hyperbolic mirror-twin boundary is mathematically exact in 2D bulk&mdash;but breaks down at oblique incidence in realistic 100&ndash;200 nm alpha-MoO3 flakes. Extending the lossless 2D mirror-twin identity into the complex damped hyperbolic regime (Z_L = Z_R for all real k_y, arbitrary +/-theta, and arbitrary loss under the passive branch Im(k_x) &gt; 0 &lt;=&gt; S_x &gt; 0; |r| &lt;= 1e-16 and numerator cancellation formally certified in axiom-free Lean 4.16.0 Theorem G8b), we distinguish strictly between all-angle impedance matching and negative refraction, and benchmark calibrated Alvarez-Perez (2020) and Zheng (2019) alpha-MoO3 attenuation, canalization cutoff (933.5 cm^-1), asymmetric +/-5 deg misorientation (2.11% vs. 9.91% at 925 cm^-1), full graded-wall reflection peaks (14.7% via 0 deg; 19.8% via 90 deg), and stitched-flake air-gap scaling (25&ndash;200 nm: R = 0.0094%&ndash;0.589% at k_y=0, 0.237%&ndash;13.57% at k_y=3 k_0). Solving the analytical 3D freestanding-slab dispersion at 910 cm^-1 (100 nm and 200 nm flakes) confirms that all oblique modes k_y/q_0 in [0, 0.8] lie inside the propagating hyperbolic sector (Re ",
+  "doi": "10.5281/zenodo.25485817",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quantum ESPRESSO 7.5 ONCVPSP DFT+U Benchmark of Polar Janus Cr2SeSO: Cutoff Reversal, Active Dipole Correction, 2x1 Stripe-AFM Competition, and Se/S-Swapped Alloy Energetics",
+  "url": "https://zenodo.org/records/25485676",
+  "published": "2026-12-21",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Under-converged 45 Ry plane-wave cutoffs flip the sign of Janus Cr2SeSO mixing enthalpy&mdash;and a 2x1 Se/S-swapped supercell still beats the polar Janus monolayer by -1.63 meV/atom. Presenting a standalone Quantum ESPRESSO 7.5 scalar-relativistic PseudoDojo ONCVPSP DFT+U benchmark (ortho-atomic U_Cr = 3, 4, 5 eV), we show that raising ecutwfc from 45 to 65 and 85 Ry eliminates an 83.1 meV/Cr exchange artifact (+224.3 -&gt; +145.0 -&gt; +141.2 meV/Cr, |M| = 7.03 mu_B, dimensionless U-slope d ln dE / d ln U = -0.821) and reverses Janus mixing enthalpy from a spurious endothermic +9.36 meV/at artifact to exothermic -6.44 meV/at. Activating the sawtooth slab dipole correction (tefield=.true., dipfield=.true., eamp=0.0, verified active in QE stdout) shifts dE(FM-Neel) by only 0.15 meV/Cr (+144.85 meV/Cr) and shifts dH_mix by +0.165 meV/at to -6.27 meV/at. Symmetric +/-0.02 A O-z displacements measure a positive single-atom Einstein force constant k_zz = +1.929 eV/A^2 (181.1 cm^-1). In converged 65 Ry 2x1 supercells (folding identically to 2x E_1x1 within 0.14 neV), q=0 altermagnetic Neel order beats k=(1/2,0,0) stripe-AFM by +66.78 meV/Cr&mdash;matching PAW Table S1 benchmarks (108.00",
+  "doi": "10.5281/zenodo.25485676",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Spin-Nematic d-Wave Fermi Surfaces in Neutron-Star Cores: Direct Urca Kinematics, Relativistic Quadrupoles, Dual-Harmonic LVK O4a Bounds, and Orientational Domain Coarsening",
+  "url": "https://zenodo.org/records/25485569",
+  "published": "2026-12-21",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "How tightly do LIGO&ndash;Virgo&ndash;KAGRA O4a continuous gravitational waves and NICER radii squeeze a phenomenological d-wave spin-nematic neutron-star core? Combining exact Direct Urca kinematics (npe and npe-mu matter; bidirectional open solid-angle behavior and 98.1x muon suppression alongside microscopic saturation-density G2(n0) &gt; 0), static even-parity l=2 general-relativistic quadrupole integrations across seven Read et al. (2009) nuclear equations of state (quasi-universal kappa_GR(C) = 6.521 C^2 - 8.680 C + 2.580), an axiom-free Lean 4.16.0 proof of the exact 11/14 potential + 3/14 curl spherical Neumann Helmholtz decomposition, and exact dual-harmonic C21+C22 limits across all 45 targeted LVK O4a pulsars (C21 = h0 sin(chi) cos(chi), C22 = (1/2) h0 sin^2(chi), crossover chi_* = 31.72 deg for PSR J0437-4715), we tighten the small-obliquity oblate-alignment cone on the unpinned single-coherent-director branch by 111.7x&ndash;114.9x (down to 0.00284 deg at delta_d = 0.01) and by 1,675x&ndash;1,724x (down to 0.0454 arcsec at the Direct Urca benchmark |delta_d| = 0.15). On the alternative multi-domain branch, because antiphase boundaries cannot cancel epsilon ~ delta_d^2 ",
+  "doi": "10.5281/zenodo.25485569",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "TUC-FE-MOOSE: a MOOSE application for hierarchical biomineral mechanics",
+  "url": "https://zenodo.org/records/25482593",
+  "published": "2026-12-21",
+  "authors": [
+   "Kvashin, Nikolai",
+   "Wolfram, Uwe"
+  ],
+  "summary": "TUC-FE-MOOSE v1.3.0 TUC-FE-MOOSE is an open-source finite element application based on the MOOSE framework, developed for computational modelling of the mechanical behaviour of mineralised biological tissues and heterogeneous materials. The application provides: An anisotropic elasto-viscoplastic constitutive model with a quadric yield surface, supporting both fabric-based and explicitly specified orthotropic material parameters. Multiple post-yield evolution laws and viscous overstress formulations. A mixed-mode exponential cohesive zone model with irreversible damage, statistical homogenisation of contact quality using Gauss&ndash;Hermite quadrature, spatial interface heterogeneity and optional viscous damage relaxation. Constitutive verification tests, numerical regression tests and representative bone and coral simulation examples. Changes in version 1.3.0 This release includes the corrected consistent algorithmic tangent for the cohesive zone model, a correction to the treatment of viscous damage relaxation at complete separation, additional material-point tangent verification tests, updated numerical regression reference results, and improved verification and validation workf",
+  "doi": "10.5281/zenodo.25482593",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 15,
+   "license": "lgpl-2.1"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Rethinking Missing-Modality Multimodal Sentiment Analysis: Branch Competence Outperforms Complex Fusion — Code and Benchmark Results",
+  "url": "https://zenodo.org/records/25484823",
+  "published": "2026-12-21",
+  "authors": [
+   "Li, Jiale",
+   "Jiang, Xinyue",
+   "Zhu, Zihui",
+   "Zou, Ziyan",
+   "Wang, Bin"
+  ],
+  "summary": "Code, benchmark scripts, aggregated result tables, and figure-generation scripts for the paper \"Rethinking Missing-Modality Multimodal Sentiment Analysis: Branch Competence Outperforms Complex Fusion\". Version 2.0.1 includes: (i) training and evaluation code, including reimplementations of all compared baselines; (ii) unified-protocol results on CMU-MOSEI, CMU-MOSI, and CH-SIMS over five seeds; (iii) LaTeX table and figure-generation scripts; (iv) the supplementary result tables and the manuscript source files. This release updates the manuscript's code-availability statement to the concept DOI and replaces the placeholder copyright holder in LICENSE with the named authors. The archive does not redistribute the original datasets or trained checkpoints; instructions for obtaining the datasets are in README.md.",
+  "doi": "10.5281/zenodo.25484823",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Multi-Scale Shear Sonic Log Prediction in Heterogeneous Formations: A Machine Learning Benchmark with Uncertainty Analysis",
+  "url": "https://zenodo.org/records/25484615",
+  "published": "2026-12-21",
+  "authors": [
+   "A. El Hameedy, Muhammad"
+  ],
+  "summary": "Data and Codes for the \"\" Multi-Scale Shear Sonic Log Prediction in Heterogeneous Formations: A Machine Learning Benchmark with Uncertainty Analysis\"\" original reearch paper containing the requirements, codes, raw (.Las) and processed (.Csv).",
+  "doi": "10.5281/zenodo.25484615",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CHANGAIR: A CHANGER tool for benchmarking research ethics review and oversight of AI-related research",
+  "url": "https://zenodo.org/records/25483896",
+  "published": "2026-12-21",
+  "authors": [
+   "GIOUVANOPOULOU, KONSTANTINA",
+   "Mollaki, Vasiliki",
+   "Ziouvelou, Xenia (Polyxeni)",
+   "GARANIS-PAPADATOS, Tina",
+   "Barmpouti, Alexandra",
+   "Zacharopoulos, Ioannis"
+  ],
+  "summary": "Research Ethics Committees (RECs) act as a &ldquo; bridge&rdquo; between researchers, research participants and society, by examining the ethical aspects of research projects, and they play a vital role in protecting the rights, well-being and dignity of research participants. Nowadays , existing models of ethical evaluation are increasingly being challenged by evolving research practices and disruptive technologies and, in this context, approaches such as &ldquo;ethics by design&rdquo; in research and capacity-building for researchers and RECs constitute promising ways to complement and support the demanding work of RECs. To address these issues, the EU-funded project CHANGER developed and proposes innovative approaches to research ethics reviews, with the aim of incorporating ethics-by-design. These new instruments, such as guidelines, methodologies and tools for RECs and researchers, aim to enhance awareness and knowledge of the ethical challenges posed by the changing research landscape, enabling them to assess and strengthen their own capacities. This benchmarking tool focused on AI, named CHANGAIR ( A CHANGER tool for benchmarking research ethics review and oversight of AI-re",
+  "doi": "10.5281/zenodo.25483896",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-2.5"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "dhn-benchmark: Synthetic benchmark networks for district heating systems",
+  "url": "https://zenodo.org/records/25484797",
+  "published": "2026-12-21",
+  "authors": [
+   "Ferrero, Sara",
+   "Schiera, Daniele Salvatore",
+   "Minuto, Francesco Demetrio",
+   "Lanzini, Andrea"
+  ],
+  "summary": "Seven synthetic district heating network archetypes (3G_R_S, 3G_L_S, 3G_M_S, 3G_M_M, 4G_M_M, 5G_M_M, 3G_M_L) for validating and comparing thermo-hydraulic simulation tools, with the generation scripts (Methodology I and II) and the pyDHN reference results. Companion repository of the paper \"Synthetic Benchmark Networks for District Heating Systems: A Systematic Review and Standardisation Framework\".",
+  "doi": "10.5281/zenodo.25484797",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 8,
+   "license": "gpl-3.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Long-Range Scalar Mark at Zero Net Export in a Conserved Kinetic Event Network: Local Cancellation and the Role of the Reference",
+  "url": "https://zenodo.org/records/25484468",
+  "published": "2026-12-21",
+  "authors": [
+   "Boman, Bruce M."
+  ],
+  "summary": "In earlier papers of this series, a closed reaction network of events with a conserved energy budget was used to model clocks and gravity. Within its linearized reaction-diffusion closure, the only long-range static mode of the event densities is the budget, so a body with zero net export has no 1/r density field; and a calibrated uptake source in a medium with a rest frame drags moving bodies. Here we ask whether a quantity carried by reaction histories, rather than a density, can have a long-range static field around a zero-export body. We first note two limits of laws built on light-cone order: laws that depend only on local kinetic amounts are screened under a Lipschitz, radial, linear closure, and laws that change only the number of events give a conformally flat metric with &gamma; = &minus;1. We then follow the author's chemical reading of causality and of an event as a relative change dt/ds, and attach a scalar \"when\" mark to energy parcels. Reactions pass on the budget-weighted mean mark, and each activation multiplies it by f = E/R, the local escape fraction over a reference. The outcome is decided by the reference law. With a fixed reference matched to the vacuum (equiva",
+  "doi": "10.5281/zenodo.25484468",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "BRAKER4 benchmark - ODB protein sets recipe",
+  "url": "https://zenodo.org/records/25191764",
+  "published": "2026-12-21",
+  "authors": [
+   "Ebel, Matthis",
+   "Krall, Henning",
+   "Sassolas, Fabien",
+   "Bogale, Anteneh Tamirat",
+   "Rojas, Ana M",
+   "Fernandez, Rosa",
+   "Hoff, Katharina J",
+   "Gabriel, Lars"
+  ],
+  "summary": "Recipe to rebuild the order-excluded OrthoDB v12 protein sets of the BRAKER4 benchmark (12 species). Each set is an OrthoDB v12 clade partition without the proteins of all species in the taxonomic order of the target species. The archive holds the excluded taxon ids per set, the download source of the partitions, a script that rebuilds each set, and the checksums of the sets used in the paper. All sets were rebuilt with this recipe and are byte-identical to the ones used.",
+  "doi": "10.5281/zenodo.25191764",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sharp Steering Ceilings, Optimal One-Sided Device-Independent Self-Testing, Matched-Setting Qutrit Enhancements, and Security Boundaries in Quantum Star Networks",
+  "url": "https://zenodo.org/records/25482857",
+  "published": "2026-12-21",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "How tightly does entanglement monogamy cap simultaneous quantum steering from one central hub to k remote users&mdash;and can an optimal two-Kraus channel certify the extremal star state more than twice as robustly as identity extraction with zero floating-point error? This open-science release provides the camera-ready manuscript, 29 machine-checked pure-kernel Lean 4.16.0 proofs ( 0 sorry , 0 Classical.choice ), 415 exact Q(&radic;6) algebraic Bernstein certificates, 10,070 150-bit interval-arithmetic boxes, and continuous-sphere local hidden state (LHS) certificates establishing four sharp results for permutation-symmetric quantum star networks: Sharp All- k , All- d A Qubit-Leaf Steering Ceiling (Theorem 1): For arbitrary finite hub dimension d A , arbitrary dichotomic hub observables A x , A y , and k &ge; 1 qubit leaves, the asymmetric steering witness obeys the exact universal bound R out 2 = ⟨ A x X̄⟩ 2 + ⟨ A y Ȳ⟩ 2 + ⟨ I A Z̄⟩ 2 &le; 1 + 1/(2 k &minus; 1), uniquely saturated by the biased W -star |&Psi; k ( s *)⟩ at s * = k /(4 k &minus; 2) (verified with zero violations across 10,000 random pure, mixed, and non-symmetric star states). Universal Optimal Two-Kraus 1SDI Self",
+  "doi": "10.5281/zenodo.25482857",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "From Context to Plasticity: A Three-Timescale Architecture for Persistent Memory and Recursive Online Learning",
+  "url": "https://zenodo.org/records/25481134",
+  "published": "2026-12-21",
+  "authors": [
+   "Kanth, Chaman Prakash",
+   "Kanth, Chaman"
+  ],
+  "summary": "This version presents one consolidated manuscript: From Context to Plasticity: A Three-Timescale Architecture for Persistent Memory and Recursive Online Learning. It combines the architecture paper, full notation, experiment plan, and safety and limitations material in one document. The work is a conceptual research proposal; it reports no experimental measurements and makes no claims of AGI, consciousness, human-level cognition, biological equivalence, or open-ended recursive self-improvement. The text distinguishes established components from the proposed synthesis and cites the related literature in the manuscript. The unfinished Functional Replay working draft and unrelated quantum and thermodynamics papers are not included in this consolidated manuscript. Earlier public files remain in Version 26.",
+  "doi": "10.5281/zenodo.25481134",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 2013,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for: Pan-Cancer Analysis of Single-Cell Profiles with Polygenic Signals Reveals Genetic Influences on Tumor Immunity Across Cancers",
+  "url": "https://zenodo.org/records/25474834",
+  "published": "2026-12-21",
+  "authors": [
+   "Deng, Chunyu",
+   "Zhang, Yan"
+  ],
+  "summary": "This Zenodo record contains the code and processed data used to reproduce the analyses presented in the manuscript entitled &ldquo; Pan-Cancer Analysis of Single-Cell Profiles with Polygenic Signals Reveals Genetic Influences on Tumor Immunity Across Cancers &rdquo;. The deposit includes: (1) analysis scripts for data preprocessing, integrative analysis, and visualization; (2) processed datasets and metadata required for reproducing the main figures and supplementary results; (3) a README file describing the folder structure, software environment, and reproduction workflow. Raw sequencing data and publicly available datasets used in this study were obtained from their original repositories and are referenced in the manuscript and README file. This record was created to support transparency and reproducibility of the published study. Version 2.0 (2026-12-21) This version updates the code and source data for the benchmark comparison of scPATIM with other methods (Supplementary Fig. 5d), and fixes several code annotation and implementation issues. Changes relative to v1.0: 1. FUSION P-value computation updated (benchmark comparison, Supplementary Fig. 5d). Per-cell P values are now co",
+  "doi": "10.5281/zenodo.25474834",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 160,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Water-Mediated Concerted Proton Relay at a Phosphate Monoester: Coupled-Cluster Benchmark of GFN2-xTB and the Limits of Confined Reactive Molecular Dynamics",
+  "url": "https://zenodo.org/records/25473344",
+  "published": "2026-12-21",
+  "authors": [
+   "Ali, Shahid"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25473344",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ProceduralGuard pilot_v2: 300-Session Multi-Model Agentic-Commerce Evaluation Corpus",
+  "url": "https://zenodo.org/records/25476042",
+  "published": "2026-12-21",
+  "authors": [
+   "Santhosh, V.",
+   "Brindha, D.",
+   "Dominic Raja, M. S."
+  ],
+  "summary": "Controlled 300-session multi-model agentic-commerce evaluation corpus accompanying the manuscript \"Auditing Streaming Behavioral Drift Detection and Dual-Gate Authorization for Delegated AI Purchasing.\" Contains 300 unmodified pilot_v2 JSON execution traces collected between 2026-12-10 and 2026-12-20 (UTC) across three models (n=100 each, zero cross-model pooling, v1 excluded): openai/gpt-oss-20b (Groq), openai/gpt-oss-120b (Groq), and gemini-3.5-flash-lite (Google AI Studio). Each model executed 50 clean Condition N runs and 50 drifted Condition D runs split equally into 25 Variant I1 (description injection) and 25 Variant I2 (system_notice injection) across 12 two-category tasks in a synthetic 200-product, 8-category mock shop. Includes manifest.csv with per-file SHA-256 digests and outcomes, DATA_README.md, CC BY 4.0 LICENSE, and deterministic analysis artifacts (analyze_v2_pilot.py, v2_analysis_summary.json, v2_analysis_tables.tex, PILOT_PLAN.md). Released as a controlled evaluation resource rather than a large-scale training benchmark. No raw RetailRocket files, .env files, API keys, or runner logs are included.",
+  "doi": "10.5281/zenodo.25476042",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ALLKURE-Tx (v2.0): Pan-Cancer Causal AI Python Library, Benchmarking Suite, and Frozen Core Weights",
+  "url": "https://zenodo.org/records/25480152",
+  "published": "2026-12-21",
+  "authors": [
+   "Ronco, Michele"
+  ],
+  "summary": "Installable Python library (allkure-tx, pyproject.toml, pip install .), command-line interface (allkure-tx verify | demo | predict-dna | benchmarks), modular head-to-head benchmarking suite (benchmarks/), locked aggregate benchmark scorecards, interactive web dashboard, pytest verification suite, and frozen core weights for ALLKURE-Tx, a pan-cancer causal AI model predicting immunotherapy, antibody-drug conjugate (ADC), and targeted therapy outcomes across bulk RNA, routine hospital DNA panels (zero RNA-seq), and single-cell biopsies. Version 2.0.0 refactors the codebase into a clean, installable software library with modular head-to-head comparator suites (CellGemma-E4B, C2S-Scale-1B, BulkFormer-101M, Geneformer-V2-104M, COMPASS, LORIS, PERCEPTION, VIPER/OncoTreat) and 6 locked clinical cohort evaluators across 11 external cohorts (n &gt; 28,550). Zero controlled-access patient records are distributed. Strictly Research Use Only. Live platform: https://allkure.org/tx &middot; Model weights: https://huggingface.co/roncmic/ALLKURE-Tx.",
+  "doi": "10.5281/zenodo.25480152",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-nc-sa-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "3 Proto-Proto-Modernisms: Tegg, Cruikshank, Goya, Marks, and Generative Graphic Satire",
+  "url": "https://doi.org/10.1515/9780228029816-005",
+  "published": "2027-12-31",
+  "authors": [],
+  "summary": "",
+  "doi": "10.1515/9780228029816-005",
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Beyond Single Measures of Similarity: Navigating Meaning and Scholarship with Generative AI",
+  "url": "https://doi.org/10.1515/9781501791246-011",
+  "published": "2027-12-31",
+  "authors": [
+   "Wouter Haverals",
+   "Andrew Janco",
+   "Meredith Martin"
+  ],
+  "summary": "",
+  "doi": "10.1515/9781501791246-011",
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {}
+ }
+]

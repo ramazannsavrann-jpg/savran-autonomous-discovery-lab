@@ -1,0 +1,728 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Analyze The Use of Vedic Techniques in Designing Low-Power and High-Speed Architectures for Arithmetic Operations in Digital Circuits",
+  "url": "https://zenodo.org/records/25485839",
+  "published": "2026-09-30",
+  "authors": [
+   "Sindelar, Vaishali A."
+  ],
+  "summary": "Abstract: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The rapid evolution of digital electronics necessitates architectures that can execute arithmetic operations with both minimal power consumption and high operational speed. As computing devices become more pervasive&mdash;from smartphones to embedded control systems&mdash;designers face the challenge of achieving greater efficiency without sacrificing performance. Conventional arithmetic circuits, while time-tested, frequently encounter limitations in propagation delay, silicon footprint, and energy efficiency.This research explores the application of Vedic mathematics, an ancient Indian computational system, in designing low-power and high-speed hardware architectures for digital circuits. In particular, the study focuses on the Urdhva Tiryakbhyam sutra, a vertical and crosswise multiplication approach that processes multiple operations in parallel. This technique is implemented for multipliers and extended into arithmetic logic units (ALUs) to improve computational throughput. Designs are modeled in Verilog HDL, synthesized on Xilinx FPGA platforms, and analyzed for ASIC implement",
+  "doi": "10.5281/zenodo.25485839",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 5,
+   "future-technologies": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "ItzZenin/Caelis",
+  "url": "https://github.com/ItzZenin/Caelis",
+  "published": "2026-12-20",
+  "authors": [
+   "ItzZenin"
+  ],
+  "summary": "Proactive Android assistant (Kotlin/Compose) with switchable cloud LLM providers and on-device llama.cpp (.gguf) inference. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "lspecian/crabinfer",
+  "url": "https://github.com/lspecian/crabinfer",
+  "published": "2026-12-20",
+  "authors": [
+   "lspecian"
+  ],
+  "summary": "Safe, fast, memory-aware on-device LLM inference SDK for iOS — built in Rust with Candle + UniFFI (★3, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Naveenguts/SwarajAI",
+  "url": "https://github.com/Naveenguts/SwarajAI",
+  "published": "2026-12-20",
+  "authors": [
+   "Naveenguts"
+  ],
+  "summary": "SWARAJ AI – An offline, AI-powered Android voice assistant designed to improve digital accessibility for people with disabilities and elderly users. Uses a lightweight on-device LLM to understand natural language voice commands and perform everyday smartphone actions, reducing dependency on cloud-based inference. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "tensai-app/llama.kt",
+  "url": "https://github.com/tensai-app/llama.kt",
+  "published": "2026-12-21",
+  "authors": [
+   "tensai-app"
+  ],
+  "summary": "Kotlin/Android JNI binding for llama.cpp: GGUF on-device inference, extracted from llama.rn (★2, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "anjali-codes-05/Recall",
+  "url": "https://github.com/anjali-codes-05/Recall",
+  "published": "2026-12-21",
+  "authors": [
+   "anjali-codes-05"
+  ],
+  "summary": "Fully offline, session-based Android study and exam revision assistant built with Kotlin, Jetpack Compose, Material 3, Room (v2), DataStore, WorkManager, PDFBox-Android, bundled Google ML Kit OCR, on-device MediaPipe Universal Sentence Encoder embeddings, and local `llama.cpp` ARM64 LLM inference (`Qwen2.5-1.5B-Instruct Q4_K_M`). (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Scheggia02/agent-assistant",
+  "url": "https://github.com/Scheggia02/agent-assistant",
+  "published": "2026-12-21",
+  "authors": [
+   "Scheggia02"
+  ],
+  "summary": "A local AI assistant for work and study, with real-time voice interaction, shared conversation history and on-device inference. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Mapping HVAC energy efficiency with mobile populations in Greece: postdoctoral findings and implications",
+  "url": "https://zenodo.org/records/25487560",
+  "published": "2007-03-01",
+  "authors": [
+   "Kovac1, George",
+   "Johnson2, Wanjiru",
+   "Silva1, Felix"
+  ],
+  "summary": "Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations in the Greece experience of HVAC energy efficiency with mobile populations. A recurring pattern is that implementation quality mediates the relationship between formal design and practical results, so apparently similar policies can generate different outcomes (Carter et al in Greece in relation to HVAC energy efficiency with mobile populations. 1984; Greece Ministry of Planning 1994) where HVAC energy efficiency with mobile populations is concerned in Greece. Attention is given to coordination, which serves as the main evaluative lens for interpreting the evidence and organizing the argument in Greece when HVAC energy efficiency with mobile populations is considered. For practitioners and decision-makers in Greece, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible in the Greece experience of HVAC energy efficiency with mobile populations. The central objective is to explain how HVAC energy efficiency ",
+  "doi": "10.83842/0vrwwp20",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset on thermal runaway incidents in battery rooms on electric and hybrid vessels: Ellen, Brim, and Ytterøyningen",
+  "url": "https://zenodo.org/records/25487222",
+  "published": "2026-12-21",
+  "authors": [
+   "University of Southern Denmark"
+  ],
+  "summary": "Document type: Research data collection and supporting documentation Research project: GREENition 2.0 Prepared by: Maritime Health and Technology (MHT) University of Southern Denmark (SDU) Date: December 2026",
+  "doi": "10.5281/zenodo.25487222",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Gate-Complexity Ceilings, Exact Rank-1 Boundary-Cusp Laws, and Continuous-Angle ZZ(theta) Advantages in 1-to-k Quantum Steering and Multi-Qubit Synthesis",
+  "url": "https://zenodo.org/records/25478394",
+  "published": "2026-12-21",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "How much simultaneous 1-to-k Einstein&ndash;Podolsky&ndash;Rosen steering can a single hub qubit distribute to k remote leaves across ALL (k+1)-qubit quantum states of arbitrary depth? Using an exact SU(2) collective-spin decomposition, we prove that under shared hub measurement axes (X_0, Y_0), every (k+1)-qubit state obeys the global ceiling R^2 &lt;= 1 + 1/(2k - 1)&mdash;tightly saturated at m = 2k - 1 two-qubit gates by the asymmetric excitation-conserving state W_k(q*) (q* = k / [2(2k - 1)]), which strictly outperforms even the Coffman&ndash;Kundu&ndash;Wootters concurrence-optimal q = 1/2 state (1 + 1/k^2) for all k &gt;= 2. At the spanning-tree minimum m = k, path separability forces a hub-centered star bounded by min_j C_j^2 &lt;= (k-1)^(k-1)/k^k ~ 1/(ek) (tighter than CKW monogamy 1/k by factor e), saturated with Theta(sqrt(k)) cumulative entangling angle by native fractional ZZ(theta_k) gates; at m = k + 1, we establish a sharp leaf&ndash;leaf cycle dichotomy (identically 0% gain on a uniform optimal star versus constructive breaking up to 3 - 2*sqrt(2) = 0.171573 [+15.8%] on an unequal k = 3 star, still beaten by a second hub&ndash;spoke gate). Under isotropic white nois",
+  "doi": "10.5281/zenodo.25478394",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Symmetry-Protected Antiphase-Boundary Magnon Mirror, First-Principles Relativistic Exchange and Registry Chemistry, and Band-Edge Pöschl–Teller Breakdown in Checkerboard d-Wave Altermagnets",
+  "url": "https://zenodo.org/records/25478262",
+  "published": "2026-12-21",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "At an atomically sharp antiphase boundary (APB) in a d-wave altermagnet, a rephasing-invariant (P_m C)^2 = (-1)^m symmetry rule strictly forbids magnon transmission at transverse wavevector k_y a_NN = pi/2 (T = 0, R = 1) across any odd-m anion-ordered mirror strip&mdash;while even-m stoichiometric twins (m = 0) transmit 99.1%&ndash;99.9%. In this major v2.0.0 expansion, unified norm-conserving Quantum ESPRESSO 7.5 DFT+U+SOC calculations on hypothetical monolayer P4/mmm Cr2Te2O separate heavy Te-5p-driven staggered nearest-neighbor Dzyaloshinskii&ndash;Moriya coupling (D_0 = -4.69 &plusmn; 0.9 meV at 5x5x1, compared with -5.57 meV at 3x3x1; 98.6% Te-SOC via species-resolved SOC) from symmetric U(1)-breaking compass exchange (Gamma' = -0.333 meV, leaking &lt;= 0.06% in four-channel Caroli scattering), while third-neighbor exchange J_3 leaves T = 0 intact by symmetry (numerical double-precision floor &lt;= 4.2e-33). A general M2X2O crystal-chemistry parity theorem proves that binary charge-neutral spacers must have even m (open) whereas binary m = 1 mirrors are polar strips&mdash;pointing to trivalent pnictide passivation (All-N) or alkali-compensated AM2X2O hosts&mdash;and realistic ",
+  "doi": "10.5281/zenodo.25478262",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Observer Catalyst: Projection Fold, Message-Imprints, and the Catalytic Cycle of Cosmic Intelligence",
+  "url": "https://zenodo.org/records/25486362",
+  "published": "2026-12-21",
+  "authors": [
+   "shariatpanahi, Seyed Mahyar"
+  ],
+  "summary": "Book XXVI (Version 2.0) advances Phase II of the Canonical Monograph Series in Biophysical Political Economy at CeRCLES / EHESS, descending beneath Book XXV's cosmic genesis boundary into the biosemiotic, microbiological, virological, and micro-dimensional ignition mechanism of catalytic observation itself. Continuing seamlessly from Book XIX (The Justika Framework, DOI 10.5281/zenodo.24734161), Book XX (World War 0 &mdash; Part I, DOI 10.5281/zenodo.24831010), Book XXI (World War 0 &mdash; Part II: The Transversal Anchor, DOI 10.5281/zenodo.24958396), Book XXII (The Transdimensional Origin, DOI 10.5281/zenodo.25073603), Book XXIII (The Materialized Simulation, DOI 10.5281/zenodo.25165773), Book XXIV (The Terminal Architecture, DOI 10.5281/zenodo.25259862), and Book XXV (Cosmic Recoil, DOI 10.5281/zenodo.25402540), Monograph No. 26 demonstrates how objective physical signals cross a Meaning Threshold into enduring Message-Imprints, why real evolutionary sophistication folds inward toward micro-dimensional efficiency rather than bloating outward into extractive megastructures, and how co-evolving microbial, fungal, viral, and human holobionts anchor Apex Retraction across all twenty",
+  "doi": "10.5281/zenodo.25486362",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 42,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for \"European forest expansion warms the atmosphere despite cooling the surface\"",
+  "url": "https://zenodo.org/records/23796607",
+  "published": "2026-12-21",
+  "authors": [
+   "Caporaso, Luca",
+   "Piccardo, Matteo",
+   "Blougouras, Georgios",
+   "Roebroek, Caspar Tobias Johannes",
+   "Reichstein, Markus",
+   "Duveiller, Gregory",
+   "Giuliani, Graziano",
+   "Migliavacca, Mirco",
+   "Cescatti, Alessandro"
+  ],
+  "summary": "This dataset accompanies the article \"European forest expansion warms the atmosphere despite cooling the surface\" (Caporaso et al., Communications Earth &amp; Environment). It contains the data and code needed to reproduce the figures and tables of the article. The simulations were performed with the regional climate model RegCM5 coupled to the Community Land Model CLM4.5 at 5-km convection-permitting resolution over Europe (2004&ndash;2014). They comprise a present-day control (CTR) and two land-cover perturbation experiments, in which forest cover was increased (afforestation, AFF) or decreased (deforestation, DEF) by up to 30 percentage points in alternating cells of the land-cover input. The record includes: seasonal and annual means (2004&ndash;2014) of the RegCM5 and CLM4.5 variables analysed in the article for the CTR, AFF and DEF simulations; monthly RegCM5 fields (2004&ndash;2014) used in the analysis for the CTR, AFF and DEF simulations; the numerical source data underlying the main figures (Figs. 2&ndash;5); fields derived from the model output (regressions and moist static energy profiles); the modified land-cover (plant functional type) input files; the model configura",
+  "doi": "10.5281/zenodo.23796607",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PRELIMINARY BIOSAFIRE DATA MANAGEMENT PLAN",
+  "url": "https://zenodo.org/records/25484118",
+  "published": "2025-05-22",
+  "authors": [
+   "Process Design Center (Netherlands)"
+  ],
+  "summary": "This deliverable represents the preliminary version of the data management plan developed within BIOSAFIRE. Includes the dataset that are aimed to be developed/collected and the FAIR compliance.&nbsp;",
+  "doi": "10.5281/zenodo.25484118",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MARTE: Malleable and Automated Reproduction for Testbed-driven Experiments",
+  "url": "https://zenodo.org/records/25487049",
+  "published": "2025-07-01",
+  "authors": [
+   "Hauser, Eric",
+   "Warmuth, Kilian",
+   "Kempf, Marcel",
+   "Lachnit, Stefan",
+   "Carle, Georg"
+  ],
+  "summary": "Reproducing experimental results in computing and networking is notoriously difficult due to intricate dependencies and diverse execution environments. Re-executing an experiment often feels like deciphering a puzzle, where incomplete documentation and missing configurations lead to inconsistent outcomes. While research infrastructures in the form of testbeds provide a structured framework for (reproducible) experiments, additional measures are necessary to completely close the loop between experiment execution, sharing of results, and re-execution. To address these challenges, we propose MARTE, a reproduction methodology for testbed-driven experiments. MARTE consists of two complementary approaches: (1) Malleable reproduction , which retains original scripts, allowing modifications for flexible reuse, and (2) automated record-replay , which automatically captures and seamlessly replays all experiment instructions. Additionally, we integrate a structured data management format to store experiment results along with all relevant metadata about the execution and environment. This new approach for packaging artifacts ensures that configurations and dependencies are preserved and remai",
+  "doi": "10.1145/3736731.3746154",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Punching Bag: A Tool for Testing IPv6 Scans and Target Generation Algorithms",
+  "url": "https://zenodo.org/records/25486596",
+  "published": "2026-01-01",
+  "authors": [
+   "Steger, Lion",
+   "Junginger, Christian",
+   "Carle, Georg",
+   "Zirngibl, Johannes"
+  ],
+  "summary": "Scanning the IPv6 address space exhaustively is infeasible. Besides hitlists with known active addresses, Target Generation Algorithms (TGAs) are a common tool for generating input for IPv6 measurements. They generate candidate addresses based on known responsive addresses using address patterns or machine learning. Some TGAs additionally use active scans during address generation as feedback mechanisms. However, the Internet is a changing ecosystem and scans can be impacted by network events, e.g., rate limits. These effects impact TGA results, a proper evaluation of their quality and benefit, and the comparability of TGAs. We propose an IPv6 Punching Bag, a local environment to test IPv6 scans and TGAs before actually using them on the Internet. It allows configuring prefixes with different response rates, e.g., aliased prefixes, or address patterns. It can be used on a single machine with a low memory footprint. We evaluate six dynamic TGAs with the Punching Bag and show that their adherence to scanning budgets and limits, and their inability to detect aliased prefixes necessitates local tests before Internet scans. We also demonstrate that 6Scan, a dynamic TGA, is not adapting ",
+  "doi": "10.1145/3777912.3839826",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Decentralizing Trust: Distributed Signature Activation Modules for Resilient Key Management",
+  "url": "https://zenodo.org/records/25485488",
+  "published": "2026-08-01",
+  "authors": [
+   "Genchev, Stefan",
+   "Bauer, Veronika",
+   "Gallenmüller, Sebastian",
+   "Carle, Georg"
+  ],
+  "summary": "Signature Activation Modules (SAMs) are an established security mechanism in key management systems that enforce strict usage control over keys. However, current deployments face multiple challenges, such as overreliance on individual external providers and proprietary protocols. In this paper, we address several constraints of local SAM deployments and introduce a novel architecture for distributed SAMs. A core element of this architecture is an evaluation of authentication and authorization evidence for a signing operation through several independent instances. We strengthen this strategy through hardware-anchored trust, leveraging different Trusted Computing technologies, includingHSMs, security microcontrollers, and Trusted Execution Environments on general-purpose CPUs. Thereby, we improve the operational resilience of SAMs and enable their operation in possibly untrusted physical environments. Through a proof-of-concept implementation based on off-the-shelf components, we show the general feasibility of our architecture for a conservative security model. We perform measurements for three relevant data authentication use cases—possibly automated approaches based on symmetric a",
+  "doi": "10.1007/978-3-032-35576-8_16",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Lifetime reproductive success (LRS) and genomic erosion data for Mauritius kestrels",
+  "url": "https://zenodo.org/records/22274059",
+  "published": "2026-09-03",
+  "authors": [
+   "Norris, Ken"
+  ],
+  "summary": "This dataset contains data on the lifetime reproductive success (LRS) and measures of genomic erosion for individual Mauritius kestrels.",
+  "doi": "10.5281/zenodo.22274059",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data for article: Effect of pH on Escherichia coli biofilm inactivation by plasma-generated free chlorine in saline",
+  "url": "https://zenodo.org/records/25093338",
+  "published": "2026-12-11",
+  "authors": [
+   "Kovaľová, Zuzana",
+   "Tarabová, Barbora",
+   "Strachotová, Dita",
+   "Lukeš, Petr"
+  ],
+  "summary": "Dataset Overview This dataset contains the numerical source data, processed microscopy images, and raw confocal laser scanning microscopy (CLSM) z-stacks underlying the figures in the manuscript: \" Effect of pH on Escherichia coli biofilm inactivation by plasma-generated free chlorine in saline \" The study investigates the antimicrobial and antibiofilm efficacy of plasma-treated physiological saline (COST jet) against Escherichia coli K-12 and E. coli ATCC 25922 (CCM 3954) biofilms under non-acidified and acidified (pH 3) conditions. &nbsp; File Inventory 1. Numerical Source Data (Excel spreadsheets) Figure 01.xlsx: Total HOCl + OCl- concentration and pH of plasma-treated saline across treatment times (Figure 1). Figure 02.xlsx: Logarithmic reduction of E. coli K-12 and ATCC 25922 populations after treatment (Figure 2). Figure 03.xlsx: Contribution of post-plasma acidification to logarithmic reduction of E. coli K-12 and ATCC 25922 (Figure 3). Figure 04.xlsx: 20 h metabolic activity monitoring of E. coli K-12 and ATCC 25922 treated with non-acidified plasma-treated saline (Figure 4). Figure 05.xlsx: 20 h metabolic activity monitoring of E. coli K-12 and ATCC 25922 treated with acid",
+  "doi": "10.5281/zenodo.25093338",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supporting dataset for \"How large should an academic department be?\"",
+  "url": "https://zenodo.org/records/25487300",
+  "published": "2026-12-21",
+  "authors": [
+   "Bachmann, Jan",
+   "Espin Noboa, Lisette Elizabeth",
+   "Karimi, Fariba",
+   "Larremore, Daniel",
+   "Iñiguez, Gerardo",
+   "Clauset, Aaron"
+  ],
+  "summary": "Aggregate data to reproduce the results of How large should an academic department be? . See linked repository and preprint for further details.&nbsp;",
+  "doi": "10.5281/zenodo.25487300",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 22,
+   "license": "cc-by-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data for: Selective nitrate recovery from nitrified anaerobic digestion reject water by ion-exchange displacement chromatography coupled with bipolar membrane electrodialysis",
+  "url": "https://zenodo.org/records/25446335",
+  "published": "2026-12-21",
+  "authors": [
+   "Torkaman, Mojtaba",
+   "Katayama, Victor Takazi",
+   "Panglisch, Stefan",
+   "Gehrke, Ilka",
+   "Deerberg, Görge"
+  ],
+  "summary": "Data underlying the figures and tables of the article \"Selective nitrate recovery from nitrified anaerobic digestion reject water by ion-exchange displacement chromatography coupled with bipolar membrane electrodialysis\" (Water Resources and Industry, submitted). The dataset contains one Excel file for each figure or table of the article and its Supplementary Information, and the MATLAB script for the simulated cycles with reuse of the acid recovered by bipolar membrane electrodialysis. The files are described in README.txt.",
+  "doi": "10.5281/zenodo.25446335",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "soliton-raman-timing-noise: code and data for \"Thermal and zero-point Raman noise in the timing of soliton microcombs\"",
+  "url": "https://zenodo.org/records/25486974",
+  "published": "2026-12-21",
+  "authors": [
+   "Mahim, Tanvir M.",
+   "Rahman, M. Mosaddequr",
+   "Mohsin, Abu S. M."
+  ],
+  "summary": "Code, data, run logs and figures for a theory paper that carries the known Raman noise of optical fibers over to soliton microcombs, predicting that thermal and zero-point Raman (phonon) noise of the resonator glass should add to the vacuum noise that makes soliton microcombs diffuse in time. By the fluctuation-dissipation theorem the Raman noise is fixed by the measured Raman self-frequency shift: at room temperature the Raman-to-vacuum ratio is about 6.4 (kB T/hbar) tau_R (detuning/linewidth). Includes linearized and stochastic Lugiato-Lefever calculations with the full delayed Raman response, separate checks (including a separate implementation of the full model), predictions for silica and silicon nitride devices, comparisons with published measurements, and a planned detuning test that needs no absolute calibration.",
+  "doi": "10.5281/zenodo.25486974",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 108,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "What Are They Doing?! Dataset of Hyperactive AI-Augmented Developers on GitHub",
+  "url": "https://zenodo.org/records/25485975",
+  "published": "2026-12-21",
+  "authors": [
+   "Meerkötter, Fabian",
+   "Mogk, Ragnar",
+   "Randrianaina, Georges Aaron",
+   "Schmid, Larissa",
+   "Degueule, Thomas",
+   "Molzam Sharifloo, Amir",
+   "McIntosh, Shane",
+   "Mezini, Mira",
+   "Robbes, Romain",
+   "Monperrus, Martin"
+  ],
+  "summary": "Dataset, collection and analysis scripts, per-developer analysis notes and documented false positives of the paper \"What Are They Doing?! A Commit-Level Study of Hyperactive AI-Augmented Developers on GitHub\". 146,587 public commits of nine hyperactive AI-augmented developers across 443 GitHub repositories, September 2025 to April 2026, with per-commit file-level detail and the merged SonarQube snapshot metrics of 125 solo-authored projects.",
+  "doi": "10.5281/zenodo.25485975",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for: Calibrating the Physical Share in Hybrid Physics-Data Channel Prediction",
+  "url": "https://zenodo.org/records/25486447",
+  "published": "2026-12-21",
+  "authors": [
+   "Song, Jiaqing"
+  ],
+  "summary": "This dataset contains the per-link predictions, terrain descriptors, signed predictor errors, calibration scripts and experiment result files that reproduce all reported numbers in the manuscript \"Calibrating the Physical Share in Hybrid Physics-Data Channel Prediction\" (submitted to Radio Science). It includes 2,202 predictor-held-out Region-C links and 1,917 Region-A links, together with results from experiments exp5-39 to exp5-49 and the calibration scripts that regenerate them. Raw Region-A/B waveforms are excluded because they cannot be redistributed under the measurement agreement; they are not required to reproduce any reported number. Region-C predictions were regenerated from public propagation tabulations and elevation data. See README.md inside the archive for a file-by-file description.",
+  "doi": "10.5281/zenodo.25486447",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CMKMITL/SpasticDysarthria-SyllableError-Analysis: v1.1.0 – Addition of demographic and clinical data",
+  "url": "https://zenodo.org/records/25486575",
+  "published": "2026-12-21",
+  "authors": [
+   "Chayoot Marukatat"
+  ],
+  "summary": "This release includes the following updates: Added de-identified demographic and clinical data for all 74 participants underlying Table 1. Updated the README to describe the demographic dataset and variable definitions, and also clarify the statistical analysis procedures.",
+  "doi": "10.5281/zenodo.25486575",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 3,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Managing Exploitable Results in HPC Centres of Excellence: from Identification to Impact - Part 3: KER Maturation",
+  "url": "https://zenodo.org/records/25486125",
+  "published": "2026-12-21",
+  "authors": [
+   "Norman, Richard A.",
+   "Guimarães, Aerton",
+   "Lawenda, Marcin",
+   "Bedouet, Anne-Bernard",
+   "Zunino, Giulia",
+   "Abia, Alba"
+  ],
+  "summary": "High Performance Computing (HPC) Centres of Excellence (CoEs) play a critical role in advancing scientific excellence and technological innovation across Europe. However, a persistent gap remains between excellent research results and their effective exploitation, adoption and lasting sustainability. This is Part 3 of a series of four papers on managing research results from HPC CoEs with a view to their exploitation and maximum impact. The series follows a structured Innovation and Exploitation Framework (I&amp;EF). It comprises identifying and selecting Key Exploitable Results (KERs) from research activities (Part 1), defining coherent exploitation strategies (Part 2), assessing the maturity of results and guiding their development through multidimensional readiness levels (Part 3) and ensuring adoption and scale-up through active management and decision making (Part 4). Here we focus on how a selected KER is further developed towards adoption and impact based on a chosen exploitation route. The KER is continually assessed across four readiness dimensions: technology (TRL), market (MRL), investment (IRL) and societal (SRL), and matured by addressing the gaps between the existing ",
+  "doi": "10.13140/RG.2.2.17266.34241",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code for \"Formalized individual land rights reduce deforestation and poverty in Ghana\"",
+  "url": "https://zenodo.org/records/25485351",
+  "published": "2026-12-21",
+  "authors": [
+   "Kabutey-Ongor, Matilda"
+  ],
+  "summary": "Code for the data preparation, spatial extraction, staggered difference-in-differences estimation, robustness checks, mechanism analysis, and figures in the accompanying manuscript. The survey data (Ghana Socioeconomic Panel Survey) cannot be redistributed; a codebook and a simulated demo dataset are included. See README.md for the folder structure, run instructions, and a map from each figure and table to its script. Contact person: matilda.kabutey-ongor@manchester.ac.uk",
+  "doi": "10.5281/zenodo.25485351",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quenched currents in the symmetric simple exclusion process at all real fields",
+  "url": "https://zenodo.org/records/25486166",
+  "published": "2026-12-21",
+  "authors": [
+   "Matuzas, Jonas"
+  ],
+  "summary": "We prove a convergent formula with explicit error bounds for the quenched current of the symmetric simple exclusion process on the line, at every real field and for every pair of step densities. At uniform density the generating function is an integral over pairs of independent Bernoulli variables. The decay of their profile determines the large-field law and conversely. We obtain the sixth and eighth cumulants at every density, evaluate the two-body correction at every field and bound the error of the dilute approximation. At several times we prove convergence for fields of either sign and find when a mixed fourth cumulant changes sign. The annealed solution and the quenched formula at half filling were known. A general quenched closed form remains open. The proof combines the real zeros of finite counting polynomials with a recursion using only heat kernels. Version 1.0.0. The preprint has not been peer reviewed. Release contents. The paper (51 pages) and Matuzas_Quenched_SSEP_Currents_Verification_v1.0.0.zip. The package holds the LaTeX source, the Python programs that regenerate every table of numerical values and the data of the four figures, Arb ball enclosures for the certif",
+  "doi": "10.5281/zenodo.25486166",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Molecular dynamics simulation files for Staphylococcus aureus serotype 5 and 8 capsular polysaccharides and their de-O-acetylated variants",
+  "url": "https://zenodo.org/records/24678136",
+  "published": "2026-12-21",
+  "authors": [
+   "Richardson, Nicole",
+   "Ravenscroft, Neil",
+   "Kuttel, Michelle"
+  ],
+  "summary": "This dataset contains molecular dynamics (MD) simulation files for the capsular polysaccharides of Staphylococcus aureus serotype 5 (CP5) and serotype 8 (CP8), together with their de- O -acetylated variants (CP5&Delta;OAc and CP8&Delta;OAc). CP5 and CP8 predominate in S. aureus disease and are the principal targets of glycoconjugate vaccine development, and O -acetylation is a determinant of protective anti-capsular antibody recognition. Each serotype was modelled at three chain lengths &mdash; three, six and nine repeating units (RUs), corresponding to nine, 18 and 27 monosaccharide residues &mdash; and each &Delta;OAc variant at three and six RUs, giving ten simulated systems. Contents Starting structures (PDB and PSF) for all ten systems, solvated and ionised as used to initiate production simulation. Representative frames (PDB) of the dominant conformational family of each system, obtained by RMSD clustering of the production trajectories. Trajectories (DCD) for all ten systems. Methods Initial structures were built with CarbBuilder and simulated in NAMD using the CHARMM36 additive carbohydrate force field with explicit TIP3P water and Na⁺ counterions. Production simulations we",
+  "doi": "10.5281/zenodo.24678136",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and verification data for \"Advance notice of high and low flows in nine Central Asian catchments\"",
+  "url": "https://zenodo.org/records/25485965",
+  "published": "2026-12-21",
+  "authors": [
+   "Nasridinov, Rustamjon"
+  ],
+  "summary": "This repository contains the research software, processed meteorological predictors, forecast outputs and statistical verification materials supporting the manuscript &ldquo;Advance notice of high and low flows in nine Central Asian catchments&rdquo;. The study investigates the predictability of high-flow and low-flow episodes in nine mountain catchments in Central Asia, with particular emphasis on the amount of advance notice available for water management decisions. The hydrological records cover October 1959 to December 1990, with out-of-sample forecast evaluation beginning in October 1970. Forecasts are evaluated at lead times of one, two and three dekads. The repository includes: &bull; Python and Google Colab implementations of the forecasting and verification workflows (EWS v5.1.1 and v6.0.1). &bull; Google Earth Engine code and ERA5-Land meteorological predictors. &bull; Hybrid streamflow forecasting and conformal predictive systems. &bull; Markov persistence and seasonal climatology benchmarks. &bull; Event onset detection and advance warning evaluation. &bull; Paired block-bootstrap confidence intervals and multiple-testing adjustments. &bull; Cost&ndash;loss analysis and",
+  "doi": "10.5281/zenodo.25485965",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Modeling Artificial Consciousness: Elementary Self-Awareness via Endogenous Default Mode Network Dynamics in Spiking Neural Networks",
+  "url": "https://zenodo.org/records/25485230",
+  "published": "2026-12-21",
+  "authors": [
+   "Lahoz-Beltra, Rafael"
+  ],
+  "summary": "The Crazy Lab&copy;, Madrid, Spain.&nbsp; rafa.lahoz@protonmail.ch Achieving functional artificial consciousness&mdash;particularly modeling how endogenous brain dynamics give rise to self-referential cognition and baseline self-awareness&mdash;remains a central challenge in computational neuroscience and artificial intelligence. Here, we present a large-scale spiking neural network (SNN) model comprising 10,000 Izhikevich neurons (10 7 directed synapses) structured into two coupled subsystems: a sensory processing layer (5,000 regular-spiking neurons) and an endogenous Default Mode Network (DMN; 5,000 neurons with an intrinsically bursting pacemaker core driven by tonic brainstem-like neuromodulation). Asymmetrical top-down synaptic weights enable the DMN to maintain autonomous rhythmic activity and modulate incoming sensory perturbations. To quantify functional integration, we compute a covariance-based Integrated Information proxy (PHI) over sliding temporal windows. Simulations demonstrate that peak PHI &nbsp; values emerge transiently when sensory inputs coherently couple with ongoing DMN dynamics. Multi-seed benchmarks ( N =30) and ablation experiments confirm that tonic pace",
+  "doi": "10.5281/zenodo.25485230",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 16,
+   "license": "gpl-3.0-or-later"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "5. Re- and Decentering Memory of Polish Lwów",
+  "url": "https://doi.org/10.1515/9781501791284-007",
+  "published": "2027-12-31",
+  "authors": [],
+  "summary": "",
+  "doi": "10.1515/9781501791284-007",
+  "arxiv_id": null,
+  "query": "analog in-memory computing",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ }
+]

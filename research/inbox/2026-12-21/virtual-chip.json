@@ -1,0 +1,293 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Analyze The Use of Vedic Techniques in Designing Low-Power and High-Speed Architectures for Arithmetic Operations in Digital Circuits",
+  "url": "https://zenodo.org/records/25485839",
+  "published": "2026-09-30",
+  "authors": [
+   "Sindelar, Vaishali A."
+  ],
+  "summary": "Abstract: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The rapid evolution of digital electronics necessitates architectures that can execute arithmetic operations with both minimal power consumption and high operational speed. As computing devices become more pervasive&mdash;from smartphones to embedded control systems&mdash;designers face the challenge of achieving greater efficiency without sacrificing performance. Conventional arithmetic circuits, while time-tested, frequently encounter limitations in propagation delay, silicon footprint, and energy efficiency.This research explores the application of Vedic mathematics, an ancient Indian computational system, in designing low-power and high-speed hardware architectures for digital circuits. In particular, the study focuses on the Urdhva Tiryakbhyam sutra, a vertical and crosswise multiplication approach that processes multiple operations in parallel. This technique is implemented for multipliers and extended into arithmetic logic units (ALUs) to improve computational throughput. Designs are modeled in Verilog HDL, synthesized on Xilinx FPGA platforms, and analyzed for ASIC implement",
+  "doi": "10.5281/zenodo.25485839",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 5,
+   "future-technologies": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "kdeldycke/meta-package-manager: v8.4.0",
+  "url": "https://zenodo.org/records/25478868",
+  "published": "2026-12-21",
+  "authors": [
+   "Kevin Deldycke",
+   "actions-user",
+   "Björn Torkelsson",
+   "Sid",
+   "Brian Hartvigsen",
+   "Rémi Germain",
+   "Ivan Poštić",
+   "Hasan Sezer Taşan",
+   "Hannes",
+   "Rob Eden"
+  ],
+  "summary": "[!NOTE] 8.4.0 is available on 🐍 PyPI and 🐙 GitHub . Breaking: [bar-plugin,mpm] Replace the SwiftBar and Xbar plugin of the package, and the output of outdated --plugin-output , with a menu that says the plugin moved to kdeldycke/mpm-app . Install the plugin from there, as its documentation says. Breaking: [gnome-shell] Move the GNOME Shell extension to kdeldycke/mpm-app , whose releases now carry its zip instead of those of mpm . The source distribution of mpm drops its sources too. Deprecated: [mpm] Deprecate --bar-plugin-path and outdated --plugin-output , which 9.0.0 removes. [rpm-ostree] Add rpm-ostree for Fedora's image-based variants, with installed , outdated , search , install , upgrade --all , remove , sync and cleanup support. [oma] Add oma , the package manager of AOSC OS, with installed , outdated , orphans , search , install , upgrade , remove , sync and cleanup support. [mpm] Add mpm to deb-get ( wimpysworld/deb-get#2036 ), which installs it from the PPA with deb-get install meta-package-manager . [mpm] Keep the comments, the blank lines and the order of the file that dump --merge and dump --update-version edit. [dnf,dnf5,yum] Skip the manager on a host booted from os",
+  "doi": "10.5281/zenodo.25478868",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 674,
+   "license": "gpl-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Mobile phone data to study human mobility in Faenza, Italy, during the extreme floods that struck Emilia-Romagna in 2023",
+  "url": "https://zenodo.org/records/25093516",
+  "published": "2026-12-11",
+  "authors": [
+   "Loreti, Simone",
+   "Schläpfer, Markus",
+   "Zischg, Andreas Paul"
+  ],
+  "summary": "Overview. These mobile phone data were used in the research article \" Scaling laws of human mobility persist during extreme floods \", accepted for publication in Physical Review E on 10 December 2026 (DOI:&nbsp; https://doi.org/10.1103/4c18-7cmc ). Data were provided by the Italian telecommunications company TIM, through a collaboration initiated and conducted by Simone Loreti. Data for May 2023 refer to the period of the floods, while data for March 2024 serve as a non-flood baseline. Data for 6&ndash;13 June 2023 refer to a week after the floods had receded. Datasets. File names indicate the census area of destination (CA1 for C.A.1, CA2 for C.A.2) and the observation period. The first line of each file gives the ISTAT code of the census area of destination (008039010001 for C.A.1, 008039010002 for C.A.2). The column headers are on the second line. Each file is structured as a matrix. Each (i,j)-th element of the matrix contains the number of unique visitors travelling from the i-th census area of origin, whose visitation frequency falls within the j-th frequency range. In other words, rows represent the origins of visitors, while columns represent single frequencies or frequency",
+  "doi": "10.5281/zenodo.25093516",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Preserving Patristic Distances Can Mask Disagreement in Branch-Specific Relative Evolutionary Rates",
+  "url": "https://zenodo.org/records/25418545",
+  "published": "2026-12-19",
+  "authors": [
+   "Potievskiy, Mikhail B.",
+   "Traspov, Alexey A.",
+   "Klabukov, Ilya D.",
+   "Shatalov, Peter A.",
+   "Shegai, Peter V.",
+   "Kaprin, Andrei D."
+  ],
+  "summary": "This record accompanies a methodological study of relative evolutionary rates (RERs) under gene tree&ndash;species tree discordance. It separates three targets: preservation of gene-tree patristic distances, agreement between nonnegative least-squares (NNLS) projection and alignment-based maximum likelihood (ML) on a fixed species topology, and recovery of a known generating species-lineage signal. The avian resource comprises 14,972 coding loci associated with 363 bird species, of which 11,133 passed the reported quality filters. An independent mammalian evaluation uses 400 test genes and 640 distinct background genes from comparative alignments. The simulation dataset contains 384 core panels and 64 additional stress panels, each comprising 40 genes. The analyses examine incomplete lineage sorting, terminal and internal RERs, ancestral-state uncertainty, phenotype associations, normalization, false-discovery calibration, codon-position sensitivity, substitution-model selection, comparisons with TRACCER, and cross-dataset diagnostic transfer. Files included in this record: 01_Documentation_Code_and_Tables.zip &mdash; Research documentation, source code, supplementary statistical t",
+  "doi": "10.5281/zenodo.25418545",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "EVOmicsDB: a clinically annotated computational framework for pan-cancer extracellular vesicle multi-omics analysis",
+  "url": "https://zenodo.org/records/25485213",
+  "published": "2026-12-21",
+  "authors": [
+   "Kang, Bilian",
+   "Peng, Pengan",
+   "Yang, Qianyu",
+   "Geng, Xuan",
+   "Zhang, Lijie",
+   "Bai, Liyi",
+   "Zhu, Yanbin",
+   "Ju, Yingjiao",
+   "Min, Li"
+  ],
+  "summary": "EVOmicsDB is a clinically annotated resource for exploring cancer extracellular vesicle multi-omics data. It supports dataset discovery, molecular searches, differential analysis and cross-omics exploration. The archive contains 110 matrix entries with 7,120 sample columns, including 3,888 Cancer and 3,232 Non-cancer columns. A separate inventory summarizes 3,951 source-defined sample units across 74 study records. These counts do not represent unique participants. The archive provides analysis scripts, website source code, dependency specifications, the matrix registry, differential results and figure-reproduction resources. It includes workflows to reconstruct the inputs for ID6, ID9, ID19 and ID78 from publicly available processed files. It also documents the raw-count model for ID2, Skyline measurements for ID26 and RPM quantification for IDs 79&ndash;81. The entry-level analyses comprise 366,590 feature tests and 29,728 selected rows. Full third-party expression matrices, original clinical workbooks, production runtime data, the complete miRDB database and raw KEGG or MSigDB downloads are not bundled. The MIT license covers the authors&rsquo; software and documentation. Third-",
+  "doi": "10.5281/zenodo.25485213",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 21,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Derived data and analysis code for: Opposing directions of IL6R for psoriasis and asthma in two cohorts, with colocalisation that is disease-specific and cohort-dependent",
+  "url": "https://zenodo.org/records/25485652",
+  "published": "2026-12-21",
+  "authors": [
+   "Lu, Beiji",
+   "Cheng, Jian",
+   "Han, Meng",
+   "Ma, Cao",
+   "Zhao, Yunlong"
+  ],
+  "summary": "Version 2.5.0. Derived tables, per-variant merged inputs, analysis code and figure source tables for a study of IL6R direction across psoriasis, asthma and rheumatoid arthritis. Change in this version. The psoriasis replication arm was recomputed. GCST90984669, previously treated as a UK Biobank psoriasis replication dataset, is a meta-analysis whose contributing cohorts include FinnGen; it was excluded and replaced by the UK Biobank-only release GCST90984667 (13,079 cases), with the Duffy-adjusted GCST90984668 (9,659 cases) as a phenotype sensitivity dataset. On the independent data the psoriasis colocalisation posterior is 0.013-0.015 at both molecular layers and both windows (previously 0.861-0.881); the asthma and rheumatoid arthritis arms are unchanged. See docs/ukb_psoriasis_rerun.md.",
+  "doi": "10.5281/zenodo.25485652",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 11,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Anonymised Dataset for: Regulating Time More than Tools: A Convergent Mixed-Methods Study of Self-Regulated Learning and Generative AI Dependency among Indonesian Pre-Service Teachers",
+  "url": "https://zenodo.org/records/25485304",
+  "published": "2026-12-21",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "This dataset supports a convergent mixed-methods study examining the relationship between self-regulated learning (SRL) and generative artificial intelligence (GenAI) dependency among Indonesian pre-service teachers. The dataset comprises anonymised item-level responses and derived scores from 176 education undergraduates who completed adapted self-regulated learning and academic AI overreliance scales. It also includes qualitative codes derived from written responses provided by 173 participants, together with the accompanying codebook. The dataset was prepared to support transparency, verification, and reproducibility of the quantitative and qualitative analyses reported in the associated research article. All direct personal identifiers have been removed.",
+  "doi": "10.5281/zenodo.25485304",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Documentation for: Cross-national Personal Networks Dataset [Mapping Cultural Diversity through Personal Networks]",
+  "url": "https://zenodo.org/records/25485102",
+  "published": "2026-12-21",
+  "authors": [
+   "Sánchez, Angel",
+   "Molina, José Luis",
+   "McCarty, Christopher",
+   "Dinkelberg, Alejandro",
+   "Pulgar, Miroslav",
+   "González Casado, Miguel Ángel",
+   "Cuevas Rumin, Angel",
+   "Merino Hernández, Ángel",
+   "Cuevas, Ruben"
+  ],
+  "summary": "This repository contains documentation for the Cross-national Personal Networks Dataset [Mapping Cultural Diversity through Personal Networks] , including information on the study design, data collection procedures, survey instruments, variables, and conditions for accessing and using the data. The corresponding dataset on Zenodo has restricted access, but researchers interested in the data can request access using the Data Use Agreement provided above. Dataset: The dataset contains 3,352 anonymized ego-centered personal networks collected across ten countries as part of the MapCDPerNets project. It includes information on the ego, alters, demographic attributes, ego-alter ties, and alter-alter ties. The data can be used to generate ego networks with a fixed size of 30 alters. &nbsp;",
+  "doi": "10.5281/zenodo.25485102",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 67,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Cross-national Personal Networks Dataset [Mapping Cultural Diversity through Personal Networks]",
+  "url": "https://zenodo.org/records/25484804",
+  "published": "2026-12-21",
+  "authors": [
+   "Sánchez, Angel",
+   "Molina, José Luis",
+   "McCarty, Christopher",
+   "Dinkelberg, Alejandro",
+   "Pulgar, Miroslav",
+   "González Casado, Miguel Ángel",
+   "Cuevas Rumin, Angel",
+   "Merino Hernández, Ángel",
+   "Cuevas, Ruben"
+  ],
+  "summary": "This dataset contains fully anonymized ego-centered personal network data collected across ten countries as part of the MapCDPerNets project. It includes information on the ego, alters, demographic attributes, ego-alter ties, and alter-alter ties. The data can be used to generate ego networks with a fixed size of 30 alters.",
+  "doi": "10.5281/zenodo.25484804",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 25,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Research data associated with the characterization of Fusarium oxysporum isolate",
+  "url": "https://zenodo.org/records/25475365",
+  "published": "2026-12-21",
+  "authors": [
+   "Vozelj, Anže",
+   "Godec, Tim",
+   "Petek, Marko",
+   "Lukan, Tjaša",
+   "Gruden, Kristina"
+  ],
+  "summary": "This dataset contains research data associated with the characterization of Fusarium oxysporum isolate. The files are restricted and will be made available following publication.",
+  "doi": "10.5281/zenodo.25475365",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 6,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DONET Correlation Analysis Event Dataset (2016–2024)",
+  "url": "https://zenodo.org/records/25484749",
+  "published": "2026-12-21",
+  "authors": [
+   "Kudo, Aoi"
+  ],
+  "summary": "The dataset includes the following files: - Earthquake catalog and volcanic tsunami catalog used in this study - Cluster lists produced by correlation-based clustering of waveform segments - Unified Group (UG) lists integrating clusters obtained by integrating clusters derived from multiple correlation thresholds",
+  "doi": "10.5281/zenodo.25484749",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 29,
+   "license": "cc-by-4.0"
+  }
+ }
+]

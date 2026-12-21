@@ -1,0 +1,662 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "MARCO: Multi-Agent Research-and-Coding for Algorithm Optimization using External Knowledge",
+  "url": "https://arxiv.org/abs/2612.29655v1",
+  "published": "2026-12-04",
+  "authors": [
+   "Sandeep Nishad",
+   "Venkatraman Ramakrishna",
+   "Akshar Kaul",
+   "Jayant Kalagnanam",
+   "Andrea Giovannini"
+  ],
+  "summary": "We propose MARCO, a methodology for multi-agent-driven algorithm optimization that explicitly separates the research phase (literature survey and design of proposal alternatives via the agent's web search and document reading tools) from the coding phase (implement, benchmark, and reason about the result). The system comprises 4 agents: research, coding, evaluator and a reviewer agent. This contrasts with evolutionary code-search systems such as AlphaEvolve and its open-source counterparts OpenEvolve, SimpleTES and SkyDiscover AdaEvolve and EvoX, which couple the same language model directly to a program mutator. We instantiate the methodology on the GPU optimization of LZ4 lossless compression, starting from the upstream open-source CPU reference and targeting the closed-source nvCOMP-LZ4 codec as baseline. Driven by Claude Opus-4.8 through Claude Code, we report two generated GPU kernels that exceed nvCOMP by $2\\times$ (compress) and $2.06-5.36\\times$ (decompress) in geometric mean across 42 datasets.",
+  "doi": null,
+  "arxiv_id": "2612.29655v1",
+  "query": "abs:\"FunSearch\" OR abs:\"AlphaEvolve\"",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Postdoctoral perspectives on small firm productivity with uneven capacity in Namibia",
+  "url": "https://zenodo.org/records/25487254",
+  "published": "2006-03-01",
+  "authors": [
+   "Powell1, Lucia",
+   "Chen2, Bruno",
+   "Walker1, Noah",
+   "Carter2, Anika"
+  ],
+  "summary": "Background: The study treats small firm productivity with uneven capacity as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. Background: This postdoctoral study examines small firm productivity with uneven capacity in Namibia, situating the problem within the broader field of economics. Background: Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (Cox and Watson, 1967) for small firm productivity with uneven capacity in Namibia. Objective: The evidence base combines field notes spanning 2000-2004 with around 312 schools, allowing the analysis to connect documented patterns with interpretive judgement where small firm productivity with uneven capacity is concerned in Namibia. Objective: The central objective is to explain how small firm productivity with uneven capacity is shaped by local institutions, resource conditions, and practical implementation choices in Namibia. Objective: The research design uses mixed quantitative case study, chosen because it permits a structure",
+  "doi": "10.83842/fw581r42",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Mapping causal inference for policy under staffing shortages in Costa Rica: postdoctoral findings and implications",
+  "url": "https://zenodo.org/records/25487451",
+  "published": "2006-03-01",
+  "authors": [
+   "Bell1, Marta",
+   "Peterson2, Lina",
+   "Rivera1, Theo",
+   "Novak2, Greta",
+   "Anderson1, Luis"
+  ],
+  "summary": "A recurring pattern is that implementation quality mediates the relationship between formal design and practical results, so apparently similar policies can generate different outcomes (Chen &amp; Nelson, 2002; Cox, 1994) for causal inference for policy under staffing shortages in Costa Rica. For researchers, the study offers a reproducible account of how causal inference for policy under staffing shortages can be investigated in a setting where data are partial and context is consequential. Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (Li, 1983) in the Costa Rica experience of causal inference for policy under staffing shortages. The study treats causal inference for policy under staffing shortages as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations in the Costa Rica experience of causal infere",
+  "doi": "10.83842/gd9my437",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Germany in focus: heat-related illness prevention in post-crisis recovery as a postdoctoral research problem",
+  "url": "https://zenodo.org/records/25487369",
+  "published": "2006-06-01",
+  "authors": [
+   "Smith1, Leila",
+   "Becker2, Nora"
+  ],
+  "summary": "Overall, the study provides a large, context-sensitive account of heat-related illness prevention in post-crisis recovery that can inform future research, policy refinement, and professional practice in comparable settings. The study treats heat-related illness prevention in post-crisis recovery as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation where heat-related illness prevention in post-crisis recovery is concerned in Germany. The analysis finds that outcomes for heat-related illness prevention in post-crisis recovery in Germany are uneven rather than uniform, with performance shaped by coordination quality, technical capacity, and the reliability of information systems. Attention is given to efficiency, which serves as the main evaluative lens for interpreting the evidence and organizing the argument as far as heat-related illness prevention in post-crisis recovery in Germany is concerned. The results also indicate",
+  "doi": "10.83842/s1rky224",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Assessment feedback quality during rapid growth and institutional choice in Uruguay: postdoctoral evidence",
+  "url": "https://zenodo.org/records/25487290",
+  "published": "2006-06-01",
+  "authors": [
+   "Singh1, Mina",
+   "Patel2, Dmitri",
+   "Peterson1, Amina"
+  ],
+  "summary": "The evidence base combines lab measurements spanning 1997-2002 with around 480 projects, allowing the analysis to connect documented patterns with interpretive judgement where assessment feedback quality during rapid growth is concerned in Uruguay. The central objective is to explain how assessment feedback quality during rapid growth is shaped by local institutions, resource conditions, and practical implementation choices in Uruguay. For researchers, the study offers a reproducible account of how assessment feedback quality during rapid growth can be investigated in a setting where data are partial and context is consequential. For practitioners and decision-makers in Uruguay, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible where assessment feedback quality during rapid growth is concerned in Uruguay. A recurring pattern is that implementation quality mediates the relationship between formal design and practical results, so apparently similar policies can generate different outcomes (Garcia et al., 1989; Torres &amp; Collins, 1961) for assessment feedback quality during ra",
+  "doi": "10.83842/50dase66",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Cellular senescence markers at national scale in Cook Islands: a postdoctoral field investigation",
+  "url": "https://zenodo.org/records/25487505",
+  "published": "2006-07-01",
+  "authors": [
+   "Bailey1, Salma"
+  ],
+  "summary": "For practitioners and decision-makers in Cook Islands, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible in Cook Islands in relation to cellular senescence markers at national scale. A recurring pattern is that implementation quality mediates the relationship between formal design and practical results, so apparently similar policies can generate different outcomes (Cook Islands Ministry of Environment 1967; National Bureau of Statistics Cook Islands 1996) in the Cook Islands experience of cellular senescence markers at national scale. The research design uses specimen-based analysis, chosen because it permits a structured reading of evidence under the conditions that characterize Cook Islands in Cook Islands when cellular senescence markers at national scale is considered. Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations as far as cellular senescence markers at national scale in Cook Islands is concerned. The study treats cellular senescence markers",
+  "doi": "10.83842/y6cqfv33",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Mapping HVAC energy efficiency with mobile populations in Greece: postdoctoral findings and implications",
+  "url": "https://zenodo.org/records/25487560",
+  "published": "2007-03-01",
+  "authors": [
+   "Kovac1, George",
+   "Johnson2, Wanjiru",
+   "Silva1, Felix"
+  ],
+  "summary": "Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations in the Greece experience of HVAC energy efficiency with mobile populations. A recurring pattern is that implementation quality mediates the relationship between formal design and practical results, so apparently similar policies can generate different outcomes (Carter et al in Greece in relation to HVAC energy efficiency with mobile populations. 1984; Greece Ministry of Planning 1994) where HVAC energy efficiency with mobile populations is concerned in Greece. Attention is given to coordination, which serves as the main evaluative lens for interpreting the evidence and organizing the argument in Greece when HVAC energy efficiency with mobile populations is considered. For practitioners and decision-makers in Greece, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible in the Greece experience of HVAC energy efficiency with mobile populations. The central objective is to explain how HVAC energy efficiency ",
+  "doi": "10.83842/0vrwwp20",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Rethinking sleep quality and mood in fragile settings in Zambia",
+  "url": "https://zenodo.org/records/25487292",
+  "published": "2007-03-01",
+  "authors": [
+   "Price1, Ines",
+   "Taylor2, Arjun"
+  ],
+  "summary": "A recurring pattern is that implementation quality mediates the relationship between formal design and practical results, so apparently similar policies can generate different outcomes (Eze 1998; Zambia Psychology Commission 1975) in the Zambia experience of sleep quality and mood in fragile settings. The evidence base combines lab measurements spanning 2000-2005 with around 620 stations, allowing the analysis to connect documented patterns with interpretive judgement in the Zambia experience of sleep quality and mood in fragile settings. For practitioners and decision-makers in Zambia, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible for sleep quality and mood in fragile settings in Zambia. The analysis finds that outcomes for sleep quality and mood in fragile settings in Zambia are uneven rather than uniform, with performance shaped by coordination quality, technical capacity, and the reliability of information systems. Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisio",
+  "doi": "10.83842/k2t7rx92",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Attestation of Electronic Identification Schemes Based on Secure Channels Through Security Microcontrollers",
+  "url": "https://zenodo.org/records/25487101",
+  "published": "2025-01-01",
+  "authors": [
+   "Genchev, Stefan",
+   "Wüstrich, Lars",
+   "Carle, Georg"
+  ],
+  "summary": "This paper presents AttApp, a novel mechanism for attestation in Authenticated Key Exchange + Secure Channel (AKE+SC) electronic identification (eID) schemes. AttApp enhances auditability and enables the use of AKE+SC in scenarios that require proof of authentication, such as Know Your Customer compliance. By leveraging a Trusted Execution Environment, AttApp ensures the integrity of authentication attestations while mitigating insider threats. Furthermore, it is specifically designed for deployment on resource-constrained Security Microcontrollers (ICCs). We implement AttApp as a JavaCard applet, demonstrating its feasibility and evaluating its performance on commercially available ICCs. The key contributions of this work include (i) a novel attestation framework for eID schemes based on Extended Access Control as an instance of AKE+SC, (ii) a JavaCard-based implementation compatible with existing ICCs, (iii) a security analysis of the proposed approach, and (iv) an empirical assessment of its performance on real-world hardware.",
+  "doi": "10.1007/978-3-032-00639-4_5",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Poster: The FAIRer Path Forward: Advancing Research Infrastructures for Unified Reproducibility and Usability",
+  "url": "https://zenodo.org/records/25487032",
+  "published": "2025-12-01",
+  "authors": [
+   "Hauser, Eric",
+   "Warmuth, Kilian",
+   "Späth, Johannes",
+   "Carle, Georg"
+  ],
+  "summary": "Artifact evaluation places a significant burden on both authors and reviewers: Authors must package bespoke experimental setups, while committees struggle to validate them. Research Infrastructures (RIs) offer tools to support reproducibility, yet interoperability remains limited due to insufficient standardization efforts. To address this, we propose new standards that unify RIs through a formal experiment execution format and topology management for networked experiments. In addition, we advance sustainability through integrated energy analysis and modeling. Together, these contributions improve reproducibility, enable cross-RI collaboration, and foster more sustainable experiments. This makes RIs more FAIR---particularly by strengthening interoperability and reusability---while aiding broader adoption across the (network) research community.",
+  "doi": "10.1145/3765515.3771744",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "poster",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "RISE: An RO-Crate Profile for Standardizing Research Infrastructure Experimental Artifacts",
+  "url": "https://zenodo.org/records/25486579",
+  "published": "2026-07-01",
+  "authors": [
+   "Hauser, Eric",
+   "Warmuth, Kilian",
+   "Kempf, Marcel",
+   "Harte, Lennard",
+   "Carle, Georg"
+  ],
+  "summary": "Experiments executed in Research Infrastructures (RIs) produce rich data, yet the consistent packaging of results and their associated experimental context remains challenging. The resulting artifacts often become black-box archives that others struggle to interpret or build upon. Research Object Crate (RO-Crate) addresses this challenge by enabling researchers to bundle research data with structured metadata. However, its open design does not specify how to describe domain-specific aspects of experimentation in RI environments. With the formal introduction of profiles in RO-Crate version 1.2, we identify an opportunity to close this gap. We present Research Infrastructure Shareable Experiments (RISE), an RO-Crate profile that standardizes the packaging of RI-driven experiments by documenting what was executed, in which environment, and with which results. The specification is publicly available as a fully defined Profile Crate, complete with a formal vocabulary and type declarations. We additionally provide a visualization website that renders profile-conformant crates as interactive, human-readable views. Researchers can explore experimental metadata about the environment, inspec",
+  "doi": "10.1145/3820002.3828591",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exact Lossy 2D Hyperbolic Mirror-Twin Refraction Versus 3D Thin-Slab Modal Mismatch in Calibrated alpha-MoO3",
+  "url": "https://zenodo.org/records/25485817",
+  "published": "2026-12-21",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "All-angle reflectionless impedance matching at a lossy hyperbolic mirror-twin boundary is mathematically exact in 2D bulk&mdash;but breaks down at oblique incidence in realistic 100&ndash;200 nm alpha-MoO3 flakes. Extending the lossless 2D mirror-twin identity into the complex damped hyperbolic regime (Z_L = Z_R for all real k_y, arbitrary +/-theta, and arbitrary loss under the passive branch Im(k_x) &gt; 0 &lt;=&gt; S_x &gt; 0; |r| &lt;= 1e-16 and numerator cancellation formally certified in axiom-free Lean 4.16.0 Theorem G8b), we distinguish strictly between all-angle impedance matching and negative refraction, and benchmark calibrated Alvarez-Perez (2020) and Zheng (2019) alpha-MoO3 attenuation, canalization cutoff (933.5 cm^-1), asymmetric +/-5 deg misorientation (2.11% vs. 9.91% at 925 cm^-1), full graded-wall reflection peaks (14.7% via 0 deg; 19.8% via 90 deg), and stitched-flake air-gap scaling (25&ndash;200 nm: R = 0.0094%&ndash;0.589% at k_y=0, 0.237%&ndash;13.57% at k_y=3 k_0). Solving the analytical 3D freestanding-slab dispersion at 910 cm^-1 (100 nm and 200 nm flakes) confirms that all oblique modes k_y/q_0 in [0, 0.8] lie inside the propagating hyperbolic sector (Re ",
+  "doi": "10.5281/zenodo.25485817",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Spin-Nematic d-Wave Fermi Surfaces in Neutron-Star Cores: Direct Urca Kinematics, Relativistic Quadrupoles, Dual-Harmonic LVK O4a Bounds, and Orientational Domain Coarsening",
+  "url": "https://zenodo.org/records/25485569",
+  "published": "2026-12-21",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "How tightly do LIGO&ndash;Virgo&ndash;KAGRA O4a continuous gravitational waves and NICER radii squeeze a phenomenological d-wave spin-nematic neutron-star core? Combining exact Direct Urca kinematics (npe and npe-mu matter; bidirectional open solid-angle behavior and 98.1x muon suppression alongside microscopic saturation-density G2(n0) &gt; 0), static even-parity l=2 general-relativistic quadrupole integrations across seven Read et al. (2009) nuclear equations of state (quasi-universal kappa_GR(C) = 6.521 C^2 - 8.680 C + 2.580), an axiom-free Lean 4.16.0 proof of the exact 11/14 potential + 3/14 curl spherical Neumann Helmholtz decomposition, and exact dual-harmonic C21+C22 limits across all 45 targeted LVK O4a pulsars (C21 = h0 sin(chi) cos(chi), C22 = (1/2) h0 sin^2(chi), crossover chi_* = 31.72 deg for PSR J0437-4715), we tighten the small-obliquity oblate-alignment cone on the unpinned single-coherent-director branch by 111.7x&ndash;114.9x (down to 0.00284 deg at delta_d = 0.01) and by 1,675x&ndash;1,724x (down to 0.0454 arcsec at the Direct Urca benchmark |delta_d| = 0.15). On the alternative multi-domain branch, because antiphase boundaries cannot cancel epsilon ~ delta_d^2 ",
+  "doi": "10.5281/zenodo.25485569",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sharp Steering Ceilings, Optimal One-Sided Device-Independent Self-Testing, Matched-Setting Qutrit Enhancements, and Security Boundaries in Quantum Star Networks",
+  "url": "https://zenodo.org/records/25482857",
+  "published": "2026-12-21",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "How tightly does entanglement monogamy cap simultaneous quantum steering from one central hub to k remote users&mdash;and can an optimal two-Kraus channel certify the extremal star state more than twice as robustly as identity extraction with zero floating-point error? This open-science release provides the camera-ready manuscript, 29 machine-checked pure-kernel Lean 4.16.0 proofs ( 0 sorry , 0 Classical.choice ), 415 exact Q(&radic;6) algebraic Bernstein certificates, 10,070 150-bit interval-arithmetic boxes, and continuous-sphere local hidden state (LHS) certificates establishing four sharp results for permutation-symmetric quantum star networks: Sharp All- k , All- d A Qubit-Leaf Steering Ceiling (Theorem 1): For arbitrary finite hub dimension d A , arbitrary dichotomic hub observables A x , A y , and k &ge; 1 qubit leaves, the asymmetric steering witness obeys the exact universal bound R out 2 = ⟨ A x X̄⟩ 2 + ⟨ A y Ȳ⟩ 2 + ⟨ I A Z̄⟩ 2 &le; 1 + 1/(2 k &minus; 1), uniquely saturated by the biased W -star |&Psi; k ( s *)⟩ at s * = k /(4 k &minus; 2) (verified with zero violations across 10,000 random pure, mixed, and non-symmetric star states). Universal Optimal Two-Kraus 1SDI Self",
+  "doi": "10.5281/zenodo.25482857",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Conclusion: What Formal and Informal Networks Can Learn from Each Other",
+  "url": "https://doi.org/10.18574/nyu/9781479837021.003.0009",
+  "published": "2027-12-31",
+  "authors": [],
+  "summary": "",
+  "doi": "10.18574/nyu/9781479837021.003.0009",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Evaluating green solvent selection with uneven capacity in Senegal through a postdoctoral lens",
+  "url": "https://zenodo.org/records/25487475",
+  "published": "2006-03-01",
+  "authors": [
+   "Bell1, Aisha"
+  ],
+  "summary": "For researchers, the study offers a reproducible account of how green solvent selection with uneven capacity can be investigated in a setting where data are partial and context is consequential. Overall, the study provides a large, context-sensitive account of green solvent selection with uneven capacity that can inform future research, policy refinement, and professional practice in comparable settings. The argument is intentionally specific to Senegal and chemistry, because generic prescriptions risk hiding the mechanisms that matter most in practice in Senegal when green solvent selection with uneven capacity is considered. Attention is given to efficiency, which serves as the main evaluative lens for interpreting the evidence and organizing the argument as far as green solvent selection with uneven capacity in Senegal is concerned. This postdoctoral study examines green solvent selection with uneven capacity in Senegal, situating the problem within the broader field of chemistry. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (Hernandez et al in Senegal whe",
+  "doi": "10.83842/vx93t249",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A postdoctoral assessment of water-splitting electrocatalysts with fragmented governance for Western Sahara",
+  "url": "https://zenodo.org/records/25487447",
+  "published": "2006-03-01",
+  "authors": [
+   "Hill1, Elena",
+   "Hassan1, Mina",
+   "Stewart1, Kenji"
+  ],
+  "summary": "The central objective is to explain how water-splitting electrocatalysts with fragmented governance is shaped by local institutions, resource conditions, and practical implementation choices in Western Sahara. Attention is given to resilience, which serves as the main evaluative lens for interpreting the evidence and organizing the argument where water-splitting electrocatalysts with fragmented governance is concerned in Western Sahara. By comparing observed patterns with documented expectations, the study identifies where progress is plausible in the short term and where deeper structural change would be required for water-splitting electrocatalysts with fragmented governance in Western Sahara. For researchers, the study offers a reproducible account of how water-splitting electrocatalysts with fragmented governance can be investigated in a setting where data are partial and context is consequential. The results also indicate that small operational adjustments can matter substantially when they target clearly identified bottlenecks and when responsibilities are unambiguous in the Western Sahara experience of water-splitting electrocatalysts with fragmented governance. The evidence",
+  "doi": "10.83842/4ac17q75",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Assessment feedback quality during institutional transition outcomes in Poland: evidence from postdoctoral research",
+  "url": "https://zenodo.org/records/25487432",
+  "published": "2006-03-01",
+  "authors": [
+   "Collins1, Isla",
+   "Wang1, Hana",
+   "Brooks1, Diego",
+   "Gray1, Darius"
+  ],
+  "summary": "The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value for assessment feedback quality during institutional transition in Poland. Overall, the study provides a large, context-sensitive account of assessment feedback quality during institutional transition that can inform future research, policy refinement, and professional practice in comparable settings. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (Green 2004) where assessment feedback quality during institutional transition is concerned in Poland. Attention is given to coordination, which serves as the main evaluative lens for interpreting the evidence and organizing the argument in the Poland experience of assessment feedback quality during institutional transition. The evidence base combines lab measurements spanning 1997-2002 with around 48 firms, allowing the analysis to connect documented patterns with interpretive judgement where assessment feedback quality during insti",
+  "doi": "10.83842/crt24g95",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Designing responses to high-entropy alloy stability in early implementation in Mongolia: a postdoctoral study",
+  "url": "https://zenodo.org/records/25487428",
+  "published": "2006-03-01",
+  "authors": [
+   "Garcia1, Jun",
+   "Cox2, Miriam",
+   "Bailey3, Peter"
+  ],
+  "summary": "Attention is given to feasibility, which serves as the main evaluative lens for interpreting the evidence and organizing the argument for high-entropy alloy stability in early implementation in Mongolia. The research design uses lab-scale performance evaluation, chosen because it permits a structured reading of evidence under the conditions that characterize Mongolia as far as high-entropy alloy stability in early implementation in Mongolia is concerned. By comparing observed patterns with documented expectations, the study identifies where progress is plausible in the short term and where deeper structural change would be required in Mongolia when high-entropy alloy stability in early implementation is considered. For researchers, the study offers a reproducible account of how high-entropy alloy stability in early implementation can be investigated in a setting where data are partial and context is consequential. For practitioners and decision-makers in Mongolia, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible in the Mongolia experience of high-entropy alloy stability in ea",
+  "doi": "10.83842/h81kd440",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Language use in border communities during rapid growth in Congo (Congo-Brazzaville): a postdoctoral field investigation",
+  "url": "https://zenodo.org/records/25487427",
+  "published": "2006-03-01",
+  "authors": [
+   "Powell1, Nikhil"
+  ],
+  "summary": "For researchers, the study offers a reproducible account of how language use in border communities during rapid growth can be investigated in a setting where data are partial and context is consequential. Attention is given to risk, which serves as the main evaluative lens for interpreting the evidence and organizing the argument as far as language use in border communities during rapid growth in Congo (Congo-Brazzaville) is concerned. Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation where language use in border communities during rapid growth is concerned in Congo (Congo-Brazzaville). The results also indicate that small operational adjustments can matter substantially when they target clearly identified bottlenecks and when responsibilities are unambiguous in Congo (Congo-Brazzaville) in relation to language use in border communities during rapid growth. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable World Bank (1985) in Congo (",
+  "doi": "10.83842/zee73x55",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "How Mauritius can address microgrid stability control under climate pressure: a postdoctoral inquiry",
+  "url": "https://zenodo.org/records/25487367",
+  "published": "2006-06-01",
+  "authors": [
+   "Kim1, Salma",
+   "Richardson2, Rania",
+   "Long1, Hana"
+  ],
+  "summary": "The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value in the Mauritius experience of microgrid stability control under climate pressure. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (Wilson and Santos 1984) in the Mauritius experience of microgrid stability control under climate pressure. This postdoctoral study examines microgrid stability control under climate pressure in Mauritius, situating the problem within the broader field of electrical engineering. The argument is intentionally specific to Mauritius and electrical engineering, because generic prescriptions risk hiding the mechanisms that matter most in practice where microgrid stability control under climate pressure is concerned in Mauritius. The research design uses load-profile analysis, chosen because it permits a structured reading of evidence under the conditions that characterize Mauritius in Mauritius in relation to microgrid stability control under climate pre",
+  "doi": "10.83842/zwsfzg41",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Designing responses to drought-tolerant cropping for vulnerable groups in Spain: a postdoctoral study",
+  "url": "https://zenodo.org/records/25487508",
+  "published": "2006-07-01",
+  "authors": [
+   "Schmidt1, Paula",
+   "Rogers1, Lina",
+   "Mitchell1, Yusuf",
+   "Green1, Tariq"
+  ],
+  "summary": "The argument is intentionally specific to Spain and agriculture and food systems, because generic prescriptions risk hiding the mechanisms that matter most in practice where drought-tolerant cropping for vulnerable groups is concerned in Spain. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (Spain Ministry of Planning 1975) as far as drought-tolerant cropping for vulnerable groups in Spain is concerned. Attention is given to efficiency, which serves as the main evaluative lens for interpreting the evidence and organizing the argument in the Spain experience of drought-tolerant cropping for vulnerable groups. The results also indicate that small operational adjustments can matter substantially when they target clearly identified bottlenecks and when responsibilities are unambiguous for drought-tolerant cropping for vulnerable groups in Spain. The research design uses comparative production study, chosen because it permits a structured reading of evidence under the conditions that characterize Spain where drought-tolerant cropping for vulnerable groups is concern",
+  "doi": "10.83842/cw85w480",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Microfluidic pump design during rapid growth outcomes in Tanzania: evidence from postdoctoral research",
+  "url": "https://zenodo.org/records/25487483",
+  "published": "2006-07-01",
+  "authors": [
+   "Tanaka1, Victor",
+   "Johnson2, Maya",
+   "Ward3, Khaled"
+  ],
+  "summary": "Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation in Tanzania in relation to microfluidic pump design during rapid growth. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (Tanzania Ministry of Industry 1966) for microfluidic pump design during rapid growth in Tanzania. The evidence base combines field notes spanning 1998-2003 with around 48 schools, allowing the analysis to connect documented patterns with interpretive judgement in Tanzania in relation to microfluidic pump design during rapid growth. This postdoctoral study examines microfluidic pump design during rapid growth in Tanzania, situating the problem within the broader field of mechanical engineering. Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations in the Tanzania experience of microfluidic pump design during rapid growth. The results also indi",
+  "doi": "10.83842/h621h249",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Mapping graph spectral properties for young populations in Sri Lanka: postdoctoral findings and implications",
+  "url": "https://zenodo.org/records/25487434",
+  "published": "2007-03-01",
+  "authors": [
+   "Coleman1, Paula",
+   "Chukwu1, Sergio"
+  ],
+  "summary": "Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation in the Sri Lanka experience of graph spectral properties for young populations. The results also indicate that small operational adjustments can matter substantially when they target clearly identified bottlenecks and when responsibilities are unambiguous where graph spectral properties for young populations is concerned in Sri Lanka. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (Schmidt 2003) where graph spectral properties for young populations is concerned in Sri Lanka. The evidence base combines monitoring logs spanning 1997-2002 with around 312 sites, allowing the analysis to connect documented patterns with interpretive judgement for graph spectral properties for young populations in Sri Lanka. Where information is incomplete, the paper relies on transparent assumptions and bounded claims, distinguishing what the evidence supports from what remains plausible but untested for",
+  "doi": "10.83842/j6t7ma67",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Rethinking heatwave attribution for underserved communities in Lebanon",
+  "url": "https://zenodo.org/records/25487441",
+  "published": "2007-03-01",
+  "authors": [
+   "Umarov1, Kofi",
+   "Wang2, Milan",
+   "Schulz3, Gustavo"
+  ],
+  "summary": "For practitioners and decision-makers in Lebanon, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible in the Lebanon experience of heatwave attribution for underserved communities. The research design uses historical climate reconstruction, chosen because it permits a structured reading of evidence under the conditions that characterize Lebanon where heatwave attribution for underserved communities is concerned in Lebanon. For researchers, the study offers a reproducible account of how heatwave attribution for underserved communities can be investigated in a setting where data are partial and context is consequential. Overall, the study provides a large, context-sensitive account of heatwave attribution for underserved communities that can inform future research, policy refinement, and professional practice in comparable settings. Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation where heatwave attribution for underserved communities is concerned in",
+  "doi": "10.83842/ccwh8b45",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Mapping cancer screening adherence with mobile populations in Zambia: postdoctoral findings and implications",
+  "url": "https://zenodo.org/records/25487621",
+  "published": "2007-04-01",
+  "authors": [
+   "Wright1, Dalia",
+   "Jansen1, Felix",
+   "Gruber1, Takeshi",
+   "Yilmaz1, Miriam",
+   "Mitchell1, Aksana"
+  ],
+  "summary": "Attention is given to efficiency, which serves as the main evaluative lens for interpreting the evidence and organizing the argument as far as cancer screening adherence with mobile populations in Zambia is concerned. The central objective is to explain how cancer screening adherence with mobile populations is shaped by local institutions, resource conditions, and practical implementation choices in Zambia. Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (Wang, 1962) as far as cancer screening adherence with mobile populations in Zambia is concerned. Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations for cancer screening adherence with mobile populations in Zambia. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (Garcia, 1987) where cancer screening adherence with mobile populations is concerned in Zambia. By c",
+  "doi": "10.83842/xtfgfj20",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sim2HW: Modeling Latency Offset Between Network Simulations and Hardware Measurements",
+  "url": "https://zenodo.org/records/25487220",
+  "published": "2024-12-01",
+  "authors": [
+   "Späth, Johannes",
+   "Helm, Max",
+   "Jaeger, Benedikt",
+   "Carle, Georg"
+  ],
+  "summary": "Network modeling often relies on simulation tools due to their flexibility and cost-effectiveness. However, in many cases, those tools can only cover some aspects of real-world networks accurately. Measurements on hardware testbeds are more accurate but require more resources and configuration and are thus frequently impractical for real-world networks. Graph Neural Networks (GNNs) are a promising machine learning approach proven to be especially useful for learning the properties of computer networks. In this paper, we present a GNN-based approach that uses simulation data as an additional input to predict latency values measured on real hardware. We train our model with an existing dataset from a hardware testbed and show that it can predict the latency distribution in unseen topologies with a MAPE of 27.2 % and an MdAPE of 19.8 %.",
+  "doi": "10.1145/3694811.3697820",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "NIRBENCH-DL v0.1.1",
+  "url": "https://zenodo.org/records/25487165",
+  "published": "2026-12-21",
+  "authors": [
+   "Passos, Dário"
+  ],
+  "summary": "NIRBENCH-DL v0.1.1 was developed to compare the out-of-the-box performance of deep learning (DL) architectures designed specifically for near-infrared (NIR) spectral data, without task-specific hyperparameter optimization. The aim is to assess how consistently these architectures generalize across different chemometric tasks and to support the investigation of neural network modules, layer types and architectural choices that are particularly suited to NIR spectral analysis. NIRBENCH-DL has two main objectives: To provide a standardized benchmarking tool that supports the development and evaluation of deep learning architectures for NIR chemometrics. To make publicly available runnable Python implementations of existing architectures, enabling researchers and students to reproduce, investigate, modify and build upon previously published models. The current release (v0.1.1) evaluates&nbsp; 14 deep learning architectures across 30 chemometric regression tasks , using fixed training and test partitions and a common evaluation protocol. Four additional methods serve as reference baselines: optimized partial least squares (PLS) regression and three tabular foundation models (TabPFN-3.5,",
+  "doi": "10.5281/zenodo.25487165",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 23,
+   "license": "apache2.0"
+  }
+ }
+]
