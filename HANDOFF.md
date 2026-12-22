@@ -298,6 +298,10 @@ Sıradaki iş (C devamı b) yapıldı; **sonuç henüz yok** (veri Actions'ta g�
   2026-W50 haftalık raporu bu oturum sırasında henüz üretilmemişti (weekly-report bugün henüz çalışmadı).
 - Denetim yarışmaları: `research/contests/latest.json` (12-13) — açık yarışma yok.
 
+## 2026-12-22 — Çalışma kuralları
+
+`CLAUDE.md` içindeki uzun protokol kısaltıldı, iş kapsamı ve test kuralları eklendi (sahibin kararı). Koda ve deneylere dokunulmadı.
+
 ## Sıradaki işler (sırayla)
 0. **Sıradaki iş (2026-12-14 sonrası):** H-C1 sonucunu oku: `research/gaps/textbacktest-2018-all.json` →
    `summary.verdict` (≈ 2026-12-23'e kadar 18 tohum). `gap-text` çalışmalarının başarılı olduğunu ve 429 olmadığını
