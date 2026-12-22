@@ -1,0 +1,39 @@
+id: P-mathematical-discovery-20261222-11
+project: mathematical-discovery
+status: proposed
+evidence_class: E
+created: '2026-12-22'
+source:
+  title: 'EvoPart: An Open, Lightweight, and Strong Hypergraph Partitioner Evolved with LLM Coder'
+  url: https://arxiv.org/abs/2612.32951v1
+  reliability: preprint
+  published: '2026-12-20'
+  cited_by_count: 0
+claim:
+  text: f 1,186 lines of single-threaded C++ in one file, 22.5x less code th
+  value: 22.5
+  unit: x
+  metric: other
+opportunity_score: 7.0
+score_parts:
+  relevance: 2
+  claims: 3
+  complexity: 0
+  novelty: 0
+  reproducible: 2
+  impact: 0.0
+question: Kaynaktaki iddia (22.5× (other)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine uyarlanabilir
+  mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 22.5× (other) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile
+  ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: 'python -m lab hypothesis new mathematical-discovery "EvoPart: An Open, Lightweight, and Strong Hypergraph
+  Partiti" --source https://arxiv.org/abs/2612.32951v1'

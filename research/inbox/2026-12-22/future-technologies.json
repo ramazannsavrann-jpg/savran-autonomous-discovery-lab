@@ -1,0 +1,728 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code, trained weights and energy measurements for \"Energy-Aware Recognition of Look-Alike Electronic Components on Edge Devices\"",
+  "url": "https://zenodo.org/records/25522021",
+  "published": "2026-12-22",
+  "authors": [
+   "Baiti, Ahmad Awaluddin"
+  ],
+  "summary": "Training and evaluation code (PyTorch), fold-0 trained weights of MobileNetV3-Large, EfficientNet-B0 and ResNet-50, and all derived tables for classifying seven look-alike electronic components (six 74-series logic ICs and a 1 k&Omega; resistor) photographed with 39 smartphone models during an undergraduate electronics practicum. Includes inference and energy-measurement scripts for an Apple M2 laptop (CodeCarbon) and a Raspberry Pi 5 (1 Hz PMIC logging with a USB-C meter calibration), the raw power logs, calibration points, per-image predictions, and the tables and figures of the accompanying article. Component images are not included; they are available from the author on reasonable request. Contributors are identified only by pseudonymous codes (C01&ndash;C65). See README.md for the folder structure and preprocessing.",
+  "doi": "10.5281/zenodo.25522021",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 4
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Weight-Space Model Pruning",
+  "url": "https://arxiv.org/abs/2612.32566v1",
+  "published": "2026-12-19",
+  "authors": [
+   "Shreyas Fadnavis",
+   "Anirudh Rayas",
+   "Praitayini Kanakaraj",
+   "Felix Wyss"
+  ],
+  "summary": "Pre-trained models increasingly have to run on devices with far less memory, compute and energy than went into training them, and pruning, which removes parts of a trained model, is the usual way to make them fit. Without retraining, the two common approaches each involve a trade-off. Unstructured pruning zeroes individual weights and preserves accuracy at moderate sparsity, but the weight matrices stay the same size, so ordinary hardware still multiplies every zero and the model runs no faster. Structured pruning removes whole channels, heads or ranks and does make the matrices smaller, but training-free methods apply the same cut at the same ratio to every layer and lose accuracy once they remove more than one percent of the parameters. In this paper, we introduce weight-space pruning, which treats each layer as its own problem. An LLM agent reads the model's code, weights and activations, decides which layers to change and how, and writes a closed-form edit for each one, such as a low-rank factorization, the removal of channels that almost never fire, or a least-squares refit of the remaining weights, all without gradients or retraining. We evaluated this approach on speech, vis",
+  "doi": null,
+  "arxiv_id": "2612.32566v1",
+  "query": "abs:\"in-memory computing\"",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "TradeFL: Coordinating Resource Trade-offs in Federated Edge Systems",
+  "url": "https://arxiv.org/abs/2612.32000v1",
+  "published": "2026-12-19",
+  "authors": [
+   "Stefan Behfar",
+   "Chunlin Tian",
+   "Richard Mortier"
+  ],
+  "summary": "Federated edge systems combine decisions about client participation, model adaptation, and execution placement, but independently optimized decisions can conflict over shared memory, compute, energy, and network capacity. We present TradeFL, a runtime that coordinates these decisions through a common interface describing their resource demands, dependencies, and mandatory requirements. TradeFL combines compatible alternatives, rejects those predicted to violate resource or deployment constraints, and ranks the remainder by expected utility minus dynamically priced resource cost. After execution, measured resource use corrects demand estimates and updates prices as conditions change. We evaluate TradeFL using measured resource and accuracy results from several training configurations, offline replay over completed runs, and controlled federated training. In replay, TradeFL eliminates the deadline and memory violations incurred by independent scheduling, reducing both rates from 33.3% to zero. Across six online configurations, it matches the highest mean test utility among evaluated schedulers in different model configurations. These results demonstrate the value of policy coordinati",
+  "doi": null,
+  "arxiv_id": "2612.32000v1",
+  "query": "abs:\"in-memory computing\"",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "OGen: Ontology-Grounded Generative UI in Enterprise Design Systems via Knowledge Graphs",
+  "url": "https://arxiv.org/abs/2612.34248v1",
+  "published": "2026-12-21",
+  "authors": [
+   "Seonghyeon Cho",
+   "Chanjun Park"
+  ],
+  "summary": "For enterprises to adopt Generative UI, generated interfaces must consistently adhere to their design systems. Yet large language models incur high inference costs, while pre-designing UIs for all user scenarios is impractical. To address this, we propose OGen, an end-to-end framework that structures design systems as ontologies and supports UI generation within registered design systems using on-device small language models. OGen formalizes a design system as a knowledge graph based on the Atomic Design vocabulary. Given model-extracted requirements, the ontology deterministically derives the composition skeleton, while the model fills content within a closed candidate space. OGen validates generated specifications against the component registry and uses explicit fallbacks for unsupported nodes. OGen also provides OGen Studio, a visual authoring environment for ontologies, together with a rendering runtime, allowing it to be integrated as an add-on without replacing the existing application stack. In the same-model automatic evaluation, OGen placed requested components more completely than a catalog-based baseline. In a separate blinded study comparing systems with different model",
+  "doi": null,
+  "arxiv_id": "2612.34248v1",
+  "query": "abs:\"small language model\" AND abs:\"on-device\"",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "iot-book/Awesome-NPU-Inference-Survey",
+  "url": "https://github.com/iot-book/Awesome-NPU-Inference-Survey",
+  "published": "2026-12-22",
+  "authors": [
+   "iot-book"
+  ],
+  "summary": "A curated survey of on-device LLM inference on NPUs. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "noamvb/local-llm",
+  "url": "https://github.com/noamvb/local-llm",
+  "published": "2026-12-22",
+  "authors": [
+   "noamvb"
+  ],
+  "summary": "On-device Gemma 4 inference host that lends a local LLM to Cannsheet Mobile and Poop Schedule over a signature-gated AIDL service (★1, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quantum Waves Spread Like Heat in Weakly Disordered Crystals, with No Time Limit",
+  "url": "https://zenodo.org/records/25522677",
+  "published": "2026-12-22",
+  "authors": [
+   "Goel, Dave"
+  ],
+  "summary": "In three or more dimensions, a quantum particle in a weakly disordered crystal is expected to diffuse. For the lattice Anderson model at disorder strength λ, diffusion was known only up to times that are a fixed power of 1/λ. We remove this time limit for uniform disorder, in an energy band near the bottom of the free spectrum. As λ→0, we prove that the position of a wave packet with energies in this band, in units of √T/λ, converges in law to an explicit mixture of Gaussians at every time T≫λ^(-2), in probability over the disorder and with no averaging in time. For every fixed small λ, we prove that every fixed quantile of the time- and disorder-averaged displacement is of order √T, that the disorder-averaged mean-square displacement grows at least linearly in T, and that the regularized Kubo-Greenwood conductivity stays above a constant times λ^(-2), with zero Drude weight. We build on the recent proof that the spectrum in this band is purely absolutely continuous. Lean 4 source: https://github.com/david44hello/paper_anderson-quantum-diffusion-no-time-limit/tree/v1/lean (checked with lake comparator using nanoda 0.4.32). 46 of 54 checked statements are proved unconditionally (amo",
+  "doi": "10.5281/zenodo.25522677",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 3,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 11,
+   "license": null
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis",
+  "url": "https://arxiv.org/abs/2612.32345v1",
+  "published": "2026-12-19",
+  "authors": [
+   "Rui Zhang",
+   "Chengzhe Feng",
+   "Jiaqi Cui",
+   "Chengjun Dai",
+   "Junshao Zhang",
+   "Hong Zhu"
+  ],
+  "summary": "AI for AI (AI4AI) enables AI systems to participate directly in building and improving AI itself, with algorithm synthesis emerging as a prominent application where large language model (LLM) agents write, test, and iteratively evolve executable algorithms. Yet existing frameworks remain highly sample-inefficient, generally lacking explicit task planning and candidate assessment prior to implementation as well as effective mechanisms for self-improvement during search. We propose MUSEA (Multi-Agent Self-Evolution for Algorithm Synthesis), a framework toward sample-efficient recursive self-improvement (RSI) in algorithm synthesis. MUSEA coordinates specialized agents for proposal generation, assessment, and implementation within a tree-search loop. To support self-improvement during search, Branch-Global Memory (BGM) distills past expansions into compact local and global experience while maintaining a calibrated review rubric, progressively refining both proposal generation and assessment. Evaluations across mathematical discovery, combinatorial optimization, and machine learning demonstrate promising results with strong sample efficiency.",
+  "doi": null,
+  "arxiv_id": "2612.32345v1",
+  "query": "abs:\"mathematical discovery\" AND abs:\"language model\"",
+  "projects": {
+   "mathematical-discovery": 3,
+   "ai-saasavran": 2,
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "FedAHZO: Module-Aware Federated Fine-Tuning without Backbone Backpropagation",
+  "url": "https://arxiv.org/abs/2612.32838v1",
+  "published": "2026-12-20",
+  "authors": [
+   "Fan He",
+   "Min Liu",
+   "Hao Lan",
+   "Jiwu Shu"
+  ],
+  "summary": "Federated fine-tuning of large models on edge devices is severely constrained by client memory, computation, and communication bandwidth. While parameter-efficient fine-tuning (PEFT) reduces the trainable footprint, it still requires memory-intensive backpropagation through a frozen backbone. Zeroth-order (ZO) methods eliminate this backward pass, but applying uniform perturbations across heterogeneous trainable modules contributes to severe accuracy degradation on many-class, non-IID data. To overcome such limitations, we present FedAHZO, a communication-computation co-design framework that assigns update fidelity according to module roles. FedAHZO computes exact analytical head gradients to bypass costly head perturbations, applies uncertainty-guided ZO estimation to PEFT parameters, and employs shared client momentum to stabilize heterogeneous training. Furthermore, its round structure enables client-level parallel execution without altering federated semantics. Evaluations show that while existing forward-gradient baselines collapse below 24% accuracy on many-class tasks, FedAHZO averages 88.1% on CIFAR-100 and 84.6% on TinyImageNet across three seeds. Furthermore, FedAHZO requ",
+  "doi": null,
+  "arxiv_id": "2612.32838v1",
+  "query": "abs:\"in-memory computing\"",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Elijah-J/EnterpriseFizzBuzz",
+  "url": "https://github.com/Elijah-J/EnterpriseFizzBuzz",
+  "published": "2026-12-22",
+  "authors": [
+   "Elijah-J"
+  ],
+  "summary": "656,000+ lines of production-grade enterprise FizzBuzz. 283 infrastructure modules including a hypervisor, CUDA GPU framework, RISC-V simulator, FPGA synthesizer, DNA storage encoder, neuromorphic network, homomorphic encryption, zero-knowledge proofs, and 275 more. All to print Fizz, Buzz, or FizzBuzz. (★10, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "neuromorphic simulator",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The second anchor - would a final boundary of the universe touch us, how would we know, a case for Partridge SETI, nonorientable wormholes, our descendants in reversed habitats, and an open question as a higher goal",
+  "url": "https://zenodo.org/records/25523755",
+  "published": "2026-12-22",
+  "authors": [
+   "Duda, Jarosław"
+  ],
+  "summary": "Would a final boundary of the universe touch us, and how would we know? Quantum field theory is CPT symmetric, with our arrows of time anchored at a low-entropy Big Bang. This sketch asks what a second anchor at the far end of history would mean: a small bias over whole histories, most visible at instabilities and in durable records, cheapest where history branches. It discusses contact rules with a civilization beyond the far end, \"Partridge\" SETI at our own transmitters, nonorientable wormholes and reversed habitats. Tests so far find no signal specific to the hypothesis: gravitational-wave mergers 95:0 forward, IBM quantum processors, neutrino beams, presentiment data, genealogies, close elections and forecasts. Version 13.0 adds Asimov's Seldon Plan read as a history anchored at both ends: crises cost one bit each, a hidden steerer cannot be told from an end condition, and a Plan weaker than about 20 bits could not be proven by those living in it. The open, measurable question is offered as a shared goal for scientific non-believers and AI.",
+  "doi": "10.5281/zenodo.25523755",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 160,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Permanence of Temporary Acts: Artificial Intelligence and the Interval Between Exercises of Authority",
+  "url": "https://zenodo.org/records/25523199",
+  "published": "2026-12-22",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "On May 23, 2025, eight days before a coal-fired power plant in Michigan was scheduled to close permanently, the United States Department of Energy issued an emergency order requiring the plant to remain available to generate electricity. Its owner had announced the retirement in 2021, fifteen years before the end of the plant's intended working life. Michigan approved the retirement in 2022, and the regional electricity grid operator supported it. The federal order was framed as a ninety-day intervention in response to the risk of electricity shortages during the approaching summer. When the first order expired, a second took effect. By November 2026, the department had issued seven successive orders providing for the plant's continued availability through February 12, 2027. Their combined nominal duration amounted to 630 days. Among the considerations cited in the seventh order was the growing demand for electricity from data centers supporting artificial intelligence. Each exercise of emergency authority carried an expiration date. The retirement approved several years earlier had yet to occur. The Permanence of Temporary Acts: Artificial Intelligence and the Interval Between Exe",
+  "doi": "10.5281/zenodo.25523199",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quantum Fisher information of merging incoherent sources",
+  "url": "https://zenodo.org/records/25523268",
+  "published": "2026-12-22",
+  "authors": [
+   "Hamam, Habib"
+  ],
+  "summary": "High-precision verification of axial quantum Fisher information, rank collapse and moment bounds for merging incoherent optical sources. The Python notebook computes per-photon information for Gaussian imaging using analytic overlaps. It includes a three-source deformation, unequal-intensity examples, moment orders one through six and a separate three-dimensional numerical check. The archive includes instructions, dependencies and citation metadata. GitHub: https://github.com/hamamh66/qfi-merging-sources",
+  "doi": "10.5281/zenodo.25523268",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "An Open Source Multi-Paradigm SQUID-MEG Dataset",
+  "url": "https://zenodo.org/records/21172175",
+  "published": "2026-07-03",
+  "authors": [
+   "Tanner, Zoe",
+   "Castleman, Clarise",
+   "Rier, Lukas",
+   "Fildes, Jessikah",
+   "Wolfe, Sarah",
+   "Harrison, Phoebe",
+   "Beer, Anna",
+   "Rea, Molly",
+   "Boto, Elena",
+   "Holmes, Niall"
+  ],
+  "summary": "Magnetoencephalography data set from 275-channel CTF MEG scans of 55 subjects and 5? tasks including anonymized anatomicals processed using FreeSurfer &nbsp; __________________________________________________________________________________ How to organise the data To prevent failed up/downloads due to large filesizes, data have been chunked into several tar archives compressed using gzip. On linux, use the extract_all.sh shell script to extract all directories if the tar utility is available. Alternatively, extract using your tool of choice and arrange the data as shown below. Create a \"BIDS\" directory. Inside \"BIDS\", create a \"derivatives\" directory which in turn should contain \"coreg\" and \"FS_SUBJECTS\". Extract the contents of coreg.tar.gz&nbsp; into \"BIDS/derivatives/coreg/\" Extract the contents of the FS_SUBJECTS*.tar.gz&nbsp; archives into \"BIDS/derivatives/FS_SUBJECTS/\" Extract the contents of the sub-XX-YY.tar.gz archives into \"BIDS/\" BIDS/ ├── derivatives/ │ &nbsp; ├── coreg/ │ &nbsp; └── FS_SUBJECTS/ │ &nbsp; &nbsp; &nbsp; ├── AAL_all_reg_1mm_FS.nii.gz │ &nbsp; &nbsp; &nbsp; ├── ... │ &nbsp; &nbsp; &nbsp; ├── sub-001/ │ &nbsp; &nbsp; &nbsp; ├── sub-002/ │ &nbsp; &nbsp; &n",
+  "doi": "10.5281/zenodo.21172175",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 3,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Thermal conductivity tuning of scalable nanopatterned silicon membranes measured with a three-probe method",
+  "url": "https://zenodo.org/records/23675775",
+  "published": "2026-10-26",
+  "authors": [
+   "Sojo Gordillo, Jose Manuel",
+   "Rodriguez Iglesias, Alex",
+   "Koch, Dominik",
+   "Nigro, Arianna",
+   "Martin Fernandez, Iñigo",
+   "Fernández-Regúlez, Marta",
+   "Salleras, Marc",
+   "Zardo, Ilaria"
+  ],
+  "summary": "This is the dataset for the work \"Thermal conductivity tuning of scalable nanopatterned silicon membranes measured with a three-probe method\" The for each sample the corresponding folder include: &nbsp;- Thermal summary files as a function of temperature. &nbsp;- I-V data folder of the micro-platform at each temperature, including:&nbsp; &nbsp; &nbsp; &middot; Heating curve using the left resistor as heater (and the right as sensor) in 4-w configuration &nbsp; &nbsp; &middot; Heating curve using the left resistor as heater (and the right as sensor) in 2-w configuration &nbsp; &nbsp; &middot; Heating curve using the right resistor as heater (and the left as sensor) in 4-w configuration &nbsp; &nbsp; &middot; Heating curve using the right resistor as heater (and the left as sensor) in 2-w configuration &nbsp; &nbsp; &middot; Summary file with the thermal fits at this temperature (Th data) &nbsp;- Three probe scan data folder:&nbsp; &nbsp; &nbsp; &middot; Left and right balance line scan data &nbsp; &nbsp; &middot; Summary file with the thermal evaluation &nbsp;- Folder with SEM images of the sample, each of them used for assessing one geometrical parameter &nbsp; &nbsp; &middot; Gap ",
+  "doi": "10.5281/zenodo.23675775",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CONTRAST Suspect and non-target screening: Oslofjord case study (sediment and mussels)",
+  "url": "https://zenodo.org/records/25233167",
+  "published": "2026-12-15",
+  "authors": [
+   "Institute of Marine Research",
+   "Sæle Bruvold, Are",
+   "Valdersnes, Stig",
+   "Ali, Aasim"
+  ],
+  "summary": "This dataset holds raw and processed liquid chromatography&ndash;high-resolution mass spectrometry (LC-HRMS) data from blue mussels (Mytilus sp.) and marine sediments collected in the Oslofjord, Norway, on 23-25 September 2025. It was produced in the CONTRAST project (project code 13834). Samples Mussels were collected at five stations along a gradient from Oslo harbour to the outer fjord: S1 Akershuskaia, S2 Gresholmen, S3 Steilene, S4 Solbergstrand and S5 Hvaler. There are three replicates per station (n = 15). Sediments were collected at two stations: Bekkelaget in the inner Oslofjord (25 m depth) and Hvaler in the outer Oslofjord (35 m depth), with five replicates each (n = 10). Procedural blanks are for each matrix. Methods Samples were extracted with a modified QuEChERS procedure using MgSO₄/NaCl partitioning and PSA/ENVI-Carb dispersive SPE clean-up. They were analysed on a Vanquish Flex UHPLC coupled to an Orbitrap Exploris 120. Separation used a C8 column, a water/methanol gradient, 0.4 mL/min and a 27 min run. Acquisition was full scan (R = 120,000, m/z 100&ndash;1000) with data-dependent MS&sup2;, in both positive and negative ESI. Data were processed in Compound Discove",
+  "doi": "10.5281/zenodo.25233167",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "The Causal Geometry of Intelligence",
+  "url": "https://arxiv.org/abs/2612.31566v1",
+  "published": "2026-12-18",
+  "authors": [
+   "Mojtaba Soltanalian"
+  ],
+  "summary": "Intelligence is a remarkable physical phenomenon: one part of the universe can acquire a representation of another and use it to anticipate and influence events beyond its immediate experience. We derive fundamental laws governing the nature, capabilities and evolution of intelligence from the causal structure of reality and the physical means available to it. Classical information-theoretic quantities alone are insufficient to characterize intelligence and its fundamental requirements, which depend on the geometry of causal relationships and the consequences they jointly make possible. We determine fundamental limits on the capabilities attainable with given resources and, conversely, on the evidence, memory, computation, time and physical work required to achieve prescribed capabilities. We establish when a single learner can approach the minimum memory and work requirements while attaining the optimal exponent of computational growth. We develop a constructive mechanism for this purpose based on the successive formation of intelligence, each discovery guiding the next. Acquired knowledge can make previously uninformative observations informative, replace repeated discovery by ex",
+  "doi": null,
+  "arxiv_id": "2612.31566v1",
+  "query": "abs:\"in-memory computing\"",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Contrail detections and apparent lifetimes from ground-based all-sky cameras at SIRTA and in the COBALT campaign (data for \"Transient contrails – Part 1\")",
+  "url": "https://zenodo.org/records/25390568",
+  "published": "2026-12-18",
+  "authors": [
+   "Driver, Oliver",
+   "Ponsonby, Joel",
+   "Gourgue, Nicolas",
+   "Boucher, Olivier",
+   "Stettler, Marc",
+   "Gryspeerdt, Edward"
+  ],
+  "summary": "This dataset accompanies the manuscript \"Transient contrails &ndash; Part 1\". It contains the contrail detections, apparent contrail lifetimes and sampled meteorology used in that paper, for one ground-based all-sky camera at the SIRTA observatory (Palaiseau, France) and four all-sky cameras of the COBALT campaign in southern England (cameras 3-7, 5-1, 5-3 and 5-4), from November 2024 to early November 2025. &nbsp; For each overhead flight, the expected position of its contrail in the camera image was predicted from the aircraft track and winds. The image was then searched for a trail at that position, and where one was found, its length was measured. The files give the outcome of every detection attempt; the length and apparent lifetime of each measured contrail; ERA5 temperature, humidity and winds at the aircraft position, for detections and for a random sample of overhead flights; and the stratified samples and hand labels used to evaluate detection performance. The analysis code is transitrails (see Related works). All paper results that use these data can be reproduced from the files here. &nbsp; Aircraft were identified using ADS-B data recorded from adsb.fi (https://adsb.fi",
+  "doi": "10.5281/zenodo.25390568",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Does Specificity Matter? Testing the Impact of Behaviour-Specific Misinformation on Intentions and Behaviour. Dataset and Material",
+  "url": "https://zenodo.org/records/25380432",
+  "published": "2026-12-18",
+  "authors": [
+   "Navarre, Aglaé",
+   "Greene, Ciara"
+  ],
+  "summary": "This is the dataset and material used in a study aiming to&nbsp;test whether misinformation targeting a specific behaviour has a stronger effect on that behaviour than more general misinformation about the same topic.&nbsp;",
+  "doi": "10.5281/zenodo.25380432",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "other",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quality and Rigour Project (ITD-Alliance): Discussion Session Documentation and Survey Data, 2023–2026",
+  "url": "https://zenodo.org/records/25489459",
+  "published": "2026-12-21",
+  "authors": [
+   "Michelini, Gabriela",
+   "Di Giulio, Antonietta"
+  ],
+  "summary": "This dataset documents the Quality and Rigour Project of the Working Group Toolkits &amp; Methods of the ITD-Alliance, which explores criteria for assessing the quality and rigour of inter- and transdisciplinary (ITD) methods. It contains (1) the documentation of six online events held between 2023 and 2025, as screenshots of the collaborative boards and session notes, with personal names removed; (2) the instrument, anonymised responses and coding of a survey of the ITD community on these criteria (April&ndash;July 2026); and (3) the Living Document compiling the criteria collected in the sessions (version December 2026).",
+  "doi": "10.5281/zenodo.25489459",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Production of Necessity: Artificial Intelligence and the Grounds for Renewing a Temporary Arrangement",
+  "url": "https://zenodo.org/records/25506676",
+  "published": "2026-12-21",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "On October 19, 2026, the United States Department of Health and Human Services published notice of its intention to award a contract to Anthropic without inviting competing bids. The department explained that the artificial intelligence models belonged to a single supplier and that the service it required was already integrated into its computer systems. The proposed arrangement would preserve access to those models until the department completed a competition involving several suppliers. Four months earlier, the Treasury Inspector General for Tax Administration had published the results of an examination of the contracts supporting sixty-one cloud systems used by the Internal Revenue Service. The agency could not locate the contracts for nineteen systems. Of the forty-two it located, thirty-five lacked at least one element of an exit strategy and seven made no provision for one. The two records concern different institutions and different purchasing arrangements. Together they raise a question about the circumstances under which an organization comes to regard the continuation of an existing service as its only practicable choice. The Production of Necessity: Artificial Intelligen",
+  "doi": "10.5281/zenodo.25506676",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Displacement of Repair: Artificial Intelligence and Competing Claims After a Mistaken Exclusion",
+  "url": "https://zenodo.org/records/25524332",
+  "published": "2026-12-22",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "In October 2025, a hospital in the United States reported that an internal audit had identified four heart transplant patients whose registrations on the national organ matching system restricted acceptable donors to those aged 98 or 99. The restriction effectively prevented the patients from receiving organ offers. A subsequent examination by the Health Resources and Services Administration identified 104 registrations at 32 hospitals with restrictions capable of preventing offers, approximately seven in ten of which were marked active. The particular restriction limiting donors to ages 98 and 99 had appeared in more than 700 registrations over the preceding two years. Originally authorized during the COVID-19 pandemic as a means of temporarily suspending offers while allowing patients to accumulate waiting time, the practice continued beyond the emergency. One hospital reported that a lapse in its review procedures during a staff absence had left two patients subject to restrictions longer than intended. Correcting their registrations could restore their eligibility for future offers. Any organ that might have reached them during their exclusion and subsequently been transplanted",
+  "doi": "10.5281/zenodo.25524332",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "China COVID-19 News Use and Misinformation Sharing Survey",
+  "url": "https://zenodo.org/records/25524200",
+  "published": "2026-12-22",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "This research package contains materials for a study on multi-platform news use and misinformation sharing during the early stages of the COVID-19 outbreak in mainland China. It includes the survey dataset (N = 1,064), questionnaire items, statistical analysis results, analysis syntax and commands, and supplementary research materials. These files are provided to support the transparency, reproducibility, and verification of the research findings.",
+  "doi": "10.5281/zenodo.25524200",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 8,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "WRF Model Output Data for the Assessment of Irrigation Impacts During the 2003 Drought and Heat Wave in Germany and the Po River Valley",
+  "url": "https://zenodo.org/records/25522599",
+  "published": "2026-12-22",
+  "authors": [
+   "Petrovic, Dragan"
+  ],
+  "summary": "This datasets contain the WRF model output data used to analyze the impacts of irrigation during the 2003 drought and heat wave in Germany and the Po River Valley. The data support the results presented in Sections 3.1&ndash;3.3 of the associated manuscript, covering temperature, soil moisture, and diurnal cycles of surface temperature, planetary boundary layer height, and turbulent heat fluxes. The dataset also includes the WRF namelist.input file documenting the model configuration. Further details on the data organization and contents are provided in the accompanying README file.",
+  "doi": "10.5281/zenodo.25522599",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "СУНЪИЙ ИНТЕЛЛЕКТ: ИНСОНИЯТ ТАРАҚҚИЁТИНИНГ ЯНГИ БОСҚИЧИ ВА КЕЛАЖАК ИМКОНИЯТЛАРИ",
+  "url": "https://zenodo.org/records/25524313",
+  "published": "2026-12-22",
+  "authors": [
+   "Абдуқахҳорова, Мушарраф Қабуловна"
+  ],
+  "summary": "СУНЪИЙ ИНТЕЛЛЕКТ: ИНСОНИЯТ ТАРАҚҚИЁТИНИНГ ЯНГИ БОСҚИЧИ ВА КЕЛАЖАК ИМКОНИЯТЛАРИ",
+  "doi": "10.5281/zenodo.25524313",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Conversion of Advantage: Artificial Intelligence and the Use of Knowledge Gained in Service",
+  "url": "https://zenodo.org/records/25523866",
+  "published": "2026-12-22",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "In February 2026, Germany's competition authority, the Bundeskartellamt, prohibited Amazon from continuing to apply automated price limits in their existing form to independent sellers operating on its German marketplace. According to the authority, Amazon's German website accounted for approximately sixty percent of the country's online shopping. More than 200,000 independent sellers offered goods through the platform, accounting for approximately sixty percent of what was sold on the site. Amazon's own retail business accounted for the remaining forty percent. The company employed automated methods, including machine learning, to calculate upper price limits for independent sellers' offers. Offers exceeding those limits could be removed from the site or excluded from the prominent buying panel through which most purchases were made. The authority's objection concerned the exercise of this discretion by a company that participated in the same market as the businesses whose offers it influenced. Amazon has appealed the decision. The Conversion of Advantage: Artificial Intelligence and the Use of Knowledge Gained in Service examines the distinction between the competitive advantage ",
+  "doi": "10.5281/zenodo.25523866",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Homogenised terrestrial gravity catalogue and 0.05° anomaly grids for Nigeria",
+  "url": "https://zenodo.org/records/25523011",
+  "published": "2026-12-22",
+  "authors": [
+   "Odumosu, Joseph",
+   "Aransiola, Blessing"
+  ],
+  "summary": "This record contains the homogenised terrestrial gravity catalogue for Nigeria and 0.05&deg; free-air, complete Bouguer and Airy isostatic anomaly grids, computed by remove&ndash;compute&ndash;restore least-squares collocation with XGM2019e and a spectrally consistent residual terrain model. Records from the Bureau Gravim&eacute;trique International archive and the Primary Gravity Network of Nigeria (PGNN) were reduced to GRS80 with second-order free-air and atmospheric corrections. The grids include formal errors of the collocated residual signal and a coverage flag showing where terrestrial observations constrain the solution (about 68% of Nigeria). Appendix 1 holds the grid nodes. Appendix 2 holds the supplementary tables and the station catalogue. The Python processing scripts (Appendix 3) will be added in a later version of this record. See README.txt for column definitions and conventions. This dataset supports the article \"Building a homogenised terrestrial gravity archive and anomaly grids for Nigeria by remove&ndash;compute&ndash;restore collocation\" (Journal of Applied Geophysics, under review).",
+  "doi": "10.5281/zenodo.25523011",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Punjab flood losses, river discharge, rainfall and population, 1992 to 2024: data and code",
+  "url": "https://zenodo.org/records/25522984",
+  "published": "2026-12-22",
+  "authors": [
+   "Khan, Muhammad Saad",
+   "Hussain, Zohaib"
+  ],
+  "summary": "Data and code for the article \"Hydrological signal in three decades of flood loss records in Punjab, Pakistan, 1992 to 2021\" (Khan and Hussain, under review at Critical Insights in Climate Change). The data file holds annual and district flood losses in Punjab from the returns of the Provincial Disaster Management Authority (1992 to 2021), the yearly peak outflow at 21 river stations from the Federal Flood Commission (1992 to 2024), July to September rainfall from CRU TS, and census based population. The first sheet lists all sources. The sheet Corrections lists every value changed since the first submission, with its source and reason. The R Markdown file reproduces every table and figure of the article. See Read_me.docx.",
+  "doi": "10.5281/zenodo.25522984",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Beyond Worst-Case Asymptotics: Memory-Bandwidth Roofline Modeling, Smoothed Complexity, and Cache-Resident RNS/Primorial Architectures",
+  "url": "https://zenodo.org/records/25523490",
+  "published": "2026-12-22",
+  "authors": [
+   "RUSIASHVILI, GIORGI"
+  ],
+  "summary": "Abstract Classical algorithm analysis in computational number theory and cryptographic engineering relies predominantly on worst-case asymptotic operation counts, implicitly assuming uniform memory access costs. Yet as modern multi-core and hardware-accelerated computing demonstrates&mdash;from large-scale parallel graph traversal (Graph 500) to post-quantum polynomial convolutions&mdash;real execution throughput is governed not by raw arithmetic operation counts, but by memory bandwidth limits (DRAM bottlenecks) , arithmetic intensity (operations per byte transferred) , and cache hierarchy residency . Synthesizing Freeman Dyson&rsquo;s epistemological duality between unifying theoretical \"birds\" and constructive algorithmic \"frogs\" with Spielman&ndash;Teng smoothed complexity and the Roofline performance model, this paper bridges three previously disconnected layers of our modular arithmetic research program: (1) the variational Duality Invariant I(N) &le; 2.00 in the integer field, (2) the cache-local primorial Gap-Jump Sieve, and (3) Boolean circuit depth lower bounds ( ACC ⁰ [q] vs. TC ⁰ ) for Residue Number Systems (RNS). We formulate a hardware-aware Memory-Hierarchy Roofline",
+  "doi": "10.5281/zenodo.25523490",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 33,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Geographic Commitment as a Key to Understanding Willingness to Join Residency Programs in Remote Regions: Research Dataset",
+  "url": "https://zenodo.org/records/25523380",
+  "published": "2026-12-22",
+  "authors": [
+   "Davidson, Halel",
+   "Rose, Adam",
+   "Gershov West, Debra",
+   "Perlov, Nadav",
+   "Belinsky, Alexey",
+   "Goshen, Vered",
+   "Segal Rosenboim, Yifat"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25523380",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "QCAForge: Desktop application for the design, simulation and analysis of binary and multi-valued quantum-dot cellular automata",
+  "url": "https://zenodo.org/records/25523255",
+  "published": "2026-12-22",
+  "authors": [
+   "Janež, Miha",
+   "Krajnc, Miha",
+   "Mraz, Miha",
+   "Lebar Bajec, Iztok"
+  ],
+  "summary": "Cross-platform desktop application of the QCAForge framework for the design, simulation, visual analysis and robustness analysis of binary and multi-valued quantum-dot cellular automata.",
+  "doi": "10.5281/zenodo.25523255",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 18,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Experimental materials for \"Modeling and 'smart' prototyping human-in-the-loop interactions for AmI environments\"",
+  "url": "https://zenodo.org/records/25520846",
+  "published": "2026-12-22",
+  "authors": [
+   "Gil, Miriam",
+   "Albert, Manoli",
+   "Fons, Joan",
+   "Pelechano, Vicente"
+  ],
+  "summary": "Experimental materials of the article: Gil, M., Albert, M., Fons, J., &amp; Pelechano, V. (2022). Modeling and \"smart\" prototyping human-in-the-loop interactions for AmI environments. Personal and Ubiquitous Computing, 26(6), 1413&ndash;1444. https://doi.org/10.1007/s00779-020-01508-x The article proposes a model-driven method to design, prototype and validate human-in-the-loop (HiL) interactions in Ambient Intelligence environments, and evaluates it on the case study of an SAE level 3 autonomous car. This record contains the three documents that the article links in its footnotes 8, 9 and 10: RequirementsSpecification.pdf: requirements specification of the Takeover collaborative task, given to the participants in the evaluation of the method by interaction designers. TaskDescriptionDocument.pdf: activities carried out by those participants (design, prototype and validate the Takeover task). AutonomousCarSpecification.pdf: technical report specifying the six collaborative tasks of the autonomous car, the initial HiL design used in the evaluation with end users. The documents were originally published at http://hil.tatami.webs.upv.es/docs/, which is no longer available. README.md li",
+  "doi": "10.5281/zenodo.25520846",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "other",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

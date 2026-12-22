@@ -1,0 +1,540 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Matrix Multiplier Unit Based on LUTRAM Memory-Distributed Systolic Arrays on FPGAs",
+  "url": "https://arxiv.org/abs/2612.33878v1",
+  "published": "2026-12-21",
+  "authors": [
+   "Jhon Gaitán Aguilar",
+   "Paulo C. Cordero Villalobos",
+   "Fabián A. Picado García",
+   "Luis G. León-Vega",
+   "Jorge Castro-Godínez"
+  ],
+  "summary": "Systolic arrays have gained renewed relevance driven by the computational demands of modern deep learning workloads, where matrix operations represent a dominant bottleneck. This work proposes the design and optimization of a matrix multiplication accelerator based on a systolic array, evaluated on an AMD Kria KV260 FPGA platform. This work uses High-Level Synthesis with Vitis HLS 2023.2 for rapid architectural exploration at the Register-Transfer Level. Starting from an open-source baseline design, four incremental optimizations are systematically evaluated: matrix tiling for scalability, array partitioning for memory hierarchy control, shift-register memory bindings to remove BRAM-induced pipeline stalls, and transfer-loop restructuring with direct accumulation to achieve single-cycle initiation intervals. The final design targets $32{\\times}32$ matrix tiles and achieves a latency of 6.9--9.7~$μ$s at 83\\% DSP and 33\\% LUT utilization. When normalized by output count, the optimized architecture delivers a $1.5{\\times}$--$2.1{\\times}$ improvement in throughput over the baseline, while sustaining the larger $32{\\times}32$ problem size within on-chip resource limits.",
+  "doi": null,
+  "arxiv_id": "2612.33878v1",
+  "query": "cat:cs.AR AND abs:\"systolic array\"",
+  "projects": {
+   "virtual-chip": 6
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PulsePins: Open-hardware digital pulse sequencer for time-resolved experiments",
+  "url": "https://zenodo.org/records/25523487",
+  "published": "2026-12-22",
+  "authors": [
+   "Žitko, Rok"
+  ],
+  "summary": "PulsePins is an open-hardware digital pulse sequencer designed for time-resolved experiments in physics. It uses a run-length encoded pulse representation to stream long, complex pulse patterns efficiently. The repository contains FPGA designs, reusable IP cores, hardware design files (schematics, PCB layout), and control software.",
+  "doi": "10.5281/zenodo.25523487",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 3
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 74,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Bit-Level Characterization of Matrix Arithmetic in Google TPUs and AWS Trainium3",
+  "url": "https://arxiv.org/abs/2612.33741v1",
+  "published": "2026-12-20",
+  "authors": [
+   "Jiayi Wang",
+   "Zhichen Zeng",
+   "Jingqun Zhang",
+   "Ang Li"
+  ],
+  "summary": "While a matrix-multiply unit specifies the floating-point formats of its inputs and outputs, its internal arithmetic is typically not disclosed. This arithmetic can differ in the accumulation width, in the order of accumulation and in the stages at which partial results are rounded, which affects the output bits and can in turn affect model training and inference. Previous work has studied the internal arithmetic of GPU tensor cores, while that of commonly used systolic-array-based AI accelerators remains unclear. This work fills the gap by characterizing representative ones, the Google TPU series (v5e, v6e and v7) and AWS Trainium3. From numerical probes on the devices, we recover the arithmetic microarchitecture of their processing elements and model it bit-exactly at the instruction level for the BF16 and FP8 formats. Like GPU tensor cores, the TPU processing elements are dot-product units, but with fewer products. For BF16, the TPU processing element has evolved from two four-product dot products on TPU v5e to four on TPU v6e and to two eight-product dot products on TPU v7, while Trainium3 adds one product at a time like a fused multiply-add. In our evaluation, their BF16 layer",
+  "doi": null,
+  "arxiv_id": "2612.33741v1",
+  "query": "cat:cs.AR AND abs:\"systolic array\"",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and result files for: What Survives the Rewrite: LLM Paraphrasing and the Observable Footprint of State-Linked Coordination on X and Telegram",
+  "url": "https://zenodo.org/records/25520664",
+  "published": "2026-12-22",
+  "authors": [
+   "Verholias, Oleksandr"
+  ],
+  "summary": "Code, drivers and result files for the manuscript \"What Survives the Rewrite\", submitted to EPJ Data Science (2026). The study asks how much of the observable footprint of state-linked coordination remains when an operator rewrites its posts with a language model. Detectors built on shared reposts, links, hashtags, activity times, wording and sentence-embedding similarity are scored while a growing share of the operation's posts is rewritten. The data are two labelled X takedowns (Honduras, UAE; Cima et al., whose comparison accounts were collected through the operations' own hashtags), Russian-language tweets of the Internet Research Agency, and 402 war-related Telegram channels. Rewriting uses a local 1.5-billion-parameter model (Qwen2.5-1.5B-Instruct, GGUF q4_k_m) and, on subsamples, two cloud models (Qwen3.8-27B, gpt-oss-120b, through the Groq API). The record holds the Python pipeline and shell drivers, a README that maps each table and figure of the paper to its script and result file, the list of 842 selected Telegram channels, hashed sample keys (SHA-256 of account and post identifiers with labels and rewrite flags, no text), the labels of the 60 calibration rewrites given ",
+  "doi": "10.5281/zenodo.25520664",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Elijah-J/EnterpriseFizzBuzz",
+  "url": "https://github.com/Elijah-J/EnterpriseFizzBuzz",
+  "published": "2026-12-22",
+  "authors": [
+   "Elijah-J"
+  ],
+  "summary": "656,000+ lines of production-grade enterprise FizzBuzz. 283 infrastructure modules including a hypervisor, CUDA GPU framework, RISC-V simulator, FPGA synthesizer, DNA storage encoder, neuromorphic network, homomorphic encryption, zero-knowledge proofs, and 275 more. All to print Fizz, Buzz, or FizzBuzz. (★10, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "neuromorphic simulator",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FaceValue: degradation battery, analysis code and derived measurements for a video engagement pipeline audit",
+  "url": "https://zenodo.org/records/25518774",
+  "published": "2026-12-22",
+  "authors": [
+   "Ağca, Rıdvan Kağan",
+   "Kutlu, Zeynel"
+  ],
+  "summary": "Code and derived measurements for an audit of a video-based engagement analysis pipeline under controlled recording conditions. Contents. The video-degradation battery with its exact ffmpeg parameters and a manifest of every command; the two-detector plus affect-model pipeline used for scoring; the analysis code that computes effect sizes, noise floors, permutation tests and bootstrap intervals; the preprocessing control; the repeat-run control; the decision-level arm; the projection analysis; a second affect model (EmoNet); PSNR and SSIM for every degraded frame; the silent conditions repeated on all 3,443 clips; participant-level intervals for every ratio; and 29 derived measurement tables with their analysis logs. PREREGISTRATION.md holds the decision rules and a dated change log. Despite that file name, the study was not preregistered with any public registry: the decision rules, thresholds and exclusion criteria were fixed before the data were analysed and archived here, and that is what the file records. Version 2.0.0. Adds the scripts behind several numbers reported in the paper that version 1.0.0 lacked (participant-level ratio intervals, the permutation test of the referen",
+  "doi": "10.5281/zenodo.25518774",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 34,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reproducibility materials for Failure-aware validation of geometry-conditioned neural operators for simulated liver thermal-dose planning",
+  "url": "https://zenodo.org/records/25517791",
+  "published": "2026-12-22",
+  "authors": [
+   "Alizargar, Javad"
+  ],
+  "summary": "Companion reproducibility materials for the manuscript Failure-aware validation of geometry-conditioned neural operators for simulated liver thermal-dose planning , by Javad Alizargar. This retrospective numerical benchmark evaluates fixed neural surrogates against simplified two-dimensional thermal simulations on public CT-derived tumour cross-sections. The retained internal cohort comprises 117 anatomies (81 training, 18 model-selection and 18 test), with 303 anatomies from a second public dataset. The materials provide portable analysis code, case-level results, processed simulation/anatomy inputs, three primary model checkpoints, figure sources and editable scientific manuscript/supplement sources. They preserve empty-region outcomes, negative findings and the original anatomy partitions. Extract the three ZIP files into the same directory, preserving their relative paths, and follow README.md. Each archive includes a SHA-256 file manifest; archive_checksums.csv identifies the exact three archives. Inference and numerical reanalysis use the fixed checkpoints without retraining. Raw CT volumes are excluded. The processed CT crops and masks remain image-derived research data; sim",
+  "doi": "10.5281/zenodo.25517791",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Porcine diseases in Burundi: trilingual classification, documentary evidence and synthesis methods",
+  "url": "https://zenodo.org/records/25522876",
+  "published": "2026-12-22",
+  "authors": [
+   "NIYONKEJE, Edouard",
+   "IRIBAGIZA, Albert",
+   "MVUYEKURE, Emmanuel",
+   "NKURUNZIZA, Sylvère",
+   "SABUKUNZE, Serges",
+   "IRAKOZE, Schadrack",
+   "NIYOKWISHIMIRA, Alfred",
+   "NIYOKWIZERA, Pascal",
+   "NKUNDWANAYO, Canesius"
+  ],
+  "summary": "This dataset provides supporting terminology, documentary evidence and synthesis methods for the critical review &ldquo;Porcine diseases in Burundi: A critical synthesis of current evidence and implications for surveillance, prevention and control&rdquo;. It includes a 26-entry classification of porcine diseases, infections, infestations and clinical syndromes, with English, French and Kirundi terminology and causative agents. Companion tables document linked investigation families, administrative notifications, aggregate veterinary consultation responses and bibliographic search provenance. Two Word documents provide explanatory material, and five CSV files support data reuse. The resource distinguishes laboratory findings in Burundian pigs from administrative notifications, professional observations and multi-species teaching references. The 26 entries do not represent 26 confirmed diseases in Burundi. Administrative counts are not national incidence estimates, and consultation responses are not independently verified diagnoses. Publications arising from the same investigation should not be counted as independent studies. Corresponding authors: Edouard NIYONKEJE, Albert IRIBAGIZA",
+  "doi": "10.5281/zenodo.25522876",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "From RISC-V Advocate to RISC-V Ambassador: Guodong Xu Looks Back on 2026",
+  "url": "https://riscv.org/blog/riscv-advocate-ambassador-guodong-xu/",
+  "published": "2026-12-22",
+  "authors": [
+   "riscv.org"
+  ],
+  "summary": "The post From RISC-V Advocate to RISC-V Ambassador: Guodong Xu Looks Back on 2026 appeared first on RISC-V International .",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://riscv.org/feed/",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "feed": "https://riscv.org/feed/"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/Qwen-2.5-Instruct-Verilog-v2-7B-GGUF",
+  "url": "https://huggingface.co/mradermacher/Qwen-2.5-Instruct-Verilog-v2-7B-GGUF",
+  "published": "2025-05-13",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 187 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 187,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/Qwen-2.5-Instruct-Unverified-Verilog-GT-7B-GGUF",
+  "url": "https://huggingface.co/mradermacher/Qwen-2.5-Instruct-Unverified-Verilog-GT-7B-GGUF",
+  "published": "2025-05-14",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 172 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 172,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Three Year Dataset on Liana Community Phenology in Two Semi-Deciduous Forest Ecosystems in Ghana",
+  "url": "https://zenodo.org/records/17210066",
+  "published": "2025-09-26",
+  "authors": [
+   "Ofosu-Bamfo, Bismark",
+   "Addo-Fordjour, Patrick",
+   "Belford, Ebenezer",
+   "Yawson, Daniel",
+   "Asare, Kwame Baffour",
+   "Buabeng, Isaac Kojo",
+   "Dadeboe, Vanessa Ohui",
+   "Baah, Prince Yeboah",
+   "Sarkodie, Isaac",
+   "Osei-Bonsu, Dennis"
+  ],
+  "summary": "The dataset contains 38-42 months of liana leaf, flower and fruit phenology and climate data in two semi-deciduous forests in Ghana. The dataset includes records of leaf phenology, flower phenology, fruit phenology, rainfall, temperature and relative humidity. Since lianas are sensitive to microclimatic changes (Ofosu-Bamfo et al., in review), we hope that the dataset on their phenology will prove useful for analysing global trends in plant response to changing climate. Subsequent updates will provided at the new phase of the project: Ofosu-Bamfo, B., Aguilar, R., MENSAH, C., Yawson, D., Baah, P. Y., Owusu, A. A., &amp; Zurita-Milla, R. (2025). Phenological Dataset for Ecological Forecasting [Data set]. Zenodo. https://doi.org/10.5281/zenodo.16368331&nbsp;",
+  "doi": "10.5281/zenodo.17210066",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 2,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset: Nerium oleander as an Alternative to Phragmites australis in Mesocosm-Scale Horizontal-Flow Constructed Wetlands for Wastewater Treatment - Supporting information",
+  "url": "https://zenodo.org/records/25517070",
+  "published": "2026-11-22",
+  "authors": [
+   "Dardouri, Sana",
+   "Ennouri, Hajer",
+   "JAOUANI, Atef"
+  ],
+  "summary": "This dataset provides the supporting information for the article &ldquo; Nerium oleander as an Alternative to Phragmites australis in Mesocosm-Scale Horizontal-Flow Constructed Wetlands for Wastewater Treatment&rdquo;. It contains physicochemical and microbiological monitoring data for the planted mesocosm systems, including pH, dissolved oxygen, electrical conductivity, chemical oxygen demand (COD), nitrate, phosphate and Escherichia coli . All parameters were measured in both influent and effluent samples to assess the treatment performance of the systems.",
+  "doi": "10.5281/zenodo.25517070",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Mesa 3: Agent-based modeling with Python in 2025",
+  "url": "https://zenodo.org/records/25518879",
+  "published": "2026-12-22",
+  "authors": [
+   "Hoeven, Ewout",
+   "Kwakkel, Jan",
+   "Hess, Vincent",
+   "Pike, Thomas",
+   "Wang, Boyu",
+   "rht",
+   "Kazil, Jackie"
+  ],
+  "summary": "Highlights Mesa 4.0 alpha 2 is the third pre-release of Mesa 4.0. It makes spaces and random number generation more predictable, brings the Matplotlib and Altair visualization backends much closer together, and reworks the experimental data collection around snapshots. Fixes that were also released in Mesa 3.5.5 are not repeated here, so see its release notes as well. This is an alpha release for early testing: expect rough edges and further breaking changes before 4.0.0. Install it with pip install -U --pre mesa . Breaking changes Each of these has an entry with before-and-after code in the migration guide . Cell connections keyed by coordinate (#4361): Cell.connections is keyed by the neighbour's coordinate in every space, so the same lookup on a grid now returns a different cell without an error. Use the new Cell.directions to look up a neighbour by offset. Cell.connect no longer takes a key , and move_relative only works on grids. Grid movement follows the x/y axes (#4672): Grid2DMovingAgent and HexGridMovingAgent direction names now match the physical positions of cells, with x to the east and y to the north. Existing move() calls go somewhere else, which can change results. R",
+  "doi": "10.5281/zenodo.25518879",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 977,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "HKH12 canopy-cover transfer benchmark: data, code and results for \"Training on Other Sites Costs More Accuracy Than Model Choice or L-Band SAR Can Recover\"",
+  "url": "https://zenodo.org/records/25513749",
+  "published": "2026-12-22",
+  "authors": [
+   "Khan, Muhammad Nabeel Ibrahim",
+   "Ismail, Muhammad Ali"
+  ],
+  "summary": "Data, code and results for a twelve-site test of canopy-cover estimation in mountain forests of the Hindu Kush Himalaya, the Hengduan Mountains and the Tianshan (2019 to 2024, 250 m). MOD44B tree cover is estimated from Sentinel-2, Sentinel-1, ALOS-2 PALSAR-2, MODIS phenology and SRTM terrain with random forest, XGBoost, a multilayer perceptron, an FT-Transformer and TabPFN-2, within site and under transfer to sites not trained on, with and without L-band; hyperparameters are tuned on four separate calibration sites, and GEDI L2B canopy cover is an independent check. Contains the Earth Engine extraction scripts and tables, the modelling matrix (16 sites, 50,176 forest cells, 6 years), the modelling and analysis code, one result row per fit with configuration, seed, run time and library versions, per-cell predictions for every forest cell, the tables and figures of the article, and a dated design record. Contains modified Copernicus Sentinel data (2019 to 2024); ALOS-2 PALSAR-2 data owned by JAXA. Funded by the Ministry of Science and Technology (MoST) Endowment Fund and NED University of Engineering and Technology.",
+  "doi": "10.5281/zenodo.25513749",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SV-SC2-Cauchy: Reproducibility Package for Cross-Source Airborne–Terrestrial LiDAR Point Cloud Registration",
+  "url": "https://zenodo.org/records/25518136",
+  "published": "2026-12-22",
+  "authors": [
+   "Cao, Bo"
+  ],
+  "summary": "This archive provides the frozen Python reference implementation, benchmark evaluation scripts, pre-computed result tables, SE(3) perturbation logs, and vector figure-generation code for the manuscript: \"Cross-Source Airborne&ndash;Terrestrial LiDAR Point Cloud Registration via Surface-Verified Second-Order Compatibility and Safeguarded Cauchy IRLS\" (Bo Cao, submitted to IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, IEEE JSTARS). Contents: - src/: Frozen pure-CPU implementation of SV-SC2-Cauchy (proposed_method.py), baseline and control wrappers (B1: FPFH+RANSAC+ICP, B2: FGR+ICP, B3: FGR+VGICP, B4: SC2-PCR+ICP, B5: SC2-PCR++, B6: MAC, and Ctrl: B4+Cauchy in baselines.py), point cloud I/O, and evaluation metrics. - scripts/: Strictly zero-overlap (R = 8.0 m, d &gt;= 16.0 m) three-site ULS&ndash;TLS plot extractor, full 21-plot x 3-seed (63-trial) ULS&ndash;TLS and 202-pair 3DCSR benchmark/ablation scripts, external WSL2 evaluation wrappers for B7 (official C++ KISS-Matcher 1.0.2) and B8 (zero-shot GPU PointDSC), 202-pair uncapped point-budget control, 3-seed (63-trial) hyperparameter and outdoor voxel sensitivity sweeps, 45-trial degradation tests",
+  "doi": "10.5281/zenodo.25518136",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "JScamd: An Automated Static Taint Analysis Framework for Detecting Cryptographic API Misuses in JavaScript",
+  "url": "https://zenodo.org/records/25517678",
+  "published": "2026-12-22",
+  "authors": [
+   "Xu, Bowen"
+  ],
+  "summary": "JScamd Artifact README This artifact contains JScamd, a static-analysis tool for detecting&nbsp;JavaScript cryptographic misuses, together with packaged test data and scripts&nbsp;for artifact evaluation. The instructions below cover environment setup, a short functionality check, the main reproducibility&nbsp;workflow, expected outputs, and security/privacy notes. The original version of the project contained a leftover API key used for LLM calls. We therefore deleted the corresponding record and updated the Zip package, and the previously left-over API key has also been revoked. 1. Artifact Overview JScamd scans JavaScript projects, extracts cryptography-related files, builds&nbsp;AST-based intermediate information, applies misuse-detection rules, and writes&nbsp;CSV reports. Important files and directories: - `src/core/`: Core implementation of JScamd, including the analysis engine, analyzer, rule model, and logging utilities. - `src/cli/scan-project.js`: Command-line entry point for running JScamd on a target JavaScript project or dataset directory. - `TEST/dataset/`: Packaged JavaScript cryptographic misuse benchmark cases adapted from Obuhersys/CamNode, a Node.js cryptographi",
+  "doi": "10.5281/zenodo.25517678",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 94,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code for PolyMed: A Stress-Test Benchmark for Self-Report-Based Diagnosis under Long-Tailed and Out-of-Distribution Conditions",
+  "url": "https://zenodo.org/records/25517569",
+  "published": "2026-12-22",
+  "authors": [
+   "Ju, Chan-Yang",
+   "Jong-Hyeon, Kim",
+   "Gun-Woo, Kim",
+   "Dong-Ho, Lee"
+  ],
+  "summary": "This archive contains code for the conventional machine-learning experiments and targeted stress-test analyses of PolyMed, a benchmark for self-report-based diagnosis under long-tailed, label-space out-of-distribution and multi-label conditions. It covers training, hyperparameter tuning and evaluation of CatBoost, LDA, XGBoost, Gradient Boosting, Random Forest and Extra Trees on the Single, Multi and Unseen test sets; analyses by training-frequency group; a control experiment that withholds training cases of seen diseases; out-of-distribution detection baselines; a symptom-noise stress test; and a patient-attribute ablation. Neural, large language model and ensemble baselines are not included. The PolyMed dataset is not included and is available separately at https://doi.org/10.5281/zenodo.7866103.",
+  "doi": "10.5281/zenodo.25517569",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PDE Control Supplement",
+  "url": "https://zenodo.org/records/25515895",
+  "published": "2026-12-22",
+  "authors": [
+   "Park, Hyojin",
+   "Yoo, Nam-Hyun",
+   "Yang, Jinhong"
+  ],
+  "summary": "Supplementary material for &ldquo;Scoring and Candidate Design in Neural-Operator PDE Control: A Controlled Diagnostic Study&rdquo; by Hyojin Park, Nam-Hyun Yoo and Jinhong Yang. The archive contains the supplementary PDF, 153 electronic tables and 14 figure entries for Sections S1&ndash;S41. The section map connects the results to the retained inputs, configurations, analysis scripts and dependency specifications. The 12 original neural checkpoints cover two architectures, two equations and three seeds. The supplementary analyses distinguish changes in the state observer, forecast, scoring rule and continuation policy. The archive includes the two-dimensional heat and paired goal-schedule studies and the pathwise cost decomposition. Replays of recorded cases provide no additional independent scenarios. This dataset is versioned separately from PDNO Control Benchmark v1.4.0 (https://doi.org/10.5281/zenodo.24841467), which covers the earlier analyses through S34. The full training workflows are documented in the corresponding benchmark releases. This work was supported by the National IT Industry Promotion Agency (NIPA), funded by the Korea government (MSIT), grants RS-2026-25621689",
+  "doi": "10.5281/zenodo.25515895",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MonitorEO",
+  "url": "https://zenodo.org/records/25523101",
+  "published": "2026-12-22",
+  "authors": [
+   "Observatorio de Cambio Global de Sierra Nevada"
+  ],
+  "summary": "MonitorEO-OBSNEV is an open monitoring tool of Essential Biodiversity Variables based on satellite sensors and models generated by the University of Granada. It enables citizens, managers, and scientists to create maps and graphs of key ecosystem metrics to support decision-making. MonitorEO is an output of the EVEREST Project (PID2023-151939OB-I00), funded by MICIU/AEI 10.13039/501100011033, and co-funded by ERDF – European Union, as well as of the NevadEO Project (C-EXP-074-UGR23), co-funded by the ERDF 2014-2020 Program and the Regional Ministry of Economy, Knowledge, Enterprise, and Universities of the Regional Government of Andalusia. It is also an output of the PRESINMED Project (Preserving the singularity of Mediterranean high-mountain biodiversity hotspots: a NBS approach, PCI 2025-163175) of the Biodiversa+ NBS 2023 call. MonitorEO computes with Google Earth Engine (Gorelick et al., 2017). The references are those of the formulas and algorithms of its variables, of the Earth Engine datasets that it uses (cited as their pages of the Earth Engine catalog suggest) and of its methods; each result of MonitorEO lists its own.",
+  "doi": "10.5281/zenodo.25523101",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 374,
+   "license": "gpl-3.0-or-later"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Numerical replication package for \"How much electricity can reused photovoltaic modules deliver? A critical review of repair, redeployment and material recovery\"",
+  "url": "https://zenodo.org/records/25523048",
+  "published": "2026-12-22",
+  "authors": [
+   "El-Nakib, Islam"
+  ],
+  "summary": "This dataset accompanies the research article &ldquo;How much electricity can reused photovoltaic modules deliver? A critical review of repair, redeployment and material recovery&rdquo; by Islam El-Nakib. Version 2 provides an expanded numerical replication package supporting the quantitative analyses, methodological contributions and comparative assessments presented in the manuscript. The repository includes: Python scripts, numerical inputs and reproducibility checks. Comparative evaluation of eight forecasting methods across 4,095 overlapping orders derived from 13 photovoltaic installations. Electricity generation, service-life and module withdrawal analyses. Time-dependent environmental assessment incorporating grid decarbonisation and transportation distances. Discounted economic assessment of five investment alternatives at the Tornasol photovoltaic plant. Technical qualification analyses using published electrical performance and wet-leakage screening results. Seven reproducible manuscript figures and supporting numerical tables. The analyses distinguish published empirical measurements from modelled scenarios and explicitly stated assumptions. The accompanying README prov",
+  "doi": "10.5281/zenodo.25523048",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 5,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication data for: Underwriter price stabilization commitments and their use after initial public offerings: Evidence from Türkiye",
+  "url": "https://zenodo.org/records/25522888",
+  "published": "2026-12-22",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "This dataset accompanies a study of price stabilization by underwriters after initial public offerings (IPOs). It covers all 261 IPOs that started trading on Borsa Istanbul between January 2018 and September 2026. It contains IPO-level variables on stabilization notices, price declines and purchases; the 492 daily purchase records of 57 IPOs disclosed on the Public Disclosure Platform (KAP); post-stabilization returns; a prospectus check of 40 IPOs; and the Python code of the analysis. Daily share prices are not redistributed.",
+  "doi": "10.5281/zenodo.25522888",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Korean Politeness Corpus",
+  "url": "https://zenodo.org/records/25522905",
+  "published": "2026-12-22",
+  "authors": [
+   "Cho, Yongjoon",
+   "Ahn, Hee-Don"
+  ],
+  "summary": "The Korean Politeness Corpus (KPC) contains 10,515 posts from the public civil-complaint boards of several Korean local governments, each rated for politeness by human annotators. Every post was rated by five annotators (six for 200 posts) on an integer scale from -5 to +5. Each post also carries a normalized score and a three-way label (polite, neutral, non-polite), and all individual ratings are included. Names of places, institutions and persons are masked or replaced. Version 1.0.2 masks proper names, mostly place names, that had been left in 113 posts, and corrects the description of the sources and annotators. Ratings, scores and labels were not changed.",
+  "doi": "10.5281/zenodo.25522905",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 4,
+   "license": "cc-by-nc-4.0"
+  }
+ }
+]

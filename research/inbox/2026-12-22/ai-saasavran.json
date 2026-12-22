@@ -1,0 +1,840 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Billpzoom/geo-prompt-benchmark",
+  "url": "https://github.com/Billpzoom/geo-prompt-benchmark",
+  "published": "2026-12-22",
+  "authors": [
+   "Billpzoom"
+  ],
+  "summary": "Open-source Chinese & Global B2B GEO (Generative Engine Optimization) neutral prompt benchmarks + zero-dependency AI citation domain analyzer (Doubao / DeepSeek / ChatGPT / Gemini). (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 6
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "yavuzcgg/akiron-seo",
+  "url": "https://github.com/yavuzcgg/akiron-seo",
+  "published": "2026-12-22",
+  "authors": [
+   "yavuzcgg"
+  ],
+  "summary": "Multi-tenant B2B SaaS for SEO and Generative Engine Optimization (GEO) — tracks whether AI assistants like ChatGPT and Perplexity cite your brand. .NET 10 Clean Architecture + Next.js 16. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 6
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "syedmahi-dev/answer-discovery-geo",
+  "url": "https://github.com/syedmahi-dev/answer-discovery-geo",
+  "published": "2026-12-21",
+  "authors": [
+   "syedmahi-dev"
+  ],
+  "summary": "Open-format Agent Skill for evidence-led Generative Engine Optimization (GEO), unbranded question discovery, crawler audits, and ChatGPT Search evaluation. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 5,
+   "mathematical-discovery": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "jeremiahdavies/llm-visibility-engine",
+  "url": "https://github.com/jeremiahdavies/llm-visibility-engine",
+  "published": "2026-12-21",
+  "authors": [
+   "jeremiahdavies"
+  ],
+  "summary": "An offline research workbench for measuring AI search visibility, brand recommendations, competitor presence and citation evidence across repeated observations. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 5
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "ModelRx: A Structured and Auditable Weight-Space Programming Framework for LLM Repair",
+  "url": "https://arxiv.org/abs/2612.32829v1",
+  "published": "2026-12-20",
+  "authors": [
+   "Erenkai Zhu",
+   "Yang Li",
+   "Xiaoxing Wang",
+   "Zehao Lin",
+   "Yuexian Li",
+   "Kai Chen",
+   "Junchi Yan"
+  ],
+  "summary": "Weight-Space Programming (WSP) repairs recurring LLM failure modes, such as overthinking loops, factual hallucination, and language/formatting errors, via localized weight edits. Yet early agent workflows use ad-hoc search without triage or auditability, lose stability beyond small models, and risk hidden regressions on unmonitored capabilities. We present ModelRx, a structured, auditable WSP framework. First, pre-edit checks test if non-weight controls suffice and failure states separate from healthy ones before editing. Second, to intervene conditionally without hooks, we compile each fix into a self-gated MLP neuron firing on failure states yet near-silent on healthy inputs, merged into standalone weights with safeguards up to 31B. Third, code-enforced acceptance and post-export disk checks gate releases on multi-task floors, blocking regressions. Across 11 dense models (0.8B-31B, three families), 13 final checkpoints each fix 2-4 behaviors via 2-13 neurons (<=0.0025% of weights). All pass acceptance, 12/13 clear initial disk checks alongside five blocked candidates and two caveats, while an independent agent lifts external 32k IMO-AnswerBench +10.1-+18.5 pp on Ministral-3. On f",
+  "doi": null,
+  "arxiv_id": "2612.32829v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "jainketaki/pilgrim-pulse",
+  "url": "https://github.com/jainketaki/pilgrim-pulse",
+  "published": "2026-12-21",
+  "authors": [
+   "jainketaki"
+  ],
+  "summary": "AI-powered GEO/AEO and consumer intelligence engine that discovers customer concerns, tracks brand visibility across LLMs, identifies trust gaps, and generates evidence-backed content strategies through automated data pipelines. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "WandMei/geo-auditor-prospector",
+  "url": "https://github.com/WandMei/geo-auditor-prospector",
+  "published": "2026-12-21",
+  "authors": [
+   "WandMei"
+  ],
+  "summary": "Sistema B2B de Auditoria GEO (Generative Engine Optimization) e Prospecção Local: crawler HTML/JSON-LD, análise via OpenAI, cálculo determinístico de score e geração de relatório PDF de 2 páginas. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "EIRAL: Silent Embedding Errors in Vector Search — Impact, Detection, and Recovery (Reproducibility Artifact)",
+  "url": "https://zenodo.org/records/25157406",
+  "published": "2026-12-22",
+  "authors": [
+   "Li, Gaoxu",
+   "Ma, Haoze",
+   "Xu, Ziqian",
+   "Xu, Dechang"
+  ],
+  "summary": "EIRAL (Embedding Integrity and Recovery Across Layers) is an evaluation framework for studying silent embedding errors in vector search. It compares exact search results on intended and stored vectors and tracks individual neighbours through detection, repair and delivery to distinguish the effects of embedding errors, index approximation and result delivery. The study shows that high approximate nearest-neighbour (ANN) recall against stored vectors can conceal substantial losses of intended neighbours. It also shows that accurate fault localization does not necessarily make quarantine beneficial. In exploratory comparisons across three text corpora, changing the delivery rule reversed the ranking of two repair methods by mean net gain in intended neighbours. On SCIDOCS, adding ranking certificates to vector integrity checks improved recovery while retaining every unaffected intended neighbour from the pre-repair response. The artifact includes research software, experimental protocols and configurations, frozen experimental inputs, query-level observations, evaluation and figure-generation scripts, reproduction instructions, reference figures and table fragments, and a standalone ",
+  "doi": "10.5281/zenodo.25157406",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 3,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis",
+  "url": "https://arxiv.org/abs/2612.32345v1",
+  "published": "2026-12-19",
+  "authors": [
+   "Rui Zhang",
+   "Chengzhe Feng",
+   "Jiaqi Cui",
+   "Chengjun Dai",
+   "Junshao Zhang",
+   "Hong Zhu"
+  ],
+  "summary": "AI for AI (AI4AI) enables AI systems to participate directly in building and improving AI itself, with algorithm synthesis emerging as a prominent application where large language model (LLM) agents write, test, and iteratively evolve executable algorithms. Yet existing frameworks remain highly sample-inefficient, generally lacking explicit task planning and candidate assessment prior to implementation as well as effective mechanisms for self-improvement during search. We propose MUSEA (Multi-Agent Self-Evolution for Algorithm Synthesis), a framework toward sample-efficient recursive self-improvement (RSI) in algorithm synthesis. MUSEA coordinates specialized agents for proposal generation, assessment, and implementation within a tree-search loop. To support self-improvement during search, Branch-Global Memory (BGM) distills past expansions into compact local and global experience while maintaining a calibrated review rubric, progressively refining both proposal generation and assessment. Evaluations across mathematical discovery, combinatorial optimization, and machine learning demonstrate promising results with strong sample efficiency.",
+  "doi": null,
+  "arxiv_id": "2612.32345v1",
+  "query": "abs:\"mathematical discovery\" AND abs:\"language model\"",
+  "projects": {
+   "mathematical-discovery": 3,
+   "ai-saasavran": 2,
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "cxcscmu/AutoGEO",
+  "url": "https://github.com/cxcscmu/AutoGEO",
+  "published": "2026-12-21",
+  "authors": [
+   "cxcscmu"
+  ],
+  "summary": "[ICLR'26] AutoGEO: a Generative Engine Optimization framework to automatically learn generative engine preferences, and rewrite web contents for more traction. (★242, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Broadcastwell/state-of-geo-2026",
+  "url": "https://github.com/Broadcastwell/state-of-geo-2026",
+  "published": "2026-12-21",
+  "authors": [
+   "Broadcastwell"
+  ],
+  "summary": "Open datasets from The 2026 State of Generative Engine Optimization: 860 scored AI answers across 85 B2B software companies and 61 categories, released under CC BY 4.0 with the DOI on Zenodo. (★1, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AgentLoom",
+  "url": "https://zenodo.org/records/25523121",
+  "published": "2026-12-22",
+  "authors": [
+   "Chinchilla Corbacho, Carlos"
+  ],
+  "summary": "Deterministic LLM workflows: you declare the graph, the LLM only fills in the text.",
+  "doi": "10.5281/zenodo.25523121",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 7,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "From the Old World to the New World: An Explanatory Model of Threat Modeling Challenges in LLM-Integrated Industrial Software Systems",
+  "url": "https://zenodo.org/records/25521814",
+  "published": "2026-12-22",
+  "authors": [
+   "Jedrzejewski, Felix Viktor",
+   "Zieris, Franz",
+   "Gorschek, Tony",
+   "Mendez, Daniel",
+   "Zabardast, Ehsan"
+  ],
+  "summary": "Changes since version 1.1 Replaced the interview template with a standalone, fully referenced document containing the data collection templates previously included in Appendix A of the manuscript. Updated citation metadata and the repository's DOI badge. The interview questions, interview transcripts, qualitative codings, and codebook remain unchanged.",
+  "doi": "10.5281/zenodo.25521814",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 23,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and result files for: What Survives the Rewrite: LLM Paraphrasing and the Observable Footprint of State-Linked Coordination on X and Telegram",
+  "url": "https://zenodo.org/records/25520664",
+  "published": "2026-12-22",
+  "authors": [
+   "Verholias, Oleksandr"
+  ],
+  "summary": "Code, drivers and result files for the manuscript \"What Survives the Rewrite\", submitted to EPJ Data Science (2026). The study asks how much of the observable footprint of state-linked coordination remains when an operator rewrites its posts with a language model. Detectors built on shared reposts, links, hashtags, activity times, wording and sentence-embedding similarity are scored while a growing share of the operation's posts is rewritten. The data are two labelled X takedowns (Honduras, UAE; Cima et al., whose comparison accounts were collected through the operations' own hashtags), Russian-language tweets of the Internet Research Agency, and 402 war-related Telegram channels. Rewriting uses a local 1.5-billion-parameter model (Qwen2.5-1.5B-Instruct, GGUF q4_k_m) and, on subsamples, two cloud models (Qwen3.8-27B, gpt-oss-120b, through the Groq API). The record holds the Python pipeline and shell drivers, a README that maps each table and figure of the paper to its script and result file, the list of 842 selected Telegram channels, hashed sample keys (SHA-256 of account and post identifiers with labels and rewrite flags, no text), the labels of the 60 calibration rewrites given ",
+  "doi": "10.5281/zenodo.25520664",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "aneudebias v0.4.1: Proteome-informed cis-copy-number dosage debiasing and candidate ranking in cancer transcriptomics",
+  "url": "https://zenodo.org/records/25518802",
+  "published": "2026-12-22",
+  "authors": [
+   "Shen, Guangxin",
+   "Huang, Zilu",
+   "Gao, Yuanhong"
+  ],
+  "summary": "Source code (v0.4.1, MIT license, including pandas 3.0+ copy-on-write compatibility fix), bundled pan-cancer CPTAC empirical Bayes attenuation priors (10 cancer cohorts, 11,101 genes), 58 automated unit tests (96.5% coverage), complete benchmark and matrix-value audit pipelines, and final figure generation scripts for aneudebias: proteome-informed cis-copy-number dosage debiasing and candidate ranking in cancer transcriptomics.",
+  "doi": "10.5281/zenodo.25518802",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 11,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/AgentRoboCritic-Muse-Glimmer-30B-i1-GGUF",
+  "url": "https://huggingface.co/mradermacher/AgentRoboCritic-Muse-Glimmer-30B-i1-GGUF",
+  "published": "2026-11-21",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · robotics · indirme 27149 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 27149,
+   "likes": 0,
+   "pipeline_tag": "robotics",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "Yanyun233/Qwen4-35B-A3B-Pi-Agent-v5-Mixed-GGUF",
+  "url": "https://huggingface.co/Yanyun233/Qwen4-35B-A3B-Pi-Agent-v5-Mixed-GGUF",
+  "published": "2026-12-11",
+  "authors": [
+   "Yanyun233"
+  ],
+  "summary": "model · image-text-to-text · indirme 87188 · beğeni 7 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 87188,
+   "likes": 7,
+   "pipeline_tag": "image-text-to-text",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "COMPASS: A Human-in-the-Loop Framework for Academic Advising in Computing",
+  "url": "https://arxiv.org/abs/2612.32342v1",
+  "published": "2026-12-19",
+  "authors": [
+   "Saroj Basnet",
+   "Nishat Raihan",
+   "Alphaeus Dmonte",
+   "Mohamed Aghzal",
+   "Jayoti Devi",
+   "Ziyu Yao",
+   "Marcos Zampieri"
+  ],
+  "summary": "Large language models (LLMs) are increasingly used by students and academic advisors to answer questions about career paths, courses, etc. Deploying LLMs directly into an academic advising setting, however, comes with its fair share of challenges such as privacy risks, weak generalization, hallucinations, and responses that are not grounded in source material or factual evidence. To address these challenges, we introduce COMPASS: COMPuting Academic Support for Student Advising, a novel privacy-preserving human-in-the-loop framework for academic advising in computing. We build an English benchmark of question and answer pairs grounded in trusted advising FAQs, and have human annotators evaluate model answers on a subset of its test questions. We then perform supervised fine-tuning combined with reinforcement learning on multiple high-performing open-source LLMs enabling institutions to run models locally protecting students' privacy. Our results show that the best fine-tuned models built with COMPASS produce higher-quality answers compared to strong baselines.",
+  "doi": null,
+  "arxiv_id": "2612.32342v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Plausible but Wrong: A Statistical Evaluation of GPT Models on High-Stakes Migration Statistics",
+  "url": "https://arxiv.org/abs/2612.34578v1",
+  "published": "2026-12-21",
+  "authors": [
+   "Hector M. Ramírez Contreras",
+   "Ravinithesh Annapureddy",
+   "Daniel Gatica-Perez"
+  ],
+  "summary": "LLMs increasingly serve as general-purpose information systems, including for factual queries about public statistics. In high-stakes domains such as migration, where data accuracy shapes both policy and public attitudes toward at-risk populations, models may answer queries about social groups unequally. We evaluate this concern empirically using GPT-4 Turbo, GPT-4o, GPT-5 chat, and GPT-5.1 on migration-related education statistics. Each model receives zero-shot queries on educational-attainment distributions for national and foreign citizens aged 25--54 across 34 European countries from 2020--2023. We compare outputs against official Eurostat data using RMSE, total variation distance (TVD), cosine similarity, distributional analysis, and response-coverage rates. Across models, results show a consistent gap between plausibility and accuracy: all models preserve broad distributional structure (cosine similarity > 0.93), while deviating substantially from ground-truth values (RMSE 10--14 and TVD 12--16 percentage points). We characterize this combination of structural plausibility and numerical error as an output-level analog of the illusion of competence. GPT-4 models also produce e",
+  "doi": "10.18653/2026.pandora-1.22",
+  "arxiv_id": "2612.34578v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "LawBranch: Branch-Aware Evaluation of Multi-Turn Legal Consultation",
+  "url": "https://arxiv.org/abs/2612.33931v1",
+  "published": "2026-12-21",
+  "authors": [
+   "Hui Liu",
+   "Yifan Bai",
+   "Xuhan Li",
+   "Ruixuan Yang",
+   "Kecheng Chen",
+   "Xinghao Jiang",
+   "Jianfeng Xu",
+   "Haoliang Li"
+  ],
+  "summary": "Large language models (LLMs) hold promise for making legal consultation more accessible. In realistic legal consultation, however, user queries are often initially underspecified and incomplete, so legal experts must ask clarification questions over multiple turns to elicit missing legal facts. Since different answers can lead to substantially different legal reasoning and advice, existing benchmarks, which typically evaluate a single fixed scenario per case and report average-case metrics, obscure failures on consequential factual branches. Meanwhile, cloud-based LLMs achieve strong performance but incur high costs and privacy risks, whereas smaller local models are more affordable yet typically lack sufficient legal-reasoning capabilities. To address these gaps, we introduce LawBranch, a branch-aware Chinese civil-law benchmark comprising 1,500 human-verified cases and 5,399 factual branches. Further analysis reveals that both clarification and advice quality degrade consistently in multi-turn dialogue, while worst-branch reliability is at least 40% lower than the corresponding average-branch metric. We therefore propose Clarification-First Edge-Cloud Collaboration (CFCol), where",
+  "doi": null,
+  "arxiv_id": "2612.33931v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Scenario-Based Robust Optimization of Urban Cooling Interventions under Water and Budget Constraints: Reproducibility Package",
+  "url": "https://zenodo.org/records/25523526",
+  "published": "2026-12-22",
+  "authors": [
+   "Normukhammadov, Asilbek",
+   "Adizov, Dilshodbek",
+   "Hodan, Elena P.",
+   "Alavaikko, Tuukka"
+  ],
+  "summary": "This reproducibility package accompanies the manuscript &ldquo;Scenario-Based Robust Optimization of Urban Cooling Interventions under Water and Budget Constraints&rdquo;. It contains Python source code, synthetic benchmark datasets, computational results, mixed-integer linear programming models, exhaustive enumeration checks, sensitivity analyses, and a curated bibliography of 52 scientific publications. The computational benchmark includes 120 matched experimental cases and candidate sets ranging from 100 to 3,000 interventions. All computational inputs are synthetic. No confidential or unpublished field measurements are included.",
+  "doi": "10.5281/zenodo.25523526",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication code for: Beyond meta-analytic means: distributional heterogeneity, institutional testing constraints, and the evidence-to-practice gap in autonomy-supportive physical education",
+  "url": "https://zenodo.org/records/25524005",
+  "published": "2026-12-22",
+  "authors": [
+   "Zeng, Boyi"
+  ],
+  "summary": "Overview Physical education (PE) reforms often cite pooled Self-Determination Theory (SDT) meta-analytic means to promote autonomy-supportive teaching. Average associations vary considerably across settings, leaving open how testing pressures relate to enactment and student disparities. We conducted a four-wave, three-level observational cohort study at Xihua University in Southwest China spanning 16 instructors, 48 sections, and 1,827 matched undergraduates (1,894 including medically exempt students) across compulsory Year-1 (80% physical-fitness weight) and elective Year-2 (30% weight) sections. Three-track benchmarking showed autonomy support not significantly different from the Chinese mean and numerically above the global mean, alongside controlling climates statistically equivalent to China&#x27;s autonomy-thwarting benchmark on a POMP scale (TOST p = 0.027; construct-adjacent measure); class-level meta-regression showed that higher instructor-perceived testing pressure was associated with weaker autonomy--structure correlation. In three-level hierarchical linear models with sport fixed effects, larger enrollments were associated with smaller within-class autonomy-support slo",
+  "doi": "10.5281/zenodo.25524005",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Beyond meta-analytic means: distributional heterogeneity, institutional testing constraints, and the evidence-to-practice gap in autonomy-supportive physical education",
+  "url": "https://zenodo.org/records/25523958",
+  "published": "2026-12-22",
+  "authors": [
+   "Zeng, Boyi"
+  ],
+  "summary": "Overview Physical education (PE) reforms often cite pooled Self-Determination Theory (SDT) meta-analytic means to promote autonomy-supportive teaching. Average associations vary considerably across settings, leaving open how testing pressures relate to enactment and student disparities. We conducted a four-wave, three-level observational cohort study at Xihua University in Southwest China spanning 16 instructors, 48 sections, and 1,827 matched undergraduates (1,894 including medically exempt students) across compulsory Year-1 (80% physical-fitness weight) and elective Year-2 (30% weight) sections. Three-track benchmarking showed autonomy support not significantly different from the Chinese mean and numerically above the global mean, alongside controlling climates statistically equivalent to China&#x27;s autonomy-thwarting benchmark on a POMP scale (TOST p = 0.027; construct-adjacent measure); class-level meta-regression showed that higher instructor-perceived testing pressure was associated with weaker autonomy--structure correlation. In three-level hierarchical linear models with sport fixed effects, larger enrollments were associated with smaller within-class autonomy-support slo",
+  "doi": "10.5281/zenodo.25523958",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Datasets for AnDi-J Benchmark",
+  "url": "https://zenodo.org/records/25521520",
+  "published": "2026-12-22",
+  "authors": [
+   "Muñoz-GiL, G."
+  ],
+  "summary": "This repository gathers two datasets used for the AnDi-J Benchmark web app. Each of them where developed for the respective AnDi Challenge: The Trajectory Analysis Dataset is the challenge phase dataset for tasks 1 and 2 of the 1st AnDi Challenge. The Trajectory Segmentation Dataset is the challenge phase dataset for the Trajectory track (Track 2) of the 2nd AnDi Challenge. The Video Segmentation Dataset is the challenge phase dataset for the Video track (Track 1) of the 2nd AnDi Challenge. This repository is created to facilitate their download from a single source. Please see the AnDi-J documentation, webapp and the respective challenge papers and resources to learn more about these datasets (see below). The datasets only contain input data, no labels, to be used as a pure validation / test dataset.&nbsp; References: AnDi-J Plugin: https://github.com/gorkamunoz/andi-j 1st AnDi Challenge: https://doi.org/10.1038/s41467-021-26320-w 2nd AnDi Challenge: https://doi.org/10.1038/s41467-025-61949-x",
+  "doi": "10.5281/zenodo.25521520",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 104,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for \"Validating LLM-Built Prerequisite Graphs: A Three-Layer Protocol, an Error Typology and a Downstream Test with Assessment Probes\"",
+  "url": "https://zenodo.org/records/25523159",
+  "published": "2026-12-22",
+  "authors": [
+   "Loudiyi Lamghafri, Aya",
+   "El Bouchti, Karim",
+   "Chnok, Hajar",
+   "Chebli Alami, Ahmed",
+   "Ziti, Soumia"
+  ],
+  "summary": "Minimal dataset and analysis scripts supporting the article &ldquo;Validating LLM-Built Prerequisite Graphs: A Three-Layer Protocol, an Error Typology and a Downstream Test with Assessment Probes&rdquo;. Contents: audited relations with expert annotations and adjudications, assessment probes with expert ratings, simulation results, reference graphs, the nine LLM-built graphs, and Python scripts that reproduce the main analyses. See README.md.",
+  "doi": "10.5281/zenodo.25523159",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "LLM-RUL-CMAPSS: an evaluation protocol for large language models on turbofan RUL prediction",
+  "url": "https://zenodo.org/records/25522391",
+  "published": "2026-12-22",
+  "authors": [
+   "De Carlo, Filippo"
+  ],
+  "summary": "Code, inference traces and analysis for a four-part protocol for evaluating large language models on remaining useful life prediction: no-skill baselines, rank correlation, output entropy, and a faithfulness test for the generated explanations, with cluster-aware inference throughout and a hand-validated claim extractor. Five open-weight model configurations were evaluated on FD001, including Llama 3.1 8B at two quantisation levels, with the reference model run on all four CMAPSS sub-datasets. The release holds the complete corpus of 5,557 model responses, a manifest with per-run checksums and recomputed metrics, and the scripts that generate every table and figure in the paper.",
+  "doi": "10.5281/zenodo.25522391",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 26,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SD-I/O: Actuation-Gated Runtime Reconfiguration for Embedded Control Nodes — Artifact",
+  "url": "https://zenodo.org/records/25523095",
+  "published": "2026-12-22",
+  "authors": [
+   "Ghavidel Vahid, Mohammad",
+   "D'Agati, Luca",
+   "Longo, Francesco",
+   "Di Bella, Guido",
+   "Merlino, Giovanni"
+  ],
+  "summary": "Reproducibility artifact for the revised article Actuation-Gated Runtime Reconfiguration for Embedded Control Nodes . This version adds, for every evaluation reported in the article and its Supplementary Material, the measurement-firmware source states and accepted firmware images with build provenance, raw session records (commands, events, readbacks and timing traces), frozen protocols and schedules, acceptance and analysis tools, per-session and aggregate outputs, the source-level timing analysis, source audits of the runtime interfaces and the controller-signature evidence, the Figure 5 generator with verified provenance, checksums and reproduction instructions. Evaluations covered: deployment comparison, matched PID benchmark, repeated functional evaluation, resource observations, multi-phase timing evaluation, paired and counterbalanced communication-profile comparisons, and the diagnostic-request intervention. Historical experiments (E1–E7) from the previous version are retained. Debug-probe serial numbers were redacted in 28 text files (listed with original and redacted SHA-256 in REDACTIONS.tsv). Cumulative micro-ROS Agent logs, operator approval records and device flash d",
+  "doi": "10.5281/zenodo.25523095",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 10,
+   "license": "other-open"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data, models and software for Effects of size and calcite distribution on light scattering by Gephyrocapsa huxleyi in a scalar refractive index model",
+  "url": "https://zenodo.org/records/23617004",
+  "published": "2026-12-22",
+  "authors": [
+   "Xu, Guanglang"
+  ],
+  "summary": "Companion data, models and software for Effects of size and calcite distribution on light scattering by Gephyrocapsa huxleyi in a scalar refractive index model , by Guanglang Xu, Institute for Advanced Study, Shenzhen University. At 532 nm in seawater, 19 whole-particle geometries and 23 combinations of geometry and optical properties give 1,472 direction records with both incident polarizations. The primary scalar index is 1.60. Separate sensitivity tests use a trace-matched scalar and a hypothetical uniaxial optic axis normal to each coccolith. The matched comparison in Figure 2e,f uses 24 additional isolated-coccolith ADDA calculations at 20 and 15 nm spacing. It compares the intact model with the sum of the same twelve independent coccoliths and a bare cell at one incidence. The archive includes the azimuth-averaged matrices, input geometries and analysis scripts. README.md describes how to reproduce the figures and numerical comparisons from saved outputs. The electromagnetic source README identifies the available launcher version for the separate single-coccolith benchmark in Figure 2a,b. Regeneration of every electromagnetic solve from a clean installation has not been verif",
+  "doi": "10.5281/zenodo.23617004",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "High-Rate GNSS and Multi-Sensor Benchmark Dataset from Earthquake Simulation Experiments",
+  "url": "https://zenodo.org/records/25522685",
+  "published": "2026-12-22",
+  "authors": [
+   "Kudłacik, Iwona",
+   "Kapłon, Jan",
+   "Nastase, Eduard Ilie",
+   "Tiganescu, Alexandru",
+   "Kaczmarek, Adrian",
+   "Elias, Panagiotis",
+   "Karakonstantis, Andreas",
+   "ZULIANI, David",
+   "Nistor, Sorin"
+  ],
+  "summary": "High-rate GNSS (HR-GNSS) has become a crucial tool for monitoring rapid seismic and structural motion. To bridge the gap in open-access HR-GNSS data co-located with seismic references, we conducted a controlled shaking table campaign in October 2025 at the Timisoara Seismological Observatory under the EU-funded TRANSFORM&sup2; project. A fully documented and organized benchmark dataset is shared for open-access geoscience research. &nbsp; ACKNOWLEDGEMENTS: TRANSFORM&sup2; is funded by the European Union under project number 101188365 within the HORIZON-INFRA-2024-DEV-01-01 call. The action was partially financed by CRESCENTO Project (no. 346/390022/08.09.2021, SMIS no. 127463) and by the programme \"MEDICUS\" of the University of Patras. Input data were kindly provided by: EPOS TCS-AH EPISODES Platform (Orlecka-Sikora et al., 2020), INGV (RING Network), Zuccolo, E. et al. (2025). &nbsp; VERSION 2 &ndash; CHANGELOG: Compared to version 1, only the Dataset_Readme.xlsx file has been updated: - Added a \"Data sources\" sheet providing source attribution (with DOIs and persistent identifiers where available) for all dataset components. - Applied minor corrections and clarifications in the f",
+  "doi": "10.5281/zenodo.25522685",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 979,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "EFFECTIVENESS OF ARTIFICIAL INTELLIGENCE ALGORITHMS FOR EARLY DIAGNOSIS AND SEGMENTATION OF BRAIN GLIOMAS BASED ON MRI IMAGES",
+  "url": "https://zenodo.org/records/25522045",
+  "published": "2026-12-22",
+  "authors": [
+   "Sulaymanov D.A. – PhD, Associate Professor"
+  ],
+  "summary": "Abstract. This study evaluates the effectiveness of advanced Artificial Intelligence (AI) algorithms, specifically an optimized 3D U-Net architecture, for the automated early diagnosis and semantic segmentation of low- and high-grade gliomas. Utilizing the multi-institutional Brain Tumor Segmentation (BraTS 2021) benchmark dataset, we trained and validated a deep learning model to segment three distinct tumor subregions: the whole tumor, the tumor core, and the enhancing tumor core. The proposed AI framework achieved a mean Dice Similarity Coefficient (DSC) of 0.91 for the whole tumor on the independent test set, demonstrating high structural consistency and robust clinical applicability. The results underscore the potential of AI-driven radiomics to serve as a reliable, non-invasive tool for real-time intraoperative and diagnostic support, minimizing human error and accelerating early therapeutic intervention.&nbsp;",
+  "doi": "10.5281/zenodo.25522045",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Open Your Eyes, Scanner: artifacts (code, ground truth, raw results and notebooks)",
+  "url": "https://zenodo.org/records/25520108",
+  "published": "2026-12-22",
+  "authors": [
+   "Perrone, Gaetano",
+   "Romano, Simon Pietro"
+  ],
+  "summary": "Artifacts of the paper \"Open Your Eyes, Scanner: An Empirical Study of Transparent Observability in Black-Box Web Vulnerability Scanning\": the source code of OYE and of the experiment pipeline, the ground truth (116 requests, five platforms, nine vulnerability classes), the reflection probe's results, the micro-benchmark of blind injections whose time channel is broken, the case-study catalogues, labels and reproduction evidence (Dolibarr, Langflow, MLflow), the raw results of every run, and the notebooks that generate every table and figure. Layout: each .tar.gz stores its files at their path in the bundle folder oye-artifacts-v1.1. Extract all of them in one folder ( for f in oye-artifacts-v1.1-*.tar.gz; do tar -xzf \"$f\"; done ), check the download with sha256sum -c SHA256SUMS inside oye-artifacts-v1.1, and follow its README.md: ./install.sh DEST clones the three repositories from the git bundles in code/ and unpacks the data archives (data/*.tar.zst) next to them. The -code archive holds the README, the install script, the git bundles, the request catalogue and the Docker image list; -benchmark holds the ground truth, the main, payload-option, micro-benchmark and check experimen",
+  "doi": "10.5281/zenodo.25520108",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AOPMapper-curation v1.0.1 — trust-aware AI-assisted extraction of Key Event Components and assay metadata for the Adverse Outcome Pathways Wiki",
+  "url": "https://zenodo.org/records/25521749",
+  "published": "2026-12-22",
+  "authors": [
+   "Jeliazkova, Nina",
+   "Jeliazkov, Vedrin"
+  ],
+  "summary": "Release underlying the manuscript Trust-aware AI-assisted extraction of Key Event Components and assay metadata for the Adverse Outcome Pathways Wiki (Jeliazkova, Nymark &amp; Jeliazkov; submitted to F1000Research). AOPMapper-curation is the data-preparation and quality-assessment layer of AOPMapper: an automated workflow that proposes two structured knowledge layers from AOP-Wiki free text, with trust signals attached to every candidate, keeping machine-generated proposals strictly separate from curated content. What it does: Key Event Component (KEC) triple extraction (biological object / process / action) under a typed Pydantic schema with the action slot restricted to the AOP-Wiki eleven-term action registry; per-assay Methods2AOP metadata extraction from the free-text measurement_methodology field targeting a proposed XML Schema; ontology grounding with model-proposed IRIs verified against EBI OLS4 and ungrounded terms resolved deterministically via the Solr-tagger term index (30 ontologies); per-record trust signals (verbatim evidence spans, identifier validity, token-log-probability calibration, cross-model consensus support); and multi-criteria model selection (SMAA-2 with ",
+  "doi": "10.5281/zenodo.25521749",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 3,
+   "license": "apgl-v3"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Analysis code and functional assay data for: Unraveling the potential toxicity of carbon nanotubes by RNA-seq transcriptomics",
+  "url": "https://zenodo.org/records/25519071",
+  "published": "2026-12-22",
+  "authors": [
+   "Dondero, Francesco"
+  ],
+  "summary": "his record holds the analysis code and the functional assay measurements behind the study \"Unraveling the potential toxicity of carbon nanotubes by RNA-seq transcriptomics\", in which three multi-walled carbon nanotube materials, each in a long and a short variant, were compared with amorphous carbon and crocidolite asbestos in human mesothelial MeT-5A cells. The sequencing data are deposited separately in ArrayExpress under accession E-MTAB-18110, which holds the raw reads, the gene-level count matrix and the sample-to-condition mapping. CODE. Twenty-eight R scripts and the quantification shell script, numbered in the order they were run. They cover quantification with kallisto 0.52.0 (--rf-stranded) and Salmon 2.13.0 against a decoy-aware human index; differential expression with tximport and DESeq2, with apeglm shrinkage; permutation nulls matched to the design of each contrast, enumerated exhaustively where the possible label assignments allow it; resemblance between material responses measured over all tested genes; gene-set testing with camera, a self-contained rotation test and per-sample set scores; hypergeometric over-representation material by material; pathway activity wi",
+  "doi": "10.5281/zenodo.25519071",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The First European Benchmark Exercise on Squeeze Flow Testing of High-performance Carbon Fibre Sheet Moulding Compounds: Dataset",
+  "url": "https://zenodo.org/records/24784123",
+  "published": "2026-12-22",
+  "authors": [
+   "Gebhard, Andreas",
+   "Schreyer, Louis",
+   "Duhovic, Miro",
+   "Peijs, Ton",
+   "Schommer, Dominic",
+   "Gortner, Florian",
+   "Neumeyer, Thomas",
+   "Olma, Marcel",
+   "Kärger, Luise",
+   "Hohberg, Martin"
+  ],
+  "summary": "Raw and processed data of the first European benchmark exercise on squeeze flow testing of high-performance carbon-fiber sheet molding compounds (C-SMC). Ten testing facilities (ECN, IVW, JKU, KIT, KUL, RISE, TUM, UOB, UTW, WMG) compressed specimens of five grades of one vinyl ester C-SMC product series (SMCarbon 24, Polynt Composites Germany GmbH) at 140 &deg;C and 0.5 mm/s to closing distances of 3, 5 and 7 mm, using specimens of 50 x 50 mm and 100 x 100 mm. The record holds two zip archives. csmc-benchmark-dataset.zip contains the unmodified press-force exports (1,063 files), the sanitized force&ndash;gap curves (1,015), the specimen and result tables of the ASTM E691 evaluation of total work of compression per unit volume, storage-climate logger data, the institutions' test plans, and all analysis figures, with the column schema of all tables ( datapackage.json ) and a SHA-256 manifest; unpacked, it gives the dataset folder in the layout that the analysis code reads. csmc-benchmark-specimen-images.zip contains the scans of the compressed specimens (1,067), the segmented images with the detected flow front and the flow-front contour coordinates (995 specimens, with a mean contou",
+  "doi": "10.5281/zenodo.24784123",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 4,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "GasLibE-2607: A Detailed German Gas Transport Network Instance under Pan-European Boundary Conditions",
+  "url": "https://zenodo.org/records/22128170",
+  "published": "2026-12-22",
+  "authors": [
+   "Yüksel-Ergün, Inci",
+   "Zittel, Janina"
+  ],
+  "summary": "Summary GasLib-2607 is a large-scale network instance modeling the German gas transport network. While formatted according to the&nbsp; GasLib XML specifications (https://gaslib.zib.de/), this dataset was developed independently within the Forschungscampus MODAL GasLab and EnergyLab. The underlying topology explicitly reflects the German transmission system. To account for its embedding within the broader pan-European energy landscape, realistic boundary conditions and cross-border flow scenarios at transfer points (cross-border interconnection points and storage/LNG facilities) were integrated using open-access data published by ENTSOG. This instance is specifically designed for computational benchmark studies, operational gas network optimization, and integrated multimodal energy system studies. The .scn files were generated by the scenario generator presented by I. Yueksel-Erguen, T. Koch, J. Zittel (2024). Total supply (gas entering via entry nodes) and total demand (gas leaving via exit nodes) in these files may not be equal at the data precision of 1e-4. If an application requires exact equality, one simple correction is to subtract the difference equally from the nodes havin",
+  "doi": "10.5281/zenodo.22128170",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 4,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "BizVerdicts-320k: responses of 20 language models to fact-preserving rewordings of business judgments",
+  "url": "https://zenodo.org/records/25518565",
+  "published": "2026-12-22",
+  "authors": [
+   "Grazioli, Michele",
+   "Cugliari, Giovanni"
+  ],
+  "summary": "BizVerdicts-320k contains 320,000 responses of 20 large language models to eight open business judgments (market expansion, make or buy, hiring, price increase, job candidate, marketing plan, sales forecast, conversion forecast), each asked in ten fact-preserving rewordings in English and ten in Italian, 100 times per rewording, plus 32,000 responses to eight control tasks with a verifiable answer. Each response is labelled favourable, unfavourable or neutral by an ensemble of five judge models; per-judge probabilities are included. The record contains the labelled responses, the base requests and the 240 rewordings with their generation log and equivalence scores, every instruction sent to a model (rewording, equivalence check, labelling, unit tests), and the analysis code and outputs that reproduce every figure and table of the paper \"Ask It Differently, Get a Different Verdict: How Rewording Steers the Business Judgments of Large Language Models\". The study was preregistered at https://osf.io/n42gb/. All scenarios are fictitious and contain no personal or company data. The full response texts will be released in a companion record (BizVerdicts-320k-texts, CC BY-NC 4.0). See READ",
+  "doi": "10.5281/zenodo.25518565",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication package for \"Rule Selection Helps LLMs Follow Naming Conventions Only Beyond Their Default: Evidence from Project Coding Standards\"",
+  "url": "https://zenodo.org/records/25520292",
+  "published": "2026-12-22",
+  "authors": [
+   "Hongthong, Tew",
+   "Chondamrongkul, Nacha"
+  ],
+  "summary": "Replication package of the paper \"Rule Selection Helps LLMs Follow Naming Conventions Only Beyond Their Default: Evidence from Project Coding Standards\". It contains the harness, the registered hypotheses and their freeze files, the human-written and LLM-drafted ontologies for three coding standards (Godot C++, .NET runtime C#, Odoo Python), the model pins, the trial records of every run, the benchmark files, and the scripts and outputs of the analyses. The source files of the three repositories are not included; a script rebuilds the corpus from pinned commits and checks every file against its git blob identifier. See README.md for contents and commands, and THIRD_PARTY_NOTICES.md for the licenses of code excerpts and standard documents.",
+  "doi": "10.5281/zenodo.25520292",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 41,
+   "license": "mit-license"
+  }
+ }
+]

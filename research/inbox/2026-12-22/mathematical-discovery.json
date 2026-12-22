@@ -1,0 +1,562 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Program Search Optimizes the Evaluator: Benchmark Scores Must Be Proper Before They Serve as Rewards",
+  "url": "https://arxiv.org/abs/2612.35195v1",
+  "published": "2026-12-21",
+  "authors": [
+   "Xuanrui Huang"
+  ],
+  "summary": "LLM-guided program search, such as FunSearch and AlphaEvolve, automates the search for new methods: it queries an automated evaluator thousands of times and reports gains over expert methods on scientific benchmarks. A benchmark score designed as a measure for comparing a few human-designed methods thereby becomes the optimization target; being fixed, public and computed on held-out data, it is trusted as a reward, but nothing ensures that it is proper, that is, optimized at the truth. In single-cell RNA-seq denoising, for example, the Open Problems benchmark's primary metric omits the depth rescaling that molecular cross-validation, the method it rests on, requires; we prove that its optimum is the truth shrunk toward zero, and derive two proper criteria, one of which restores the rescaling. Several systems' reported gains are mostly this shrinkage and reverse under these criteria and against downsampled ground truth; changing only the reward, the same searches, parametric and LLM-guided, find programs closer to the truth, and on a benchmark with a proper score, higher-scoring programs are closer to the truth. Two other tasks on the platform also score other outputs above the trut",
+  "doi": null,
+  "arxiv_id": "2612.35195v1",
+  "query": "abs:\"FunSearch\" OR abs:\"AlphaEvolve\"",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The price of an unknown horizon",
+  "url": "https://zenodo.org/records/25523875",
+  "published": "2026-12-22",
+  "authors": [
+   "mt0-svg"
+  ],
+  "summary": "This is AI-generated research: the results, proofs and code were found and written by AI. Credit goes to all the humans whose work it builds on. Not knowing when the game stops costs a learner a larger constant in front of $\\sqrt T$. In online linear optimization on a convex set, with losses of range at most $2$, the price of an unknown horizon is the least $C$ for which some learner has regret at most $C\\sqrt T+o(\\sqrt T)$ at every time $T$. On Euclidean balls it is $\\gamma=1.3069\\ldots$, twice that of Harvey et al. for two experts. No compact convex set of $\\mathbb R^d$ with at least two points has a lower price, and only ellipsoids have this one. On the unit ball of the sequence space $\\ell_p$ it is the root of an explicit equation if $1&lt;p\\le2$, and infinite otherwise. With costs in $[0,1]$, half the range, it is $\\frac{2\\gamma}3$ for three experts and between $0.99$ and $1$ for four. It is always the best constant of a martingale inequality. All theorems are proved in Lean 4. Lean 4 with Mathlib proves every theorem of the paper, with no hypothesis beyond those of its statement, and only the standard axioms. Lean proofs and TeX source: github.com/mt0-svg/unknown-horizon",
+  "doi": "10.5281/zenodo.25523875",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis",
+  "url": "https://arxiv.org/abs/2612.32345v1",
+  "published": "2026-12-19",
+  "authors": [
+   "Rui Zhang",
+   "Chengzhe Feng",
+   "Jiaqi Cui",
+   "Chengjun Dai",
+   "Junshao Zhang",
+   "Hong Zhu"
+  ],
+  "summary": "AI for AI (AI4AI) enables AI systems to participate directly in building and improving AI itself, with algorithm synthesis emerging as a prominent application where large language model (LLM) agents write, test, and iteratively evolve executable algorithms. Yet existing frameworks remain highly sample-inefficient, generally lacking explicit task planning and candidate assessment prior to implementation as well as effective mechanisms for self-improvement during search. We propose MUSEA (Multi-Agent Self-Evolution for Algorithm Synthesis), a framework toward sample-efficient recursive self-improvement (RSI) in algorithm synthesis. MUSEA coordinates specialized agents for proposal generation, assessment, and implementation within a tree-search loop. To support self-improvement during search, Branch-Global Memory (BGM) distills past expansions into compact local and global experience while maintaining a calibrated review rubric, progressively refining both proposal generation and assessment. Evaluations across mathematical discovery, combinatorial optimization, and machine learning demonstrate promising results with strong sample efficiency.",
+  "doi": null,
+  "arxiv_id": "2612.32345v1",
+  "query": "abs:\"mathematical discovery\" AND abs:\"language model\"",
+  "projects": {
+   "mathematical-discovery": 3,
+   "ai-saasavran": 2,
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "FormalChem/chemlib",
+  "url": "https://github.com/FormalChem/chemlib",
+  "published": "2026-12-22",
+  "authors": [
+   "FormalChem"
+  ],
+  "summary": "Machine-checked core library of chemistry in Lean 4 — reusable typeclasses, SI dimensional laws, proof automation, and foundational theorems (standard axioms only, zero sorry). (★2, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "lean4 mathlib automation",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Rethinking motivation in remote teams during rapid growth in United Kingdom",
+  "url": "https://zenodo.org/records/25524674",
+  "published": "2006-11-01",
+  "authors": [
+   "Morris1, Yusuf",
+   "Ivanov2, Ivy",
+   "Adams1, Jun",
+   "Popov2, Mina",
+   "Rossi1, Arjun"
+  ],
+  "summary": "Background: This postdoctoral study examines motivation in remote teams during rapid growth in United Kingdom, situating the problem within the broader field of psychology. Background: The study treats motivation in remote teams during rapid growth as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. Background: Attention is given to reliability, which serves as the main evaluative lens for interpreting the evidence and organizing the argument in the United Kingdom experience of motivation in remote teams during rapid growth. Objective: The central objective is to explain how motivation in remote teams during rapid growth is shaped by local institutions, resource conditions, and practical implementation choices in United Kingdom. Objective: The research design uses community-based intervention study, chosen because it permits a structured reading of evidence under the conditions that characterize United Kingdom as far as motivation in remote teams during rapid growth in United Kingdom is concerned. Objective: The evidence base combines administrative records spanning 1995-2000 with around 24 schools,",
+  "doi": "10.83842/qpk70217",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Nicaragua under pressure: a postdoctoral study of random matrix behavior with fragmented governance",
+  "url": "https://zenodo.org/records/25524562",
+  "published": "2006-11-01",
+  "authors": [
+   "Phillips1, Nora",
+   "Wang2, Mei",
+   "Coleman1, Leila"
+  ],
+  "summary": "The study treats random matrix behavior with fragmented governance as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations as far as random matrix behavior with fragmented governance in Nicaragua is concerned. Where information is incomplete, the paper relies on transparent assumptions and bounded claims, distinguishing what the evidence supports from what remains plausible but untested in Nicaragua when random matrix behavior with fragmented governance is considered. A recurring pattern is that implementation quality mediates the relationship between formal design and practical results, so apparently similar policies can generate different outcomes (Martinez and Roberts 1985; Nicaragua Ministry of Industry 1975) in the Nicaragua experience of random matrix behavior with fragmented governance. Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder exp",
+  "doi": "10.83842/9qk6xm52",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Designing responses to water rights allocation with weak infrastructure in Cambodia: a postdoctoral study",
+  "url": "https://zenodo.org/records/25524558",
+  "published": "2006-11-01",
+  "authors": [
+   "Gray1, Noah"
+  ],
+  "summary": "The central objective is to explain how water rights allocation with weak infrastructure is shaped by local institutions, resource conditions, and practical implementation choices in Cambodia. The analysis finds that outcomes for water rights allocation with weak infrastructure in Cambodia are uneven rather than uniform, with performance shaped by coordination quality, technical capacity, and the reliability of information systems. The study treats water rights allocation with weak infrastructure as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations in Cambodia in relation to water rights allocation with weak infrastructure. Attention is given to quality, which serves as the main evaluative lens for interpreting the evidence and organizing the argument as far as water rights allocation with weak infrastructure in Cambodia is concerned. The research design uses institutional design analysis, chosen because it permits a structur",
+  "doi": "10.83842/nqx9hq60",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Survival analysis for clinical risk for frontline services in Canada: a postdoctoral field investigation",
+  "url": "https://zenodo.org/records/25524532",
+  "published": "2006-11-01",
+  "authors": [
+   "Coleman1, Luca",
+   "Yamamoto2, Kofi",
+   "Jenkins1, Fatima"
+  ],
+  "summary": "Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation in Canada when survival analysis for clinical risk for frontline services is considered. The argument is intentionally specific to Canada and data science and ai, because generic prescriptions risk hiding the mechanisms that matter most in practice as far as survival analysis for clinical risk for frontline services in Canada is concerned. A recurring pattern is that implementation quality mediates the relationship between formal design and practical results, so apparently similar policies can generate different outcomes (Bell, 1994; Sato and Meyer, 2003) in Canada in relation to survival analysis for clinical risk for frontline services. The evidence base combines technical reports spanning 2000-2004 with around 148 records, allowing the analysis to connect documented patterns with interpretive judgement in Canada in relation to survival analysis for clinical risk for frontline services. The central objective is to explain how survival analysis for clinical risk for frontline services is shaped by loca",
+  "doi": "10.83842/2zg7vz89",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Edge ai scheduling in decentralized systems under Albania conditions: a postdoctoral analysis",
+  "url": "https://zenodo.org/records/25524205",
+  "published": "2006-11-01",
+  "authors": [
+   "Smith1, Greta",
+   "Richardson2, Sana",
+   "Ivanov3, Anders"
+  ],
+  "summary": "The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (Chen et al for edge AI scheduling in decentralized systems in Albania. 1964) in Albania in relation to edge AI scheduling in decentralized systems. Overall, the study provides a large, context-sensitive account of edge AI scheduling in decentralized systems that can inform future research, policy refinement, and professional practice in comparable settings. The central objective is to explain how edge AI scheduling in decentralized systems is shaped by local institutions, resource conditions, and practical implementation choices in Albania. The argument is intentionally specific to Albania and computer science, because generic prescriptions risk hiding the mechanisms that matter most in practice for edge AI scheduling in decentralized systems in Albania. A recurring pattern is that implementation quality mediates the relationship between formal design and practical results, so apparently similar policies can generate different outcomes (Gray 1985; Mensah et al in the Albania experience of edge AI scheduling in dec",
+  "doi": "10.83842/0jbn6367",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A postdoctoral evidence review and analysis of heat-related illness prevention in decentralized systems in Cote d'Ivoire",
+  "url": "https://zenodo.org/records/25524787",
+  "published": "2006-12-01",
+  "authors": [
+   "Weber1, Nora",
+   "Phillips2, Nadia",
+   "Ahmed3, Hassan",
+   "Klein1, Beatrice"
+  ],
+  "summary": "Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation in the Cote d'Ivoire experience of heat-related illness prevention in decentralized systems. The study treats heat-related illness prevention in decentralized systems as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. A recurring pattern is that implementation quality mediates the relationship between formal design and practical results, so apparently similar policies can generate different outcomes (National Bureau of Statistics Cote d'Ivoire, 2003; Peterson et al., 1973) where heat-related illness prevention in decentralized systems is concerned in Cote d'Ivoire. Attention is given to feasibility, which serves as the main evaluative lens for interpreting the evidence and organizing the argument in Cote d'Ivoire in relation to heat-related illness prevention in decentralized systems. By comparing observed patterns with documented expectations, the study identifies where progress is plausible in the short term and where",
+  "doi": "10.83842/m3m9gt15",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "EvoPart: An Open, Lightweight, and Strong Hypergraph Partitioner Evolved with LLM Coder",
+  "url": "https://arxiv.org/abs/2612.32951v1",
+  "published": "2026-12-20",
+  "authors": [
+   "Yugao Zhu",
+   "Zhicheng Guo",
+   "Shaobo Wang",
+   "Wenkai Li",
+   "Jing Wang",
+   "Yao Lu",
+   "Zhiyao Xie"
+  ],
+  "summary": "Hypergraph partitioning is a fundamental NP-hard problem in VLSI physical design, scientific computing and, increasingly, LLM infrastructure. Yet the field lacks an open partitioner that is at once lightweight, strong and fast: the most influential tool, hMETIS, is closed-source, and the leading open framework, KaHyPar, spans some 27,000 lines of C++, so recent work typically wraps hMETIS as a black box or replaces a single sub-step of KaHyPar. Coding agents such as AlphaEvolve and its open-source counterpart OpenEvolve offer a way forward, having already found better programs for problems including matrix multiplication. Building on OpenEvolve, we design a harness for evolving a whole solver rather than a single heuristic: it places programs in the MAP-Elites grid by behavior (running time and relative strength across k) rather than text, deduplicates programs by partition fingerprinting, and feeds the measured per-instance cut and wall time back into the prompt. Starting from a round-robin initial program whose cut is 97x KaHyPar's, a single 200-iteration run yields EvoPart: a lightweight and strong partitioner of 1,186 lines of single-threaded C++ in one file, 22.5x less code th",
+  "doi": null,
+  "arxiv_id": "2612.32951v1",
+  "query": "abs:\"FunSearch\" OR abs:\"AlphaEvolve\"",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "syedmahi-dev/answer-discovery-geo",
+  "url": "https://github.com/syedmahi-dev/answer-discovery-geo",
+  "published": "2026-12-21",
+  "authors": [
+   "syedmahi-dev"
+  ],
+  "summary": "Open-format Agent Skill for evidence-led Generative Engine Optimization (GEO), unbranded question discovery, crawler audits, and ChatGPT Search evaluation. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 5,
+   "mathematical-discovery": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quantum Waves Spread Like Heat in Weakly Disordered Crystals, with No Time Limit",
+  "url": "https://zenodo.org/records/25522677",
+  "published": "2026-12-22",
+  "authors": [
+   "Goel, Dave"
+  ],
+  "summary": "In three or more dimensions, a quantum particle in a weakly disordered crystal is expected to diffuse. For the lattice Anderson model at disorder strength λ, diffusion was known only up to times that are a fixed power of 1/λ. We remove this time limit for uniform disorder, in an energy band near the bottom of the free spectrum. As λ→0, we prove that the position of a wave packet with energies in this band, in units of √T/λ, converges in law to an explicit mixture of Gaussians at every time T≫λ^(-2), in probability over the disorder and with no averaging in time. For every fixed small λ, we prove that every fixed quantile of the time- and disorder-averaged displacement is of order √T, that the disorder-averaged mean-square displacement grows at least linearly in T, and that the regularized Kubo-Greenwood conductivity stays above a constant times λ^(-2), with zero Drude weight. We build on the recent proof that the spectrum in this band is purely absolutely continuous. Lean 4 source: https://github.com/david44hello/paper_anderson-quantum-diffusion-no-time-limit/tree/v1/lean (checked with lake comparator using nanoda 0.4.32). 46 of 54 checked statements are proved unconditionally (amo",
+  "doi": "10.5281/zenodo.25522677",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 3,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 11,
+   "license": null
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "From plasma-channel evolution to flame-kernel development: Effects of multi-coil ignition on lean combustion in a high-compression ratio optical DISI engine",
+  "url": "https://doi.org/10.1016/j.joei.2026.102790",
+  "published": "2027-04",
+  "authors": [
+   "Zhiqiang Li",
+   "Chenxi Wang",
+   "Chuntao Liu",
+   "Jing Qin",
+   "Yiqiang Pei",
+   "Yangyang Yu",
+   "Junhong Zhang"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.joei.2026.102790",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Low-loss power converters for frontline services and institutional choice in Bosnia and Herzegovina: postdoctoral evidence",
+  "url": "https://zenodo.org/records/25524724",
+  "published": "2006-11-01",
+  "authors": [
+   "Johnson1, Naomi",
+   "Weber1, Hugo",
+   "Green1, Luis",
+   "Evans1, Sana",
+   "Tanaka1, Anika"
+  ],
+  "summary": "Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations for low-loss power converters for frontline services in Bosnia and Herzegovina. The analysis finds that outcomes for low-loss power converters for frontline services in Bosnia and Herzegovina are uneven rather than uniform, with performance shaped by coordination quality, technical capacity, and the reliability of information systems. Where information is incomplete, the paper relies on transparent assumptions and bounded claims, distinguishing what the evidence supports from what remains plausible but untested in Bosnia and Herzegovina in relation to low-loss power converters for frontline services. The research design uses simulation and hardware-in-the-loop evaluation, chosen because it permits a structured reading of evidence under the conditions that characterize Bosnia and Herzegovina where low-loss power converters for frontline services is concerned in Bosnia and Herzegovina. Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasiz",
+  "doi": "10.83842/z78jgq46",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Designing responses to soil salinity management for vulnerable groups in Philippines: a postdoctoral study",
+  "url": "https://zenodo.org/records/25524237",
+  "published": "2006-11-01",
+  "authors": [
+   "Long1, Hugo",
+   "Kowalski2, Khaled",
+   "Sato1, Ivy",
+   "Brooks2, Salma",
+   "Morris1, Rania"
+  ],
+  "summary": "Overall, the study provides a large, context-sensitive account of soil salinity management for vulnerable groups that can inform future research, policy refinement, and professional practice in comparable settings. Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations in Philippines when soil salinity management for vulnerable groups is considered. By comparing observed patterns with documented expectations, the study identifies where progress is plausible in the short term and where deeper structural change would be required in the Philippines experience of soil salinity management for vulnerable groups. The results also indicate that small operational adjustments can matter substantially when they target clearly identified bottlenecks and when responsibilities are unambiguous in Philippines in relation to soil salinity management for vulnerable groups. The central objective is to explain how soil salinity management for vulnerable groups is shaped by local institutions, resource conditions, and practical implementation choices in Philippines. Attention is gi",
+  "doi": "10.83842/0h5ce266",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "River basin pollution control under staffing shortages in Haiti: a postdoctoral field investigation",
+  "url": "https://zenodo.org/records/25524603",
+  "published": "2006-11-01",
+  "authors": [
+   "Coleman1, Marta",
+   "Sato1, Claire"
+  ],
+  "summary": "The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value in the Haiti experience of river basin pollution control under staffing shortages. Overall, the study provides a large, context-sensitive account of river basin pollution control under staffing shortages that can inform future research, policy refinement, and professional practice in comparable settings. The results also indicate that small operational adjustments can matter substantially when they target clearly identified bottlenecks and when responsibilities are unambiguous in the Haiti experience of river basin pollution control under staffing shortages. The evidence base combines lab measurements spanning 2002-2005 with around 24 stations, allowing the analysis to connect documented patterns with interpretive judgement where river basin pollution control under staffing shortages is concerned in Haiti. By comparing observed patterns with documented expectations, the study identifies where progress is plausible in the short term and where deeper structural change would be required as far as riv",
+  "doi": "10.83842/dj2m4216",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A postdoctoral evidence review and analysis of digital payment adoption in decentralized systems in Cameroon",
+  "url": "https://zenodo.org/records/25524211",
+  "published": "2006-11-01",
+  "authors": [
+   "Jenkins1, Sven",
+   "Baker2, Mina",
+   "Campbell3, Edgar"
+  ],
+  "summary": "Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation in Cameroon when digital payment adoption in decentralized systems is considered. This postdoctoral study examines digital payment adoption in decentralized systems in Cameroon, situating the problem within the broader field of economics. The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value in Cameroon in relation to digital payment adoption in decentralized systems. Attention is given to reliability, which serves as the main evaluative lens for interpreting the evidence and organizing the argument where digital payment adoption in decentralized systems is concerned in Cameroon. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (Barnes and Cox 1985) for digital payment adoption in decentralized systems in Cameroon. Prior work offers useful starting poin",
+  "doi": "10.83842/mhcf6949",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A postdoctoral assessment of motivation in remote teams for frontline services for Moldova",
+  "url": "https://zenodo.org/records/25524197",
+  "published": "2006-11-01",
+  "authors": [
+   "Santos1, Nadia",
+   "Ivanov2, Marta",
+   "Hassan1, Luis",
+   "Khan2, Darius",
+   "Kim1, Nadia"
+  ],
+  "summary": "Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation in Moldova in relation to motivation in remote teams for frontline services. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (Moldova Psychology Commission 1961) where motivation in remote teams for frontline services is concerned in Moldova. This postdoctoral study examines motivation in remote teams for frontline services in Moldova, situating the problem within the broader field of psychology. Where information is incomplete, the paper relies on transparent assumptions and bounded claims, distinguishing what the evidence supports from what remains plausible but untested for motivation in remote teams for frontline services in Moldova. For practitioners and decision-makers in Moldova, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible as far as motivation in remote teams for fr",
+  "doi": "10.83842/cart7a58",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Postdoctoral perspectives on neuroinflammation biomarkers under climate pressure in Turkmenistan",
+  "url": "https://zenodo.org/records/25524199",
+  "published": "2006-11-01",
+  "authors": [
+   "Klein1, Rosa",
+   "Kelly1, Peter",
+   "Singh1, Mateo",
+   "Klein1, Peter",
+   "Reed1, Nora"
+  ],
+  "summary": "Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation in Turkmenistan when neuroinflammation biomarkers under climate pressure is considered. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (Khan 1989) for neuroinflammation biomarkers under climate pressure in Turkmenistan. The argument is intentionally specific to Turkmenistan and neuroscience, because generic prescriptions risk hiding the mechanisms that matter most in practice for neuroinflammation biomarkers under climate pressure in Turkmenistan. Overall, the study provides a large, context-sensitive account of neuroinflammation biomarkers under climate pressure that can inform future research, policy refinement, and professional practice in comparable settings. By comparing observed patterns with documented expectations, the study identifies where progress is plausible in the short term and where deeper structural change would be required where neuroinflammation biomarkers under c",
+  "doi": "10.83842/b9z83k35",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Kosovo under pressure: a postdoctoral study of thin-film photovoltaic efficiency with limited data systems",
+  "url": "https://zenodo.org/records/25524765",
+  "published": "2006-12-01",
+  "authors": [
+   "Cooper1, Ines",
+   "Ramirez2, Maya",
+   "James3, Bianca"
+  ],
+  "summary": "Background: Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (Kosovo Ministry of Planning 2004) as far as thin-film photovoltaic efficiency with limited data systems in Kosovo is concerned. Background: This postdoctoral study examines thin-film photovoltaic efficiency with limited data systems in Kosovo, situating the problem within the broader field of physics. Background: Attention is given to adoption, which serves as the main evaluative lens for interpreting the evidence and organizing the argument in Kosovo when thin-film photovoltaic efficiency with limited data systems is considered. Objective: The research design uses experimental measurement study, chosen because it permits a structured reading of evidence under the conditions that characterize Kosovo for thin-film photovoltaic efficiency with limited data systems in Kosovo. Objective: The central objective is to explain how thin-film photovoltaic efficiency with limited data systems is shaped by local institutions, resource conditions, and practical implementation choices in Kosovo. Objective: Th",
+  "doi": "10.83842/fjv9a553",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Vaccination delivery for frontline services under Honduras conditions: a postdoctoral analysis",
+  "url": "https://zenodo.org/records/25524722",
+  "published": "2006-12-01",
+  "authors": [
+   "Powell1, Farah",
+   "Brooks1, Marco",
+   "Schulz1, Hassan",
+   "Martinez1, Camila",
+   "Brown1, Mina"
+  ],
+  "summary": "Where information is incomplete, the paper relies on transparent assumptions and bounded claims, distinguishing what the evidence supports from what remains plausible but untested in Honduras in relation to vaccination delivery for frontline services. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (Wilson 1997) in Honduras when vaccination delivery for frontline services is considered. For practitioners and decision-makers in Honduras, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible in the Honduras experience of vaccination delivery for frontline services. Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation in Honduras when vaccination delivery for frontline services is considered. This postdoctoral study examines vaccination delivery for frontline services in Honduras, situating the problem within the broader field of public ",
+  "doi": "10.83842/kbg27y83",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Verification of fatigue resistance and quantification of fatigue strength improvement mechanisms in HFMI-treated cruciform and T-welded joints",
+  "url": "https://doi.org/10.1016/j.ijfatigue.2026.110162",
+  "published": "2027-04",
+  "authors": [
+   "Moh Mahatab",
+   "Rakesh Ranjan",
+   "Bijoy Rajak",
+   "Kanwer Singh Arora"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.ijfatigue.2026.110162",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Analytical-gradient estimation and convergence verification for zero-inflated ordered probit with correlated errors",
+  "url": "https://doi.org/10.1016/j.mex.2026.104326",
+  "published": "2027-06",
+  "authors": [
+   "Vita Ratnasari",
+   "Nidya Putri Yudhani",
+   "Santi Puteri Rahayu"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.mex.2026.104326",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]
