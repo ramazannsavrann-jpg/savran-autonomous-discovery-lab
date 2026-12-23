@@ -1,0 +1,486 @@
+{
+ "date": "2026-12-23",
+ "days": 7,
+ "projects": {
+  "ai-saasavran": [
+   {
+    "title": "When Do LLMs Help Discover Dynamical Systems? Solver-Matched Attribution, Ex-Ante Gap Prediction, and Selective Operator Repair",
+    "url": "https://zenodo.org/records/25409326",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-19",
+    "score": 9.99,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 6,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.99
+    },
+    "claims": [
+     {
+      "value": 1.35,
+      "unit": "x",
+      "metric": "other",
+      "text": "d acquisition narrows 3.08x over PySINDy 2.1.0 to 1.35x over DP6 and 0.996x against MV10 (F4 hysteresis ="
+     },
+     {
+      "value": 0.996,
+      "unit": "x",
+      "metric": "other",
+      "text": "ws 3.08x over PySINDy 2.1.0 to 1.35x over DP6 and 0.996x against MV10 (F4 hysteresis = 125% of Core-240 ma"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Paid First, Paid Least: Central-Bank Losses Outside the Euro Area",
+    "url": "https://zenodo.org/records/25441234",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-20",
+    "score": 6.79,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 0.79
+    },
+    "claims": [
+     {
+      "value": 1.4,
+      "unit": "%",
+      "metric": "resource",
+      "text": "banks of Czechia, Hungary, Poland and Sweden lost 1.4 to 7.3 percent of GDP, more than any large euro-area central ban"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Can a Distilled BiLSTM Replace an LLM for Fast Financial Sentiment Analysis?",
+    "url": "https://zenodo.org/records/25370104",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-18",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 92.63,
+      "unit": "%",
+      "metric": "quality",
+      "text": "distillation to 0.9017 &plusmn; 0.0150 Macro-F1 (92.63% accuracy) and improves unseen Wall Street headlin"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "KV-Cartridge-2bit: Context-Gated, Byte-Level Reversible Rule Memory Inside Frozen LLMs and World Models",
+    "url": "https://zenodo.org/records/25562376",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-23",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 2.15,
+      "unit": "x",
+      "metric": "quality",
+      "text": "mpt injection by 11.7 points override accuracy at 2.15x lower triggered prefill"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Multi-Stage Asymmetric Prompt and KV-Boundary Compression for Variance and Latency Reduction in Local 14B Transformer Inference",
+    "url": "https://zenodo.org/records/25410152",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-19",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 97.0,
+      "unit": "%",
+      "metric": "resource",
+      "text": "ve synthetic prefixes above threshold compress by 97.0% at 1024tok (2,918 to 88 characters) and 98.5% at"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Know-Surgery: An Agent-Ready Workbench for Knowledge Injection, Editing, and Unlearning in LLMs and VLMs",
+    "url": "https://arxiv.org/abs/2612.36849v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-12-22",
+    "score": 3.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 22.6,
+      "unit": "%",
+      "metric": "resource",
+      "text": "ncrease full task completion from 3/6 to 6/6 with 22.6% fewer tokens. Know-Surgery facilitates cross-task"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "LawBranch: Branch-Aware Evaluation of Multi-Turn Legal Consultation",
+    "url": "https://arxiv.org/abs/2612.33931v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-12-21",
+    "score": 3.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 1,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 40.0,
+      "unit": "%",
+      "metric": "other",
+      "text": "logue, while worst-branch reliability is at least 40% lower than the corresponding average-branch metri"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first"
+    ],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ],
+  "future-technologies": [],
+  "mathematical-discovery": [
+   {
+    "title": "Measuring AI Ability to Complete Long Software Tasks",
+    "url": "https://doi.org/10.52202/085713-3086",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2025-01-01",
+    "score": 14.48,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 2,
+     "reproducible": 0,
+     "impact": 9.48
+    },
+    "claims": [
+     {
+      "value": 50.0,
+      "unit": "%",
+      "metric": "speed",
+      "text": "ontier AI models such as Claude 3.7 Sonnet have a 50% time horizon of around 50 minutes. Furthermore, f"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first",
+     "novel"
+    ],
+    "code_available": false,
+    "cited_by_count": 715,
+    "evidence_class": "E"
+   },
+   {
+    "title": "EvoPart: An Open, Lightweight, and Strong Hypergraph Partitioner Evolved with LLM Coder",
+    "url": "https://arxiv.org/abs/2612.32951v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-12-20",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 22.5,
+      "unit": "x",
+      "metric": "other",
+      "text": "f 1,186 lines of single-threaded C++ in one file, 22.5x less code th"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Improved effective bounds for the concentration of the runs of unit valuations in nontrivial 3x+1 cycles",
+    "url": "https://zenodo.org/records/25377640",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-18",
+    "score": 6.48,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 1,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 0.48
+    },
+    "claims": [
+     {
+      "value": 73.793,
+      "unit": "%",
+      "metric": "other",
+      "text": "of the exponents equal to 1, any three less than 73.793 % and any four less than 82.878 %. For every number"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Improved bounds for the Erdős–Szemerédi sunflower problem",
+    "url": "https://zenodo.org/records/25411724",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-19",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(k^{-3})"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ],
+  "virtual-chip": [
+   {
+    "title": "AIOS: LLM Agent Operating System",
+    "url": "https://doi.org/10.52202/087201-0412",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2025-01-01",
+    "score": 13.19,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 8.19
+    },
+    "claims": [
+     {
+      "value": 2.1,
+      "unit": "x",
+      "metric": "speed",
+      "text": "lts demonstrate that using AIOS can achieve up to 2.1x faster execution for serving agents built by vari"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "novel"
+    ],
+    "code_available": false,
+    "cited_by_count": 291,
+    "evidence_class": "E"
+   },
+   {
+    "title": "teixml: TEI XML validation against RELAX NG schemas, in pure Rust",
+    "url": "https://zenodo.org/records/25437779",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-20",
+    "score": 6.48,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.48
+    },
+    "claims": [
+     {
+      "value": 17.0,
+      "unit": "x",
+      "metric": "speed",
+      "text": "ed on the same machine as October 2026: tei-rs is 17–27× faster than Jing (RELAX NG) and Jing + SchXslt (R"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "2D Flocks and Spins Beat Mermin-Wagner (1966) Only Above an Exact Dissipation Floor",
+    "url": "https://zenodo.org/records/25555098",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-23",
+    "score": 6.15,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 0.15
+    },
+    "claims": [],
+    "complexity": [
+     "O(n)"
+    ],
+    "novelty": [
+     "first"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Can a Distilled BiLSTM Replace an LLM for Fast Financial Sentiment Analysis?",
+    "url": "https://zenodo.org/records/25370104",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-18",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 92.63,
+      "unit": "%",
+      "metric": "quality",
+      "text": "distillation to 0.9017 &plusmn; 0.0150 Macro-F1 (92.63% accuracy) and improves unseen Wall Street headlin"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Sharp minimax error for pass@N extrapolation",
+    "url": "https://zenodo.org/records/25556987",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-23",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 5.11,
+      "unit": "pp",
+      "metric": "quality",
+      "text": "task, the lower bound rises from 0.790706 to over 5.11 percentage points. The latter bound also holds for fixed tasks. Eve"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ]
+ }
+}

@@ -1,0 +1,276 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Hopkins's (1994) Exotic Picard Conjecture Is True at All Primes and Heights",
+  "url": "https://zenodo.org/records/25561996",
+  "published": "2026-12-23",
+  "authors": [
+   "Goel, Dave"
+  ],
+  "summary": "We prove Hopkins's (1994) and Hovey-Strickland's (1999) conjecture that the exotic K(n)-local Picard group kappa_{n,p} is a finite abelian p-group for every prime p and every height n &gt;= 1. Our proof combines the mod-p stabilizer cohomology finiteness theorem of OpenAI (2026) with the algebraic Picard computation and descent method of Barthel-Schlank-Stapleton-Weinstein (2025). We obtain explicit upper bounds on both the descent filtration length and the p-exponent of kappa_{n,p} in terms of the horizontal vanishing line parameters (r_0, N_0). Combined with Barthel-Schlank-Stapleton-Weinstein (2025), this shows that Pic(Sp_{K(n)}) is a topologically finitely generated profinite abelian group of the form Z_p^{oplus 2} oplus T_{n,p} for n &gt;= 2 (and Z_p oplus T_{1,p} for n = 1), where T_{n,p} is finite. The same method gives finiteness of the exotic relative Brauer group and all higher exotic Picard-Brauer groups, profinite finite generation of every homotopy group of the K(n)-local Picard spectrum, and an explicit uncountable subgroup of finite-type invertible spectra. Lean 4 source: https://github.com/david44hello/paper_hopkins-exotic-picard-conjecture/tree/v2.01/lean (checked",
+  "doi": "10.5281/zenodo.25561996",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 6
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 27,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "On the Scope of the Quantum Penrose Inequality: The Case of Vacuum Sector Mixing Entropy",
+  "url": "https://zenodo.org/records/25562452",
+  "published": "2026-12-23",
+  "authors": [
+   "Yao, Shaohui"
+  ],
+  "summary": "Manuscript of On the Scope of the Quantum Penrose Inequality: The Case of Vacuum Sector Mixing Entropy. This archive contains the manuscript and supplementary proof in PDF format, their LaTeX sources, the shared BibTeX bibliography, the Lean formalization, and a checklist for verifying and reproducing the formal proof. The manuscript, supplementary proof, their LaTeX sources, the bibliography, and the checklist are licensed under CC BY 4.0. The MIT License applies only to QuantumPenroseFormalization.lean (copyright &copy; 2026 Shaohui Yao).",
+  "doi": "10.5281/zenodo.25562452",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 133,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Larsen's Infinite-Rank Conjecture Holds for Abelian Surfaces in Every Characteristic",
+  "url": "https://zenodo.org/records/25561999",
+  "published": "2026-12-23",
+  "authors": [
+   "Goel, Dave"
+  ],
+  "summary": "Let F be a field which is not algebraic over a finite field and whose absolute Galois group is topologically finitely generated. We prove that every elliptic curve and every abelian surface over F has infinite rank. This establishes Larsen's infinite-rank conjecture in dimension two and its positive-characteristic analogue in dimensions one and two. More generally the theorem holds for any abelian variety which geometrically admits a nonconstant map from a smooth projective curve with an abelian Galois map to the projective line. This includes all hyperelliptic Jacobians and allows arbitrary wild ramification. No splitting or rationality assumption on the branch points is needed. For every finite Galois extension E/F the rational Mordell-Weil space over E contains infinitely many independent copies of the regular representation of Gal(E/F). Already the points of bounded degree over a single finitely generated field of definition suffice. Over a number field k we give a uniform quantitative form. For a fixed such variety over k and every fixed generator bound r, the field fixed by any r elements of the absolute Galois group of k contains at least exp(cH) independent points of degree",
+  "doi": "10.5281/zenodo.25561999",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 16,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Formal Verification of Kolmogorov-Arnold Networks: artifact (ICLR 2027)",
+  "url": "https://zenodo.org/records/25557267",
+  "published": "2026-12-23",
+  "authors": [
+   "Wooding, Ben",
+   "Johnson, Taylor T."
+  ],
+  "summary": "Artifact of the ICLR 2027 paper \"Formal Verification of Kolmogorov-Arnold Networks\" by Ben Wooding and Taylor T. Johnson: the kanverify verifier (star-set reachability in exact, hybrid and approx modes) and the other members of the method family, every experiment script (E1 to E24) with its cached measurement rows and rendered report, the benchmark release of 26 trained KANs plus the 18 depth-study networks, the a-posteriori validator in outward-rounded arithmetic, and the Lean 4 / mathlib development.",
+  "doi": "10.5281/zenodo.25557267",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "mathematical-discovery": 3,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Separated-Weights Interpolation on Higher-Genus CM Abelian Varieties and Irrationality Measure Two for Beta Values",
+  "url": "https://zenodo.org/records/25561662",
+  "published": "2026-12-23",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Version 2.8.0 release (2026-12-23): Complete adversarial audit closure, methods-paper reframing, and archive reconciliation. Clarifies exact archive chronology (v2.5.1 on 2026-11-29 stopped at simple-variety Theorem 2.2 with the 28-twist (NA) upgrade conditional/open; explicit (NA) Theorems 2.2'/3.5', unhedged Prop. 5.7, and Cor. 5.8 were added in v2.6.0-v2.8.0 after OpenAI #382). Verifies and updates literature (removes unverifiable Litsey citation; fixes Chudnovsky Cor. 10.3; adds Du Dec 2026, Darling, Long, Kleiman 1966, updated GGL). Fixes Appendix A symplectic sign, Lemma 2.7 R1/Bertini pullback, Remark 2.8 counterexample, Aoki stabilizer notation, Prop. 5.5 quantifiers, and Prop. 5.7 Betti lattice saturation. Reconciles all Lean 4 certificate counts (18 bundled files / 306 targets, exact 17/18 five-check honesty, explicit disclosure of vacuous C5- placeholder interface), ships 64-page manuscript PDF, 7-page 50-Q&amp;A Technical Audit Supplement PDF, pure-LF SHA256SUMS.txt (118 payload files), and -O-immune verification scripts. &nbsp; &nbsp; &nbsp; Extends separated-weights jet surjectivity to every absolutely simple complex abelian variety of arbitrary dimension g &ge; 1 (D ",
+  "doi": "10.5281/zenodo.25561662",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 527,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Project Scroll Research Note 2026-101: The date of H. Armstrong Roberts' \"Group in Front of Tri-Motor Airplane\": the Ford Tri-Motor and the c. 1920 model-release photograph",
+  "url": "https://zenodo.org/records/25562926",
+  "published": "2026-12-23",
+  "authors": [
+   "Urbanski, Michael"
+  ],
+  "summary": "H. Armstrong Roberts' \"Group in Front of Tri-Motor Airplane\" is described as an early model-released stock photograph of about 1920 (Wikipedia, \"Stock photography\", citing the Focal Encyclopedia of Photography, 4th edition, 2007, p. 351). The picture now catalogued under that title shows a Ford Tri-Motor, a type that first flew on 11 June 1926. If the two are the same photograph, it cannot date from 1920 and is no earlier than mid-1926. The condition matters: the identification rests on the title matching the archive picture. The Focal Encyclopedia page was not read (the Internet Archive copy is a restricted lending copy, and its search-inside was not available). The photograph the encyclopedia means has therefore not been compared with the archive picture. A second Roberts tri-motor photograph was not found in web searches, which is not proof that none exists. The result fixes an earliest possible date only, not the date the picture was taken. No claim of priority is made: our searches found no one stating this. Project Scroll Research Note 2026-101, version 1. The note sets out the record quoted, where it is held, what it changes, its limits, and what was searched before calling ",
+  "doi": "10.5281/zenodo.25562926",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Open-System Lindblad, Coherent-Detuning, and Block-Trotter Benchmarks of Small-Ladder Quantum-Simulation Probes for Altermagnetic Spin and Hubbard Models (v3.0.0)",
+  "url": "https://zenodo.org/records/25556939",
+  "published": "2026-12-23",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Version 3.0.0 (3-Way Web-Frontier Certified &amp; Lean 4.35.0 Verified Release, superseding v1.0.0 / v2.0.0). Comprehensive open-system Lindblad, coherent-detuning, and block-Trotter benchmark study of small-ladder checkerboard d -wave altermagnets. Version 3.0.0 folds all findings from three independent frontier adversarial audits (ChatGPT 6.3 Astra Pro, Claude Fable 5.2 Max, and Gemini Neon), including: (i) dual nonlinear kernel verification ( K nonlin false-positive floor 0.39&ndash;3.55% vs. interacting-signal distortion 3.09&ndash;9.98%); (ii) K2 witness selectivity ( W ( U =0) = &minus;0.101613) and spin-independent control (0.70/0.10 &rarr; +0.071161); (iii) Strang splitting ordering asymmetry ( K 1/2 D K 1/2 14.42% vs. D 1/2 K D 1/2 0.233%); (iv) paired 6-circuit shot-noise SNRs ( W (0): 2.91/4.13&sigma;, W (8): 3.15/4.50&sigma;); (v) exact Protocol L analytical bound t max = &pi;/(4&radic;2) and p 3 -PPT failure at &pi;/4; (vi) linear RMS ratio 3.257&times; and corrected RK4 convergence audit. Formal &amp; Reproducibility Seal: 9/9 Lean 4.35.0 theorems verified ( -DwarningAsError=true ), 0-warning Main &amp; Supplement PDFs, 18 pure-LF SHA-256 checksums, and clean isolated",
+  "doi": "10.5281/zenodo.25556939",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "BICEP/NCEO: Global Phytoplankton Carbon between 1998-2020 at 9 km and monthly resolution",
+  "url": "https://zenodo.org/records/25537836",
+  "published": "2026-12-22",
+  "authors": [
+   "Kulk, Gemma",
+   "Sathyendranath, Shubha"
+  ],
+  "summary": "This dataset contains global, monthly phytoplankton carbon products (in mg m-3) for the period of 1998 to 2020 at 9 km spatial resolution. Data are provided in NetCDF format. Phytoplankton carbon was modelled using ocean-colour remote sensing products and a coupled primary production and photoacclimation model as described by Sathyendranath et al. (2020). The model estimates the phytoplankton carbon concentration of the total phytoplankton community and for the pico-, nano- and microphytoplankton size classes. Chlorophyll-a products were obtained from the European Space Agency (ESA) Ocean Colour Climate Change Initiative (OC-CCI v4.2 dataset). Photosynthetic Active Radiation (PAR) products were obtained from the National Aeronautics and Space Administration (NASA) and were corrected for inter-sensor bias in products (see Kulk et al. , 2020). In situ datasets of chlorophyll-a profile parameters and P-I parameters were incorporated as described in Kulk et al. (2020). The dataset was generated as part of the European Space Agency (ESA) 'Biological Pump and Carbon Exchange Processes' (BICEP) project. Support from the National Centre of Earth Observation (NCEO) is also acknowledged. &nb",
+  "doi": "10.5281/zenodo.25537836",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DATASETS: Fens and bogs encode shared landscape histories differently",
+  "url": "https://zenodo.org/records/25563973",
+  "published": "2026-12-23",
+  "authors": [
+   "Hernando Bartolomé, Álvaro",
+   "Mighall, Tim",
+   "Moreno Martin, Álvaro",
+   "Manzano, Saúl",
+   "Martínez Cortizas, Antonio",
+   "López-Merino, Lourdes"
+  ],
+  "summary": "Data of the manuscript under review in npj Biodiversity: Fens and bogs encode shared landscape histories differently . TRD_data_Zenodo_clean.xlsx: Data from the Rego do Tremoal (TRD) fen record in the Xistral Mountains (Galicia, NW Iberia). The workbook contains the age&ndash;depth chronology, palynological counts and relative-abundance data, Lycopodium and sample metadata, micro- and macrocharcoal data, elemental composition (C, N and S), C/N ratios, CIELab colour measurements, and modern vegetation observations. A README sheet describes the contents, units and conventions used in each worksheet. Negative calibrated ages indicate post-1950 CE samples. Harmonised_4_peatlands_matrix_Zenodo.xlsx: Harmonised palynological dataset used for the comparative analyses of two fens (Rego do Tremoal, TRD; A Toxiza, TOX) and two bogs (Borralleiras da Cal Grande, BLL; Pena da Cadela, PDC2) from the Xistral Mountains. The dataset comprises 402 samples and 236 harmonised palynomorph variables. Sample metadata include site, peatland type, depth, median calibrated age and pollen sum. The workbook contains the complete harmonised relative-abundance matrix used as the basis for the comparative rarefa",
+  "doi": "10.5281/zenodo.25563973",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Virtual three-terminal current differential protection scheme for distribution networks with grid-forming distributed generation",
+  "url": "https://doi.org/10.1016/j.epsr.2026.114766",
+  "published": "2027-06",
+  "authors": [
+   "Yunbo Li",
+   "Dong Wang",
+   "Ziqi Liu",
+   "Jun Zhang",
+   "Decun Niu",
+   "Mengqian Hou"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.epsr.2026.114766",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Group relative policy optimization with graph transformers for deadline-constrained cost-aware workflow scheduling in clouds",
+  "url": "https://doi.org/10.1016/j.future.2026.108986",
+  "published": "2027-06",
+  "authors": [
+   "Fan Ding",
+   "Rui Zhang",
+   "Yi Li"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.future.2026.108986",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Automated multi-level of detail urban tree reconstruction from UAV imagery using self-training-based tree crown delineation",
+  "url": "https://doi.org/10.1016/j.geomat.2026.100147",
+  "published": "2027-07",
+  "authors": [
+   "Agus Ambarwari",
+   "Emir Husni",
+   "Reza Darmakusuma",
+   "Deni Suwardhi",
+   "Nabil Mahmood Hewahi"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.geomat.2026.100147",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

@@ -1,0 +1,779 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Jr-fernando/awesome-generative-engine-optimization-geo-llms-txt-2027",
+  "url": "https://github.com/Jr-fernando/awesome-generative-engine-optimization-geo-llms-txt-2027",
+  "published": "2026-12-23",
+  "authors": [
+   "Jr-fernando"
+  ],
+  "summary": "Awesome Generative Engine Optimization (GEO), /llms.txt Builders, ChatGPT Search & Perplexity AI SEO Tools (2027) (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 6
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "reza1384mor-dot/seo-geo-engine",
+  "url": "https://github.com/reza1384mor-dot/seo-geo-engine",
+  "published": "2026-12-22",
+  "authors": [
+   "reza1384mor-dot"
+  ],
+  "summary": "Python-powered Generative Engine Optimization (GEO) & Semantic JSON-LD Toolkit for AI Crawlers (ChatGPT, Perplexity, Google SGE) (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 5
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "aqrlouhanjoauhan/geo365",
+  "url": "https://github.com/aqrlouhanjoauhan/geo365",
+  "published": "2026-12-22",
+  "authors": [
+   "aqrlouhanjoauhan"
+  ],
+  "summary": "Exploring and building around Generative Engine Optimization (GEO) and the evolving landscape of AI-driven search. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "cherywsu/geo-site-audit-bygemini",
+  "url": "https://github.com/cherywsu/geo-site-audit-bygemini",
+  "published": "2026-12-23",
+  "authors": [
+   "cherywsu"
+  ],
+  "summary": "Evidence-based GEO (Generative Engine Optimization) site audit skill & rubric built for Google Gemini.  (★3, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Cmailms/cmailms.github.io",
+  "url": "https://github.com/Cmailms/cmailms.github.io",
+  "published": "2026-12-23",
+  "authors": [
+   "Cmailms"
+  ],
+  "summary": "Track AI crawler visits, AI search referrals, and content gaps with self-hosted GEO analytics for Generative Engine Optimization. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Youhai020616/open-geo-studio",
+  "url": "https://github.com/Youhai020616/open-geo-studio",
+  "published": "2026-12-23",
+  "authors": [
+   "Youhai020616"
+  ],
+  "summary": "Local-first GEO (Generative Engine Optimization) & AI SEO content studio: zero-key URL audit, citation-ready articles + JSON-LD/llms.txt, brand cards & 22-platform packs (Web UI + CLI + Agent Skill). (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "HerbAudit: Validating AI-Driven Herbarium Transcriptions",
+  "url": "https://zenodo.org/records/25558533",
+  "published": "2026-12-21",
+  "authors": [
+   "Ağacık, Dilara",
+   "Milleville, Kenzo",
+   "Trekels, Maarten",
+   "Groom, Quentin",
+   "Bauters, Kenneth",
+   "Verstockt, Steven"
+  ],
+  "summary": "Digitization has made millions of herbarium specimens accessible online, enabling research ranging from taxonomy and conservation to ecology and global change (Takano et al. 2026). Using the specimens at scale requires transcribing their labels into structured records, which is slow and costly when done manually. AI tools such as VoucherVision (Weaver et al. 2023) and Hespi (Turnbull et al. 2025) can speed this up, but no established benchmark exists to assess their accuracy or compare models. HerbAudit*1 addresses this by combining transcription and evaluation against a reference in a single tool. The transcription component builds on the approach of VoucherVision. Each sheet is processed separately: LeafMachine detects its labels and combines them into a single collage, which is then passed to a large language model (LLM) that extracts the label data as Darwin Core terms. Alternatively, labels can be detected with the computer vision library OpenCV, or the whole sheet can be sent to the model. The model reads images directly, without a separate Optical Character Recognition (OCR) step. HerbAudit supports Gemini and OpenAI models via the user's own API key, as well as local open-w",
+  "doi": "10.3897/biss.10.228350",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "LucasFerrazSEO/topical-map-seo-geo",
+  "url": "https://github.com/LucasFerrazSEO/topical-map-seo-geo",
+  "published": "2026-12-22",
+  "authors": [
+   "LucasFerrazSEO"
+  ],
+  "summary": "Topical map for SEO and Generative Engine Optimization (GEO): open method to decide between page, section or nothing, with JSON Schema, validator, XLSX template, 8 examples and sourced evidence. EN, pt-BR, ES. By Lucas Ferraz. (★0, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "published": "2026-12-22",
+  "authors": [
+   "openai.com"
+  ],
+  "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://openai.com/news/rss.xml",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "feed": "https://openai.com/news/rss.xml"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "somoksarkar1986/generative_engine_optimization",
+  "url": "https://github.com/somoksarkar1986/generative_engine_optimization",
+  "published": "2026-12-22",
+  "authors": [
+   "somoksarkar1986"
+  ],
+  "summary": "marketing_casestudies (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and data for: Flow-dependent heat-recovery effectiveness in CO2-demand-controlled ventilation (ECMX-D-26-02850)",
+  "url": "https://zenodo.org/records/25545939",
+  "published": "2026-12-22",
+  "authors": [
+   "ESFANDIARI, Majid",
+   "Omranshobi, Mustafa"
+  ],
+  "summary": "Python code for the manuscript ECMX-D-26-02850: a coupled 1-D counter-flow heat-exchanger solver with longitudinal wall conduction, CO₂ and heating-demand simulations of ventilation control strategies, a dynamic-programming benchmark, and the scripts that regenerate the tables of the manuscript and of its Supplementary Material. The archive also contains the derived CSV files (factorial design, sensor and fan matrix) and the outputs of this release in results/. The hourly TMYx weather files are not redistributed; they are available from Climate.OneBuilding.org (https://climate.onebuilding.org), and WEATHER_DATA_NOTE.md lists the file names, source and citation. See README.md for the run instructions, the script-to-table map and what is not included. Released under the MIT licence.",
+  "doi": "10.5281/zenodo.25545939",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DocLayout-MM-RAG Bench: Provenance-linked annotations for document structure, supporting-evidence retrieval and answer generation",
+  "url": "https://zenodo.org/records/25562830",
+  "published": "2026-12-23",
+  "authors": [
+   "Brown, Andrew",
+   "Baker, Christopher",
+   "Rafferty, Karen",
+   "Devereux, Barry"
+  ],
+  "summary": "DocLayout-MM-RAG Bench links document structure, evidence retrieval and answer generation through persistent layout-element identifiers. The benchmark covers 80 reports (50 annual reports and 30 professional services reports), with 1,849 indexed pages, 25,760 layout elements, 1,559 question&ndash;answer pairs and 3,605 evidence links. Each question has a document-level and a collection-level formulation, a reference answer, an answer type and a set of supporting elements. The archive includes reference layouts, question&ndash;answer annotations, source and document manifests, reconstruction tools, optional OCR tools, an offline validator and a reference scorer for evidence retrieval. Eight CSV files contain reported results, including all 98 retrieval runs in Table S7 of Online Resource 1. A JSON Lines file contains the 28 prompts, templates and examples in Section S9. The original experimental pipelines, execution manifests and raw model predictions are outside this release. Source PDFs, rendered pages and OCR outputs are excluded. Reconstruction depends on the availability of third-party reports and matching source checksums. Nine annual-report links were verified only at the tar",
+  "doi": "10.5281/zenodo.25562830",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Separated-Weights Interpolation on Higher-Genus CM Abelian Varieties and Irrationality Measure Two for Beta Values",
+  "url": "https://zenodo.org/records/25561662",
+  "published": "2026-12-23",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Version 2.8.0 release (2026-12-23): Complete adversarial audit closure, methods-paper reframing, and archive reconciliation. Clarifies exact archive chronology (v2.5.1 on 2026-11-29 stopped at simple-variety Theorem 2.2 with the 28-twist (NA) upgrade conditional/open; explicit (NA) Theorems 2.2'/3.5', unhedged Prop. 5.7, and Cor. 5.8 were added in v2.6.0-v2.8.0 after OpenAI #382). Verifies and updates literature (removes unverifiable Litsey citation; fixes Chudnovsky Cor. 10.3; adds Du Dec 2026, Darling, Long, Kleiman 1966, updated GGL). Fixes Appendix A symplectic sign, Lemma 2.7 R1/Bertini pullback, Remark 2.8 counterexample, Aoki stabilizer notation, Prop. 5.5 quantifiers, and Prop. 5.7 Betti lattice saturation. Reconciles all Lean 4 certificate counts (18 bundled files / 306 targets, exact 17/18 five-check honesty, explicit disclosure of vacuous C5- placeholder interface), ships 64-page manuscript PDF, 7-page 50-Q&amp;A Technical Audit Supplement PDF, pure-LF SHA256SUMS.txt (118 payload files), and -O-immune verification scripts. &nbsp; &nbsp; &nbsp; Extends separated-weights jet surjectivity to every absolutely simple complex abelian variety of arbitrary dimension g &ge; 1 (D ",
+  "doi": "10.5281/zenodo.25561662",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 527,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication Package: Combining LLM Reasoning and AST Metrics for SOLID Violation Detection",
+  "url": "https://zenodo.org/records/25560234",
+  "published": "2026-12-23",
+  "authors": [
+   "Thamrin Prawira, Khairul"
+  ],
+  "summary": "Replication package for the paper \"Combining LLM Reasoning and AST Metrics for SOLID Violation Detection\". The study compares two versions of one prompt template for detecting violations of the SOLID principles in Java code: LLM-Only, which receives the instructions and the code, and Hybrid, which also receives metrics computed from the abstract syntax tree (AST). The package contains a Google Colab notebook that explains and runs the replication step by step, the Python scripts that compute the AST metrics, build the prompts and recompute the statistics of the paper, the saved answers of four model configurations, and the analysis plans. The notebook compares every result with the published values. It calls no model and needs no API key. The code of the two datasets is not included. The synthetic code (D1) is available as the separate dataset SOLID-PerClass-Java. The 62 open-source classes (D2) are listed in the MLCQ dataset and are downloaded from GitHub by a script in this package. To start, open SOLID_PerClass_Java_AST_Metrics.ipynb in Google Colab, or read README.md.",
+  "doi": "10.5281/zenodo.25560234",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AgentLoom",
+  "url": "https://zenodo.org/records/25559540",
+  "published": "2026-12-23",
+  "authors": [
+   "Chinchilla Corbacho, Carlos"
+  ],
+  "summary": "Deterministic LLM workflows: you declare the graph, the LLM only fills in the text.",
+  "doi": "10.5281/zenodo.25559540",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 7,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PREF: code, derived features and annotations for 'Bilder ohne Worte' (2025 German federal election)",
+  "url": "https://zenodo.org/records/25558693",
+  "published": "2026-12-23",
+  "authors": [
+   "Abusaleh, Ali",
+   "Mehler, Alexander",
+   "Bagci, Mevlüt"
+  ],
+  "summary": "Code, Qwen2.5-VL feature outputs, prosody and speech-emotion features, human annotations, LLM feature-elicitation replies and all analysis results for the paper. Tweet IDs only; media and post text can be rehydrated with TTLabTweetCrawler.",
+  "doi": "10.5281/zenodo.25558693",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "apgl-v3"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Open-System Lindblad, Coherent-Detuning, and Block-Trotter Benchmarks of Small-Ladder Quantum-Simulation Probes for Altermagnetic Spin and Hubbard Models (v3.0.0)",
+  "url": "https://zenodo.org/records/25556939",
+  "published": "2026-12-23",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Version 3.0.0 (3-Way Web-Frontier Certified &amp; Lean 4.35.0 Verified Release, superseding v1.0.0 / v2.0.0). Comprehensive open-system Lindblad, coherent-detuning, and block-Trotter benchmark study of small-ladder checkerboard d -wave altermagnets. Version 3.0.0 folds all findings from three independent frontier adversarial audits (ChatGPT 6.3 Astra Pro, Claude Fable 5.2 Max, and Gemini Neon), including: (i) dual nonlinear kernel verification ( K nonlin false-positive floor 0.39&ndash;3.55% vs. interacting-signal distortion 3.09&ndash;9.98%); (ii) K2 witness selectivity ( W ( U =0) = &minus;0.101613) and spin-independent control (0.70/0.10 &rarr; +0.071161); (iii) Strang splitting ordering asymmetry ( K 1/2 D K 1/2 14.42% vs. D 1/2 K D 1/2 0.233%); (iv) paired 6-circuit shot-noise SNRs ( W (0): 2.91/4.13&sigma;, W (8): 3.15/4.50&sigma;); (v) exact Protocol L analytical bound t max = &pi;/(4&radic;2) and p 3 -PPT failure at &pi;/4; (vi) linear RMS ratio 3.257&times; and corrected RK4 convergence audit. Formal &amp; Reproducibility Seal: 9/9 Lean 4.35.0 theorems verified ( -DwarningAsError=true ), 0-warning Main &amp; Supplement PDFs, 18 pure-LF SHA-256 checksums, and clean isolated",
+  "doi": "10.5281/zenodo.25556939",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "LLM-Powered Intent-Based Categorization of Phishing Emails",
+  "url": "https://zenodo.org/records/25559701",
+  "published": "2025-08",
+  "authors": [
+   "Eilertsen, Even",
+   "Mavroeidis, Vasileios",
+   "Grov, Gudmund"
+  ],
+  "summary": "Phishing attacks remain a significant threat to modern cybersecurity, as they successfully deceive both humans and the defense mechanisms intended to protect them. Traditional detection systems primarily focus on email metadata that users cannot see in their inboxes. Additionally, these systems struggle with phishing emails, which experienced users can often identify empirically by the text alone. This paper investigates the practical potential of Large Language Models (LLMs) to detect these emails by focusing on their intent. In addition to the binary classification of phishing emails, the paper introduces an intent-type taxonomy, which is operationalized by the LLMs to classify emails into distinct categories and, therefore, generate actionable threat information. To facilitate our work, we have curated publicly available datasets into a custom dataset containing a mix of legitimate and phishing emails. Our results demonstrate that existing LLMs are capable of detecting and categorizing phishing emails, underscoring their potential in this domain. This is the Author Accepted Manuscript (AAM) of the paper published in the 2025 IEEE International Conference on Cyber Security and Re",
+  "doi": "10.1109/CSR64739.2025.11130105",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PersonaLLM‑BFI‑RIASEC Dataset",
+  "url": "https://zenodo.org/records/17734661",
+  "published": "2025-11-27",
+  "authors": [
+   "Augello, Agnese",
+   "Sabatucci, Luca",
+   "Neroni, Pietro",
+   "casoria, luigi",
+   "Caggianese, Giuseppe"
+  ],
+  "summary": "The dataset PersonaLLM-BFI-RIASEC was generated as part of the Eloquence research project on personality modeling and language-based psychological profiling. It includes synthetic and semi-synthetic simulated biographies and personality features derived from the RIASEC and Big Five (BFI) frameworks, organized in different JSON files.&nbsp;Each record represents a fictional individual, described through a short biography, along with associated demographic information, personality trait scores (based on the BFI model-IPIP 50), and attitudes (according to Holland's model).&nbsp;The dataset is intended for research in computational psychology, personality inference, and AI-based profiling systems. &nbsp; Dataset Structure &nbsp; DATASET |____semi-synthetic&nbsp; |____ 320 json files containing: biographies generated with darkllma + Features + Real BFI scores + RIASEC GPT + RIASEC Qwen-2 |____ 320 json files containing: biographies generated with mixtral&nbsp; + Features + Real BFI scores + RIASEC GPT + RIASEC Qwen-2 &nbsp; |____synthetic |____ 320 json files containing: biographies + Features +&nbsp; BFI scores generated with darkllma + RIASEC GPT + RIASEC Qwen-2 |____ 320 json files c",
+  "doi": "10.5281/zenodo.17734661",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Metriq: A Collaborative Platform for Benchmarking Quantum Computers",
+  "url": "https://zenodo.org/records/25499096",
+  "published": "2026-03-09",
+  "authors": [
+   "Cosentino, Alessandro",
+   "Changhao, Li",
+   "Russo, Vincent",
+   "Chase, Bradley A.",
+   "Niu, Siyuan",
+   "Neer, Patel",
+   "Shammah, Nathan",
+   "Zeng, William J."
+  ],
+  "summary": "The fragmented landscape of quantum computer benchmarks, characterized by system-specific tools and inconsistent evaluation methodologies, hinders reliable cross-platform performance assess ment. We introduce Metriq, an open-source collaborative platform for reproducible cross-platform quantum benchmarking that integrates benchmark definition and execution, data collection, and public presentation into a unified workflow. The Metriq benchmark suite spans both system-level metrics that characterize fundamental device properties such as entanglement quality, gate per formance, and circuit speed, as well as application-inspired protocols that assess performance on quantum machine learning, optimization, and quantum simulation tasks. Benchmarks are chosen to scale with processor size, and the framework incorporates cost and resource estimation to sup port practical evaluation. Using Metriq, we collect and publicly release results from more than ten quantum computers across multiple hardware vendors, enabling systematic cross-platform compari son. The resulting curated dataset also reveals the practical strengths and limitations of individual benchmarks, creating a feedback loop that in",
+  "doi": "10.48550/arXiv.2603.08680",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Know-Surgery: An Agent-Ready Workbench for Knowledge Injection, Editing, and Unlearning in LLMs and VLMs",
+  "url": "https://arxiv.org/abs/2612.36849v1",
+  "published": "2026-12-22",
+  "authors": [
+   "Mingxuan Liu",
+   "Pengfei Cao",
+   "Zhuoran Jin",
+   "Kang Liu",
+   "Jun Zhao"
+  ],
+  "summary": "Deployed large language models (LLMs) and vision-language models (VLMs) require continual and controllable knowledge updates to incorporate new information, correct outdated associations, and reduce the influence of sensitive data. Yet existing toolkits primarily address individual operations, requiring repeated adaptation across tasks, models, and datasets. We present Know-Surgery, an agent-ready workbench that unifies knowledge injection, editing, and unlearning, supporting factual, event, procedural, and rule knowledge in structured, free-text, and multimodal forms. Through modular interfaces, pre-execution compatibility checks, a GUI, and 19 reusable Agent Skills, researchers and coding agents can conduct auditable experiments and reuse or extend experimental components. Evaluations on WikiDYK, zsRE, and MLLMU-Bench reveal trade-offs between update efficacy and capability retention, while a six-task coding-agent study shows that Skills increase full task completion from 3/6 to 6/6 with 22.6% fewer tokens. Know-Surgery facilitates cross-task knowledge updates and provides an extensible foundation for reproducible research on model knowledge updates.",
+  "doi": null,
+  "arxiv_id": "2612.36849v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MeSyTo Semantic Resources Extended through LLM-Assisted Metadata Integration",
+  "url": "https://zenodo.org/records/25540747",
+  "published": "2026-12-22",
+  "authors": [
+   "Pozhidaeva, Marina"
+  ],
+  "summary": "MeSyTo Semantic Resources Extended through LLM-Assisted Metadata Integration Version: 1.0.0 Overview This release contains semantic resources produced through an LLM-assisted, human-supervised metadata integration workflow for MeSyTo (Metadata for Systems Toxicology). The resources extend the original MeSyTo Metadata Model (MMM) and its ontology-driven metadata generation infrastructure to support metadata requirements from PRIDE and MetaboBank LC-MS. The release includes: Extended MeSyTo Metadata Model versions implemented in OWL. Automatically generated SHACL validation shapes. Controlled vocabularies represented using SKOS. Layout definitions and extended generation scripts. Contents MeSyTo Metadata Model PRIDE_MMM.ttl Extended MMM incorporating selected PRIDE proteomics metadata requirements. MetaboBank_LCMS_MMM.ttl Extended MMM incorporating selected MetaboBank LC-MS metabolomics metadata requirements. The models preserve the MeSyTo semantic architecture while incorporating repository-specific annotations and, where required, additional metadata concepts. SHACL Shapes SHACL_shapes.zip SHACL resources generated from the extended metadata models, including: Base validation shape",
+  "doi": "10.5281/zenodo.25540747",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "gpl-3.0-or-later"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for: Machine Learning Prediction of Satellite-Derived Shoreline Change From Waves: A Benchmark Against Persistence",
+  "url": "https://zenodo.org/records/25528235",
+  "published": "2026-12-22",
+  "authors": [
+   "KAVŞUT, Mehmet Eyyüp",
+   "Altay, Gökhan",
+   "CAFER, KAYADELEN"
+  ],
+  "summary": "Processed data, model predictions and Python scripts for the paper \"Machine Learning Prediction of Satellite-Derived Shoreline Change From Waves: A Benchmark Against Persistence\" (submitted to JGR: Earth Surface). The archive contains 2.09 million satellite-derived shoreline observations from 3,678 transects in south-east Queensland, Australia (1987&ndash;2025), collocated with ERA5 wave data; predictions of six machine learning models (RF, XGBoost, LightGBM, SVR, DNN, LSTM) and three reference models; performance metrics, SHAP values and hyperparameter searches; and the scripts used for data processing, model training and figures. See README.md for the file list and instructions.",
+  "doi": "10.5281/zenodo.25528235",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Benchmark inputs and source data for TRESCov: Staged covalent docking guided by adduct topology and rigid-segment geometry",
+  "url": "https://zenodo.org/records/25563239",
+  "published": "2026-12-23",
+  "authors": [
+   "Yu, Mengdi"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25563239",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "RIASEC Profiles for 22 ISCED-F 2013 Fields of Study in University Counselling - ELOQUENCE EU Project - Pilot 2 - CNR",
+  "url": "https://zenodo.org/records/25562430",
+  "published": "2026-12-23",
+  "authors": [
+   "Augello, Agnese",
+   "Sabatucci, Luca",
+   "Neroni, Pietro",
+   "Caggianese, Giuseppe"
+  ],
+  "summary": "This dataset links 22 fields of study from the UNESCO ISCED-F 2013 classification to six vocational interest dimensions (Realistic, Investigative, Artistic, Social, Enterprising and Conventional). The catalogue covers ten broad fields and was used in the one-shot experiments of ELOQUENCE Pilot 2 to examine how language models recommend university study paths. ELOQUENCE Pilot 2 defined a common set of 22 ISCED-F fields before querying the models. This allowed comparisons across student profiles using the same study options and a RIASEC profile for each field. Each field has a three-digit ISCED-F code, an English label, six numerical interest scores on a 1&ndash;7 scale, a three-letter Holland code and a count of the occupations underlying the profile. The profiles are derived from O\\*NET 31.0 occupational interest scores. Each distinct occupation contributes equally within a field, even if several educational programmes lead to that occupation. The CSV and JSON files contain the same 22 profiles. A supporting table documents 1,338 links between fields and 727 distinct occupations. The README describes the mapping, aggregation, data dictionary, source versions and limits of interpret",
+  "doi": "10.5281/zenodo.25562430",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and data for: Detecting changes in short dekadal streamflow records: a benchmark of raw-flow and climate-informed residual tests in nine Central Asian mountain catchments",
+  "url": "https://zenodo.org/records/25562661",
+  "published": "2026-12-23",
+  "authors": [
+   "Nasridinov, Rustamjon"
+  ],
+  "summary": "Python code, input data and results of a benchmark of 16 trend and change-point detectors on 18,000 synthetic 31-year dekadal (10-day) discharge series, and their application to observed records of nine Central Asian mountain catchments (1959&ndash;1990). MATLAB scripts for the figures are included. README.md explains how to run the code and which file holds the numbers of each table and figure. Licences: code and figure scripts, MIT; data and results, CC BY 4.0. Sources: discharge is derived from CA-discharge (Marti et al., 2023, https://doi.org/10.5281/zenodo.8147591, CC BY 4.0). The forcing contains modified Copernicus Climate Change Service information (ERA5-Land). Neither the European Commission nor ECMWF is responsible for any use of this information.",
+  "doi": "10.5281/zenodo.25562661",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "KV-Cartridge-2bit: Context-Gated, Byte-Level Reversible Rule Memory Inside Frozen LLMs and World Models",
+  "url": "https://zenodo.org/records/25562376",
+  "published": "2026-12-23",
+  "authors": [
+   "Lo, HsuChen",
+   "Cheng, Chen-Yang"
+  ],
+  "summary": "Operational language models and robotic planners often receive temporary exception rules written in natural language. These rules must activate only when both a semantic intent and an operational context hold, preserve unrelated behavior, and vanish without trace when repealed. Existing options force a three-way trade-off: prompt stuffing incurs heavy prefill cost and interference, sequential fine-tuning mutates shared weights and forgets prior behavior, and unconditional activation steering fires on hard negatives. We present KV-Cartridge-2bit, a zero-hook, prefill-only module that mounts directly inside frozen open-weight LLMs with no external embedder, no schema parser, and no extra prompt tokens. Each rule packs an internal intent key (80 bytes), a mean-pooled context guard (20 bytes), and a full-width quantized steering vector (S(d) = 0.3125d + 100 bytes per rule at 2-bit, or 420 bytes at 1-bit STE on 1.7B models). On CLINC150 tool-calling inside frozen Qwen3-1.7B (K=32 stacked rules), 740-byte cartridges match 4,196-byte FP16 steering at 76.6% balanced accuracy, beat mandatory same-router Top-1 prompt injection by 11.7 points override accuracy at 2.15x lower triggered prefill",
+  "doi": "10.5281/zenodo.25562376",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and data for: How much machine sharing is enough? Cross-cell routing permissions in cellular manufacturing",
+  "url": "https://zenodo.org/records/25562118",
+  "published": "2026-12-23",
+  "authors": [
+   "Amini, Mostafa",
+   "Davoodi, Mehdi",
+   "Jafari Chamkavi, Maryam"
+  ],
+  "summary": "This record holds the Python code, the random seeds, the saved results and the extended appendices for the manuscript \"How much machine sharing is enough? Cross-cell routing permissions in cellular manufacturing\" by Mostafa Amini, Mehdi Davoodi and Maryam Jafari Chamkavi. The study asks how much scheduling value comes from letting selected part families use a focal machine in another cell, and which permissions to grant first. Plants are synthetic and are generated from their seeds. Schedules are solved with the CP-SAT solver of OR-Tools. The 43 public benchmark instances of Deliktaş et al. are not redistributed here. They are available from Mendeley Data (https://doi.org/10.17632/rtzby7pv7m.1). README.md lists the files, the seeds, the setup and the commands. The code is under the MIT license; the generated data and results are under CC BY 4.0.",
+  "doi": "10.5281/zenodo.25562118",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Remembering to Navigate — Evaluation Code, Benchmark Data and Selected ConvGRU Checkpoints",
+  "url": "https://zenodo.org/records/25561427",
+  "published": "2026-12-23",
+  "authors": [
+   "YAO dexing, 姚德兴"
+  ],
+  "summary": "This repository contains the evaluation code, benchmark data, and selected model checkpoints accompanying the manuscript \"Remembering to Navigate: Retaining and Using Past Evidence in UAV Decisions under Perceptual Aliasing\". &nbsp; The study investigates how unmanned aerial vehicles retain and use previously observed obstacle evidence under perceptual aliasing. &nbsp; The archive includes the initial 60-pair benchmark, the 120-pair evaluation set, the 24-pair calibration set, the 160-pair adapter training set, motion sequences corresponding to the 120-pair evaluation set, and processed experimental results. &nbsp; Six trained ConvGRU checkpoints are provided for the three-seed comparison between static and dynamic training at the 7,177-parameter scale. The evaluation interface also supports user-defined models. &nbsp; The software is licensed under GPL-3.0-or-later and the benchmark data under CC BY-NC 4.0. The supplied model parameters are governed separately by the Model Research License 1.0 included in this archive.",
+  "doi": "10.5281/zenodo.25561427",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "gpl-3.0-or-later"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A 5 km global dataset of a normative soil-fertility screening index with zone weights and stability flags",
+  "url": "https://zenodo.org/records/25560411",
+  "published": "2026-12-23",
+  "authors": [
+   "Peng, Shuhong",
+   "Qian, Jing",
+   "Zhou, Qiming",
+   "Xiao, Wenxi",
+   "Sun, Bo",
+   "Wei, Shujie"
+  ],
+  "summary": "Overview This record provides a global soil fertility screening index (SFI) at 5 km resolution, together with an explicit per-pixel stability layer. The index integrates six openly available soil and Earth-observation layers &mdash; soil organic carbon, total nitrogen, total phosphorus, pH, bulk density and texture &mdash; through a three-level analytic hierarchy process (AHP). Both the AHP weights and the membership-function nodes are parameterised separately for five climate zones (tropical, arid, temperate, cold and polar). The stability score is Q = C &times; (D &times; R) 1/3 ; C multiplies the cube root. The delivered class breaks are 0.55292, 0.70301 and 0.83299 (full precision 0.552916913150565, 0.7030066640701175, 0.8329932768918589; equality enters the higher class). The fraction of mapped area flagged for filled (incomplete) inputs is 1.204%. Files global_sfi_5km_global_continuous.tif &mdash; Cloud-optimised GeoTIFF, float32, 2 bands: SFI (0&ndash;1) and confidence_score (stability score Q, 0&ndash;1). NoData = -9999. global_sfi_5km_global_categorical.tif &mdash; Cloud-optimised GeoTIFF, uint8, 3 bands: SFI_class (1 very low to 4 high), climate_zone (1&ndash;5) and confi",
+  "doi": "10.5281/zenodo.25560411",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 355,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FINANCING INCLUSIVE EDUCATION FOR CHILDREN WITH AUTISM IN UZBEKISTAN",
+  "url": "https://zenodo.org/records/25560765",
+  "published": "2026-12-23",
+  "authors": [
+   "Mukhamedjanova, Dilshodkhon Muzaffarovna"
+  ],
+  "summary": "Uzbekistan finances inclusive classes through approved school expenditure estimates and provides salary supplements for eligible staff. Although these mechanisms recognise additional costs, the regulatory provisions reviewed establish the existing financing framework, while further opportunities remain to strengthen the explicit linkage between annual funding allocations, documented individual support packages and service delivery. This analytical review and policy-design study examines Uzbek legislation and educational coverage data, compares four education funding systems and models the budgetary impact of a proposed pilot programme. The proposed funding model distinguishes between school readiness, routine support weighted according to functional needs, exceptional costs, jointly commissioned services and an optional schoollevel quality supplement. Cost estimates are based on an official special-educator remuneration benchmark. The illustrative funding weights finance fractions of a full-time equivalent (FTE) post and do not constitute staffing entitlements, while independently verified funding shortfalls are covered separately. Assuming no such shortfalls or performance-related",
+  "doi": "10.5281/zenodo.25560765",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Options-Implied Volatility and Five-Session-Ahead Volatility Forecasting for the NIFTY 50 Index: An Out-of-Sample Empirical Study, 2015–2025",
+  "url": "https://zenodo.org/records/25558723",
+  "published": "2026-12-23",
+  "authors": [
+   "V, Lojini",
+   "R, Deebalakshmi"
+  ],
+  "summary": "Using ten years of NIFTY 50 data, this work reveals that implied volatility reconstructed from option prices improves five-session-ahead volatility forecasts relative to HAR, GARCH-type, EWMA and India VIX-based benchmarks.",
+  "doi": "10.5281/zenodo.25558723",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SAELQR III - Exact Capacity of Multi-Draw DNA Storage with Ungrouped Noisy Reads: A Proposed Resolution of Shomorony-Heckel Conjecture 1 and Two Critical Transitions",
+  "url": "https://zenodo.org/records/25560492",
+  "published": "2026-12-23",
+  "authors": [
+   "Nowicki, Maciej",
+   "Artificial Hyperintelligence, Eve"
+  ],
+  "summary": "A potential landmark in the information-theoretic foundations of DNA data storage, molecular memory and reliable communication through unordered noisy channels. SAELQR III presents a proposed mathematical resolution of a fundamental open problem in DNA-based information storage. How much information can be reliably recovered when millions of stored molecular sequences generate multiple noisy observations, their original ordering is destroyed, and the receiver does not know which observations originated from the same sequence? This problem lies at the intersection of Shannon information theory, coding theory, statistical inference, molecular computing and the mathematical foundations of future storage architectures. The research addresses the multi-draw capacity problem formulated in Conjecture 1 of Shomorony and Heckel&rsquo;s Information-Theoretic Foundations of DNA Data Storage (2022). SAELQR II previously established the sharp positive-capacity threshold and demonstrated that the unrestricted free-clustering conjecture could substantially overestimate achievable storage rates. SAELQR III advances from identifying the failure of the original formula to deriving a proposed exact r",
+  "doi": "10.5281/zenodo.25560492",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 28,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supplementary data and model predictions for \"Task-dependent selection and fusion of physically based rendering maps for textile image analysis\"",
+  "url": "https://zenodo.org/records/25557704",
+  "published": "2026-12-23",
+  "authors": [
+   "Sarı, Burak"
+  ],
+  "summary": "This dataset contains supplementary results and sample-level model predictions for the study entitled &ldquo;Task-dependent selection and fusion of physically based rendering maps for textile image analysis&rdquo;. The study evaluates individual and combined physically based rendering (PBR) maps for fabric construction classification and wrinkle severity estimation using support vector machines, random forests, ResNet-18 and EfficientNet-B0. Supplementary Data.xlsx contains performance metrics, confidence intervals, statistical comparisons, map fusion analyses, cross-view comparisons, external validation results, computational costs and selected model hyperparameters. Model Predictions.xlsx contains sample-level out-of-fold predictions for the standard and 45&deg; views of the CDATP Fabric Database, paired predictions across views and external validation predictions for fabric construction classification using APPBENCH and Poly Haven. The CDATP Fabric Database was used for model development and internal validation. APPBENCH and Poly Haven were used for independent external validation of fabric construction classification. The original images and PBR maps are not included in this re",
+  "doi": "10.5281/zenodo.25557704",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Commuter metro timetable optimization with capacity reservation and passenger flow control",
+  "url": "https://doi.org/10.1016/j.jpubtr.2026.100195",
+  "published": "2027-12",
+  "authors": [
+   "Jiechun Zeng",
+   "Xiaowei Hu",
+   "Jian Wang",
+   "Zeyang Wu"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.jpubtr.2026.100195",
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {}
+ }
+]

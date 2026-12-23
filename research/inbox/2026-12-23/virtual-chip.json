@@ -1,0 +1,388 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Duet: Harmonizing Compute and Memory Demands for LLM Decoding",
+  "url": "https://arxiv.org/abs/2612.35933v1",
+  "published": "2026-12-21",
+  "authors": [
+   "Cong Guo",
+   "Xuanzeng Song",
+   "Bowen Duan",
+   "Haoxuan Shan",
+   "Chiyue Wei",
+   "Yuzhe Fu",
+   "Adnan Aziz",
+   "Hai Li",
+   "Yiran Chen"
+  ],
+  "summary": "The autoregressive decoding phase dominates the cost of serving large language models, and production systems execute it under continuous batching and prefill-decoding disaggregation. In this setting, the operators of a transformer block respond to batching in opposite ways. The shared-weight fully connected (FC) layers share weights across requests and become compute-bound as the batch grows, while the private-KV attention operators stream a KV cache that is private to each request and remain memory-bound regardless of batch size. Executed sequentially, each class leaves idle exactly the resource the other needs. Current designs answer this by assigning the two classes to separate specialized devices, but resources cannot be shared across devices, so each must be provisioned for the peak demand of its own class. We present Duet, a hardware-software co-design that serves both classes on a single array. Duet introduces a fissionable systolic array, whose row-wise fission lines partition the array into fragments matched to the batched GEMMs of the FC layers and the per-request GEMVs of the attention operators; an inner-block pipeline, which decomposes a transformer block into four st",
+  "doi": null,
+  "arxiv_id": "2612.35933v1",
+  "query": "cat:cs.AR AND abs:\"systolic array\"",
+  "projects": {
+   "virtual-chip": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "WCC SAL Benchmark — QEMU emulation-fidelity baseline",
+  "url": "https://zenodo.org/records/25557610",
+  "published": "2026-12-23",
+  "authors": [
+   "Brossard, Jonathan"
+  ],
+  "summary": "Builds the Witchcraft Compiler Collection (wsh) via wcc-installer in qemu-user Docker images across 16 architectures, runs the SAL (Source Annotation Language) fault-injection oracle in each, and diffs the results against the real-hardware runs (wcc-sal-benchmark-multiarch, DOI 10.5281/zenodo.25539976). Finding: under qemu-user the oracle's fault LOCALIZATION (si_addr) is faithful on every architecture, but ACCESS CLASSIFICATION (read vs write) is faithful only where it derives from instruction decode (s390x, riscv64, mips64el: zero contradictions vs hardware) and not where it derives from an architected fault-status register the emulator does not reconstruct (AArch64 ESR WnR: store directions misclassified; PowerPC DSISR, which has no decode fallback: classification impossible, mode=Unknown, zero annotations). The SAL oracle, being semantically uniform across platforms, thus doubles as a probe of an emulator's trap-ABI fidelity. Includes one parameterised Dockerfile, the Makefile build/bench/aggregate/compare harness, and the per-architecture result bundles.",
+  "doi": "10.5281/zenodo.25557610",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Open-System Lindblad, Coherent-Detuning, and Block-Trotter Benchmarks of Small-Ladder Quantum-Simulation Probes for Altermagnetic Spin and Hubbard Models (v3.0.0)",
+  "url": "https://zenodo.org/records/25556939",
+  "published": "2026-12-23",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Version 3.0.0 (3-Way Web-Frontier Certified &amp; Lean 4.35.0 Verified Release, superseding v1.0.0 / v2.0.0). Comprehensive open-system Lindblad, coherent-detuning, and block-Trotter benchmark study of small-ladder checkerboard d -wave altermagnets. Version 3.0.0 folds all findings from three independent frontier adversarial audits (ChatGPT 6.3 Astra Pro, Claude Fable 5.2 Max, and Gemini Neon), including: (i) dual nonlinear kernel verification ( K nonlin false-positive floor 0.39&ndash;3.55% vs. interacting-signal distortion 3.09&ndash;9.98%); (ii) K2 witness selectivity ( W ( U =0) = &minus;0.101613) and spin-independent control (0.70/0.10 &rarr; +0.071161); (iii) Strang splitting ordering asymmetry ( K 1/2 D K 1/2 14.42% vs. D 1/2 K D 1/2 0.233%); (iv) paired 6-circuit shot-noise SNRs ( W (0): 2.91/4.13&sigma;, W (8): 3.15/4.50&sigma;); (v) exact Protocol L analytical bound t max = &pi;/(4&radic;2) and p 3 -PPT failure at &pi;/4; (vi) linear RMS ratio 3.257&times; and corrected RK4 convergence audit. Formal &amp; Reproducibility Seal: 9/9 Lean 4.35.0 theorems verified ( -DwarningAsError=true ), 0-warning Main &amp; Supplement PDFs, 18 pure-LF SHA-256 checksums, and clean isolated",
+  "doi": "10.5281/zenodo.25556939",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "mathematical-discovery": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "muratkarahan/verilogeval-v1-qwen-base-results",
+  "url": "https://huggingface.co/datasets/muratkarahan/verilogeval-v1-qwen-base-results",
+  "published": "2026-04-20",
+  "authors": [
+   "muratkarahan"
+  ],
+  "summary": "dataset · - · indirme 101 · beğeni 0 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 101,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Derived Hydroclimatic Drought Analysis Data for the Taurus Mountains, 2000–2024",
+  "url": "https://zenodo.org/records/25420512",
+  "published": "2026-12-19",
+  "authors": [
+   "ZENGIN KAZANCI, SELMA"
+  ],
+  "summary": "Version 1.1 provides supplementary code and data for the revised study of hydroclimatic drought in the Taurus Mountains of southern T&uuml;rkiye. The archive contains processed regional time series, selected analysis scripts, and machine-readable results for Supplementary Tables S15&ndash;S19. These tables cover compound drought frequencies and uncertainty, spring lag correlations stratified by snow water equivalent, an independence benchmark for compound drought occurrence, matched ERA5-Land and SMAP Level-4 lag profiles, and the sensitivity of summer SWVL3 lag correlations to linear detrending. The archive includes the processed inputs and code used to reproduce the Table S19 detrending results. Some scripts require additional upstream inputs. The original ERA5-Land, GPM IMERG, and SMAP source products are available from their respective providers. Version 1.2 supersedes the earlier versions and provides the corrected datasets, updated analysis scripts, and verified machine-readable results supporting the revised manuscript. Earlier versions are retained for archival provenance.",
+  "doi": "10.5281/zenodo.25420512",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 144,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "BICEP/NCEO: Global Export Production between 1998-2019 at 9 km and monthly resolution",
+  "url": "https://zenodo.org/records/25536903",
+  "published": "2026-12-22",
+  "authors": [
+   "Jönsson, Bror",
+   "Kulk, Gemma",
+   "Sathyendranath, Shubha"
+  ],
+  "summary": "This dataset contains global, monthly Export Production (EP) products (in mg C m-2 d-1) for the period of 1998 to 2019 at 9 km spatial resolution. Data are provided in NetCDF format. The EP products were produced using various satellite-based algorithms as reviewed by J&ouml;nsson et al. (2023), including the algorithms of Dunne et al. (2005), Henson et al. (2011) and Li &amp; Cassar (2016). Ocean-colour observations were obtained from the Ocean Colour Climate Change Initiative (OC-CCI) version 4.2. The dataset was generated as part of the European Space Agency (ESA) 'Biological Pump and Carbon Exchange Processes' (BICEP) project. Support from the National Centre of Earth Observation (NCEO) is also acknowledged. &nbsp; References: J&ouml;nsson, B. F., Kulk, G., &amp; Sathyendranath, S. (2023). Review of algorithms estimating export production from satellite derived properties. Frontiers in Marine Science, 10. https://doi.org/10.3389/fmars.2023.1149938 Dunne, J. P., Armstrong, R. A., Gnanadesikan, A., &amp; Sarmiento, J. L. (2005). Empirical and mechanistic models for the particle export ratio. Global Biogeochemical Cycles, 19(4). https://doi.org/10.1029/2004gb002390 Henson, S. A., ",
+  "doi": "10.5281/zenodo.25536903",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Image Recognition Using MATLAB Simulink Blockset",
+  "url": "https://zenodo.org/records/25561647",
+  "published": "2026-12-23",
+  "authors": [
+   "International Journal of Computer Science, Engineering and Applications (IJCSEA)"
+  ],
+  "summary": "The world over, image recognition are essential players in promoting quality object recognition especially in emergency and search-rescue operation. In this paper precise image recognition system using Matlab Simulink Blockset to detect selected object from crowd is presented. The process involves extracting object features and then recognizes it considering illumination, direction and pose. A Simulink model has been developed to eliminate the tiny elements from the image, then creating segments for precise object recognition. Furthermore, the simulation explores image recognition from the coloured and gray-scale images through image processing techniques in Simulink environment. The tool employed for computation and simulation is the Matlab image processing blockset. The process comprises morphological operation method which is effective for captured images and video. The results of extensive simulations indicate that this method is suitable for application identifying a person from a crow. The model can be used in emergency and search-rescue operation as well as in medicine, information security, access control, law enforcement, surveillance system, microscopy etc.",
+  "doi": "10.5281/zenodo.25561647",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Scale Instability and Chokepoint Error Attribution in Satellite–AIS Marine Air-Quality Models: A Controlled Diagnostic of Global OLS versus Adaptive GWR for Tropospheric NO2 and SO2 (2022–2023)",
+  "url": "https://zenodo.org/records/25556153",
+  "published": "2026-12-23",
+  "authors": [
+   "Razab, Izzuddin",
+   "Abdullah, Mohd Azhafiz",
+   "Ku Yusof, Ku Mohd Kalkausar",
+   "Chuah, Lai",
+   "Abdullah, Samsuri"
+  ],
+  "summary": "Reproducible R scripts and derived benchmark/diagnostic tables supporting the manuscript \"Scale Instability and Chokepoint Error Attribution in Satellite&ndash;AIS Marine Air-Quality Models: A Controlled Diagnostic of Global OLS versus Adaptive GWR for Tropospheric NO2 and SO2 (2022&ndash;2023)\" across Peninsular Malaysia's seaports and transboundary waters (2022&ndash;2023) . Included files: 01_ols_gwr_benchmark_ro3.R: Non-interactive R script projecting WGS84 (EPSG:4326) coordinates to UTM 47N (EPSG:32647), drawing a matched 15,000-point sample (set.seed(2023)), fitting full-grid (N = 323,399) and matched OLS models with studentized Breusch&ndash;Pagan heteroskedasticity diagnostics, fitting adaptive bisquare AICc GWR (GWmodel), computing bisquare-weighted local OLS R2 and Delta Local R2, and exporting benchmark CSVs and maps . 02_ro3_supplementary_diagnostics.R: Non-interactive R script performing QA checks, Kruskal&ndash;Wallis sector tests (West / Strait of Malacca, Southern Corridor, East Coast / SCS), Spearman spatial correlations, and sector-stratified summaries . P2_LocalPerf_NO2_2022.csv, P2_LocalPerf_NO2_2023.csv, P2_LocalPerf_SO2_2022.csv, P2_LocalPerf_SO2_2023.csv: Poi",
+  "doi": "10.5281/zenodo.25556153",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Formal Verification of Kolmogorov-Arnold Networks: artifact (ICLR 2027)",
+  "url": "https://zenodo.org/records/25557267",
+  "published": "2026-12-23",
+  "authors": [
+   "Wooding, Ben",
+   "Johnson, Taylor T."
+  ],
+  "summary": "Artifact of the ICLR 2027 paper \"Formal Verification of Kolmogorov-Arnold Networks\" by Ben Wooding and Taylor T. Johnson: the kanverify verifier (star-set reachability in exact, hybrid and approx modes) and the other members of the method family, every experiment script (E1 to E24) with its cached measurement rows and rendered report, the benchmark release of 26 trained KANs plus the 18 depth-study networks, the a-posteriori validator in outward-rounded arithmetic, and the Lean 4 / mathlib development.",
+  "doi": "10.5281/zenodo.25557267",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "mathematical-discovery": 3,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "REPORTER Datasets",
+  "url": "https://zenodo.org/records/25555564",
+  "published": "2026-12-23",
+  "authors": [
+   "Albors, Carlos",
+   "Cao, Yufan",
+   "Li, Jianan Canal",
+   "Zhou, Fanding",
+   "Lu, Stephen Zhewen",
+   "Moubarak, Michael",
+   "Sanno, Kohei",
+   "Ye, Chengzhong",
+   "Zhu, Kevin",
+   "Song, Yun S."
+  ],
+  "summary": "Processed datasets and benchmark partitions for REPORTER, a transfer learning benchmark for pretrained genomic backbones. REPORTER consists of 22 regulatory sequence-to-function prediction tasks derived from 14 massively parallel reporter assay (MPRA) studies, covering 2,583,932 sequences across animals, plants, yeast and prokaryotes. Each task is one Parquet file of sequence-keyed count tables in a shared schema. The training, validation, and test-set partitions used in the paper are in splits.tar.gz , with checksums in splits.tar.json . In genomes.tar.gz , we provide the non-human reference assemblies needed to extend assayed oligo sequences with their genomic flanking context. See README.md for the schema, per-study descriptions, loading code and provenance. Manuscript: https://openreview.net/forum?id=q1gu1Lfrx0 Code: https://github.com/songlab-cal/reporter &mdash; the REPORTER package, task and backbone configs, partition manifests, and the published leaderboards. Results browser: https://songlab-cal.github.io/reporter/ Citing REPORTER Albors C., Cao Y., Li J.C., Zhou F., Lu S.Z., Moubarak M., Sanno K., Ye C., Zhu K., Song Y.S. REPORTER Benchmarks Genomic Representations agains",
+  "doi": "10.5281/zenodo.25555564",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 40,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sharp minimax error for pass@N extrapolation",
+  "url": "https://zenodo.org/records/25556987",
+  "published": "2026-12-23",
+  "authors": [
+   "Kim, Wonho"
+  ],
+  "summary": "Can 16 attempts per task tell us how often a model would solve a task in 1,000 attempts? We construct two populations with identical probabilities for all 17 possible failure counts in 16 attempts. Their pass@1000 values are 35.89% and 86.75%. The example uses a conditionally independent binomial model with unrestricted task difficulty. It involves no measurements of deployed models. We characterize the minimax expected absolute error of pass@N extrapolation for fixed benchmarks and independently sampled tasks. In the long-horizon regime, we obtain a sharp asymptotic equivalent through polynomial approximation. For pass@1000, if the full distribution of counts is known exactly, 53 attempts are necessary and sufficient to guarantee absolute error at most one percentage point. Reducing the entire range of compatible values to one percentage point requires 58 attempts. For finite benchmarks, we strengthen the population lower bounds at all four budgets in Table 2 of Zhang, Wen and Chen (arXiv:2612.08876). With 128 tasks and 256 attempts per task, the lower bound rises from 0.790706 to over 5.11 percentage points. The latter bound also holds for fixed tasks. Even with 500 million tasks",
+  "doi": "10.5281/zenodo.25556987",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "2D Flocks and Spins Beat Mermin-Wagner (1966) Only Above an Exact Dissipation Floor",
+  "url": "https://zenodo.org/records/25555098",
+  "published": "2026-12-23",
+  "authors": [
+   "Goel, Dave"
+  ],
+  "summary": "The Hohenberg-Mermin-Wagner (HMW) theorem forbids spontaneous breaking of continuous symmetries in one- and two-dimensional short-range systems at thermal equilibrium, yet active flocks, nonreciprocal spin mixtures, and driven-dissipative systems exhibit apparent long-range orientational or phase order in two dimensions. Because equilibrium proofs rely on the Boltzmann-Gibbs measure, no exact nonperturbative theorem has previously established the minimum thermodynamic dissipation required to sustain low-dimensional continuous long-range order. Here we prove a model-independent nonequilibrium Mermin-Wagner theorem directly from the stationary Fokker-Planck equation for finite-dimensional short-range and power-law stochastic O(n) (n &gt;= 2) lattice spin systems and off-lattice active aligning particle fluids, without assuming detailed balance, reciprocity, or linear response. Combining the exact score-drift-current identity with Fourier Cramer-Rao susceptibility bounds, an exact O(n) Killing-field current-norm identity, and an elementary pointwise quadratic water-filling inequality, we establish five main results. First, for any fixed-M-layer two-dimensional short-range O(n) lattice",
+  "doi": "10.5281/zenodo.25555098",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 1,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for the article",
+  "url": "https://zenodo.org/records/25562099",
+  "published": "2026-12-23",
+  "authors": [
+   "Kolodiychuk, Vadym"
+  ],
+  "summary": "Dataset for the author's article published in issue 40 of CIMC.",
+  "doi": "10.5281/zenodo.25562099",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Accompanying dataset to Double-clad ytterbium-doped tapered fiber with circular birefringence as a gain medium for structured light",
+  "url": "https://zenodo.org/records/25561620",
+  "published": "2026-12-23",
+  "authors": [
+   "Zalesskaia, Iuliia",
+   "Lei, Yuhao",
+   "Kazansky, Peter G.",
+   "Wondraczek, Katrin",
+   "Gumenyuk, Regina",
+   "Filippov, Valery"
+  ],
+  "summary": "Amplifying radially and azimuthally polarized beams is a significant challenge due to the instability of the complex beam shape and polarization in inhomogeneous environment. In this Letter, we demonstrated experimentally an efficient approach to directly amplify cylindrical-vector beams with axially symmetric polarization and doughnut-shaped intensity profile in a picosecond MOPA system based on a double-clad ytterbium-doped tapered fiber. To prevent polarization and beam shape distortion during amplification, for the first time to the best of our knowledge, we proposed using the spun architecture of the tapered fiber. In contrast to an isotropic fiber architecture, a spun configuration possessing nearly circular polarization eigenstates supports stable wavefront propagation. Applying this technique, we amplified the cylindrical-vector beam with 10 ps pulses up to 22 W of the average power at a central wavelength of 1030 nm and a repetition rate of 15 MHz, maintaining both mode and polarization stability.",
+  "doi": "10.5281/zenodo.25561620",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data Extraction Form and Data Table of a Systematic Literature Review on Simulation in the Context of Product-Service Systems",
+  "url": "https://zenodo.org/records/25329810",
+  "published": "2026-12-23",
+  "authors": [
+   "Alp, Enes",
+   "Arnold, Dominik",
+   "Apfeld, Alexander",
+   "Prinz, Christopher",
+   "Kuhlenkötter, Bernd"
+  ],
+  "summary": "This dataset accompanies a systematic literature review on the use of simulation in the context of Product-Service Systems. A total of 264 publications were included and analyzed. The dataset contains: the data extraction form used to analyze the included publications the data table with the extracted data for the included publications The dataset allows readers to build further analyses on it.",
+  "doi": "10.5281/zenodo.25329810",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 5,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Saudi date defect detection: audit, leakage-safe benchmark and source-shortcut test (code and results)",
+  "url": "https://zenodo.org/records/25555831",
+  "published": "2027-03-28",
+  "authors": [
+   "Anonymous, Anonymous"
+  ],
+  "summary": "Code, audit tables, per-date scores and result files for the manuscript \"What Public Image Data Can and Cannot Support: A Leakage-Audited, Shortcut-Controlled Benchmark for Cross-Cultivar Defect Detection in Saudi Dates\". The record contains the audit of all openly licensed Saudi date-defect image sets (capture groups, splits, exclusions), per-date scores of all 54 trained YOLO11n models, and the analysis scripts that reproduce every table and chart figure of the paper. No images are redistributed: the code downloads each source dataset from its owner under its own licence.",
+  "doi": "10.5281/zenodo.25555831",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

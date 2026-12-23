@@ -1,0 +1,39 @@
+id: P-virtual-chip-20261223-20
+project: virtual-chip
+status: proposed
+evidence_class: E
+created: '2026-12-23'
+source:
+  title: Sharp minimax error for pass@N extrapolation
+  url: https://zenodo.org/records/25556987
+  reliability: open-dataset
+  published: '2026-12-23'
+  cited_by_count: 0
+claim:
+  text: task, the lower bound rises from 0.790706 to over 5.11 percentage points. The latter bound also holds for
+    fixed tasks. Eve
+  value: 5.11
+  unit: pp
+  metric: quality
+opportunity_score: 5.0
+score_parts:
+  relevance: 1
+  claims: 2
+  complexity: 0
+  novelty: 0
+  reproducible: 2
+  impact: 0.0
+question: Kaynaktaki iddia (5.11 pp (quality)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine
+  uyarlanabilir mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 5.11 pp (quality) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10
+  ile ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: python -m lab hypothesis new virtual-chip "Sharp minimax error for pass@N extrapolation" --source https://zenodo.org/records/25556987

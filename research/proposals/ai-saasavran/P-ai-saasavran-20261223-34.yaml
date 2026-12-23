@@ -1,0 +1,39 @@
+id: P-ai-saasavran-20261223-34
+project: ai-saasavran
+status: proposed
+evidence_class: E
+created: '2026-12-23'
+source:
+  title: 'Know-Surgery: An Agent-Ready Workbench for Knowledge Injection, Editing, and Unlearning in LLMs and VLMs'
+  url: https://arxiv.org/abs/2612.36849v1
+  reliability: preprint
+  published: '2026-12-22'
+  cited_by_count: 0
+claim:
+  text: ncrease full task completion from 3/6 to 6/6 with 22.6% fewer tokens. Know-Surgery facilitates cross-task
+  value: 22.6
+  unit: '%'
+  metric: resource
+opportunity_score: 3.0
+score_parts:
+  relevance: 1
+  claims: 2
+  complexity: 0
+  novelty: 0
+  reproducible: 0
+  impact: 0.0
+question: Kaynaktaki iddia (22.6 % (resource)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine
+  uyarlanabilir mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 22.6 % (resource) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10
+  ile ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: 'python -m lab hypothesis new ai-saasavran "Know-Surgery: An Agent-Ready Workbench for Knowledge Injecti"
+  --source https://arxiv.org/abs/2612.36849v1'
