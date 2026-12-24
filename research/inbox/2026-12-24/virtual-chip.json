@@ -1,0 +1,467 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems",
+  "url": "https://arxiv.org/abs/2612.38323v1",
+  "published": "2026-12-23",
+  "authors": [
+   "Shaivi Nandi",
+   "H. Rohan Kamath",
+   "Madhav Rao"
+  ],
+  "summary": "As edge-computing demands increasingly dense on-chip digital signal processing (DSP) acceleration, navigating the trade-offs among precision, power dissipation, silicon area, and latency presents a massive design space intractable for manual optimization. This paper presents EvoFFT, an automated system-level design space exploration (DSE) framework for mixed-precision Fast Fourier Transform (FFT) processors using the NSGA-II algorithm. We have developed a closed-loop pipeline comprising a parameterized hardware template compiler, an Icarus Verilog simulation wrapper for Signal-to-Quantization-Noise Ratio (SQNR) evaluation, and a dual physical synthesis chain (Yosys+OpenROAD and Xilinx Vivado) for precise area, power, and timing extraction. The template dynamically explores multi-stage precision scaling between FP4 (E2M1) and FP8 (E4M3) formats. Driven by multi-objective cost functions, EvoFFT autonomously converges upon a non-dominated front over the evaluated space of optimized cores across transform lengths. Its efficacy is shown by integrating a 256-point Pareto-optimal core into a RISC-V SoC. This work shifts from static design to automated hardware-software co-synthesis.",
+  "doi": null,
+  "arxiv_id": "2612.38323v1",
+  "query": "abs:\"design space exploration\" AND abs:accelerator",
+  "projects": {
+   "virtual-chip": 9
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Nigerian Social Media Pharmacovigilance Dataset (NSMPD) for Clinical NLP",
+  "url": "https://zenodo.org/records/25591784",
+  "published": "2026-12-24",
+  "authors": [
+   "Adeniyan, Adeleke"
+  ],
+  "summary": "Overview. The Nigerian Social Media Pharmacovigilance Dataset (NSMPD) is a synthetic, anonymized benchmark corpus of 1,500 social health posts created to evaluate adverse drug reaction (ADR) detection across Nigerian English and Nigerian Pidgin English. Scope and Dialect Coverage. Records cover seven medications commonly referenced in local self-medication and pharmacy discussions: Fansidar, Coartem, Flagyl, Septrin, Paracetamol, Augmentin, and Alabukun. Synthetic PII patterns (phone numbers, handles, and URLs) are injected during generation and replaced with [PHONE_NUMBER] , [USERNAME] , and [URL] prior to export. Archive Contents. &nbsp; anonymized_full_dataset.csv : Full 1,500-row corpus with raw, anonymized, and dialect labels. &nbsp; train_split.csv , val_split.csv , test_split.csv : Stratified partitions (1,050 / 225 / 225 rows) keyed by ADR label and dialect. &nbsp; dataset_metadata.json : Record counts, drug list, stratification key, and simulated Cohen's kappa. Annotation and Baseline Notes. Labels in this release are generated from templates with simulated annotator noise for pipeline verification rather than clinical chart review. Baseline scripts cover TF-IDF with Logis",
+  "doi": "10.5281/zenodo.25591784",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and Analysis Code for: Limits of DNA-Only Plant MicroRNA Discovery Across Four Genomes Revealed by Temporal Benchmarking and Small-RNA Sequencing",
+  "url": "https://zenodo.org/records/25591027",
+  "published": "2026-12-24",
+  "authors": [
+   "Kadayil, Rashid",
+   "Chanemougame, Sivaranjani"
+  ],
+  "summary": "Data tables, pretrained models, small-RNA sequencing evidence matrices, and analysis code accompanying the manuscript Limits of DNA-Only Plant MicroRNA Discovery Across Four Genomes Revealed by Temporal Benchmarking and Small-RNA Sequencing . This study evaluates DNA-only plant microRNA prediction across four RefSeq-harmonized genomes ( Oryza sativa , Brassica rapa , Medicago truncatula , and Glycine max ; 2,119.12 Mb) using a retrospective temporal benchmark separating pre-2022 historical records from PmiREN 3.1 annotations (2022&ndash;2026) across 28.94 million unmasked candidate hairpins and 404 putatively unseen temporal loci, followed by empirical validation of 1,975 loci across 27 public small-RNA sequencing libraries (9 BioProjects; 525.64 million raw reads). Contents of plant_mirna_discovery_benchmark_v1.0.2.zip ESM_1.xlsx : Supplementary Tables S1&ndash;S11. 00_study_summary/ : Study summary, methods and endpoint specification, BioProject metadata, claims registry, DOME-ML checklist, and MANIFEST_SHA256.txt . 01_temporal_benchmark/ : Temporal benchmark result tables, bootstrap statistics, feature schema, pretrained models, ranking evaluator, and unit tests. 02_srna_validat",
+  "doi": "10.5281/zenodo.25591027",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for: OSB screw layout, drift and member forces in a cold-formed steel building (shell-model and wall-model inputs, scripts and results)",
+  "url": "https://zenodo.org/records/25596822",
+  "published": "2026-12-24",
+  "authors": [
+   "Taranu, George"
+  ],
+  "summary": "Input files, scripts and results of a numerical parametric study on the effect of the sheathing fastener layout and of the OSB thickness on the lateral response of a full-scale, one-storey cold-formed steel structure sheathed with OSB. The study uses a shell model (level A, ANSYS Mechanical APDL 2026 R1) transferred from a model calibrated on shake-table tests (companion study, SSRN preprint https://doi.org/10.2139/ssrn.7815599; test records and calibrated model in https://doi.org/10.5281/zenodo.24631419), and a planar wall model (level B, OpenSeesPy 3.8) for 108 nonlinear time histories (12 configurations x 3 records x 3 intensities). Contents: parametric matrix; level A input decks and manifests for the 12 configurations; level A and level B scripts; modal, pushover and time-history results (summaries and the last run of each analysis); records M2 (ESM, CC BY 3.0 IT) and M3 (artificial) scaled to 0.2, 0.4 and 0.6 g; figure scripts. Record M1 (Vrancea 1990, unknown ESM licence) is not redistributed; see README.md for how to obtain it. MANIFEST.csv lists all files with SHA-256 checksums. Version v02 adds the archives 02_levelA_shell_models.zip, 04_levelA_results.zip and 06_levelB_r",
+  "doi": "10.5281/zenodo.25596822",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 55,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Deposit for \"Copies of evaluation images and the training label standard have separable effects on chest radiograph classifiers\"",
+  "url": "https://zenodo.org/records/24222292",
+  "published": "2026-12-24",
+  "authors": [
+   "Saad, Hassan Salem Hussein",
+   "Abul Seoud, Rania Ahmed Abdel Azeem",
+   "Muhammad, Sayed T."
+  ],
+  "summary": "Data and code deposit for the article \"Copies of evaluation images and the training label standard have separable effects on chest radiograph classifiers\" by Hassan Salem Hussein Saad, Rania Ahmed Abdel Azeem Abul Seoud and Sayed T. Muhammad, submitted to Scientific Reports. The archive deposit_complete_v2.zip (13,903 files plus MANIFEST.csv; 2,324,790,294 bytes uncompressed; MD5 d0ca44aa60510faa90c69be6e3041033) holds the records that specified each analysis, the analysis and training programs, the run records, the image lists, the result files, the per-image scores, the files behind the figures and a map from each reported number to its result file, each listed with its SHA-256. It redistributes no images, no RSNA labels and no panel labels; its scripts rebuild them from the reader's own copies of the NIH ChestX-ray14 collection (originally released as ChestX-ray8; NIH download site https://nihcc.app.box.com/v/ChestXray-NIHCC), the RSNA Pneumonia Detection Challenge data and the published panel labels. The study's copies of both collections were downloaded from Kaggle (https://www.kaggle.com/datasets/nih-chest-xrays/data, version 3; https://www.kaggle.com/c/rsna-pneumonia-detecti",
+  "doi": "10.5281/zenodo.24222292",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 6,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "An Empirical Analysis of NSE-Listed Beverage Industry",
+  "url": "https://zenodo.org/records/25590196",
+  "published": "2022-03-20",
+  "authors": [
+   "vyas, Ritesh"
+  ],
+  "summary": "This paper studies the operational efficiency, and financial performance of major beverage companies listed on the National Stock Exchange (NSE) of India. This study evaluates profitability, capital structure, growth trajectories, and market valuation. This study offers an integrated benchmark for institutional investors, corporate strategists, and academic researchers analyzing emerging-market consumer staple. Furthermore, industrial organization research on the Indian Alcobev sector underscores the impact of regulatory fragmentation. Because alcohol falls under the State List of the Indian Constitution, firms face heterogeneous excise structures, price controls, and route-to-market policies across states. In the Indian context, studies on FMCG firms demonstrate that working capital efficiency and low financial leverage insulate earnings against raw material inflation. Researcher categorized beverages into two categories Non-Alcoholic Beverages: Varun Beverages Ltd. (VBL), Tata Consumer Products Ltd. (TATACONSUM), and CCL Products (India) Ltd. (CCL). and Alcoholic Beverages: United Spirits Ltd. (UNITDSPR), Radico Khaitan Ltd. (RADICO), United Breweries Ltd. (UBL), and Allied Blend",
+  "doi": "10.5281/zenodo.25590196",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "Nellyw888/VeriReason-Qwen2.5-1.5b-RTLCoder-Verilog-GRPO-reasoning-tb",
+  "url": "https://huggingface.co/Nellyw888/VeriReason-Qwen2.5-1.5b-RTLCoder-Verilog-GRPO-reasoning-tb",
+  "published": "2025-05-15",
+  "authors": [
+   "Nellyw888"
+  ],
+  "summary": "model · reinforcement-learning · indirme 203 · beğeni 1 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 203,
+   "likes": 1,
+   "pipeline_tag": "reinforcement-learning",
+   "license": "yok"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "SAIFIINDUSTRIES/verilog-rl-mini-prompts",
+  "url": "https://huggingface.co/datasets/SAIFIINDUSTRIES/verilog-rl-mini-prompts",
+  "published": "2026-12-03",
+  "authors": [
+   "SAIFIINDUSTRIES"
+  ],
+  "summary": "dataset · - · indirme 100 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 100,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ECClipse: Eclipsing On-Die ECC for Rowhammer Characterization on DDR5 (Artifacts)",
+  "url": "https://zenodo.org/records/25596576",
+  "published": "2026-12-24",
+  "authors": [
+   "Jattke, Patrick",
+   "Meyer, Diego",
+   "Qazi, Salman",
+   "Moghimi, Daniel",
+   "Razavi, Kaveh"
+  ],
+  "summary": "📋&nbsp; Artifacts Repository: https://github.com/comsec-group/ecclipse-artifacts (to be published once AE is completed) 🏛️&nbsp; Conference: 2027 IEEE International Symposium on High-Performance Computer Architecture ( HPCA 2027 ) Abstract Rowhammer has been threatening system security for more than a decade. Designing secure mitigations requires understanding how susceptible the underlying DRAM substrate is to Rowhammer. However, the susceptibility of the latest DDR5 devices remains unknown because on-die ECC masks the cells most vulnerable to Rowhammer. To address this gap, we introduce ECClipse , a new technique that can identify how quickly the weakest DRAM cells flip due to Rowhammer after the corrections that are performed by on-die ECC. The key idea is to induce errors using failure mechanisms different from Rowhammer, such as retention failures ( ECCfade ) and Rowpress ( ECCstress ), to create visibility for the most vulnerable cells that are otherwise eclipsed by on-die ECC. ECClipse enables us to measure the Rowhammer threshold of 192 DDR5 DRAM chips (80 from SK Hynix, 64 from Micron, 48 from Samsung) from 20 DDR5 RDIMM devices in our test pool for the first time. We find",
+  "doi": "10.5281/zenodo.25596576",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 16,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Positive-Semidefinite Matrix-Geometric Generalized Belief Propagation for Signed Quantum Tensor Networks",
+  "url": "https://zenodo.org/records/25591426",
+  "published": "2026-12-24",
+  "authors": [
+   "Gemini",
+   "Upadhyay, Kavy"
+  ],
+  "summary": "Plaquette Kikuchi Generalized Belief Propagation (GBP) cuts contraction error by orders of magnitude relative to tree-like Belief Propagation (Tree BP) on non-negative tensor networks, yet collapses on signed quantum norm networks with mixed-sign entries. We trace this breakdown to a structural geometric mismatch: flattening a bra-ket bond operator into a scalar vector discards its positive-semidefinite (PSD) operator cone, so off-diagonal sign cancellations near zero cause elementwise Mobius division to diverge and drive reduced density matrix (RDM) eigenvalues negative. We introduce positive-semidefinite matrix-geometric plaquette GBP (PSD-GBP) in 2D and 3D, where every 1-edge and 2-edge message evolves inside the strictly positive-definite Hermitian manifold via zero-inversion completely positive (CP) cavity-adjoint marginalization and log-Euclidean geodesic damping. Across 1,376 verified instances spanning 24 benchmark suites (896 exact-verified 2D instances, 288 frontier 2D 10x10 chi=3 instances against canonical boundary-MPS at chi_env=96, and 192 frontier 3D 4x4x4 chi=2 instances), PSD-GBP converges on 1,376/1,376 instances (100%, 95% Clopper-Pearson CI [99.7%, 100%]) with s",
+  "doi": "10.5281/zenodo.25591426",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SABERES municipal crop yield and climate dataset (Mexico, 2000–2024)",
+  "url": "https://zenodo.org/records/25590078",
+  "published": "2026-12-24",
+  "authors": [
+   "Orduña-Cabrera, Fernando",
+   "Rios-Ochoa, Jesus Alejandro",
+   "Frank, Federico"
+  ],
+  "summary": "Annual crop production statistics for 168 municipality &times; crop series in nine Mexican states, joined with monthly TerraClimate climate variables for 2000&ndash;2024. The states are Campeche, Chiapas, Hidalgo, Jalisco, Michoac&aacute;n, Oaxaca, Puebla, Tabasco, and Tlaxcala. The series cover five crops: grain maize (67), common bean (58), coffee cherry (27), grain wheat (12) and zucchini squash (4). They are the municipalities and crops served by the SABERES and PIAS (Planeaci&oacute;n Integrada para la Agricultura Sostenible) applications. The dataset serves as input for a benchmark of two-year municipal yield forecasts, a panel analysis of climate sensitivity, and a yield-gap analysis. Its structure matches the one farmers and cooperatives use to upload their own records to PIAS. The methodology can therefore be re-run and improved as new data arrive. Contents. 168 CSV files, one per state &times; crop &times; municipality, one row per year, 128 columns: Climate (TerraClimate, monthly, months 1&ndash;12): vapor pressure (columns&nbsp; evap_* ), Palmer Drought Severity Index, precipitation, soil moisture, shortwave radiation, maximum and minimum temperature, climatic water def",
+  "doi": "10.5281/zenodo.25590078",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supplementary materials for: \"Variation in Seed Size and Shape across Three Cultivars and Nested Vineyard Parcels in Abadía Retuerta\" Ib",
+  "url": "https://zenodo.org/records/25599319",
+  "published": "2026-12-24",
+  "authors": [
+   "Cervantes, Emilio"
+  ],
+  "summary": "Updated Supplementary Tables (S1 to S6) for &nbsp;\"Variation in Seed Size and Shape across Three Cultivars and Nested Vineyard Parcels in Abad&iacute;a Retuerta\" &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; This version updates the supplementary materials accompanying the revised manuscript &ldquo;Variation in Seed Size and Shape across Three Cultivars and Nested Vineyard Parcels in Abad&iacute;a Retuerta&rdquo;. Supplementary Tables S1&ndash;S6 have been organized and numbered according to their order of presentation in the revised manuscript. The updated files supersede the corresponding tables in the previous deposit. &nbsp; &nbsp;",
+  "doi": "10.5281/zenodo.25599319",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset of the article: Linear rheology of bituminous mastics modified with various polyolefins: a comparative study with their source binders",
+  "url": "https://zenodo.org/records/25599198",
+  "published": "2026-12-24",
+  "authors": [
+   "Roman, Claudia",
+   "Garcia Morales, Moises"
+  ],
+  "summary": "The experimental dataset included: Three recycled polyolefins: LDPE, HDPE, PP. Three bitumen matrices with different penetration grades. Polymer concentration: 4 wt.% in all PMBs. Filler concentration: 65 wt.% filler / 35 wt.% binder in all mastics. Measured variables: penetration, softening point, viscosity, storage modulus&nbsp;(G'), loss modulus (G''), complex modulus (|G*|), polymer-rich phase volume&nbsp;fraction, crystallization and melting temperatures, crystalline fraction of the&nbsp;polymers. Preparation of polymer-modified bitumens (PMBs) containing 4 wt.% recycled&nbsp;polyolefin: low-density polyethylene (LDPE), high-density polyethylene (HDPE),&nbsp;polypropylene (PP). Production of mastics using a fixed filler/binder ratio of 65/35 by weight with&nbsp;siliceous mineral filler. Separation and characterization of: polymer-rich phase (PRP), bitumen-rich phase&nbsp;(BRP). Thermal characterization using Differential Scanning Calorimetry (DSC). Rheological characterization through: steady shear viscosity measurements,&nbsp;dynamic torsional frequency sweeps,&nbsp;dynamic shear frequency sweeps, construction of master curves and Black&nbsp;diagrams. Analysis over the temper",
+  "doi": "10.5281/zenodo.25599198",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Who Writes Specs? Human, AI, and Bot Contributions in Spec Driven Development",
+  "url": "https://zenodo.org/records/25597198",
+  "published": "2026-12-24",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Title: Replication package for \"Who Writes Specs? Human, AI, and Bot Contributions in Spec Driven Development\" Description: This package contains the data, scripts and results that reproduce the analysis, tables and figures in the paper. The study uses the SpecMine dataset (July 2026 release) to examine who authors specifications in spec driven development (SDD) and what they change. It covers 470,795 spec.md files and 377,793 unique spec commits from public GitHub repositories. dataset/ RQ1 data in parquet format. It has the spec files, the commit history of each spec file, and the unique spec commits classified by contributor type (Human, Human + AI, AI, Bot, or an author that could not be assigned, reported as Unknown in the paper). RQ2 data in CSV format. It has three separate files with the labeled random samples of 384 Human, 368 AI and 326 Bot commits. It also has the codebook that maps descriptions to ten spec activities (A1 to A10) and three themes, the spec lines changed per commit.. scripts/ Python scripts, prefixed rq1_ and rq2_ , with shared definitions in common.py . They prepare the RQ1 data and run the analyses for both research questions. They also redraw the RQ2 s",
+  "doi": "10.5281/zenodo.25597198",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for: Coupled hydrogen and ammonia recovery from wastewater by bioelectrochemical systems: electron balances, energy demands and scale-up challenges",
+  "url": "https://zenodo.org/records/25596879",
+  "published": "2026-12-24",
+  "authors": [
+   "Castellano-Hinojosa, Antonio",
+   "Muñoz-Palazón, Barbara",
+   "González-López, Jesús",
+   "González-Martínez, Alejandro"
+  ],
+  "summary": "Extracted data, search and screening records and Python code supporting the critical review \"Coupled hydrogen and ammonia recovery from wastewater by bioelectrochemical systems: electron balances, energy demands and scale-up challenges\" (submitted to Water Research). The archive contains: (i) the values extracted from the 63 studies of the nitrogen-recovery dataset, the numeric subset used in the analyses, the real-versus-synthetic paired comparisons, the evidence matrix, the microbial methods table and all reported statistics; (ii) the OpenAlex and Europe PMC records retrieved on 3 December 2026 and the Scopus records retrieved on 4 December 2026 (bibliographic metadata only; abstracts removed), with the deduplicated screening record; (iii) the Python scripts for the searches, screening, statistical analysis and all figures. See README.md for file descriptions and instructions. Software: Python 3.11.14, SciPy 1.17.1, Matplotlib 3.11.0, NumPy 2.4.6, pandas 2.3.3. Data are licensed CC BY 4.0; code is licensed MIT.",
+  "doi": "10.5281/zenodo.25596879",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data set for: Synoptic Modulation of Intensity-dependent Urban Enhancement of Mesoscale Convective Systems",
+  "url": "https://zenodo.org/records/25596528",
+  "published": "2026-12-24",
+  "authors": [
+   "Jin, Qi"
+  ],
+  "summary": "This dataset includes the onset times and locations, spatial distributions of mean cumulative convective coverage, and mean trajectories of mesoscale convective systems (MCSs) passing through the Pearl River Delta (PRD) urban domain, as well as urban and rural MCS event counts, urban enhancement (UE) statistics, and binned median statistics of relative MCS convective-coverage differences in relation to environmental conditions.",
+  "doi": "10.5281/zenodo.25596528",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Extraction Optimizer / Optimizador de extracciones",
+  "url": "https://zenodo.org/records/25596627",
+  "published": "2026-12-24",
+  "authors": [
+   "Álvarez-Martínez, Francisco Javier",
+   "Borrás-Rocher, Fernando",
+   "Barrajón-Catalán, Enrique",
+   "Micol, Vicente"
+  ],
+  "summary": "Web tool (Extraction Optimizer) for design of experiments and response surface methodology applied to the extraction of bioactive compounds: Box-Behnken, central composite, Doehlert, factorial and screening designs, model fitting with ANOVA and lack of fit, multi-response optimization by desirability and Pareto front, and export of figures, tables, report and R and Python code. It runs entirely in the browser: no installation, no sign-up, and the data never leave the user's computer. The interface is available in English and Spanish; both versions are generated from the same source file, so the calculations are identical. Live version: https://f-j-a-m.github.io/optimizador-extraccion/ (Spanish) · https://f-j-a-m.github.io/optimizador-extraccion/en/ (English) The code is released under the MIT license. The example dataset (pera-ejemplo.csv) is Table 3 of Nour et al. (2026), doi:10.3390/molecules31111938 , under CC BY 4.0. Credits. The original authors of the Python notebook behind this tool are Fernando Borrás-Rocher, Enrique Barrajón-Catalán and Vicente Micol. Programmed by Francisco Javier Álvarez-Martínez, who is responsible for the content, with the help of Claude, an artificial",
+  "doi": "10.5281/zenodo.25596627",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AIReviewer",
+  "url": "https://zenodo.org/records/25596625",
+  "published": "2026-12-24",
+  "authors": [
+   "Álvarez-Martínez, Francisco Javier",
+   "Borrás-Rocher, Fernando",
+   "Barrajón-Catalán, Enrique",
+   "Micol, Vicente"
+  ],
+  "summary": "Web tool for topic mapping of the scientific literature. It reads Scopus, Web of Science and PubMed exports, groups the articles by topic with TF-IDF, latent semantic analysis and k-means, and exports figures and an Excel table. Web version of the Python notebook described in Artificial Intelligence Applied to Improve Scientific Reviews . Please cite that article when using the tool. It runs entirely in the browser: no installation, no sign-up, and the data never leave the user's computer. The interface is available in English and Spanish; both versions are generated from the same source file, so the calculations are identical. Live version: https://f-j-a-m.github.io/aireviewer/ (Spanish) · https://f-j-a-m.github.io/aireviewer/en/ (English) The code is released under the MIT license. The example dataset (cistus-ejemplo.csv) contains records of articles published under CC BY; the authors, DOI and license of each one are given in the file. Credits. The original authors of the Python notebook behind this tool are Fernando Borrás-Rocher, Enrique Barrajón-Catalán and Vicente Micol. Programmed by Francisco Javier Álvarez-Martínez, who is responsible for the content, with the help of Clau",
+  "doi": "10.5281/zenodo.25596625",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "BBBWatch 1.4.0 için sentetik veriler, analiz kodları ve doğrulama sonuçları",
+  "url": "https://zenodo.org/records/25594376",
+  "published": "2026-12-24",
+  "authors": [
+   "Yılmaz, Erdi Okan"
+  ],
+  "summary": "Bu veri seti, Moodle ve BigBlueButton ortamları i&ccedil;in geliştirilen BBBWatch 1.4.0 eklentisinin teknik değerlendirilmesinde kullanılan sentetik video oynatma verilerini, analiz kodlarını, doğrulama sonu&ccedil;larını ve araştırmada kullanılan pilot eklentiyi i&ccedil;ermektedir. Ana senaryoda 1.000 sentetik &ouml;ğrencinin ara sınav &ouml;ncesindeki ve sonrasındaki 14&rsquo;er g&uuml;nl&uuml;k izleme d&ouml;nemleri incelenmiştir. &Ouml;ğrenci ve kayıt se&ccedil;iminin ağırlıklı izlenme oranlarındaki değişim &uuml;zerindeki etkisi değerlendirilmiştir. İki oturum kuralı, iki izleme takvimi ve &uuml;&ccedil; eksik veri d&uuml;zeyinin her bir birleşimi i&ccedil;in 50 tekrar ger&ccedil;ekleştirilmiş, toplam 600 Monte Carlo sim&uuml;lasyonu y&uuml;r&uuml;t&uuml;lm&uuml;şt&uuml;r. Ayrıca eşleştirilmiş 300 sim&uuml;lasyon &ccedil;ifti &uuml;zerinden &ouml;ğrenci grubunun sabit tutulduğu keşifsel bir duyarlılık analizi yapılmıştır. Arşiv ger&ccedil;ek &ouml;ğrenci verisi i&ccedil;ermemektedir. Sonu&ccedil;lar sentetik veri &uuml;retim koşullarıyla sınırlıdır. Yerel oynatıcı sınaması Moodle&rsquo;ın Dosya etkinliği &uuml;zerinden ger&ccedil;ekleştirilmiştir. Haric&icirc; BigBlueButton k",
+  "doi": "10.5281/zenodo.25594376",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Synthetic revocation traces, policy vectors and verification code for shared polling and FIFO processing (W321)",
+  "url": "https://zenodo.org/records/25596239",
+  "published": "2026-12-24",
+  "authors": [
+   "Chen, Chao",
+   "Wang, Youdong",
+   "Li, Chao",
+   "Liu, Fang"
+  ],
+  "summary": "This deposit accompanies &ldquo;Conditional Decomposition of Revocation Policy Selection under Shared Polling and FIFO Processing&rdquo; by Chao Chen, Youdong Wang, Chao Li and Fang Liu. It contains synthetic authorization records, policy selections, experimental source code and independent verification scripts for Figure 1, Tables 3&ndash;5, S11, S12 and S18, and the tied solutions in Section 6.2. The receiver charges one base unit plus 3, 2 and 1 units for bound high-, medium- and low-risk strata. The package includes equal-increment and constant-work controls. The development set contains 24 settings, 216 candidate vectors per setting and four traces per vector. Two batches of 12 holdout seeds support per-stratum availability checks. Extract the package and run python -I -B verify.py at its root with Python 3.13. The verifier uses archived records only. The earlier confirmation dataset (https://doi.org/10.5281/zenodo.25174848), prototype runs and other historical studies are separate. The W321 research data are also available under the Creative Commons Attribution 4.0 International License (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). The experimental source code, s",
+  "doi": "10.5281/zenodo.25596239",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

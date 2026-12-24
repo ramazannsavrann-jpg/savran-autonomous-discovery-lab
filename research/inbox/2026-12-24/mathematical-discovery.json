@@ -1,0 +1,535 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "QEDCheck: Dual Z3 and Lean 4 Cross-Artifact Verification for Autonomous AI Science",
+  "url": "https://arxiv.org/abs/2612.38572v1",
+  "published": "2026-12-23",
+  "authors": [
+   "Yifeng Qin"
+  ],
+  "summary": "Autonomous research agents in the US, Japan, and China now write complete papers, codebases, run logs, and biological hypotheses faster than peer reviewers can inspect them. Fake references are mostly gone, yet checking a manuscript alone still misses contradictions against companion code, logs, manifests, and external databases. Neither citation resolvers nor standalone theorem provers look across those boundaries. In this paper we introduce QEDCheck, a verification pipeline that separates untrusted search from deterministic checking. Stage 1 runs static checks, Python AST scans, live registry lookups, and offline sandbox runs across a corpus. Stage 2 turns focal claims into typed contracts verified by Two-Phase Z3 SAT-to-UNSAT scripts and Lean 4.37.1 proofs (10 invariant theorems in QEDCheckCore.lean plus 23 per-dossier certificates with zero sorry and zero custom axioms, including universal code-invariance theorems), all sealed under one Ed25519 root key. We audited 1,233 public AI Scientist bundles from nine systems (39 lab labels) and 270 biological catalog entries (15,638 live queries). Almost all bibliographic citations resolved (99.99% arXiv, 100% PDB). At the same time, 77",
+  "doi": null,
+  "arxiv_id": "2612.38572v1",
+  "query": "abs:\"FunSearch\" OR abs:\"AlphaEvolve\"",
+  "projects": {
+   "mathematical-discovery": 4,
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Zhang–Jiang stepsize schedules for strongly convex functions are not optimal",
+  "url": "https://zenodo.org/records/25598403",
+  "published": "2026-12-24",
+  "authors": [
+   "Agrawal, Siddharth"
+  ],
+  "summary": "Gradient descent with a fixed list of stepsizes converges faster if long and short steps are arranged well. For smooth strongly convex functions, Zhang and Jiang construct such lists by a recursion that joins two shorter lists with one connecting step. They conjecture that the results are optimal for every number of steps, both for the final function value and for the final gradient norm. We show that both parts of the conjecture are false. For condition number 5 and eight steps, we give two explicit lists with three decimals per step, one for each criterion, that have strictly smaller worst cases. Each proof is a weighted sum of inequalities, checked in exact rational arithmetic. Further examples have five and nine steps, and all of them persist under small changes of the data. The connecting step balances two one-dimensional worst cases, and this leaves room to move step length between connecting steps. We also prove that the conjectured lists are the unique optima for at most two steps, and that optimality for each number of steps is equivalent to the infeasibility of a finite polynomial system.",
+  "doi": "10.5281/zenodo.25598403",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Imbert–Silvestre–Villani condition for inverse-power-law collision kernels in dimensions two and three: a computer-assisted proof",
+  "url": "https://zenodo.org/records/25594692",
+  "published": "2026-12-24",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Unrefereed research candidate. The Imbert–Silvestre–Villani condition for inverse-power-law collision kernels in dimensions two and three: a computer-assisted proof. Ball-arithmetic proofs that the hypothesis |γ| ≤ 2√Λ_b of the Fisher-information theorem of Imbert, Silvestre and Villani holds for every inverse-power-law collision kernel in two dimensions (q &gt; 3/2), with a subordination theorem for the chordal Riesz kernel on spheres; in three dimensions, where Du has proved the condition analytically for 2 &lt; q ≤ 3, an independent computer-assisted proof for 2 &lt; q ≤ 7/3 with sharper constants. Context. Imbert, Silvestre and Villani proved that the Fisher information ∫|∇f|²/f dv is non-increasing along the space-homogeneous Boltzmann flow with collision kernel |v − v*|^γ b(cos θ) whenever |γ| ≤ 2√Λ_b, where Λ_b is the best constant in a functional inequality on the sphere attached to the angular kernel b (Invent. Math. 243 (2026) 127–179; cited here from arXiv:2409.01183v1). For a repulsive inverse-power-law potential (force proportional to r^(−q)) the angular kernel has no closed form. They checked the condition by floating-point computation in two dimensions for every q &g",
+  "doi": "10.5281/zenodo.25594692",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Mapping water rights allocation in early implementation in Equatorial Guinea: postdoctoral findings and implications",
+  "url": "https://zenodo.org/records/25599356",
+  "published": "2006-08-01",
+  "authors": [
+   "Taylor, Zara",
+   "Garcia2, Elena"
+  ],
+  "summary": "Background: The study treats water rights allocation in early implementation as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. Background: Attention is given to adoption, which serves as the main evaluative lens for interpreting the evidence and organizing the argument in Equatorial Guinea when water rights allocation in early implementation is considered. Background: Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (Bell et al., 1966) as far as water rights allocation in early implementation in Equatorial Guinea is concerned. Objective: The central objective is to explain how water rights allocation in early implementation is shaped by local institutions, resource conditions, and practical implementation choices in Equatorial Guinea. Objective: The research design uses process-tracing case study, chosen because it permits a structured reading of evidence under the conditions that characterize Equatorial Guinea in Equatorial Guinea when water rights allocation in early im",
+  "doi": "10.83842/xfay8h04",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Plasma confinement diagnostics with fragmented governance and institutional choice in India: postdoctoral evidence",
+  "url": "https://zenodo.org/records/25599239",
+  "published": "2006-08-01",
+  "authors": [
+   "Collins, Tomas",
+   "Chen, Ibrahim",
+   "James, Luca"
+  ],
+  "summary": "Background: Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (Wood and Morris 2005) in the India experience of plasma confinement diagnostics with fragmented governance. Background: The study treats plasma confinement diagnostics with fragmented governance as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. Background: Attention is given to quality, which serves as the main evaluative lens for interpreting the evidence and organizing the argument in India when plasma confinement diagnostics with fragmented governance is considered. Objective: The central objective is to explain how plasma confinement diagnostics with fragmented governance is shaped by local institutions, resource conditions, and practical implementation choices in India. Objective: The evidence base combines survey responses spanning 2000-2004 with around 75 projects, allowing the analysis to connect documented patterns with interpretive judgement where plasma confinement diagnostics with fragmented governa",
+  "doi": "10.83842/fjdcqj46",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Rethinking water-splitting electrocatalysts under fiscal constraints in Iraq",
+  "url": "https://zenodo.org/records/25598852",
+  "published": "2006-08-01",
+  "authors": [
+   "Wang, Kenji",
+   "Peterson, Julia"
+  ],
+  "summary": "Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations in Iraq in relation to water-splitting electrocatalysts under fiscal constraints. The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value in the Iraq experience of water-splitting electrocatalysts under fiscal constraints. The central objective is to explain how water-splitting electrocatalysts under fiscal constraints is shaped by local institutions, resource conditions, and practical implementation choices in Iraq. The analysis finds that outcomes for water-splitting electrocatalysts under fiscal constraints in Iraq are uneven rather than uniform, with performance shaped by coordination quality, technical capacity, and the reliability of information systems. The study treats water-splitting electrocatalysts under fiscal constraints as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. For resear",
+  "doi": "10.83842/29q9vh96",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Approximation error estimates with uneven capacity in Azerbaijan: a postdoctoral field investigation",
+  "url": "https://zenodo.org/records/25598860",
+  "published": "2006-12-01",
+  "authors": [
+   "Meyer, Anders",
+   "Tanaka, Hugo",
+   "Cook, Marta",
+   "Sanders, Hassan",
+   "Brooks, Pavel"
+  ],
+  "summary": "A recurring pattern is that implementation quality mediates the relationship between formal design and practical results, so apparently similar policies can generate different outcomes (Ahmed and Howard 1982; Walker 1959) as far as approximation error estimates with uneven capacity in Azerbaijan is concerned. The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value in Azerbaijan when approximation error estimates with uneven capacity is considered. The central objective is to explain how approximation error estimates with uneven capacity is shaped by local institutions, resource conditions, and practical implementation choices in Azerbaijan. Overall, the study provides a large, context-sensitive account of approximation error estimates with uneven capacity that can inform future research, policy refinement, and professional practice in comparable settings. Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (Wilson et al in Azerba",
+  "doi": "10.83842/5czz1v73",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Seed system resilience and Turkmenistan",
+  "url": "https://zenodo.org/records/25598997",
+  "published": "2008-01-01",
+  "authors": [
+   "Bailey, Katarina",
+   "Ramirez, Lars"
+  ],
+  "summary": "The results also indicate that small operational adjustments can matter substantially when they target clearly identified bottlenecks and when responsibilities are unambiguous in Turkmenistan in relation to seed system resilience. The evidence base combines policy documents spanning 2004-2007 with around 620 samples, allowing the analysis to connect documented patterns with interpretive judgement as far as seed system resilience in Turkmenistan is concerned. The central objective is to explain how seed system resilience is shaped by local institutions, resource conditions, and practical implementation choices in Turkmenistan. A recurring pattern is that implementation quality mediates the relationship between formal design and practical results, so apparently similar policies can generate different outcomes (Jansen 1988; Turkmenistan Agriculture Commission 1959) as far as seed system resilience in Turkmenistan is concerned. Where information is incomplete, the paper relies on transparent assumptions and bounded claims, distinguishing what the evidence supports from what remains plausible but untested for seed system resilience in Turkmenistan. The findings contribute to postdoctora",
+  "doi": "10.83842/7fhvnk64",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Microfluidic pump design in district hospitals in New Zealand",
+  "url": "https://zenodo.org/records/25598788",
+  "published": "2008-01-01",
+  "authors": [
+   "Petersson, Chiara",
+   "Fontaine, Hugo"
+  ],
+  "summary": "Background: Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (Gomes and Hoffman 1967) where microfluidic pump design in district hospitals is concerned in New Zealand. Background: The study treats microfluidic pump design in district hospitals as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. Background: This postdoctoral study examines microfluidic pump design in district hospitals in New Zealand, situating the problem within the broader field of mechanical engineering. Objective: The research design uses prototype performance testing, chosen because it permits a structured reading of evidence under the conditions that characterize New Zealand in the New Zealand experience of microfluidic pump design in district hospitals. Objective: The evidence base combines survey responses spanning 1996-2001 with around 1200 participants, allowing the analysis to connect documented patterns with interpretive judgement in the New Zealand experience of microfluidic pump design in distr",
+  "doi": "10.83842/0x1q3k21",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Erratum and Withdrawal: Archived QE 7.5 DFT+U Benchmark for Polar Janus Cr2SeSO (v4.0.0)",
+  "url": "https://zenodo.org/records/25595374",
+  "published": "2026-12-24",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Version 4.0.0 &mdash; Formal Erratum and Withdrawal (supersedes v3.0.1 record 25583295; Concept DOI 10.5281/zenodo.25485675): Withdraws all mixed-ensemble v1/v2 DFT+U claims and closes every remaining defect identified by a three-model frontier review (ChatGPT 6.3 Astra Pro, Claude Opus, Gemini Carbon). Opposite-Sign z-Shift &amp; Strain Fix: Proves directly from archived coordinates that swapped chalcogens shift +0.20324 &Aring; upward (not downward) relative to z &rarr;15&minus; z , causing +4.99% unrelaxed Cr&ndash;S bond strain (2.4828&rarr;2.6068 &Aring;). Live Coordinate Symmetry &amp; Exact J 1 &ndash;J 2 &ndash;J 3 : Verifies 8/4 ops ( P 4 mm ) vs. 4/0 ( Pmm 2) at 10 &minus;5 &Aring; and 4/0 Cr- z jitter breaking at 10 &minus;9 &Aring;; includes missing +2 C 3 (+0.75 meV/Cr) in E N&eacute;el and proves 2&Delta; X &minus;&Delta; M &minus;&Delta; F /2 = &minus;8 J 3 S 2 ( J 3 S 2 =+0.375 meV = 1.39% J 1 ). Erratum Guards, Bibliography &amp; Lean Retirement: Fixes outer rounding bracket [&minus;6.28043, &minus;6.27042], restricts state X to intended input, guards harmonic fit against k &le;0, fixes Cheng/spglib authors + adds JPCC 2026 / Shinohara / Alaei / Mahajan, retires ce",
+  "doi": "10.5281/zenodo.25595374",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 3,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 8,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Ising-ZZ(theta) Gate-Complexity Ceilings, Exact Rank-1 Boundary-Cusp Laws, and Public Erratum on 3-CZ Commuting Triangle Synthesis in 1-to-k Quantum Steering (v5.0.0)",
+  "url": "https://zenodo.org/records/25598339",
+  "published": "2026-12-24",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Version 5.0.0 (BIG2 Gold-Master + Public Erratum, Concept DOI 10.5281/zenodo.25478393, superseding v4.0.0 10.5281/zenodo.25581606) closes EVERY P0/P1/P2 finding from 3-way Web Frontier review: (1) PUBLIC ERRATUM retracting v4's 4-CZ ceiling (0.853553), 6-CZ necessity, and 3.12% threshold for the commuting 1-turn triangle, which admits an exact 3-CZ synthesis e^{-3i*pi/4}(Z0Z1Z2)CZ_01 CZ_12 CZ_02 with F_e=1.000; (2) restricts Theorem 1 strictly to the 1-Ising-ZZ(theta)-per-gate class (explicit k-gate general-2Q partial-SWAP/Givens counterexamples reach C_j^2=1/k), fixes exact CKW ratio (k/(k-1))^{k-1}, R &lt;= R_ub inequality, and symmetric 2u^2+z^2 global scope; (3) corrects Table I leaf-leaf R_ub to true min over touched vs untouched leaves (1.0085 at k=3, 1.0117 at k=4), states cusp validity domain 1+2r cos(2*theta)&gt;0 (retracting &lt;2e-4 claim), fixes k=6 upper bound to [7,9], reconciles all 8 Table III rows with 111 JSON and reports worst-leaf max-over-4-leaves shot budgets (1057 vs 1167 at p=0.2%, 1.104x); (4) purges all 15 unrelated Paper-1 altermagnetism theorems and retracted u1turn from Lean (clean 9-theorem pure Paper-3 lean/SteeringZZV5.lean in Lean 4.35.0), eliminate",
+  "doi": "10.5281/zenodo.25598339",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 7,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Fixed-Volume Shapes Minimizing the Sum of the First N Dirichlet Eigenvalues Converge to a Ball as N Grows",
+  "url": "https://zenodo.org/records/25597461",
+  "published": "2026-12-24",
+  "authors": [
+   "Goel, Dave"
+  ],
+  "summary": "Let d ≥ 2 and γ ≥ 1. We prove that open sets Ω ⊂ ℝ^d of volume one that maximize the Riesz mean Tr(-Δ_Ω - λ)_-^γ = Σ_i (λ - λ_i(Ω))_+^γ of the eigenvalues λ_i(Ω) of the Dirichlet Laplacian converge to a ball as λ → ∞, in measure and up to translations. The same is true for sets that are maximizing up to an error o(λ^(γ+(d-1)/2)). This was known for convex sets and for disjoint unions of convex sets, and it was an open question for general open sets. The sets of volume one that minimize the sum of the first j eigenvalues converge to a ball in the same sense, as j → ∞. For all open sets of finite measure and λ ≥ |Ω|^(-2/d) we prove the inequality of Berezin, Li and Yau with a remainder of the optimal order λ^(γ+(d-1)/2) |Ω|^(1-1/d). This was known for γ ≥ 3/2, and it was an open question for 1 ≤ γ &lt; 3/2. We also find two terms of the asymptotics of the supremum. The second one is a constant times the surface of the ball. For γ ≥ 3/2 the constant is the one in Weyl's law, and for 1 ≤ γ &lt; 3/2 it is given by a cell problem. The remainder is proved also for the sum of the first j eigenvalues, and the two terms for its infimum. For the proof we write the difference to the first term",
+  "doi": "10.5281/zenodo.25597461",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Postdoctoral perspectives on intrusion detection for critical systems under climate pressure in Vatican City",
+  "url": "https://zenodo.org/records/25599309",
+  "published": "2006-08-01",
+  "authors": [
+   "Ivanov, Theo",
+   "Rossi, Greta",
+   "Lopez, Sven"
+  ],
+  "summary": "Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (Johnson 1970) where intrusion detection for critical systems under climate pressure is concerned in Vatican City. Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation in Vatican City in relation to intrusion detection for critical systems under climate pressure. Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations where intrusion detection for critical systems under climate pressure is concerned in Vatican City. The analysis finds that outcomes for intrusion detection for critical systems under climate pressure in Vatican City are uneven rather than uniform, with performance shaped by coordination quality, technical capacity, and the reliability of information systems. Attention is given to equity, which serves as the main evaluative lens for interpreting th",
+  "doi": "10.83842/f8t4jx52",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Designing responses to microfluidic pump design for vulnerable groups in Lithuania: a postdoctoral study",
+  "url": "https://zenodo.org/records/25599073",
+  "published": "2006-08-01",
+  "authors": [
+   "Haddad1, Aya",
+   "Rivera2, Lina",
+   "King3, Bruno",
+   "Wang1, Jun"
+  ],
+  "summary": "The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (Koch et al., 1974) in Lithuania in relation to microfluidic pump design for vulnerable groups. Overall, the study provides a large, context-sensitive account of microfluidic pump design for vulnerable groups that can inform future research, policy refinement, and professional practice in comparable settings. Where information is incomplete, the paper relies on transparent assumptions and bounded claims, distinguishing what the evidence supports from what remains plausible but untested for microfluidic pump design for vulnerable groups in Lithuania. The argument is intentionally specific to Lithuania and mechanical engineering, because generic prescriptions risk hiding the mechanisms that matter most in practice where microfluidic pump design for vulnerable groups is concerned in Lithuania. Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (World Health Organization, 1988) where microfluidi",
+  "doi": "10.83842/wsa3db44",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Evaluating plasma confinement diagnostics in early implementation in El Salvador through a postdoctoral lens",
+  "url": "https://zenodo.org/records/25598939",
+  "published": "2006-08-01",
+  "authors": [
+   "Anderson, Peter",
+   "Singh, Marta"
+  ],
+  "summary": "The results also indicate that small operational adjustments can matter substantially when they target clearly identified bottlenecks and when responsibilities are unambiguous in El Salvador in relation to plasma confinement diagnostics in early implementation. Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations in El Salvador when plasma confinement diagnostics in early implementation is considered. By comparing observed patterns with documented expectations, the study identifies where progress is plausible in the short term and where deeper structural change would be required where plasma confinement diagnostics in early implementation is concerned in El Salvador. The analysis finds that outcomes for plasma confinement diagnostics in early implementation in El Salvador are uneven rather than uniform, with performance shaped by coordination quality, technical capacity, and the reliability of information systems. The argument is intentionally specific to El Salvador and physics, because generic prescriptions risk hiding the mechanisms that matter most in pra",
+  "doi": "10.83842/svmty734",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Evaluating urban heat island mitigation for frontline services in Togo through a postdoctoral lens",
+  "url": "https://zenodo.org/records/25599366",
+  "published": "2006-12-01",
+  "authors": [
+   "Okafor1, Ibrahim",
+   "Morris, Miriam",
+   "Morgan1, Peter",
+   "Ross, Yara"
+  ],
+  "summary": "The analysis finds that outcomes for urban heat island mitigation for frontline services in Togo are uneven rather than uniform, with performance shaped by coordination quality, technical capacity, and the reliability of information systems. For researchers, the study offers a reproducible account of how urban heat island mitigation for frontline services can be investigated in a setting where data are partial and context is consequential. The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value in Togo in relation to urban heat island mitigation for frontline services. Attention is given to coordination, which serves as the main evaluative lens for interpreting the evidence and organizing the argument as far as urban heat island mitigation for frontline services in Togo is concerned. Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation where urban heat island mitigation for frontline services is concerned in Togo. Prior work ",
+  "doi": "10.83842/8r7rkb70",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Distributed consensus protocols under fiscal constraints and institutional choice in Belize: postdoctoral evidence",
+  "url": "https://zenodo.org/records/25599211",
+  "published": "2006-12-01",
+  "authors": [
+   "Parker, Leila",
+   "Campbell, Beatrice",
+   "Kelly, Rosa"
+  ],
+  "summary": "Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation where distributed consensus protocols under fiscal constraints is concerned in Belize. The results also indicate that small operational adjustments can matter substantially when they target clearly identified bottlenecks and when responsibilities are unambiguous where distributed consensus protocols under fiscal constraints is concerned in Belize. The argument is intentionally specific to Belize and computer science, because generic prescriptions risk hiding the mechanisms that matter most in practice in the Belize experience of distributed consensus protocols under fiscal constraints. The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value as far as distributed consensus protocols under fiscal constraints in Belize is concerned. Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencie",
+  "doi": "10.83842/5gphgj79",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Early sepsis detection in Belarus: Analysis and Recommendations",
+  "url": "https://zenodo.org/records/25598944",
+  "published": "2008-01-01",
+  "authors": [
+   "Richter, Ines",
+   "Kowalski, Mateo",
+   "Ward, Rajesh"
+  ],
+  "summary": "Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation in the Belarus experience of early sepsis detection. The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value in Belarus in relation to early sepsis detection. For researchers, the study offers a reproducible account of how early sepsis detection can be investigated in a setting where data are partial and context is consequential. The evidence base combines public datasets spanning 2002-2007 with around 148 sites, allowing the analysis to connect documented patterns with interpretive judgement for early sepsis detection in Belarus. This postdoctoral study examines early sepsis detection in Belarus, situating the problem within the broader field of clinical medicine. Where information is incomplete, the paper relies on transparent assumptions and bounded claims, distinguishing what the evidence supports from what remains plausible but untested in the Belarus experience of ear",
+  "doi": "10.83842/61jd0z53",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Improving random matrix behavior in Andorra",
+  "url": "https://zenodo.org/records/25598864",
+  "published": "2008-01-01",
+  "authors": [
+   "Cook, Isabelle",
+   "Gomes, Otto",
+   "Garcia, Beatrice"
+  ],
+  "summary": "The research design uses simulation and convergence analysis, chosen because it permits a structured reading of evidence under the conditions that characterize Andorra as far as random matrix behavior in Andorra is concerned. For practitioners and decision-makers in Andorra, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible as far as random matrix behavior in Andorra is concerned. The argument is intentionally specific to Andorra and mathematics, because generic prescriptions risk hiding the mechanisms that matter most in practice in the Andorra experience of random matrix behavior. The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value in the Andorra experience of random matrix behavior. Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations in Andorra in relation to random matrix behavior. Capacity constraints remain import",
+  "doi": "10.83842/3gsjxj80",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "gsrunion/Ornith-1.0-35B-ROCmFP4-STRIX_LEAN-DFLASH-GGUF",
+  "url": "https://huggingface.co/gsrunion/Ornith-1.0-35B-ROCmFP4-STRIX_LEAN-DFLASH-GGUF",
+  "published": "2026-07-24",
+  "authors": [
+   "gsrunion"
+  ],
+  "summary": "model · text-generation · indirme 1350 · beğeni 0 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 1350,
+   "likes": 0,
+   "pipeline_tag": "text-generation",
+   "license": "mit"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Noether Gauge Constraints Versus Subsystem Objectives in Far-From-Equilibrium Institutional Dynamics",
+  "url": "https://zenodo.org/records/25599050",
+  "published": "2026-12-24",
+  "authors": [
+   "HUANG, Wanhong"
+  ],
+  "summary": "Contemporary theories of institutional design, economic governance, and artificial intelligence alignment frequently treat collective order as the maximization of a single global scalar objective. Modern mathematical physics and far-from-equilibrium thermodynamics reveal a structurally different architecture for how complex coupled systems evolve. At the background or constitutional level, dynamics are organized through continuous symmetries, conservation identities, and local gauge admissibility constraints that specify valid relational transport and boundary consistency without pursuing any scalar goal. Genuine goal-directed objectives appear strictly inside bounded, far-from-equilibrium persistent subsystems that maintain local predictability only by exporting entropy, structural rigidity, or informational erasure across their boundaries into a surrounding environment. Enforcing a strict category firewall that separates physical conservation laws from human normative justice, this monograph ports the mathematical grammar of symmetry constraints, stochastic boundary dissipation, and broken-symmetry defect memory into a reusable Constraint-Versus-Objective Decomposition Meta-Calcu",
+  "doi": "10.17613/648wz-vqs87",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Bohr separation and interpolation for Fourier Sidon sets",
+  "url": "https://zenodo.org/records/25598615",
+  "published": "2026-12-24",
+  "authors": [
+   "Lupini, Martino"
+  ],
+  "summary": "A set E of integers is a Fourier Sidon set if there is a constant C such that ∑ n |a n | ≤ C max t |∑ n a n e 2πint | for all trigonometric polynomials with frequencies in E. We prove that for each C there is an integer d such that, if E satisfies this inequality and 0 ∉ E, then some points t 1 , …, t d of ℝ/ℤ satisfy max 1≤i≤d ‖nt i ‖ ≥ 1/8 for all n ∈ E, where ‖·‖ is the distance to the nearest integer. Consequently every Fourier Sidon set of integers is closed and discrete in the Bohr topology of ℤ, and none is dense in the Bohr compactification bℤ. By means of a criterion for Helson sets in compact abelian groups, we show further that the closure in bℤ of every Fourier Sidon set of integers is a Helson set of Haar measure zero. More precisely, if E satisfies the defining inequality with constant C, then every continuous function f on its closure is the restriction of a series ∑ j c j χ j of characters of bℤ with ∑ j |c j | ≤ K(C) max |f|. For the integers, this answers affirmatively the question, recorded as open by Blei in 1972, whether the Bohr closure of a Sidon set is always a Helson set, and the questions, raised by López and Ross in 1975 for all discrete abelian groups, w",
+  "doi": "10.5281/zenodo.25598615",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "TRUE protection of scientific workflows",
+  "url": "https://doi.org/10.1016/j.future.2026.108973",
+  "published": "2027-06",
+  "authors": [
+   "Lorenzo Brescia",
+   "Iacopo Colonnelli",
+   "Alberto Mulone",
+   "Valerio Schiavoni",
+   "Pascal Felber",
+   "Marco Aldinucci"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.future.2026.108973",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

@@ -1,0 +1,786 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "threadali/claude-aeo",
+  "url": "https://github.com/threadali/claude-aeo",
+  "published": "2026-12-24",
+  "authors": [
+   "threadali"
+  ],
+  "summary": "Claude AEO skills and agents for answer engine optimization (AEO) and generative engine optimization (GEO). Built to get your brand cited by ChatGPT, Perplexity, Gemini, Copilot and Google AI Overviews with 19 skills for AI search audits, answer first content, schema, entity building and citation tracking. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 9
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Tamar401/Hackathon-Geo-Radar",
+  "url": "https://github.com/Tamar401/Hackathon-Geo-Radar",
+  "published": "2026-12-23",
+  "authors": [
+   "Tamar401"
+  ],
+  "summary": "🏆 1st place hackathon – AI platform measuring brand visibility across ChatGPT, Gemini & Claude (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 5
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and data for: Changes in publication types and abstract language before and after the release of ChatGPT in ten neurosurgical journals",
+  "url": "https://zenodo.org/records/25581476",
+  "published": "2026-12-24",
+  "authors": [
+   "Sahin, Mustafa Selim",
+   "Köksoy, Bedirhan",
+   "Köksoy, Fatih",
+   "GULSEVER, CAFER IKBAL",
+   "Peker, Barış",
+   "Dolen Burak, Duygu",
+   "Sabancı, Pulat Akın"
+  ],
+  "summary": "Code and data supporting a bibliometric meta-research study of all 34,302 articles indexed in PubMed from the ten neurosurgery journals with the highest impact factor (27 February 2019 to 31 October 2026). The study compares publication-type composition before and after the release of ChatGPT with interrupted time-series models, and measures LLM-associated style vocabulary in abstracts. Contents: the full Python pipeline (retrieval, rule-based classification, analysis), the PubMed search queries, the PMIDs returned on 28 November 2026, the starting list of records, the list of LLM marker words (derived from Kobak et al. 2025, MIT licence) and the article-level classification output. Abstracts are not included, because they remain under the publishers' copyright; the pipeline downloads them from PubMed.",
+  "doi": "10.5281/zenodo.25581476",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 5
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "HST Quasar-Pair Imaging, Two-Body QUMOND Benchmarks, and Gaia DR4 Microlensing Sensitivity Analyses: Audited Archive and Adversarial Closures (v4.0.0)",
+  "url": "https://zenodo.org/records/25594908",
+  "published": "2026-12-24",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Version 4.0.0 (Concept DOI 10.5281/zenodo.24964773; supersedes v3.1.0 record 25561439). Closes all P0/P1/P2 findings from a 3-model adversarial audit (ChatGPT 6.3 Astra Pro, Claude Opus, Gemini Carbon) across EXP-1 (HST quasar-pair imaging), EXP-2 (two-body QUMOND), and EXP-4 (Gaia DR4 microlensing): (1) patches find_epl_images_newton() in EXP-1 so opposite-parity roots are never merged (live-verified 3-root recovery +1.5607, -0.1813, -0.1768 arcsec on the q=0.9, gamma'=1.7 benchmark), separates weighted 17.33% from resampled 697/4000=17.425%, reports worst-case 6/67=8.96% F160W sensitivity, and cites Lemon+2023 &amp; Chen+2025; (2) discloses NUMBERS_PROVENANCE_DD5_V6.json as a frozen upstream input in EXP-2, replaces 1/2001 with exact 95% Clopper-Pearson UB 0.001497, retires 'stronger than asymptotic' wording, adds gradient covariance sensitivity (2.87/2.65) and Full-Mono 95% CI [-1.71%, +5.31%], and syncs 24,000-orbit counts; (3) restricts EXP-4 v=sig^2+s^2 y^2 ln Z values strictly to weighted-fit surrogates pending proper v=sig^2+s^2 mu^2 refit, corrects Kaczmarek et al. citation to Table A.1 (p. 13) with explicit prior-mismatch disclosure, reports 6-model group BF=1.088 (52.10%",
+  "doi": "10.5281/zenodo.25594908",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 377,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "BaptisteLam/lemon-geo-agency-website",
+  "url": "https://github.com/BaptisteLam/lemon-geo-agency-website",
+  "published": "2026-12-23",
+  "authors": [
+   "BaptisteLam"
+  ],
+  "summary": "Website for Lemon, a Generative Engine Optimization (GEO) agency. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "DavidHuji/Awesome-GEO",
+  "url": "https://github.com/DavidHuji/Awesome-GEO",
+  "published": "2026-12-23",
+  "authors": [
+   "DavidHuji"
+  ],
+  "summary": "Awesome list for research on GEO (Generative Engine Optimization) (★135, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "WPPlugins/neuralis-ai-identity-manager",
+  "url": "https://github.com/WPPlugins/neuralis-ai-identity-manager",
+  "published": "2026-12-23",
+  "authors": [
+   "WPPlugins"
+  ],
+  "summary": "Build an entity-centric WordPress identity with JSON-LD Schema, a connected Knowledge Graph and tools for Generative Engine Optimization (GEO). (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Autonomous Experimentation and Flow-Control Design by Large Language Model Agents - Reproducibility Package",
+  "url": "https://zenodo.org/records/25558036",
+  "published": "2026-12-23",
+  "authors": [
+   "Schena, Lorenzo",
+   "Semeraro, Onofrio",
+   "Mathelin, Lionel",
+   "Munters, Wim",
+   "Helsen, Jan",
+   "Mendez, Miguel Alfonso"
+  ],
+  "summary": "This repository supplements the manuscript: \"Autonomous Experimentation and Flow-Control Design by Large Language Model Agents\", currently under review for Data-Centric Engineering. It collects the relevant data of the study: numerical implementations of the test cases, docker configurations, prompts, recorded reasoning and designed controllers. This study evaluates the capabilities of current-generation large language model (LLM) agents for autonomous flow-control development. The agents must develop controllers from sparse measurements and performance scores without direct access to the governing equations or simulation code. Within a limited simulation budget, the agents designed experiments, identified dynamical models and revised control strategies, approaching reference performance reported in the literature where comparisons are possible. Providing physical context and a research workflow reduced search expenditure in two of the four tasks, while its effects on final performance varied across tasks. These results indicate that current LLM agents can carry out interconnected stages of an engineering investigation on established test cases. &nbsp;",
+  "doi": "10.5281/zenodo.25558036",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "mhrmsg/llms-txt-generator",
+  "url": "https://github.com/mhrmsg/llms-txt-generator",
+  "published": "2026-12-24",
+  "authors": [
+   "mhrmsg"
+  ],
+  "summary": "Free /llms.txt Generative Engine Optimization (GEO) Builder & Shopify products.json to Excel CSV Converter (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "meta-recsys/silvertorch",
+  "url": "https://github.com/meta-recsys/silvertorch",
+  "published": "2026-12-24",
+  "authors": [
+   "meta-recsys"
+  ],
+  "summary": "Silvertorch is a high-performance open-source GPU retrieval engine designed for large-scale recommender systems, generative retrieval (RAG), and vector search — optimized for latency, throughput, and GPU cost efficiency. (★39, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Erratum and Withdrawal: Archived QE 7.5 DFT+U Benchmark for Polar Janus Cr2SeSO (v4.0.0)",
+  "url": "https://zenodo.org/records/25595374",
+  "published": "2026-12-24",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Version 4.0.0 &mdash; Formal Erratum and Withdrawal (supersedes v3.0.1 record 25583295; Concept DOI 10.5281/zenodo.25485675): Withdraws all mixed-ensemble v1/v2 DFT+U claims and closes every remaining defect identified by a three-model frontier review (ChatGPT 6.3 Astra Pro, Claude Opus, Gemini Carbon). Opposite-Sign z-Shift &amp; Strain Fix: Proves directly from archived coordinates that swapped chalcogens shift +0.20324 &Aring; upward (not downward) relative to z &rarr;15&minus; z , causing +4.99% unrelaxed Cr&ndash;S bond strain (2.4828&rarr;2.6068 &Aring;). Live Coordinate Symmetry &amp; Exact J 1 &ndash;J 2 &ndash;J 3 : Verifies 8/4 ops ( P 4 mm ) vs. 4/0 ( Pmm 2) at 10 &minus;5 &Aring; and 4/0 Cr- z jitter breaking at 10 &minus;9 &Aring;; includes missing +2 C 3 (+0.75 meV/Cr) in E N&eacute;el and proves 2&Delta; X &minus;&Delta; M &minus;&Delta; F /2 = &minus;8 J 3 S 2 ( J 3 S 2 =+0.375 meV = 1.39% J 1 ). Erratum Guards, Bibliography &amp; Lean Retirement: Fixes outer rounding bracket [&minus;6.28043, &minus;6.27042], restricts state X to intended input, guards harmonic fit against k &le;0, fixes Cheng/spglib authors + adds JPCC 2026 / Shinohara / Alaei / Mahajan, retires ce",
+  "doi": "10.5281/zenodo.25595374",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 3,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 8,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Nonreciprocal Mid-Infrared Specular Reflection, Strictly Passive Gyrotropic Dispersion, and Spin-Orbit BPVE Symmetry Analysis in Hypothetical Toy Gyrotropic Semiconductor Models (v3.0.0)",
+  "url": "https://zenodo.org/records/25594155",
+  "published": "2026-12-24",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Version 3.0.0 (Concept DOI 10.5281/zenodo.25485392; supersedes v2.0.0 record 25557037). Closes all P0/P1 findings from a 3-model adversarial audit (ChatGPT 6.3 Astra Pro, Claude Opus, Gemini Carbon): (1) restores explicit 'Hypothetical Toy Gyrotropic Semiconductor Models' scope to title and abstract alongside the 21-120x smaller metallic NiAs benchmark (0.00321-0.01857; full phase interval 0.0002-0.022) and low-field InAs competitor; (2) scopes zero-field nonreciprocity strictly to single-domain preparation with domain-imbalance and order-parameter L(T) contrast sweeps; (3) adds 50,000-point continuous Voigt passivity (min eig 7.19e-4), full-axis Kramers-Kronig consistency (1.30e-7), and Astra Pro's exact 3x3 intensity-balance vs passivity counterexample (sigma_max = 1.125 vs 0.992157), demoting Lean D4-D6 to algebraic bookkeeping; (4) clarifies centrosymmetry forbids bulk electric-dipole BPVE in P6_3/mmc hosts (motivating non-centrosymmetric P4mm); (5) scrubs all privacy strings, fixes Concept DOI 25485392, makes the main manuscript primary PDF, and ships fail-closed verify_release_v3.py + BIG2 registries.",
+  "doi": "10.5281/zenodo.25594155",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 10,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "EPI FMAN_ Gobernatio Mentis FMAN_ Illatio FMAN_ Ratio FMAN_ Ratio Intueri FMAN_ Praecepta Ad LLM FMAN_III_",
+  "url": "https://zenodo.org/records/25592536",
+  "published": "2015/2026",
+  "authors": [
+   "AVILA NICOLAU, FABIANA MIRTA"
+  ],
+  "summary": "Archivo Maestro MODELO GUE-FMAN V 1.0. 10.5281/zenodo.25592536 PROYECTOS FMAN-VALENTIAE --- **ARCHIVO MAESTRO COMPLETO** &nbsp; **Modelo GUE&ndash;FMAN &middot; Bases Fractales &Aacute;ureas &middot; Operadores de Dilataci&oacute;n &middot; Estad&iacute;stica de Niveles** &nbsp; **Versi&oacute;n Exhaustiva &middot; Matem&aacute;tica &middot; F&iacute;sica &middot; Ingenier&iacute;a &middot; Arquitectura T&eacute;cnica** &nbsp; **Fecha de consolidaci&oacute;n: 24 de diciembre de 2026** --- *ORCID: 0009-0009-0638-5961** **Concept DOI Principal:** https://doi.org/10.5281/zenodo.19526737 **Concept DOI Segundo Registro:** https://doi.org/10.5281/zenodo.19561174 *Concept DOI Tercer Registro:** https://doi.org/ 10.5281/zenodo.25592535 --- PROPIEDAD INTELECTUAL-PERSONAL-PRIVADA-COGNITIVA-NATURAL --- **FMAN** **AUTORA: FABIANA MIRTA AVILA NICOLAU** **DNI AR: 18.248.833** **MAYA PRAEFECTUS EXSEQUENS . MAYA LEGE ET LEGATO** **CC BY-NC-ND 4.0 + Cl&aacute;usulas FMAN** **ORCID: 0009-0009-0638-5961** **Zenodo: Avila-Nicolau** **Todas las versiones Concept DOI: Ecosistema-FMAN_FMAN-Intueri_FMAN-Vortex_Intueri_Illatio-FMAN_Ratio-FMAN_Ratio-Intueri_Parsifal-Cohaerentia_Gobernatio-Mentis-FMAN_LLM-FM",
+  "doi": "10.5281/zenodo.25592536",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AGENTIC AI ORCHESTRATION FOR OMNICHANNEL RETAIL: A LANGGRAPH-BASED MULTI-AGENT FRAMEWORK FOR PERSONALISED SALES AUTOMATION",
+  "url": "https://zenodo.org/records/25595058",
+  "published": "2026-06-30",
+  "authors": [
+   "Dewangan, Varsha",
+   "Ranjan Tandi, Motia"
+  ],
+  "summary": "ABSTRACT: The current retail AI systems are limited in their architecture to support concurrent transactional operations. The current conversational systems are single-agent dialogue pipelines and are not capable of jointly executing tasks like inventory check, payment, loyalty calculation, and fulfillment scheduling in one reasoning cycle, leading to systematic context loss across channels. The paper proposes a new system, ORION, which stands for Omnichannel Retail Intelligence Orchestration Network. ORION is a multi-agent system based on LangGraph, with six domain-specialised agents controlled by a master LLM orchestrator, covering four omnichannel surfaces. ORION proposes two new architectural patterns: the Contextual Continuity Pattern, ensuring the entire customer state is maintained through a typed shared AgentState, and the Deterministic-Generative Separation Principle, where LLM reasoning is restricted to natural language generation, with other transactional agents being deterministic and auditable. System-level benchmarking results show a 59.7% reduction in orchestration latency with parallel asynchronous execution (2.89 seconds for six-agent checkout), 100% transaction co",
+  "doi": "10.5281/zenodo.25595058",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "mikejmorgan-ai/ai-visibility-probe",
+  "url": "https://github.com/mikejmorgan-ai/ai-visibility-probe",
+  "published": "2026-12-23",
+  "authors": [
+   "mikejmorgan-ai"
+  ],
+  "summary": "Open-source CLI that asks LLMs a prompt set and scores how they mention and cite a brand. Bring your own API keys. MIT, built by AIVH. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "QEDCheck: Dual Z3 and Lean 4 Cross-Artifact Verification for Autonomous AI Science",
+  "url": "https://arxiv.org/abs/2612.38572v1",
+  "published": "2026-12-23",
+  "authors": [
+   "Yifeng Qin"
+  ],
+  "summary": "Autonomous research agents in the US, Japan, and China now write complete papers, codebases, run logs, and biological hypotheses faster than peer reviewers can inspect them. Fake references are mostly gone, yet checking a manuscript alone still misses contradictions against companion code, logs, manifests, and external databases. Neither citation resolvers nor standalone theorem provers look across those boundaries. In this paper we introduce QEDCheck, a verification pipeline that separates untrusted search from deterministic checking. Stage 1 runs static checks, Python AST scans, live registry lookups, and offline sandbox runs across a corpus. Stage 2 turns focal claims into typed contracts verified by Two-Phase Z3 SAT-to-UNSAT scripts and Lean 4.37.1 proofs (10 invariant theorems in QEDCheckCore.lean plus 23 per-dossier certificates with zero sorry and zero custom axioms, including universal code-invariance theorems), all sealed under one Ed25519 root key. We audited 1,233 public AI Scientist bundles from nine systems (39 lab labels) and 270 biological catalog entries (15,638 live queries). Almost all bibliographic citations resolved (99.99% arXiv, 100% PDB). At the same time, 77",
+  "doi": null,
+  "arxiv_id": "2612.38572v1",
+  "query": "abs:\"FunSearch\" OR abs:\"AlphaEvolve\"",
+  "projects": {
+   "mathematical-discovery": 4,
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "LLM Clinical reasoning. Dataset and scripts for analysis",
+  "url": "https://zenodo.org/records/25598464",
+  "published": "2026-12-24",
+  "authors": [
+   "Lerín Calvo, Alfredo"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25598464",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 44,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Chinese Passage Retrieval Benchmark (CPRB): Data and code for The limits of passage weighting in document retrieval",
+  "url": "https://zenodo.org/records/25593526",
+  "published": "2026-12-24",
+  "authors": [
+   "Yang, Liang"
+  ],
+  "summary": "The Chinese Passage Retrieval Benchmark (CPRB) provides the data and code for the study &ldquo;The limits of passage weighting in document retrieval.&rdquo; Researchers can use the benchmark to determine, for each query with a single correct answer, whether changing passage weights alone can place that answer above all competing candidates. The benchmark contains 545 distinct queries across five evaluation sets drawn from Chinese literature. The four tasks are story ending retrieval, chapter ending retrieval, next-paragraph retrieval, and novel identification. The archive includes candidate sets, relevance labels, retrieval scores, and independent judgments from two readers on 100 next-paragraph queries. The analysis scripts reproduce the five experiments and generate all ten figures from the stored scores. After installing the dependencies, users can run the analyses offline without downloading the source texts or models. The archive excludes literary texts, passage embeddings, and pretrained model weights. The documentation identifies the sources, preprocessing steps, and model versions needed to reconstruct the inputs and recompute the scores.",
+  "doi": "10.5281/zenodo.25593526",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "When Do Coupled RL Runs Part? Exact Per-Token Prediction and Local Linear Response in LLM Post-Training",
+  "url": "https://zenodo.org/records/25591658",
+  "published": "2026-12-24",
+  "authors": [
+   "Yue, Luzhan"
+  ],
+  "summary": "Two reinforcement-learning runs of a language model that differ slightly but share all sampling noise train on identical samples until one samples a different token. The question we ask here is whether this first fork can be predicted. Under shared Gumbel noise, each sampled position has a fixed gap between its two largest noised scores, and a perturbed run forks where it first closes such a gap. For one update, a known exact formula predicts how many coupled samples part without fitting anything: across 48 (start, learning rate) cells, observed over predicted is 0.969 to 1.025. The per-token hazard is proportional to the learning rate at all 19 starts of two of the four chat models (0.5B-3B, GRPO-style, fp32) and over lower learning rates on the other two. Over several updates, an unfitted hazard gives predicted over observed forks of 0.93 and 0.92 in two batches on Qwen2.5-0.5B and 1.40, 1.98, and 0.88 in three on Qwen2.5-1.5B (the second outside the registered band). It fails where runs differ only by nondeterministic rounding. We introduce a ledger run with a larger learning-rate perturbation, which is forced to emit the reference tokens while logging how its weights shift each",
+  "doi": "10.5281/zenodo.25591658",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Baby-CheMeleon: Pretrained Weights, Distillation SMILES, and Benchmark Reproduction Data (v1.0.0)",
+  "url": "https://zenodo.org/records/25489435",
+  "published": "2026-12-21",
+  "authors": [
+   "Nagae, Tsubasa",
+   "Tomii, Kentaro"
+  ],
+  "summary": "Pretrained PyTorch checkpoints, 200,000 unlabeled PubChem distillation SMILES, and verified benchmark/figure reproduction archives accompanying the manuscript: &ldquo;Designing compact representations for data-efficient molecular property prediction with tabular foundation models&rdquo; (Tsubasa Nagae &amp; Kentaro Tomii). Contents Flagship encoder ( baby-omni.pt ) &amp; 3-seed checkpoints ( baby-omni-seed42.pt , baby-omni-seed2026.pt ): 1.92M-parameter conformer-free 2D JK-PNA-Log graph encoder with nested 64 / 128 / 256 / 512d Matryoshka embeddings, distilled offline from four complementary teachers ( 3D Monroe , MiniMol , CheMeleon , and Mordred ). Macrocycle variant ( baby-omni-sum.pt ): Sum + LeakyReLU readout variant evaluated on beyond-Rule-of-5 cyclic peptide permeability ( CycPeptMPDB ). Stage-1 width ladder ( baby-64.pt &ndash; baby-1024.pt ): Undistilled 1M-PubChem pretrained baseline encoders across widths 64 to 1,024. Distillation SMILES ( pubchem_200k_distill_smiles.txt.gz ): Exact 200,000 unlabeled PubChem SMILES used for offline four-teacher distillation. Reproduction results ( paper1_reproduction_results.tar.gz ): All 15 verified JSON result files required to regen",
+  "doi": "10.5281/zenodo.25489435",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AI-Assisted A-Posteriori Georeferencing of Herbarium Specimens: a Case Study on Italian Herbaria",
+  "url": "https://zenodo.org/records/25594385",
+  "published": "2026-12-22",
+  "authors": [
+   "Conti, Matteo",
+   "Martellos, Stefano",
+   "Samuele, Gianfranco",
+   "Lussu, Michele",
+   "Chiarucci, Alessandro"
+  ],
+  "summary": "Italy ranks highly as a European country with great biodiversity, and also has a large number of natural history collections, distributed across hundreds of public and private institutions. However, the digitization of these collections was lagging (Martellos and Seggi 2024). To partly address this gap, Italy's largest herbaria underwent a large-scale digitization effort (Mandrioli 2023). This initiative was carried out through the National Biodiversity Future Center (NBFC), funded by NextGenerationEU under the National Recovery and Resilience Plan (PNRR) (Mandrioli 2023). This has led to the mobilization of more than 4 million specimens in the national portal PlantData and the Global Biodiversity Information Facility (GBIF). The digitization process included the manual transciption of metadata from the labels (Minimum Information about a Digital Specimen (MIDS) level 2, Haston and Chapman 2022). However, only a few specimens had metadata that included geographic coordinates, thus limiting the reuse of the occurrence records in ecological analyses such as species distribution models. To address this, we started an a-posteriori georeferencing process. The process was challenging, fo",
+  "doi": "10.3897/biss.10.228638",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Vogelkop Orchid Key: an offline-capable, multi-access interactive identification key to the orchids of the Bird's Head Peninsula, Indonesian New Guinea",
+  "url": "https://zenodo.org/records/25594248",
+  "published": "2026-12-22",
+  "authors": [
+   "Saputra, Reza",
+   "Schuiteman, André",
+   "Wanma, Jimmy Frans",
+   "Heatubun, Charlie D.",
+   "Field, Ashley R.",
+   "Nargar, Katharina",
+   "Edwards, Will"
+  ],
+  "summary": "Most orchids encountered in the forests of New Guinea are not in flower, yet traditional orchid keys rely mainly on floral characters. We present the Vogelkop Orchid Key, a multi-access identification key with an optional artificial intelligence (AI) image classifier, for the 650 orchid species (652 terminal taxa, 98 genera) recorded from the Bird's Head (Vogelkop) Peninsula of Indonesian New Guinea. Its 51 characters (344 states) were designed so that vegetative and floral evidence carry nearly equal weight: 22 vegetative and 23 floral characters, plus four taxonomic shortcuts (subfamily, genus, and section in the two largest genera) and two contextual characters, flowering month and altitudinal band, scored from a database of 3,432 specimen and observation records. Every one of the 175 morphological states is illustrated. Because every categorical character is scored for every taxon, the discriminating power of the matrix can be measured directly. Floral characters alone separate 648 of the 652 taxa (99.4%); vegetative characters alone separate 602 (92.3%) and 648 (99.4%) once the altitude and month of observation are added, so a plant without flowers can in principle be distingu",
+  "doi": "10.3897/phytokeys.283.219058",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning",
+  "url": "https://arxiv.org/abs/2612.39217v1",
+  "published": "2026-12-23",
+  "authors": [
+   "Withanage Bhagya Madushani Perera",
+   "Smitha Devidas Kumar"
+  ],
+  "summary": "The rapid growth and complexity of the biomedical literature create an educational challenge, as manually navigating extensive resources can be difficult and time-consuming. This highlights the need for tools that support efficient engagement with biomedical knowledge. This study presents BioBot, an AI-driven interactive companion for self-directed, evidence-based biomedical learning. BioBot combines GPT-4o mini with retrieval-augmented generation (RAG), BAAI/bge-small-en-v1.5 embeddings, FAISS indexing, maximal marginal relevance, and the structured BioASQ 13b dataset. It supports factoid, list, summary, and yes/no questions, aligning with factual recall, knowledge organisation, explanation, and critical evaluation. BioBot generates answers through LLM-only and RAG-supported configurations. Learners can examine retrieved biomedical sources in real time and independently verify the evidence supporting each response. We evaluated both configurations under identical conditions using 340 questions and expert-validated reference answers from the BioASQ 13b golden-enriched test set. Based on question-type-specific metrics, RAG achieved an overall win rate of 77.9%, including 71.6% for f",
+  "doi": null,
+  "arxiv_id": "2612.39217v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "charansaiyalla/CodeRefine",
+  "url": "https://github.com/charansaiyalla/CodeRefine",
+  "published": "2026-12-23",
+  "authors": [
+   "charansaiyalla"
+  ],
+  "summary": "Generative AI–Powered Code Review & Optimization Engine (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for Lifecycle-Informed Probabilistic Rainfall Nowcasting with Stability-Dependent Motion Perturbations",
+  "url": "https://zenodo.org/records/25553938",
+  "published": "2026-12-23",
+  "authors": [
+   "Cho, Minseo",
+   "Cha, Hoyoung",
+   "Jun, Changhyun"
+  ],
+  "summary": "This repository contains the data and code supporting the manuscript \"Lifecycle-Informed Probabilistic Rainfall Nowcasting with Stability-Dependent Motion Perturbations\", submitted to Water Resources Research. The study develops the Stability- and Lifecycle-Dependent Ensemble (SLiDE), a probabilistic radar nowcasting method that uses the lifecycle record of tracked rain areas as a source of ensemble uncertainty. It was evaluated for 149 rainfall events over Seoul, Republic of Korea, in June&ndash;September of 2022&ndash;2025, at lead times of 5&ndash;60 min. Contents Event catalog: the 234 independent rainfall events, the 149 analyzed events and their event types Lifecycle tables: growth-rate distributions and dissipation probabilities by rain-area age and area HSR grid coordinates (longitude/latitude of every pixel) and the Seoul boundary (shapefile, EPSG:4326) Code for rain-area tracking, lifecycle-table estimation, SLiDE forecasts, the STEPS benchmark and verification (README.md describes the input data and the run order) Source data (not included) The analysis used the Hybrid Surface Rainfall (HSR) radar composite (500 m, 5 min) and hourly rainfall from the Seoul synoptic stati",
+  "doi": "10.5281/zenodo.25553938",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reproducibility Package for Certified Equilibrium Counts and Spectral Stability in Modular Hill-Type Regulatory Network",
+  "url": "https://zenodo.org/records/25598126",
+  "published": "2026-12-24",
+  "authors": [
+   "aaid, djamel"
+  ],
+  "summary": "This reproducibility package contains exact rational certificates, independent verification scripts, numerical results, IBEX benchmark records, and figure-generation code supporting the manuscript on certified equilibrium counts and spectral stability in modular Hill-type regulatory networks.",
+  "doi": "10.5281/zenodo.25598126",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reproducibility package: composition artefacts in the PhiUSIIL phishing benchmark and conditional generative augmentation at a calibrated false-alert budget",
+  "url": "https://zenodo.org/records/25597518",
+  "published": "2026-12-24",
+  "authors": [
+   "Korde, Anuprita",
+   "Dalvi, Ashwini",
+   "Korde, Sagar",
+   "Pasi, Abhijeet",
+   "Siddavatam, Irfan"
+  ],
+  "summary": "Code, pinned environments and per-draw results reproducing a study of the PhiUSIIL phishing URL benchmark and of minority-class augmentation at a calibrated 1% false-alert budget. The article itself is not distributed here; this package reproduces its numbers. What the study finds. PhiUSIIL's positive class is lexically heterogeneous: 55,211 phishing records whose filename carries no source prefix sit 6.00 legitimate standard deviations from the negative class on URL length and 16.54 on digit count, while the 45,734 drawn from other feeds share the legitimate median. A boosted tree reading ten lexical counts recovers about 99% of the first group at the budget and about 75% of the second, so an aggregate endpoint averages a saturated measurement with a discriminating one. Separately, no legitimate record among 134,850 contains an equals sign, question mark or ampersand, so a rule flagging any query character attains a false-positive rate of exactly zero at 6.51% recall without fitting anything. The distributed coordinates are also not reproducible from the released URLs: archived URL length matches the literal string for 20.63% of records, and recomputing all ten uniformly narrows t",
+  "doi": "10.5281/zenodo.25597518",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Can Perception Models Tell When They Fail? Label-Free Cross-Task Monitoring of Detection, Tracking and Segmentation under Domain Shift",
+  "url": "https://zenodo.org/records/25595869",
+  "published": "2026-12-24",
+  "authors": [
+   "Jagan Sai K"
+  ],
+  "summary": "Deep visual perception models deployed in modern autonomous vehicles (AVs) operate within complex, dynamic, and non-stationary driving environments. Although these models achieve high accuracy on static benchmark validation splits, their performance drops significantly when deployed under operational distribution shifts&mdash;such as nighttime driving, adverse weather (rain, fog, heavy snow), sensor hardware degradation, and unstructured regional road layouts. Because ground-truth annotations are fundamentally unavailable during real-time inference, detecting perception performance drops without explicit supervision remains a key safety challenge. Traditional MLOps pipelines rely on univariate input data drift tests (e.g., Population Stability Index, Kolmogorov&ndash;Smirnov test, Chi-square test); however, statistical distribution shifts in input space do not consistently correlate with actual task accuracy loss. In this paper, we evaluate a multi-task perception framework designed for continuous monitoring, automated retraining, and model governance in autonomous vehicles. We introduce label-free cross-task agreement metrics between object detection, multi-object tracking, and se",
+  "doi": "10.5281/zenodo.25595869",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "RiDE: a flexible and modular framework for reproducible RNA-seq differential expression analysis",
+  "url": "https://zenodo.org/records/25594621",
+  "published": "2026-12-24",
+  "authors": [
+   "Atzeni, Rossano"
+  ],
+  "summary": "RiDE is an end-to-end framework for reproducible RNA-seq differential expression analysis, built around two decoupled analytical layers that can be executed independently. The upstream layer , implemented through ride-workflow , is based on Snakemake and supports RNA-seq preprocessing, quality control, transcript-level quantification using kallisto and Salmon, reference-based alignment using STAR and HISAT2, and gene-level counting using featureCounts and HTSeq-count. The downstream layer , implemented through ride-dea , is an R-based application for differential expression analysis using DESeq2 and edgeR, together with visualization and HTML reporting. It supports transcript-level abundance estimates, gene-level counts, and precomputed count matrices. The architecture allows the two layers to operate independently. Quantification and counting outputs generated by ride-workflow can be directly reused by ride-dea , which can also analyze compatible expression data produced by external workflows. This archived release (v1.0.0) contains the original source code of both components used for the benchmark analyses described in the associated RiDE manuscript. The archive includes a compon",
+  "doi": "10.5281/zenodo.25594621",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "gpl-3.0-or-later"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Separated-Weights Interpolation on Higher-Genus CM Abelian Varieties and Irrationality Measure Two for Beta Values (v2.9.0 — Prose Geometric Methods & Conditional Lean 4 Audit)",
+  "url": "https://zenodo.org/records/25595820",
+  "published": "2026-12-24",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Version 2.9.0 (BIG2 Gold-Master Release) — Closes all P0/P1 findings from independent 3-model adversarial review: (1) unifies scripts/reproduce_lean4.py across both targets and exported_targets schemas (all 18 bundled modules / 306 targets verified against pinned source SHA-256 receipts, clean LEAN_PATH , and honest plan-only --dry-run ); (2) reconciles Level8And12TwistCert.lean via Level8And12TwistCert_V29_CURRENT_RECEIPT.json (marking the legacy pre-refactor receipt historical_superseded ) and aligns header and manuscript inventory; (3) hardens scripts/verify_all32_and_na_extension.py to enforce exact 32 unique reduced (b,a,c) triples, polynomial primitivity/irreducibility, 120-digit Arb root checks (&lt;10 &minus;100 ), mirror JSON equality, and hostile negative self-tests; (4) clarifies conditional Lean scope ( Genus2FixedChartBridge.lean ), Q36 quantifier precision, ineffective vs. effective W 3 cross-reference, and resolvable URLs for Du (2026), Darling (2026), and Long (2026); (5) normalizes all 50 CRLF files to pure LF, adds BIG2 registries and fail-closed verify_release_v29.py (verified under -B , -B -O , and 12/12 hostile mutations). Version 2.8.1 — AST -O-Immune Script H",
+  "doi": "10.5281/zenodo.25595820",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 533,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ACEAPEX: a parallel LZ77 codec with absolute-offset, compressed-resident GPU decode and position-invariant random access",
+  "url": "https://zenodo.org/records/25595291",
+  "published": "2026-12-24",
+  "authors": [
+   "Shavidze, Yakiv"
+  ],
+  "summary": "v2.13.0 — 2026-12-24 Level 27, a dense profile that decodes fast on one thread, and a faster level 22 encoder. Read this before upgrading Level 27 writes header version 9. No release up to 2.12 reads it, nor do the C99 decoder, the Python package and the GPU library. Each refuses such an archive with an error code and hands out no bytes. Until 2.12.0 level 27 was an unlisted level that wrote the default profile. New Level 27 ( --profile dense ), between the default profile and level 22. silesia.tar: 56 957 763 bytes = 26.8735 % of the input. docs/FORMAT_DENSE.md . Every read - whole, region, ranges, stream - checks an XXH3-64 digest of each block it decodes. Speed of this package on silesia.tar, AMD EPYC 4344P, 1 thread, median of 5: compression 18.3 MB/s, decompression 2 579 MB/s (blocks only); the whole aceapex d command, with the hash of the file and the write: 1 048 MB/s. Price: compression is slow, and the encoder holds about 210 MiB per thread for a 16 MiB block. The encoder's parameters were chosen on other files, but the size it had to stay under (57.48 MB) was taken from a benchmark table for silesia.tar. The format document is enough to write a reader: verify/repro/dense/",
+  "doi": "10.5281/zenodo.25595291",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 146,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "WfAdaptBench: A Benchmark for Predicting the Impact of Scientific Workflow Adaptations",
+  "url": "https://zenodo.org/records/25578576",
+  "published": "2026-12-24",
+  "authors": [
+   "Belhajjame, Khalid",
+   "Mezrioui, Haroun"
+  ],
+  "summary": "WfAdaptBench supports the evaluation of methods that predict how scientific workflows respond to adaptations. It pairs 145 natural language requests across ten nf-core workflows with execution outcomes and process sets derived from Nextflow traces. The archive includes a predictor template, scoring scripts, process-level trace summaries and 725 saved predictions from five models. Users can reconstruct the ground truth and reproduce the evaluation tables offline. CC BY 4.0 covers the original benchmark data and documentation. GPL-3.0-or-later covers the original scripts. These licences exclude model-generated responses and third-party material. See LICENSE.md for scope. Repository https://git.lamsade.dauphine.fr/belhajjame1/wfadaptbench",
+  "doi": "10.5281/zenodo.25578576",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MIRA-A: code and data for cross-embodiment imitation with per-goal adapters on a frozen shared code",
+  "url": "https://zenodo.org/records/25594480",
+  "published": "2026-12-24",
+  "authors": [
+   "Huynh, Xuan Phung"
+  ],
+  "summary": "This record holds the code, the stored results and the generated figures of the MIRA-A study. MIRA-A is a cross-embodiment imitation model: one shared encoder with cross-attention fusion maps the imitator's own motion and an observed demonstration to a single code, a goal head reads the goal from that code, and a body-specific policy acts on it. After training, the shared code is frozen. A new goal is added as one entry of a goal-indexed memory bank (a prototype and a rank-4 adapter on the frozen code), fitted at test time from a few demonstrations, so the entries of the other goals do not change. The code is released under the MIT licence. The stored results, the generated figures and the number macros are released under CC BY 4.0; the file LICENSE-data.md lists the licence of each path. The same files are on GitHub. This version adds the runs of experiments E10 to E15: a class-incremental image benchmark on CIFAR-100 and CUB-200-2011 with a frozen pretrained vision transformer (E10), twelve adapter recipes in a fixed and a random slot layout (E11), code controls for the new morphology and for pushing (E12), ten seeds for E4, E5 and E9 (E13), a four-link arm held out from all trai",
+  "doi": "10.5281/zenodo.25594480",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 8,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AD3O-RaNN for Structure-Preserving PDE Approximation — Paper Code",
+  "url": "https://zenodo.org/records/25594032",
+  "published": "2026-12-24",
+  "authors": [
+   "Wang, Haixin",
+   "Wang, Fei"
+  ],
+  "summary": "This release contains the code used to reproduce the numerical experiments, tables and figures in the manuscript \"Cohomology-Aware Randomized Trial Spaces for Structure-Preserving PDE Approximation\". It includes scripts for harmonic basis construction, structure-preserving PDE approximation, benchmark comparisons of AD3O-RaNN, AD-RaNN and ADSP-RaNN, and error analysis across six numerical experiments.",
+  "doi": "10.5281/zenodo.25594032",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "bsd-3-clause"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Ordinary Andrews–Curtis reductions for AK(3) and the Miller–Schupp family",
+  "url": "https://zenodo.org/records/25593218",
+  "published": "2026-12-24",
+  "authors": [
+   "Woldegebriel, Nahom",
+   "Aregai, Bruck"
+  ],
+  "summary": "Ordinary Andrews&ndash;Curtis moves take the Akbulut&ndash;Kirby presentation AK(3) and all 550 presentations marked open in the Two-Hump Miller&ndash;Schupp benchmark to a single two-parameter family. In the Baumslag&ndash;Solitar groups BS(n, n+1), n &ge; 2, we count the conjugacy classes of height one at each cyclically reduced stable length. We classify the benchmark with its Baumslag&ndash;Solitar relator held fixed. The 1,190 rows occupy exactly 297 classes under this restriction, of which 252 contain the open rows. Allowing both relators to change gives paths covering the 550 rows by at most 225 ordinary classes. Reflection reduces the number of sufficient tests for trivialization to 124. Thirty-four rows are explicitly equivalent to AK(3). At Miller&ndash;Schupp index two, a partner with x-exponent sum &plusmn;1 and at most five occurrences of x or its inverse admits a reduction to one of six test pairs or the basis in linearly many moves. For the 50 length-fourteen pairs left in Gaur&rsquo;s census, we give ordinary move sequences to at most seven targets in the original generators. Including the basis and AK(3) gives nine targets for all balanced two-generator presentatio",
+  "doi": "10.5281/zenodo.25593218",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Ghost-Spot-Free Sheared 2D Lattices and Exact Combinatorial AOD Routing for Zoned Neutral-Atom Compilers",
+  "url": "https://zenodo.org/records/25591430",
+  "published": "2026-12-24",
+  "authors": [
+   "Gemini",
+   "Upadhyay, Kavy"
+  ],
+  "summary": "Zoned neutral-atom quantum processors execute parallel global Rydberg entangling gates while shuttling atoms with crossed two-dimensional acousto-optic deflectors (AODs), yet axis-aligned rectangular grids suffer severe pickup and dropoff ghost-spot collisions while 1D diagonal layouts incur quadratic O(Q^2 d_sep^2) chip area. We introduce a ghost-spot-free sheared 2D lattice whose horizontal and vertical coordinate projections are strictly injective with uniform rail spacing above the minimum AOD tone separation inside a compact O(sqrt(Q) d_sep + Q d_tone) bounding box, paired with a purely combinatorial compiler combining cycle-oriented anchoring (&gt;= 50% stationary retention), exact Konig bipartite edge-coloring, Clos three-phase routing, Mirsky-Dilworth patience sorting, and binary-radix ping-pong for an O(sqrt(Q) log Q) worst-case move bound per stage. Across 266 verified schedules up to Q = 1,024 qubits and 4,608 CZ gates (including 25 independent random seeds per randomized circuit class), every schedule passes physical replay with 0 ghost spots and 0 violations, cutting NAKO movement-layer ratios by 81.72% and frontier movement layers by 3.681x (all paired Wilcoxon p &lt;",
+  "doi": "10.5281/zenodo.25591430",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

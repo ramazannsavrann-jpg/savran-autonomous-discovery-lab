@@ -1,0 +1,40 @@
+id: P-ai-saasavran-20261224-37
+project: ai-saasavran
+status: proposed
+evidence_class: E
+created: '2026-12-24'
+source:
+  title: 'AGENTIC AI ORCHESTRATION FOR OMNICHANNEL RETAIL: A LANGGRAPH-BASED MULTI-AGENT FRAMEWORK FOR PERSONALISED
+    SALES AUTOMATION'
+  url: https://zenodo.org/records/25595058
+  reliability: open-dataset
+  published: '2026-06-30'
+  cited_by_count: 0
+claim:
+  text: ditable. System-level benchmarking results show a 59.7% reduction in orchestration latency with parallel
+  value: 59.7
+  unit: '%'
+  metric: speed
+opportunity_score: 6.0
+score_parts:
+  relevance: 2
+  claims: 2
+  complexity: 0
+  novelty: 0
+  reproducible: 2
+  impact: 0.0
+question: Kaynaktaki iddia (59.7 % (speed)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine
+  uyarlanabilir mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 59.7 % (speed) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile
+  ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: 'python -m lab hypothesis new ai-saasavran "AGENTIC AI ORCHESTRATION FOR OMNICHANNEL RETAIL: A LANGGRAPH"
+  --source https://zenodo.org/records/25595058'

@@ -1,0 +1,619 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "DarkSorrow/llamarn",
+  "url": "https://github.com/DarkSorrow/llamarn",
+  "published": "2026-12-24",
+  "authors": [
+   "DarkSorrow"
+  ],
+  "summary": "   React Native library for on-device LLM inference using llama.cpp. Part of Novastera CRM/ERP platform ecosystem. (★7, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "RishikeshKarkhanis/EdgeVoice",
+  "url": "https://github.com/RishikeshKarkhanis/EdgeVoice",
+  "published": "2026-12-24",
+  "authors": [
+   "RishikeshKarkhanis"
+  ],
+  "summary": "EdgeVoice is a multilingual, privacy-first, offline AI voice assistant that combines on-device speech recognition, local LLM inference, and native desktop automation to execute natural language commands without relying on cloud services. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Dyson threefold way (Sine_1, Sine_2, Sine_4) and gauge quantum chaos for fixed-degree sparse gauge random N-lifts",
+  "url": "https://zenodo.org/records/25597985",
+  "published": "2026-12-24",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "Let H = (V_H, E_H) be a fixed finite connected simple base graph with minimum degree δ(H) ≥ 3 (regular or non-regular, bipartite or non-bipartite). For each Dyson symmetry class β ∈ {1, 2, 4} with compact gauge group G_1 = {1}, G_2 = U(1), and G_4 = Sp(1) ≅ SU(2), let G ~ G_N^{G_β}(H) be a uniform random N-lift of H equipped with i.i.d. Haar-G_β edge connections and Hermitian gauge adjacency operator A_G. Conditional on three unrefereed 2026 preprints (Huang–Xu, He–Huang–Wang, and Bourgade–Huang) together with our gauge-covariant adaptation of the Huang–Xu probability-transfer local-law scheme for β ∈ {2, 4}, we prove a unified suite of bulk eigenvector and eigenvalue universality theorems across β ∈ {1, 2, 4} in the regular bulk spectrum S of the universal cover H̃: gauge-covariant local laws and delocalization for β ∈ {2, 4}, quantitative F_β Fiber-QUE, energy-unrestricted magnetic charge-current and SU(2) spin-current QUE, F_β Fiber-ETH, individual-eigenvector arbitrary-radius W_2 F_β-Gaussian wave limits, and bulk Sine_1, Sine_2, and Sine_4 eigenvalue universality.",
+  "doi": "10.5281/zenodo.25597985",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "How to factor 2048 bit RSA integers with less than a million noisy qubits",
+  "url": "https://doi.org/10.48550/arxiv.2505.15917",
+  "published": "2025-05-21",
+  "authors": [
+   "Craig Gidney"
+  ],
+  "summary": "Planning the transition to quantum-safe cryptosystems requires understanding the cost of quantum attacks on vulnerable cryptosystems. In Gidney+Ekerå 2019, I co-published an estimate stating that 2048 bit RSA integers could be factored in eight hours by a quantum computer with 20 million noisy qubits. In this paper, I substantially reduce the number of qubits required. I estimate that a 2048 bit RSA integer could be factored in less than a week by a quantum computer with less than a million noisy qubits. I make the same assumptions as in 2019: a square grid of qubits with nearest neighbor connections, a uniform gate error rate of $0.1\\%$, a surface code cycle time of 1 microsecond, and a control system reaction time of $10$ microseconds. The qubit count reduction comes mainly from using approximate residue arithmetic (Chevignard+Fouque+Schrottenloher 2024), from storing idle logical qubits with yoked surface codes (Gidney+Newman+Brooks+Jones 2023), and from allocating less space to magic state distillation by using magic state cultivation (Gidney+Shutty+Jones 2024). The longer runtime is mainly due to performing more Toffoli gates and using fewer magic state factories compared to G",
+  "doi": "10.48550/arxiv.2505.15917",
+  "arxiv_id": null,
+  "query": "quantum computing error correction",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "cited_by_count": 571,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2505.15917",
+   "openalex_id": "https://openalex.org/W4416445983"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Non-exchangeable fiber quantum unique ergodicity, fiber eigenstate thermalization, individual-eigenvector Gaussian waves, and bulk Sine_1 universality for random N-lifts of general base graphs",
+  "url": "https://zenodo.org/records/25598501",
+  "published": "2026-12-24",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "Let H = (V_H, E_H) be a fixed finite connected simple base graph with minimum degree δ(H) ≥ 3, and let G ~ G_N(H) be a uniform random N-lift of H with adjacency matrix A_G. The ensemble symmetry group S_N^{|V_H|} preserves every fiber V_x = {x} × {1, ..., N} individually, so fiber masses and lifted-edge inner products are ensemble invariants. Conditional on three 2026 preprints (Huang–Xu, He–Huang–Wang, and Bourgade–Huang), we prove four results in the regular bulk spectrum S of the universal cover H̃: quantitative non-uniform Fiber Quantum Unique Ergodicity for all new bulk eigenvectors (0 ∉ I if H is bipartite), quantitative Fiber Eigenstate Thermalization away from an explicit algebraic resonance locus E_H^{ETH}, quantitative mixed fourth moments and individual-eigenvector W_2 Gaussian-wave limits on finite balls of H̃, and bulk Sine_1 universality for the new (and, away from spec(A_H), full) eigenvalue point process.",
+  "doi": "10.5281/zenodo.25598501",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Entanglement as Shared Geometry : Bridging Bell's Gap, Geometric Noise Immunity and a Research Agenda for Spectral Spacetime",
+  "url": "https://zenodo.org/records/25597977",
+  "published": "2026-12-24",
+  "authors": [
+   "Daniels, John Louis"
+  ],
+  "summary": "ENTANGLEMENT AS SHARED RELATIONAL GEOMETRY: Bridging Bell&rsquo;s Gap, Geometric Noise Immunity, and a Research Agenda for Spectral Spacetime Applied &amp; Foundational Continuation Note &mdash; Extending the Relational Spectral Architecture Linking: &bull; Foundation Stone 4 (Version 2): \"Structural Synthesis, Emergent Energetics, and Gravitational Boundaries in Relational Spectral Geometry\" (DOI: 10.5281/zenodo.25381660) &bull; Applied Note: \"Classical-First, Quantum-Targeted: A Compressibility Framework for Automated Empirical Discovery\" (DOI: 10.5281/zenodo.25498919) --- ABSTRACT Since the 1972 Clauser&ndash;Freedman experiment ruled out Einstein&rsquo;s local hidden-variable hypothesis (and subsequent loophole-free Bell tests confirmed the result), quantum mechanics has faced a persistent explanatory gap: the formalism predicts entanglement correlations with extraordinary precision, yet offers no intuitive causal or geometric mechanism for why correlations remain invariant across arbitrarily large spatial separations. In this concise note, we propose that entangled structures share a single, unseparated internal relational geometry. Extending the Connes distance formula and th",
+  "doi": "10.5281/zenodo.25597977",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Ising-ZZ(theta) Gate-Complexity Ceilings, Exact Rank-1 Boundary-Cusp Laws, and Public Erratum on 3-CZ Commuting Triangle Synthesis in 1-to-k Quantum Steering (v5.0.0)",
+  "url": "https://zenodo.org/records/25598339",
+  "published": "2026-12-24",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Version 5.0.0 (BIG2 Gold-Master + Public Erratum, Concept DOI 10.5281/zenodo.25478393, superseding v4.0.0 10.5281/zenodo.25581606) closes EVERY P0/P1/P2 finding from 3-way Web Frontier review: (1) PUBLIC ERRATUM retracting v4's 4-CZ ceiling (0.853553), 6-CZ necessity, and 3.12% threshold for the commuting 1-turn triangle, which admits an exact 3-CZ synthesis e^{-3i*pi/4}(Z0Z1Z2)CZ_01 CZ_12 CZ_02 with F_e=1.000; (2) restricts Theorem 1 strictly to the 1-Ising-ZZ(theta)-per-gate class (explicit k-gate general-2Q partial-SWAP/Givens counterexamples reach C_j^2=1/k), fixes exact CKW ratio (k/(k-1))^{k-1}, R &lt;= R_ub inequality, and symmetric 2u^2+z^2 global scope; (3) corrects Table I leaf-leaf R_ub to true min over touched vs untouched leaves (1.0085 at k=3, 1.0117 at k=4), states cusp validity domain 1+2r cos(2*theta)&gt;0 (retracting &lt;2e-4 claim), fixes k=6 upper bound to [7,9], reconciles all 8 Table III rows with 111 JSON and reports worst-leaf max-over-4-leaves shot budgets (1057 vs 1167 at p=0.2%, 1.104x); (4) purges all 15 unrelated Paper-1 altermagnetism theorems and retracted u1turn from Lean (clean 9-theorem pure Paper-3 lean/SteeringZZV5.lean in Lean 4.35.0), eliminate",
+  "doi": "10.5281/zenodo.25598339",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 7,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Gate Interleaving at Fixed CZ Count in Hardware-Native Coupled-Qubit Tree Classifiers on a Superconducting Processor (v3.0.0)",
+  "url": "https://zenodo.org/records/25598173",
+  "published": "2026-12-24",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Version 3.0.0 (BIG2 Gold-Master, Concept DOI 10.5281/zenodo.25474725, superseding v2.1.0 10.5281/zenodo.25583273) closes all multi-model Web Frontier referee findings: (1) retracts 'unseen' on Bell panels J05/J06 (disclosing 4/8 training-set overlap {4,16,44,56} and duplicate state 51 in J07) and reports strictly non-training 4-state and 19-unique-ID Bell evaluations live from raw bitstrings (80.73% live vs 84.21% ideal YZYXXZ Pauli, -3.48 pp); (2) retracts the mismatched 6D GraphEdge 98.40% comparison from the 5D task, adds a matched 5D classical logistic regression baseline (98.83% vs quantum L1 88.51%), discloses H6 even/odd q8 partial-trace split overlap (14/32 pairs), clarifies optimal commuting L0 (f=-ABC, ideal P_1=75% equal to L1) and class-weighted 5/6 AND cut bound, and replaces '100% accuracy' with '32/32 correct expectation signs' paired with P_1; (3) upgrades Lean 4.35.0 (GateInterleavingTreeV3.lean) to formalize the exact realized 5-CZ circuit numerator A+C-ABC = 2*MAJ3 - B (non-uniform amplitudes +-1 and +-1/3, (A,C)-symmetric only) plus T6 proving zero D-influence on the 9Q target; (4) fixes 07 relative paths and 05c import-time network guard, adds Maslov2021 &amp; ",
+  "doi": "10.5281/zenodo.25598173",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 9,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quantum Resource Estimates for Partially Exposed Elliptic-Curve Keys: code and data",
+  "url": "https://zenodo.org/records/25597964",
+  "published": "2026-12-24",
+  "authors": [
+   "Alfarajat, Mua'ad",
+   "Al-Essa, Malik",
+   "Altaharwa, Ismail",
+   "Al-Hyari, Abeer"
+  ],
+  "summary": "Scripts and fixed-seed outputs that reproduce the tables, figures and experiments of the manuscript \"Quantum Resource Estimates for Partially Exposed Elliptic-Curve Keys: A Constant Factor, Not a Smaller Machine\" by Mua'ad Alfarajat (The University of Jordan), Malik Al-Essa (The University of Jordan), Ismail Altaharwa (The University of Jordan) and Abeer Al-Hyari (Al-Balqa Applied University). The README maps each manuscript table, figure and appendix to the script and file that produce it, and separates transcribed values from computed ones. Code is under the MIT licence; data and notes under CC BY 4.0. Version 2.2 is a documentation release: every file under scripts/ and results/ is byte-identical to version 2.1. clean_reproduction_report.json has been rebuilt from an independent clean run of 24 December 2026, in which all thirty-four scripts exited with status 0 and 78 of the 81 result files regenerated byte for byte, and it now lists each script's exit status and each file's comparison with the deposited copy; the README states that every script is run from results/ and corrects its stale section and table references; requirements.txt pins qsharp and qdk; CITATION.cff carries b",
+  "doi": "10.5281/zenodo.25597964",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 24,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "UNS Call Centre Conversation Dataset",
+  "url": "https://zenodo.org/records/25562524",
+  "published": "2026-12-23",
+  "authors": [
+   "Sečujski, Milan",
+   "Kovacevic, Aleksandar",
+   "Nosek, Tijana",
+   "Suzić, Siniša",
+   "Vujinovic, Aleksandar",
+   "Delić, Vlado",
+   "Bajovic, Dragana",
+   "Simić, Nikola"
+  ],
+  "summary": "The UNS Call Centre Conversation Dataset contains 150 simulated calls to a pediatric advice line. Each dialogue is available in Serbian and English, in both TEI P5 XML and JSON. The two language versions comprise 8,184 speaker turns. The TEI documents contain 16,442 labeled entity mentions across 30 categories.",
+  "doi": "10.5281/zenodo.25562524",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Variable-Order Fractional Recurrent Neural Networks: Computational Scripts and Numerical Results",
+  "url": "https://zenodo.org/records/25584701",
+  "published": "2026-12-24",
+  "authors": [
+   "Hajjaji, Chaimae",
+   "Farhane, Mehdi",
+   "Kaddar, Abdelilah"
+  ],
+  "summary": "This dataset and code archive accompanies the research manuscript entitled &ldquo;Variable-Order Fractional Recurrent Neural Networks with Error Bounds for Kernel Approximation and Simulation&rdquo;. The manuscript studies recurrent neural networks in which the Caputo order depends on the state and input. It bounds the error made when the stored history is replaced with a shared bank of exponentials, and the effect of this error on output-error identification. The archive contains PyTorch and NumPy implementations of the compressed and direct L1 recurrences, saved model parameters, predictions, numerical outputs, experimental settings, random seeds, split records, individual timing repetitions, and table rows and plots used in the manuscript. The computational investigations cover the accuracy of the kernel and of its derivative with respect to the order, grid refinement, CPU time, identification of a simulated fractional system from 20 noise records, identification of two cascaded tanks from measured data, forecasting, classification and delayed copying with five random seeds, networks with constrained weights, and ablations. A README documents the organization of the files, their",
+  "doi": "10.5281/zenodo.25584701",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Environmental evidence construction and evaluation in German landscape framework plans: Coding results and data sources",
+  "url": "https://zenodo.org/records/25598924",
+  "published": "2026-12-24",
+  "authors": [
+   "Viergutz, Malte"
+  ],
+  "summary": "This dataset documents how 15 German landscape framework plans (Landschaftsrahmenpl&auml;ne) describe and evaluate environmental conditions. The plans were published between 2018 and 2023 in six federal states. The study used directed qualitative content analysis to examine the scope of environmental assessment, the construction of environmental evidence and the evaluation of environmental conditions. Each plan and its associated volumes form one case. The analysis distinguishes eight environmental assets (Schutzg&uuml;ter) within each case. The results describe what the planning documents report. They do not establish which activities took place outside the documented planning process.",
+  "doi": "10.5281/zenodo.25598924",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset of the article: Effect of selective distribution of MWCNTs on the solid-state rheological and dielectric properties of blends",
+  "url": "https://zenodo.org/records/25598987",
+  "published": "2026-12-24",
+  "authors": [
+   "Roman, Claudia",
+   "Garcia Morales, Moises",
+   "Olariu, Marius A.",
+   "McNally, Tony"
+  ],
+  "summary": "The experimental dataset included: PMMA/LDPE blends with ratios of 100:0, 80:20,&nbsp;60:40, 50:50, 40:60, 20:80 and 0:100; MWCNT concentrations: 0, 0.5, 1, 2, 3.5&nbsp;and 5 wt.%; Experimental measurements: storage modulus (G'), loss modulus (G''),&nbsp;loss tangent (tan &delta;), glass transition and melting behavior, AC conductivity,&nbsp;dielectric constant (&epsilon;'), dielectric loss (&epsilon;''), morphology and nanotube&nbsp;distribution (SEM and AFM), selective extraction results. Preparation of PMMA/LDPE blends with different polymer ratios (100:0 to 0:100)&nbsp;containing MWCNTs. Processing by twin-screw extrusion followed by injection molding. Study of blends containing a fixed 2 wt.% MWCNT concentration and additional&nbsp;formulations with up to 5 wt.% MWCNTs. Characterization of solid-state viscoelastic properties using Dynamic Mechanical&nbsp;Thermal Analysis (DMTA) in torsion mode. Evaluation of dielectric behavior and AC conductivity using Broadband Dielectric&nbsp;Spectroscopy (BDS) from 1 Hz to 200 kHz. Investigation of nanotube localization through selective solvent extraction&nbsp;(chloroform), SEM and AFM microscopy. Analysis of rheological and electrical pe",
+  "doi": "10.5281/zenodo.25598987",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset of the article: Comparative assessment of the effect of micro- and nano- fillers on the microstructure and linear viscoelasticity of polyethylene-bitumen mastics",
+  "url": "https://zenodo.org/records/25598764",
+  "published": "2026-12-24",
+  "authors": [
+   "Roman, Claudia",
+   "Garcia Morales, Moises"
+  ],
+  "summary": "The experimental dataset included: Bitumen matrices: 70/100 penetration bitumen, 50/70 penetration bitumen, 4 wt.%&nbsp;LDPE-modified bitumen. Microfiller concentrations: 35, 45, 55, 65 wt.%. Nanoclay concentrations: 5, 10 wt.%. Combined formulation: 40 wt.% microfiller + 5 wt.% nanoclay. Measured variables: complex modulus (|G*|), loss tangent (tan&delta;), phase angle,&nbsp;frequency-dependent viscoelastic properties, polymer droplet morphology, filler&nbsp;spatial distribution, microstructural characteristics from AFM and OFM. Preparation of a polymer-modified bitumen (PMB) by incorporating 4 wt.% recycled&nbsp;LDPE into a 70/100 penetration bitumen. Production of mastics and nanocomposites containing: siliceous microfiller,&nbsp;Cloisite 20A nanoclay and combinations of both fillers. Rheological characterization using: dynamic torsional tests (25 and 35 &deg;C),&nbsp;dynamic shear tests (45&ndash;65 &deg;C),&nbsp;frequency sweeps from 0.03 to 100 rad/s. Morphological characterization through: Optical Fluorescence Microscopy (OFM),&nbsp;Atomic Force Microscopy (AFM). Comparative study between: unmodified bitumen mastics, polymer-modified mastics,&nbsp;nanoclay-modified systems, ",
+  "doi": "10.5281/zenodo.25598764",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Global footprint of seaweed production",
+  "url": "https://zenodo.org/records/25598608",
+  "published": "2026-12-24",
+  "authors": [
+   "Jacquemont, Juliette",
+   "Fong, Caitlin",
+   "Froehlich, Halley",
+   "Smith, Lauren",
+   "Halpern, Benjamin"
+  ],
+  "summary": "This repository contains a compilation of seaweed production sites with information on seaweed taxa produced, estimated farming areas and yields, and the spatial resolution and accurary associated with each data point. This dataset supports the publication: Jacquemont et al., Global footprint of seaweed production. PNAS Nexus, 2027.",
+  "doi": "10.5281/zenodo.25598608",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Rigged Causal Accounting of Maintenance Substrates and Non-Exploitative Surplus for Fundamental Science",
+  "url": "https://zenodo.org/records/25598752",
+  "published": "2026-12-24",
+  "authors": [
+   "HUANG, Wanhong"
+  ],
+  "summary": "High-visibility scientific breakthroughs, frontier computing infrastructures, and metropolitan economic centers depend continuously on enabling maintenance substrates spanning care labor, physical upkeep, open-source software stewardship, peer review, and linguistic data curation. Conventional economic and causal attribution frameworks routinely classify these enabling activities as replaceable, low-impact background inputs while assigning decisive causal credit to concentrated apex actors. Simultaneously, the history of fundamental science confronts an uncomfortable structural paradox: concentrated surplus extracted from under-compensated maintenance and productive substrates repeatedly financed the long gestation horizons and failure-tolerant slack required for foundational physics, astronomy, and mathematical inquiry, whereas short-horizon commercial markets consistently underfund exploratory science. This monograph develops a unified formal, computational, and institutional framework resolving both halves of this problem. First, using thresholded cooperative games, interventional causal analysis, and fibre-factorization geometry, the analysis proves three structural attribution",
+  "doi": "10.17613/6j4p7-6jc52",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Black tea Sensory and Chemical (BlaseChem) dataset",
+  "url": "https://zenodo.org/records/25598439",
+  "published": "2026-12-24",
+  "authors": [
+   "Sarma, Onkar"
+  ],
+  "summary": "Black tea Sensory and Chemical (BlaseChem) is a carefully curated dataset on quantified levels of 36 major metabolites present in four widely sold grades of Assam produced black tea. The dataset contains 120 samples, 10 samples from each grade collected repeatedly throughout three harvesting seasons of spring, monsoon , and autumn. The grades are golden tippy orange pekoe (GTOP), orange pekoe (OP), broken orange pekoe (BOP), and CTC dust (DUST) grade. Among the 36 metabolites, 14 are volatile organic compounds (VOCs) were obtained in percentage proportions. For analysis, c entered log ratio transformation was applied to the percentage proportions to remove the constant sum constraint.&nbsp;The sensory scores have been obtained using a trained sensory panel consisting 5 panelists. Besides sensory quality prediction, black tea can be discriminated according to grades and seasonal flush using these sets of metabolites.&nbsp;The development of BlaseChem is an ongoing effort, and we anticipate its continual improvement over time as more datapoints are incorporated.",
+  "doi": "10.5281/zenodo.25598439",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 20,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset of the article: On the Electro-Active Control of Nanocellulose-Based Functional Biolubricants",
+  "url": "https://zenodo.org/records/25598134",
+  "published": "2026-12-24",
+  "authors": [
+   "Delgado  Canto, Miguel Ángel",
+   "Fernández-Silva, Samuel D.",
+   "Roman, Claudia",
+   "Garcia Morales, Moises"
+  ],
+  "summary": "The experimental dataset consisted of: Two nanocellulose types: cellulose nanofibers (CNFs) and cellulose nanocrystals&nbsp;(CNCs). Nanocellulose concentrations: 0.25, 0.5, 1, 2, 4 and 6 wt.%. Measured variables: dielectric constant (&epsilon;'), dielectric loss (&epsilon;''), AC&nbsp;conductivity, dynamic yield stress, leak current intensity, rheological flow&nbsp;curves, friction coefficient under applied voltage. Preparation of CNF and CNC dispersions in castor oil with concentrations ranging&nbsp;from 0.25 to 6 wt.%. Characterization of dielectric properties using Broadband Dielectric&nbsp;Spectroscopy (BDS) between 1 Hz and 200 kHz. Evaluation of electrorheological behavior through steady shear flow tests under&nbsp;DC electric fields up to 4 kV/mm. Determination of: dynamic yield stress, dielectric constant, dielectric loss,&nbsp;leak current intensity. Analysis of structure formation mechanisms (chain- and column-like structures)&nbsp;under combined electric field and shear conditions. Electrotribological testing using a ball-on-three-plates tribocell coupled to a&nbsp;rheometer to measure friction under applied electrical potentials. More info: https://dx.doi.org/10.1021/ac",
+  "doi": "10.5281/zenodo.25598134",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code reproducibility package for Adaptive selection of the number of cross-validation folds from probe diagnostics: a pre-specified evaluation of eCVS",
+  "url": "https://zenodo.org/records/25597991",
+  "published": "2026-12-24",
+  "authors": [
+   "Uddin, Muhammad Fahim",
+   "BaniMustafa, Ahmed"
+  ],
+  "summary": "eCVS reproducibility package (v1.3) =================================== Code, outputs, and records of the study \"Adaptive selection of the number of cross-validation folds from probe diagnostics: a pre-specified evaluation of eCVS\" (manuscript v2.9, submitted to Machine Learning). Authors: Muhammad Fahim Uddin (Higher Colleges of Technology, Dubai, United Arab Emirates) and Ahmed BaniMustafa (Higher Colleges of Technology, Abu Dhabi, United Arab Emirates; corresponding author, amustafa1@hct.ac.ae). The package was prepared on 24 December 2026. 1. Description -------------------- eCVS selects the number of folds k of cross-validation for each pairing of dataset and learner from three diagnostics collected during short probe runs. One Jupyter notebook runs the whole evaluation: it downloads ten OpenML-CC18 datasets, runs every strategy on three learners (logistic regression, histogram gradient boosting, multilayer perceptron) in six settings with 30 repetitions, and writes the tables and figures of the manuscript. The package holds that notebook, the raw output of every unit of the reported run, the tables and figures built from them, and the dated protocol. 2. Software and library d",
+  "doi": "10.5281/zenodo.25597991",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A STUDY OF TRADITIONAL DATA ANALYSIS AND SENSOR DATA ANALYTICS",
+  "url": "https://zenodo.org/records/25598327",
+  "published": "2026-12-24",
+  "authors": [
+   "Ahuja, Kavita"
+  ],
+  "summary": "The growth of smart and intelligent devices known as sensors generate large amount of data. These generated data over a time span takes such a large volume which is designated as big data. The data structure of repository holds unstructured data. The traditional data analytics methods well developed and used widely to analyze structured data and to limit extend the semi-structured data which involves additional processing over heads. The similar methods used to analyze unstructured data are different because of distributed computing approach where as there is a possibility of centralized processing in case of structured and semi-structured data. The under taken work is confined to analysis of both verities of methods. The result of this study is targeted to introduce methods available to analyze big data.",
+  "doi": "10.5281/zenodo.25598327",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "maui-software/maui-software: Sample data: LEEC recordings (samples-v1)",
+  "url": "https://zenodo.org/records/25598263",
+  "published": "2026-12-24",
+  "authors": [
+   "Caio Ferreira Bernardo"
+  ],
+  "summary": "Sample data for maui.samples.get_audio_sample(dataset=&quot;leec&quot;) . This release only hosts data: it contains no maui-software version. Recordings from the Spatial Ecology and Conservation Laboratory (LEEC) at São Paulo State University (UNESP), collected in the Long-Term Ecological Research project in the Ecological Corridor of Cantareira-Mantiqueira (LTER-CCM / PELD CCM), redistributed with LEEC's permission for use with maui-software. If you use these recordings, cite: Hilasaca, L. H., Gaspar, L. P., Ribeiro, M. C. &amp; Minghim, R. (2021). Soundscape_CCM1_exp01 - A acoustic dataset and root labels to visualization and categorization of ecological acoustic events. https://github.com/LEEClab/soundscape_CCM1_exp01 and the associated paper in Ecological Indicators: https://doi.org/10.1016/j.ecolind.2020.107316 The LEEC dataset repository is distributed under GPL-3.0. For other uses of the recordings, contact LEEC. leec.zip : 120 one-minute WAV files (44.1 kHz, mono, 16-bit), SHA-256 157be01d9c5d23c114d15d0cfbe18a7cc4dd623fe89b8f62d40a4fc7d4e46f66 .",
+  "doi": "10.5281/zenodo.25598263",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 45,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Compiled QSP Phase-Response Filters, 1-CZ DFS Diagnostics, and CRz Half-Angle Calibration on QuTech Tuna-9 (v4.0.0)",
+  "url": "https://zenodo.org/records/25598130",
+  "published": "2026-12-24",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Version 4.0.0 (BIG2 Gold-Master, Concept DOI 10.5281/zenodo.25480114, superseding v3.0.1 10.5281/zenodo.25583257) closes all multi-model Web Frontier referee findings: (1) reframes the title and scope strictly as compiled QSP phase-response filters, 1-CZ DFS diagnostics, and CRz half-angle calibration (not unknown-field metrology); (2) corrects the Lindblad readout-confusion sensitivity gap from '&gt;10x' to exact 8.24x (p_1to0=2%), 11.73x (4%), and 16.03x (6%) and labels M3 (G^2=692.8, 11 df) strictly as the least-bad of tested phenomenological models; (3) headlines per-qubit fourth-root coincidence ratios (6.50x, 5.87x, 6.42x) alongside simultaneous 4-bound Bonferroni (0.05/4) lower bounds (1505x, 1033x, 1441x), scopes minimax pair dependence to i.i.d. shot rows with k&lt;=1 guard, fixes chi2 sf() underflow, and labels MC720 (3/10,000, &lt;0.078% one-sided / 0.088% two-sided) as a conditional self-consistent model simulation; (4) purges ceremonial ledger/count theorems T8..T10 from Lean 4.35.0 (keeping 10 pure mathematical/algebraic and Chernoff tail certificates in QspDfsVernierV4.lean), enforces a fail-closed verifier with zero host-username literals, fixes Mintz-&gt;Mintzer an",
+  "doi": "10.5281/zenodo.25598130",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 9,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Metagenomic Analysis of Fungal Communities Associated with Leaf Spot Disease in Main Nursery Oil Palm (Elaeis guineensis Jacq.)",
+  "url": "https://zenodo.org/records/25598072",
+  "published": "2026-12-24",
+  "authors": [
+   "Daman Huri",
+   "Zulkarnain",
+   "Husda marwan",
+   "Eliyanti"
+  ],
+  "summary": "Leaf spot is a major foliar disease in oil palm nurseries, where symptomatic tissues harbor complex fungal assemblages comprising pathogens, endophytes, epiphytes, and saprotrophs. This study used internal transcribed spacer (ITS) amplicon metabarcoding to descriptively characterize and compare fungal taxonomic profiles in leaf-spot-symptomatic seedlings of two oil palm varieties, PPKS_540 and Topaz. Raw sequencing reads (44,787 for PPKS_540; 91,960 for Topaz) were processed via primer trimming, quality filtering, denoising, paired-end merging, and chimera removal, yielding 39,670 (88.57%) and 83,346 (90.63%) non-chimeric reads, respectively. Because the dataset consisted of two summarized variety profiles, comparisons were strictly descriptive rather than statistically replicated. Taxonomic profiling revealed marked contrasts at the genus level: Curvularia dominated the Topaz profile (44.72%) compared to PPKS_540 (1.46%), whereas Dirkmeia was more abundant in PPKS_540 (19.28%) than in Topaz (7.89%). Cladosporium and Paraphaeosphaeria were present in both varieties. Additionally, substantial host-derived ( Elaeis ) sequences were detected, indicating the necessity of host-read filt",
+  "doi": "10.55677/ijlsar/V05I12Y2026-06",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exact endomorphisms and their future filtrations",
+  "url": "https://zenodo.org/records/25593901",
+  "published": "2026-12-24",
+  "authors": [
+   "Lupini, Martino"
+  ],
+  "summary": "Fix a nonuniform finite probability vector p with positive entries. For each countably infinite amenable group we construct a continuous reduction of conjugacy of its measure-preserving actions to conjugacy of exact endomorphisms with prescribed preimage law p and entropy H(p). The reduction is a topological embedding with closed image. On its image, isomorphism of restrictions of the equal-time tail relations to positive-measure subsets by maps preserving measure class already recovers the original action up to conjugacy. Equivalence of the future filtrations along subsequences does so as well. For each source group all three comparisons are complete analytic as sets of pairs, both on the closed image and on the full class of exact endomorphisms with preimage law p and entropy H(p). We use the logarithm of the conditional weight ratio as a cocycle, computing the action of translations on the invariant algebra of its real extension. In contrast, any two exact endomorphisms with d equiprobable preimages almost everywhere have isomorphic future filtrations along a common subsequence. GitHub repository: https://github.com/eulogica/exact-endomorphisms-future-filtrations",
+  "doi": "10.5281/zenodo.25593901",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Null Preregistered Result (0/8 Gates), Non-Circular Primary-Data Audit, Errata, and Zero-Dependency Lean 4.35.0 Verification for 'One AND Short of a Memory' (v4.0.0)",
+  "url": "https://zenodo.org/records/25597856",
+  "published": "2026-12-24",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Complete Replacement Snapshot v4.0.0 (BIG2 Gold-Master): Strict pre-registered gate scoreboard: 0/8 PASS (6 FAIL, 1 INDETERMINATE, 1 INCOMPLETE); all remaining hardware contrasts are strictly exploratory. Live programmatic 8-gate evaluation &amp; raw-histogram recomputation: Recomputes F_B0/SE on J12/J13 directly from raw bitstring histograms (0.0 IEEE-754 discrepancy), all 8 Sham Clopper-Pearson bounds (pointwise + simultaneous Bonferroni 0.05/8), B2A from raw (404,308,34,22), and evaluates all 8 gate verdicts programmatically with synthetic unit tests. B3B sign correction: At ratio=10, eps_CCZ/eps_CZ=1.5, p_scat=0 gives -3.66 pp (MB wins: 0.8774 vs 0.9140), reversing to +0.37/+4.04/+7.39 pp at p_scat=0.005/0.010/0.015 (no extrapolation to unverified 0.020). J11B dual-mask reconciliation: Reports both mask 0011 (Z_R X0: k=377/768, -0.018229) and mask 1111 (Z_R X0 X1 X2: k=378/768, -0.015625) at P_code=0.921875. Exact theory &amp; Lean 4.35.0 core: 64 linear + 512 affine decoder enumerations (0 fixing R(00)=000), universal 1-round &amp; 2-round bounds in lean/QnmSymplecticV4.lean (14/14 theorems, 0 warnings, standard axioms only), zero bare asserts across all Python scripts, 0 over",
+  "doi": "10.5281/zenodo.25597856",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 38,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "RGFIles from congeneric compounds from ChEMBL37",
+  "url": "https://zenodo.org/records/25597549",
+  "published": "2026-12-24",
+  "authors": [
+   "Zaliani, Andrea"
+  ],
+  "summary": "Using a python script and Chembl37 SQL local repo, dataset of congeneric compounds (min 300 each) have been generated for RG format file usage and test",
+  "doi": "10.5281/zenodo.25597549",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Ground-Truth-Free Metamorphic Disagreement in Semantic Segmentation: ACDC and BDD100K Reanalysis Companion (v1)",
+  "url": "https://zenodo.org/records/24405588",
+  "published": "2026-12-24",
+  "authors": [
+   "Reis, M. J. C. S.",
+   "Deguchi, Daisuke"
+  ],
+  "summary": "This record provides the reproducibility companion for the research study \"What Does Ground-Truth-Free Metamorphic Inconsistency Detect? Severity-Dependent Evidence from ACDC and Independent-Dataset BDD100K Validation\", by Manuel J. C. S. Reis and Daisuke Deguchi. The study investigates whether prediction disagreement under a fixed, spatially aligned atmospheric-veiling transformation can serve as a ground-truth-free indicator for ranking substantial deterioration in semantic segmentation. Ground-truth annotations are used exclusively for retrospective evaluation and numerical auditing, not for constructing the operational disagreement score. The experimental evidence comprises an exploratory investigation of 406 ACDC validation images from 21 sequences and a fixed-protocol external evaluation involving 1,000 BDD100K validation images, of which 998 were eligible for ground-truth-based assessment. The primary external endpoint is a segmentation-error increase strictly exceeding three percentage points under an atmospheric transmission coefficient of t = 0.55. The reproducibility companion contains analysis scripts, frozen experimental protocol specifications, derived image-level res",
+  "doi": "10.5281/zenodo.24405588",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 2,
+   "license": "mit-license"
+  }
+ }
+]
