@@ -1,0 +1,601 @@
+[
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "MIT at COP31: Progress beyond the negotiating table",
+  "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+  "published": "2026-12-24",
+  "authors": [
+   "news.mit.edu"
+  ],
+  "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Above the Critical Mass, 3D φ⁴ Quantum Fields Consist Only of Particles and Obey the Plane Markov Property",
+  "url": "https://zenodo.org/records/25626987",
+  "published": "2026-12-25",
+  "authors": [
+   "Goel, Dave"
+  ],
+  "summary": "We prove two theorems about the φ⁴ quantum field theory in three space-time dimensions, for every positive coupling and every mass above the critical one, also with a linear term of any size. First, every state is a superposition of scattering states of the particles of the theory, at all energies. Second, the Euclidean field has the Markov property for planes in the full space: given the field on a plane, the fields on its two sides are independent. So the Hilbert space is the L² space of the field at time zero, as in Nelson's reconstruction, and the Hamiltonian is hypercontractive there. This answers a part of a question of Barashkov and Gunaratnam, who proved a Markov property on tori and cylinders. Existence, relativistic invariance and the mass gap without a linear term are due to Peroni and Weber. The main estimate says that lattice fields in two separated regions are almost independent, uniformly in the lattice spacing and in the values at which the field is held fixed elsewhere, up to a cut-off that has no effect in the limit. For the second theorem we show that the lattice field at a sharp time becomes log-concave at short distances, when a small Gaussian noise is added. T",
+  "doi": "10.5281/zenodo.25626987",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Spaghettification Ratchet: a second law from the class of a quantum step",
+  "url": "https://zenodo.org/records/25627680",
+  "published": "2026-12-25",
+  "authors": [
+   "Wolfson, Ira"
+  ],
+  "summary": "Every unitary history has a mathematical inverse, and Loschmidt's objection rests on it. In quantum mechanics the physical inverse is a different object, and the difference is enough for a second law. Quantum mechanics has a floor, a minimal phase-space area per state, read once as Robertson's inequality and once as symplectic non-squeezing. It also fixes a grid of cells, and no readout of a single system resolves structure below it, so every step is known only as a class: the unitaries that no single measurement can tell apart. We define a record that labels each cell certified occupied, certified empty or uncertified, and prove that the number N of cells not certified empty never decreases along a closed sequence of unitary steps, the physical reversal of any history included. When the state returns, N does not. The only entropy that is a function of this count, grows with it and is additive is ln N. It bounds the von Neumann entropy of the class-averaged state, with equality at maximal uncertainty; it reaches its equilibrium value when every allowed cell is uncertified; and it obeys Landauer's principle, in counts, when system, meter and bath are taken as one closed system. No H",
+  "doi": "10.5281/zenodo.25627680",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Near-Zero Absolute Principle (NZAP) and Gaussian Surface Regularization: Deriving Nonlinear Response Functions and Validating Soliton Stability in Optical Neural Computing",
+  "url": "https://zenodo.org/records/25627394",
+  "published": "2026-12-25",
+  "authors": [
+   "Michael Allan, Bahtaji",
+   "Michael Allan, Bahtaji"
+  ],
+  "summary": "Title Near-Zero Absolute Principle (NZAP) and Gaussian Surface Regularization: Deriving Nonlinear Response Functions and Validating Soliton Stability in Optical Neural Computing Manuscript Type Article Permissions No, no figures/tables have been previously published. Special Issue N/A Subject Area Quantum Information and Computation Author Michael Allan Allutang Bahtaji (Technological University of the Philippines) (corr-auth) Abstract This paper integrates concepts from quantum optics, nonlinear dynamics, and geometric considerations to develop a novel framework for analyzing quantum nonlinearity in optical neural computing. The Near-Zero Absolute Principle (NZAP) and Gaussian Surface Regularization are introduced as key methodologies to understand and quantify the interactions within and outside quantum systems. The framework leverages the Mellin transform to analyze the scale-dependent entropy and time-dependent geometric orthogonality distributions of n-states wave functions. By applying Gauss' Law and Amp&egrave;re's Law, the paper elucidates how interactions among states within and outside the system influence the existence of order and disorder, thereby affecting the percept",
+  "doi": "10.5281/zenodo.25627394",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "THE LOJJY THEORY_ Harmonic Differential Geometry & Geodesic Equilibrium Atlas — 96 Comparative Plates on Sheath-Calibrated Curvature, Provisional Geodesic Indices, and Adaptive Dissipation.",
+  "url": "https://zenodo.org/records/25627291",
+  "published": "2026-12-25",
+  "authors": [
+   "ALGHANIM, HAMED ABDULRAZZAQ HAMADE"
+  ],
+  "summary": "Executive Summary (20 Points) Monograph Title: THE LOJJY THEORY - Harmonic Differential Geometry &amp; Geodesic Equilibrium Atlas, authored under PROF. HAMED ABDULRAZZAQ HAMADE ALGHANIM with no additional institutional lines beneath the author attribution on covers or title pages. Core Scope: Extends the Lojjy triadic methodology from knot theory into smooth Riemannian manifolds, harmonic energy functionals, and calm geodesic equilibrium flows. Visual Standard: All 96 comparative plates and both cover editions (dark obsidian/gold and clean academic white) adhere to a vertical 3:4 portrait aspect ratio. Layer 1 - Calibrated Harmonic Curvature (H_hat_Lojjy): Balances mean curvature H and Gaussian curvature K_G across a 14-tier hierarchical sheath (k = 1..14) with exponential dissipation weights w_k(alpha) = exp(-alpha*(k-1)). Active Core Cutoff: Enforces the 5% dispersion threshold A_0.05(alpha) = {k : w_k(alpha) &gt;= 0.05} to isolate the effective active tier count N_eff(alpha) from outer damping tails. Directional Alternation: Preserves tier-to-tier alternation s_k = (-1)^(k-1) to distinguish phase-cancellation zones from coherent geometric coupling. Calibration Envelope: Uses Phi",
+  "doi": "10.5281/zenodo.25627291",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Local Quantum Field Dynamics, Intermediate-Axis Phase Flips (Dzhanibekov Instability), and Observer Boundary Selection: A Rigorous Physical Formulation of Participatory Reality",
+  "url": "https://zenodo.org/records/25627157",
+  "published": "2026-12-25",
+  "authors": [
+   "RUSIASHVILI, GIORGI"
+  ],
+  "summary": "The assertion that a conscious observer actively shapes physical reality is frequently dismissed by theoretical physicists when framed in popular non-local metaphors, yet its core operational structure emerges rigorously from local Quantum Field Theory (QFT), classical nonlinear mechanics, and informational thermodynamics. In this paper, we establish a strict physical demarcation between unphysical \"action-at-a-distance\" mysticism and the exact mathematical mechanisms by which a localized agent selects and reorganizes macroscopic states. First, grounded in the principle of locality and the Euler&ndash;Lagrange action formalism of relativistic field theory, we show that physical fields evolve locally without non-local telepathy, while a localized cognitive agent acts as a physical boundary condition and non-zero source density f(x, t) &ne; 0 in the inhomogeneous Klein&ndash;Gordon equation (□ + m&sup2;)&phi; = f, exciting coherent field modes out of the Planck-scale informational plasma (1 bit per Planck cell). Second, drawing on the Landau&ndash;Lifshitz torque-free Euler equations and the Dzhanibekov intermediate-axis instability theorem (0 &lt; I ₁ &lt; I ₂ &lt; I ₃ ), we prove t",
+  "doi": "10.5281/zenodo.25627157",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Complete and Independent Derivation of the Standard Model and Verification Thereof",
+  "url": "https://zenodo.org/records/25627088",
+  "published": "2026-12-25",
+  "authors": [
+   "Shankar, Akshat"
+  ],
+  "summary": "We present a complete and independent mathematical derivation of the gauge, family, Yukawa and electroweak vacuum architecture of the Standard Model of particle physics from explicit algebraic and categorical axioms, and confront its quantum extension with experimental measurements across twenty-three physical sectors. For decades the Standard Model has specified its field content, chiral representations, Yukawa architecture and electroweak potential empirically. Here these structures acquire a common mathematical origin. A primitive mixed family&ndash;color junction relation Uᴺ = C&sup3; = I, CU = &omega;ₙUC uniquely forces N = 3 chiral fermion generations for N &ge; 3. Minimal exterior-tensor junctions and cubic trace cancellation determine the global gauge group [SU(3) &times; SU(2) &times; U(1)]/ℤ₆ and all fractional chiral hypercharges in the specified tensor class. Positive three-mass triangle moments and Gram-normalized vertices generate a nilpotent three-level charged-fermion mass filtration, while an exact characteristic-polynomial bridge constructs the internal CP-violating CKM matrix Vⱼ(&Theta;) with arg det(YᵤY_d) = 0, without an externally assigned reference matrix. Wi",
+  "doi": "10.5281/zenodo.25627088",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 23,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The modularity of preferential attachment graphs",
+  "url": "https://zenodo.org/records/25627202",
+  "published": "2026-12-25",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "Let G_n^h be the preferential attachment graph with n vertices in which every new vertex sends h edges. We prove that for every h≥ 2 the modularity of G_n^h is, with probability tending to one as n→∞, at most r_h+o(1), where r_h∈(0,1) is given by (1+r_h)ln(1+r_h)+(1-r_h)ln(1-r_h)=(2ln2)/h. In particular r_h&lt;√2ln 2 h^(-1/2). Together with a lower bound of Prokhorenkova, Prałat and Raigorodskii this shows that the modularity has order h^(-1/2), as they expected and as Rybarczyk and Sulkowska conjectured. We also treat affine attachment, where each edge chooses its target with probability proportional to the degree plus a constant δ&gt;-1 before the vertices are formed by merging groups of h. There the sign of δ decides. For -1&lt;δ≤ 0 the modularity has order h^(-1/2). For δ&gt;0, and for uniform attachment, it differs by O(h^(-1/2)) from a positive constant that does not depend on h. The constant is the value of a variational problem on the unit interval.",
+  "doi": "10.5281/zenodo.25627202",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Customer Attitudes Towards Online and Offline Shopping: An Analysis of Consumer Behaviour and Channel Preferences",
+  "url": "https://zenodo.org/records/25627111",
+  "published": "2026-12-22",
+  "authors": [
+   "Pratika Shetty",
+   "Sai Hari Krishna, Rhea Kaveri, Swarna Nithin, Shivani Kiran, Shahshi Bhushan"
+  ],
+  "summary": "Online shopping has transformed the retail sector by providing convenience, price comparison, product variety and doorstep delivery. At the same time, offline shopping continues to attract consumers through physical product examination, immediate availability, personal interaction and perceived product assurance. This study examines customer attitudes towards online and offline shopping and explores how the growth of e-commerce has influenced traditional purchasing behaviour. The study uses a descriptive and analytical approach based on a 40-response illustrative dataset structured around a questionnaire containing demographic, behavioural and attitudinal questions. The questionnaire covers shopping frequency, category-wise channel preferences and nineteen attitude statements measured on a five-point Likert scale. The analysis uses descriptive statistics, frequency distributions, cross-tabulation and correlation as specified in the study design. Since the dataset is simulated, the results are illustrative and do not represent verified responses from actual consumers. The analysis indicates that the respondents represented in the dataset are predominantly young, with 65% in the 18&n",
+  "doi": "10.5281/zenodo.25627111",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Do learning rules found by evolution carry over to other networks? 5,400 evolved rules from nine mapped networks, each tested on every network",
+  "url": "https://zenodo.org/records/25603506",
+  "published": "2026-12-24",
+  "authors": [
+   "Yavuz, Alperen"
+  ],
+  "summary": "In the previous report (https://doi.org/10.5281/zenodo.25399978) a small genetic search found, for each of nine mapped networks, a learning rule of six whole-number genes, once on the real wiring and once on a fully shuffled copy of it. That report asked whether the real wiring helped the search. This report takes the 5,400 rules that those searches produced (300 per network and wiring) and asks a different question: does a rule found on one network work on another? Every rule was copied unchanged and scored, together with the hand-written rule of the earlier reports, on all nine networks, on the real wiring of each and on a shuffled copy, on 40 seeds that no search had used. For each network the rules of the other eight networks were averaged and compared with the hand-written rule (Q1). In the four fruit fly circuits the carried rules scored lower than the hand-written rule (by 2.2 to 12.4 points); in the two worms, the annelid and the mouse piece they scored higher (by 2.7 to 6.6 points); in Ciona they were within 1 point. Rules evolved on real wiring carried over no better than rules evolved on shuffled wiring in any network (Q2; 7 networks practically equal, 2 unclear, none ab",
+  "doi": "10.5281/zenodo.25603506",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Photovoltaic panel fractional cover and panel area estimates for solar facilities in Japan using Sentinel-2 and aerial imagery",
+  "url": "https://zenodo.org/records/25627786",
+  "published": "2026-12-25",
+  "authors": [
+   "Shimada, Shoki"
+  ],
+  "summary": "This dataset provides pixel-level and facility-level estimates of photovoltaic (PV) panel fractional cover in Japan, together with reference data and a Python script for statistical verification. PV panel fractional cover was estimated at a spatial resolution of 20 m by combining high-resolution aerial imagery, convolutional neural network (CNN)-based panel segmentation, and the Photovoltaic Spectral Index (PVSI) derived from Sentinel-2 observations. The resulting fractional-cover estimates were used to quantify the actual panel-covered area within mapped PV facility footprints. The dataset comprises three main components: Pixel-level model evaluation: Reference PV fractions and out-of-fold predictions from four regression models evaluated through ten-fold grouped cross-validation, covering 163,105 pixels across 2,932 sites in Japan. Facility-level external evaluation: Comparisons of original facility polygon areas, CNN-derived reference panel areas from aerial imagery, and Sentinel-2-based panel area estimates for 100 PV facilities. Nationwide estimation: Facility-level estimates of PV panel areas and fractional cover for 8,163 Japanese PV facilities in the TZ-SAM inventory, based",
+  "doi": "10.5281/zenodo.25627786",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Conditions of Fair Competition: Artificial Intelligence and the Loss of a Commission",
+  "url": "https://zenodo.org/records/25628196",
+  "published": "2026-12-25",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "An architect who has prepared drawings for a school&rsquo;s last three fundraising dinners is asked to provide an estimate for an illustration of its proposed library. She submits two prices. For the smaller sum, she will prepare a brush drawing from a photograph. For the larger, she will examine the relationship between the existing building and the proposed addition and produce a study sufficiently detailed for presentation to prospective donors. An invitation subsequently arrives bearing an illustration of the library prepared by the chairman&rsquo;s daughter with an artificial intelligence image generator. The architect recognizes a tree growing through an opening in the roof. She had spent much of a Saturday morning explaining to the building committee how the tree might be preserved. It is entirely possible that she has lost a commission. It is also possible that the dinner is being given to raise, among other things, the money to employ her. The Conditions of Fair Competition: Artificial Intelligence and the Loss of a Commission examines the circumstances under which the substitution of artificial intelligence for professional creative work gives rise to a legitimate claim a",
+  "doi": "10.5281/zenodo.25628196",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Spread complexity of Gaussian random matrices at times of order the dimension",
+  "url": "https://zenodo.org/records/25628294",
+  "published": "2026-12-25",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "For a Gaussian β-ensemble of dimension N and a starting vector whose spectral weights are independent of the eigenvalues and either equal or independent gamma variables, we show that the mean Lanczos index at time Ns, divided by N, converges in probability and in mean, locally uniformly in s, to a deterministic curve C(s), which is given by a formula in terms of band-limited projections on the Sine_β process. The curve starts linearly with slope 16/(3π), has a limit L at large times, and attains a maximum strictly above L. For the orthogonal and unitary ensembles with a Haar distributed starting vector the curve is described by birth and death walks, and it has exactly one peak: it increases strictly up to a time s_* and decreases strictly afterwards.",
+  "doi": "10.5281/zenodo.25628294",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "How far and how fast value travels on public blockchains",
+  "url": "https://zenodo.org/records/25628161",
+  "published": "2026-12-25",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "We follow randomly drawn large receipts forward through the public ledgers of seventeen chains under two tracing rules, and report totals only: how often the value moves, how soon, and where it is when the window ends. On seven chains read in detail between 70 and 99.8 per cent of the traced value moves at least once, while the share that makes five moves ranges from 4 to 58 per cent. On these seven the proportional rule and first in, first out agree within one point on whether value moved. Two assumptions matter far more: the balances held before the window, and when a busy account is treated as a pool. We show that a large enough opening balance stops all value under first in, first out, and that what one recipient gets is not monotone in it. Joining the records of three bridge protocols raises the share of bridged receipts that make five moves from 8 to 12 per cent.",
+  "doi": "10.5281/zenodo.25628161",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The first finite-size correction to the chord formulas of double-scaled SYK, and the partition function at low temperature",
+  "url": "https://zenodo.org/records/25628041",
+  "published": "2026-12-25",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "In the Sachdev–Ye–Kitaev model with n Majorana fermions and interaction order k of size c√ n, the normalised moments of the Hamiltonian converge to sums over chord diagrams. We compute the first correction to the chord formulas taken at the finite-model parameter q_n, the expected sign from exchanging two interaction terms. It is of order n^(-1/2), it is carried by triples of chords that cross each other, and it is seen in a single sample of the couplings. We also prove that the partition function of the finite model is asymptotic to the chord-diagram partition function at inverse temperatures β=o((n/log n)^(1/5)), and in the range k^2/n→0, k^2/n^(9/10)→∞ we obtain an explicit formula with the Schwarzian prefactor. The proofs use a representation of the moments on a twisted Fock space.",
+  "doi": "10.5281/zenodo.25628041",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supporting data and research materials for: Selective curricular coherence in CEFR-informed Arabic education: evidence from non-specialist university courses.",
+  "url": "https://zenodo.org/records/25627270",
+  "published": "2026-12-25",
+  "authors": [
+   "Mirma, Afdhal Fikri",
+   "Marzuki",
+   "Triyono, Sulis",
+   "Nurdianto, Talqis",
+   "Madjid, Muh. Naim",
+   "Ilmi, Miftahul"
+  ],
+  "summary": "This dataset contains the figures, research tables, anonymised supplementary materials and derived aggregate data supporting the study &ldquo;Selective curricular coherence in CEFR-informed Arabic education: evidence from non-specialist university courses&rdquo;. The retrospective embedded single-case study examined six course&ndash;programme&ndash;year combinations through a six-layer analytical framework, comparing authorised learning outcomes, two teaching modules, instructor-reported practices, assessment documentation and recorded outcomes. The supporting data comprise task-demand and activity-mode distributions for 227 module entries associated with 209 parent tasks, denominators for 468 student-period records, selected assessment-reconciliation summaries, and feature-specific cross-component evidence. The files distinguish external reference correspondence, internal curricular coherence and evidential adequacy. They are not records of observed classroom activity or calibrated CEFR proficiency. The package contains no identifiable learner records, raw interview transcripts or recordings, complete restricted institutional materials, original examination instruments or student-",
+  "doi": "10.5281/zenodo.25627270",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code, frozen protocol and per-case results for: When does pooled AUROC mistake the data source for segmentation failure?",
+  "url": "https://zenodo.org/records/25627846",
+  "published": "2026-12-25",
+  "authors": [
+   "Rahman, Md. Atikur"
+  ],
+  "summary": "Code, frozen protocol and results for the study \"When does pooled AUROC mistake the data source for segmentation failure?\". The package contains the Kaggle kernels, the analysis scripts, the study protocol (frozen on 22 November 2026, before any evaluation set was scored) and its 30 dated amendments B1–B30, a script that recomputes the 80 recorded SHA-256 hashes, a condensed process log, the results notes, the result tables, and the audit tool pooledauroc (Python), which compares pooled with within-cohort AUROC, forecasts the inflation and checks published pooled values. The protocol was not publicly registered. Several amendments are post hoc or were added after the analyses had been called complete; each is labelled in the README. The study covers glioma MRI, cardiac MRI, prostate MRI, colonoscopy polyps, breast ultrasound and optic cup segmentation in retinal photographs. In amendment B22 (eight external sources), the forecast for known sources met its criterion. The forecast for unseen sources failed its criterion and did worse than predicting no inflation. Version 1.9.0 adds amendment B23, the fifth amendment added after the analyses had been called complete. It tests a tie-aw",
+  "doi": "10.5281/zenodo.25627846",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 13,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A 0.1° terrestrial water storage anomaly dataset over China",
+  "url": "https://zenodo.org/records/25617408",
+  "published": "2026-12-25",
+  "authors": [
+   "Li, Xueying",
+   "Sun, Yan",
+   "Ren, Hancheng"
+  ],
+  "summary": "This repository provides a monthly terrestrial water storage anomaly (TWSA) dataset at a spatial resolution of 0.1&deg; across China, together with the associated uncertainty estimates and training dataset. The downscaled TWSA is generated using a deep learning framework constrained by GRACE/GRACE-FO TWSA at a coarse spatial resolution of 3&deg; and bottom-up TWSA patterns at a fine spatial resolution of 0.1&deg;. The dataset provides a continuous monthly reconstruction spanning April 2002 to December 2025, including the GRACE/GRACE-FO inter-mission gap, which is filled through model-based reconstruction. Each monthly TWSA field is accompanied by pixel-wise uncertainty estimates, including model-related uncertainty, input-related uncertainty, and their combined uncertainty. The complete training dataset is also provided to facilitate transparency, reproducibility, and reuse. It comprises coarse-resolution training labels derived from GRACE/GRACE-FO observations, high-resolution training labels derived from the bottom-up TWSA reference, and all dynamic and static predictors used for model development. All datasets are provided in NetCDF (.nc) format. Compared with the previous relea",
+  "doi": "10.5281/zenodo.25617408",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 666,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data for: Thermal parameter identifiability in a cement-based thermal storage unit under sparse temperature measurements",
+  "url": "https://zenodo.org/records/25627165",
+  "published": "2026-12-25",
+  "authors": [
+   "Türker, Gizem"
+  ],
+  "summary": "This dataset contains the code, stored results, run logs, and study protocol behind an article on which thermal parameters of a cement-based thermal storage unit can be identified from a few temperature sensors. The unknown parameters are the thermal diffusivity, the surface heat-loss coefficient, and the amplitude of a ring heat source in an axisymmetric heat-conduction model solved with a finite-volume method. Two estimators are compared: a Gauss-Newton (Levenberg-Marquardt) least-squares fit, assessed against the Cram&eacute;r-Rao bound, and a standard fixed-budget physics-informed neural network (PINN). The comparison covers (1) a synthetic factorial study over sensor count, sensor placement, noise level, and observation window (1240 runs), (2) an observation-window analysis (720 additional Gauss-Newton fits), and (3) three measured charging experiments (E1 to E3) of a public laboratory dataset, including a forward replay of the PINN parameters in the finite-volume solver. The deposit also contains exploratory analyses added after the first submission, each entered in the protocol before its runs: a repeat of the 220 main PINN runs with the temperature misfit recorded, three al",
+  "doi": "10.5281/zenodo.25627165",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Limit profiles for the random transvection walk and for operator spreading in all-to-all circuits",
+  "url": "https://zenodo.org/records/25627502",
+  "published": "2026-12-25",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "The random walk on {0,1}^n∖{0} that adds one uniformly chosen coordinate to another has a cutoff at 3/2 n log n with a window of order n, by a theorem of Ben-Hamou and Peres. We find its profile: at time 3/2 n log n+sn the worst total-variation distance from the uniform law tends to d_(TV)(N,N+e^(-s)/(2E)), where N is standard Gaussian, E is standard exponential and the two are independent. We prove analogous profiles for complete-graph circuits of random k-site gates and for the two-local Brownian circuit. Each comes from a logistic-type curve shifted by a random delay. For the circuits the total-variation statements concern the averaged Pauli weights E|c_P|^2, not the spread of the operator in one circuit.",
+  "doi": "10.5281/zenodo.25627502",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data from: Long-term increases in dead wood respiration rates following clear-cutting are mediated by key fungal species",
+  "url": "https://zenodo.org/records/24786180",
+  "published": "2026-12-25",
+  "authors": [
+   "Lunde, Lisa"
+  ],
+  "summary": "The dataset contains measurements of dead wood respiration, forest characteristics, dead wood attributes, and fungal communities from 12 paired forest sites (24 plots) in southeastern Norway. Each site includes a mature forest previously subjected to clear-cutting and a near-natural forest. Norway spruce ( Picea abies ) dead wood was sampled in 2021 and 2022, and respiration rates (CO₂ flux) were measured under controlled laboratory conditions at 5°C and 15°C. The archived data include individual respiration measurements, environmental and dead wood metadata, curated fungal operational taxonomic unit (OTU) sequence abundances and taxonomic assignments derived from DNA metabarcoding, and processed datasets used in the statistical analyses. These datasets support the investigation of relationships between forest management history, dead wood properties, fungal communities, and decomposition activity. The data can be reused to investigate dead wood decomposition, fungal community ecology, forest management effects (in particular, the long-term effects of clear-cutting on these), and relationships between biodiversity and ecosystem functioning. A README and data dictionary document the",
+  "doi": "10.5281/zenodo.24786180",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The dirtiest and cleanest men's World Cup teams since 1970, by cards per match (Data Settles It, Episode 31)",
+  "url": "https://zenodo.org/records/25626665",
+  "published": "2026-12-25",
+  "authors": [
+   "Data Settles It Lab"
+  ],
+  "summary": "Watch the episode &amp; subscribe on YouTube: https://youtu.be/id313jC1CUU · https://www.youtube.com/@DataSettlesIt We counted every yellow and red card shown to a player in the 868 men&#x27;s World Cup matches from 1970, when cards were first used, to the 2026 final. We scored them with FIFA&#x27;s team conduct points: 1 for a yellow card, 3 for a second yellow, 4 for a straight red and 5 for a yellow followed by a straight red. The score is points per match. Cameroon have the highest rate at 3.31, ahead of South Africa on 3.23 and Chile on 2.72. Peru have the lowest at 0.63, ahead of New Zealand on 1.11, with Norway and the Republic of Ireland sharing third on 1.23. Teams need at least nine matches. Every team plays at least three at a World Cup, so nine is three tournaments&#x27; worth. 54 teams qualify. Without that rule Bolivia would come first on three matches in 1994. Referees showed fewer cards in the early tournaments. Allowing for that, the Republic of Ireland are the cleanest team and Peru third, while the three dirtiest stay the same. Sources disagree on a few older cards. If Rigobert Song&#x27;s red card in 1998 was a second yellow, as one list says, Cameroon and South",
+  "doi": "10.5281/zenodo.25626665",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The inverse covariance matrix of six spins in a ferromagnetic Ising model",
+  "url": "https://zenodo.org/records/25627200",
+  "published": "2026-12-25",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "Consider a ferromagnetic Ising model with pair interactions and zero external field on a finite graph, and observe at most six of its spins. We prove that the inverse of the covariance matrix of the observed spins has nonpositive off-diagonal entries, whatever the graph and however many spins are left unobserved. Equivalently, the partial correlation of any two observed spins given the other observed spins is nonnegative. The main step is an inequality for the Ising magnetization at four external fields. It holds after averaging over independent random signs and is proved by induction on the number of vertices. The passage from this inequality to the matrix statement uses an exact computer verification that four explicit polynomials have nonnegative coefficients. This answers, for six observed spins, a question raised by Sokal in 1982; the case of five observed spins was proved earlier by the author. The corresponding statement for seven or more observed spins is open.",
+  "doi": "10.5281/zenodo.25627200",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Strong convergence with block and banded matrix coefficients",
+  "url": "https://zenodo.org/records/25627189",
+  "published": "2026-12-25",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "Independent GUE matrices or Haar unitaries X^N of size N converge strongly to a free family x, which means that ‖ P(X^N)‖→‖ P(x)‖ for every noncommutative polynomial P. Chen, Garza-Vargas and van Handel proved this for polynomials of bounded degree whose matrix coefficients have dimension e^(o(N)), and earlier work shows that it can fail at dimension e^(cN^2) for every c&gt;0. What happens in between is a question of Pisier. We show that the total dimension is not the obstruction. Strong convergence holds when the coefficients are block diagonal with e^(o(N^2)) different blocks of size e^(o(N)). For blocks of size o(N) it holds for any number of blocks, uniformly over all coefficients. It fails in general for e^(cN^2) blocks of size δ N. The positive results extend to band matrices, which can be irreducible. A polynomial chosen after X^N is seen can violate strong convergence only if the choice carries information of order N^2 about X^N. The case of a general irreducible family of dimension e^(N^α), 1&lt;α&lt;2, remains open.",
+  "doi": "10.5281/zenodo.25627189",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Finiteness of the sector space of translation-invariant stabilizer codes in dimension two",
+  "url": "https://zenodo.org/records/25627184",
+  "published": "2026-12-25",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "Cheng, Higson, Polo Ojito and Prodan attach a sector space to every admissible Lagrangian stabilizer model. We show that this space is finite and T_0 for every translation-invariant model in dimension at most two, over every finite abelian coefficient group. This was known when the exponent of the group is square-free. The stabilizer module is then projective over a group ring; in general it is only maximal Cohen–Macaulay, and the vanishing of its first Ext module is enough.",
+  "doi": "10.5281/zenodo.25627184",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quadratic forms with five large singular values have bounded densities",
+  "url": "https://zenodo.org/records/25627180",
+  "published": "2026-12-25",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "Let X_1,…,X_n be independent real random variables with densities bounded by K, and let Q=X^TAX+b^TX+c with A real symmetric. We prove that if the fifth singular value of A is at least s&gt;0, then Q has a density bounded by 270 K^2/s, uniformly in n, b, c, the rest of the spectrum of A and the laws of the X_i. The proof combines a decay estimate for the characteristic function of Q in terms of the crossing volumes of an off-diagonal block of A, a random sign argument that, in the absence of a pivot, turns 2m-1 large eigenvalue moduli into m large singular values of such a block for m∈{1,2,3}, and conditioning on one or two coordinates when A has a large diagonal entry or a large principal 2×2 minor.",
+  "doi": "10.5281/zenodo.25627180",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Cloud Computing in Rural Education Services: A PRISMA Systematic Review of Impacts, Adoption Drivers, and Challenges",
+  "url": "https://doi.org/10.68893/eip006",
+  "published": "2027-12-25",
+  "authors": [
+   "Jianfeng Su",
+   "Shurui Guo",
+   "Huiyun Teng"
+  ],
+  "summary": "Cloud computing has revolutionized numerous fields that demand substantial computational capabilities, and education is among the sectors where its impact matters most for equity. Within cloud environments, computing resources are accessible as services, thereby simplifying their allocation and releasing schools from heavy capital and maintenance costs. This systematic review, conducted following the PRISMA guidelines, searched 2,099 records across OpenAlex and Crossref with a query purpose-built for rural education; after deduplication, title and abstract screening, and full-text eligibility assessment, 20 peer-reviewed studies met the inclusion criteria. It synthesizes the impacts, adoption drivers, and challenges of cloud computing technologies in rural education services, as evidenced by applications in resource sharing, distance and blended learning, school informatization, and education administration across 10 countries. The review finds that cloud computing widens access to digital resources and qualified instruction, supports personalized and collaborative learning with measurable gains in writing performance and cognitive development, and lowers the cost of IT provision f",
+  "doi": "10.68893/eip006",
+  "arxiv_id": null,
+  "query": "photonic computing accelerator",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ }
+]

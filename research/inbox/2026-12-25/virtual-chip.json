@@ -1,0 +1,366 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Habib-Ullah1/Biosurfactant-Physiology-Analysis: Analysis for the Microbiological Research submission",
+  "url": "https://zenodo.org/records/25625689",
+  "published": "2026-12-25",
+  "authors": [
+   "Habib Ullah"
+  ],
+  "summary": "Statistical analysis pipeline and processed data for the manuscript &quot;Biosurfactant production under cold-saline stress is a strain-specific trait independent of phylogeny and biosynthetic gene content&quot;. Includes the corrected physiology dataset, the strain-ID crosswalk, the genomic input tables and the full R pipeline. See docs/DATA_NOTES.md for the corrections applied.",
+  "doi": "10.5281/zenodo.25625689",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "LiDAR-based canopy bulk density mapping: disentangling fuel-mass prediction, vertical reconstruction and geographical transferability. Data, models and reproducibility workflows.",
+  "url": "https://zenodo.org/records/25526104",
+  "published": "2026-12-22",
+  "authors": [
+   "Viedma, Olga",
+   "Alonso Ponce, Rafael",
+   "Moreno, José M.",
+   "Correia, Alexandra"
+  ],
+  "summary": "This repository accompanies the manuscript &ldquo;Disentangling methodological constraints on LiDAR-based canopy bulk density mapping: from fuel-mass prediction and vertical reconstruction to geographical transfer and regional extrapolation&rdquo;. The repository provides the scientific data products, statistical models, methodological implementations and reproducibility workflows developed to investigate canopy fine-fuel load (CFL) prediction and canopy bulk density (CBD) reconstruction using airborne laser scanning (ALS) and forest inventory information. The methodological framework combines the Spanish National Forest Inventory (IFN4), independent external forest inventories, ALS-derived structural predictors and individual-crown leaf area density (LAD) profiles. It addresses the influence of allometric references, predictor representation, vertical fuel reconstruction and geographical applicability on canopy fuel estimation and regional mapping. An additional independent destructive biomass dataset from 44 Portuguese Pinus pinea trees was used to evaluate the alternative allometric equations underlying the CFL reference estimates. This analysis examined size-dependent differenc",
+  "doi": "10.5281/zenodo.25526104",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "UzPII-Leak and UzGuard: benchmark, code and filter outputs for personal identifier leakage in Uzbek text",
+  "url": "https://zenodo.org/records/25622732",
+  "published": "2026-12-25",
+  "authors": [
+   "Axmadaliyev, Mansurbek",
+   "Rahmatov, Furqat A.",
+   "Axmadaliyeva, Sevaraxon"
+  ],
+  "summary": "Synthetic paired benchmark of 37,900 Uzbek texts for measuring how joined case endings, script and number format change the leakage of personal identifiers through privacy filters. It also holds 13,440 further texts (new names, new openings, typing errors and harmless look-alike numbers), 3,200 texts with numbers read aloud, 100 natural messages, the UzGuard filter, the outputs of all evaluated filters and scripts that recompute the tables. All identifiers are synthetic.",
+  "doi": "10.5281/zenodo.25622732",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Black-hole capture convexity, photon-ring stress deficits, radial degeneracy, and Event Horizon Telescope comparisons",
+  "url": "https://zenodo.org/records/25622381",
+  "published": "2026-12-25",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "We establish a geometric, energetic, and spectral comparison theory for light capture and photon rings in asymptotically flat stationary axisymmetric black-hole exteriors with Boyer-Lindquist Killing block, C^3 mass profile m(r), and optional radial factor g_rr = Sigma / (chi(r) Delta). The captured sky set C is compact and strictly convex even with multiple photon regions, and for a sin(i) &gt; 0 any nondegenerate C^2 arc reconstructs active radii, Delta(r_*), and R''(r_*) (fixing instability when chi = 1) given scale, origin, axis, a, and i. Under the Dominant Energy Condition at h &gt; M, we prove sharp Kerr and Kerr-Newman enclosures, |C| &lt;= 27 pi M^2, and L(dC) &lt;= 6 sqrt(3) pi M with unique Schwarzschild equality. Under the Null Energy Condition (NEC), we prove gamma &lt;= pi, Kerr rigidity chi = 1, and the exact Kerr-Newman NEC interval 0 &lt;= delta &lt;= delta_* in chi = 1 + delta/r^2. For real-analytic m, chi at single-barrier equatorial intercepts, we construct outgoing scalar quasinormal modes with O(N^-1) frequency error (obeying gamma_chi/pi &lt;= 1 under NEC) and compare with Event Horizon Telescope Sgr A* and M87* data.",
+  "doi": "10.5281/zenodo.25622381",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Mu-rhythm lateralisation and the decoding of motor imagery: analysis code and derived data for a two-stage study of 105 people",
+  "url": "https://zenodo.org/records/25602268",
+  "published": "2026-12-25",
+  "authors": [
+   "Qudus, Raheem",
+   "Pradhan, Ashok Kumar"
+  ],
+  "summary": "Code and derived results of a secondary analysis of the EEG Motor Movement/Imagery Dataset v1.0.0 (PhysioNet, https://doi.org/10.13026/C28G6P). Contains trial-level decoder predictions, band-power features and per-person results for coded participants, and all scripts needed to recompute the reported statistics. Contains no EEG recordings. The study has a discovery stage (40 people) and a replication stage (65 other people from the same dataset); it is not a validation in an independent sample. Not for clinical use. Code is under the MIT licence; derived data, figures and documentation are under CC BY 4.0. Contains information derived from the source dataset, which is made available under the Open Data Commons Attribution License 1.0.",
+  "doi": "10.5281/zenodo.25602268",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication data and code for \"How spatial dependence in bathymetric errors affects minimum under-keel clearance along simulated transits\"",
+  "url": "https://zenodo.org/records/25624516",
+  "published": "2026-12-25",
+  "authors": [
+   "Nguyen, Quang Duy"
+  ],
+  "summary": "This dataset provides the replication data and source code supporting the research article &ldquo;How spatial dependence in bathymetric errors affects minimum under-keel clearance along simulated transits&rdquo;. The repository includes processed hydrographic survey data, derived bathymetric grids, water level observations, vertical datum transformation inputs, simulated vessel trajectories, spatial covariance models, Monte Carlo simulation results, and numerical verification scripts. The analysis investigates how spatial dependence in bathymetric errors influences minimum under-keel clearance through changes in local clearance distributions and dependence between successive vessel positions. It includes two reference tracks, six additional simulated tracks, 36 sensitivity configurations, and 504 leave-one-batch-out checks. The replication package contains MATLAB, Python and C++ source code, input datasets, archived simulation outputs, and documentation for reproducing the principal numerical results reported in the manuscript. A separate archive contains 47 MAT files for replaying the reference simulations. The original hydrographic and environmental data were obtained from public",
+  "doi": "10.5281/zenodo.25624516",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Authority to Permit: Artificial Intelligence and the Power to Commit Another Person's Work",
+  "url": "https://zenodo.org/records/25626496",
+  "published": "2026-12-25",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "In November 2024, HarperCollins confirmed an agreement permitting an artificial intelligence company to train its systems on selected titles from the publisher&rsquo;s nonfiction backlist. The proposed license offered $5,000 per title, divided equally between the publisher and the author, for a nonexclusive term of three years. The author&rsquo;s share would remain separate from any outstanding advance. Upon expiration, the technology company would have to renew the agreement or discontinue its use of the material for training, fine-tuning and testing. Each author received an addendum to an existing publishing contract and could accept or decline the proposal. Daniel Kibblesmith, a comedy writer whose literary agency forwarded the offer concerning a picture book published in 2017, made the memorandum public and refused. He observed that much of his work had already been used without anyone asking him. This was the first occasion on which he had been given the opportunity to decline. The Authority to Permit: Artificial Intelligence and the Power to Commit Another Person&rsquo;s Work examines the circumstances under which a publisher, platform, representative, professional associatio",
+  "doi": "10.5281/zenodo.25626496",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Collection localities of ticks (Acari: Ixodida) in Algeria, Morocco and Tunisia: register, geographical findings and climate comparisons",
+  "url": "https://zenodo.org/records/25410699",
+  "published": "2026-12-25",
+  "authors": [
+   "Amara Korba, Raouf",
+   "Boulaouad, Belkacem Aimene",
+   "Boubidi, Saïd Chaouki",
+   "Kernif, Tahar"
+  ],
+  "summary": "This dataset contains a register of 135 tick collection localities (Acari: Ixodida) in Algeria, Morocco and Tunisia, documented in 65 publications, and a table of geographical findings (Tables S1 and S2 of the associated article). The register comprises 91 stations, 19 geographical areas and 25 administrative areas, with the source, position and geographical check of each locality and its links to the rows of a published compilation of tick records. A reference index accounts for 754 records in 125 country-specific entries. The archive also includes climate and elevation comparisons for seven collection stations and one separately reported site where no ticks were found. The comparisons report the value at the compilation point, the median within the uncertainty circle and the value at the published coordinate as interpreted from the source. An exploratory check assesses the sensitivity of the seven station comparisons to rounding of the published coordinates. The README documents the files and explains how to check the tables and reproduce the comparisons, Tables 1 and 2 and Fig. 2 using WorldClim layers.",
+  "doi": "10.5281/zenodo.25410699",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and replication code for: Do women lead green? The roles of organizational hierarchies and ownership structures in shaping gendered ETP adoption behavior",
+  "url": "https://zenodo.org/records/25626324",
+  "published": "2026-12-25",
+  "authors": [
+   "Rony, Mohammad"
+  ],
+  "summary": "This repository contains the datasets and Stata estimation code associated with the manuscript entitled &ldquo;Do women lead green? The roles of organizational hierarchies and ownership structures in shaping gendered ETP adoption behavior.&rdquo; The datasets are derived from the Survey of Manufacturing Industries 2019 (SMI-2019), conducted by the Bangladesh Bureau of Statistics (BBS). The repository includes the initial analytical dataset, intermediate datasets used at different stages of the estimation process, and the Stata do-file documenting the empirical analysis. The estimation procedures cover descriptive statistics, baseline linear probability models, organizational hierarchy and foreign ownership heterogeneity analyses, and robustness estimations.",
+  "doi": "10.5281/zenodo.25626324",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supplementary Data for Cross-Regional Variability of Lunar Boulder Size Distributions and Threshold-Dependent Surface Exposure (Tables S1–S12)",
+  "url": "https://zenodo.org/records/25626165",
+  "published": "2026-12-25",
+  "authors": [
+   "Zhang, Jun"
+  ],
+  "summary": "This dataset contains the supplementary data (Tables S1&ndash;S12) accompanying the manuscript entitled &ldquo;Cross-Regional Variability of Lunar Boulder Size Distributions and Threshold-Dependent Surface Exposure,&rdquo; submitted to Journal of Geophysical Research: Planets . The supplementary tables document study-region metadata, data harmonization and quality control, boulder size-frequency distribution (SFD) fitting, threshold-dependent surface exposure, statistical comparisons, and sensitivity analyses across 33 lunar study regions. Formal regional model comparisons are restricted to 26 sample-supported regions with at least 100 boulders at or above their respective operational lower fitting thresholds. Dataset contents Table S1: Complete metadata, geological settings, observational characteristics, and source provenance for the 33 lunar boulder study regions. Table S2: Region-level quality control, conservative deduplication, operational thresholds, and descriptive boulder-size statistics. Table S3: Threshold-conditioned descriptive statistics for the seven regions with complete mapped areas. Table S4: Complete power-law and shifted-exponential fitting results, parameter es",
+  "doi": "10.5281/zenodo.25626165",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SWOT–HydroLAKES Intra-Lake Hydraulic Coupling Catalog v3 and code for estimating lake storage errors",
+  "url": "https://zenodo.org/records/25624966",
+  "published": "2026-12-25",
+  "authors": [
+   "Li, Jiuyi"
+  ],
+  "summary": "A satellite can record an apparent change in lake level when successive tracks cross different pools. Even if a track stays over the same pool, extrapolating that pool&rsquo;s rise or fall to both pools can distort the estimated change in storage. This dataset and the accompanying Python code allow users to examine these two sources of error separately. The catalog links 1,542 HydroLAKES lake polygons to two water bodies each. The primary sample comprises 805 systems in which the smaller pool covers at least 1 km&sup2;. An extension includes 737 systems with smaller second pools. The archive contains 68,434 paired water-level observations from the Surface Water and Ocean Topography (SWOT) mission, catalog attributes and geometries, and derived ICESat-2 laser observations for a subset of systems. It also includes the source tables, figures and analysis scripts for the associated study. Selection depends on repeated satellite coverage of both pools. The sample cannot be used to estimate how common hydraulic decoupling is among all lakes.",
+  "doi": "10.5281/zenodo.25624966",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supporting Research Materials for: Humidity control, not cooling, drives the value of smart evaporative storage: a biophysical–economic model for smallholder tomato systems in Nigeria",
+  "url": "https://zenodo.org/records/25625436",
+  "published": "2026-12-25",
+  "authors": [
+   "Fadeyibi, Adeshina",
+   "Adekiigbe, Abiodun Yunus",
+   "Isiaq, Opeyemi Muhammedbashir",
+   "Afolabia, Olayinka Abdulrahman"
+  ],
+  "summary": "The supplementary dataset comprises experimental measurements and computational outputs supporting the development and evaluation of the smart evaporative storage system. It includes: (i) microclimate data , comprising temperature, relative humidity and pump-operation records from three experimental runs; (ii) tomato storage-mass data , documenting daily mass changes in chamber-stored and ambient-stored tomato lots over seven days; (iii) texture data , containing force measurements under different storage conditions and sampling days, with measurement-status labels retained; and (iv) factorial simulation data , comprising 900 modelled scenarios across five Nigerian locations, 12 months, five relative-humidity set-points and three evaporative-pad effectiveness levels. The supplementary material also provides the Python scripts used for biophysical modelling, model validation, climate simulation, statistical analysis, economic assessment, sensitivity analysis and figure generation.",
+  "doi": "10.5281/zenodo.25625436",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Influence of Orbital Forcing on Pre-Snowball Earth Surface Temperature and Snowball Earth Initiation in Low-Resolution CESM 1.2.2",
+  "url": "https://zenodo.org/records/25623901",
+  "published": "2026-12-25",
+  "authors": [
+   "Wu, Jia-Cheng"
+  ],
+  "summary": "This dataset contains the data presented in the figures of the science paper \" Influence of Orbital Forcing on Pre-Snowball Earth Surface Temperature and Snowball Earth Initiation in Low-Resolution CESM 1.2.2 \" and the corresponding plotting code.",
+  "doi": "10.5281/zenodo.25623901",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 14,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MODIS Aerosol Optical Depth Databases for Georeferenced (Fuzzy) Pattern Mining",
+  "url": "https://zenodo.org/records/25624650",
+  "published": "2026-12-25",
+  "authors": [
+   "Kiran, Rage Uday"
+  ],
+  "summary": "Georeferenced transactional, temporal, fuzzy transactional and fuzzy temporal databases of high aerosol loading, derived from the daily MODIS aerosol optical depth (AOD) at 550 nm of Terra (MOD04_L2) and Aqua (MYD04_L2), merged Dark Target and Deep Blue retrievals over land and ocean, as served by NASA's Global Imagery Browse Services (GIBS). An item is a 0.5&deg; &times; 0.5&deg; grid cell, written as its centre Point(longitude latitude) (WGS84); a transaction is one day, from 24 February 2000 to 16 November 2026, and a cell belongs to it if the mean AOD of its valid Terra and Aqua pixels on that day is at least 0.5 (at least 2 valid pixels). In the fuzzy databases, the mean AOD is converted into memberships of three categories (high, very high, extreme). Neighbourhood files list the cells within 40, 60 and 80 km of every cell. The databases are in the input formats of PAMI (PAttern MIning), an open-source Python library for pattern mining (https://github.com/UdayLab/PAMI). The record contains (i) the unmodified daily GIBS images (0.25&deg;, PNG) in archives rawFiles_&lt;satellite&gt;_&lt;year&gt;.zip , the colour table and the list of days without an image; (ii) the Python progra",
+  "doi": "10.5281/zenodo.25624650",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Deep Learning Versus Statistical Models for Forecasting Monthly Measles Cases in the Democratic Republic of the Congo",
+  "url": "https://zenodo.org/records/25625771",
+  "published": "2026-12-30",
+  "authors": [
+   "Marie Alice Tshiela Nkuna"
+  ],
+  "summary": "Abstract: Measles remains a leading vaccine-preventable cause of child mortality in the Democratic Republic of the Congo (DRC), where recurrent epidemics strain a fragile health system. Shortterm forecasts of measles activity could support earlier outbreak response, but the added value of deep learning over simpler forecasting methods has rarely been tested with African surveillance data. This study compared seven one-month-ahead forecasting approaches on 168 months (January 2012 to December 2025) of national measles cases from the World Health Organization case-based surveillance system: persistence, seasonal naive, seasonal autoregressive integrated moving average (SARIMA), random forest, univariate and multivariate long short-term memory (LSTM) networks, and a gated recurrent unit (GRU) network. We used lagged first-dose measles vaccine coverage and seasonal terms as covariates. We trained models on 2012&ndash;2020, tuned on 2021&ndash;2022, and evaluated on an untouched test period (2023&ndash;2025, 36 months); each recurrent network was trained with ten random seeds. The GRU (mean absolute error 216 cases per month; R&sup2; = 0.48) and SARIMA (216 cases; R&sup2; = 0.43) achiev",
+  "doi": "10.35940/ijitee.A1324.16011226",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Optimisation algorithm for fault diagnosis and repair of distribution network based on hybrid intelligence",
+  "url": "https://doi.org/10.1504/ijetp.2028.10083029",
+  "published": "2028",
+  "authors": [
+   "Xiaoling Ju",
+   "Jiabin Chen",
+   "Bao Wu",
+   "Hong Yu",
+   "Chengshou Yang"
+  ],
+  "summary": "",
+  "doi": "10.1504/ijetp.2028.10083029",
+  "arxiv_id": null,
+  "query": "SHA-256 ASIC energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {}
+ }
+]
