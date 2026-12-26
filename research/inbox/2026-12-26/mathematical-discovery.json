@@ -1,0 +1,203 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Fibonacci's odd-number triangle as a picture: code, figures and interactive explorer",
+  "url": "https://zenodo.org/records/25653167",
+  "published": "2026-12-26",
+  "authors": [
+   "Kumar, Jayant"
+  ],
+  "summary": "Python scripts, figures and an interactive HTML explorer accompanying the article \" Fibonacci's odd-number triangle as a picture: columns, diagonals and a constellation of prime-producing quadratics \" (submitted to the Journal of Mathematics and the Arts). Each cell of the triangle is located by its column and its diagonal, U(J,i) = (i+J)^2 - (J-i) - 1. The archive reproduces the article's figures and tables: a column-wise proof of Nicomachus's theorem, crossing laws locating the odd squares and Euler's 41^2, prime censuses of 1,000 columns and 1,000 diagonals, the golden diagonal, and the colour-blind-safe 'constellation' images. The explorer (05_interactive_html/odd_triangle_constellation.html) runs in any browser without installation. Licence: code under the MIT Licence; figures (figures/*.png) under CC BY 4.0.",
+  "doi": "10.5281/zenodo.25653167",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Trees of diameter seven are determined by their chromatic symmetric functions",
+  "url": "https://zenodo.org/records/25654164",
+  "published": "2026-12-26",
+  "authors": [
+   "Yan, Shuhao"
+  ],
+  "summary": "We prove that every finite tree of diameter seven is determined up to isomorphism by its ordinary chromatic symmetric function among all finite trees, with no assumptions on the diameter, order, degrees, or branch multiplicities of the comparison tree. Pruning all leaves twice reduces a diameter-seven tree to a double star whose central edge partitions the remaining components into rooted branches of height at most two. Once the unoriented multiset of these branches is known, the chromatic symmetric function determines the allocation of all branches to the two ends up to reversal, by rooted factorization. The main body of the paper reconstructs this unoriented branch multiset unconditionally via connected-set extraction, marked partition sums, and a case analysis organized by the matching number of the zero forest (the forest induced by the nonleaf vertices having no leaf neighbours in the original tree). In v2.0.0, Section 7 is revised to treat the coincident index h = b + 1 explicitly. New in v2.0.0 &mdash; Complete 0-sorry Lean 4.36.0 formalization. The full diameter-seven reconstruction theorem is now unconditionally machine-verified in Lean 4.36.0 (D7.diameter_seven in lean/D7",
+  "doi": "10.5281/zenodo.25654164",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Every Periodic Planar Triangulation Admits a Fixed Linear Chart for Cardy's Formula in Fair Site Percolation",
+  "url": "https://zenodo.org/records/25653072",
+  "published": "2026-12-26",
+  "authors": [
+   "Goel, Dave"
+  ],
+  "summary": "For each doubly periodic planar triangulation, we prove that a single orientation-preserving real-linear change of coordinates gives Cardy's crossing formula in the scaling limit of independent fair site percolation. The chart is determined by stationary microscopic energies. In this chart the exploration interface, the loop collection and the quad-crossing configuration each converge in law along the full sequence of mesh sizes tending to zero. The new estimate controls the squared norm of a weighted orthogonal field on rims leaving a disk, even after maximizing over exterior colorings. We obtain bounds of every finite order. The proof represents a deep excursion of a rim, up to its exact directed edges in a smaller disk, using two fans on a sphere. Three-arm estimates control failure of this representation in a collar independent of the smaller disks used in a recursion. This eliminates the possible loss of energy on rare configurations in the previously known subsequential limits. Lean 4 source: https://github.com/david44hello/paper_fixed_linear_chart_percolation_triangulations/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and s",
+  "doi": "10.5281/zenodo.25653072",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Conflict-Aware Adaptive Gamification (CAAG): Research Materials, Formal Model and Computational Verification",
+  "url": "https://zenodo.org/records/25654678",
+  "published": "2026-12-26",
+  "authors": [
+   "Négyesi, Péter"
+  ],
+  "summary": "This research and reproducibility package accompanies the theoretical study Beyond Engagement: A Conflict-Aware Theoretical Framework for Adaptive Gamification in Digital Learning Environments . Conflict-Aware Adaptive Gamification (CAAG) is a theoretical framework that integrates digital pedagogy, motivational theory, constructive alignment, and multi-objective decision-making. It distinguishes observed outcome misalignment, pairwise goal conflicts, decision-level compromise, diagnostic uncertainty, and normative inadmissibility. The package includes: A literature screening register comprising 439 unique bibliographic records; A conceptual extraction matrix covering 78 prioritized publications and 16 analytical dimensions; Database search strategies, source verification records, and methodological documentation; An extended formal mathematical specification, including definitions, analytical arguments, counterexamples, and a worked mathematics education example; Executable Python code and computational verification results covering 25 targeted tests, 1,206 alternative sets, and 15,471 set&ndash;tolerance combinations; Supplementary scientific figures and extended comparative analy",
+  "doi": "10.5281/zenodo.25654678",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 8,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "mxym/math: Sharp inertia bounds for entanglement witnesses and quadratic tests for absolute separability",
+  "url": "https://zenodo.org/records/25654692",
+  "published": "2026-12-26",
+  "authors": [
+   "mxym",
+   "Codex"
+  ],
+  "summary": "Yongxian Zhang · appt-spectral-families-v1.0.0-rc.4 · 26 December 2026 UTC English guide · 中文目录 · Source fa954a66 These AI-assisted research drafts address Open Quantum Problem 15 . The general APPT versus AS question remains open here. The proofs have not been independently reviewed or certified in Lean. No priority claim is made. New in rc.4 How many negative eigenvalues can a witness have? If a complex bipartite entanglement witness has $p$ strictly positive and $q$ strictly negative eigenvalues, then $q\\le\\lfloor(p-1)^2/4\\rfloor$. This bound is attained for every $p\\ge3$ in suitable dimensions. The bilinear proof identifies the local supports at equality. It also shows that $p\\le4$ rules out detection of any PPT state. What remains with five positive eigenvalues? A witness with $p=5$ that detects an APPT state must itself be supported on a $3\\times3$ tensor product. The reduction leaves the problem inside these dimensions open. What does a single quadratic equation test? For every orientation and each linear combination of the two-by-two minors, a pure-state decomposition on its zero set exists exactly when $\\lambda_1\\le\\lambda_{N-1}+2\\sqrt{\\lambda_N\\lambda_{N-2}}$ for decreasi",
+  "doi": "10.5281/zenodo.25654692",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 440,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Spine-Tilt Invariance & Mandelbrot Bulk Decoupling (#677), Odd-c Green-Tauberian & Ergodic Drift (#275-#276), and SB Near-Limit Splits: Lean 4 Formalisation",
+  "url": "https://zenodo.org/records/25654584",
+  "published": "2026-12-26",
+  "authors": [
+   "Pang, Ignatius"
+  ],
+  "summary": "collatz-lean4-draft-manuscripts provides standalone, self-contained Lean 4 ( v4.36.0 ) formalisation extracts and exact Python/SymPy/Rust verification suites distilled from collatz-lean4-verified . Release v1.48.0 spans two audited Lean 4 suites ( 953 total #print axioms -verified principal declarations across 1,033 Lean v4.36.0 files, 504,229 lines, zero sorryAx , zero Lean.ofReduceBool , zero maxHeartbeats overrides, zero private helper clones across both suites , alongside the separate 5-file Lean v4.34.1 stern-brocot-delta2-cycles/oai-bridge-lean4/ bridge): stern-brocot-delta2-cycles/lean4/ ( 854 .lean files: 853 zero- sorry targets + isolated Mathlib-only Challenge.lean , 410,726 lines, 677/677 audited declarations, 0 clones, near-limit 17 ) and post-tao-density-bridge/lean4/ ( 179 .lean files, 93,503 lines, 276/276 audited declarations, 0 oversized, 0 near-limit, 0 clones). All 6/6 independent kernels passed Linux bwrap -sandboxed --paranoid lake comparator checks with EXIT=0 (archived fast 4/4 + full 20/20 ), supplemented by a 5/5 -kernel fast sanity confirmation ( 304.48s , EXIT=0 ). Additions in v1.48.0 (+3 declarations: SB #677 , PostTaoBridge #275 - #276 , top-4 SB near-",
+  "doi": "10.5281/zenodo.25654584",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 280,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dimensions of Spacetime in Kristang Creole-Indigenous Physics",
+  "url": "https://zenodo.org/records/25654070",
+  "published": "2026-12-26",
+  "authors": [
+   "Tuan Raja Naga Ultramar Kevin Martens Wong Zhi Qiang"
+  ],
+  "summary": "This paper provides the first formal academic overview of the Kristang theory of spacetime within a Kristang Creole-Indigenous ontology that recognizes the existence and ontological but non-material discernibility of dimensions beyond the three spatial dimensions ordinarily perceptible through existing human sensory faculties, known in Kristang as kumpridang, length or linearity (1D), largura, width or planarity (2D) and altura, spasu, height or space (3D). Dimensional reality beyond what is consciously available to us in these three dimensions is posited to extend infinitely, fractally and recursively, but in ways that are taxonomically organizable and discernible even without material-spatial perception of these, beginning with the fourth dimension, tempu, durasang, duration or time (4D), which as a spatial dimension is subconsciously or unconsciously still perceptible to most human beings through our understanding of our own inner worlds, Selves, psyches and/or other ontologically material objects as they pass through time, with all other dimensions successively less perceptible thereafter. After an introduction to revitalized Kristang thought, I introduce dreamfishing or sunyes",
+  "doi": "10.5281/zenodo.25654070",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Hausdorff dimension of the critical almost Mathieu spectrum and the irrationality exponent",
+  "url": "https://zenodo.org/records/25653850",
+  "published": "2026-12-26",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "Let Σ_α be the spectrum of the critical almost Mathieu operator with irrational frequency α. We prove that the Hausdorff dimension of Σ_α is at most 1/μ(α), where μ(α) is the irrationality exponent of α, and that its 1/2-dimensional Hausdorff measure vanishes when the partial quotients of α are unbounded, hence for Lebesgue almost every α. Jitomirskaya and Krasovsky had shown that the dimension never exceeds 1/2, and Becker, Jitomirskaya and Krasovsky that the 1/2-measure is finite. Avila, Last, Shamis and Zhou had shown that the dimension is zero when q_(n+1) grows exponentially in q_n along a subsequence, q_n being the denominators of the convergents. The proof starts from the singular Jacobi representation of Jitomirskaya and Krasovsky and a commutator identity of Becker, Jitomirskaya and Krasovsky. It then compares blocks of lengths q_(n+1) and q_n: outside q_n short intervals, long-block eigenvectors are exponentially small at both ends.",
+  "doi": "10.5281/zenodo.25653850",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Certifying Floating-Point Dual Bounds and Disjunctive Cuts from Partial Branch-and-Bound Trees: Leaf Masking, Two-Vector GMICs, and Negative Findings",
+  "url": "https://zenodo.org/records/25654217",
+  "published": "2026-12-26",
+  "authors": [
+   "Fischetti, Matteo"
+  ],
+  "summary": "Disclaimer (unverified AI-generated preprint). This technical note, companion slide deck, and reproducibility archive were generated by AI models as an exercise during the author's research on Consensus-Gated Lateral Prompting (arXiv:2612.17067, Zenodo DOI: 10.5281/zenodo.25061495). The author commissioned and deposited this package on Zenodo, has not checked the proofs or code, and makes no claim that they are correct, complete, or new. It is not peer reviewed and will not be submitted to a journal in its current form. Please verify every statement independently before relying on or citing it. Version v2 (2026-12-26 — exposition revision): Rewritten for human readability using Proof4Humans v2.3 : every technical term is defined at first use, undefined pseudo-technical phrases and dense modifier stacks are eliminated, the 3-leaf worked example is placed up front in Section 2.1, and general mathematical ideas (Section 2) are cleanly separated from floating-point implementation details (Section 3) and MIPLIB 2017 experiments (Section 4). All theorems, proofs, and numerical datasets are preserved from v1. We study how approximate floating-point dual multipliers from a partial branch-a",
+  "doi": "10.5281/zenodo.25654217",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

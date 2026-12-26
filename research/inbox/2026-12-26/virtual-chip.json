@@ -1,0 +1,336 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Geometry-Aware Noise-Robust Quantum Kernel Generalization with Adaptive Rank Truncation for NISQ-Era High-Dimensional",
+  "url": "https://zenodo.org/records/25651258",
+  "published": "2026-10-30",
+  "authors": [
+   "Mr. Tulsi Ram Sharma"
+  ],
+  "summary": "Quantum kernel methods offer a promising route to high-dimensional classification on near-term quantum devices, yet their practical deployment is severely limited by statistical noise and bias in the estimated kernel matrix, which degrade generalization when the matrix is passed directly to a classical support vector machine. We propose a geometry-aware noise-robust framework that replaces heuristic hyperparameter tuning with theoretically grounded generalization estimators tailored to noisy intermediate-scale quantum hardware. The proposed approach constructs a validation functional that jointly accounts for measurement noise and label noise through noise-corrected kernel-target alignment, empirical Rademacher complexity, and spectral effective dimension, and the feature map parameters are selected by minimizing this functional. Moreover, a concentration-calibrated adaptive rank truncation module processes the assembled kernel matrix before classical optimization; it estimates the intrinsic dimensionality from the spectral entropy, monitors a kernel concentration index to detect collapse toward constant similarity, and determines the truncation rank through a generalization gap ce",
+  "doi": "10.5281/zenodo.25651258",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "fgkb-llm: FunGramKB deep conceptual semantics for open LLMs (code and FGKB-Reason benchmark)",
+  "url": "https://zenodo.org/records/25654880",
+  "published": "2026-12-26",
+  "authors": [
+   "Arcas-Túnez, Francisco",
+   "Periñán-Pascual, Carlos"
+  ],
+  "summary": "Code, benchmark generator and preregistered analysis for a controlled comparison of ways of supplying FunGramKB meaning postulates to open LLMs (graph context, dense retrieval and a neuro-symbolic pipeline that translates questions into COREL queries answered by an answer-set-programming reasoner), evaluated on FGKB-Reason, a bilingual (English/Spanish) benchmark of deep lexical-conceptual reasoning.",
+  "doi": "10.5281/zenodo.25654880",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 9,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Measuring Verification Collapse and Structural-Gating Amplification in Automated Scientific Discovery",
+  "url": "https://zenodo.org/records/25648551",
+  "published": "2026-12-26",
+  "authors": [
+   "Aksman, Michael"
+  ],
+  "summary": "This technical note establishes a practical measurement protocol for testing verification collapse in automated scientific discovery pipelines, such as generative materials design paired with high-fidelity quantum simulations . It shows that verification bottlenecks break down into three distinct, directly measurable drivers&mdash;declining candidate precision, growing structural complexity, and queue congestion&mdash;and proves that even modest drops in hit-rate precision can cause verified discovery throughput to peak and collapse on an otherwise parallel computing cluster. The note also provides a sharp operational test separating ordinary yield dilution under a fixed hardware or laboratory ceiling from true verification collapse, where pushing generation faster actively reduces confirmed discoveries per unit of time and energy. Finally, it proves that adding a fast structural admissibility filter to reject physically invalid proposals before expensive simulation amplifies both peak verified throughput and energy efficiency in direct proportion to the share of false candidates removed, paired with a four-variable telemetry checklist ready for live benchmark logs.",
+  "doi": "10.5281/zenodo.25648551",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "future-technologies": 3,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "poster",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SIMILERA: SIMulation and Implementation Lab for Education on Reconfigurable Arrays",
+  "url": "https://zenodo.org/records/25648198",
+  "published": "2026-12-26",
+  "authors": [
+   "Choudhury, Sajid Muhaimin"
+  ],
+  "summary": "Free FPGA lab software for university courses, using open-source tools: a Windows application (SIMILERA Lab) and a browser edition (SIMILERA Web) for editing and simulation.",
+  "doi": "10.5281/zenodo.25648198",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Research Data for Photobiomodulation and Molecular Hydrogen in CNS Disorders: A Systematic Review of Neuroprotective Mechanisms, Functional Outcomes, and Therapeutic Heterogeneity",
+  "url": "https://zenodo.org/records/25651791",
+  "published": "2026-12-26",
+  "authors": [
+   "Kim, Seong-Min",
+   "Lee, Suk-Woo",
+   "Kim, Sang-Chul",
+   "Park, Gwan-Jin",
+   "Kim, Young-Min",
+   "Chai, Hyun-Seok",
+   "Kim, Hoon"
+  ],
+  "summary": "This dataset supports a systematic review of photobiomodulation (PBM) and molecular hydrogen (H₂) in preclinical central nervous system (CNS) disease models. The dataset comprises records for 161 included reports, consisting of 159 monotherapy reports and two combination-therapy reports. It includes database search strategies, PRISMA study-selection and search audit records, report-level data extraction, 44 treatment-parameter landscapes, and SYRCLE risk-of-bias assessments. These materials are provided to support research transparency, data traceability, and reproducibility of the descriptive evidence synthesis. Detailed file descriptions, data interpretation guidelines, and limitations are provided in the accompanying README document and individual workbooks.",
+  "doi": "10.5281/zenodo.25651791",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DATASET: LIGHTNING-TRACKING BASED THUNDERSTORM CLIMATOLOGY OVER INDIA (2019-2025)",
+  "url": "https://zenodo.org/records/25268117",
+  "published": "2026-12-16",
+  "authors": [
+   "Patil, Akshay",
+   "Biswasharma, Dr. Rupraj"
+  ],
+  "summary": "README LIGHTNING-BASED THUNDERSTORM CLIMATOLOGY OVER INDIA (2019-2025) ================================================================ 1. GENERAL INFORMATION This data collection contains processed thunderstorm characteristics derived from lightning observations using a lightning-based storm-tracking framework. The two products describe the spatial distribution and regional diurnal variability of thunderstorms over India during 2019-2025. Study period: January 2019 to December 2025 (seven years). File format: NetCDF-4 (.nc), with embedded variable and coordinate metadata. Keywords: lightning, thunderstorms, storm tracking, climatology, India, propagation, diurnal variability. 2. FILE INVENTORY Dataset A: Annual 1 degree x 1 degree gridded climatology (7 files) India_1deg_Gridded_2019.nc through India_1deg_Gridded_2025.nc Dataset B: Annual regional diurnal climatology (7 files) Regional_Hourly_2019_IST.nc through Regional_Hourly_2025_IST.nc Each file represents one year and includes all three storm groups. The calendar year is indicated in the filename and the scalar 'year' coordinate. These are derived climatological products, not individual lightning flashes, individual storm tra",
+  "doi": "10.5281/zenodo.25268117",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "reactive-labs/hardware-verilog-verification",
+  "url": "https://huggingface.co/datasets/reactive-labs/hardware-verilog-verification",
+  "published": "2026-12-24",
+  "authors": [
+   "reactive-labs"
+  ],
+  "summary": "dataset · - · indirme 248 · beğeni 1 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 248,
+   "likes": 1,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Hybrid Mathematical Intelligence Framework for Quantifying Quantum-Classical Learning Efficiency, Computational Stability, and Predictive Reliability",
+  "url": "https://zenodo.org/records/25648046",
+  "published": "2026-12-26",
+  "authors": [
+   "Michael Marttinson Boakye, Ima Banoaga, B. Mohamed Harif & K. Perarasan"
+  ],
+  "summary": "The integration of quantum computing and classical machine learning has introduced new opportunities for improving computational intelligence, learning efficiency, and predictive performance across complex data-driven applications. This study proposes a Hybrid Mathematical Intelligence Framework (HMIF) for systematically evaluating quantum-classical learning efficiency, computational stability, and predictive reliability through multidimensional numerical assessment and comparative performance analysis. The proposed framework integrates quantum feature encoding, parameterized quantum circuits, classical optimization, hybrid learning architectures, and statistical performance evaluation into a unified computational assessment structure. The research adopts a comparative methodology using publicly available benchmark datasets, including Iris, Wine, Breast Cancer Wisconsin Diagnostic, and selected quantum machine learning benchmark results. The evaluation considers classification accuracy, F1-score, training efficiency, computational execution time, convergence consistency, and predictive reliability across classical machine learning, variational quantum classifiers, quantum kernel me",
+  "doi": "10.5281/zenodo.25648046",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Curated Dataset of Aqueous Ozone Second-Order Rate Constants for Organic Contaminants",
+  "url": "https://zenodo.org/records/25652639",
+  "published": "2026-12-26",
+  "authors": [
+   "Chen, Yun"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25652639",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Questionnaire, codebook, analysis plan and analysis code for: Trust in Artificial Intelligence Features or Trust in the Platform? A Pre-Registered Study of Consumption Values, Stigma and the Intention to Acquire Pre-Owned Goods in Qatar",
+  "url": "https://zenodo.org/records/25652224",
+  "published": "2026-12-26",
+  "authors": [
+   "Shorbaji, Mohamad Fouad",
+   "AlRoshoud, Abdullah Nabeel"
+  ],
+  "summary": "Materials of a cross-sectional survey of users of online resale platforms in Qatar: the questionnaire (English and Arabic), the codebook, the complete analysis plan as frozen before the main data collection, the AsPredicted registration (#325115), and the analysis code (R; Python for the sample size) with checksums. The file names are those of the supplementary files of the article. No participant data are included. As stated in the approved consent information, the anonymised dataset will be deposited after publication. The study was approved by the Institutional Review Board of Lusail University (LU/IRB/20-2026/20). The code was written with the help of a generative AI tool, as disclosed in the article. Many questionnaire statements are adapted from published scales; their sources are in the codebook. The licence covers the authors' own material; rights in the original scales stay with their authors.",
+  "doi": "10.5281/zenodo.25652224",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "other",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data for: A Joint Framework for Collocated Ultra-Long-Period Magnetotelluric and Geomagnetic Depth Sounding: Probing Earth's Electrical Conductivity from Crust to Deep Mantle",
+  "url": "https://zenodo.org/records/25651960",
+  "published": "2026-12-26",
+  "authors": [
+   "Li, Xin",
+   "Chen, Chaojian",
+   "Chen, Yun",
+   "Kuvshinov, Alexey",
+   "Deng, Yangfan",
+   "Zhang, Zhou",
+   "Zhu, Sheng"
+  ],
+  "summary": "This dataset is the supplementary data for the paper A Joint Framework for Collocated Ultra-Long-Period Magnetotelluric and Geomagnetic Depth Sounding: Probing Earth's Electrical Conductivity from Crust to Deep Mantle (authors: Xin Li, Chaojian Chen, Yun Chen, Alexey Kuvshinov, Yangfan Deng, Zhou Zhang, and Sheng Zhu), comprising three categories of files: MCMC Bayesian inversion outputs (including the 2-D posterior probability density matrix, mean conductivity models, and interface depth probability distribution), magnetotelluric (MT) response data (observed and predicted apparent resistivity and phase), and geomagnetic depth sounding (GDS) C-response data (observed and predicted real and imaginary parts of the C-response). A README.txt file is included to provide detailed descriptions of the format and content of each data file.",
+  "doi": "10.5281/zenodo.25651960",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 47,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "TinyK: A Small K Interpreter for Array-Oriented Machine-Learning Experiments",
+  "url": "https://zenodo.org/records/25651909",
+  "published": "2026-12-26",
+  "authors": [
+   "Thiry, Laurent"
+  ],
+  "summary": "TinyK is a 478-line C interpreter for a compact K subset, with a reproducible binary OCR experiment (digits 0 vs 1, 64-8-1 MLP) implemented in both K and plain Python. Code is MIT licensed; dataset files (digits01.csv, ocr01-data.k, ocr01-weights.json) are CC BY 4.0.",
+  "doi": "10.5281/zenodo.25651909",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Human–AI collaboration for diabetic retinopathy screening: a Bayesian diagnostic test-accuracy network meta-analysis",
+  "url": "https://zenodo.org/records/25650963",
+  "published": "2026-12-26",
+  "authors": [
+   "Wang, Ting Wei",
+   "Fang, Wei-Chieh",
+   "Tu, Yu-Kang",
+   "Wu, Yu-Te",
+   "Chou, Yu-Bai"
+  ],
+  "summary": "Data and code for \"Deep learning, human readers, and human&ndash;AI collaboration for diabetic retinopathy screening: a Bayesian network meta-analysis of diagnostic test accuracy\". This version replaces the data of the earlier versions: 30 tables were removed and 75 recounted. The archive holds the main analysis code in one file (analysis.R) with the JAGS models, the analysis dataset (181 eye-level and 46 patient-level 2&times;2 tables from 39 publications) with its data dictionary, the log of every correction with its reason, every output table, the protocol registration record (INPLASY202630009) and the PRISMA-DTA checklists. The fitted model objects (about 2.1 GB) are not included; they are available from the corresponding author on request. CHANGELOG.md lists all changes.",
+  "doi": "10.5281/zenodo.25650963",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 17,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication data and code for \"Policy Without Evidence: A Three-Level Measure of Artificial Intelligence Governance Disclosure by Malaysian Boards\"",
+  "url": "https://zenodo.org/records/25651109",
+  "published": "2026-12-26",
+  "authors": [
+   "Mushtaq, Saima",
+   "Hassan, Sallaudin",
+   "Shamsudin, Mohd Farid",
+   "Musa, Wardatul Aishah Binti"
+  ],
+  "summary": "Coded dataset, document manifest and analysis code behind every figure, table and statistical test reported in the paper. Thirty-six Malaysian listed organizations in three strata of regulatory attention are coded on four governance dimensions (fairness, transparency, accountability and privacy), giving 144 organization-dimension cells. Each cell takes the highest level found anywhere in that organization's corpus: 0 no AI-specific disclosure on that dimension, 1 an artifact is stated to exist, 2 an activity is described as performed, 3 a retrievable instance is reported. Every cell carries the basis note recording the passage it rests on. Version 2.0.0 (December 2026) adds two reports missing from version 1.0.0, Maybank's Integrated Annual Report 2025 and IHH Healthcare's Annual Report 2025, which move one accountability cell each (Maybank 1 to 0, IHH Healthcare 0 to 1). The level counts stay at 117, 21 and 6. It also adds a human reliability test: two independent coders retrieved and coded a stratified random subsample of 32 cells, and their result files, the subsample and the script that recomputes every reported figure are in the human_reliability folder. Reproduction. README.m",
+  "doi": "10.5281/zenodo.25651109",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 14,
+   "license": "cc-by-4.0"
+  }
+ }
+]

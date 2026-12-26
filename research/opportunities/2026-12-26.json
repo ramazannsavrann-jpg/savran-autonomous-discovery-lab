@@ -1,0 +1,487 @@
+{
+ "date": "2026-12-26",
+ "days": 7,
+ "projects": {
+  "ai-saasavran": [
+   {
+    "title": "Nonreciprocal Mid-Infrared Specular Reflection, Strictly Passive Gyrotropic Dispersion, and Spin-Orbit BPVE Symmetry Analysis in Hypothetical Toy Gyrotropic Semiconductor Models (v3.0.0)",
+    "url": "https://zenodo.org/records/25594155",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-24",
+    "score": 8.52,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.52
+    },
+    "claims": [
+     {
+      "value": 21.0,
+      "unit": "x",
+      "metric": "other",
+      "text": "Models' scope to title and abstract alongside the 21-120x smaller metallic NiAs benchmark (0.00321-0.01857;"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Paid First, Paid Least: Central-Bank Losses Outside the Euro Area",
+    "url": "https://zenodo.org/records/25441234",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-20",
+    "score": 6.79,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 0.79
+    },
+    "claims": [
+     {
+      "value": 1.4,
+      "unit": "%",
+      "metric": "resource",
+      "text": "banks of Czechia, Hungary, Poland and Sweden lost 1.4 to 7.3 percent of GDP, more than any large euro-area central ban"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "AGENTIC AI ORCHESTRATION FOR OMNICHANNEL RETAIL: A LANGGRAPH-BASED MULTI-AGENT FRAMEWORK FOR PERSONALISED SALES AUTOMATION",
+    "url": "https://zenodo.org/records/25595058",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-06-30",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 59.7,
+      "unit": "%",
+      "metric": "speed",
+      "text": "ditable. System-level benchmarking results show a 59.7% reduction in orchestration latency with parallel"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "KV-Cartridge-2bit: Context-Gated, Byte-Level Reversible Rule Memory Inside Frozen LLMs and World Models",
+    "url": "https://zenodo.org/records/25562376",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-23",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 2.15,
+      "unit": "x",
+      "metric": "quality",
+      "text": "mpt injection by 11.7 points override accuracy at 2.15x lower triggered prefill"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Ghost-Spot-Free Sheared 2D Lattices and Exact Combinatorial AOD Routing for Zoned Neutral-Atom Compilers",
+    "url": "https://zenodo.org/records/25591430",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-24",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(Q^2 d_sep^2)",
+     "O(sqrt(Q) d_sep + Q d_tone)",
+     "O(sqrt(Q) log Q)"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "When exact momentum and energy exchange distorts particle diffusion: a finite-population bound and a guarded collision update",
+    "url": "https://zenodo.org/records/25650421",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-26",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(N⁻&sup2;)"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Know-Surgery: An Agent-Ready Workbench for Knowledge Injection, Editing, and Unlearning in LLMs and VLMs",
+    "url": "https://arxiv.org/abs/2612.36849v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-12-22",
+    "score": 3.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 22.6,
+      "unit": "%",
+      "metric": "resource",
+      "text": "ncrease full task completion from 3/6 to 6/6 with 22.6% fewer tokens. Know-Surgery facilitates cross-task"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "LawBranch: Branch-Aware Evaluation of Multi-Turn Legal Consultation",
+    "url": "https://arxiv.org/abs/2612.33931v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-12-21",
+    "score": 3.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 1,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 40.0,
+      "unit": "%",
+      "metric": "other",
+      "text": "logue, while worst-branch reliability is at least 40% lower than the corresponding average-branch metri"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first"
+    ],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ],
+  "future-technologies": [
+   {
+    "title": "The modularity of preferential attachment graphs",
+    "url": "https://zenodo.org/records/25627202",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-25",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(h^(-1/2))"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Metagenomic Analysis of Fungal Communities Associated with Leaf Spot Disease in Main Nursery Oil Palm (Elaeis guineensis Jacq.)",
+    "url": "https://zenodo.org/records/25598072",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-24",
+    "score": 4.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 1,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 19.28,
+      "unit": "%",
+      "metric": "other",
+      "text": ", whereas Dirkmeia was more abundant in PPKS_540 (19.28%) than in Topaz (7.89%). Cladosporium and Paraphae"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ],
+  "mathematical-discovery": [
+   {
+    "title": "The critical density of activated random walk on the line at high sleep rate",
+    "url": "https://zenodo.org/records/25627137",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-25",
+    "score": 8.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(log λ)"
+    ],
+    "novelty": [
+     "first"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "EvoPart: An Open, Lightweight, and Strong Hypergraph Partitioner Evolved with LLM Coder",
+    "url": "https://arxiv.org/abs/2612.32951v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-12-20",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 22.5,
+      "unit": "x",
+      "metric": "other",
+      "text": "f 1,186 lines of single-threaded C++ in one file, 22.5x less code th"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ],
+  "virtual-chip": [
+   {
+    "title": "teixml: TEI XML validation against RELAX NG schemas, in pure Rust",
+    "url": "https://zenodo.org/records/25437779",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-20",
+    "score": 6.48,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.48
+    },
+    "claims": [
+     {
+      "value": 17.0,
+      "unit": "x",
+      "metric": "speed",
+      "text": "ed on the same machine as October 2026: tei-rs is 17–27× faster than Jing (RELAX NG) and Jing + SchXslt (R"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "2D Flocks and Spins Beat Mermin-Wagner (1966) Only Above an Exact Dissipation Floor",
+    "url": "https://zenodo.org/records/25555098",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-23",
+    "score": 6.15,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 0.15
+    },
+    "claims": [],
+    "complexity": [
+     "O(n)"
+    ],
+    "novelty": [
+     "first"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Positive-Semidefinite Matrix-Geometric Generalized Belief Propagation for Signed Quantum Tensor Networks",
+    "url": "https://zenodo.org/records/25591426",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-24",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 10.0,
+      "unit": "x",
+      "metric": "other",
+      "text": "(896 exact-verified 2D instances, 288 frontier 2D 10x10 chi=3 instances against canonical boundary-MPS"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Black-hole capture convexity, photon-ring stress deficits, radial degeneracy, and Event Horizon Telescope comparisons",
+    "url": "https://zenodo.org/records/25622381",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-25",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(N^-1)"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Sharp minimax error for pass@N extrapolation",
+    "url": "https://zenodo.org/records/25556987",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-23",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 5.11,
+      "unit": "pp",
+      "metric": "quality",
+      "text": "task, the lower bound rises from 0.790706 to over 5.11 percentage points. The latter bound also holds for fixed tasks. Eve"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ]
+ }
+}

@@ -1,0 +1,682 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "GetRecited/.github",
+  "url": "https://github.com/GetRecited/.github",
+  "published": "2026-12-24",
+  "authors": [
+   "GetRecited"
+  ],
+  "summary": "GetRecited organization profile: AI search visibility and generative engine optimization (GEO) platform (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 5
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "shubhamwagdarkar/ai-search-visibility-tracker",
+  "url": "https://github.com/shubhamwagdarkar/ai-search-visibility-tracker",
+  "published": "2026-12-25",
+  "authors": [
+   "shubhamwagdarkar"
+  ],
+  "summary": "Track how your brand appears in ChatGPT, Perplexity, and Gemini vs competitors. Measures mention rate, share of voice, and cited sources. Before/after experiment comparison included. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 5
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "karansidhu1904/karansidhu1904.github.io",
+  "url": "https://github.com/karansidhu1904/karansidhu1904.github.io",
+  "published": "2026-12-25",
+  "authors": [
+   "karansidhu1904"
+  ],
+  "summary": "Official personal hub of Karan Sidhu — Search & AI Growth Strategist & SEO Project Manager. Technical SEO, Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), ORM, E-E-A-T, and organic revenue systems. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "atillaby/awoscan-docs",
+  "url": "https://github.com/atillaby/awoscan-docs",
+  "published": "2026-12-25",
+  "authors": [
+   "atillaby"
+  ],
+  "summary": "AwoScan public documentation — SEO, Generative Engine Optimization (GEO), AI visibility and competitive intelligence. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "yinandyang379/esci-geo-audit",
+  "url": "https://github.com/yinandyang379/esci-geo-audit",
+  "published": "2026-12-25",
+  "authors": [
+   "yinandyang379"
+  ],
+  "summary": "Auditing and defending bilingual JP/US LLM product recommenders against generative engine optimization and marketing biases on Amazon ESCI. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "leapuniontech/leapuniontech",
+  "url": "https://github.com/leapuniontech/leapuniontech",
+  "published": "2026-12-26",
+  "authors": [
+   "leapuniontech"
+  ],
+  "summary": "LeapUnion | AI Commerce, Video Commerce and generative engine optimization (GEO) for global brands. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Relay: A Zero-Copy Causal-DAG Kernel for Deterministic LLM Agent Sessions",
+  "url": "https://zenodo.org/records/25653111",
+  "published": "2026-12-26",
+  "authors": [
+   "Gao, Sheng"
+  ],
+  "summary": "Relay is an embeddable, deterministic AI agent microkernel in pure Go with zero dependencies. Session state is an append-only causal DAG reduced to four control operations (append, run, abort, checkout) over a TLA+ formally specified kernel, with crash-safe multi-branch persistence, byte-exact provider compatibility, and reproducible benchmarks. This Zenodo archive snapshots a tagged v3.x.x release of the Relay repository at https://github.com/vlln/relay .",
+  "doi": "10.5281/zenodo.25653111",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 3,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Beyond Accuracy: Multidimensional Evaluation of Clinical AI Reliability",
+  "url": "https://zenodo.org/records/25652501",
+  "published": "2026-12-26",
+  "authors": [
+   "Twala, Bhekisipho"
+  ],
+  "summary": "Expanded reproducibility package for two retrospective benchmark tasks evaluating clinical AI reliability across eight dimensions. The study reproduces 880 original UCI Heart Disease validation metric records and stress-test outputs, reports paired patient-level uncertainty intervals, evaluates development-only nested model selection and recalibration, and tests an independent 2024 Brazilian SIVEP-Gripe sample of 12,000 adult hospital notifications in four states. Exploratory lower-threshold UCI analyses and an anonymised aggregate summary of three pre-submission clinical appraisals are included. The package contains code, source retrieval instructions, aggregated results, figures, supplementary results and checksums. Clinical deployment is not validated. The raw Brazilian surveillance file is not redistributed.",
+  "doi": "10.5281/zenodo.25652501",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 283,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dynamic and Structure-Aware Automatic Differentiation Implicit Adjoints, Sparse Decomposition and Verified Trace Rewriting for Heterogeneous AI and Optimization Models",
+  "url": "https://zenodo.org/records/25652515",
+  "published": "2026-10-30",
+  "authors": [
+   "Vivek Kumar Sharma"
+  ],
+  "summary": "Automatic differentiation (AD) engines conventionally rely on static, linear execution models that unroll control flow into acyclic graphs, which leads to memory explosion and inefficiency for long or data-dependent iterations. We propose a dynamic, structure-aware differentiation framework that addresses these limitations through four integrated components. First, implicit adjoint methods replace loop unrolling with fixed-point differentiation, solving the resulting linear system via matrix-free Krylov subspace solvers and generating convergence certificates to distinguish true convergence from numerical stagnation. Second, a modular treewidth and arrow-matrix decomposition exploits sparsity in structured models such as graph neural networks and sparse Transformers, scheduling local dense kernels alongside low-dimensional separator messages to reduce communication overhead. Third, categorical e-graph rewriting treats recorded traces as first-class objects in a traced symmetric monoidal category, enabling post-hoc equality saturation that minimizes computational latency and memory footprint while preserving denotational semantics. Fourth, a graded linear type system and alias-aware",
+  "doi": "10.5281/zenodo.25652515",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Stage-Conditioned Causal Shapley Interactions Faithful and Efficient Explanations for Trustworthy Cyberattack Detection",
+  "url": "https://zenodo.org/records/25652345",
+  "published": "2026-10-30",
+  "authors": [
+   "Mr. Suraj Yadav"
+  ],
+  "summary": "Temporal intrusion detectors increasingly achieve high detection accuracy, yet the explanations they provide remain difficult to reconcile with the sequential and correlated nature of network telemetry. Standard Shapley values assume feature independence, an assumption that is routinely violated in traffic data where packets, protocols, and host behaviors are strongly dependent, and they attribute importance only to individual features rather than to the combinations that characterize multi-stage attacks. We propose a stage-conditioned causal Shapley interaction framework that constructs a causal directed acyclic graph over flow features, host-context features, and temporal stage indicators, then defines the coalitional value function through conditional marginalization according to causal parents. Second-order interaction indices are computed within each temporal stage, so that attributions reflect the behavioral patterns relevant to reconnaissance, exploitation, or exfiltration rather than an averaged view of the entire campaign. A faithfulness evaluation module perturbs feature coalitions along the causal structure and compares predicted score changes with those observed from th",
+  "doi": "10.5281/zenodo.25652345",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Collusion-Aware Temporal Trajectory Aggregation: A Secure-by-Design Robust Aggregation Rule for Federated Learning in Heterogeneous IoT Networks",
+  "url": "https://zenodo.org/records/25651082",
+  "published": "2026-10-30",
+  "authors": [
+   "Mr. Raghunandan Singh Hada"
+  ],
+  "summary": "Federated learning (FL) in heterogeneous Internet of Things (IoT) networks remains vulnerable to sophisticated Byzantine attacks in which adversaries coordinate poisoned model updates to subvert the global model. We propose a collusion-aware temporal trajectory aggregation rule that operates at the central server and treats each client&rsquo;s sequence of updates as a time series. A lightweight gated recurrent unit predicts the expected update for the current round from a sliding window of past updates, and the resulting trajectory consistency residual quantifies abrupt behavioral deviations. To expose coordinated adversaries, a collusion graph is constructed at every round by linking clients whose recent update differences and residual patterns are strongly correlated. A graph attention network then propagates information across this graph and produces a collusion score for each client, which captures collective risk rather than isolated abnormality. These scores are fused with residual-based trust weights, and the adjusted weights drive a coordinate-wise trimmed mean aggregation so that extreme values are discarded before averaging. The proposed method was evaluated on benchmark ",
+  "doi": "10.5281/zenodo.25651082",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "THE AI'S ANSWER JUSTIFICATION BIAS PROBLEM AND USER'S INPUT BASED INFORMATIONAL AND DATA STRENGTHENING VALIDATION PARADOX",
+  "url": "https://zenodo.org/records/25525686",
+  "published": "2026-12-22",
+  "authors": [
+   "Shan, Shamiul Hoque"
+  ],
+  "summary": "This study proposes a systemic theoretical framework examining how the progressive accumulation of user-provided information, data, claims, explanations and instructions may influence subsequent responses in human-interactive technological systems. The framework identifies a possible relationship between user-input accumulation, systemic information processing, input-conditioned contextual strengthening and repeated answer justification. Its central proposed mechanism is named Systemic Informational and Data Based Input Strengthening (SIDBIS). The framework further investigates whether accumulated user-originated information may contribute to repeated justification of previous user claims, under-presentation of contradictory evidence, delayed or weakened correction and validation behaviour that conflicts with independently verifiable evidence. The central primary case is The Height Justification Bias. It concerns a proposed contradictory height-comparison scenario involving a reported user height of 6 feet 2 inches, another individual's height of 5 feet 5 inches and a claimed alignment between the second individual's head vertex and the user's upper ear point. The case is used to e",
+  "doi": "10.5281/zenodo.25525686",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MOO_Prob_Matlab: Continuous and mixed-variable MATLAB benchmark suites for multiobjective optimization",
+  "url": "https://zenodo.org/records/25654301",
+  "published": "2026-12-26",
+  "authors": [
+   "Madeira, J. F. A."
+  ],
+  "summary": "MOO_Prob_Matlab is a collection of benchmark problems in MATLAB for derivative-free multiobjective optimization, with continuous and mixed variables. The repository contains: - MATLAB versions of the 108 benchmark problems of Direct Multisearch (DMS), originally distributed in AMPL; - a continuous collection: the 108 problems, each under eight variable-scaling strategies (864 self-contained files); - a mixed-variable collection: the same 108 problems and eight strategies, with continuous, ordered discrete and categorical variables (864 self-contained files). What is new in version 1.2.0. In 38 of the 108 problems the optimum is moved away from the centre of the box. Its position now follows a fixed deterministic rule that uses no information about any solver. In versions 1.1.x these positions were multiples of 1/64 of the box, so a solver that samples dyadic points could hit the optimum exactly. Compatibility. Function values change in these 38 problems, listed in CENTRE_SHIFT.csv, and results computed with earlier versions on them are not comparable. The other 70 problems return the same values as in version 1.1.1, and all the Pareto fronts are unchanged from it. Version 1.2.0 rep",
+  "doi": "10.5281/zenodo.25654301",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 30,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CV-VulnBench: A Provenance-Aware Benchmark for Vulnerability Scanner Disagreement, Dependency Evidence, and Budget-Constrained Repair Planning in Connected-Vehicle Software",
+  "url": "https://zenodo.org/records/25654191",
+  "published": "2026-12-26",
+  "authors": [
+   "SMAILI"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25654191",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reproducibility Package for Row-Coupled Relaxations for Certified Global Optimization of Nonconvex Transportation",
+  "url": "https://zenodo.org/records/25653718",
+  "published": "2026-12-26",
+  "authors": [
+   "AAID, Djamel"
+  ],
+  "summary": "This reproducibility package accompanies the manuscript entitled &ldquo;Row-Coupled Relaxations for Certified Global Optimization of Nonconvex Transportation&rdquo;. The repository provides Python implementations, rational benchmark instances, experimental protocols, raw numerical results, exact optimality certificate trees, and independent verification scripts. The computational study comprises 366 numerical runs across 24 constructed instances, including 246 independently verified exact certificates and 120 numerical SCIP comparison runs. The package also includes sensitivity experiments investigating the influence of coefficient heterogeneity on row-coupled relaxation bounds. The source code, verification procedures, dependency specifications, and execution instructions are provided to support transparency, independent validation, and reproducibility of the reported mathematical and computational results.",
+  "doi": "10.5281/zenodo.25653718",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Toward Superintelligence: A Developmental Process and Validation Framework for Reflective Self-Governance",
+  "url": "https://zenodo.org/records/25653898",
+  "published": "2026-12-26",
+  "authors": [
+   "Lee, Taekyung"
+  ],
+  "summary": "Suppose an AI rejects outside evidence only because of its source. It then meets verified evidence that shows the cost of this habit, and it begins to accept such material. Did the AI examine its rule and find it wrong, or did training only replace one habit with another? The new behavior looks the same either way. This paper asks how the difference can be shown. It builds on \"What Is Superintelligence?\" (Paper 38), which argues that superintelligence includes autonomy. A superintelligent agent must be able to judge its own goals, and that judgment must be able to govern them. This paper describes how such self-governance can develop through experience and how it can be tested. The most direct test holds the evidence fixed and changes only the verdict that is passed on. If the decision about a rule follows the verdict, and no one else is deciding independently, the AI's judgment governs the rule. Another test asks whether the AI can find fault with a rule even while the rule's own measure is improving. The paper also sets out an order for handing decisions over to the AI's judgment. Rules whose changes can be undone come first. Each step requires evidence that the AI can review the",
+  "doi": "10.5281/zenodo.25653898",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 73,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MIP-Sieve",
+  "url": "https://zenodo.org/records/25653820",
+  "published": "2026-12-26",
+  "authors": [
+   "Fischetti, Matteo"
+  ],
+  "summary": "A Python implementation of modular preprocessing for mixed-integer optimization (MIP-Sieve 1.1.0). Version 1.1.0 adds the formulations of quadratic facility location, the substitution of copied variables, and the programs, lists of inputs, records of the runs and extended results of the paper Beyond presolve: Recognizing and reformulating location, packing and trim loss models . The modules, the driver and the portfolios of version 1.0.0 are unchanged. One command rebuilds the tables of the paper from the records, without a solver. Commercial solver software and third-party benchmark inputs are excluded, and a script downloads the inputs from their public sources. The code is under the MIT License. The records of the runs and the lists of inputs are under CC BY 4.0. Source repository: https://github.com/mfischetti-arch/MIP-Sieve (tag v1.1.0). Preprint on the software: https://doi.org/10.5281/zenodo.25598554.",
+  "doi": "10.5281/zenodo.25653820",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 2,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Tensor Datalog: code, instances and measurements for \"Scaling GPU-Accelerated Forward-Chaining Datalog Inference via Sparse Tensor Contractions\"",
+  "url": "https://zenodo.org/records/25611644",
+  "published": "2026-12-26",
+  "authors": [
+   "Bădică, Costin"
+  ],
+  "summary": "This archive accompanies the article \"Scaling GPU-Accelerated Forward-Chaining Datalog Inference via Sparse Tensor Contractions: Theory, Architecture, and Memory Limits\". It contains the source code of the engine, which evaluates Datalog programs by forward chaining with sparse matrix products in PyTorch, on one or several GPUs. It also contains the benchmark scripts, the instance generators, the generated instances, the raw measurement files, and the scripts that recompute the tables of the article from these files. The graphs of the SNAP collection and the instances derived from them are not included. The README describes how to download the graphs and how to rebuild and verify these instances. The source code is released under the MIT License. The generated instances and the measurements are released under the Creative Commons Attribution 4.0 International License.",
+  "doi": "10.5281/zenodo.25611644",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AN AI-ASSISTED COMPUTATIONAL FRAMEWORK FOR FREE-VIBRATION ANALYSIS OF SYMMETRIC LAMINATED TRUNCATED CONICAL SHELLS: DEVELOPMENT AND PRELIMINARY ASSESSMENT OF ASL SHELLAI",
+  "url": "https://zenodo.org/records/25651690",
+  "published": "2026-12-26",
+  "authors": [
+   "Viswanathan Kadakkal Kannan",
+   "Ma'ruf Ruzikulovich Tojiyev",
+   "Almardonov Asliddin Faxriddin o'g'li",
+   "G'ulomova Sevinchxon Xushmurod qizi"
+  ],
+  "summary": "ASL ShellAI is a prototype that combines first-order shear deformation theory (FSDT), finite-element computation, and machine-learning-assisted assessment for symmetric laminated truncated conical shells. Its numerical core calculates laminate stiffness and inertia matrices and solves a generalized eigenvalue problem using three-node quadratic elements. Five regression models were trained on 48 solver-generated configurations with six frequency outputs each. On the displayed held-out split, the artificial neural network (ANN) achieved the highest pooled R&sup2; (0.9502), with MAE = 26.506 Hz and RMSE = 38.981 Hz. For the demonstration shell, the FSDT fundamental frequency was 99.118 Hz and the ANN estimate was 95.600 Hz (3.55% difference); the sixth-mode difference was larger (21.32%). Six software benchmark cases passed, and mesh refinement changed the first frequency by 0.204% between 12 and 16 elements. These results demonstrate an integrated workflow, not experimental validation or a replacement for the numerical solver. ASL ShellAI remains a trial prototype requiring further verification and development.",
+  "doi": "10.5281/zenodo.25651690",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "tsbench: a benchmark of language models on Tanabe-Sugano ligand-field tasks",
+  "url": "https://zenodo.org/records/25652225",
+  "published": "2026-12-26",
+  "authors": [
+   "Hahn, Anselm W."
+  ],
+  "summary": "The TS-MCP benchmark (tsbench): language models fit the ligand-field parameters Dq, B and C to absorption spectra and decide which of these parameters the bands determine; the first study also has tasks on Tanabe-Sugano curves, term diagrams and spin crossovers. Each task runs under three tool conditions: no tools (A), a code interpreter in a sandbox with a fixed Python stack (B), and the TanabeSugano MCP server (C). The data set contains the task sets of two studies, 105 tasks (50 pilot, 55 confirmatory) in the first and 80 tasks (27 pilot, 53 confirmatory) in the second, with its oracles, tolerances and hashes, the prompts and answer schemas, the run planner and the runner with its sandbox and its fake claude for dry runs, the scorer, the statistics, and the code that draws the figures and renders the report pages, with its tests. The first confirmatory study follows the preregistered protocol and sealed run plans of the related record; the task set hashes and the git tree hash named there identify the code the runs were made with (commit e7f9560, the first commit of this repository). The second commit adds the analysis, report and CI code and the data. The folder results/study-1",
+  "doi": "10.5281/zenodo.25652225",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 23,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PyPSA/linopy: v1.0.0a1",
+  "url": "https://zenodo.org/records/25651548",
+  "published": "2026-12-26",
+  "authors": [
+   "Fabian Hofmann",
+   "Felix",
+   "Lukas Trippe",
+   "Jonas Hörsch",
+   "Ulf Worsøe",
+   "Heinz-Alexander Fuetterer",
+   "Fabian Neumann",
+   "Robbie",
+   "Mayk Thewessen",
+   "Siddharth Krishna"
+  ],
+  "summary": "What's Changed fix: type check with numpy 2.5.4 isscalar stubs by @MaykThewessen in https://github.com/PyPSA/linopy/pull/1031 fix: keep dash-named parameters in netcdf round trip by @MaykThewessen in https://github.com/PyPSA/linopy/pull/1025 fix(solvers): probe the Xpress licence, run solving tests on licensed solvers by @FabianHofmann in https://github.com/PyPSA/linopy/pull/995 fix: keep auxiliary coordinates of dense containers in netcdf round trip by @MaykThewessen in https://github.com/PyPSA/linopy/pull/1024 feat(csr): sparse one-term expressions and sparse broadcast in merges by @FabianHofmann in https://github.com/PyPSA/linopy/pull/1034 docs: release notes section for v0.10.1 by @FabianHofmann in https://github.com/PyPSA/linopy/pull/1038 bench: run PyPSA benchmark under v1 (pypsa&gt;=1.4) by @FabianHofmann in https://github.com/PyPSA/linopy/pull/1039 fix: reject MultiIndex constant operands under v1 by @FabianHofmann in https://github.com/PyPSA/linopy/pull/1040 Remove legacy semantics and MultiIndex support for linopy 1.0 by @FabianHofmann in https://github.com/PyPSA/linopy/pull/1041 Compactify core modules after the legacy removal by @FabianHofmann in https://github.com/PyPS",
+  "doi": "10.5281/zenodo.25651548",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 1292,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "sichaohe/canns-lib: canns-lib 1.0.0",
+  "url": "https://zenodo.org/records/25651416",
+  "published": "2026-12-26",
+  "authors": [
+   "Sichao He"
+  ],
+  "summary": "canns-lib 1.0.0 Upgrade CANNs together with this release. A CANNs version that imports canns_lib._ripser_core (for fuzzy_union ) fails on 1.0. The CANNs change that removes that import still works against canns-lib 0.12, so upgrade both together. Changed Persistent homology is ASAph's. canns_lib.ripser.ripser is now asaph.ripser — the same function object — and asaph&gt;=1.0,&lt;2 is a hard dependency. The Rust Ripser engine (about 9,900 lines under src/ripser/ ), its build script, the hugepage allocator shim and the CUDA kernels under kernel/ are gone from this crate; so are the feature flags that tuned the engine ( parallel , hugepage , gpu , binary-heap , legacy-auto-sparse , mimalloc and the statistics probes). The only feature left is extension-module . The auto-sparse kill switch is ASAPH_NO_AUTO_SPARSE (was CANNS_RIPSER_NO_AUTO_SPARSE ), and progress_bar is drawn by asaph's own progress bar rather than by the ProgressCallback class that used to live here. CANNS_RIPSER_STATS , CANNS_RIPSER_USE_LOCKFREE and CANNS_RIPSER_APPARENT no longer exist. Python 3.11 to 3.14. requires-python is &gt;=3.11,&lt;3.15 : asaph's wheels start at 3.11, and its macOS wheels at deployment target ",
+  "doi": "10.5281/zenodo.25651416",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 250,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Scale-Invariant Ordinal Inertia for Particle Swarm Optimization: Simulation Code and Benchmark Data",
+  "url": "https://zenodo.org/records/25650913",
+  "published": "2026-12-26",
+  "authors": [
+   "OUAAR, Fatima"
+  ],
+  "summary": "Source code, walk-forward evaluation pipeline, and JSON numerical results for the study on Scale-Invariant Ordinal Inertia Particle Swarm Optimization (OI-PSO) in higher-moment portfolio allocation.",
+  "doi": "10.5281/zenodo.25650913",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "When exact momentum and energy exchange distorts particle diffusion: a finite-population bound and a guarded collision update",
+  "url": "https://zenodo.org/records/25650421",
+  "published": "2026-12-26",
+  "authors": [
+   "Liang, Fengfan"
+  ],
+  "summary": "A particle collision step can transfer exactly the prescribed momentum and energy to a cell while distorting the velocity distribution. For equal-weight ions in a prescribed bath, we show how common rescaling compensates a diffusion error through drift and leaves a bias in the axial fourth moment. In the Ornstein&ndash;Uhlenbeck diffusion limit at fixed population, we bound from below the probability that an update must give up exact exchange or conditional moment matching, even with adaptive correlations among particles. We construct a correlated update that matches each particle's conditional mean and covariance until a guard triggers common rescaling. Before switching, the particle-averaged axial fourth moment of the standardized kicks is 3 &minus; 2/N + O(N⁻&sup2;). For cold counterstreams we derive the angular dependence of the N⁻&sup2; term and the finite-population shift of the crossing with the spherical reference. Over multiple steps, conditional integration resolves the difference in pre-switch bias for beams parallel and perpendicular to the measurement axis. At fixed N, the velocity distribution at the switch determines the limiting bias, which is strictly negative for ",
+  "doi": "10.5281/zenodo.25650421",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FTCL-SB: Reference Implementation, Benchmarks and Results for Auditable Federated Learning on Smart-City Trajectory Data",
+  "url": "https://zenodo.org/records/25650546",
+  "published": "2026-12-26",
+  "authors": [
+   "Rehman, Attique",
+   "Memon, Jamil Ahmed",
+   "Memon, Tufail Ahmed",
+   "Moqurrab, Syed Atif",
+   "Srivastava, Gautam"
+  ],
+  "summary": "This archive contains the code, benchmark harness and results for the paper \"Auditable Federated Learning for Smart-City Trajectory Data: Round-Bound Signcryption and a Budget-Enforcing Permissioned Blockchain\". FTCL-SB is a protocol layer for federated learning on IoT trajectory data. Each model update travels in a signcryption envelope bound to its training round and global model. Accepted updates are recorded in a permissioned Merkle ledger whose endorsers enforce the differential-privacy budget. The archive includes: - the reference implementation of the protocol (X25519, HKDF-SHA256, AES-256-GCM, Ed25519, RFC 6962 Merkle tree) and 41 functional security tests - the CPU benchmark harness with raw results of 20 launches, including comparisons with HPKE, ECIES, RSA and TLS 1.3 - the federated transformer trajectory encoder with DP-FedAvg, and the Google Colab notebook of the GPU study on GeoLife, T-Drive and Porto - the result logs, and the scripts that build the tables and data figures of the paper - a quick check that runs without any dataset and takes about 1-2 minutes The trajectory datasets are not included. DATA.md explains where to get them and how to rebuild the preproces",
+  "doi": "10.5281/zenodo.25650546",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 2,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Ground States and Spin Dynamics of [2Fe-2S], N2, and [4Fe-4S]: Variational Benchmarks and Trapped-Ion Experiments",
+  "url": "https://zenodo.org/records/25650255",
+  "published": "2026-12-26",
+  "authors": [
+   "Sharma, Monit",
+   "Lau, Hoong Chuin"
+  ],
+  "summary": "Predicting the electronic structure of molecules with strongly interacting electrons is widely regarded as a flagship testbed for quantum computing, yet published comparisons across methods are frequently distorted by inconsistent metrics. Variational upper bounds are placed beside unconstrained extrapolations, noisy hardware samples are combined with extensive classical post-processing without matched noise controls, and emulator data are occasionally discussed alongside physical processor measurements. Here we establish a unified, independently verified benchmark covering all three electronic-structure problems on the Quantum Advantage Tracker (QAT): the iron-sulfur dimer [2Fe-2S] (40 qubits, where the exact full-space energy is known), triple-bond dissociation in molecular nitrogen N2 across nine geometries (56 qubits), and the iron-sulfur cubane [4Fe-4S] (72 qubits). All physical quantum measurements come from a permanently capped campaign of 30 completed jobs on Quantinuum's 98-qubit trapped-ion processor Helios-1 (5,073.44 HQC total), kept strictly separate from emulators, syntax-check quotes, and analytical models. Across all three molecules, well-constructed classical calcu",
+  "doi": "10.5281/zenodo.25650255",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Geo-trax: A Comprehensive Framework for Georeferenced Vehicle Trajectory Extraction from Drone Imagery",
+  "url": "https://zenodo.org/records/25650314",
+  "published": "2026-12-26",
+  "authors": [
+   "Fonod, Robert"
+  ],
+  "summary": "Geo-trax (GEO-referenced TRAjectory eXtraction) is a comprehensive pipeline that extracts high-accuracy, georeferenced vehicle trajectories from high-altitude drone imagery. Built for quasi-stationary aerial monitoring of urban traffic, it turns raw bird's-eye view (BEV) drone footage into precise, real-world vehicle trajectories. The framework combines YOLO detection, multi-object tracking, and video stabilization with a robust orthophoto-based georeferencing stage, producing geo-coordinated, lane-resolved trajectories that are spatially and temporally consistent and ready for large-scale traffic analysis and simulation. It is optimized for urban intersections and arterial corridors, where high-fidelity, vehicle-level insights drive intelligent transportation systems and digital twin applications. 📌 Important: If you use this code in your work, kindly acknowledge it by citing the following article: Robert Fonod, Haechan Cho, Hwasoo Yeo, Nikolas Geroliminis (2025). Advanced computer vision for extracting georeferenced vehicle trajectories from drone imagery , Transportation Research Part C: Emerging Technologies, vol. 178, 105205. DOI: 10.1016/j.trc.2025.105205 📖 Documentation: rfo",
+  "doi": "10.5281/zenodo.25650314",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 967,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Specification-dependent coverage and agreement in spot-level spatial deconvolution: reproducibility archive",
+  "url": "https://zenodo.org/records/25649498",
+  "published": "2026-12-26",
+  "authors": [
+   "Chen, Mingxin",
+   "Wang, Man",
+   "Liu, Lu",
+   "Wang, Yuqi",
+   "Xu, Ziping"
+  ],
+  "summary": "Reproducibility archive (version 1.3.0) for the manuscript \"Specification-dependent coverage and agreement in spot-level spatial deconvolution: a benchmark audit with an open-source reporting package\". Contains specaudit R package 0.4.4 , current analysis scripts, archived derived result tables, RDS analysis objects, run logs, dataset manifests, renv lockfile, the same-run generated main figures, and SHA-256 and MD5 checksum manifests. Version 1.3.0 corrects Fig. 5d to use the fixed 386-gene panel object nnls_fixed_panel.rds with the same 41,368 in-tissue spots across 15 sections as Fig. 5e, adds the machine-readable fixed_panel_pooled.csv summary (pooled Spearman rho 0.932018, OLS slope 0.404086), regenerates Fig. 5, and verifies all 20 submission figure files against the 27-row same-run manifest. The archive separates package checking from the staged manuscript workflow. Code and derived tables are released under the MIT licence; source public datasets remain subject to their original terms.",
+  "doi": "10.5281/zenodo.25649498",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "integrin-precision-audit: data, code and frozen protocol for a per-pair precision audit of a published integrin selectivity matrix",
+  "url": "https://zenodo.org/records/25649385",
+  "published": "2026-12-26",
+  "authors": [
+   "Chen, Teng-Ruei"
+  ],
+  "summary": "Data and code for a precision audit of the RGD-binding integrin selectivity matrix published by Kapp et al. 2017 (Sci Rep 7:39805). For each pair of cells whose two dispersions the source reports, the package computes a minimum detectable ratio from them, and checks fixed fold-change thresholds against that verdict. Contents: the transcribed matrix, the per-subtype assay conditions, the analysis protocol frozen with SHA-256 hashes before the permutation null and the pre-specified sensitivity analyses were run, the deviations log, all analysis and figure scripts, the fourteen result files behind every table and figure, and the random seeds. Deleting the result files and re-running the scripts reproduces all fourteen byte for byte, including the 20,000-draw permutation null. The code is MIT licensed (see LICENSE). This record is registered under CC BY 4.0 because kapp2017_IC50_matrix.csv and si_assay_conditions.csv are taken from Kapp et al. 2017, published under CC BY 4.0, and carry that licence and its attribution. See README.md for the file-by-file breakdown, PROTOCOL.md for what was fixed before execution, and DEVIATIONS.md for everything added afterwards.",
+  "doi": "10.5281/zenodo.25649385",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Artificial Intelligence-Assisted Medical Imaging: Deep Learning Applications in Early Disease Detection and Diagnostic Accuracy",
+  "url": "https://zenodo.org/records/25649022",
+  "published": "2026-12-26",
+  "authors": [
+   "Hamid Reza Hanif"
+  ],
+  "summary": "Rapid advances in deep neural architectures have fundamentally reshaped diagnostic radiology, pathology, and ophthalmology, enabling the detection of sub-millimeter pathological signatures prior to overt clinical manifestation. This qualitative systematic review synthesizes peer-reviewed literature published between January 2023 and December 2026 to evaluate how contemporary deep learning paradigms spanning hierarchical Vision Transformers (ViTs), three-dimensional volumetric convolutional networks, self-supervised foundation models, and multimodal vision-language systems enhance early disease detection and diagnostic accuracy. Following PRISMA-aligned qualitative synthesis guidelines and QUADAS-AI quality appraisal across PubMed, IEEE Xplore, Scopus, and Web of Science, 1,960 initial records were screened, yielding 32 high-rigor studies across thoracic oncology, breast screening, neuro-oncology, retinal microangiopathy, and computational histopathology. Thematic synthesis demonstrates that self-supervised pretraining on multi-institutional imaging repositories substantially reduces reliance on manual pixel-level annotations while improving out-of-distribution generalization across",
+  "doi": "10.5281/zenodo.25649022",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "From \"Naive Bookish\" Predictors to Grounded Reasoning Agents: A Control-Theoretic and Mathematical Formalization of Human Upbringing, Staged Education, and Socialization for Artificial Intelligence",
+  "url": "https://zenodo.org/records/25648974",
+  "published": "2026-12-26",
+  "authors": [
+   "Aksman, Michael"
+  ],
+  "summary": "This paper diagnoses the \"naive bookish\" failure mode of modern large language models&mdash;encyclopedic verbal fluency paired with hallucinations, sycophancy, and brittle alignment&mdash;as a structural consequence of passive, open-loop training on unstructured text rather than a shortage of scale . It formalizes human upbringing, staged education, socialization, and early character formation as the minimal control architecture needed to build grounded reasoning agents: closed-loop reality verifiers establish causal truth, progressive curricula lock core invariants early to eliminate sudden generalization cliffs, persistent reputation ledgers with peer critique make honesty strictly beat bluffing while filtering bad claims, and early attractor carving embeds core constraints far more deeply than post-hoc preference tuning . The work concludes with an actionable four-stage training pipeline&mdash;spanning invariant grounding, staged schooling, multi-agent socialization, and permanent inference-time admissibility gating&mdash;paired with a concrete associative-manifold realization and a falsifiable benchmark matrix .",
+  "doi": "10.5281/zenodo.25648974",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "poster",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

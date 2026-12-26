@@ -1,0 +1,736 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "nickjaimes/q-quadracore",
+  "url": "https://github.com/nickjaimes/q-quadracore",
+  "published": "2026-12-24",
+  "authors": [
+   "nickjaimes"
+  ],
+  "summary": "Debian-based x86_64 live Linux distribution for modular quantum, photonic, and neuromorphic computing tools and simulators. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "neuromorphic simulator",
+  "projects": {
+   "future-technologies": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A vision-assisted intelligent energy management framework for renewable energy-powered logistics",
+  "url": "https://zenodo.org/records/25654346",
+  "published": "2026-12",
+  "authors": [
+   "Selamoglu, Batuhan",
+   "Süleyman Emre, Mızırak",
+   "SELAMOĞLU, MESUT",
+   "Koshanova, Gulnazira"
+  ],
+  "summary": "The use of renewable energy for logistics involves coordination of intermittent power production and timely material handling. Electrical measurements quantify energy consumption but cannot determine the underlying sources of demand. This paper introduces a vision-enabled intelligent energy management system for a logistics facility connected to the electric grid and powered by photovoltaic generation and batteries. Narrative synthesis of twenty-two papers provides a layered design of the system combining electronic sensing, visual observation, state estimation, demand forecasting, and constrained energy dispatching. Visual features describe the arrival rate of packages, occupancy of queues, and activities of equipment. Electrical measurements provide true power consumption and battery states. These two data types enable a rolling horizon controller to schedule flexible tasks and coordinate photovoltaic production, battery charging, and grid interaction under the constraint on power consumption, deadlines for services, and battery states. The contribution of this paper is a formalization of the connection between visual observation of logistics operations and energy decisions, base",
+  "doi": "10.5281/zenodo.25654346",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "varien199x/hako",
+  "url": "https://github.com/varien199x/hako",
+  "published": "2026-12-25",
+  "authors": [
+   "varien199x"
+  ],
+  "summary": "3.17 MB pure-Rust, zero-llama.cpp on-device LLM inference engine, TUI & Android app (★6, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "2KU77B0N3S/afm-mcp-hardening-advisory",
+  "url": "https://github.com/2KU77B0N3S/afm-mcp-hardening-advisory",
+  "published": "2026-12-25",
+  "authors": [
+   "2KU77B0N3S"
+  ],
+  "summary": "Architecture Whitepaper & Hardening Advisory: Remote-Steered On-Device LLM Inference (Apple FoundationModels) and MCP Swift SDK 1.0 Trust Boundaries (★1, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Serennity007/awesome-local-ai",
+  "url": "https://github.com/Serennity007/awesome-local-ai",
+  "published": "2026-12-26",
+  "authors": [
+   "Serennity007"
+  ],
+  "summary": "Bilingual guide to local LLM runtimes, desktop apps, on-device inference and fine-tuning tools. 35 entries, 8 tests. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "azaeldrm/aegon",
+  "url": "https://github.com/azaeldrm/aegon",
+  "published": "2026-12-26",
+  "authors": [
+   "azaeldrm"
+  ],
+  "summary": "Zero-SDK on-device LLM inference engine for Android (Hexagon v75 NPU, Vulkan GPU, CPU) (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "MohamadKanso/MurmurX",
+  "url": "https://github.com/MohamadKanso/MurmurX",
+  "published": "2026-12-26",
+  "authors": [
+   "MohamadKanso"
+  ],
+  "summary": "Built a fully local, voice-driven AI pipeline covering audio capture, speech-to-text, LLM inference, and text-to-speech. Uses Whisper.cpp for offline transcription and Qwen-2.5 ~3B for on-device reasoning, with modular Python components optimized for privacy, cost, and zero cloud dependencies. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Measuring Verification Collapse and Structural-Gating Amplification in Automated Scientific Discovery",
+  "url": "https://zenodo.org/records/25648551",
+  "published": "2026-12-26",
+  "authors": [
+   "Aksman, Michael"
+  ],
+  "summary": "This technical note establishes a practical measurement protocol for testing verification collapse in automated scientific discovery pipelines, such as generative materials design paired with high-fidelity quantum simulations . It shows that verification bottlenecks break down into three distinct, directly measurable drivers&mdash;declining candidate precision, growing structural complexity, and queue congestion&mdash;and proves that even modest drops in hit-rate precision can cause verified discovery throughput to peak and collapse on an otherwise parallel computing cluster. The note also provides a sharp operational test separating ordinary yield dilution under a fixed hardware or laboratory ceiling from true verification collapse, where pushing generation faster actively reduces confirmed discoveries per unit of time and energy. Finally, it proves that adding a fast structural admissibility filter to reject physically invalid proposals before expensive simulation amplifies both peak verified throughput and energy efficiency in direct proportion to the share of false candidates removed, paired with a four-variable telemetry checklist ready for live benchmark logs.",
+  "doi": "10.5281/zenodo.25648551",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "future-technologies": 3,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "poster",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication data and code for article Counting artificial intelligence: how operationalisation choices reshape national publication indicators V2 (R1)",
+  "url": "https://zenodo.org/records/25631747",
+  "published": "2026-12-25",
+  "authors": [
+   "Despotovic, Miroslav"
+  ],
+  "summary": "Replication data and code for - Counting artificial intelligence: how operationalisation choices reshape national publication indicators- revised version. Version 2 (Revision 1) accompanies the revision. It adds also a second OpenAlex retrieval from December 2026, made after OpenAlex replaced its topic classifier on 6 October 2026. The dataset of the Emerging Technology Observatory (Country AI Activity Metrics v1.11.0) is licensed for non-commercial use and is not included; the README explains how to add it. Code is released under the MIT licence, own data under CC BY 4.0, third-party data under their own terms as listed in the README.",
+  "doi": "10.5281/zenodo.25631747",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 15,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Ground States and Spin Dynamics of [2Fe-2S], N2, and [4Fe-4S]: Variational Benchmarks and Trapped-Ion Experiments",
+  "url": "https://zenodo.org/records/25650255",
+  "published": "2026-12-26",
+  "authors": [
+   "Sharma, Monit",
+   "Lau, Hoong Chuin"
+  ],
+  "summary": "Predicting the electronic structure of molecules with strongly interacting electrons is widely regarded as a flagship testbed for quantum computing, yet published comparisons across methods are frequently distorted by inconsistent metrics. Variational upper bounds are placed beside unconstrained extrapolations, noisy hardware samples are combined with extensive classical post-processing without matched noise controls, and emulator data are occasionally discussed alongside physical processor measurements. Here we establish a unified, independently verified benchmark covering all three electronic-structure problems on the Quantum Advantage Tracker (QAT): the iron-sulfur dimer [2Fe-2S] (40 qubits, where the exact full-space energy is known), triple-bond dissociation in molecular nitrogen N2 across nine geometries (56 qubits), and the iron-sulfur cubane [4Fe-4S] (72 qubits). All physical quantum measurements come from a permanently capped campaign of 30 completed jobs on Quantinuum's 98-qubit trapped-ion processor Helios-1 (5,073.44 HQC total), kept strictly separate from emulators, syntax-check quotes, and analytical models. Across all three molecules, well-constructed classical calcu",
+  "doi": "10.5281/zenodo.25650255",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "mxym/math: Sharp inertia bounds for entanglement witnesses and quadratic tests for absolute separability",
+  "url": "https://zenodo.org/records/25654692",
+  "published": "2026-12-26",
+  "authors": [
+   "mxym",
+   "Codex"
+  ],
+  "summary": "Yongxian Zhang · appt-spectral-families-v1.0.0-rc.4 · 26 December 2026 UTC English guide · 中文目录 · Source fa954a66 These AI-assisted research drafts address Open Quantum Problem 15 . The general APPT versus AS question remains open here. The proofs have not been independently reviewed or certified in Lean. No priority claim is made. New in rc.4 How many negative eigenvalues can a witness have? If a complex bipartite entanglement witness has $p$ strictly positive and $q$ strictly negative eigenvalues, then $q\\le\\lfloor(p-1)^2/4\\rfloor$. This bound is attained for every $p\\ge3$ in suitable dimensions. The bilinear proof identifies the local supports at equality. It also shows that $p\\le4$ rules out detection of any PPT state. What remains with five positive eigenvalues? A witness with $p=5$ that detects an APPT state must itself be supported on a $3\\times3$ tensor product. The reduction leaves the problem inside these dimensions open. What does a single quadratic equation test? For every orientation and each linear combination of the two-by-two minors, a pure-state decomposition on its zero set exists exactly when $\\lambda_1\\le\\lambda_{N-1}+2\\sqrt{\\lambda_N\\lambda_{N-2}}$ for decreasi",
+  "doi": "10.5281/zenodo.25654692",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 440,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for Trapping Efficiency Experiments and CMG",
+  "url": "https://zenodo.org/records/25653712",
+  "published": "2026-12-26",
+  "authors": [
+   "Pathan, Alamgir"
+  ],
+  "summary": "The underlying CMG-GEM simulation archive is publicly available as: Yu Y. \"Simulation data of impure CO2 geological storage in high-temperature aquifers,\" Mendeley Data, Version 1, DOI: 10.17632/bthtdpm7pc.1 (Yu, 2021) . The canonical analysis dataset used in this manuscript was derived from that archive by annual extraction, startup filtering, target derivation, and calendar-time canonicalization",
+  "doi": "10.5281/zenodo.25653712",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Bird's-Eye View of Life-Morphic Activities Across the Geographical Landscape",
+  "url": "https://zenodo.org/records/25653849",
+  "published": "2026-12-26",
+  "authors": [
+   "HUANG, Wanhong"
+  ],
+  "summary": "Natural geographical phenomena across Earth systems display persistent morphogenesis, historical memory, and structural innovation across timescales spanning minutes to billions of years. Earlier investigations of magmatic crystallization demonstrated that dissipative volcanic flows imprint structured dynamical histories into stable solid crystals, yet passive crystalline archives sit inert or undergo thermal erasure upon remelting. A deeper scientific question therefore emerges across the full geographical activity landscape: which geophysical and geomorphic processes condense history-bearing substances that subsequently rejoin ongoing geographical dynamics, rewrite effective physical rules without erasing their stored records, and prolong the generative horizon of the system? To characterize such processes with strict epistemic humility, this treatise introduces the concept of life-morphic geographical activity: open abiotic or bio-amplified matter-dynamics loops that exhibit the generative structural form of life while remaining clearly distinct from biological ontology. Motivated by both Earth-system understanding and the engineering of sustainable artificial life and emerging ",
+  "doi": "10.17613/n6z0n-2zk03",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Separated channels of Delone fermions and exact generation of diameter-tight rays",
+  "url": "https://zenodo.org/records/25653548",
+  "published": "2026-12-26",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "For a fixed number of fermions on an infinite Delone set we characterize the joint image of the algebra generated by finite-range covariant interactions, modulo bounded-diameter kernels and their limits, by a descending tensor extension test over pointed environments that can occur together at diverging separations. For two or more particles the coefficients are unique precisely under recurrence. On the chain, real nearest-neighbor hopping and two repulsive density terms admit a moving packet with uniformly bounded positive separation moments, whose physical ray no autonomous ideal Hamiltonian generates. This answers the individual-ray interpretation of a conjecture of Mesland and Prodan. The state on the periodic ideal is stationary, and on a strictly aperiodic deformation even agreement on the ideal is impossible. For a relatively open and closed spectral subset of a self-adjoint element of the generated algebra, uniform confinement is equivalent to avoiding all split spectra. For consistent finite-range interactions on the cubic lattice with no point spectrum in proper subsystems, a split energy gives an absolutely continuous subspace with ballistic separation. With compactly su",
+  "doi": "10.5281/zenodo.25653548",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Map of the Series: Process, Observer and the Birth of Dimensions",
+  "url": "https://zenodo.org/records/25652755",
+  "published": "2026-12-26",
+  "authors": [
+   "Skrynnik, Sergey"
+  ],
+  "summary": "This is the entry point to a series of twelve works. In a few pages it gathers what would otherwise have to be found across hundreds of pages: what the idea is, what place the model occupies, what has been obtained from it, how to read the numbers, and which work to start with. The series rests on one assumption: everything is a process, and a process is an ideal sine wave that knows only itself. Its centre, its balance, is the observer. From this assumption and one rule for the transition between levels, the model builds dimensions (time, space, mass), particles, constants and the large scales of the Universe. The physical core of the series is the work &ldquo;The Birth of Dimensions: A Formal Skeleton&rdquo; (BD). Its role is easiest to grasp through the image of a factory: the model produces &ldquo;bricks&rdquo; &mdash; stable resonant structures &mdash; and the &ldquo;glue&rdquo; between them, while quantum mechanics, relativity and chemistry build the house from them. The other works either prepare the reader for it or apply it to particular questions: gravity, cosmology, consciousness, life on other planets, and also to pure mathematics &mdash; the Riemann hypothesis. Since v",
+  "doi": "10.5281/zenodo.25652755",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 912,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Hybrid Mathematical Intelligence Framework for Quantifying Quantum-Classical Learning Efficiency, Computational Stability, and Predictive Reliability",
+  "url": "https://zenodo.org/records/25648046",
+  "published": "2026-12-26",
+  "authors": [
+   "Michael Marttinson Boakye, Ima Banoaga, B. Mohamed Harif & K. Perarasan"
+  ],
+  "summary": "The integration of quantum computing and classical machine learning has introduced new opportunities for improving computational intelligence, learning efficiency, and predictive performance across complex data-driven applications. This study proposes a Hybrid Mathematical Intelligence Framework (HMIF) for systematically evaluating quantum-classical learning efficiency, computational stability, and predictive reliability through multidimensional numerical assessment and comparative performance analysis. The proposed framework integrates quantum feature encoding, parameterized quantum circuits, classical optimization, hybrid learning architectures, and statistical performance evaluation into a unified computational assessment structure. The research adopts a comparative methodology using publicly available benchmark datasets, including Iris, Wine, Breast Cancer Wisconsin Diagnostic, and selected quantum machine learning benchmark results. The evaluation considers classification accuracy, F1-score, training efficiency, computational execution time, convergence consistency, and predictive reliability across classical machine learning, variational quantum classifiers, quantum kernel me",
+  "doi": "10.5281/zenodo.25648046",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for smishing message classification",
+  "url": "https://zenodo.org/records/25485809",
+  "published": "2026-12-21",
+  "authors": [
+   "Liutkevičius, Agnius",
+   "Janavičiūtė, Audronė",
+   "Morkevicius, Nerijus"
+  ],
+  "summary": "This dataset contains 25852 records of legitimate and malicious SMS messages. 12925 legitimate SMS messages are labeled as &bdquo;ham&ldquo; and 12927 malicious smishing messages are labeled as &bdquo;scam&ldquo;. The dataset has 6 columns: &ldquo;message ID&rdquo;: message number, unique between messages with the same objectID; &ldquo;label&rdquo;: class of the message, may be &ldquo;scam&rdquo; for smishing messages or &ldquo;ham&rdquo; for legitimate ones; &ldquo;objectID&rdquo;: identificator showing the origin of the message; &ldquo;dest&rdquo;: telephone number of the receiving party. May be text or missing entirely; &ldquo;message&rdquo;: the text of the message; &ldquo;src&rdquo;: telephone number of the sending party. May be text or missing entirely. The dataset is a compilation of messages taken from different sources. It i ncludes all legitimate messages from the &ldquo;UCI_collection&rdquo; [1, 2], &ldquo;SMS_Phishing&rdquo; [3], &ldquo;ExAIS_SMS&rdquo; [4], and 12925 random fraudulent messages from the &ldquo;SMS_Gateway&rdquo; [5] dataset, and additional 369 legitimate messages collected by authors of the dataset. Almeida, T.A.; Hidalgo, J.M.G. SMS Spam Collection [Da",
+  "doi": "10.5281/zenodo.25485809",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Human–AI-Guided Robotic Workflow for Optimizing Nickel-Catalyzed Photochemical C–N Coupling",
+  "url": "https://zenodo.org/records/25572212",
+  "published": "2026-12-23",
+  "authors": [
+   "Wang, Cheng",
+   "Zhu, Yijie",
+   "Jiang, Yibin"
+  ],
+  "summary": "This dataset accompanies the study &ldquo;A Human&ndash;AI-Guided Robotic Workflow for Optimizing Nickel-Catalyzed Photochemical C&ndash;N Coupling&rdquo;. The original instrument archive (Original_data files_pub.tar) is unchanged. The accompanying Experimental_data_supplement.zip contains five additional fluorine-19 NMR acquisitions: four remeasurements (NO1085, NO1156, NO1157 and NO1408) and the first acquisition of NO1570 on 3 March 2026. These are measurements of existing samples, not five additional reactions. The supplement includes four tables linking selected figures to acquisition records, documenting reaction conditions and identifying the three reused measurements in the 57-observation tert-butylamine optimization. The index for Figures S87&ndash;S90 covers 14 entries: 13 refer to the original archive and one to the supplement. See README.md in the ZIP for file locations and quantification notes, and SHA256SUMS.txt for file checksums. Processed data and analysis code: https://github.com/Wang-Group/photocatalysis_ai_reasoning_repo",
+  "doi": "10.5281/zenodo.25572212",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 9,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Polaris ID: an open-core identity system",
+  "url": "https://zenodo.org/records/25654714",
+  "published": "2026-12-26",
+  "authors": [
+   "Khaklin, Egor"
+  ],
+  "summary": "Polaris ID is an open-core identity system: an authority signs an ID, a person holds it, and anyone can check the signature offline. Version 1.1.1 is out. It runs end to end, every code change is tested, and today it runs on test data. An ID is signed with ML-DSA-65, from a post-quantum standard published by NIST, and it can move to a new algorithm; a copy in a phone wallet carries ES256, the signature outside wallets are tested with. A private check shows the checker that an ID is on an active list the authority published, without showing which one, and the database refuses to store an ID number with it; as shipped it is for test data. What comes before real people's data is in docs/PRODUCTION-READINESS.md.",
+  "doi": "10.5281/zenodo.25654714",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Conflict-Aware Adaptive Gamification (CAAG): Research Materials, Formal Model and Computational Verification",
+  "url": "https://zenodo.org/records/25654678",
+  "published": "2026-12-26",
+  "authors": [
+   "Négyesi, Péter"
+  ],
+  "summary": "This research and reproducibility package accompanies the theoretical study Beyond Engagement: A Conflict-Aware Theoretical Framework for Adaptive Gamification in Digital Learning Environments . Conflict-Aware Adaptive Gamification (CAAG) is a theoretical framework that integrates digital pedagogy, motivational theory, constructive alignment, and multi-objective decision-making. It distinguishes observed outcome misalignment, pairwise goal conflicts, decision-level compromise, diagnostic uncertainty, and normative inadmissibility. The package includes: A literature screening register comprising 439 unique bibliographic records; A conceptual extraction matrix covering 78 prioritized publications and 16 analytical dimensions; Database search strategies, source verification records, and methodological documentation; An extended formal mathematical specification, including definitions, analytical arguments, counterexamples, and a worked mathematics education example; Executable Python code and computational verification results covering 25 targeted tests, 1,206 alternative sets, and 15,471 set&ndash;tolerance combinations; Supplementary scientific figures and extended comparative analy",
+  "doi": "10.5281/zenodo.25654678",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 8,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "From a research tool to a decision-making aid? Twenty years of SWAT applications in Poland – review dataset",
+  "url": "https://zenodo.org/records/25654344",
+  "published": "2026-12-26",
+  "authors": [
+   "Piniewski, Mikolaj",
+   "Plungė, Svajūnas"
+  ],
+  "summary": "Coded corpus of 111 peer-reviewed studies that applied SWAT or SWAT+ to catchments in Poland and were available by 31 October 2026, with the screening log of 661 records, linked reports, review and concept papers, the mapping of SWAT Literature Database categories and a codebook. The link to water management, the level of documented use and stakeholder involvement were verified independently by two coders on the full texts of a 40-study sample. The dataset accompanies the article \"From a research tool to a decision-making aid? Twenty years of SWAT applications in Poland\" (Ecohydrology &amp; Hydrobiology).",
+  "doi": "10.5281/zenodo.25654344",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Correlated electronic structure and high-temperature $d$-wave pairing in pressurized infinite-layer LaNiO$_2$ single crystals",
+  "url": "https://zenodo.org/records/25640373",
+  "published": "2026-12-26",
+  "authors": [
+   "Yue, Changming"
+  ],
+  "summary": "This is the dataset for figures shown in the manuscript \"Correlated electronic structure and high-temperature $d$-wave pairing in pressurized infinite-layer LaNiO$_2$ single crystals\", which appear in arXiv soon.&nbsp; Abstract: The resistive onset temperature for superconductivity in bulk LaNiO$_2$ single crystals reaches 96~K at 56.9~GPa, a record for infinite-layer nickelates. The onset temperature shows no sign of saturation. To investigate how pressure promotes pairing at fixed stoichiometry, we construct a pressure-dependent single-band Hubbard model using Wannier functions and the constrained random phase approximation (cRPA). From 0 to 45.5~GPa, self-doping more than doubles the hole density in the Ni $d_{x^2-y^2}$ band while $U/t$ decreases from 6.80 to 5.43. Dynamical mean-field theory (DMFT) reveals intermediate correlations, a sizable quasiparticle weight, and a fluctuating local moment. The fluctuation-exchange approximation (FLEX) predicts a G-type antiferromagnetic instability at ambient pressure. At 29.8~GPa, antiferromagnetic fluctuations are much stronger at $q_z=\\pi/c$ than at $q_z=0$. Scattering near $(\\pi/a,\\pi/a,\\pi/c)$ connects regions of opposite gap sign on",
+  "doi": "10.5281/zenodo.25640373",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PCOS Leakage-Aware Feature Selection Framework v2.0.0 (revised analysis)",
+  "url": "https://zenodo.org/records/25653897",
+  "published": "2026-12-26",
+  "authors": [
+   "Ta, Van-Thao"
+  ],
+  "summary": "Code of the revised analysis for the manuscript \"Multi-Stage, Leakage-Aware Feature Selection with Nested Cross-Validation for EMR-Based Diagnostic Modelling: Application to Polycystic Ovary Syndrome\" (Healthcare Informatics Research, revised manuscript). The code runs a repeated grouped nested cross-validation (10 repeats &times; 5 outer folds, inner 5-fold) in which correlation filtering, cross-fitted permutation ranking, backward ablation, operating thresholds and two-level random-forest stacking are fitted within training partitions. Final models are frozen on the development data, and a separate script, locked by default, scores the internal test dataset once. The analysis plan is fixed in config/plan_config.json; a synthetic-data self-test is included. Reference environment: Python 3.8.19 with the versions pinned in requirements.txt. No patient-level data, identifiers, predictions or fitted models are included. Version 1.0.1 is the code archived with the originally submitted manuscript; it is preserved unchanged and is not the code of the revised analysis.",
+  "doi": "10.5281/zenodo.25653897",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 7,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for 'All-Organic Epsilon-Negative Optical Metasurface Can Enhance Its Own Emission'",
+  "url": "https://zenodo.org/records/25653031",
+  "published": "2026-12-26",
+  "authors": [
+   "Dutta, Arpan",
+   "Siltanen, Olli",
+   "Daskalakis, Konstantinos",
+   "Toppari, Jussi"
+  ],
+  "summary": "Dataset for 'All-Organic Epsilon-Negative Optical Metasurface Can Enhance Its Own Emission'. The zip folder contains data related to the figures in the manuscript. The mathematica code is for analytical calculations.",
+  "doi": "10.5281/zenodo.25653031",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Multi-Resolution Geospatial Dataset of Monsoon Flood Extent and Spatial Clustering for Pakistan (2022–2025)",
+  "url": "https://zenodo.org/records/25652602",
+  "published": "2026-12-26",
+  "authors": [
+   "Umer, Abdullah",
+   "Umer, Huzaifa"
+  ],
+  "summary": "This dataset is a multi-resolution, open geospatial dataset of Visible Infrared Imaging Radiometer Suite (VIIRS)-derived monsoon flood extent and spatial clustering statistics for Pakistan. It covers four monsoon seasons, 2022 to 2025. The United Nations Satellite Centre (UNOSAT) satellite-detected flood extent polygons were aggregated to Pakistan's administrative boundaries at district level (160 units) and tehsil level (577 units), using an equal-area projection. For each unit and year, the dataset provides flooded area (km&sup2;), percentage of unit area flooded, Getis-Ord Gi* hotspot classification with false-discovery-rate-adjusted significance, Local Indicators of Spatial Association (LISA) quadrant, and a Monte-Carlo hotspot stability measure. Version 2 adds a multi-criteria flood severity index (extent, magnitude and repeat flooding, in three classes), cross-year recurrence overlays, and quality flags for small units, tiny detections and unstable hotspots. A summary table with cross-year statistical tests is also included. Please see accompanying README file for more details.&nbsp; All files are deposited in open CSV and GeoPackage formats, together with the source VIIRS po",
+  "doi": "10.5281/zenodo.25652602",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 734,
+   "license": "gpl-3.0-or-later"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "THE ROLE OF R PROGRAMMING LANGUAGE EDUCATION IN DEVELOPING DIGITAL COMPETENCIES AND RESEARCH SKILLS IN HIGHER EDUCATION INSTITUTIONS",
+  "url": "https://zenodo.org/records/25654089",
+  "published": "2026-12-26",
+  "authors": [
+   "Dilfuza Akabirkhodjaeva",
+   "Worldly Knowledge Publishing Centre",
+   "Worldly Knowledge Publishing Centre"
+  ],
+  "summary": "&nbsp; The rapid development of information technologies and digital transformation has increased the demand for specialists with programming, data analysis, and computational research skills. This article examines the role of teaching the R programming language in higher education institutions, with particular attention to the development of digital competencies, analytical thinking, and research skills among university students. The study analyses the educational potential of R, its application in data science and statistical research, and its relevance to the digital transformation priorities of the Republic of Uzbekistan. Based on an analysis of academic literature and national policy documents, the article proposes an educational framework for integrating R into university curricula. The framework combines theoretical instruction, practical programming exercises, project-based learning, and reproducible research. It is argued that teaching R can strengthen students' ability to process data, conduct statistical analysis, visualise information, and solve practical problems across different academic disciplines. The article concludes that systematic integration of R into higher e",
+  "doi": "10.5281/zenodo.25654089",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Leave today's date, and change it on the day you publish",
+  "url": "https://zenodo.org/records/25653948",
+  "published": "2026-12-26",
+  "authors": [
+   "M, Kokila",
+   "S P, Premnath"
+  ],
+  "summary": "This dataset supports a study comparing SoilGrids 2.0 topsoil (0-15 cm) organic carbon with two government soil-testing databases, Soil Health Card and Tamil Mannvalam, in 37 districts of Tamil Nadu, India. It contains a district table with SoilGrids cropland medians and the percentage of soil samples rated Low, Medium and High; district map values under three cropland masks; and two Google Colab notebooks for the analysis. The README file explains each file, the data sources and how to run the code. Tamil Mannvalam values were read by hand from the public dashboard in December 2026.",
+  "doi": "10.5281/zenodo.25653948",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset: microwave absorption of a load between two silicon carbide susceptor plates as a function of the gap",
+  "url": "https://zenodo.org/records/25653931",
+  "published": "2026-12-26",
+  "authors": [
+   "Muțiu, Tudor-George",
+   "Leahu, Daiana Ioana",
+   "Soproni, Vasile Darie",
+   "Arion, Mircea Nicolae",
+   "Grava, Adriana Marcela",
+   "Hathazi, Francisc Ioan"
+  ],
+  "summary": "Data and code supporting the article 'Plate Spacing Controls the Direct Microwave Absorption of a Flat Load Between Dense Silicon Carbide Susceptor Plates: A Numerical Study'. It contains 121 full-wave finite-element solutions (101 of the main set and 20 supplementary; Ansys HFSS, 2.45 GHz, isotropic plane-wave illumination) with the absorbed power for each incident wave, a second-solver check (openEMS, finite-difference time-domain), the case definitions, the PyAEDT scripts, the analytical transfer-matrix and two-channel code, and the data behind the figures and tables. Some file and field names are in Romanian; the README explains them.",
+  "doi": "10.5281/zenodo.25653931",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "New genomic insights into long-chain alkenone biosynthesis by the coccolithophorid marine alga Gephyrocapsa huxleyi",
+  "url": "https://zenodo.org/records/25652959",
+  "published": "2026-12-26",
+  "authors": [
+   "Perez Gallego, Ruth",
+   "von Meijenfeldt, F. A. Bastiaan",
+   "Besseling, Marc",
+   "van der Meer, Marcel",
+   "Sinninghe Damste, Jaap",
+   "Villanueva, Laura"
+  ],
+  "summary": "Abstract&nbsp; Background Gephyrocapsa&nbsp;huxleyi &nbsp;is a&nbsp;coccolithophoric&nbsp;haptophyte widespread across most marine ecosystems that plays&nbsp;an important role&nbsp;in the carbon cycle.&nbsp;G. huxleyi&nbsp;is one of the few haptophytes known to produce long-chain alkenones (LCAs), which are lipids composed of C35-C42&nbsp;n-alkyl chains, with two to four trans-double bonds and a keto group at either the 2nd&nbsp;or 3rd&nbsp;carbon positions, which are widely used as proxies&nbsp;for&nbsp;paleotemperature reconstruction. Despite the biomarker value of LCAs, little is known about their&nbsp;biosynthesis, which severely limits the understanding of the regulation of their production under different conditions, and thus their predictive nature. Differences in gene expression under different conditions&nbsp;may&nbsp;help to unravel the LCA biosynthetic&nbsp;pathway,&nbsp;but&nbsp;require annotated&nbsp;reference genomes. Although&nbsp;a large number of&nbsp; G. huxleyi&nbsp; strains inhabiting diverse ecosystems exist, only one such genome (i.e. of strain CCMP1516) is currently available.&nbsp;&nbsp; &nbsp; Results&nbsp; To evaluate differences in LCA biosynthesis under ",
+  "doi": "10.5281/zenodo.25652959",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 380,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Real GDP for Turkey's regions, 1975–2025",
+  "url": "https://zenodo.org/records/25639686",
+  "published": "2026-12-26",
+  "authors": [
+   "Karaca, Orhan"
+  ],
+  "summary": "Annual real GDP, population and real GDP per capita for Turkey's 26 NUTS-2 regions, 12 NUTS-1 regions and provinces, 1975&ndash;2025. Official chain-linked volume GDP series for Turkey's provinces and regions published by the Turkish Statistical Institute (TURKSTAT) are available only from 2000 onward. This dataset extends them back to 1975. For 1975&ndash;1999, constant-price provincial growth rates from older sources (TURKSTAT's 1987-base series and &Ouml;z&ouml;t&uuml;n's estimates at 1979 prices) are chained to TURKSTAT's 2000 levels, and the provincial series are aggregated to NUTS-2 and NUTS-1 regions. Population for 1975&ndash;1999 is taken from Karaca (2018). GDP and GDP per capita are in chain-linked volumes with reference year 2009. The deposit contains the dataset (Excel and CSV), the raw inputs, the Stata code that reproduces the panel, and sensitivity analyses (alternative linking series, an overlap test of the two official series and a list of extreme movements) with their Stata code. Sources, methods and known breaks are documented in README.md.",
+  "doi": "10.5281/zenodo.25639686",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Enterprise Mobility Market: Global Market Size, Growth Drivers, Trends, Segmentation, Competitive Landscape, and Forecast, 2022–2030",
+  "url": "https://zenodo.org/records/25653153",
+  "published": "2026-12-26",
+  "authors": [
+   "Deb, Sanyukta"
+  ],
+  "summary": "This publication provides an overview of the global Enterprise Mobility Market, examining industry trends, market growth drivers, technological advancements, competitive developments, and future opportunities. Enterprise mobility encompasses technologies, software, and services that enable employees to access business applications, corporate data, and organizational resources through mobile devices and remote work environments. Key solutions include mobile device management (MDM), enterprise mobility management (EMM), mobile application management, secure communication platforms, and bring-your-own-device (BYOD) solutions. Growing adoption of remote and hybrid work models, increasing use of smartphones and tablets in business operations, and rising demand for secure mobile access are supporting market expansion. Advancements in cloud computing, mobile security, artificial intelligence, and unified endpoint management are further enhancing workforce productivity and operational flexibility.",
+  "doi": "10.5281/zenodo.25653153",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Index jumps for nearest-neighbor and chiral Hamiltonians with bounded critical moments",
+  "url": "https://zenodo.org/records/25653078",
+  "published": "2026-12-26",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "In every even dimension d≥2 we construct a path of ergodic nearest-neighbor Hamiltonians whose absolute index drops from one to zero while the averaged d-th displacement moment of the Fermi projection stays bounded. Almost surely at each time the spectral subspace near zero is spanned by eigenvectors of simple eigenvalues. The neighborhood depends on time and may be a gap. In every odd dimension at least three a chiral path has the same jump with a complete exponentially localized eigenbasis and simple eigenvalues simultaneously at all times almost surely. The moment bound then holds for all bounded Borel functions of norm at most one, with the supremum inside the average. Both paths can be smooth in operator norm, uniformly in the sample. Conversely, under convergence in probability of the entries of the flattened Hamiltonian, the lower limit of the absolute index change is bounded by a dimensional constant times the critical moment lost at infinity.",
+  "doi": "10.5281/zenodo.25653078",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Phase reversal in a four-spin nest — What six pairs miss and polarised light can reveal",
+  "url": "https://zenodo.org/records/25652742",
+  "published": "2026-12-26",
+  "authors": [
+   "Doumbouya, Lisa"
+  ],
+  "summary": "Can light reveal a phase difference that no individual pair of spins can detect? This report combines two finite calculations, T68 and T69. On an open square, the coherent sum of two singlet coverings gives the exact antiferromagnetic ground state at zero relative phase and equal amplitudes. Reversing the relative phase leaves all six two-spin density matrices unchanged. The conjugate states have zero overlap precisely at equal amplitudes and phases of +120&deg; and &minus;120&deg;. These are the Higuchi&ndash;Sudbery state and its conjugate, up to global phase. A cyclic measurement on three spins attains the optimal probability of distinguishing the two preparations. A separate coherent model couples the polarisation of one optical mode to all four sites through the two bond directions. An exact expression relates the distinguishability of the outgoing light to that of the initial spin states. At the tuned setting, measuring circular polarisation reproduces the cyclic outcome probabilities on the singlet subspace. A probe invariant under a quarter-turn of the spins cannot distinguish the signs. The optical results depend on the assumed coupling, orientation reference and interacti",
+  "doi": "10.5281/zenodo.25652742",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]
