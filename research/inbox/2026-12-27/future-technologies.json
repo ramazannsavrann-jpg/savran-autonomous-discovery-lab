@@ -1,0 +1,578 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "pieby2/high-performance-llm-inference-lab",
+  "url": "https://github.com/pieby2/high-performance-llm-inference-lab",
+  "published": "2026-12-26",
+  "authors": [
+   "pieby2"
+  ],
+  "summary": "LLM inference optimization: precision, KV caching, dynamic batching, GPU benchmarking, streaming API, and an on-device ONNX demo. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "jabiuscom/OpenTrans",
+  "url": "https://github.com/jabiuscom/OpenTrans",
+  "published": "2026-12-27",
+  "authors": [
+   "jabiuscom"
+  ],
+  "summary": "Live translated subtitles on Android. Use on-device inference, a local LLM server or a hosted translation API. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Bosons and Fermions with a Weak Attraction of Long but Finite Range Can Jump in Density and, at Temperature Zero, Hold Themselves Together",
+  "url": "https://zenodo.org/records/25681821",
+  "published": "2026-12-27",
+  "authors": [
+   "Goel, Dave"
+  ],
+  "summary": "We prove that identical quantum particles, bosons or fermions, with a hard core and a weak attractive pair force of long but finite range have a transition of first order between a thin and a dense phase, at positive temperature and in the ground state, in two or more dimensions. Lieb proved in 1966 that the theory of van der Waals and Maxwell is exact for quantum particles in the limit of infinite range. We show that the transition is there at finite range: the pressure as a function of the chemical potential has a kink, and the free energy is exactly affine between two densities. This holds for almost every strength of the attraction for which the limit theory has a jump, if the range is long enough, depending on the strength. In the ground state more is true if there is no other attraction between the particles, for almost every strength of the attraction that is large enough. Then the thin phase is empty, and the particles form self-bound matter: they hold together without a container, and at pressure zero the density jumps from zero to a positive value. The lowest energy of N particles in the whole space is a negative volume term proportional to N plus a surface term that lies",
+  "doi": "10.5281/zenodo.25681821",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Prediction of thiophene removal from diesel using [BMIM][AlCl4] in EDS Process: GA-ANFIS and PSO-ANFIS modeling",
+  "url": "https://zenodo.org/records/25684507",
+  "published": "2018-08-18",
+  "authors": [
+   "Esfandyari, Morteza",
+   "Esfandyari, Mojtaba",
+   "Jafari, Dariush"
+  ],
+  "summary": "In this study, the treatment capability of 1-butyl-3-methylimidazolium tetrachloroaluminate [BMIM] [AlCl4] ionic liquid was investigated in a diesel fuel containing thiophene. The effects of operating parameters including the volumetric ratio of ionic liquid to model fuel, extraction temperature and time have been studied. Then, a neuro-fuzzy inference system (ANFIS) tuned by particle swarm optimization (PSO) algorithm has been developed to predict the sulphur removal from diesel fuel using [BMIM][AlCl4] in EDS process. The outputs were in a good agreement with the experimental data, and the model tuned by PSO predicts the data better than ANFIS and ANFIS tuned by GA.",
+  "doi": "10.1080/10916466.2018.1471500",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and data for quantum physics-informed neural network experiments (Burgers, Poisson, screened Poisson, advection)",
+  "url": "https://zenodo.org/records/25683930",
+  "published": "2026-12-27",
+  "authors": [
+   "Lee, Deok-Young"
+  ],
+  "summary": "Code, records of the individual runs, training histories and result tables of numerical experiments on quantum and classical physics-informed neural networks. The test problems are the one-dimensional viscous Burgers equation, one- and two-dimensional Poisson problems, a screened Poisson family and one-dimensional periodic advection. All quantum circuits are simulated classically as statevectors. The archive contains the simulation code with self-tests, the analysis scripts, the scripts that draw the figures from the stored data, and a cross-check of the Burgers circuit against PennyLane. The experiments cover the conditioning of circuit and classical models, first-order, quasi-Newton and Levenberg-Marquardt training, the target frequencies that the circuit reaches, circuits of up to twelve qubits, and training with a finite number of measurement shots. README.md describes the folders, the file formats and how to run the scripts. MANIFEST.csv lists the size and MD5 checksum of every file. Code: MIT license. Data: CC BY 4.0.",
+  "doi": "10.5281/zenodo.25683930",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 17,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CoCoFIP values of couplings for conditional flow matching, computed before the test flows were trained",
+  "url": "https://zenodo.org/records/25684330",
+  "published": "2026-12-27",
+  "authors": [
+   "Fallböhmer, Luca"
+  ],
+  "summary": "CoCoFIP audits the coupling of a conditional flow-matching model without training the flow. It samples what the coupling hands to the flow as a source and measures how far that source is from N(0, I) given the condition. This dataset holds the values of every estimator, one row per network or coupling, for six simulation-based inference tasks, two one-dimensional toy problems and two families of synthetic problems with growing condition and target dimension. The couplings are quantile networks of up to six sizes (KR-APRICOT, APRICOT), C2OT, COT-FM and condition-blind mini-batch optimal transport. The raw output of the audits, the settings, the definition of every column and a script that recomputes the main columns are included. None of the test flows had been trained when the archive was made. For some rows, flows with the same settings but other data sets existed from an earlier study; the column flow_known_before marks them. SHA-256 of cocofip_values.zip: ada84fc52dbceb8f57eaa771395b2953bbd798793045268b17fe793b7ea69f09",
+  "doi": "10.5281/zenodo.25684330",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for \"Exciton trapping by field-written magnetic walls in a layered antiferromagnet\"",
+  "url": "https://zenodo.org/records/25684460",
+  "published": "2026-12-27",
+  "authors": [
+   "Narula, Rohit"
+  ],
+  "summary": "Data behind the figures and results, C++ programs for the one-dimensional models, and Quantum ESPRESSO input files.",
+  "doi": "10.5281/zenodo.25684460",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Magnetic ordering in praseodymium compounds",
+  "url": "https://zenodo.org/records/25683938",
+  "published": "2026-12-27",
+  "authors": [
+   "Banica, Teodor",
+   "Claude 5.6"
+  ],
+  "summary": "In praseodymium, and in several of its compounds, the electrons of each atom are in a nonmagnetic state, the exchange between the atoms is slightly too weak for changing this, and magnetic order appears nevertheless at very low temperatures, with the help of the nuclei. We study this phenomenon first for atoms having 2 electronic levels, both singlets, and then for the case of a singlet and a doublet, with quantum nuclei, which is the one of the metal. We prove that on the cubic lattice the nuclei create order, for any strength of the exchange when this acts on one component of the spin, and under an explicit condition, which holds comfortably for praseodymium, when both components are coupled. For half-integer nuclear spins, as for praseodymium, we prove this for weak exchange too, uniformly in the hyperfine coupling. We find upper and lower bounds for the ordering temperature, both of the order of the square of the hyperfine coupling, below the electronic threshold, and we discuss the threshold itself. For the exchange of the metal, which has long range and changes sign, we prove upper bounds, and we show that the mean field prediction becomes exact in the limit where each atom i",
+  "doi": "10.5281/zenodo.25683938",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Test records and recalculated data for: Experimental characterisation of 316L stainless-steel dry-cell alkaline electrolysers: effect of plate count, gasket thickness and KOH concentration",
+  "url": "https://zenodo.org/records/25683576",
+  "published": "2026-12-27",
+  "authors": [
+   "Ahmed, Shakeel",
+   "Ur Rehman, Sajid"
+  ],
+  "summary": "This dataset supports an experimental study of laser-cut 316L stainless-steel monoblock dry-cell alkaline electrolysers tested at the EcoFuel workshop in Karachi, Pakistan. It contains the 16 original test record sheets (PDF) and a workbook of 347 readings with six and eleven plates, nominal gasket thicknesses of 3, 4 and 6 mm, and 15 to 280 g of KOH per litre of starting zero-TDS water. Each reading gives the stack voltage, current, time to collect one litre of wet gas by water displacement, plate temperature and room temperature, with the gas flow, flow per ampere (MMA), flow per watt (MMW) and specific energy consumption recalculated from these values. The values calculated at the time of testing are kept and identified. The workbook also lists the 28 operating points common to the six primary configurations and the 25 points used to compare the additional eleven-plate, 4 mm series.",
+  "doi": "10.5281/zenodo.25683576",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Assessment of Aspartame (E951) Occurrence in Selected Foods and Beverages on the German Market 2000–2022",
+  "url": "https://zenodo.org/records/25681715",
+  "published": "2023-05-26",
+  "authors": [
+   "Schorb, Sydney",
+   "Gleiss, Katharina",
+   "Wedekind, Roland",
+   "Suonio, Eero",
+   "Kull, Ann-Kathrin",
+   "Kuntz, Marcel",
+   "Walch, Stephan G.",
+   "Lachenmeier, Dirk W."
+  ],
+  "summary": "This study examines the occurrence of the artificial sweetener aspartame (E951) in foods and beverages sampled by food control authorities in Germany between 2000 and 2022. The dataset was obtained through the Consumer Information Act. Out of 53,116 samples analyzed, aspartame was present in 7331 samples (14%), of which 5703 samples (11%) in nine major food groups were further evaluated. The results showed that aspartame was most commonly found in powdered drink bases (84%), flavored milk drinks (78%), chewing gum (77%), and diet soft drinks (72%). In the solid food groups, the highest mean aspartame content was detected in chewing gum (1543 mg/kg, n = 241), followed by sports foods (1453 mg/kg, n = 125), fiber supplements (1248 mg/kg, n = 11), powdered drink bases (1068 mg/kg, n = 162), and candies (437 mg/kg, n = 339). Liquid products generally had the highest aspartame content in diet soft drinks (91 mg/L, n = 2021), followed by regular soft drinks (59 mg/L, n = 574), flavored milk drinks (48 mg/kg, n = 207), and mixed beer drinks (24 mg/L, n = 40). These results suggest that aspartame is commonly used in some foods and beverages in Germany. The levels of aspartame found were ge",
+  "doi": "10.3390/foods12112156",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Are adverse effects of cannabidiol (CBD) products caused by tetrahydrocannabinol (THC) contamination?",
+  "url": "https://zenodo.org/records/25681972",
+  "published": "2024-09-13",
+  "authors": [
+   "Lachenmeier, Dirk W.",
+   "Habel, Stephanie",
+   "Fischer, Berit",
+   "Herbi, Frauke",
+   "Zerbe, Yvonne",
+   "Bock, Verena",
+   "Rajcic de Rezende, Tabata",
+   "Walch, Stephan G.",
+   "Sproll, Constanze"
+  ],
+  "summary": "Cannabidiol (CBD)-containing products are widely marketed as over the counter products. Adverse effects reported in anecdotal consumer reports or during clinical studies were first assumed to be due to acid-catalysed cyclization of CBD to psychotropic Δ9-tetrahydrocannabinol (Δ9-THC) in the stomach after oral consumption. However, research of pure CBD solutions stored in simulated gastric juice or subjected to various storage conditions such as heat and light with specific liquid chromatographic/tandem mass spectrometric (LC/MS/MS) and ultra-high pressure liquid chromatographic/quadrupole time-of-flight mass spectrometric (UPLC-QTOF) analyses was unable to confirm THC formation. Another hypothesis for the adverse effects of CBD products may be residual Δ9-THC concentrations in the products as contamination, because most of them are based on hemp extracts containing the full spectrum of cannabinoids besides CBD. Analyses of 413 hemp-based products of the German market (mostly CBD oils) confirmed this hypothesis: 48 products (12%) contained Δ9-THC above the lowest observed adverse effect level (2.5 mg/day). Hence, it may be assumed that the adverse effects of some commercial CBD prod",
+  "doi": "10.12688/f1000research.19931.7",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sensory Discrimination Tests for Low- and High-Strength Alcohol",
+  "url": "https://zenodo.org/records/25681662",
+  "published": "2024-10-02",
+  "authors": [
+   "Franklin, Ari",
+   "Shield, Kevin D.",
+   "Rehm, Jürgen",
+   "Lachenmeier, Dirk W."
+  ],
+  "summary": "Research is limited on consumers' ability to detect perceptible sensory differences between low- and high-strength alcoholic beverages. This study, therefore, conducted three pilot experiments using ISO sensory analysis methods to assess accuracy for evaluating beverages of different strengths. Participants were food production professionals trained in sensory analysis. Experiment 1 used a wide-range discrimination test to estimate low- to high-strength beverages (0–60% alcohol by volume (ABV) in 10% intervals). Experiment 2 included a narrower range of intermediate to high strengths (25–45% ABV in 5% intervals). Experiment 3 used 3-alternative forced choice tests (ISO 13301) to discriminate between beverages of varying strengths. Experiment 1 (n = 16) indicated that estimation ability was dependent upon the beverages' ABV; as ABV increased, estimation significantly decreased (p &lt; 0.005). These findings were not replicated in Experiment 2 (n = 13). In Experiment 3 (n = 17), a significant perceptible difference between high- and low-strength samples was observed in two of nine conditions (35% vs. 31% ABV (p = 0.009); 41% vs. 37% ABV (p = 0.037)). While people can detect large dif",
+  "doi": "10.3390/beverages10040095",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Publications indexed by Scopus and WoS in the field of Decentralized Wastewater Treatment",
+  "url": "https://zenodo.org/records/25126568",
+  "published": "2026-12-12",
+  "authors": [
+   "Sütő, Péter",
+   "Knisz, Judit",
+   "Györki, Gábor",
+   "Kiss, János"
+  ],
+  "summary": "The dataset contains data on publications indexed in Scopus and Web of Science until November 19, 2026 on the topic of decentralized wastewater treatment published until 2025. It also contains data derived from the data collected from the indexes for scientometric analysis and input data that can be used for Scimago Graphica visualization.",
+  "doi": "10.5281/zenodo.25126568",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 149,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supporting data and computational code for: Pre-hydrolysis shapes gastrointestinal peptide repertoires of black soldier fly proteins: An in silico study",
+  "url": "https://zenodo.org/records/25495558",
+  "published": "2026-12-21",
+  "authors": [
+   "Jonas-Levi, Adi"
+  ],
+  "summary": "Computational code, simulation outputs, peptide-level datasets and statistical analyses supporting the investigation of proteolytic-history effects on gastrointestinal peptide repertoires of seven Hermetia illucens proteins. The package includes the final unified dataset, source protein sequences, reproducibility documentation and supporting sensitivity analyses.",
+  "doi": "10.5281/zenodo.25495558",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset and Machine Learning Framework for Predicting Specific Capacitance in MXene-Based Composite Supercapacitors",
+  "url": "https://zenodo.org/records/25652221",
+  "published": "2026-12-26",
+  "authors": [
+   "Hassan, Syed Mujtaba ul",
+   "Ikram, Nimra",
+   "Ullah, Atta",
+   "Mehmood, Asif",
+   "Zeng, Liang"
+  ],
+  "summary": "Curated experimental dataset and Python machine learning pipeline for predicting the specific capacitance (F/g) of MXene-based composite supercapacitor electrodes.",
+  "doi": "10.5281/zenodo.25652221",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Privacy-preserving photography demonstration dataset",
+  "url": "https://zenodo.org/records/25647251",
+  "published": "2026-12-26",
+  "authors": [
+   "Chang, Chen"
+  ],
+  "summary": "The privacy-preserving training dataset for \"Autonomous robotic photography as a creative urban service\". It contains 1,134 photography trajectories collected by two human photographers. The main dataset (dataset_A) comprises 864 trajectories, while dataset_B contains 270 trajectories, approximately one-third the size of dataset_A. Each trajectory includes frame-aligned camera poses, 2D human keypoints, relative depth maps, and segmentation masks. The two datasets reflect distinct framing preferences, with A favoring tighter framing and B preferring wider compositions.",
+  "doi": "10.5281/zenodo.25647251",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 27,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data supporting a systematic review of computer-based testing in pre-university education (2017–2026): screening logs, extraction and coding files, and quality appraisal",
+  "url": "https://zenodo.org/records/25684545",
+  "published": "2026-12-27",
+  "authors": [
+   "Ibrahim, Yusuf"
+  ],
+  "summary": "This dataset supports a systematic review of computer-based testing in pre-university education, covering studies published 2017&ndash;2026. The review followed PRISMA 2020. Searches ran in Scopus, ERIC, IEEE Xplore and The Lens (1,345 records identified; 1,132 screened after de-duplication; 193 studies included). Files: (1) screening log for all screened records with decisions and exclusion codes; (2) full-text stage log (262 records); (3) data extraction workbook with codebook for the 193 included studies; (4) coding files for the development processes (RQ2) and challenges and enablers (RQ4); (5) Mixed Methods Appraisal Tool (MMAT) appraisal set for the 66 comparative studies; (6) reference list of included studies. See README.txt for details.",
+  "doi": "10.5281/zenodo.25684545",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for \"Cost and emissions reporting in hydrogen production and storage: an evidence map of 630 original studies\"",
+  "url": "https://zenodo.org/records/25684617",
+  "published": "2026-12-27",
+  "authors": [
+   "Ezzaza, Khalid",
+   "Chetouni, Azziz",
+   "Achemlal, Driss"
+  ],
+  "summary": "This dataset accompanies a quantitative evidence map and critical review of hydrogen production and storage. The workbook contains screening decisions, six performance indicators for 630 studies, extracted values and validation analyses (Tables S1&ndash;S19). The ZIP archive contains coded data and analysis scripts. The CSV index links Table S3 to the original sources and documents clarifications separately from the initial extraction. Initial coding identified both cost and greenhouse gas emissions in 25 studies. Substituting paired full-text assessments for 60 records increased this count to 32. The accessible subset overrepresented economic and life cycle studies. Joint detection does not establish that the estimates share a system boundary. Source verification is partial. To reproduce the additional analyses, pass the path to 1_Tables_S1-S19.xlsx as the argument to paired_analysis.py and sensitivity.py. Study identifiers link records across the tables.",
+  "doi": "10.5281/zenodo.25684617",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "HTR Error Dataset: generator for handwritten writing-error word pairs",
+  "url": "https://zenodo.org/records/25684586",
+  "published": "2026-12-27",
+  "authors": [
+   "Lopes, Rui Pedro"
+  ],
+  "summary": "A pipeline that builds (clean, corrupted) handwritten word-image pairs from the IAM Handwriting Database, where the corruption is a genuine handwritten glyph of one letter spliced over another letter by the same writer, for evaluating whether handwriting OCR/VLM systems transcribe faithfully or repair implausible text. Includes the evaluation harness, the control experiments (splicing controls and isolated glyphs), a CRNN-CTC baseline, the human-validation tooling and analysis scripts, and the text-only predictions and human transcriptions behind the published results.",
+  "doi": "10.5281/zenodo.25684586",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 9,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Stablecoin DeFi Hourly Dataset - 2026-12-27",
+  "url": "https://zenodo.org/records/25684288",
+  "published": "2026-12-27",
+  "authors": [
+   "Chaffard, Owen"
+  ],
+  "summary": "Automatically uploaded weekly snapshot from the GitHub rolling release `data-latest`. Source release: https://github.com/MSCA-DN-Digital-Finance/stablecoin-onchain-data/releases/tag/data-latest Release created at: 2026-01-20T12:09:16Z Files included: README, DOI badge SVG, AAVE, Uniswap, Curve, ETH blocks mapping and Chainlink data ZIP archives.",
+  "doi": "10.5281/zenodo.25684288",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 13179,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Videos of August 2026 Nepal flood",
+  "url": "https://zenodo.org/records/25680660",
+  "published": "2026-12-27",
+  "authors": [
+   "Khadka, Nitesh"
+  ],
+  "summary": "This videos are colected from social media shared openly by locals. The video dataset (zip folder) comprises 15 video recordings (Video 1 to Video 15) captured by local residents during the catastrophic 2026 rock-ice avalanche-induced flood in Nepal. Collected from social media platforms recorded by locals and shared by many, these videos are collected/shared strictly for educational and non-commercial research purposes; unauthorized redistribution or commercial sale is prohibited. The upload also includes an accompanying Word document providing brief descriptions of each video and the key inferences drawn from the footage.",
+  "doi": "10.5281/zenodo.25680660",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "event",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Nonperturbative X17 as a charge wave travelling along a vortex between nuclear clusters? The fifth force as QED in a QCD flux tube: a hypothesis",
+  "url": "https://zenodo.org/records/25683484",
+  "published": "2026-12-27",
+  "authors": [
+   "Duda, Jarosław"
+  ],
+  "summary": "Working paper, version 1.0. We examine whether the ATOMKI pair anomalies in 4He, 8Be and 12C could come from one free neutral state near 17 MeV made not by elementary quark couplings but by collective two-body currents of the cluster configurations at the three capture thresholds (p+3H, p+7Li, p+11B): a slight modification of the usual new-boson reading. The data motivate it. The reported lifetime, 4.9 &plusmn; 1.2 ps, places a pointlike vector inside the Orsay beam-dump exclusion; as the lines are attributed, no spin-zero state serves both 8Be(1+) and 12C(1-); an axial vector serves all three nuclei but needs more isovector strength than one-body currents allow. Without a hadronic production operator the meson-decay benchmarks do not apply, while production by electrons does, so the lifetime remains the sharpest test. The hypothesis underneath is QED in a QCD flux tube. If the electric field of quarks moving along the tube joining touching clusters stays confined, one-dimensional QED (the massive Schwinger model) gives a neutral boson of mass 2&radic;(&alpha;/&pi;)ħc/R. With physical u, d charges and masses at the tube radius that fits the &pi;0, &eta;, &eta;' masses (0.40 fm), a ",
+  "doi": "10.5281/zenodo.25683484",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 105,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MC-FT-NIR: literature dataset and analysis code for a Monte Carlo-assisted meta-analysis of near-infrared calibrations for fruit and vegetables",
+  "url": "https://zenodo.org/records/25682926",
+  "published": "2026-12-27",
+  "authors": [
+   "Dede, Sercan",
+   "Kılıç, Derya"
+  ],
+  "summary": "This record contains the literature dataset and the Python code for the study \"How robust are near-infrared calibrations for fruit and vegetables? A Monte Carlo-assisted meta-analysis\" (Dede and Kılı&ccedil;, manuscript). The dataset covers published near-infrared (NIR) prediction results for soluble solids content, dry matter, firmness, titratable acidity and pH in fruit and vegetables. It includes 976 extracted data rows, the screening record of 321 papers and the full references of the 89 studies in the main analysis. Each row gives the sample size, reference standard deviation, prediction error, validation design and coding notes. The code computes the ratio of performance to deviation (RPD) with a single definition, estimates its uncertainty by Monte Carlo simulation, pools the results by validation design and produces the figures. README.md explains the files, the columns and the run order. The hawthorn FT-NIR data used for independent validation are not included. They are archived separately under restricted access at https://doi.org/10.5281/zenodo.25664538. Licence: data CC BY 4.0, code MIT (see LICENSE.txt).",
+  "doi": "10.5281/zenodo.25682926",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "How much driving must an infill rail station displace to offset its operating emissions? Evidence from Buksam, South Korea",
+  "url": "https://zenodo.org/records/25683366",
+  "published": "2026-12-27",
+  "authors": [
+   "Sul, Hyanggi",
+   "Lee, Wonhee",
+   "Lee, Kirim"
+  ],
+  "summary": "This dataset supports the study &ldquo;How much driving must an infill rail station displace to offset its operating emissions? Evidence from Buksam, South Korea&rdquo;. The archive contains vehicle registration and mileage inputs, emission factors, passenger statistics, operating scenarios, sensitivity analyses, and Python scripts for calculating carbon break-even thresholds. It also includes aggregated results from the pedestrian accessibility analysis of eight stations along the Daegyeong Line. The analysis covers March through October 2026 and evaluates 1,512 combinations of operating conditions and vehicle scenarios. The README provides instructions for reproducing the numerical results and identifies the original data sources and the scope of the available files.",
+  "doi": "10.5281/zenodo.25683366",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Dissolution of Identifiable Contribution: Artificial Intelligence and the Reach of a Broken Promise",
+  "url": "https://zenodo.org/records/25683291",
+  "published": "2026-12-27",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "On March 19, 2026, Anysphere released Composer 2, an artificial intelligence model designed to write and repair computer code within its software development product, Cursor. Shortly after the release, an outside observer identified the name of another model in the traffic generated by the application. Anysphere subsequently confirmed that Composer 2 had been built upon Kimi K2.5, developed by the Chinese artificial intelligence company Moonshot. An Anysphere executive estimated that approximately one-quarter of the computational work underlying Composer 2 had gone into the base model, with the remainder attributable to the company's subsequent training. The arrangement had been made through Fireworks AI, an American company providing access to artificial intelligence models. A founder of Cursor acknowledged that the original announcement should have credited Kimi. The immediate question of attribution was largely resolved within a weekend. A separate question concerning the origins of the capabilities incorporated into the product remained open. The Dissolution of Identifiable Contribution: Artificial Intelligence and the Reach of a Broken Promise examines the circumstances under ",
+  "doi": "10.5281/zenodo.25683291",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

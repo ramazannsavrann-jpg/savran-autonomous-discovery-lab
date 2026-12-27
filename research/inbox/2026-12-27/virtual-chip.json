@@ -1,0 +1,212 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Material similarity from composition and synthesis records: analysis data, code and reference results",
+  "url": "https://zenodo.org/records/25682921",
+  "published": "2026-12-27",
+  "authors": [
+   "Kaneko, Hiromasa"
+  ],
+  "summary": "This dataset accompanies the manuscript &ldquo;Material similarity from composition and synthesis records&rdquo; by Hiromasa Kaneko. It documents how the ranking of material records depends on the weight assigned to synthesis settings and how to identify close pairs when some settings are withheld. The dissimilarity combines composition or ordered synthesis operations with settings available for both records. Missing settings are not imputed. No target property or expert similarity label is fitted. The two principal case studies use 1,252 normalized thin-film libraries from HTEM and 35,076 solution synthesis records with nonempty operation sequences from Wang et al. In an exploratory comparison of 658 libraries matched on the sets of recorded keys, changing the setting weight from 0.25 to 0.75 changed the first neighbour for 259 queries. In a separate experiment at a bilateral withholding probability and a cutoff of 0.50, using counts retained before withholding rather than eligible slots alone increased the recovery of originally close pairs from 8.66% to 27.15% for films and from 1.03% to 16.94% for procedures. These comparisons refer to the original recorded information, not to ",
+  "doi": "10.5281/zenodo.25682921",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Minimal dataset, code, and results for: When Does RGB–Thermal Fusion Help Wildfire Flame Segmentation? A Family-Held-Out Reliability Audit on the USTC-1367 Dataset",
+  "url": "https://zenodo.org/records/25681858",
+  "published": "2026-12-27",
+  "authors": [
+   "Yang, Jianing",
+   "Xia, Yifan"
+  ],
+  "summary": "This archive is the minimal dataset accompanying the manuscript \"When Does RGB-Thermal Fusion Help Wildfire Flame Segmentation? A Family-Held-Out Reliability Audit\" (submitted to Remote Sensing, MDPI). It contains the frozen family-held-out split manifests; training, evaluation, bootstrap, and figure-generation code; per-image prediction CSVs and evaluation JSON files for all 17 model variants across five seeds and 31 test conditions; block-bootstrap outputs; external no-fire evaluation results; and SHA-256 checksums of the trained checkpoints. Every number, table, and figure in the manuscript can be regenerated from these files (see README.txt and REPRODUCIBILITY.md inside the archive). The underlying USTC-1367 images are third-party data available from the dataset authors under their authorization; FLAME 2, FLAME 3, FireMan-UAV-RGBT, and MultiFire20K are publicly available from their original releases. Trained checkpoints (~1.6 GB) are available from the corresponding author upon request.",
+  "doi": "10.5281/zenodo.25681858",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 28,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "davide221/verilog-instruct-60k",
+  "url": "https://huggingface.co/datasets/davide221/verilog-instruct-60k",
+  "published": "2024-03-14",
+  "authors": [
+   "davide221"
+  ],
+  "summary": "dataset · - · indirme 132 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 132,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "yok"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Building a climate information pathway for adaptive management of marine protected areas: a case study from Mafia Island Marine Park, Tanzania",
+  "url": "https://zenodo.org/records/25682423",
+  "published": "2026-12-27",
+  "authors": [
+   "Gamoyo, Majambo",
+   "Celliers, Louis",
+   "Mtaki, Kulwa",
+   "George, Rushingisha",
+   "Ruvuga, Peter",
+   "Mbugua, James",
+   "Githu, Wanjiku",
+   "Maina, Joseph"
+  ],
+  "summary": "CliMPA climate data for Mafia Island Marine Park (MIMP) Code, input exports and processed outputs behind the climate values reported in Gamoyo et al., Building a climate information pathway for adaptive management of marine protected areas: a case study from Mafia Island Marine Park, Tanzania (Climate Services, manuscript CLISER-D-26-00629). Supplementary Note S1 describes the methods; Supplementary Table S1 lists the provenance of each indicator. Layout data/ shapefile/mpa.* MIMP boundary (provided by the MIMP management office), used for all park extractions cckp/ World Bank Climate Change Knowledge Portal (CCKP) exports cckp_pwani_projected_precipitation.csv annual precipitation, Pwani Region, CMIP6 0.25-degree collection cckp_pwani_era5_precipitation.csv observed annual precipitation, Pwani Region, ERA5 (1950-2025) cckp_tanzania_sea_level_historical.csv monthly total sea-level change (satellite altimetry), Tanzania cckp_tanzania_sea_level_projections.csv IPCC AR6 sea-level projections, Tanzania (m, relative to 1995-2014) cckp_tanzania_tropical_cyclone_projections.csv CHAZ cyclone-frequency change by category (global, Indian Ocean, Tanzanian EEZ, landfalls) psmsl/1600.rlrdata PS",
+  "doi": "10.5281/zenodo.25682423",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for \"Nowcasting Medium-Scale Traveling Ionospheric Disturbance Wavefronts With Dense GNSS Networks: Different AI Models and Verification\"",
+  "url": "https://zenodo.org/records/25680249",
+  "published": "2026-12-27",
+  "authors": [
+   "Le, Xuan"
+  ],
+  "summary": "This dataset provides image-sequence samples for nowcasting Medium-Scale Traveling Ionospheric Disturbances (MSTIDs), built from high-resolution Differential Total Electron Content (DTEC) map products of the Japanese GEONET GNSS network. Each sample is a strictly contiguous DTEC-map sequence &mdash; 9 consecutive input frames (40 min of history) followed by 4 target frames (the next 20 min) &mdash; at a temporal resolution of 5 minutes and a spatial resolution of 0.15&deg; &times; 0.15&deg;. Every frame is a 160 &times; 160 grid covering 24&deg;N&ndash;48&deg;N latitude and 124&deg;E&ndash;148&deg;E longitude over Japan (detrended via a 60-min centered moving average at 300 km altitude with 3 &times; 3 spatial smoothing), stored as a headerless, comma-separated CSV file of DTEC values in TECU. Cells without GNSS coverage (sea areas and grid edges) are marked as NaN. The dataset merges 420 continuous MSTID events from three years spanning diverse solar-activity conditions &mdash; 2020 (solar minimum), 2022 (moderate), and 2024 (solar maximum) &mdash; into 1,793 samples, partitioned by UTC observation day into 1,428 training (257 days), 180 validation (32 days), and 185 test (33 days",
+  "doi": "10.5281/zenodo.25680249",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 38,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Numerical data and code for sharp equilibrium-dependent truncation bounds for positive homotopy series in fractional Riccati equations",
+  "url": "https://zenodo.org/records/25681767",
+  "published": "2026-12-27",
+  "authors": [
+   "Storai, Mohammad Khalid"
+  ],
+  "summary": "This dataset accompanies the research article &ldquo;Sharp Equilibrium-Dependent Truncation Bounds for Positive Homotopy Series in Fractional Riccati Equations.&rdquo; It contains numerical source code, computational results, parameter configurations, convergence and error analyses, benchmark comparisons, figures, tables, and instructions for reproducing the numerical experiments. The numerical computations and code development were supported by ChatGPT and independently reviewed by the author. Numerical discrepancies are sampled estimates rather than rigorous numerical error enclosures. Original Python source code: MIT License. Original numerical data, figures, and documentation: CC BY 4.0. See LICENSE_SCOPE.txt in the archive for details.",
+  "doi": "10.5281/zenodo.25681767",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Ownership of Possibility: Artificial Intelligence and the Price of a Prediction",
+  "url": "https://zenodo.org/records/25682551",
+  "published": "2026-12-27",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "On December 3, 2014, Agilent Technologies filed a provisional patent application following approximately a year of research into the protection of the fragile RNA guides used in CRISPR gene editing. According to Agilent, seven doctoral scientists participated in the investigation. Approximately 250 designs were made and tested. Fifteen weeks before Agilent's filing, Pioneer Hi-Bred, a seed company, had filed an application containing two examples describing chemical modifications of the same general kind. The relevant examples appeared to describe experiments that had yet to be performed. Pioneer's application became publicly available on February 26, 2015, approximately twelve weeks after Agilent's filing. In June 2025, the United States Court of Appeals for the Federal Circuit affirmed a determination that all 63 claims in Agilent's two patents were unpatentable. Pioneer's earlier disclosure was sufficient to defeat 54 claims. The remaining nine were found obvious in light of that disclosure and other published work. In March 2026, the United States Supreme Court declined to hear the case. The Ownership of Possibility: Artificial Intelligence and the Price of a Prediction examine",
+  "doi": "10.5281/zenodo.25682551",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PanGlue: data and code for benchmarking molecular glue ternary complex co-folding",
+  "url": "https://zenodo.org/records/25681823",
+  "published": "2026-12-27",
+  "authors": [
+   "Wu, Shuai",
+   "Wang, Zhijun"
+  ],
+  "summary": "This dataset and analysis code accompany the study by Shuai Wu and Zhijun Wang, &ldquo;Decoupling Coverage, Selection, and Ligand Placement in Open-Source Biomolecular Co-Folding of Molecular Glue Ternary Complexes&rdquo;. The benchmark covers 105 experimentally determined ternary complexes and 3,150 candidate structures from five co-folding checkpoints. It includes a retrospective panel of 33 molecular glue complexes released after the five structural training cutoffs. The analyses distinguish whether a model sampled a correct protein interface, selected it and placed the ligand accurately in the same pose. The archive includes per-candidate scores, selected coordinates, control assignments, quality checks, analysis scripts, tests and source material for the figures and tables. The additional analyses compare candidate selection within each checkpoint and PDB accession overlap with MG-PDB. The external MG-PDB archive is available separately under DOI 10.5281/zenodo.22064652. Extract the ZIP file and start with README.md. The offline workflow reconstructs the results from retained predictions and scores. Repeating the original model inference and simulations requires additional inp",
+  "doi": "10.5281/zenodo.25681823",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "iDust-ut: A Global Wind Erosion Threshold Dataset for Enhanced Dust Forecasting",
+  "url": "https://zenodo.org/records/25682372",
+  "published": "2026-12-27",
+  "authors": [
+   "Chong, Mei",
+   "Chen, Xi"
+  ],
+  "summary": "Dataset Description: This dataset provides global monthly dust emission threshold velocity (ut) at 1&deg;&times;1&deg; resolution, developed through multi-source data integration including ground observations, satellite retrievals, and reanalysis products. Contents: Contains complete source code for dataset generation (ut/genut) iDust-ut dataset derived from multi-source observations and reanalysis (ut/rlt/iDust_ut.nc) Model-adaptive ut dataset for iDust, CAMS, ERA5, and MERRA-2 with 10-meter wind speed bias compensation(ut/rlt/*ms_ut*.nc) Key Features: iDust-ut validated against field observations (MAE=0.52 m/s) Model-adaptive ut for improved dust forecasting Ready-to-use NetCDF4 format with CF-compliant metadata",
+  "doi": "10.5281/zenodo.25682372",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 214,
+   "license": "cc-by-4.0"
+  }
+ }
+]
