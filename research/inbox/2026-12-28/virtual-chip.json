@@ -1,0 +1,162 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "satsmith/open-mining-chip-simple",
+  "url": "https://github.com/satsmith/open-mining-chip-simple",
+  "published": "2026-12-27",
+  "authors": [
+   "satsmith"
+  ],
+  "summary": "One round of SHA-256, from Verilog to a finished SKY130 layout, drawn with open tools. A first piece of an open bitcoin mining chip. (★0, lisans: CERN-OHL-S-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "sha256 asic verilog",
+  "projects": {
+   "virtual-chip": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "NOKHAB-Lab/LLM_4_Verilog",
+  "url": "https://huggingface.co/datasets/NOKHAB-Lab/LLM_4_Verilog",
+  "published": "2026-02-12",
+  "authors": [
+   "NOKHAB-Lab"
+  ],
+  "summary": "dataset · - · indirme 135 · beğeni 1 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 135,
+   "likes": 1,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Input test data for the AquaINFRA Marine Modeling System Galaxy workflows: Gloria Storm on the Catalan coast",
+  "url": "https://zenodo.org/records/17743400",
+  "published": "2026-12-23",
+  "authors": [
+   "Galiana, Savitri"
+  ],
+  "summary": "Description This record provides the input test datasets required to execute and validate the AquaINFRA Marine Modeling System Galaxy workflows for the Catalan coast during Storm Gloria (19&ndash;24 January 2020). The files include sample model inputs prepared for the northwestern Mediterranean Sea domain: river data, bathymetry, the vertical discretization of the model grid, and river configuration file. Together with the Copernicus Marine Service data and the ERA5 single-level reanalysis data &mdash; obtained through the dedicated Copernicus downloader Galaxy tools &mdash; these datasets allow users to perform a complete test run of the workflows and verify correct configuration, data preprocessing, MITgcm execution, and post-processing steps. The dataset supports the following Galaxy workflows: &bull; Collect Input for AquaINFRA Marine Modeling System Workflow: Gloria Storm on the Catalan coast ( https://doi.org/10.5281/zenodo.25562917 ) &bull; AquaINFRA Marine Modeling System Workflow: Gloria Storm on the Catalan coast ( https://doi.org/10.5281/zenodo.17742955 ) &bull; AquaINFRA Land&ndash;Sea Connection Workflow: SWAT+ La Tordera to MITgcm Catalan Coast (Gloria Storm) ( https:",
+  "doi": "10.5281/zenodo.17743400",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Benchmarking Vision-Language Models on Diagram-Rich Science Questions: Multimodal Robustness and Linguistic Bias in Kenyan Certificate of Secondary Education Items",
+  "url": "https://zenodo.org/records/25713103",
+  "published": "2026-12-28",
+  "authors": [
+   "Kamau, Wanjiku",
+   "Odhiambo, Brian",
+   "Chebet, Faith"
+  ],
+  "summary": "Vision-language models are increasingly proposed as scoring and tutoring aids for diagram-rich science examinations, yet their behaviour on Kenyan Certificate of Secondary Education (KCSE) items remains uncharacterised. The study characterises the behaviour of the ordinary least squares estimator under the stated process and uses that characterisation to bound what a diagram-rich KCSE benchmark can and cannot attribute to multimodal robustness or linguistic bias. Across replications the estimator was essentially unbiased for exposure (estimated bias -0.00079, RMSE 0.01556) and only slightly biased for the intercept (estimated bias 0.05224, RMSE 0.87347), with nominal 95% confidence-interval coverage of 1.0 for both parameters. The sampling distribution of the exposure coefficient was close to normal. These results establish a calibrated null: under a correctly specified linear process with these design parameters, estimator noise is too small to generate the large score gaps that benchmark studies typically interpret as linguistic or diagrammatic bias. The contribution is a traceability discipline that separates estimator behaviour from model behaviour, and a bounded claim that KCS",
+  "doi": "10.5281/zenodo.25713103",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Privacy-Preserving Federated Learning for Artificial Intelligence in South Africa: Robustness Under Distribution Shift and Sparse Labels",
+  "url": "https://zenodo.org/records/25714789",
+  "published": "2026-12-28",
+  "authors": [
+   "Mokoena, Thandiwe",
+   "Merwe, Riaan van der",
+   "Ndlovu, Sipho"
+  ],
+  "summary": "Federated learning promises to train supply-chain models across South African firms without centralising sensitive data, but its robustness under the joint stress of distribution shift and sparse labels remains poorly characterised. It defines a federated risk decomposition separating client-shift error, label-sparsity error and privacy-induced variance, and derives conditions under which aggregation strategies that are optimal under independent and identically distributed data become unstable when client distributions diverge. Label sparsity amplifies the variance of client updates and that differential privacy noise compounds this effect non-linearly, so that the marginal robustness benefit of stronger privacy guarantees depends on the degree of shift rather than on privacy budget alone. A comparison of aggregation, regularisation and semi-supervised strategies indicates that no single mechanism dominates across shift regimes; instead, the appropriate choice is governed by a trade-off frontier between worst-client accuracy and privacy cost. The argument is bounded to cross-silo supply-chain settings with moderate client counts and is presented as a theoretical and comparative con",
+  "doi": "10.5281/zenodo.25714789",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Formal Verification of Artificial Intelligence Algorithms for Systems in South Africa: Complexity Bounds and Safety Guarantees Under Adversarial Inputs",
+  "url": "https://zenodo.org/records/25714908",
+  "published": "2026-12-28",
+  "authors": [
+   "Mokoena, Thabo",
+   "Dlamini, Naledi",
+   "Merwe, Riaan van der"
+  ],
+  "summary": "Formal verification of learned components is usually framed as a question about a single network: can a property be proved for all inputs in a specified region? the present analysis argues that for artificial intelligence deployed in South African systems the binding constraint is not the verifier but the specification, and that the two must be analysed jointly. I develop a three-layer account in which an adversarial input model, a safety specification and a verification procedure are each given explicit complexity and soundness conditions, and I show that the composition fails in a way that neither layer reveals alone: a specification that is sound under a bounded perturbation model becomes vacuous once the input model is widened to the distributional shifts characteristic of South African deployment settings, while a verifier that is complete for the narrow model becomes unsound or intractable under the wide one. The central formal result is a separation: under a norm-bounded adversary, interval and abstract-interpretation verifiers achieve polynomial-time certification for Lipschitz-continuous scoring functions, but the certification radius shrinks with input dimension at a rate",
+  "doi": "10.5281/zenodo.25714908",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Adaptive Deep Reinforcement Learning for Cold-Chain Routing in Lagos: Regret Bounds Under Demand Drift and Spoilage-Risk Guarantees",
+  "url": "https://zenodo.org/records/25714819",
+  "published": "2026-12-28",
+  "authors": [
+   "Okonkwo, Chinedu",
+   "Bello, Aisha",
+   "Adeyemi, Tunde"
+  ],
+  "summary": "Cold-chain routing in Lagos couples perishable-goods delivery with unreliable travel times, informal market demand and spoilage risk that accumulates with every minute of delay. The central contribution is a regret decomposition that separates three error sources: function-approximation error from the deep value or policy network, drift error from the non-stationary demand process, and constraint-violation error from the spoilage-risk budget. Under a bounded variation assumption on the demand distribution and a Lipschitz continuity assumption on the spoilage-risk functional, the analysis shows that an adaptive policy with periodic retraining attains regret of order $\\tilde{O}(T^{2/3})$ when the variation budget scales as $T^{1/3}$, and that the spoilage-risk constraint can be enforced with $O(T^{-1/2})$ violation probability using a conservative safety margin. The result is compared with stationary DRL, online convex optimisation and robust routing baselines. The analysis is formal rather than empirical: no Lagos field dataset is used, and the bounds are conditional on assumptions that informal-market demand may violate. The article specifies the conditions under which the guarante",
+  "doi": "10.5281/zenodo.25714819",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

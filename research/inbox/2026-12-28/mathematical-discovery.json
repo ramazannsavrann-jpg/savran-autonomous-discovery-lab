@@ -1,0 +1,412 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "phaseless-inverse-medium-lean: Lean 4 formalization of \"Optimal logarithmic stability and finite measurements in phaseless inverse medium scattering\"",
+  "url": "https://zenodo.org/records/25717404",
+  "published": "2026-12-28",
+  "authors": [
+   "Wang, Yanbo"
+  ],
+  "summary": "Lean 4 + Mathlib formalization of the results of the paper \"Optimal logarithmic stability and finite measurements in phaseless inverse medium scattering\" by Y. Wang and D. Liao. The lower-bound term m^(-(s-t)/3) is proved from the Borsuk-Ulam theorem, which enters as an explicit hypothesis where it is used; it is the only hypothesis of this kind. The README lists the Lean theorem for each statement and the differences in formulation. No sorry; only the standard axioms propext, Classical.choice, Quot.sound.",
+  "doi": "10.5281/zenodo.25717404",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Binary-Plus-Odd Power Sums and General-Floor Tail Bounds for Erdős Problem 124",
+  "url": "https://zenodo.org/records/25716333",
+  "published": "2026-12-27",
+  "authors": [
+   "Honeycutt III, E. M."
+  ],
+  "summary": "Establishes all-floor completeness for every family {2,d} with odd d &gt;= 3 in the positive-floor framework of Burr, Erdos, Graham and Li (1996). Gives the conductor bound d^s(d^(2^s-1)-1)/(d-1)-2^s+1, proves equality when d is congruent to 1 modulo 2^s, and certifies exact global conductors for d=3,5,7 at floors 1 through 6. A standalone Lean 4 proof formalizes a periodic all-floor construction. A second standalone proof verifies relaxed exponent-zero Brown completeness and the general-floor central-seed, finite-bridge and automatic-tail implication for {3,4,5}. Presents certified conductors through floor five, a central-gap obstruction for equal upper exponents, the exponential frontier capacity bound, and the necessary counting bound A(6) &gt;= 536870913. Uniform all-floor seed existence for {3,4,5} remains unestablished here. Mathematical proofs, kernel statements and computational certificates are distinguished. Large retained finite images for floors four and five are excluded from the compact archive; metadata and verification limits are supplied. Credits the BEGL Claim 4 residue mechanism.",
+  "doi": "10.5281/zenodo.25716333",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Pressure reconstruction and divergence-free axial corrections from compact radial primitives",
+  "url": "https://zenodo.org/records/25715648",
+  "published": "2026-12-27",
+  "authors": [
+   "Honeycutt III, E. M."
+  ],
+  "summary": "Proves the pressure reconstruction and divergence-free axial-stream construction of Proposition 8.3, equations (8.12) to (8.14), using the retained physical normalizations of equation (8.11), in the stated normalized local setting of the source preprint Finite time blowup for Navier-Stokes. A fixed normalized bump inside a reserved mean patch removes the pressure moment obstruction. Compact radial operators give the pressure residual and mean-derivative identities, uniform coefficient-class bounds and physical flatness of the literal cutoff remainder. One weighted primitive constructs an azimuthal potential whose actual Cartesian curl has the prescribed axial mean and zero spatial divergence. The supplement supplies four Lean modules, an audit of 96 public declarations using only standard Lean axioms, and 13 proof dependency routes. Predecessor preservation uses unchanged source and compiled-object hashes for 39 modules and 681 public roots, rather than a fresh full predecessor replay. Section 8.4 compatibility defects, equations (8.15) to (8.16), and global Navier-Stokes solutions remain separate statements.",
+  "doi": "10.5281/zenodo.25715648",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Different Minimal Submanifolds Have Different Areas for Almost Every Metric",
+  "url": "https://zenodo.org/records/25713779",
+  "published": "2026-12-28",
+  "authors": [
+   "Goel, Dave"
+  ],
+  "summary": "Can two different closed minimal submanifolds of a Riemannian manifold have the same area? For almost every metric on a closed connected smooth manifold of dimension n ≥ 2 — in the sense of prevalence, and for a residual set of metrics, including within every conformal class — we prove that the answer is no, as varifolds. The areas of all connected closed embedded minimal submanifolds of dimensions 1 ≤ m ≤ n-1 together are linearly independent over ℚ, and distinct geodesic nets with integer multiplicities have different lengths. The proof of area separation uses finite-parameter charts and Sard's theorem without bumpy metrics. For mod 2 min-max p-widths (in the zero-cycle component) of curves in all dimensions and hypersurfaces in dimensions three to seven, almost every metric has strictly increasing widths, differentiable at the metric along smooth paths, each realized by a unique geodesic net or smooth closed minimal hypersurface (with integer multiplicities), with an averaged equidistributed sequence (repetitions allowed). This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machi",
+  "doi": "10.5281/zenodo.25713779",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 11,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Scientific TOE and Riemann Hypothesis",
+  "url": "https://zenodo.org/records/25716507",
+  "published": "2026-12-28",
+  "authors": [
+   "Flis, Alexander Luka"
+  ],
+  "summary": "Research notes for proof precedenece, work in progress. Telescoping Operator Extensions, Math Compiler MC-Theory, Fundamental Theorem of Mathematics, metachromatic negation type, minimal logic, metaphoric number, dimensional collapse automorphism, Cheshire lemma, indefinite integral, transfinite number, heterological orbifold algebra, supercool lemma, assembly of set theory, quiver calculus, deconstruction of N, location of Atlantis, wreathes, dethroning homology/cohomology, breaking c, Menorah operations, matter-name progression, heteromorphism copy and meta, surjection ON-TO, gau particle, transcendental division, Fundamental Theorem of Physics, fields lemma, the old fashioned theorem, RH corollary, Fahrenheit lemma, guitar engine, correspondence lemma, GR deconstruction, God lemma, lightship, Martini glass excision, unsymbol theorem, CH, biological gates, vodka lemma, equational thermodynamics, Expanded Euler Form, X decomposition, Absinthe lemma, shadow lemma, stochastic black holes, hbar DNA, clock theorem 12 hours, heterotopy, 90 degrees, 12 axeheads, 007, meiosis and mitosis, minimax, death of R^n, orbital iii, WD-40, metafolding, primordial arithmetic, death of topologie, c",
+  "doi": "10.5281/zenodo.25716507",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 3758,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SE Theory: Operational Identity",
+  "url": "https://zenodo.org/records/25716655",
+  "published": "2026-12-28",
+  "authors": [
+   "Case, Denise M."
+  ],
+  "summary": "Lean 4 formalization of Operational Identity for Structural Explainability. The theory compares declared identity relations with identity-relevant treatment induced by examined implementation mechanisms. It formalizes faithfulness, divergence witnesses, and the conditions under which operational behavior can be compared with declared rules of sameness. The results are relative to explicitly supplied identity criteria, implementation observations, and audit assumptions. Conformance with a declaration does not establish that the declared criterion correctly identifies its intended referents. The Lean source defines the formal assumptions, theorems, and their limitations.",
+  "doi": "10.5281/zenodo.25716655",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 5,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Clause Exchange between Polynomial Calculus and Sums of Squares",
+  "url": "https://zenodo.org/records/25716472",
+  "published": "2026-12-28",
+  "authors": [
+   "Li, Yangcheng"
+  ],
+  "summary": "A calculation modulo a prime can force every pigeon to participate in a matching. A real sum-of-squares proof can then show that there are too few holes. We construct linear-size formulas of bounded width and occurrence for which one batch of binary clauses joins these calculations at polynomial cost. Choosing a method at each leaf of a decision tree costs exponentially much, even if that method can reuse its own clauses. Every polynomial-cost hybrid proof has a path with linearly many distinct clauses used across methods, each with a different representative input bit. For a fixed list of prime fields together with real sums of squares, we realize every nontrivial monotone law of polynomial feasibility under certified clause exchange. We can simultaneously prescribe the case law subject to monotonicity, inclusion and agreement on singletons. The lower bounds use a common test for excluded tuples and a positive moment functional on local affine solution sets.",
+  "doi": "10.5281/zenodo.25716472",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Pipeline leak detection in peri-urban areas under Morocco Conditions",
+  "url": "https://zenodo.org/records/25715529",
+  "published": "2008-09-01",
+  "authors": [
+   "Barnes, Mateusz"
+  ],
+  "summary": "The argument is intentionally specific to Morocco and mechanical engineering, because generic prescriptions risk hiding the mechanisms that matter most in practice in Morocco when pipeline leak detection in peri-urban areas is considered. A recurring pattern is that implementation quality mediates the relationship between formal design and practical results, so apparently similar policies can generate different outcomes (Larsen et al in the Morocco experience of pipeline leak detection in peri-urban areas. 1969; Morocco Ministry of Infrastructure 1989) as far as pipeline leak detection in peri-urban areas in Morocco is concerned. For practitioners and decision-makers in Morocco, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible as far as pipeline leak detection in peri-urban areas in Morocco is concerned. Where information is incomplete, the paper relies on transparent assumptions and bounded claims, distinguishing what the evidence supports from what remains plausible but untested in Morocco in relation to pipeline leak detection in peri-urban areas. The analysis finds that o",
+  "doi": "10.83842/64x1f317",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Improving extreme rainfall trends for smallholder farmers in Eritrea",
+  "url": "https://zenodo.org/records/25716528",
+  "published": "2008-09-01",
+  "authors": [
+   "Torres, Sergio",
+   "Okafor, Jun"
+  ],
+  "summary": "A recurring pattern is that implementation quality mediates the relationship between formal design and practical results, so apparently similar policies can generate different outcomes (Andersen and Popov 1959; Dlamini and Kovac 1973) where extreme rainfall trends for smallholder farmers is concerned in Eritrea. The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value where extreme rainfall trends for smallholder farmers is concerned in Eritrea. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (National Bureau of Statistics Eritrea 2002) as far as extreme rainfall trends for smallholder farmers in Eritrea is concerned. Attention is given to equity, which serves as the main evaluative lens for interpreting the evidence and organizing the argument in Eritrea in relation to extreme rainfall trends for smallholder farmers. The evidence base combines administrative records spanning 2000-2005 with around 480 sites, allowing the analysis to ",
+  "doi": "10.83842/nvfg4g46",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Improving workplace burnout prevention in border districts in Niue",
+  "url": "https://zenodo.org/records/25715808",
+  "published": "2008-10-01",
+  "authors": [
+   "Weber, Ivy",
+   "Bailey, Bianca",
+   "Cox, Carmen",
+   "Mensah, Halima",
+   "Schulz, Yara"
+  ],
+  "summary": "The central objective is to explain how workplace burnout prevention in border districts is shaped by local institutions, resource conditions, and practical implementation choices in Niue. Overall, the study provides a large, context-sensitive account of workplace burnout prevention in border districts that can inform future research, policy refinement, and professional practice in comparable settings. The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value where workplace burnout prevention in border districts is concerned in Niue. A recurring pattern is that implementation quality mediates the relationship between formal design and practical results, so apparently similar policies can generate different outcomes (National Bureau of Statistics Niue 1995; Torres and Collins 1987) as far as workplace burnout prevention in border districts in Niue is concerned. The evidence base combines field notes spanning 2003-2007 with around 36 households, allowing the analysis to connect documented patterns with interpretive judgement in the Niue experience of work",
+  "doi": "10.83842/wafa0h98",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Recovering Minimal Method Bases from Clause Structure",
+  "url": "https://zenodo.org/records/25717365",
+  "published": "2026-12-28",
+  "authors": [
+   "Li, Yangcheng"
+  ],
+  "summary": "Which sets of fields admit short proofs when provers can exchange certified clauses? We study polynomial calculus with twin variables on unsatisfiable Boolean formulas. Suppose that fixing a boundary of variables leaves each contradictory component encoded as a bounded-degree modular flow problem, and that the graph on the boundary obtained by completing component neighborhoods to cliques has logarithmic treewidth. For each assignment satisfying the boundary clauses, take the smallest treewidth of a contradictory flow graph, counting a match with an available characteristic as zero. Let $W$ be the largest of these minima, or zero if there are no such assignments. For input size $N$ and minimum proof size $s$ we prove $\\log(2+N+s)=\\Theta(\\log(2+N)+W)$, even with branching and unrestricted clause exchange. For recognizable encodings and a suitable list of candidate bags computable in polynomial time, we construct proofs in time polynomial in $N+s$ without being given the boundary. At a known scale with uniform separation we recover all inclusion-minimal feasible field sets from each sufficiently large member of a family. We give distinct obstructions to recovering a finite threshold ",
+  "doi": "10.5281/zenodo.25717365",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Real-analytic anticlassification on a fixed five-torus",
+  "url": "https://zenodo.org/records/25716221",
+  "published": "2026-12-28",
+  "authors": [
+   "Lupini, Martino"
+  ],
+  "summary": "We prove that measure-theoretic isomorphism &cong; and Kakutani equivalence &sim; Kak define complete analytic sets of pairs in two classes of Haar-preserving real-analytic diffeomorphisms of the standard five-torus. The first consists of Kolmogorov diffeomorphisms of entropy log((3+&radic;5)/2) in a fixed isotopy class. The second consists of mixing diffeomorphisms of entropy zero isotopic to the identity. Let IF be the set of ill-founded trees on the natural numbers, that is, of trees with an infinite branch. In each class we assign to every tree T a pair (P + T , P &minus; T ) of diffeomorphisms, depending continuously on T in the C &infin; topology, such that T &isin; IF ⟺ P + T &cong; P &minus; T ⟺ P + T &sim; Kak P &minus; T . The result for Kolmogorov diffeomorphisms answers a question of Gerber and Kunde from 2023. The proof uses an analytic suspension on the standard three-torus which is constructed together with its return map and depends continuously on the tree. This suspension also shows that isomorphism, and isomorphism up to a time change, define complete analytic sets of pairs of ergodic Haar-preserving real-analytic flows on the three-torus. GitHub repository: http",
+  "doi": "10.5281/zenodo.25716221",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Boolean Definition Depth in Polynomial Calculus",
+  "url": "https://zenodo.org/records/25716223",
+  "published": "2026-12-28",
+  "authors": [
+   "Li, Yangcheng"
+  ],
+  "summary": "How deep must binary Boolean definitions be to shorten a proof? We study polynomial calculus with resolution and certified clause exchange over fixed finite fields. For Tseitin contradictions on connected simple graphs of bounded degree with at least two vertices and treewidth $w$, the minimum degree of a single odd-characteristic refutation at definition depth at most $d$ is $\\Theta(1+w/2^d)$, attainable at cost $N^{O(1)}2^{O(w/2^d)}$ for input length $N$. For split square tori of side $L$, even with arbitrary degree, queries and clause exchange across odd characteristics, the logarithm of minimum cost lies between $\\Omega(\\log N+x/\\log^4(2+x))$ and $O(\\log N+x)$ for $x=L/2^d$. A second cubic construction locates the transition to polynomial cost within $O(\\log\\log\\log N)$ levels at scales reaching $(1-o(1))\\log N$. The proof tests decision trees for written products across fields.",
+  "doi": "10.5281/zenodo.25716223",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The municipal solid waste recovery in refugee-hosting districts Experience in Switzerland",
+  "url": "https://zenodo.org/records/25714685",
+  "published": "2008-10-01",
+  "authors": [
+   "Garcia1, Helena",
+   "Patel, Mina",
+   "Novak1, Takeshi",
+   "Lindqvist, Claire"
+  ],
+  "summary": "For practitioners and decision-makers in Switzerland, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible in Switzerland when municipal solid waste recovery in refugee-hosting districts is considered. Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations in Switzerland in relation to municipal solid waste recovery in refugee-hosting districts. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (World Health Organization, 1979) in Switzerland when municipal solid waste recovery in refugee-hosting districts is considered. The research design uses monitoring-based assessment, chosen because it permits a structured reading of evidence under the conditions that characterize Switzerland as far as municipal solid waste recovery in refugee-hosting districts in Switzerland is concerned. Attention is given to effectiveness, which serves as the main e",
+  "doi": "10.83842/gxrcfx19",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Teacher coaching effectiveness through cooperative structures in Oman: Challenges and Opportunities",
+  "url": "https://zenodo.org/records/25713664",
+  "published": "2008-10-01",
+  "authors": [
+   "Nagy, Simon",
+   "Yamamoto, Ananya"
+  ],
+  "summary": "Background: This postdoctoral study examines teacher coaching effectiveness through cooperative structures in Oman, situating the problem within the broader field of education. Background: Attention is given to effectiveness, which serves as the main evaluative lens for interpreting the evidence and organizing the argument for teacher coaching effectiveness through cooperative structures in Oman. Background: Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (International Labour Organization 2005) in the Oman experience of teacher coaching effectiveness through cooperative structures. Objective: The central objective is to explain how teacher coaching effectiveness through cooperative structures is shaped by local institutions, resource conditions, and practical implementation choices in Oman. Objective: The research design uses action research design, chosen because it permits a structured reading of evidence under the conditions that characterize Oman where teacher coaching effectiveness through cooperative structures is concerned in Oman. Objective: The ",
+  "doi": "10.83842/gmmemq52",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A systematic review of AI-driven intelligent tutoring systems (ITS) in K-12 education",
+  "url": "https://doi.org/10.1038/s41539-025-00320-7",
+  "published": "2025-05-14",
+  "authors": [
+   "Angélique Létourneau",
+   "Marion Deslandes Martineau",
+   "Patrick Charland",
+   "Alexander John Karran",
+   "Jared Boasen",
+   "Pierre‐Majorique Léger"
+  ],
+  "summary": "The use of artificial intelligence in education (AIEd) has grown exponentially in the last decade, particularly intelligent tutoring systems (ITSs). Despite the increased use of ITSs and their promise to improve learning, their real educational value remains unclear. This systematic review aims to identify the effects of ITSs on K-12 students' learning and performance and which experimental designs are currently used to evaluate them. The 28 studies analyzed in this systematic review included a total of 4597 students (N = 4597) and used quasi-experimental designs with varying intervention durations. Overall, our findings suggest that the effects of ITSs on learning and performance in K-12 education are generally positive but are found to be mitigated when compared to non-intelligent tutoring systems. However, additional research with longer interventions and increased sample sizes with greater diversity is warranted. Additionally, the ethical implications of using AI for teaching should be investigated.",
+  "doi": "10.1038/s41539-025-00320-7",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 624,
+   "type": "review",
+   "venue": "npj Science of Learning",
+   "oa_url": "https://www.nature.com/articles/s41539-025-00320-7.pdf",
+   "openalex_id": "https://openalex.org/W4410370353"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "High-fidelity OpenMC neutronic verification of the gFHR benchmark with double-heterogeneity representations and HPC scalability",
+  "url": "https://doi.org/10.1016/j.anucene.2026.113204",
+  "published": "2027-04",
+  "authors": [
+   "Muhammad Aqib Yasin",
+   "Awais Zahur",
+   "Amjad Nawaz",
+   "Anwar Hussain",
+   "Muhammad Rizwan Ali"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.anucene.2026.113204",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Development and verification of an AI-enabled turbomachine design system with a CFD rotor-stator interface module",
+  "url": "https://doi.org/10.1016/j.ast.2026.114616",
+  "published": "2027-05",
+  "authors": [
+   "E Shiju",
+   "Zixin Lin",
+   "Cheng Xu"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.ast.2026.114616",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

@@ -1,0 +1,670 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "badirj/lithium",
+  "url": "https://github.com/badirj/lithium",
+  "published": "2026-12-28",
+  "authors": [
+   "badirj"
+  ],
+  "summary": "Open-source on-device AI inference engine: memory budgets, explained plans, lossless MoE expert streaming (★7, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "brody-0125/dart_sentencepiece_tokenizer",
+  "url": "https://github.com/brody-0125/dart_sentencepiece_tokenizer",
+  "published": "2026-12-28",
+  "authors": [
+   "brody-0125"
+  ],
+  "summary": "Pure Dart SentencePiece tokenizer for Flutter, web and server. Load .model and supported tokenizer.json files without native libraries or FFI. Supports BPE and Unigram for on-device LLM inference. (★1, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "kaka86mm/TitanVault",
+  "url": "https://github.com/kaka86mm/TitanVault",
+  "published": "2026-12-28",
+  "authors": [
+   "kaka86mm"
+  ],
+  "summary": "A turnkey, fully-local AI workstation engineered for the AMD Ryzen AI Max+ 395. LLM inference, voice, document parsing, browser automation, agents — all on-device. (★7, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PowerStateBench Australia — Electrical state inference under limited observation",
+  "url": "https://zenodo.org/records/25714219",
+  "published": "2026-12-28",
+  "authors": [
+   "Gu, Junquan"
+  ],
+  "summary": "Australia covers the main offline Q3 task and Q6 solar waiting. The underlying gross load and generation are measured. Net energy is reconstructed. The training, development and test sets cover 117, 44 and 69 households in different annual partitions with 470,244, 176,916 and 276,864 half-hour targets. Q6 shares these rows. This collection retains separate terms for Ausgrid (CC BY 3.0 Australia), GeoNames, historical weather and compilation contributions (CC BY 4.0). Ausgrid Solar Home Electricity Data © Ausgrid, https://creativecommons.org/licenses/by/3.0/au/ . Other credited contributions under https://creativecommons.org/licenses/by/4.0/ . See NOTICE.md for attribution and modifications. Contains Parquet observations, separate retrospective labels, historical predictions, task descriptions and checksums. Install the matching PowerStateBench software to reconstruct task views. Test labels are public for reproducibility.",
+  "doi": "10.5281/zenodo.25714219",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "other-open"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Resource-Aware Artificial Intelligence Manufacturing Inference in South Africa: Algorithmic Trade-offs Between Accuracy, Fairness and Energy Cost",
+  "url": "https://zenodo.org/records/25713624",
+  "published": "2026-12-28",
+  "authors": [
+   "Mokoena, Thabo",
+   "Dlamini, Naledi",
+   "Merwe, Riaan van der"
+  ],
+  "summary": "Resource-aware inference in South African manufacturing confronts a three-way constraint that is usually treated as a two-way one: predictive accuracy, group fairness and energy cost cannot be optimised independently, and the frontier between them is not a single curve but a family of curves indexed by the deployment regime. The central proposition is that the marginal energy cost of a fairness constraint is governed by the ratio of the constraint's gradient norm to the model's loss curvature, so that fairness interventions applied at the decision layer dominate retraining whenever the protected attribute is weakly correlated with the input distribution and the classifier is already near its accuracy ceiling. A second proposition establishes that quantisation and pruning shift the fairness-accuracy frontier non-monotonically, because low-bit arithmetic compresses the score distribution and thereby amplifies the effect of any threshold-based fairness adjustment. The argument is developed as a methodological synthesis supported by the compression, fairness and energy-efficiency literatures, with a comparison of competing intervention families and an explicit statement of the boundary",
+  "doi": "10.5281/zenodo.25713624",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Finite Clocks for Quantum Phase Averaging on Graphs",
+  "url": "https://zenodo.org/records/25716399",
+  "published": "2026-12-28",
+  "authors": [
+   "Ashrafian, Hutan"
+  ],
+  "summary": "Four quantum registers arranged around a circuit can retain a joint phase relationship after each has lost its individual coherence. I examine how many clock settings reproduce the joint average when the phase at each register is the difference between two local phases. For registers with 6, 10, 15 and 31 levels, two cyclic controls distinguish all 9,000 charges in 9,000 settings, whereas a single clock requires exactly 9,011. Using the classification of tilings by notched cubes, I determine the least number of cyclic controls attaining the charge count on a circuit. On a cactus this number is the largest requirement among the individual blocks. A circuit of n registers can require as many as the floor of n over two controls. I show how to realise prescribed circular ordering constraints by even register dimensions without introducing further constraints at other primes. For any fixed positive number of controls, deciding whether the charge count can be attained is consequently NP-complete for dimensions given in binary. With qubits on the complete graph on four vertices, 38 charges require 39 settings even with unrestricted finite abelian controls. A packing argument shows that th",
+  "doi": "10.5281/zenodo.25716399",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Energy and accuracy of quantized small language models on consumer laptops: dataset and code",
+  "url": "https://zenodo.org/records/25715465",
+  "published": "2026-12-28",
+  "authors": [
+   "Sarker Bappy, Niloy",
+   "Fahimuzzaman, FNU"
+  ],
+  "summary": "Raw logs, accuracy results, scripts and Ollama Modelfiles for 204 energy trials covering four small language models, five quantization setups and four consumer laptops, with GSM8K accuracy for all 20 configurations and full-test-set scores for 12 of them.",
+  "doi": "10.5281/zenodo.25715465",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Broadband guided wavefield dataset for damage detection in an omega-stiffened GFRP aerospace panel",
+  "url": "https://zenodo.org/records/22299498",
+  "published": "2026-09-04",
+  "authors": [
+   "Radzieński, Maciej",
+   "Zhu, Kai"
+  ],
+  "summary": "Description This dataset contains full wavefield measurements of broadband elastic guided wave propagation acquired using scanning laser Doppler vibrometry (SLDV). The measurements were performed on an omega-stiffened glass fiber reinforced polymer (GFRP) aerospace panel with artificially introduced damage. The wavefield data represent out-of-plane velocity responses recorded over a dense spatial grid and captured in the spatiotemporal domain. The dataset enables research on non-destructive testing (NDT), guided wave analysis, and machine learning-based diagnostics. Experimental setup Wavefield measurements were conducted using a scanning laser Doppler vibrometer system (Polytec PSV-400). Broadband guided waves were excited using a piezoelectric transducer (PZT) driven by long-duration chirp signals (160 &mu;s) with frequency content ranging from 5 kHz to 250 kHz. The excitation signals were generated by an arbitrary waveform generator and amplified prior to actuation. The scanning head was integrated with a data acquisition system and controller, enabling automated measurements over a predefined grid. To improve the signal-to-noise ratio (SNR), each measurement point was recorded ",
+  "doi": "10.5281/zenodo.22299498",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1383,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Input test data for the AquaINFRA Marine Modeling System Galaxy workflows: Malta sea region",
+  "url": "https://zenodo.org/records/25713645",
+  "published": "2026-12-23",
+  "authors": [
+   "Galiana, Savitri"
+  ],
+  "summary": "Description This record provides the input test datasets required to execute and validate the AquaINFRA Galaxy workflows for the Malta sea region (central Mediterranean). The files include sample model inputs prepared for the Malta sea region domain: bathymetry, the vertical discretization of the model grid, and the RBCS salinity and mask files used to represent an underwater freshwater source. Together with the Copernicus Marine Service data and the ERA5 single-level reanalysis data &mdash; obtained through the dedicated Copernicus downloader Galaxy tools &mdash; these datasets allow users to perform a complete test run of the workflows and verify correct configuration, data preprocessing, MITgcm execution, and post-processing steps. The dataset supports the following Galaxy workflows: &bull; Collect Input for AquaINFRA Marine Modeling System Workflow: Malta sea region ( https://doi.org/10.5281/zenodo.25565427) &bull; AquaINFRA Marine Modeling System Workflow: Malta sea region ( https://doi.org/10.5281/zenodo.25564517 ) Unlike the Catalan coast application, no river data are included in this dataset, because there are no rivers in the Malta sea region; the freshwater input is repr",
+  "doi": "10.5281/zenodo.25713645",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Assessing the potential of UAV and satellite remote sensing for monitoring flowering intensity in Quercus ilex",
+  "url": "https://zenodo.org/records/25384964",
+  "published": "2026-12-23",
+  "authors": [
+   "Calbet, Ana",
+   "Alma M., García-Moreno",
+   "Carbonero Muñoz, Maria D.",
+   "Muñoz-Gómez, María J.",
+   "Gonzalez-Dugo, Maria P."
+  ],
+  "summary": "This dataset accompanies the study entitled \"Assessing the potential of UAV and satellite remote sensing for monitoring flowering intensity in Quercus ilex\". The dataset provides field-based flowering intensity observations and remote sensing data to evaluate the potential of the Yellow Distance Index (YDI) for estimating flowering intensity (FI) in Quercus ilex. The YDI is based on the yellow coloration associated with male flowers and provides a spectral approach to assessing flowering intensity. The dataset comprises: Field and YDI data: An Excel file containing the identification codes (IDs) of sampled trees, flowering intensity values assigned through field observations, and YDI-derived metrics extracted from individual tree crowns using UAV and satellite imagery. The results are organized into two worksheets, one for each remote sensing platform (UAV and satellite). The YDI metrics include mean_total, min, median, q1, and mean_q1, representing different statistical descriptors of the YDI values extracted from each individual tree crown. These data allow the comparison of field-assessed flowering intensity with YDI values derived from UAV and satellite imagery, supporting the ",
+  "doi": "10.5281/zenodo.25384964",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Real-vs-Complex Schmidt-Number Separation on 4x4 PPT Bound-Entangled States and Exact Collapse of Low-Level Ancilla-DPS Relaxations",
+  "url": "https://zenodo.org/records/25715170",
+  "published": "2026-12-27",
+  "authors": [
+   "Xiang, Chucheng"
+  ],
+  "summary": "Standalone preprint (v3 proof-precision, terminology, and verifier-hardening revision), embedded exact rational sum-of-squares certificate, and zero-float Python/SymPy verifier proving: (1) an exact real-vs-complex Schmidt-number separation SN_C(rho_exact) = 2 &lt; 3 = SN_R(rho_exact) on an explicit integer-scaled non-IPT birank-(7,7) 4x4 PPT bound-entangled state, witnessed by an explicit SO(2) x SO(2)-invariant real 2-positive indecomposable map on M_4(R); (2) exact analytical collapse of Level-1 ancilla-DPS (all k &gt;= 1, showing in the forward direction that F(Phi) &gt;= 0 in vom Ende, Khatri, and Denisov, Open Syst. Inf. Dyn. 32(4), 2550015 (2025) / arXiv:2508.21348v2 Sec. 3.3 implies decomposability), real degree-4 biquadratic SOS (all k &gt;= 2 via an explicit IPT extension, with k = 1 counterexample), and T_{BB'}-only Level-2 ancilla-DPS (k = 2 via U(2) Clebsch-Gordan reduction) on all PPT states; and (3) a holomorphic Gr(2,4) degree-5 Plucker obstruction criterion for rank-3 local projections in 4x4.",
+  "doi": "10.5281/zenodo.25715170",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 32,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Acta Eruditorum (OTTO)",
+  "url": "https://zenodo.org/records/25716713",
+  "published": "2026-12-28",
+  "authors": [
+   "Pirro, Nicholas",
+   "Vedasto, Tumain",
+   "Chandran, K. Narayana",
+   "Mainaly, Shiva"
+  ],
+  "summary": "Acta Eruditorum (OTTO), Volume 103, Issue 1234 &mdash; December 2026 The Architecture of Inquiry: Evidence, Interpretation, and the Scholarly Record The December 2026 edition of Acta Eruditorum brings together eight scholarly contributions spanning theoretical cosmology, literary criticism, scientific communication, research methodology, editorial ethics, artificial intelligence, and open-access publishing. This 130-page interdisciplinary edition features original contributions by Tumain Vedasto and K. Narayana Chandran, an archival reprise by Shiva Mainaly, and five original scholarly perspectives from the Acta Eruditorum Editorial Team. The issue examines the relationship between intellectual inquiry, evidentiary standards, scholarly interpretation, research transparency, and the preservation of knowledge. Collectively, its contributions encourage rigorous discourse, interdisciplinary collaboration, intellectual curiosity, and responsible scholarly publishing. Published by Pyrrhic Press Publishing, LLC, Acta Eruditorum continues its commitment to advancing accessible scholarship and the free exchange of knowledge across disciplinary and geographical boundaries. Publication Detail",
+  "doi": "10.5281/zenodo.25716713",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Aggregated Data for Multidimensional Environmental Awareness and Conservation Communication: Evidence from GenAI-Assisted Campaign Comics in Higher Education",
+  "url": "https://zenodo.org/records/25715824",
+  "published": "2026-12-28",
+  "authors": [
+   "Amelia, Rizki Nor",
+   "Amrullah, M Fikri",
+   "Aji, Septiko",
+   "Hadiyanti, Lutfia Nur",
+   "Haq, Mohamad Roy Thoriqul"
+  ],
+  "summary": "This dataset provides aggregated statistical data to support the study titled &ldquo;Multidimensional Environmental Awareness and Conservation Communication: Evidence from GenAI-Assisted Campaign Comics in Higher Education.&rdquo; The cross-sectional study involved 556 university students across 11 Conservation Education classes at a public university in Indonesia. Environmental awareness was measured using a 35-item questionnaire covering cognitive, emotional, and behavioral dimensions. Conservation communication performance was assessed using GenAI-assisted conservation campaign comics, independently evaluated by two raters with a 14-criterion analytical rubric. The Excel workbook contains three worksheets: Descriptive Statistics: Summary statistics for the three environmental awareness dimensions, the overall environmental awareness index, and comic quality scores. Correlation Matrix: Pearson correlations among the five continuous study variables. Latent Profile Summary: Profile sizes, percentages, descriptive statistics of comic quality, and mean posterior probabilities for the exploratory three-profile solution. The dataset contains aggregated statistics only. Individual-level",
+  "doi": "10.5281/zenodo.25715824",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset: Prognostic impact of FGFR2 rearrangements and other molecular alterations in advanced biliary tract cancers (the BITCOIN study)",
+  "url": "https://zenodo.org/records/25714437",
+  "published": "2026-12-28",
+  "authors": [
+   "Rizzato, Mario Domenico",
+   "Zarantonello, Alessandro"
+  ],
+  "summary": "This Data represent a retrospective mono-institutional series in patients with advanced biliary tract cancers, the BITCOIN study. Prognostic impact of FGFR2 rearrangements and other&nbsp; molecular&nbsp;alterations.",
+  "doi": "10.5281/zenodo.25714437",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data-Driven Qubit Characterization and Optimal Control using Deep Learning",
+  "url": "https://zenodo.org/records/23856760",
+  "published": "2026-12-28",
+  "authors": [
+   "Surrey, Paul",
+   "Teske, Julian David",
+   "Hangleiter, Tobias",
+   "Bluhm, Hendrik",
+   "Cerfontaine, Pascal"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.23856760",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 35,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code, per-fold records and study plans for \"The value of extra prototypes depends on the activation function in generalized learning vector quantization\"",
+  "url": "https://zenodo.org/records/25608860",
+  "published": "2026-12-28",
+  "authors": [
+   "Shao, Tengfei"
+  ],
+  "summary": "This record accompanies the paper \"The value of extra prototypes depends on the activation function in generalized learning vector quantization\". Contents. The archive holds the analysis code; the per-fold records of the three prespecified comparisons, the registered confirmation, the registered study on frozen image and text features, the slope experiment on the frozen features, the supplementary analyses and the random starts of my earlier study (https://doi.org/10.5281/zenodo.25379850); the summaries computed from them; the study plans and copies of the two registrations; a table of sources for the tabular data and third-party code (third_party_sources.csv); a list of the image and text sets (extensions/embeddings/sets.csv); and a codebook (codebook.csv). The records of the study on frozen features include the true and predicted classes of the test rows. Use. On Linux, under Python 3.10 with the packages in requirements.txt, one command, python reproduce.py, recomputes the summary files, the script-generated tables and the figures from the records. It takes about 10 minutes on a laboratory workstation, downloads no data and does not repeat the training. Not included. The archive",
+  "doi": "10.5281/zenodo.25608860",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "LUGA2",
+  "url": "https://zenodo.org/records/25717211",
+  "published": "2026-12-28",
+  "authors": [
+   "Puente-Uriona, Álvaro R."
+  ],
+  "summary": "LUGA2 is a modular numerical toolbox for C and Fortran applications.",
+  "doi": "10.5281/zenodo.25717211",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 28,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for: Reversal of echo contrast in a full-turn test of Rydberg-dressed exchange",
+  "url": "https://zenodo.org/records/24261299",
+  "published": "2026-12-28",
+  "authors": [
+   "Yıldırım, Yücel"
+  ],
+  "summary": "Data and analysis code for Reversal of echo contrast in a full-turn test of Rydberg-dressed exchange . The dataset contains the executed programs and shot records for 82 distinct tasks on the QuEra Aquila neutral-atom processor (7,950 shots), together with 18,150 simulated transport experiments. Four tasks completed on 26 December 2026 measured the return of an excitation to the centre of five four-atom stars. Adding a full turn to the programmed phase reversed the contrast in each star. The pooled contrast changed from 0.398 to −0.197. The decrease was 0.595 (95% interval 0.516–0.674 from resampling whole shots within each setting). Each setting ran once on one layout. The files include the original blockade, transport and echo measurements, the four-phase scan, predictions specified before the scan, subsequent model comparisons, joint occupation counts and numerical checks of the coherence bounds. The README links the data to the revised figures and tables and gives instructions for offline verification. Download both ZIP files. Zenodo_PaperC_v1.0.0.zip contains the original data. PaperC_v1.1.0_update_for_v1.0.0.zip adds the December data, the supplementary analyses and the curre",
+  "doi": "10.5281/zenodo.24261299",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "India ISIN Database, by Nemo",
+  "url": "https://zenodo.org/records/25716972",
+  "published": "2026-12-28",
+  "authors": [
+   "Rana, Abhay"
+  ],
+  "summary": "International Securities Identification Numbers for various Indian Securities",
+  "doi": "10.5281/zenodo.25716972",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 12313,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "《醫道秘密傳》(京都大學富士川文庫 RB00001106,寫本) / Idō himitsuden — A Japanese Medical Manuscript in Red and Black Ink",
+  "url": "https://zenodo.org/records/25716419",
+  "published": "2026-12-28",
+  "authors": [
+   "Chu, Chen-Yu"
+  ],
+  "summary": "《醫道秘密傳》館目題「医道秘密伝」。多數頁面並列朱書與墨書篆體,同段文字的字形、用字和附訓可相互參看。兩色逐欄分錄,可能重複。第六幅左面另見線描圖。本冊 25 幅均有定位,提供閱讀稿、逐欄錄文、TEI 和校記。經兩份獨立 AI 讀稿與原圖比對,疑處仍保留標記,尚未經真人校訂。僅供歷史研究。 A Japanese medical manuscript with parallel passages in red ink and black seal script. The transcription keeps both sets of columns, including repeated passages. A line drawing appears in frame 6. All 25 frames are indexed. The dataset includes reading and column texts, TEI, and editorial decisions. Two independent AI readings were compared with the images. Uncertainty remains marked. There has been no human collation. For historical research only.",
+  "doi": "10.5281/zenodo.25716419",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Multiscale Statistical Data for Topographic Imprints in Forest Canopy Surface Morphology",
+  "url": "https://zenodo.org/records/25709154",
+  "published": "2026-12-28",
+  "authors": [
+   "Xiong, Hao",
+   "Pang, Yong",
+   "Zhang, Wuming"
+  ],
+  "summary": "This dataset contains aggregated statistical results of multiscale morphological correspondence between forest canopy surfaces and underlying terrain across 12 forest study sites, including spatial-scale, conditional, and wavelet-based analyses. File descriptions and analysis information are provided in README.md.",
+  "doi": "10.5281/zenodo.25709154",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "《醫事解》(京都大學富士川文庫 RB00000976,寫本) / Ijikai — A Japanese Manuscript on the Practice of Medicine",
+  "url": "https://zenodo.org/records/25715941",
+  "published": "2026-12-28",
+  "authors": [
+   "Chu, Chen-Yu"
+  ],
+  "summary": "《醫事解》館目題「医事解」,署小笠原玄俊著。自序後分十二段,末附和歌。正文漢字與片假名相間,第八幅另有眉批。序末紀年與現存寫本的抄年須分別看待。本冊 29 幅均有定位,提供閱讀稿、逐欄錄文、TEI 和校記。經兩份獨立 AI 讀稿與原圖比對,疑處仍保留標記,尚未經真人校訂。僅供歷史研究。 A Japanese manuscript on medical practice, attributed in the catalogue to 小笠原玄俊. The preface is followed by twelve sections and a closing waka. The text combines Chinese characters and katakana. Frame 8 has a marginal note. The date of the preface does not establish when this copy was made. All 29 frames are indexed. The dataset includes reading and column texts, TEI, and editorial decisions. Two independent AI readings were compared with the images. Uncertainty remains marked. There has been no human collation. For historical research only.",
+  "doi": "10.5281/zenodo.25715941",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "La dimensión política de la formación en Salud Pública: datos y código del análisis documental de los másteres universitarios generalistas en España (curso 2026-2027)",
+  "url": "https://zenodo.org/records/25710164",
+  "published": "2026-12-28",
+  "authors": [
+   "Sánchez Santamaría, Alonso"
+  ],
+  "summary": "Este conjunto de datos acompa&ntilde;a al estudio de la presencia, naturaleza y ubicaci&oacute;n curricular de los contenidos pol&iacute;ticos en los m&aacute;steres universitarios generalistas de Salud P&uacute;blica en Espa&ntilde;a, tomando como curso de referencia 2026-2027. Se realiz&oacute; un an&aacute;lisis documental transversal y descriptivo de los planes de estudio y gu&iacute;as docentes en torno a seis dimensiones pol&iacute;ticas, distinguiendo el contenido documentado de su integraci&oacute;n sustantiva en el temario obligatorio com&uacute;n. El censo comprende 13 programas. De los 212 elementos curriculares inventariados, 188 corresponden al &aacute;mbito docente ordinario, de los que 112 son asignaturas obligatorias comunes, 57 optativas y 19 espec&iacute;ficas de itinerario. El dep&oacute;sito re&uacute;ne cuatro paquetes: la matriz anal&iacute;tica y el diccionario de variables, el registro censal y de fuentes documentales, el protocolo metodol&oacute;gico y el manual de codificaci&oacute;n, y la sintaxis estad&iacute;stica en SPSS y R para reproducir los resultados y los an&aacute;lisis de sensibilidad. Se incluyen las salidas efectivas de SPSS 32.0.0.0 y R 4.5.",
+  "doi": "10.5281/zenodo.25710164",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Search and screening replication package for \"Large Language Models for Unit Test Generation: Achievements, Challenges, and Opportunities\"",
+  "url": "https://zenodo.org/records/25714825",
+  "published": "2026-12-28",
+  "authors": [
+   "Chu, Bei",
+   "Feng, Yang",
+   "Liu, Kui",
+   "Guo, Zhaoqiang",
+   "Zhang, Yichi",
+   "Shi, Hange",
+   "Nan, Zifan",
+   "Xu, Baowen"
+  ],
+  "summary": "This dataset accompanies the ACM Computing Surveys article &ldquo;Large Language Models for Unit Test Generation: Achievements, Challenges, and Opportunities.&rdquo; It documents the literature search and screening process for a systematic review and mapping study of 178 publications. The evidence cutoff was 31 July 2026. The searches were run on 18 August 2026. The archive contains the search queries for six sources, search dates and result counts, API logs for arXiv and DBLP, and checksums for the original exports. The screening tables document full-text exclusions, snowballing, links between reports of the same study, and final decisions for 363 candidates. They include quality scores for the candidates that reached quality assessment and the list of 178 publications included in the review. Start with README.md for the study selection counts and screening/data_dictionary.md for the field definitions. Article full texts, proprietary database exports, and individual reviewer worksheets are not distributed.",
+  "doi": "10.5281/zenodo.25714825",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "European Corporate Sustainability Reporting Infographics and Visual Impression Management Dataset under CSRD (2024–2025)",
+  "url": "https://zenodo.org/records/25715067",
+  "published": "2026-12-28",
+  "authors": [
+   "Lehenchuk, Serhii",
+   "Rep Romić, Ana",
+   "Chyzhevska, Lyudmyla"
+  ],
+  "summary": "This archival replication dataset accompanies the study on sustainability reporting infographics, visual impression management, and Corporate Sustainability Reporting Directive (CSRD) standardisation across Europe. The workbook ( EU_CSRD_Infographics_IM_Dataset_2024_2025_Zenodo.xlsx , v1.0, CC BY 4.0) covers 285 European enterprises across 26 jurisdictions for the 2024&ndash;2025 reporting cycles (570 firm-year panel rows and 569 parsed PDF reports, with zero ISIN overlap between panels). It integrates 205 high-emission industrial enterprises (409 parsed reports, including core CBAM subsectors; one unavailable 2025 PDF for Investment Latour is flagged Analytical_Sample_569 = 0 ) and 80 European consumer goods (B2C) enterprises (160 parsed reports). Across 83 variables, the dataset combines automated PyMuPDF visual-typographic metrics (infographic counts, page-normalised 1%/99% winsorised densities, bold-coloured numerical KPI callouts, colour palettes, front-loading shares, environmental and social domain shares, and positive framing), ClimateBERT verbal climate commitment and greenwashing indices ( CR and GWI ), readability and hedging controls, financial indicators, and cross-met",
+  "doi": "10.5281/zenodo.25715067",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Hybrid ViT–LSTM Classification of Cucumber Leaf Symptoms: Experiment Code",
+  "url": "https://zenodo.org/records/25712938",
+  "published": "2026-12-28",
+  "authors": [
+   "ALTUN, Vahdet Cemil",
+   "HUSSIN, Renim",
+   "CANBAY, Yavuz"
+  ],
+  "summary": "This record contains the experiment code used in the article \"Hybrid Vision Transformer&ndash;LSTM Classification of Visible Leaf Symptoms in Greenhouse-Grown Cucumber (Cucumis sativus L.)\". The code covers data preparation, five-fold cross-validation, training and testing of the models, measurement of the computational cost, and the statistical analysis. It includes the main experiment and the external dataset experiment. The greenhouse dataset is available at https://doi.org/10.5281/zenodo.25239692. The code is released under the MIT License.",
+  "doi": "10.5281/zenodo.25712938",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and plotting code for Figure 3 of \"Spin Waves in Dipolarly Coupled Synthetic Magnetic Nanostripes\" (200 nm width, 5 nm thickness)",
+  "url": "https://zenodo.org/records/25635711",
+  "published": "2026-12-28",
+  "authors": [
+   "Memarzadeh, Sara",
+   "Tartakivska, Olena",
+   "Brzuszek, Kacper",
+   "Autieri, Carmine",
+   "Krawczyk, Maciej",
+   "Kłos, Jarosław W."
+  ],
+  "summary": "This dataset contains the numerical data and Python code for Fig. 3(a&ndash;d) of the manuscript &ldquo;Spin Waves in Dipolarly Coupled Synthetic Magnetic Nanostripes&rdquo;. It includes COMSOL and analytical mode frequencies for SAF and SFM configurations of CoFeB nanostripes (200 nm wide and 5 nm thick). The two Excel files contain the data used in the manuscript: Fig_3a_SAF_COMSOL_Analytical_Frequencies.xlsx: SAF configuration. Fig_3b_SFM_COMSOL_Analytical_Frequencies.xlsx: SFM configuration. Each Excel file contains three sheets: COMSOL_Frequencies: FEM-calculated mode frequencies (colored solid lines). Analytical_Frequencies: Analytical-model frequencies (gray solid lines). COMSOL_Single_stripe: FEM-calculated frequencies of an isolated nanostripe (colored dashed lines). Figures 3(c) and 3(d) show the frequency splitting between A and O modes of the same order as a function of stripe separation for the SAF and SFM configurations, respectively, calculated as &Delta;f n = |f n,A &minus; f n,O |. The Python script plot_figure_03.py calculates the A&ndash;O frequency splitting and reproduces all four plots (without the schematic insets). All separations are expressed in nm and fre",
+  "doi": "10.5281/zenodo.25635711",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Real-world dataset on comprehensive genomic profiling and clinical outcomes in gastrointestinal tumors",
+  "url": "https://zenodo.org/records/25713004",
+  "published": "2026-12-28",
+  "authors": [
+   "Maddalena, Giulia",
+   "Nichetti, Federico",
+   "Zarantonello, Alessandro"
+  ],
+  "summary": "This retrospective single-centre analysis looked at 1,450 consecutive GI tumour samples to see how often comprehensive genomic profiling succeeds and what it adds over routine diagnostics. Failures (9.7%) were mainly due to too little extracted tumour DNA, so specimen selection matters. Among 1,265 metastatic patients, genomic alterations were found in 28.1%, but only 15.5% of those were treated with matched targeted therapy. Patients who received targeted therapy for an actionable alteration had a median overall survival of 26.4 months, versus about 11&ndash;12 months for those without it, with an IPTW-adjusted HR of 0.72. The authors argue for early molecular profiling at the time of advanced-disease diagnosis, mainly in comprehensive cancer centres",
+  "doi": "10.5281/zenodo.25713004",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Edman sequencing chromatograms and per-cycle residue assignments for nucleolin-derived polypeptides p100, p90, and p80 from human lymphoblastoid cells",
+  "url": "https://zenodo.org/records/25712193",
+  "published": "2026-12-28",
+  "authors": [
+   "Takahagi, Masahiko"
+  ],
+  "summary": "Raw analytical data (scanned instrument output) from the structural characterisation of the major nucleolin-derived molecular species p100, p90 and p80, which are detected in human lymphoblastoid cells in the normal proliferating state. The designations refer to their apparent molecular weights of about 100, 90 and 80 kDa on SDS-PAGE. Samples were prepared from the human lymphoblastoid cell lines WIL2-NS and TK6. Version 1.1 adds an independent second run of direct N-terminal sequencing of p100 from TK6, performed with an increased sample load to test for the minor species beginning at Gln11; it reproduced the result of the first run (no Gln11 species detected above the background). Background and purpose: Nucleolin is an abundant nucleolar protein of proliferating cells. In growing cells it occurs as several nucleolin-derived species that differ in size. This dataset documents the sequence-level evidence used to define the primary structures of p100, p90 and p80, in particular their N-terminal start positions and the regions retained in each species, so that the species can be identified and distinguished from one another. The related paper is in preparation, and its DOI will be a",
+  "doi": "10.5281/zenodo.25712193",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 333,
+   "license": "cc-by-4.0"
+  }
+ }
+]
