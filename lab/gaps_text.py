@@ -170,6 +170,152 @@ def summarize(results: list[dict]) -> dict:
     return out
 
 
+def select_groups(rows: list[dict], seed: str, cutoff: int = 2018, k: int = 5, rng_seed: int = 0) -> dict:
+    """backtest_text_seed'deki gap/matched seçiminin aynısı, yalnız kayıtlı satırlarla (ağsız; sıfır modeli için).
+    Kayıtlı veriyle saklanan grupları birebir üretmesi testle denetlenir."""
+    by = {r["c"]: r for r in rows}
+    ids = list(by)
+    gap = sorted([c for c in ids if by[c]["expected_pre"] >= 3], key=lambda c: -by[c]["text_ratio"])[:k]
+    gap = [c for c in gap if by[c]["text_ratio"] > 1.5]
+    rest = [c for c in ids if c not in gap and by[c]["text_ratio"] < 1.5]
+    rnd = random.Random(f"{seed}:{cutoff}:{rng_seed}")
+    rnd.shuffle(rest)
+    matched = []
+    for c in gap:
+        if not rest:
+            break
+        best = min(rest, key=lambda x: abs(math.log(by[x]["co_pre"] + 1) - math.log(by[c]["co_pre"] + 1)))
+        matched.append(best)
+        rest.remove(best)
+    return {"gap": gap, "matched": matched}
+
+
+def _poisson(r: random.Random, lam: float) -> int:
+    """Poisson örneklemi (λ < 30: Knuth, tam; λ ≥ 30: normal yaklaşım, yuvarlanmış — sıfır modeli için yeterli)."""
+    if lam <= 0:
+        return 0
+    if lam < 30:
+        lim, k, p = math.exp(-lam), 0, 1.0
+        while True:
+            p *= r.random()
+            if p <= lim:
+                return k
+            k += 1
+    return max(0, int(round(r.gauss(lam, math.sqrt(lam)))))
+
+
+def _seed_diff(s: dict, rows: list[dict]) -> float | None:
+    g = select_groups(rows, s["seed"], s.get("cutoff", 2018))
+    if not g["gap"] or not g["matched"]:
+        return None
+    by = {r["c"]: r["log_growth"] for r in rows}
+    return (sum(by[c] for c in g["gap"]) / len(g["gap"])
+            - sum(by[c] for c in g["matched"]) / len(g["matched"]))
+
+
+def selection_null(results: list[dict], sims: int = 2000, seed: int = 0, trend_sd: float = 0.0) -> dict:
+    """Parametrik sıfır modeli: "çifte özgü gerçek değişim yok" (H0) altında birincil istatistiğin dağılımı.
+
+    Her satır için H0 oranı havuzlanır: r = (co_pre + co_post) / (n_pre + n_post). co_pre*, co_post* ~ Poisson(r·n),
+    beklenen (kardeş tabanı) sabit tutulur; metin oranı, gap/matched seçimi ve ln büyüme AYNI kurallarla yeniden
+    hesaplanır. Böylece yalnız sayım gürültüsü + seçim kuralının (ortalamaya dönüş) ürettiği fark ölçülür.
+    Gözlenen fark bu dağılımın içindeyse sinyal seçim yapaylığıyla açıklanabilir.
+    trend_sd > 0: her çifte boşluktan bağımsız rastgele eğilim (λ_post·e^ε, ε ~ N(0, trend_sd²)) eklenir; gerçek
+    verideki aşırı dağılımı taklit eder (calibrate_trend_sd). Saf Poisson (0) p'yi olduğundan küçük gösterebilir."""
+    ok = [s for s in results if "groups" in s and s["groups"]["gap"] and s["groups"]["matched"]]
+    obs_d = [d for s in ok if (d := _seed_diff(s, s["rows"])) is not None]
+    if not obs_d:
+        return {"error": "kullanılabilir tohum yok"}
+    obs = sum(obs_d) / len(obs_d)
+    r = random.Random(seed)
+    null, used = [], []
+    for _ in range(sims):
+        ds = []
+        for s in ok:
+            npre, npost = s["n_text_pre"], s["n_text_post"]
+            rows = []
+            for x in s["rows"]:
+                rate = (x["co_pre"] + x["co_post"]) / (npre + npost)
+                eps = r.gauss(0.0, trend_sd) if trend_sd else 0.0
+                cp, cq = _poisson(r, rate * npre), _poisson(r, rate * npost * math.exp(eps))
+                rows.append({"c": x["c"], "co_pre": cp, "expected_pre": x["expected_pre"],
+                             "text_ratio": (x["expected_pre"] + 1) / (cp + 1),
+                             "log_growth": math.log((cq + 1) / npost) - math.log((cp + 1) / npre)})
+            d = _seed_diff(s, rows)
+            if d is not None:
+                ds.append(d)
+        if ds:
+            null.append(sum(ds) / len(ds))
+            used.append(len(ds))
+    null.sort()
+    q = lambda f: round(null[min(len(null) - 1, int(f * len(null)))], 4)  # noqa: E731
+    return {"model": "H0: boşluğa bağlı değişim yok; Poisson sayım gürültüsü + aynı seçim kuralı"
+                     + (f" + çift eğilimi N(0, {trend_sd:g}²)" if trend_sd else ""), "trend_sd": trend_sd,
+            "sims": len(null), "observed": round(obs, 4), "n_seeds": len(obs_d),
+            "null_mean": round(sum(null) / len(null), 4), "null_q05": q(0.05), "null_q50": q(0.5),
+            "null_q95": q(0.95), "mean_seeds_per_sim": round(sum(used) / len(used), 2),
+            "p_null": round((1 + sum(x >= obs - 1e-12 for x in null)) / (1 + len(null)), 4),
+            "excess_over_null": round(obs - sum(null) / len(null), 4)}
+
+
+def _row_var(results: list[dict], trend_sd: float | None, r: random.Random) -> float:
+    """Tohum içi ortalamadan arındırılmış ln büyümenin havuzlu varyansı (None = gözlenen veri)."""
+    dev = []
+    for s in results:
+        npre, npost = s["n_text_pre"], s["n_text_post"]
+        if trend_sd is None:
+            xs = [x["log_growth"] for x in s["rows"]]
+        else:
+            xs = []
+            for x in s["rows"]:
+                rate = (x["co_pre"] + x["co_post"]) / (npre + npost)
+                cp = _poisson(r, rate * npre)
+                cq = _poisson(r, rate * npost * math.exp(r.gauss(0.0, trend_sd) if trend_sd else 0.0))
+                xs.append(math.log((cq + 1) / npost) - math.log((cp + 1) / npre))
+        m = sum(xs) / len(xs)
+        dev += [(v - m) ** 2 for v in xs]
+    return sum(dev) / len(dev)
+
+
+def calibrate_trend_sd(results: list[dict], reps: int = 40, seed: int = 0) -> dict:
+    """Sıfır modelindeki satır varyansı gözlenen satır varyansına eşit olacak trend_sd (ikiye bölme).
+    Bütün satırlar kullanılır (yalnız gap/matched değil), böylece kalibrasyon boşluk etkisini içermez sayılır."""
+    ok = [s for s in results if "rows" in s and len(s["rows"]) >= 5]
+    target = _row_var(ok, None, random.Random(seed))
+    sim = lambda t: sum(_row_var(ok, t, random.Random(seed + i)) for i in range(reps)) / reps  # noqa: E731
+    v0 = sim(0.0)
+    if v0 >= target:
+        return {"observed_var": round(target, 4), "poisson_var": round(v0, 4), "trend_sd": 0.0}
+    lo, hi = 0.0, 3.0
+    for _ in range(20):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if sim(mid) < target else (lo, mid)
+    return {"observed_var": round(target, 4), "poisson_var": round(v0, 4), "trend_sd": round((lo + hi) / 2, 3)}
+
+
+def null_report(lab: Lab, cutoff: int = 2018, sims: int = 2000, seed: int = 0) -> dict:
+    """Kayıtlı sonuç dosyasından iki sıfır modeli (saf Poisson + kalibre aşırı dağılım); sonucu yan dosyaya yazar.
+    ÖNCEDEN KAYITLI DEĞİL (2026-12-28, birincil sonuç görüldükten sonra eklendi): yalnız açıklayıcı/ikincil."""
+    p = lab.root / GAPS_DIR / f"textbacktest-{cutoff}-all.json"
+    if not p.exists():
+        return {"error": f"sonuç dosyası yok: {p.name}"}
+    res = json.loads(p.read_text(encoding="utf-8")).get("seeds", [])
+    ok = [s for s in res if "groups" in s and s["groups"]["gap"] and s["groups"]["matched"]]
+    if not ok:
+        return {"error": "kullanılabilir tohum yok"}
+    cal = calibrate_trend_sd(ok, seed=seed)
+    out = {"hypothesis": "H-future-technologies-002", "cutoff": cutoff, "preregistered": False,
+           "note": "Birincil sonuç görüldükten sonra eklenen açıklayıcı analiz; karar önceden kayıtlı ölçüte göre verilir.",
+           "calibration": cal, "poisson": selection_null(ok, sims=sims, seed=seed),
+           "calibrated": selection_null(ok, sims=sims, seed=seed, trend_sd=cal["trend_sd"])}
+    c = out["calibrated"]
+    out["verdict"] = (f"seçim + gürültü ortalama {c['null_mean']} fark üretiyor (gözlenen {c['observed']}); kalibre "
+                      f"sıfır modelinde p = {c['p_null']} " + ("< 0,01" if c["p_null"] < 0.01 else "≥ 0,01 → öngörü denmez"))
+    (lab.root / GAPS_DIR / f"textbacktest-{cutoff}-null.json").write_text(
+        json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return out
+
+
 def spearman(x: list[float], y: list[float]) -> float:
     def rank(v):
         o = sorted(range(len(v)), key=lambda i: v[i])

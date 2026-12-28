@@ -302,20 +302,36 @@ Sıradaki iş (C devamı b) yapıldı; **sonuç henüz yok** (veri Actions'ta g�
 
 `CLAUDE.md` içindeki uzun protokol kısaltıldı, iş kapsamı ve test kuralları eklendi (sahibin kararı). Koda ve deneylere dokunulmadı.
 
+## 2026-12-28 — H-C1 kapatıldı: metin boşluğu öngörmüyor (haftalık otonom oturum, dal `claude/h-c1-sonuc-sifir-model`)
+
+- **Sonuç (B, olumsuz):** 18 tohumun hepsi işlendi (`gap-text` 12-15 → 12-28, 429 yok); 9 kullanılabilir tohum (≥ 8 şartı
+  sağlandı). Önceden kayıtlı birincil test: ort(gap − matched) = +0,566, **p = 0,090 ≥ 0,01** → hipotez `rejected`.
+- **Yeni bulgu:** eşleştirilmiş taban yanlı. Matched adaylar "oran < 1,5" (beklenenden fazla görünen) koşuluyla
+  seçildiği için aşağı yönlü ortalamaya dönüyor (matched −0,43, rastgele +0,03). Yeni ağsız araç
+  `python -m lab gaps --text-null` (`lab/gaps_text.py`: `select_groups`, `selection_null`, `calibrate_trend_sd`,
+  `null_report`): seçim kuralı + sayım gürültüsü tek başına ~0,19 fark üretiyor; gerçek verideki aşırı dağılıma
+  (varyans Poisson'un 3 katı) kalibre sıfır modelinde kalan +0,37 için p = 0,061. Önceden kayıtlı değil, yalnız açıklayıcı.
+  `select_groups` kayıtlı grupları birebir üretti (0 uyumsuzluk). 12-01 etiket testindeki eşleştirilmiş taban (−0,32)
+  büyük olasılıkla aynı yanlılığı taşıyordu.
+- Güç analizi: kalan etki için p < 0,01'e ~100 kullanılabilir tohum (~200 tohum, ~100 gün) gerekir → bu yönde veri
+  toplama **ertelendi**; boşluk motoru "araştırma sorusu üreticisi" (E) olarak kalır.
+- `gap-text` workflow'u kaldırıldı (dakika tasarrufu). Analiz: `research/failed-attempts/ANALIZ-20261228-h-c1-sonuc.md`.
+- Testler: 5 yeni (sıfır modeli gerçek etkiyi ayırıyor, etkisizi ayırmıyor; kalibrasyon; CLI). 252 passed ·
+  `security_check.py` temiz. Denetim yarışmaları: `research/contests/latest.json` boş (açık yarışma yok).
+
 ## Sıradaki işler (sırayla)
-0. **Sıradaki iş (2026-12-14 sonrası):** H-C1 sonucunu oku: `research/gaps/textbacktest-2018-all.json` →
-   `summary.verdict` (≈ 2026-12-23'e kadar 18 tohum). `gap-text` çalışmalarının başarılı olduğunu ve 429 olmadığını
-   kontrol et. Kullanılabilir tohum < 8 ise ölçütü değiştirme; H-C1b'yi (ara kavram tabanı, ayrı grup) yeni önceden
-   kayıtlı hipotez olarak ekle. Sonuca göre hipotez dosyasını supported/rejected yap, ANALIZ yaz, `gap-text`'i kaldır.
-   Beklerken: B devamı H-B1 (Bauer–Muir / Richardson ile yavaş kesirler → Γ(1/4), Γ(1/3)); ispat süzgeci yeni
-   adaylara otomatik uygulanır.
+0. **Sıradaki iş (2026-12-28 sonrası): B devamı H-B1.** Yavaş yakınsayan polinom sürekli kesirler için Richardson /
+   Bauer–Muir hızlandırma → `conjecture_search`'te Γ(1/4), Γ(1/3) uzaylarına giriş. Önce hipotezi önceden kayıtlı yaz
+   (ölçüt: hızlandırmayla doğrulanan basamak ≥ 50, kontrol formülü yeniden bulunur), ≥ 5 yaklaşım değerlendir; bulunan
+   her aday otomatik ispat süzgecinden (`pcf_proof`) ve Cohen sözlüğünden geçer. Bilinen formülün yeniden bulunması keşif sayılmaz.
+   (H-C1 2026-12-28'de kapandı: rejected. H-C2 / H-C1b yalnız yeni tohumlarla, güç ≥ 100 tohum gerektiği için ertelendi.)
 1. ✓ **Panel yayında (2026-12-01 19:28 UTC):** sahip Pages kaynağını "GitHub Actions" yaptı; `pages` çalışması
    46726526438 başarılı, https://ramazannsavrann-jpg.github.io/savran-autonomous-discovery-lab/ 200 döndü.
 2. **Denetim yarışmaları:** `research/contests/latest.json`'a bak; uygunluk puanı > 1 olan yarışma varsa kapsamı oku,
    sahibe tek cümleyle bildir. **Ödüllü problemler (Erdős):** #64 ve #107 literatür kontrolünde F çıktı (ücretsiz hesapla mümkün değil, `docs/ODULLU.md`). Sıradaki: "çözülmüş ama açık görünen" problemleri OpenAlex ile bulmak ve OEIS bağlantılı dizilere terim hesaplamak. Eski plan: #64 ve #107 küçük durumlarının
    literatürde hangi boyuta kadar tarandığını kontrol et (tekrar etme); sonra SAT/yerel arama modülü (izinli deney,
    PR) + kesin doğrulayıcı + Lean sertifikası. Ödül iddiası yok; sonuç yalnız doğrulanmış küçük durum/sınır (E→B).
-3. **C devamı:** (a) ✓ genç tohumlar dışlandı. (b) `text_check` tabanlı metin boşluğunu geriye dönük test et (H-C1), (c) grup başına çift sayısını artır.
+3. **C devamı:** (a) ✓ genç tohumlar dışlandı. (b) ✓ H-C1 test edildi (2026-12-28, rejected, p = 0,090). (c) ertelendi (güç analizi: ~100 tohum).
    Ölçüt: eşleştirilmiş tabana göre p < 0,01 olmadan boşluklar "öngörü" diye sunulmaz.
 4. **B devamı:** yavaş yakınsayan kesirler için Richardson/Bauer–Muir hızlandırma (Γ(1/4), Γ(1/3) uzaylarına giriş);
    karma tabanı {1, ζ(3), ζ(5), π², π⁴}'e genişlet; 2 e-adayını Bauer–Muir ile ₁F₁'e indirmeyi dene.
