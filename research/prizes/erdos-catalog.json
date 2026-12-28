@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-28",
  "source": "Erdős problem database (github.com/teorth/erdosproblems, Apache-2.0); erdosproblems.com",
  "source_url": "https://raw.githubusercontent.com/teorth/erdosproblems/main/data/problems.yaml",
  "evidence_class": "E",
@@ -582,7 +582,7 @@
    "number": "593",
    "url": "https://www.erdosproblems.com/593",
    "prize_usd": 500,
-   "status": "open",
+   "status": "open (Lean)",
    "tags": [
     "set theory",
     "graph theory",
@@ -719,7 +719,7 @@
    "number": "708",
    "url": "https://www.erdosproblems.com/708",
    "prize_usd": 100,
-   "status": "open",
+   "status": "open (Lean)",
    "tags": [
     "number theory"
    ],
@@ -769,7 +769,7 @@
    "number": "52",
    "url": "https://www.erdosproblems.com/52",
    "prize_usd": 250,
-   "status": "open",
+   "status": "open (Lean)",
    "tags": [
     "number theory",
     "additive combinatorics"

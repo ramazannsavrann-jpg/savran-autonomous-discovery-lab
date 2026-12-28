@@ -1,0 +1,838 @@
+{
+ "date": "2026-12-28",
+ "evidence_class": "E",
+ "seeds": [
+  {
+   "seed": "large language models",
+   "a": {
+    "id": "large-language-models",
+    "name": "large language models",
+    "n": 300295
+   },
+   "n_a": 270387,
+   "b": [
+    "ChatGPT",
+    "retrieval-augmented generation",
+    "prompt engineering",
+    "generative AI",
+    "chatbots",
+    "multi-agent systems",
+    "GPT-4",
+    "clinical decision support",
+    "fine-tuning",
+    "hallucinations"
+   ],
+   "siblings": [
+    "vision-language models",
+    "pre-trained language models",
+    "small language models"
+   ],
+   "candidates": 941,
+   "gaps": [
+    {
+     "a": "large language models",
+     "c": "delusions",
+     "n_a": 270387,
+     "n_c": 18034,
+     "observed": 56,
+     "path_predicted": 938.5,
+     "gap_ratio": 16.48,
+     "expected": 16.38,
+     "surprise": 0.305,
+     "path_score": 0.00347,
+     "via": [
+      "hallucinations"
+     ],
+     "artifact_risk": null,
+     "question": "'large language models' ile 'delusions' dünya literatüründe yalnız 56 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 938 beklenirdi. Ortak bağlantılar: hallucinations. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "vision-language models",
+       "pre-trained language models",
+       "small language models"
+      ],
+      "n_text_a": 271741,
+      "co_text": 144,
+      "baseline_rate": 1e-05,
+      "rate_a": 0.00053,
+      "expected_text": 3.4,
+      "text_ratio": 0.03,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "large language models",
+     "c": "teacher professional development",
+     "n_a": 270387,
+     "n_c": 1229412,
+     "observed": 640,
+     "path_predicted": 1665.2,
+     "gap_ratio": 2.6,
+     "expected": 1116.65,
+     "surprise": 1.744,
+     "path_score": 0.00616,
+     "via": [
+      "ChatGPT",
+      "prompt engineering",
+      "generative AI",
+      "chatbots"
+     ],
+     "artifact_risk": null,
+     "question": "'large language models' ile 'teacher professional development' dünya literatüründe yalnız 640 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 1665 beklenirdi. Ortak bağlantılar: ChatGPT, prompt engineering, generative AI. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "vision-language models",
+       "pre-trained language models",
+       "small language models"
+      ],
+      "n_text_a": 271741,
+      "co_text": 76,
+      "baseline_rate": 4e-05,
+      "rate_a": 0.00028,
+      "expected_text": 11.6,
+      "text_ratio": 0.16,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "large language models",
+     "c": "digital literacy",
+     "n_a": 270387,
+     "n_c": 158176,
+     "observed": 435,
+     "path_predicted": 990.0,
+     "gap_ratio": 2.27,
+     "expected": 143.67,
+     "surprise": 0.332,
+     "path_score": 0.00366,
+     "via": [
+      "ChatGPT",
+      "prompt engineering",
+      "generative AI",
+      "chatbots"
+     ],
+     "artifact_risk": null,
+     "question": "'large language models' ile 'digital literacy' dünya literatüründe yalnız 435 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 990 beklenirdi. Ortak bağlantılar: ChatGPT, prompt engineering, generative AI. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "vision-language models",
+       "pre-trained language models",
+       "small language models"
+      ],
+      "n_text_a": 271741,
+      "co_text": 449,
+      "baseline_rate": 0.0002,
+      "rate_a": 0.00165,
+      "expected_text": 54.1,
+      "text_ratio": 0.12,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "large language models",
+     "c": "university students",
+     "n_a": 270387,
+     "n_c": 989608,
+     "observed": 735,
+     "path_predicted": 1543.0,
+     "gap_ratio": 2.1,
+     "expected": 898.84,
+     "surprise": 1.223,
+     "path_score": 0.00571,
+     "via": [
+      "ChatGPT",
+      "prompt engineering",
+      "generative AI",
+      "chatbots"
+     ],
+     "artifact_risk": null,
+     "question": "'large language models' ile 'university students' dünya literatüründe yalnız 735 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 1543 beklenirdi. Ortak bağlantılar: ChatGPT, prompt engineering, generative AI. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "vision-language models",
+       "pre-trained language models",
+       "small language models"
+      ],
+      "n_text_a": 271741,
+      "co_text": 643,
+      "baseline_rate": 0.0002,
+      "rate_a": 0.00237,
+      "expected_text": 53.0,
+      "text_ratio": 0.08,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "large language models",
+     "c": "high school students",
+     "n_a": 270387,
+     "n_c": 727671,
+     "observed": 300,
+     "path_predicted": 591.1,
+     "gap_ratio": 1.97,
+     "expected": 660.93,
+     "surprise": 2.199,
+     "path_score": 0.00219,
+     "via": [
+      "ChatGPT",
+      "prompt engineering",
+      "generative AI",
+      "chatbots"
+     ],
+     "artifact_risk": null,
+     "question": "'large language models' ile 'high school students' dünya literatüründe yalnız 300 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 591 beklenirdi. Ortak bağlantılar: ChatGPT, prompt engineering, generative AI. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "yapaylık: metinde boşluk yok",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "vision-language models",
+       "pre-trained language models",
+       "small language models"
+      ],
+      "n_text_a": 271741,
+      "co_text": 166,
+      "baseline_rate": 0.00011,
+      "rate_a": 0.00061,
+      "expected_text": 31.1,
+      "text_ratio": 0.19,
+      "p_value": 1.0
+     }
+    },
+    {
+     "a": "large language models",
+     "c": "student perceptions",
+     "n_a": 270387,
+     "n_c": 322083,
+     "observed": 705,
+     "path_predicted": 1315.8,
+     "gap_ratio": 1.87,
+     "expected": 292.54,
+     "surprise": 0.416,
+     "path_score": 0.00487,
+     "via": [
+      "ChatGPT",
+      "prompt engineering",
+      "generative AI",
+      "chatbots"
+     ],
+     "artifact_risk": null,
+     "question": "'large language models' ile 'student perceptions' dünya literatüründe yalnız 705 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 1316 beklenirdi. Ortak bağlantılar: ChatGPT, prompt engineering, generative AI. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "large language models",
+     "c": "technology acceptance",
+     "n_a": 270387,
+     "n_c": 70769,
+     "observed": 347,
+     "path_predicted": 634.5,
+     "gap_ratio": 1.83,
+     "expected": 64.28,
+     "surprise": 0.188,
+     "path_score": 0.00235,
+     "via": [
+      "ChatGPT",
+      "generative AI",
+      "chatbots"
+     ],
+     "artifact_risk": null,
+     "question": "'large language models' ile 'technology acceptance' dünya literatüründe yalnız 347 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 634 beklenirdi. Ortak bağlantılar: ChatGPT, generative AI, chatbots. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "large language models",
+     "c": "artificial intelligence in higher education",
+     "n_a": 270387,
+     "n_c": 10436,
+     "observed": 495,
+     "path_predicted": 832.2,
+     "gap_ratio": 1.68,
+     "expected": 9.48,
+     "surprise": 0.021,
+     "path_score": 0.00308,
+     "via": [
+      "ChatGPT",
+      "prompt engineering",
+      "generative AI"
+     ],
+     "artifact_risk": null,
+     "question": "'large language models' ile 'artificial intelligence in higher education' dünya literatüründe yalnız 495 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 832 beklenirdi. Ortak bağlantılar: ChatGPT, prompt engineering, generative AI. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "large language models",
+     "c": "student motivation",
+     "n_a": 270387,
+     "n_c": 627449,
+     "observed": 546,
+     "path_predicted": 913.8,
+     "gap_ratio": 1.67,
+     "expected": 569.9,
+     "surprise": 1.044,
+     "path_score": 0.00338,
+     "via": [
+      "ChatGPT",
+      "prompt engineering",
+      "generative AI",
+      "chatbots"
+     ],
+     "artifact_risk": null,
+     "question": "'large language models' ile 'student motivation' dünya literatüründe yalnız 546 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 914 beklenirdi. Ortak bağlantılar: ChatGPT, prompt engineering, generative AI. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "large language models",
+     "c": "artificial intelligence adoption",
+     "n_a": 270387,
+     "n_c": 34070,
+     "observed": 617,
+     "path_predicted": 681.4,
+     "gap_ratio": 1.1,
+     "expected": 30.95,
+     "surprise": 0.052,
+     "path_score": 0.00252,
+     "via": [
+      "ChatGPT",
+      "generative AI",
+      "chatbots"
+     ],
+     "artifact_risk": null,
+     "question": "'large language models' ile 'artificial intelligence adoption' dünya literatüründe yalnız 617 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 681 beklenirdi. Ortak bağlantılar: ChatGPT, generative AI, chatbots. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "large language models",
+     "c": "creativity",
+     "n_a": 270387,
+     "n_c": 231818,
+     "observed": 557,
+     "path_predicted": 591.5,
+     "gap_ratio": 1.06,
+     "expected": 210.56,
+     "surprise": 0.379,
+     "path_score": 0.00219,
+     "via": [
+      "ChatGPT",
+      "prompt engineering",
+      "generative AI",
+      "GPT-4"
+     ],
+     "artifact_risk": null,
+     "question": "'large language models' ile 'creativity' dünya literatüründe yalnız 557 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 591 beklenirdi. Ortak bağlantılar: ChatGPT, prompt engineering, generative AI. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "large language models",
+     "c": "authorship",
+     "n_a": 270387,
+     "n_c": 90931,
+     "observed": 641,
+     "path_predicted": 661.8,
+     "gap_ratio": 1.03,
+     "expected": 82.59,
+     "surprise": 0.13,
+     "path_score": 0.00245,
+     "via": [
+      "ChatGPT",
+      "prompt engineering",
+      "generative AI"
+     ],
+     "artifact_risk": null,
+     "question": "'large language models' ile 'authorship' dünya literatüründe yalnız 641 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 662 beklenirdi. Ortak bağlantılar: ChatGPT, prompt engineering, generative AI. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "large language models",
+     "c": "overreliance on AI",
+     "n_a": 270387,
+     "n_c": 5311,
+     "observed": 568,
+     "path_predicted": 705.8,
+     "gap_ratio": 1.24,
+     "expected": 4.82,
+     "surprise": 0.01,
+     "path_score": 0.00261,
+     "via": [
+      "ChatGPT",
+      "prompt engineering",
+      "generative AI"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'large language models' ile 'overreliance on AI' dünya literatüründe yalnız 568 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 706 beklenirdi. Ortak bağlantılar: ChatGPT, prompt engineering, generative AI. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "large language models",
+     "c": "AI-assisted writing",
+     "n_a": 270387,
+     "n_c": 5361,
+     "observed": 588,
+     "path_predicted": 713.5,
+     "gap_ratio": 1.21,
+     "expected": 4.87,
+     "surprise": 0.01,
+     "path_score": 0.00264,
+     "via": [
+      "ChatGPT",
+      "prompt engineering",
+      "generative AI"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'large language models' ile 'AI-assisted writing' dünya literatüründe yalnız 588 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 714 beklenirdi. Ortak bağlantılar: ChatGPT, prompt engineering, generative AI. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "large language models",
+     "c": "AI-assisted learning",
+     "n_a": 270387,
+     "n_c": 7517,
+     "observed": 736,
+     "path_predicted": 812.9,
+     "gap_ratio": 1.1,
+     "expected": 6.83,
+     "surprise": 0.011,
+     "path_score": 0.00301,
+     "via": [
+      "ChatGPT",
+      "prompt engineering",
+      "generative AI",
+      "GPT-4"
+     ],
+     "artifact_risk": "özel isim (araç/ürün/kıyaslama): farklı anahtar kelimeyle etiketlenmiş olabilir",
+     "question": "'large language models' ile 'AI-assisted learning' dünya literatüründe yalnız 736 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 813 beklenirdi. Ortak bağlantılar: ChatGPT, prompt engineering, generative AI. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    }
+   ]
+  },
+  {
+   "seed": "combinatorial optimization",
+   "a": {
+    "id": "combinatorial-optimization",
+    "name": "combinatorial optimization",
+    "n": 83625
+   },
+   "n_a": 75262,
+   "b": [
+    "metaheuristic optimization",
+    "traveling salesman problem",
+    "genetic algorithm",
+    "simulated annealing",
+    "approximation algorithms",
+    "local search",
+    "NP-hard problems",
+    "ant colony optimization",
+    "vehicle routing",
+    "integer programming"
+   ],
+   "siblings": [
+    "metaheuristic optimization",
+    "particle swarm optimization",
+    "multi-objective optimization"
+   ],
+   "candidates": 675,
+   "gaps": [
+    {
+     "a": "combinatorial optimization",
+     "c": "network lifetime",
+     "n_a": 75262,
+     "n_c": 45151,
+     "observed": 38,
+     "path_predicted": 250.1,
+     "gap_ratio": 6.44,
+     "expected": 11.42,
+     "surprise": 0.318,
+     "path_score": 0.00332,
+     "via": [
+      "metaheuristic optimization",
+      "traveling salesman problem",
+      "genetic algorithm",
+      "simulated annealing",
+      "approximation algorithms"
+     ],
+     "artifact_risk": null,
+     "question": "'combinatorial optimization' ile 'network lifetime' dünya literatüründe yalnız 38 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 250 beklenirdi. Ortak bağlantılar: metaheuristic optimization, traveling salesman problem, genetic algorithm. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "metinde doğrulandı",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "metaheuristic optimization",
+       "particle swarm optimization",
+       "multi-objective optimization"
+      ],
+      "n_text_a": 33517,
+      "co_text": 23,
+      "baseline_rate": 0.00532,
+      "rate_a": 0.00069,
+      "expected_text": 178.3,
+      "text_ratio": 7.47,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "combinatorial optimization",
+     "c": "grey wolf optimizer",
+     "n_a": 75262,
+     "n_c": 16517,
+     "observed": 84,
+     "path_predicted": 438.1,
+     "gap_ratio": 5.17,
+     "expected": 4.18,
+     "surprise": 0.061,
+     "path_score": 0.00582,
+     "via": [
+      "metaheuristic optimization",
+      "genetic algorithm",
+      "simulated annealing",
+      "ant colony optimization"
+     ],
+     "artifact_risk": null,
+     "question": "'combinatorial optimization' ile 'grey wolf optimizer' dünya literatüründe yalnız 84 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 438 beklenirdi. Ortak bağlantılar: metaheuristic optimization, genetic algorithm, simulated annealing. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "metinde doğrulandı",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "metaheuristic optimization",
+       "particle swarm optimization",
+       "multi-objective optimization"
+      ],
+      "n_text_a": 33517,
+      "co_text": 71,
+      "baseline_rate": 0.03794,
+      "rate_a": 0.00212,
+      "expected_text": 1271.5,
+      "text_ratio": 17.67,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "combinatorial optimization",
+     "c": "benchmark functions",
+     "n_a": 75262,
+     "n_c": 11953,
+     "observed": 80,
+     "path_predicted": 390.5,
+     "gap_ratio": 4.83,
+     "expected": 3.02,
+     "surprise": 0.05,
+     "path_score": 0.00519,
+     "via": [
+      "metaheuristic optimization",
+      "genetic algorithm",
+      "simulated annealing",
+      "local search",
+      "ant colony optimization"
+     ],
+     "artifact_risk": null,
+     "question": "'combinatorial optimization' ile 'benchmark functions' dünya literatüründe yalnız 80 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 390 beklenirdi. Ortak bağlantılar: metaheuristic optimization, genetic algorithm, simulated annealing. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "metinde doğrulandı",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "metaheuristic optimization",
+       "particle swarm optimization",
+       "multi-objective optimization"
+      ],
+      "n_text_a": 33517,
+      "co_text": 102,
+      "baseline_rate": 0.02497,
+      "rate_a": 0.00304,
+      "expected_text": 836.8,
+      "text_ratio": 8.13,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "combinatorial optimization",
+     "c": "support vector machine",
+     "n_a": 75262,
+     "n_c": 237643,
+     "observed": 69,
+     "path_predicted": 257.2,
+     "gap_ratio": 3.69,
+     "expected": 60.08,
+     "surprise": 0.873,
+     "path_score": 0.00342,
+     "via": [
+      "metaheuristic optimization",
+      "genetic algorithm",
+      "simulated annealing",
+      "ant colony optimization"
+     ],
+     "artifact_risk": null,
+     "question": "'combinatorial optimization' ile 'support vector machine' dünya literatüründe yalnız 69 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 257 beklenirdi. Ortak bağlantılar: metaheuristic optimization, genetic algorithm, simulated annealing. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "metinde doğrulandı",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "metaheuristic optimization",
+       "particle swarm optimization",
+       "multi-objective optimization"
+      ],
+      "n_text_a": 33517,
+      "co_text": 116,
+      "baseline_rate": 0.02748,
+      "rate_a": 0.00346,
+      "expected_text": 921.1,
+      "text_ratio": 7.88,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "combinatorial optimization",
+     "c": "parameter estimation",
+     "n_a": 75262,
+     "n_c": 182852,
+     "observed": 87,
+     "path_predicted": 297.0,
+     "gap_ratio": 3.39,
+     "expected": 46.23,
+     "surprise": 0.537,
+     "path_score": 0.00395,
+     "via": [
+      "metaheuristic optimization",
+      "genetic algorithm",
+      "simulated annealing",
+      "local search",
+      "ant colony optimization"
+     ],
+     "artifact_risk": null,
+     "question": "'combinatorial optimization' ile 'parameter estimation' dünya literatüründe yalnız 87 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 297 beklenirdi. Ortak bağlantılar: metaheuristic optimization, genetic algorithm, simulated annealing. Bu bağlantı neden kurulmamış, kurulabilir mi?",
+     "text_check": {
+      "verdict": "metinde doğrulandı",
+      "basis": "kardeş kavramlar",
+      "baseline_terms": [
+       "metaheuristic optimization",
+       "particle swarm optimization",
+       "multi-objective optimization"
+      ],
+      "n_text_a": 33517,
+      "co_text": 51,
+      "baseline_rate": 0.00859,
+      "rate_a": 0.00152,
+      "expected_text": 288.0,
+      "text_ratio": 5.56,
+      "p_value": 0.0
+     }
+    },
+    {
+     "a": "combinatorial optimization",
+     "c": "wireless sensor networks",
+     "n_a": 75262,
+     "n_c": 200712,
+     "observed": 157,
+     "path_predicted": 533.2,
+     "gap_ratio": 3.38,
+     "expected": 50.74,
+     "surprise": 0.327,
+     "path_score": 0.00709,
+     "via": [
+      "metaheuristic optimization",
+      "traveling salesman problem",
+      "genetic algorithm",
+      "simulated annealing",
+      "approximation algorithms"
+     ],
+     "artifact_risk": null,
+     "question": "'combinatorial optimization' ile 'wireless sensor networks' dünya literatüründe yalnız 157 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 533 beklenirdi. Ortak bağlantılar: metaheuristic optimization, traveling salesman problem, genetic algorithm. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "combinatorial optimization",
+     "c": "energy consumption",
+     "n_a": 75262,
+     "n_c": 244101,
+     "observed": 84,
+     "path_predicted": 272.0,
+     "gap_ratio": 3.21,
+     "expected": 61.71,
+     "surprise": 0.738,
+     "path_score": 0.00361,
+     "via": [
+      "metaheuristic optimization",
+      "genetic algorithm",
+      "simulated annealing",
+      "approximation algorithms",
+      "local search"
+     ],
+     "artifact_risk": null,
+     "question": "'combinatorial optimization' ile 'energy consumption' dünya literatüründe yalnız 84 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 272 beklenirdi. Ortak bağlantılar: metaheuristic optimization, genetic algorithm, simulated annealing. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "combinatorial optimization",
+     "c": "firefly algorithm",
+     "n_a": 75262,
+     "n_c": 8870,
+     "observed": 129,
+     "path_predicted": 349.3,
+     "gap_ratio": 2.69,
+     "expected": 2.24,
+     "surprise": 0.025,
+     "path_score": 0.00464,
+     "via": [
+      "metaheuristic optimization",
+      "traveling salesman problem",
+      "genetic algorithm",
+      "simulated annealing",
+      "local search"
+     ],
+     "artifact_risk": null,
+     "question": "'combinatorial optimization' ile 'firefly algorithm' dünya literatüründe yalnız 129 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 349 beklenirdi. Ortak bağlantılar: metaheuristic optimization, traveling salesman problem, genetic algorithm. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "combinatorial optimization",
+     "c": "path planning",
+     "n_a": 75262,
+     "n_c": 40244,
+     "observed": 110,
+     "path_predicted": 245.0,
+     "gap_ratio": 2.22,
+     "expected": 10.17,
+     "surprise": 0.101,
+     "path_score": 0.00326,
+     "via": [
+      "traveling salesman problem",
+      "genetic algorithm",
+      "simulated annealing",
+      "ant colony optimization",
+      "vehicle routing"
+     ],
+     "artifact_risk": null,
+     "question": "'combinatorial optimization' ile 'path planning' dünya literatüründe yalnız 110 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 245 beklenirdi. Ortak bağlantılar: traveling salesman problem, genetic algorithm, simulated annealing. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "combinatorial optimization",
+     "c": "cuckoo search algorithm",
+     "n_a": 75262,
+     "n_c": 7633,
+     "observed": 138,
+     "path_predicted": 264.9,
+     "gap_ratio": 1.91,
+     "expected": 1.93,
+     "surprise": 0.021,
+     "path_score": 0.00352,
+     "via": [
+      "metaheuristic optimization",
+      "genetic algorithm",
+      "simulated annealing",
+      "ant colony optimization"
+     ],
+     "artifact_risk": null,
+     "question": "'combinatorial optimization' ile 'cuckoo search algorithm' dünya literatüründe yalnız 138 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 265 beklenirdi. Ortak bağlantılar: metaheuristic optimization, genetic algorithm, simulated annealing. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "combinatorial optimization",
+     "c": "K-means clustering",
+     "n_a": 75262,
+     "n_c": 98014,
+     "observed": 166,
+     "path_predicted": 286.2,
+     "gap_ratio": 1.72,
+     "expected": 24.78,
+     "surprise": 0.154,
+     "path_score": 0.0038,
+     "via": [
+      "metaheuristic optimization",
+      "traveling salesman problem",
+      "genetic algorithm",
+      "simulated annealing",
+      "approximation algorithms"
+     ],
+     "artifact_risk": null,
+     "question": "'combinatorial optimization' ile 'K-means clustering' dünya literatüründe yalnız 166 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 286 beklenirdi. Ortak bağlantılar: metaheuristic optimization, traveling salesman problem, genetic algorithm. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "combinatorial optimization",
+     "c": "fitness function",
+     "n_a": 75262,
+     "n_c": 12456,
+     "observed": 183,
+     "path_predicted": 247.4,
+     "gap_ratio": 1.35,
+     "expected": 3.15,
+     "surprise": 0.023,
+     "path_score": 0.00329,
+     "via": [
+      "metaheuristic optimization",
+      "traveling salesman problem",
+      "genetic algorithm",
+      "simulated annealing",
+      "local search"
+     ],
+     "artifact_risk": null,
+     "question": "'combinatorial optimization' ile 'fitness function' dünya literatüründe yalnız 183 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 247 beklenirdi. Ortak bağlantılar: metaheuristic optimization, traveling salesman problem, genetic algorithm. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "combinatorial optimization",
+     "c": "task scheduling",
+     "n_a": 75262,
+     "n_c": 32894,
+     "observed": 193,
+     "path_predicted": 244.7,
+     "gap_ratio": 1.27,
+     "expected": 8.32,
+     "surprise": 0.048,
+     "path_score": 0.00325,
+     "via": [
+      "metaheuristic optimization",
+      "genetic algorithm",
+      "simulated annealing",
+      "approximation algorithms",
+      "local search"
+     ],
+     "artifact_risk": null,
+     "question": "'combinatorial optimization' ile 'task scheduling' dünya literatüründe yalnız 193 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 245 beklenirdi. Ortak bağlantılar: metaheuristic optimization, genetic algorithm, simulated annealing. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "combinatorial optimization",
+     "c": "NP-hard combinatorial optimization",
+     "n_a": 75262,
+     "n_c": 5984,
+     "observed": 11,
+     "path_predicted": 385.4,
+     "gap_ratio": 32.2,
+     "expected": 1.51,
+     "surprise": 0.209,
+     "path_score": 0.00512,
+     "via": [
+      "metaheuristic optimization",
+      "traveling salesman problem",
+      "genetic algorithm",
+      "simulated annealing",
+      "approximation algorithms"
+     ],
+     "artifact_risk": "ortak kök (combinatorial, optimization): kardeş/eş anlamlı kavram olabilir",
+     "question": "'combinatorial optimization' ile 'NP-hard combinatorial optimization' dünya literatüründe yalnız 11 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 385 beklenirdi. Ortak bağlantılar: metaheuristic optimization, traveling salesman problem, genetic algorithm. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    },
+    {
+     "a": "combinatorial optimization",
+     "c": "hyperparameter optimization",
+     "n_a": 75262,
+     "n_c": 68255,
+     "observed": 94,
+     "path_predicted": 334.4,
+     "gap_ratio": 3.53,
+     "expected": 17.26,
+     "surprise": 0.192,
+     "path_score": 0.00444,
+     "via": [
+      "metaheuristic optimization",
+      "genetic algorithm",
+      "simulated annealing",
+      "ant colony optimization"
+     ],
+     "artifact_risk": "ortak kök (optimization): kardeş/eş anlamlı kavram olabilir",
+     "question": "'combinatorial optimization' ile 'hyperparameter optimization' dünya literatüründe yalnız 94 kez birlikte anılmış; komşu kavramlar üzerinden yaklaşık 334 beklenirdi. Ortak bağlantılar: metaheuristic optimization, genetic algorithm, simulated annealing. Bu bağlantı neden kurulmamış, kurulabilir mi?"
+    }
+   ]
+  }
+ ],
+ "errors": [
+  {
+   "seed": "in-memory computing",
+   "error": "BudgetExceeded: istek sınırı doldu (150)"
+  }
+ ],
+ "requests": 150,
+ "store": {
+  "hits": 8,
+  "misses": 151,
+  "bytes": 2891783
+ }
+}
