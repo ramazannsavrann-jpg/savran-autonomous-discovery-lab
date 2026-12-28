@@ -140,3 +140,52 @@ def test_report_shows_text_backtest(lab):
     gaps_text.run(lab, FakeOAText(), [A], pool=8, k=2, today=dt.date(2026, 12, 14))
     md = report.render(lab, report.collect(lab, "2026-W51"))
     assert "H-C1" in md
+
+
+# --- 2026-12-28: sıfır modeli (seçim kuralı + sayım gürültüsü) ---
+
+def _seed(name, grows):
+    return {**gaps_text.backtest_text_seed(gaps.OA(FakeOAText(grows)), A, pool=8, k=2), "seed": name}
+
+
+def test_select_groups_reproduces_backtest():
+    r = _seed(A, True)
+    g = gaps_text.select_groups(r["rows"], r["seed"], r["cutoff"], k=2)
+    assert g == {"gap": r["groups"]["gap"], "matched": r["groups"]["matched"]}
+
+
+def test_poisson_sampler_mean():
+    import random
+    r = random.Random(1)
+    for lam in (0.0, 3.0, 200.0):
+        xs = [gaps_text._poisson(r, lam) for _ in range(4000)]
+        assert sum(xs) / len(xs) == pytest.approx(lam, abs=0.15 + 0.03 * lam)
+
+
+def test_selection_null_separates_real_effect_from_noise():
+    real = gaps_text.selection_null([_seed(f"s{i}", True) for i in range(4)], sims=200)
+    assert real["observed"] > real["null_q95"] and real["p_null"] < 0.01
+    flat = gaps_text.selection_null([_seed(f"s{i}", False) for i in range(4)], sims=200)
+    assert flat["p_null"] > 0.05  # gerçek etki yok → gözlenen fark sıfır dağılımın içinde
+    assert gaps_text.selection_null([], sims=10)["error"]
+
+
+def test_calibrate_trend_sd_detects_overdispersion():
+    base = [_seed(f"s{i}", False) for i in range(3)]
+    assert gaps_text.calibrate_trend_sd(base, reps=5)["trend_sd"] == 0.0  # fake veri gürültüsüz: ek dağılım yok
+    import copy
+    noisy = copy.deepcopy(base)
+    for s in noisy:
+        for j, x in enumerate(s["rows"]):
+            x["log_growth"] += 1.5 if j % 2 else -1.5
+    c = gaps_text.calibrate_trend_sd(noisy, reps=5)
+    assert c["observed_var"] > c["poisson_var"] and c["trend_sd"] > 0.5
+
+
+def test_cli_text_null(lab, capsys):
+    gaps_text.run(lab, FakeOAText(), [A], pool=8, k=2, today=dt.date(2026, 12, 14))
+    assert cli.main(["--root", str(lab.root), "gaps", "--text-null", "--sims", "50"]) == 0
+    out = capsys.readouterr().out
+    assert "sıfır modeli" in out and "calibrated" in out
+    d = json.loads((lab.root / "research/gaps/textbacktest-2018-null.json").read_text(encoding="utf-8"))
+    assert d["preregistered"] is False and 0 < d["calibrated"]["sims"] <= 50  # boşluksuz turlar sayılmaz

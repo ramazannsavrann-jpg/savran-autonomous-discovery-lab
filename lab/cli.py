@@ -324,6 +324,22 @@ def cmd_gaps(lab, a) -> int:
     if not seeds:
         print("HATA: tohum kavram yok (config discovery.gap_seeds)", file=sys.stderr)
         return 2
+    if a.text_null:
+        from lab import gaps_text
+        cut = a.cutoff or int(cfg.get("gap_backtest_cutoff", 2018))
+        out = gaps_text.null_report(lab, cutoff=cut, sims=a.sims)
+        if "error" in out:
+            print(f"HATA: {out['error']}", file=sys.stderr)
+            return 2
+        c = out["calibration"]
+        print(f"H-C1 sıfır modeli (kesim {cut}, ağsız, kayıtlı veri) · satır varyansı gözlenen {c['observed_var']} / "
+              f"Poisson {c['poisson_var']} → trend_sd {c['trend_sd']}")
+        for key in ("poisson", "calibrated"):
+            n = out[key]
+            print(f"  {key:10} gözlenen {n['observed']} · sıfır ort. {n['null_mean']} "
+                  f"[%5 {n['null_q05']}, %95 {n['null_q95']}] · p = {n['p_null']}")
+        print(f"  karar: {out['verdict']}")
+        return 0
     client = Client(cfg.get("gap_max_requests", 150), 1.0, lab.budget["http_timeout_seconds"])
     if a.text_backtest:
         from lab import gaps_text
@@ -603,6 +619,9 @@ def build_parser() -> argparse.ArgumentParser:
     gp.add_argument("--backtest", action="store_true", help="geriye dönük test: kesime kadarki veriyle boşluk, sonra kapanma")
     gp.add_argument("--text-backtest", action="store_true",
                     help="H-C1: kardeş tabanlı metin boşluğunun geriye dönük testi (birikimli, bekleyen tohumlar)")
+    gp.add_argument("--text-null", action="store_true",
+                    help="H-C1 sıfır modeli: seçim kuralı + sayım gürültüsü ne kadar fark üretir (ağsız, kayıtlı veri)")
+    gp.add_argument("--sims", type=int, default=2000, help="sıfır modeli benzetim sayısı")
     gp.add_argument("--cutoff", type=int, default=None, help="kesim yılı (varsayılan config: 2018)")
     gp.set_defaults(fn=cmd_gaps)
     sub.add_parser("contests", help="Ödüllü denetim yarışmaları takipçisi (Code4rena, Cantina)").set_defaults(fn=cmd_contests)
