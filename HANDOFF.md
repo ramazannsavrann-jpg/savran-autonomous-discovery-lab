@@ -319,12 +319,29 @@ Sıradaki iş (C devamı b) yapıldı; **sonuç henüz yok** (veri Actions'ta g�
 - Testler: 5 yeni (sıfır modeli gerçek etkiyi ayırıyor, etkisizi ayırmıyor; kalibrasyon; CLI). 252 passed ·
   `security_check.py` temiz. Denetim yarışmaları: `research/contests/latest.json` boş (açık yarışma yok).
 
+## 2026-12-29 — YÖN DEĞİŞİKLİĞİ (sahibin kararı): laboratuvar ticari projelere hizmet eder
+
+Sahip, "keşif motoru para getirmiyor" değerlendirmesinden sonra 2. seçeneği seçti: laboratuvar artık kendi başına keşif
+aramaz; **AI SaaSavran ve Virtual Chip için araştırma + doğrulama aracı** olur. Γ(1/4) formül avı (H-B1) ve boşluk
+motoru beklemeye alındı (kod durur, yeni iş yapılmaz). Kural aynı: bu laboratuvar ana projelere otomatik kod göndermez;
+bulgu + önerilen değişiklik yazılır, kod o projenin reposunda ayrı PR ile yapılır.
+
+Öncelik sırası:
+1. **AI SaaSavran ölçüm doğruluğu denetimi (ilk iş).** Veri: ai-saasavran `web/site/data/measurements.json` (herkese açık,
+   ~190 soru; motor başına çoğu zaman yalnız 2 cevap). Motorda zaten Wilson aralığı + "unclear" eğilim var
+   (`engine/src/metrics.ts`, `insights.ts`). Lab'ın katacağı, H-C1'den öğrenilenler:
+   (a) aynı soru + aynı motorda haftadan haftaya gerçek tekrar gürültüsü ve aşırı dağılım (cevaplar bağımsız mı?);
+   (b) "aralıklar ayrışıyor mu" kuralının gerçek değişimi kaçırma/yanlış alarm oranı (kayıtlı veriden benzetim);
+   (c) iyileştirme takibinde ortalamaya dönüş: kötü başlayan marka kendiliğinden "iyileşmiş" görünür mü.
+   Çıktı: ölçülmüş sayılar (B) + ai-saasavran için önerilen kural; ücretli API yok, yeni ölçüm yapılmaz.
+2. **Rakip ve literatür takibi (AI SaaSavran):** GEO / yapay zekâ arama görünürlüğü makaleleri + rakiplerin resmî
+   sayfalarındaki değişiklikler (karşılaştırma sayfaları için 3 aylık fiyat kontrolü hatırlatması). Kötüleme yok.
+3. **Virtual Chip bağımsız iddia denetimi:** yeni performans iddialarında aynı istatistik araçları (tekrar ölçüm, CV).
+
 ## Sıradaki işler (sırayla)
-0. **Sıradaki iş (2026-12-28 sonrası): B devamı H-B1.** Yavaş yakınsayan polinom sürekli kesirler için Richardson /
-   Bauer–Muir hızlandırma → `conjecture_search`'te Γ(1/4), Γ(1/3) uzaylarına giriş. Önce hipotezi önceden kayıtlı yaz
-   (ölçüt: hızlandırmayla doğrulanan basamak ≥ 50, kontrol formülü yeniden bulunur), ≥ 5 yaklaşım değerlendir; bulunan
-   her aday otomatik ispat süzgecinden (`pcf_proof`) ve Cohen sözlüğünden geçer. Bilinen formülün yeniden bulunması keşif sayılmaz.
-   (H-C1 2026-12-28'de kapandı: rejected. H-C2 / H-C1b yalnız yeni tohumlarla, güç ≥ 100 tohum gerektiği için ertelendi.)
+0. **Sıradaki iş (2026-12-29 sonrası): yukarıdaki "YÖN DEĞİŞİKLİĞİ" madde 1** — AI SaaSavran ölçüm doğruluğu denetimi.
+   Önce ölçütü yaz (ör. motor başına tekrar sd'si, mevcut kuralın yanlış alarm oranı), sonra kayıtlı veriyle ölç.
+   H-B1 (Γ(1/4)) ve boşluk motoru beklemede.
 1. ✓ **Panel yayında (2026-12-01 19:28 UTC):** sahip Pages kaynağını "GitHub Actions" yaptı; `pages` çalışması
    46726526438 başarılı, https://ramazannsavrann-jpg.github.io/savran-autonomous-discovery-lab/ 200 döndü.
 2. **Denetim yarışmaları:** `research/contests/latest.json`'a bak; uygunluk puanı > 1 olan yarışma varsa kapsamı oku,
