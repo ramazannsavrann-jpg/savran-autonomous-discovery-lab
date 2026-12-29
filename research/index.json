@@ -1524,6 +1524,11 @@
 "source": "arxiv",
 "title": "Synapse: An HBM-Coordinated HBF Near-Memory Computing Architecture for Pipelined Agentic AI Execution"
 },
+"arxiv:2611.31733": {
+"first_seen": "2026-12-29",
+"source": "arxiv",
+"title": "MOSAIC: Memory-Organized Search with Anti-Imitation Crossover for Training-Free Microarchitecture Optimization"
+},
 "arxiv:2611.31816": {
 "first_seen": "2026-11-30",
 "source": "arxiv",
@@ -2028,6 +2033,31 @@
 "first_seen": "2026-12-25",
 "source": "arxiv",
 "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support"
+},
+"arxiv:2612.41603": {
+"first_seen": "2026-12-29",
+"source": "arxiv",
+"title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a "
+},
+"arxiv:2612.43577": {
+"first_seen": "2026-12-29",
+"source": "arxiv",
+"title": "Neuron-like Material Chaos Enables Energy-Efficient Machine Learning"
+},
+"arxiv:2612.44312": {
+"first_seen": "2026-12-29",
+"source": "arxiv",
+"title": "Reusing Trainable States, Not Just Solutions: Policy-Archive Search at Test Time for Automated Discovery"
+},
+"arxiv:2612.44433": {
+"first_seen": "2026-12-29",
+"source": "arxiv",
+"title": "Giant Piezo-Shear in Layered Ferroelectric In2Se3 and driven electronic instabilities"
+},
+"arxiv:2612.45210": {
+"first_seen": "2026-12-29",
+"source": "arxiv",
+"title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages"
 },
 "doi:10.1002/adma.202413695": {
 "first_seen": "2026-11-30",
@@ -2623,6 +2653,11 @@
 "first_seen": "2026-12-08",
 "source": "crossref",
 "title": "A hidden central-memory AQP4-specific CD4+ T-cell subset in NMOSD"
+},
+"doi:10.1016/j.measurement.2018.04.062": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Misfire and valve clearance faults detection in the combustion engines based on a multi-sensor vibration signal monitori"
 },
 "doi:10.1016/j.mex.2026.104326": {
 "first_seen": "2026-12-22",
@@ -3229,6 +3264,11 @@
 "source": "crossref",
 "title": "Near-Field Heating and Cooling Between Drift-Biased and Passive Graphene Metasurfaces on Magnetic Weyl Semimetals Substr"
 },
+"doi:10.1109/jstqe.2026.3764300": {
+"first_seen": "2026-12-29",
+"source": "crossref",
+"title": "Photon-Ettingshausen Cooling of Graphene Through Nonreciprocal Near-Field Radiation"
+},
 "doi:10.1109/msp.2025.3594309": {
 "first_seen": "2026-11-30",
 "source": "openalex",
@@ -3653,6 +3693,11 @@
 "first_seen": "2026-12-03",
 "source": "crossref",
 "title": "Composite funnel control: a simple algorithm for prescribed performance tracking of arbitrary relative degree systems"
+},
+"doi:10.1504/ijaac.2028.10083080": {
+"first_seen": "2026-12-29",
+"source": "crossref",
+"title": "An energy-aware robust sliding mode control strategy for heterogeneous fractional-order tumour-immune dynamics"
 },
 "doi:10.1504/ijaac.2029.10082772": {
 "first_seen": "2026-12-09",
@@ -12409,6 +12454,11 @@
 "source": "zenodo",
 "title": "Data and code for: Machine Learning Prediction of Satellite-Derived Shoreline Change From Waves: A Benchmark Against Per"
 },
+"doi:10.5281/zenodo.25528309": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "CoBRAIN Knowledge Base"
+},
 "doi:10.5281/zenodo.25529614": {
 "first_seen": "2026-12-23",
 "source": "zenodo",
@@ -12508,6 +12558,11 @@
 "first_seen": "2026-12-24",
 "source": "zenodo",
 "title": "Autonomous Experimentation and Flow-Control Design by Large Language Model Agents - Reproducibility Package"
+},
+"doi:10.5281/zenodo.25558056": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Research data and code: Endogenous Memory Supply for DNN Accelerators on Shared-Memory FPGA SoCs"
 },
 "doi:10.5281/zenodo.25558693": {
 "first_seen": "2026-12-23",
@@ -14084,6 +14139,301 @@
 "source": "zenodo",
 "title": "phaseless-inverse-medium-lean: Lean 4 formalization of \"Optimal logarithmic stability and finite measurements in phasele"
 },
+"doi:10.5281/zenodo.25719706": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "QuadFDB: Real Flight Data for Quadrotor Motor Fault Diagnosis"
+},
+"doi:10.5281/zenodo.25737290": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Improved One-Sided Berry–Esseen Bounds for Self-Normalized Sums and Student's t via Certified Ball Arithmetic"
+},
+"doi:10.5281/zenodo.25737397": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Steering-Aware Covariance Gating for Adaptive Beamforming via Spatial-Sign Eigenvector Uncertainty"
+},
+"doi:10.5281/zenodo.25737481": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Certified Complex-Eigenvalue Enclosures and Exact Operator-Norm Closure for Graded Thermoelastic Beams"
+},
+"doi:10.5281/zenodo.25744019": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "AN EXPLAINABLE HYBRID ARTIFICIAL INTELLIGENCE FRAMEWORK FOR INTELLIGENT DATA RECONCILIATION AND ANOMALY DIAGNOSIS IN LEG"
+},
+"doi:10.5281/zenodo.25744709": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "SpaceWx-Bench: A Multimodal Benchmark for Space Weather Forecasting and Warning under Operational Constraints"
+},
+"doi:10.5281/zenodo.25745483": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Weekly Productivity Data of an Industrial Construction Project"
+},
+"doi:10.5281/zenodo.25745644": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Dataset from PTEN Alterations Signal Poorer Survival Across Second-Line Therapies in Recurrent IDH-Wildtype Glioblastoma"
+},
+"doi:10.5281/zenodo.25747579": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "PISG-Proxy v10: Reproducibility Package for \"Process-Informed Supervisory Safety Gating for Dissolved-Oxygen Setpoint Ov"
+},
+"doi:10.5281/zenodo.25747594": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Lineage and Release Timing in Correlated Errors of Open-Weight Language Models: A Pair-Level Study (code and results)"
+},
+"doi:10.5281/zenodo.25747749": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Clinical Legal Education and the Syndicated Classroom Model in Nigeria: A Compatibility Analysis"
+},
+"doi:10.5281/zenodo.25748002": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "MatterAtlas Flow: Constricted-Channel Diffusion and Two-Scale Membrane Benchmark"
+},
+"doi:10.5281/zenodo.25748500": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Dataset for Transdimensional Bayesian inversion of 2D Magnetotelluric data with Axial Anisotropy and Static Shift"
+},
+"doi:10.5281/zenodo.25748724": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Lectures historiennes et critique computationnelle : argumentation et administration de la preuve"
+},
+"doi:10.5281/zenodo.25749209": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "gptme"
+},
+"doi:10.5281/zenodo.25749667": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Evaluation Data for Beyond Task Success: Contract-Grounded Process Auditing for Multi-Step GUI Tasks"
+},
+"doi:10.5281/zenodo.25749844": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Multi-Hazard NCEI Storm Event Sets"
+},
+"doi:10.5281/zenodo.25750989": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Open benchmark for grouped validation of hybrid physics and machine-learning models (partitions, refitted laws and out-o"
+},
+"doi:10.5281/zenodo.25751011": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Satellite sampling and forest carbon uptake anomalies at 54 flux towers, 2019–2024"
+},
+"doi:10.5281/zenodo.25751226": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Graph Theory and Machine Learning-Based Anomaly Detection in Computer Networks"
+},
+"doi:10.5281/zenodo.25751276": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Reproducibility Data and Code for Calibration Identifiability and Uncertainty Bounds for Silicon and Silicon Carbide Det"
+},
+"doi:10.5281/zenodo.25751346": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Mathematical Optimization Techniques for Congestion Control in Computer Networks"
+},
+"doi:10.5281/zenodo.25751441": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Example data for multiomeR: 12 human heart samples from ENCODE, 2,000 nuclei each"
+},
+"doi:10.5281/zenodo.25751469": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "MolParetoBO: code, data and results for \"Pareto-Guided Active Learning for Drug Delivery Design\""
+},
+"doi:10.5281/zenodo.25751532": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Data-to-Knowledge Package for the AquaINFRA Marine Modeling System Workflows (Catalan Coast, Malta, and Land-Sea Connect"
+},
+"doi:10.5281/zenodo.25751536": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Exact verification of LLM-generated changes to BPMN and DMN models using edit contracts (data, programs and results, v1."
+},
+"doi:10.5281/zenodo.25751970": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Input Datasets for Nonlinear Finite Element Modelling of Magnetic Components: Material Characteristics, Geometries and M"
+},
+"doi:10.5281/zenodo.25752009": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Liane-Wang/GraphR-2: GraphR² v1.0.0"
+},
+"doi:10.5281/zenodo.25752117": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Determination of Spring Constant Using Static and Dynamic Methods – Group 3-E"
+},
+"doi:10.5281/zenodo.25752158": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Vertical clearances extracted from the SCAT dataset (Sweden, 2016-2017)"
+},
+"doi:10.5281/zenodo.25752261": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Collaborative Curriculum Development: An Ontological Approach"
+},
+"doi:10.5281/zenodo.25752317": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Patient-level coverage, escape risk and masking-aware safety of known colorectal cancer CAR T-cell antigens: code and de"
+},
+"doi:10.5281/zenodo.25752333": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Gödel's Topological Classification of Rotating Universes Is Incomplete"
+},
+"doi:10.5281/zenodo.25752493": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Data and analysis code for \"When Can Formal Authentication Evidence Be Reused? A Critical Survey for Networked Systems\""
+},
+"doi:10.5281/zenodo.25752540": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Data and code for: Long-term spatial changes in fishing grounds in the Aegean Sea"
+},
+"doi:10.5281/zenodo.25752579": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Integrating National Education Policy Frameworks and Neurocognitive Models to Enhance Graduate Employability in Indian H"
+},
+"doi:10.5281/zenodo.25752671": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Exact Smooth Switch Reduction and Interval Certification of Continuous-Fee Dual Potentials for Two-Channel Critical Quan"
+},
+"doi:10.5281/zenodo.25752997": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Source data and code for: flavonoids and related phenolics in the cultivated Saccharum complex (Poaceae)"
+},
+"doi:10.5281/zenodo.25753014": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Coding matrix and codebook for: SocioEconomic Challenges of Imported Artificial Intelligence in Defense and Aviation, 20"
+},
+"doi:10.5281/zenodo.25753040": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Code and aggregated results for \"Predicted risk complements schools' past results in targeting support for low mathemati"
+},
+"doi:10.5281/zenodo.25753131": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "\"Un jour viendra peut-être\": 27 coded personal notices in Le Journal (Paris), July to December 1901, read from the machi"
+},
+"doi:10.5281/zenodo.25753174": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Torus-Quotient Dual-Rail Bivariate Bicycle Quantum Memories Under Persistent-Vacuum Erasure Physics"
+},
+"doi:10.5281/zenodo.25753416": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Yellow River Station 557.7 nm All-Sky Imager Dataset for the 26 November 2007 Throat Aurora Event"
+},
+"doi:10.5281/zenodo.25753444": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Benchmark of cgload, three other GFF3 loaders, the cgload portal and BLAST on 30 RefSeq genomes: results."
+},
+"doi:10.5281/zenodo.25753521": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "A Disproof of Euler's Convergence Conditions for Mean Proportionals"
+},
+"doi:10.5281/zenodo.25753570": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "A Universal Explicit Constant Strictly Below One in the One-Dimensional Wasserstein-1 Mean Central Limit Theorem"
+},
+"doi:10.5281/zenodo.25753583": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Dataset paper \"Conservation status, ecological functioning and greenhouse gas emissions across different lentic ecosyste"
+},
+"doi:10.5281/zenodo.25753760": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "WHEN AI GETS IT WRONG: DETECTING, EXPLAINING, AND MITIGATING FAILURE PATTERNS IN INTELLIGENT COMPUTING SYSTEMS"
+},
+"doi:10.5281/zenodo.25753773": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Correlation bounds for perfect matchings in uniform hypergraphs"
+},
+"doi:10.5281/zenodo.25753875": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Localized Bond Response in the Three-Dimensional Ising Model"
+},
+"doi:10.5281/zenodo.25753881": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Metriqa – Scientific Image Analysis"
+},
+"doi:10.5281/zenodo.25753891": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Simulation Data for How Many Amplitude Readings Certify an Input-Resistor Change in an Inverting Amplifier?"
+},
+"doi:10.5281/zenodo.25753914": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Can LLMs Jump Together? Collective Abduction and the Rediscovery of the Equivalence Principle"
+},
+"doi:10.5281/zenodo.25753920": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Migration Governance, Gender and the Identification of Trafficked Women: Evidence From Greece"
+},
+"doi:10.5281/zenodo.25753932": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Effects of okadaic acid and phytoplankton ingestion on nr1j1, cyp, and abcb1 gene expression in Mytilus galloprovinciali"
+},
+"doi:10.5281/zenodo.25753979": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Wait-Induced Relaxation Asymmetry and Outcome-Conditioned Coherent Phase Kicks in Sequential Superconducting Qubit Reuse"
+},
+"doi:10.5281/zenodo.25754009": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Time and space for testing matrix singularity with analytic registers"
+},
+"doi:10.5281/zenodo.25754085": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Data for \"Accuracy and transfer validation of impedance-based lithium-ion battery thermometry: A systematic review\""
+},
+"doi:10.5281/zenodo.25754371": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Power and Stretched-Exponential Spectra for Algebra Length"
+},
 "doi:10.53106/1018189x202609103": {
 "first_seen": "2026-11-30",
 "source": "crossref",
@@ -14289,6 +14639,11 @@
 "source": "zenodo",
 "title": "Microfluidic pump design in district hospitals in New Zealand"
 },
+"doi:10.83842/119zb023": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Collective action in neighborhoods for older adults in Tunisia: Evidence and Implications"
+},
 "doi:10.83842/1aq3a496": {
 "first_seen": "2026-12-18",
 "source": "zenodo",
@@ -14349,6 +14704,11 @@
 "source": "zenodo",
 "title": "Pipeline leak detection in peri-urban areas under Morocco Conditions"
 },
+"doi:10.83842/78dev882": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Vaccination delivery through municipal services in Netherlands: Analysis and Recommendations"
+},
 "doi:10.83842/7fhvnk64": {
 "first_seen": "2026-12-24",
 "source": "zenodo",
@@ -14368,6 +14728,11 @@
 "first_seen": "2026-12-19",
 "source": "zenodo",
 "title": "Hypertension management outcomes in Rwanda: evidence from postdoctoral research"
+},
+"doi:10.83842/9hhwv329": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Improving fairness auditing in classifiers through cooperative structures in Cote d'Ivoire"
 },
 "doi:10.83842/9qk6xm52": {
 "first_seen": "2026-12-22",
@@ -14539,6 +14904,11 @@
 "source": "zenodo",
 "title": "Improving extreme rainfall trends for smallholder farmers in Eritrea"
 },
+"doi:10.83842/nyapbv82": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Tobacco control compliance in fishing communities and Croatia"
+},
 "doi:10.83842/qpk70217": {
 "first_seen": "2026-12-22",
 "source": "zenodo",
@@ -14618,6 +14988,11 @@
 "first_seen": "2026-12-27",
 "source": "zenodo",
 "title": "The river basin pollution control through municipal services Experience in Libya"
+},
+"doi:10.83842/y6zfz415": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Green cloud workload placement in refugee-hosting districts in Oman: Challenges and Opportunities"
 },
 "doi:10.83842/ybam1679": {
 "first_seen": "2026-12-19",
@@ -15059,6 +15434,11 @@
 "source": "github",
 "title": "Conkist/Conkist.GDK.AI"
 },
+"gh:https://github.com/cooleryu/opengeo": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "cooleryu/opengeo"
+},
 "gh:https://github.com/cptnope/jat-search-intel": {
 "first_seen": "2026-11-30",
 "source": "github",
@@ -15234,6 +15614,11 @@
 "source": "github",
 "title": "EnriLean/Lean4_Journey"
 },
+"gh:https://github.com/enzomvp/geocita-portfolio": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "EnzoMVP/geocita-portfolio"
+},
 "gh:https://github.com/erfan-tt/sha256-synthesis-optimization": {
 "first_seen": "2026-11-30",
 "source": "github",
@@ -15313,6 +15698,11 @@
 "first_seen": "2026-12-07",
 "source": "github",
 "title": "FSliwa/AI-SEO-COMPANY"
+},
+"gh:https://github.com/gaogao34/llms-txt-geo-checklist": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "gaogao34/llms-txt-geo-checklist"
 },
 "gh:https://github.com/garyyang-finchip/geo-framework": {
 "first_seen": "2026-12-10",
@@ -15654,6 +16044,11 @@
 "source": "github",
 "title": "lemisx/geo-audit"
 },
+"gh:https://github.com/leonickson1/localllm": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "leonickson1/localLLM"
+},
 "gh:https://github.com/leonidyasin/edgebridge-ai": {
 "first_seen": "2026-12-06",
 "source": "github",
@@ -15678,6 +16073,11 @@
 "first_seen": "2026-12-20",
 "source": "github",
 "title": "liulingfei-1/deepseek-harness-ios"
+},
+"gh:https://github.com/liupig/easy-geo": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "liupig/easy-geo"
 },
 "gh:https://github.com/llamatik/llamatik": {
 "first_seen": "2026-12-01",
@@ -16354,6 +16754,31 @@
 "source": "github",
 "title": "tanmaypatange/rsvp"
 },
+"gh:https://github.com/tavardt-australia/geo-search-readiness-au": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "TAVARDT-Australia/geo-search-readiness-au"
+},
+"gh:https://github.com/tavardt-canada/geo-search-readiness-ca": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "TAVARDT-Canada/geo-search-readiness-ca"
+},
+"gh:https://github.com/tavardt-new-zealand/geo-search-readiness-nz": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "TAVARDT-New-Zealand/geo-search-readiness-nz"
+},
+"gh:https://github.com/tavardt-uk/geo-search-readiness-uk": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "TAVARDT-UK/geo-search-readiness-uk"
+},
+"gh:https://github.com/tavardt-usa/geo-search-readiness-usa": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "TAVARDT-USA/geo-search-readiness-usa"
+},
 "gh:https://github.com/tensai-app/llama.kt": {
 "first_seen": "2026-12-21",
 "source": "github",
@@ -16363,6 +16788,11 @@
 "first_seen": "2026-12-03",
 "source": "github",
 "title": "tensai-app/tensai"
+},
+"gh:https://github.com/tessercode/picospinn": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "tessercode/picospinn"
 },
 "gh:https://github.com/thanhnguyen150204/blog-genius-app": {
 "first_seen": "2026-12-21",
@@ -16388,6 +16818,16 @@
 "first_seen": "2026-12-24",
 "source": "github",
 "title": "threadali/claude-aeo"
+},
+"gh:https://github.com/tianchuan2017/nomad-tech": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "tianchuan2017/nomad-tech"
+},
+"gh:https://github.com/tianchuan2017/nuoma": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "tianchuan2017/nuoma"
 },
 "gh:https://github.com/tibatechapp-ship-it/gptmax": {
 "first_seen": "2026-12-03",
@@ -16693,6 +17133,11 @@
 "first_seen": "2026-11-30",
 "source": "arxiv",
 "title": "A Pragmatic Methodology for Blind Hardware Trojan Insertion in Finalized Layouts"
+},
+"title:006b8b8ef65c094a": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Code and aggregated results for \"Predicted risk complements schools' past results in targeting support for low mathemati"
 },
 "title:007023b65c269a76": {
 "first_seen": "2026-12-22",
@@ -17304,6 +17749,11 @@
 "source": "zenodo",
 "title": "Filter Time-Constant Co-Design for Hybrid Battery–Supercapacitor Frequency Regulation"
 },
+"title:08f7e0083316e8eb": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Vertical clearances extracted from the SCAT dataset (Sweden, 2016-2017)"
+},
 "title:090c87976466aa1b": {
 "first_seen": "2026-12-04",
 "source": "openalex",
@@ -17634,6 +18084,11 @@
 "source": "crossref",
 "title": "Unveiling the hidden role of sulfur vacancies: Chain-reaction-driven ultrafast •OH generation in FeS2 ozonation for wast"
 },
+"title:0eac9388d06f3327": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Data-to-Knowledge Package for the AquaINFRA Marine Modeling System Workflows (Catalan Coast, Malta, and Land-Sea Connect"
+},
 "title:0eb609b841fed634": {
 "first_seen": "2026-12-08",
 "source": "zenodo",
@@ -17709,6 +18164,11 @@
 "source": "crossref",
 "title": "L’enchantement de la planification territoriale par le design fiction : les cas de Grand Paris et Grand Londres"
 },
+"title:0fd66b69a9c3c571": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Source data and code for: flavonoids and related phenolics in the cultivated Saccharum complex (Poaceae)"
+},
 "title:1026031e81477b4f": {
 "first_seen": "2026-12-10",
 "source": "zenodo",
@@ -17738,6 +18198,11 @@
 "first_seen": "2026-12-01",
 "source": "zenodo",
 "title": "Region-masked neural surrogates for multi-objective optimization of planar antennas"
+},
+"title:10558f764555ed16": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Patient-level coverage, escape risk and masking-aware safety of known colorectal cancer CAR T-cell antigens: code and de"
 },
 "title:10706fb7383ae13b": {
 "first_seen": "2026-12-07",
@@ -17884,6 +18349,11 @@
 "source": "zenodo",
 "title": "VAQTGA BOGʻLIQ BILIMLAR GRAFLARIDA BASHORAT QILISH USULLARI: BENCHMARK MA'LUMOTLAR TOʻPLAMLARI VA BAHOLASHNING QIYOSIY T"
 },
+"title:122dd639654c3b77": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "TAVARDT-New-Zealand/geo-search-readiness-nz"
+},
 "title:12486a6281b6c189": {
 "first_seen": "2026-12-12",
 "source": "zenodo",
@@ -17903,6 +18373,11 @@
 "first_seen": "2026-12-22",
 "source": "zenodo",
 "title": "HKH12 canopy-cover transfer benchmark: data, code and results for \"Training on Other Sites Costs More Accuracy Than Mode"
+},
+"title:12af7d2af1e843b6": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Lectures historiennes et critique computationnelle : argumentation et administration de la preuve"
 },
 "title:12b479a2d7f122b7": {
 "first_seen": "2026-11-30",
@@ -17953,6 +18428,11 @@
 "first_seen": "2026-12-08",
 "source": "zenodo",
 "title": "arnobotha/LGD-Modelling-Mortgages: Deriving the term-structure of loan write-off risk under IFRS 9 by using survival ana"
+},
+"title:136a0960cbe47880": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "tessercode/picospinn"
 },
 "title:136ffb2ea7ea9654": {
 "first_seen": "2026-12-19",
@@ -18174,6 +18654,11 @@
 "source": "zenodo",
 "title": "Predictive Maintenance Model for Press Brake Components using FEA Data and Machine Learning"
 },
+"title:17096497e130e426": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Simulation Data for How Many Amplitude Readings Certify an Input-Resistor Change in an Inverting Amplifier?"
+},
 "title:1743cecc0b3e367a": {
 "first_seen": "2026-12-05",
 "source": "zenodo",
@@ -18229,6 +18714,11 @@
 "source": "zenodo",
 "title": "Sign of the odd Cartan map on the two-tensor weight"
 },
+"title:17e94c0904170693": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "PISG-Proxy v10: Reproducibility Package for \"Process-Informed Supervisory Safety Gating for Dissolved-Oxygen Setpoint Ov"
+},
 "title:17f4a1d6ce4397bb": {
 "first_seen": "2026-11-30",
 "source": "huggingface",
@@ -18253,6 +18743,11 @@
 "first_seen": "2026-12-22",
 "source": "zenodo",
 "title": "The First European Benchmark Exercise on Squeeze Flow Testing of High-performance Carbon Fibre Sheet Moulding Compounds:"
+},
+"title:1823fef818cc0dc1": {
+"first_seen": "2026-12-29",
+"source": "arxiv",
+"title": "Neuron-like Material Chaos Enables Energy-Efficient Machine Learning"
 },
 "title:1827ed98debcbd30": {
 "first_seen": "2026-12-20",
@@ -18589,6 +19084,11 @@
 "source": "zenodo",
 "title": "Culsma: Public Reference Implementation"
 },
+"title:1cbee79f6cc35309": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Can LLMs Jump Together? Collective Abduction and the Rediscovery of the Equivalence Principle"
+},
 "title:1cda7eecdcaee674": {
 "first_seen": "2026-12-26",
 "source": "zenodo",
@@ -18769,6 +19269,11 @@
 "source": "zenodo",
 "title": "BLDC-LSEC acquisition and analysis code"
 },
+"title:1f37580d4ad8cb9e": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Migration Governance, Gender and the Identification of Trafficked Women: Evidence From Greece"
+},
 "title:1f4c5e4ad8d21fdb": {
 "first_seen": "2026-12-27",
 "source": "zenodo",
@@ -18803,6 +19308,11 @@
 "first_seen": "2026-12-10",
 "source": "zenodo",
 "title": "PSC-Bench: benchmark code for machine learning on the Perovskite Database"
+},
+"title:1f9e43a749ac350b": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Determination of Spring Constant Using Static and Dynamic Methods – Group 3-E"
 },
 "title:1fcc9788b34cea98": {
 "first_seen": "2026-12-06",
@@ -19354,6 +19864,11 @@
 "source": "openalex",
 "title": "A practical guide to machine learning interatomic potentials – Status and future"
 },
+"title:27f458a1b89cbf2e": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Improved One-Sided Berry–Esseen Bounds for Self-Normalized Sums and Student's t via Certified Ball Arithmetic"
+},
 "title:27f53a92e301318b": {
 "first_seen": "2026-12-23",
 "source": "zenodo",
@@ -19614,6 +20129,11 @@
 "source": "zenodo",
 "title": "CareerTwinX: An Explainable AI Digital Twin Framework With Knowledge Graph DAGs and Constrained Trajectory Optimization "
 },
+"title:2c8fdcf5c3da27b3": {
+"first_seen": "2026-12-29",
+"source": "huggingface",
+"title": "mradermacher/lean-world-model-qwen3-8b-reasoning-grpo-GGUF"
+},
 "title:2cf5db0eaa8dfe32": {
 "first_seen": "2026-12-20",
 "source": "zenodo",
@@ -19783,6 +20303,11 @@
 "first_seen": "2026-12-28",
 "source": "zenodo",
 "title": "Different Minimal Submanifolds Have Different Areas for Almost Every Metric"
+},
+"title:2f51658ba776f4ee": {
+"first_seen": "2026-12-29",
+"source": "crossref",
+"title": "Photon-Ettingshausen Cooling of Graphene Through Nonreciprocal Near-Field Radiation"
 },
 "title:2f56209ef21620d8": {
 "first_seen": "2026-12-08",
@@ -19969,6 +20494,11 @@
 "source": "crossref",
 "title": "Adaptive personalized federated learning method based on layer awareness"
 },
+"title:31e2dd3756f324fe": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Mathematical Optimization Techniques for Congestion Control in Computer Networks"
+},
 "title:32137e26c971e72a": {
 "first_seen": "2026-12-07",
 "source": "github",
@@ -20124,6 +20654,11 @@
 "source": "arxiv",
 "title": "APOLLO: Automated LLM and Lean Collaboration for Advanced Formal Reasoning"
 },
+"title:33a34c9a741d53d0": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Data and analysis code for \"When Can Formal Authentication Evidence Be Reused? A Critical Survey for Networked Systems\""
+},
 "title:33a494ad905bf895": {
 "first_seen": "2026-11-30",
 "source": "zenodo",
@@ -20218,6 +20753,11 @@
 "first_seen": "2026-12-26",
 "source": "zenodo",
 "title": "A Human–AI-Guided Robotic Workflow for Optimizing Nickel-Catalyzed Photochemical C–N Coupling"
+},
+"title:3544e928797db779": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Certified Complex-Eigenvalue Enclosures and Exact Operator-Norm Closure for Graded Thermoelastic Beams"
 },
 "title:354b879603f119e3": {
 "first_seen": "2026-12-26",
@@ -20384,6 +20924,11 @@
 "source": "huggingface",
 "title": "headroomlabs/LeanQwen-35B-A3B-GGUF"
 },
+"title:3737daeb4c1e98e6": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Coding matrix and codebook for: SocioEconomic Challenges of Imported Artificial Intelligence in Defense and Aviation, 20"
+},
 "title:373870fe390d985e": {
 "first_seen": "2026-12-05",
 "source": "zenodo",
@@ -20468,6 +21013,11 @@
 "first_seen": "2026-12-25",
 "source": "zenodo",
 "title": "The Consequences of Scale: Artificial Intelligence and the Circulation of Other People's Work"
+},
+"title:391fc66381be2121": {
+"first_seen": "2026-12-29",
+"source": "arxiv",
+"title": "Giant Piezo-Shear in Layered Ferroelectric In2Se3 and driven electronic instabilities"
 },
 "title:392c962d76d6ed1d": {
 "first_seen": "2026-12-27",
@@ -20583,6 +21133,11 @@
 "first_seen": "2026-11-30",
 "source": "crossref",
 "title": "【預刊】（40卷）Does Low-Carbon Portfolio Design Matter? Evidence from Sustainable Investment in Taiwan"
+},
+"title:3ac9e676b1a936e8": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "MolParetoBO: code, data and results for \"Pareto-Guided Active Learning for Drug Delivery Design\""
 },
 "title:3acc297b02ce0ff3": {
 "first_seen": "2026-12-21",
@@ -20734,6 +21289,11 @@
 "source": "zenodo",
 "title": "Data for \"Benchmarking hosted and local System One models on regulated and sensitive text\""
 },
+"title:3de4faee4bdbfa35": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Integrating National Education Policy Frameworks and Neurocognitive Models to Enhance Graduate Employability in Indian H"
+},
 "title:3e07f136d558a023": {
 "first_seen": "2026-12-10",
 "source": "zenodo",
@@ -20809,6 +21369,11 @@
 "source": "openalex",
 "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects Fr"
 },
+"title:3feb679dea964205": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "gaogao34/llms-txt-geo-checklist"
+},
 "title:3ffa42b6dc3cf6a6": {
 "first_seen": "2026-12-10",
 "source": "zenodo",
@@ -20823,6 +21388,11 @@
 "first_seen": "2026-12-16",
 "source": "arxiv",
 "title": "New Computational Bounds for Convex $k$-gons: AI-Assisted Search and Flag Algebras"
+},
+"title:40627bd5dcb52750": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Example data for multiomeR: 12 human heart samples from ENCODE, 2,000 nuclei each"
 },
 "title:406304607c48da4e": {
 "first_seen": "2026-12-23",
@@ -21369,6 +21939,11 @@
 "source": "zenodo",
 "title": "Every Letter Is a Machine"
 },
+"title:4845a4b29393d9aa": {
+"first_seen": "2026-12-29",
+"source": "arxiv",
+"title": "MOSAIC: Memory-Organized Search with Anti-Imitation Crossover for Training-Free Microarchitecture Optimization"
+},
 "title:4898619e1787d2c6": {
 "first_seen": "2026-11-30",
 "source": "crossref",
@@ -21489,6 +22064,11 @@
 "source": "zenodo",
 "title": "EFFECTIVENESS OF ARTIFICIAL INTELLIGENCE ALGORITHMS FOR EARLY DIAGNOSIS AND SEGMENTATION OF BRAIN GLIOMAS BASED ON MRI I"
 },
+"title:4a2655d6716f1d48": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "WHEN AI GETS IT WRONG: DETECTING, EXPLAINING, AND MITIGATING FAILURE PATTERNS IN INTELLIGENT COMPUTING SYSTEMS"
+},
 "title:4a310eeb6bac659a": {
 "first_seen": "2026-12-01",
 "source": "zenodo",
@@ -21543,6 +22123,11 @@
 "first_seen": "2026-11-30",
 "source": "huggingface",
 "title": "mradermacher/Qwen-2.5-Instruct-Verilog-Reasoning-7B-GGUF"
+},
+"title:4b0bf4c39511444b": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Research data and code: Endogenous Memory Supply for DNN Accelerators on Shared-Memory FPGA SoCs"
 },
 "title:4b0ca9f0694fd177": {
 "first_seen": "2026-12-27",
@@ -22169,6 +22754,11 @@
 "source": "openalex",
 "title": "s1: Simple test-time scaling"
 },
+"title:55cfd5af3b16f001": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Green cloud workload placement in refugee-hosting districts in Oman: Challenges and Opportunities"
+},
 "title:55f581e3ac9bec1c": {
 "first_seen": "2026-12-23",
 "source": "zenodo",
@@ -22339,6 +22929,11 @@
 "source": "zenodo",
 "title": "Supplementary Research Materials for Feature Extraction and Partial Fine-Tuning for RealWaste Image Classification: A Th"
 },
+"title:589b53d37d26fb76": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Satellite sampling and forest carbon uptake anomalies at 54 flux towers, 2019–2024"
+},
 "title:58a346a0d752a281": {
 "first_seen": "2026-12-26",
 "source": "zenodo",
@@ -22408,6 +23003,11 @@
 "first_seen": "2026-12-26",
 "source": "zenodo",
 "title": "Replication data and code for article Counting artificial intelligence: how operationalisation choices reshape national "
+},
+"title:5a3293f207199459": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "TAVARDT-Australia/geo-search-readiness-au"
 },
 "title:5a3f4f71a0537099": {
 "first_seen": "2026-12-14",
@@ -23029,6 +23629,11 @@
 "source": "zenodo",
 "title": "Physics-Informed Ordinal AI in the Wild: Pre-Registered Multi-Domain Observational Double-Dissociation and Homeostatic R"
 },
+"title:6325e722d0e27515": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "QuadFDB: Real Flight Data for Quadrotor Motor Fault Diagnosis"
+},
 "title:632ac5e87187a7f3": {
 "first_seen": "2026-11-30",
 "source": "feed",
@@ -23103,6 +23708,11 @@
 "first_seen": "2026-12-16",
 "source": "zenodo",
 "title": "Code and Results for \"Endogenous Parameter Control in Accuracy-Based Classifier Systems across Discrete and Continuous D"
+},
+"title:6460eaac136057fb": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Liane-Wang/GraphR-2: GraphR² v1.0.0"
 },
 "title:64669dd0d7cd6d1b": {
 "first_seen": "2026-11-30",
@@ -23263,6 +23873,11 @@
 "first_seen": "2026-12-25",
 "source": "feed",
 "title": "MIT at COP31: Progress beyond the negotiating table"
+},
+"title:66f272f40a21a15c": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "AN EXPLAINABLE HYBRID ARTIFICIAL INTELLIGENCE FRAMEWORK FOR INTELLIGENT DATA RECONCILIATION AND ANOMALY DIAGNOSIS IN LEG"
 },
 "title:66f642af054846cc": {
 "first_seen": "2026-12-13",
@@ -23429,6 +24044,11 @@
 "source": "arxiv",
 "title": "CryptRISC: A Secure RISC-V Processor for High-Performance Cryptography with Power Side-Channel Protection"
 },
+"title:6967e63b0b0e3882": {
+"first_seen": "2026-12-29",
+"source": "arxiv",
+"title": "Reusing Trainable States, Not Just Solutions: Policy-Archive Search at Test Time for Automated Discovery"
+},
 "title:6986ca1201f8791c": {
 "first_seen": "2026-12-01",
 "source": "zenodo",
@@ -23558,6 +24178,11 @@
 "first_seen": "2026-12-11",
 "source": "zenodo",
 "title": "Culturally Rooted Communication and Human Centric Learning Governance in Indonesian Villages: Evidence from Sumenep and "
+},
+"title:6b76c848ae712211": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Steering-Aware Covariance Gating for Adaptive Beamforming via Spatial-Sign Eigenvector Uncertainty"
 },
 "title:6b7e99d06fa4e098": {
 "first_seen": "2026-11-30",
@@ -23729,6 +24354,11 @@
 "source": "zenodo",
 "title": "Vortons Revisited II: Exact Analytical Closures for Lie–Maxwell Dynamics, Compressible Spacetime, Chiral-Helicity Baryog"
 },
+"title:6deebec38a2abbef": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "SpaceWx-Bench: A Multimodal Benchmark for Space Weather Forecasting and Warning under Operational Constraints"
+},
 "title:6e03132d763491fa": {
 "first_seen": "2026-12-01",
 "source": "zenodo",
@@ -23898,6 +24528,11 @@
 "first_seen": "2026-12-21",
 "source": "zenodo",
 "title": "Can Artificial Intelligence Improve Macroeconomic Forecasting with Climate-Related Information? A Leakage-Free Out-of-Sa"
+},
+"title:700c9fa78508d86f": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Gödel's Topological Classification of Rotating Universes Is Incomplete"
 },
 "title:703ebaf8ac653d5a": {
 "first_seen": "2026-12-16",
@@ -24104,6 +24739,11 @@
 "source": "arxiv",
 "title": "MoRE: A Mixture of Reflectors Framework for Large Language Model-Based Sequential Recommendation"
 },
+"title:7285a5b938e25ade": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Multi-Hazard NCEI Storm Event Sets"
+},
 "title:72a9de503632e871": {
 "first_seen": "2026-11-30",
 "source": "openalex",
@@ -24183,6 +24823,11 @@
 "first_seen": "2026-12-03",
 "source": "zenodo",
 "title": "Condensed Moore–Schmidt as an isomorphism on all test objects"
+},
+"title:738e1ede3a1e0854": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Graph Theory and Machine Learning-Based Anomaly Detection in Computer Networks"
 },
 "title:73bcdefd6827af73": {
 "first_seen": "2026-12-19",
@@ -24524,6 +25169,11 @@
 "source": "crossref",
 "title": "A convolutional neural network approach for short-term meteorological disaster warning in power systems using multimodal"
 },
+"title:78f410f17c46cde6": {
+"first_seen": "2026-12-29",
+"source": "arxiv",
+"title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages"
+},
 "title:7910bdc965fea1ee": {
 "first_seen": "2026-12-03",
 "source": "zenodo",
@@ -24598,6 +25248,11 @@
 "first_seen": "2026-12-17",
 "source": "zenodo",
 "title": "ERIES - TLTB dataset: Thunderstorm Loading on Tall Buildings"
+},
+"title:7a6015d1746c89b6": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "TAVARDT-Canada/geo-search-readiness-ca"
 },
 "title:7a78f59744bff6ea": {
 "first_seen": "2026-12-20",
@@ -24894,6 +25549,11 @@
 "source": "zenodo",
 "title": "Human Microbiome Compendium dataset"
 },
+"title:7e4cd387a6caaf6e": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Time and space for testing matrix singularity with analytic registers"
+},
 "title:7e5d95f0e1e433d5": {
 "first_seen": "2026-12-27",
 "source": "zenodo",
@@ -25164,6 +25824,11 @@
 "source": "zenodo",
 "title": "Artificial Intelligence and the Revision of Objectives: Corrective Intervention, Objective Persistence and the Condition"
 },
+"title:82590c0456ed5c74": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Power and Stretched-Exponential Spectra for Algebra Length"
+},
 "title:826ff2948b332584": {
 "first_seen": "2026-12-24",
 "source": "zenodo",
@@ -25329,6 +25994,11 @@
 "source": "github",
 "title": "pavanamthomas/lean4-automation-debugging"
 },
+"title:8466d3e1a5880368": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Data for \"Accuracy and transfer validation of impedance-based lithium-ion battery thermometry: A systematic review\""
+},
 "title:8478f91fc28f603e": {
 "first_seen": "2026-12-17",
 "source": "zenodo",
@@ -25373,6 +26043,11 @@
 "first_seen": "2026-12-27",
 "source": "zenodo",
 "title": "Is There a Need for Alcohol Policy to Mitigate Metal Contamination in Unrecorded Fruit Spirits?"
+},
+"title:84fd44fe684db5b4": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Metriqa – Scientific Image Analysis"
 },
 "title:8503c4e215d1d181": {
 "first_seen": "2026-12-19",
@@ -25973,6 +26648,11 @@
 "first_seen": "2026-11-30",
 "source": "crossref",
 "title": "Synergistic engineering of Mo/Se dual-doped ZnIn2S4 nanoarrays for efficient photoelectrochemical H2O2 generation"
+},
+"title:8dbd82887f930e99": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Improving fairness auditing in classifiers through cooperative structures in Cote d'Ivoire"
 },
 "title:8dbd9c45c91fa327": {
 "first_seen": "2026-12-17",
@@ -26579,6 +27259,11 @@
 "source": "crossref",
 "title": "Optimisation algorithm for fault diagnosis and repair of distribution network based on hybrid intelligence"
 },
+"title:95ba87a1aea3eab3": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Dataset paper \"Conservation status, ecological functioning and greenhouse gas emissions across different lentic ecosyste"
+},
 "title:95c1d63421f07651": {
 "first_seen": "2026-11-30",
 "source": "arxiv",
@@ -26904,6 +27589,11 @@
 "source": "zenodo",
 "title": "prokname: a deterministic, auditable decision-support tool for prokaryotic nomenclature under the ICNP and SeqCode"
 },
+"title:9a90166d50321ab0": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Dataset for Transdimensional Bayesian inversion of 2D Magnetotelluric data with Axial Anisotropy and Static Shift"
+},
 "title:9a9663cb6a589bbb": {
 "first_seen": "2026-12-07",
 "source": "zenodo",
@@ -26953,6 +27643,11 @@
 "first_seen": "2026-11-30",
 "source": "huggingface",
 "title": "bnadimi/PyraNet-Verilog"
+},
+"title:9b28fea37acb083d": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Yellow River Station 557.7 nm All-Sky Imager Dataset for the 26 November 2007 Throat Aurora Event"
 },
 "title:9b49fabf34393ce2": {
 "first_seen": "2026-12-01",
@@ -27053,6 +27748,11 @@
 "first_seen": "2026-12-06",
 "source": "zenodo",
 "title": "Simulated recordings of a wrist-worn multimodal biosensor and trained heart rate networks (digital twin dataset)"
+},
+"title:9cd15fd5074d3898": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Effects of okadaic acid and phytoplankton ingestion on nr1j1, cyp, and abcb1 gene expression in Mytilus galloprovinciali"
 },
 "title:9cdd95604f11cfac": {
 "first_seen": "2026-11-30",
@@ -27469,6 +28169,11 @@
 "source": "zenodo",
 "title": "Dataset: Nerium oleander as an Alternative to Phragmites australis in Mesocosm-Scale Horizontal-Flow Constructed Wetland"
 },
+"title:a2edf11e4d333361": {
+"first_seen": "2026-12-29",
+"source": "crossref",
+"title": "An energy-aware robust sliding mode control strategy for heterogeneous fractional-order tumour-immune dynamics"
+},
 "title:a2f6337f6e906b7a": {
 "first_seen": "2026-11-30",
 "source": "zenodo",
@@ -27783,6 +28488,11 @@
 "first_seen": "2026-12-01",
 "source": "zenodo",
 "title": "MicroSim: A Web-Based Tool for Pore-Scale Flow Simulations in Microfluidic Systems"
+},
+"title:a6a97bb19e5aad36": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Collaborative Curriculum Development: An Ontological Approach"
 },
 "title:a6b64e22b393dedb": {
 "first_seen": "2026-11-30",
@@ -28119,6 +28829,11 @@
 "source": "zenodo",
 "title": "RGFIles from congeneric compounds from ChEMBL37"
 },
+"title:ac8976c955d27b53": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "MatterAtlas Flow: Constricted-Channel Diffusion and Two-Scale Membrane Benchmark"
+},
 "title:aca11bf1a4eaba41": {
 "first_seen": "2026-11-30",
 "source": "arxiv",
@@ -28259,6 +28974,11 @@
 "source": "github",
 "title": "anjali-codes-05/Recall"
 },
+"title:aee6e9d18244f531": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Evaluation Data for Beyond Task Success: Contract-Grounded Process Auditing for Multi-Step GUI Tasks"
+},
 "title:aef545980c96fa14": {
 "first_seen": "2026-12-14",
 "source": "zenodo",
@@ -28303,6 +29023,11 @@
 "first_seen": "2026-12-05",
 "source": "zenodo",
 "title": "Raw data for \"Stem-seed-guided voxel graph segmentation of individual maize plants in UAV-derived Gaussian splatting poi"
+},
+"title:af6955c545fe1078": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "\"Un jour viendra peut-être\": 27 coded personal notices in Le Journal (Paris), July to December 1901, read from the machi"
 },
 "title:af72972107ac4e2d": {
 "first_seen": "2026-12-06",
@@ -28469,6 +29194,11 @@
 "source": "zenodo",
 "title": "The Dyson threefold way (Sine_1, Sine_2, Sine_4) and gauge quantum chaos for fixed-degree sparse gauge random N-lifts"
 },
+"title:b12fffe28adfbdf8": {
+"first_seen": "2026-12-29",
+"source": "huggingface",
+"title": "Emulated-Inc/function-calling-training-pool"
+},
 "title:b1657b9f8b662e52": {
 "first_seen": "2026-11-30",
 "source": "crossref",
@@ -28514,6 +29244,11 @@
 "source": "zenodo",
 "title": "Local Equilibration of Dyson Brownian Motion at the Spectral Edge"
 },
+"title:b23e21e5b4d9f996": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Misfire and valve clearance faults detection in the combustion engines based on a multi-sensor vibration signal monitori"
+},
 "title:b2445d1ac98c72ab": {
 "first_seen": "2026-12-08",
 "source": "zenodo",
@@ -28553,6 +29288,11 @@
 "first_seen": "2026-12-13",
 "source": "zenodo",
 "title": "Total variation cutoff for activated random walk on balls under a density hypothesis"
+},
+"title:b2a7e1e7071991a4": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Data and code for: Long-term spatial changes in fishing grounds in the Aegean Sea"
 },
 "title:b2e39abb1f2d2edd": {
 "first_seen": "2026-11-30",
@@ -28634,6 +29374,11 @@
 "source": "zenodo",
 "title": "US Legal Marketing Vendor Pricing, AEO/MCP Readiness, 51-State Bar Legality, Bilingual Coverage & Acquisition Economics "
 },
+"title:b404c294e158a4ad": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Correlation bounds for perfect matchings in uniform hypergraphs"
+},
 "title:b4096635f7010b1e": {
 "first_seen": "2026-12-11",
 "source": "github",
@@ -28659,10 +29404,20 @@
 "source": "zenodo",
 "title": "Quantum Waves Spread Like Heat in Weakly Disordered Crystals, with No Time Limit"
 },
+"title:b447848d10999bf9": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Clinical Legal Education and the Syndicated Classroom Model in Nigeria: A Compatibility Analysis"
+},
 "title:b4555e872f1b5581": {
 "first_seen": "2026-12-28",
 "source": "github",
 "title": "satsmith/open-mining-chip-simple"
+},
+"title:b459e37621a94dce": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "CoBRAIN Knowledge Base"
 },
 "title:b46e0b02e143f793": {
 "first_seen": "2026-12-06",
@@ -28913,6 +29668,11 @@
 "first_seen": "2026-12-11",
 "source": "zenodo",
 "title": "Aelyrýxa II - Exact Optimal Frame Cardinality for Smooth Geometric Deep Learning: Sharp n+k and n+k+1 Laws, Spectral Fra"
+},
+"title:b7a1f537023ee1a0": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Tobacco control compliance in fishing communities and Croatia"
 },
 "title:b7b077ea2b8201e1": {
 "first_seen": "2026-12-04",
@@ -29189,6 +29949,11 @@
 "source": "arxiv",
 "title": "From Pragmas to Partners: A Symbiotic Evolution of Agentic High-Level Synthesis"
 },
+"title:bc020048204d4655": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "A Disproof of Euler's Convergence Conditions for Mean Proportionals"
+},
 "title:bc238ff1a1c4f6e0": {
 "first_seen": "2026-12-09",
 "source": "arxiv",
@@ -29273,6 +30038,11 @@
 "first_seen": "2026-11-30",
 "source": "crossref",
 "title": "Modeling and Operation of the Energy Hub Considering Electric Vehicles and Energy Reserve Systems and Demand Side Manage"
+},
+"title:bd867dd1050d1254": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Localized Bond Response in the Three-Dimensional Ising Model"
 },
 "title:bd87a2230ddab81e": {
 "first_seen": "2026-12-05",
@@ -29363,6 +30133,11 @@
 "first_seen": "2026-11-30",
 "source": "github",
 "title": "coleblackman/caravel-SHA256-zenhplp"
+},
+"title:be71eb746d212b5f": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "TAVARDT-USA/geo-search-readiness-usa"
 },
 "title:be8221975f0cd0cb": {
 "first_seen": "2026-12-13",
@@ -29884,6 +30659,11 @@
 "source": "zenodo",
 "title": "Multiple Choice Questions on Higher Cognitive Levels"
 },
+"title:c5d0f20701eb2b0e": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Wait-Induced Relaxation Asymmetry and Outcome-Conditioned Coherent Phase Kicks in Sequential Superconducting Qubit Reuse"
+},
 "title:c5d51bca7dd6d6c2": {
 "first_seen": "2026-12-10",
 "source": "zenodo",
@@ -30038,6 +30818,16 @@
 "first_seen": "2026-11-30",
 "source": "openalex",
 "title": "Generative AI at Work"
+},
+"title:c8bcc92dea02d2e8": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Collective action in neighborhoods for older adults in Tunisia: Evidence and Implications"
+},
+"title:c8e3c799912545e8": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "EnzoMVP/geocita-portfolio"
 },
 "title:c8e403452e109cd1": {
 "first_seen": "2026-11-30",
@@ -30384,6 +31174,11 @@
 "source": "github",
 "title": "iot-book/Awesome-NPU-Inference-Survey"
 },
+"title:cd90e4ce20f447e5": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Exact verification of LLM-generated changes to BPMN and DMN models using edit contracts (data, programs and results, v1."
+},
 "title:cd981e4cbde6cdd2": {
 "first_seen": "2026-12-25",
 "source": "zenodo",
@@ -30649,6 +31444,11 @@
 "source": "crossref",
 "title": "COVID-19 and FinTech market efficiency: a test of adaptive market hypothesis"
 },
+"title:d12dd07c7b931c60": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Benchmark of cgload, three other GFF3 loaders, the cgload portal and BLAST on 30 RefSeq genomes: results."
+},
 "title:d140b8fd59a5690b": {
 "first_seen": "2026-12-03",
 "source": "crossref",
@@ -30738,6 +31538,11 @@
 "first_seen": "2026-12-14",
 "source": "github",
 "title": "xiaciyiding24/geo-content-publisher"
+},
+"title:d24e45576ce68ab7": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Input Datasets for Nonlinear Finite Element Modelling of Magnetic Components: Material Characteristics, Geometries and M"
 },
 "title:d25122a2e65bf2ce": {
 "first_seen": "2026-12-07",
@@ -30958,6 +31763,11 @@
 "first_seen": "2026-12-01",
 "source": "github",
 "title": "fblissjr/heylookitsanllm"
+},
+"title:d5c9ef583d0367e0": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "tianchuan2017/nomad-tech"
 },
 "title:d5d325eacb51755a": {
 "first_seen": "2026-11-30",
@@ -31314,6 +32124,11 @@
 "source": "zenodo",
 "title": "LiDAR-based canopy bulk density mapping: disentangling fuel-mass prediction, vertical reconstruction and geographical tr"
 },
+"title:db124074ee3e01e7": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Vaccination delivery through municipal services in Netherlands: Analysis and Recommendations"
+},
 "title:db1557024e296ee1": {
 "first_seen": "2026-11-30",
 "source": "crossref",
@@ -31414,6 +32229,11 @@
 "source": "zenodo",
 "title": "Pose logs and scene descriptors: Stability of Localization and Tracking on Meta Quest Devices outdoors"
 },
+"title:dc88cbbf5cfd23cd": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "leonickson1/localLLM"
+},
 "title:dc99c511eb283ad1": {
 "first_seen": "2026-12-19",
 "source": "github",
@@ -31463,6 +32283,11 @@
 "first_seen": "2026-12-27",
 "source": "zenodo",
 "title": "Potential Antagonistic Effects of Acrylamide Mitigation during Coffee Roasting on Furfuryl Alcohol, Furan and 5-Hydroxym"
+},
+"title:dd332f5bd110899e": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Open benchmark for grouped validation of hybrid physics and machine-learning models (partitions, refitted laws and out-o"
 },
 "title:dd6e2a134cc51e18": {
 "first_seen": "2026-12-10",
@@ -31824,6 +32649,11 @@
 "source": "zenodo",
 "title": "Linked collectors and determiners for: Herbarium – Prelinnean Collection (CJBG-G-PREL) of Conservatoire et Jardin botani"
 },
+"title:e145ce0dab1be577": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Lineage and Release Timing in Correlated Errors of Open-Weight Language Models: A Pair-Level Study (code and results)"
+},
 "title:e14e48d860b1a2b8": {
 "first_seen": "2026-12-23",
 "source": "zenodo",
@@ -32174,6 +33004,11 @@
 "source": "zenodo",
 "title": "Erdős Problem #282: Consecutive Reduced-Numerator Pair Returns Obey a Modulo-8 Length Formula: Erdős Problem #282: A Mod"
 },
+"title:e63fdfd862d27bbb": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "A Universal Explicit Constant Strictly Below One in the One-Dimensional Wasserstein-1 Mean Central Limit Theorem"
+},
 "title:e65aa5259d4275a7": {
 "first_seen": "2026-12-25",
 "source": "zenodo",
@@ -32228,6 +33063,11 @@
 "first_seen": "2026-12-24",
 "source": "zenodo",
 "title": "UNS Call Centre Conversation Dataset"
+},
+"title:e72394c6ba7567ff": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Exact Smooth Switch Reduction and Interval Certification of Continuous-Fee Dual Potentials for Two-Channel Critical Quan"
 },
 "title:e7282cd7d6527fa2": {
 "first_seen": "2026-12-22",
@@ -32323,6 +33163,11 @@
 "first_seen": "2026-12-06",
 "source": "zenodo",
 "title": "A Learned Warm Start for Phase-Fixed Weighted Gerchberg-Saxton Does Not Beat an Early Phase Freeze: A Measured Negative "
+},
+"title:e8590bf3b95395d6": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Torus-Quotient Dual-Rail Bivariate Bicycle Quantum Memories Under Persistent-Vacuum Erasure Physics"
 },
 "title:e85bdb0a61a72b4f": {
 "first_seen": "2026-12-07",
@@ -32929,6 +33774,11 @@
 "source": "zenodo",
 "title": "Linked collectors and determiners for: University of Tennessee, Chattanooga Herbarium."
 },
+"title:f241d6e48f26f770": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Dataset from PTEN Alterations Signal Poorer Survival Across Second-Line Therapies in Recurrent IDH-Wildtype Glioblastoma"
+},
 "title:f253b20f40305f49": {
 "first_seen": "2026-12-25",
 "source": "zenodo",
@@ -33089,6 +33939,11 @@
 "source": "zenodo",
 "title": "Finiteness of integer shifts taking five factorials to squares"
 },
+"title:f4926646af091d75": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Reproducibility Data and Code for Calibration Identifiability and Uncertainty Bounds for Silicon and Silicon Carbide Det"
+},
 "title:f4a5452890eb055c": {
 "first_seen": "2026-11-30",
 "source": "github",
@@ -33103,6 +33958,11 @@
 "first_seen": "2026-12-14",
 "source": "huggingface",
 "title": "jamesarslan/Qwen4-35B-A3B-Pi-Agent-LoRA"
+},
+"title:f4cda69c948a6994": {
+"first_seen": "2026-12-29",
+"source": "arxiv",
+"title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a "
 },
 "title:f4cdd86cf76d9a50": {
 "first_seen": "2026-12-07",
@@ -33263,6 +34123,11 @@
 "first_seen": "2026-12-18",
 "source": "zenodo",
 "title": "Dual Academic Cycles and Lifelong Intellectual Reciprocity in Higher Education: Research Data, Documentary Evidence and "
+},
+"title:f6db1970db20817b": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Weekly Productivity Data of an Industrial Construction Project"
 },
 "title:f6dcda4d96bb96b5": {
 "first_seen": "2026-12-19",
@@ -33833,6 +34698,11 @@
 "first_seen": "2026-11-30",
 "source": "crossref",
 "title": "Spongiatia-inspired pore engineering strategy for phase change material encapsulation and all-day freshwater-electricity"
+},
+"title:ff201d3b96b2b58a": {
+"first_seen": "2026-12-29",
+"source": "github",
+"title": "TAVARDT-UK/geo-search-readiness-uk"
 },
 "title:ff26fee86c8eaa3e": {
 "first_seen": "2026-12-13",
@@ -35284,6 +36154,11 @@
 "source": "huggingface",
 "title": "emilgoh/verilog-dataset-v3"
 },
+"url:https://huggingface.co/datasets/emulated-inc/function-calling-training-pool": {
+"first_seen": "2026-12-29",
+"source": "huggingface",
+"title": "Emulated-Inc/function-calling-training-pool"
+},
 "url:https://huggingface.co/datasets/evader1981/ice40up5k-rlvr-verilog-sample": {
 "first_seen": "2026-12-14",
 "source": "huggingface",
@@ -35788,6 +36663,11 @@
 "first_seen": "2026-11-30",
 "source": "huggingface",
 "title": "mradermacher/lean-standard-prover-qwen3-8b-reasoning-grpo-GGUF"
+},
+"url:https://huggingface.co/mradermacher/lean-world-model-qwen3-8b-reasoning-grpo-gguf": {
+"first_seen": "2026-12-29",
+"source": "huggingface",
+"title": "mradermacher/lean-world-model-qwen3-8b-reasoning-grpo-GGUF"
 },
 "url:https://huggingface.co/mradermacher/lean_prover_v1-gguf": {
 "first_seen": "2026-11-30",
@@ -44384,6 +45264,11 @@
 "source": "zenodo",
 "title": "Data and code for: Machine Learning Prediction of Satellite-Derived Shoreline Change From Waves: A Benchmark Against Per"
 },
+"url:https://zenodo.org/records/25528309": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "CoBRAIN Knowledge Base"
+},
 "url:https://zenodo.org/records/25529614": {
 "first_seen": "2026-12-23",
 "source": "zenodo",
@@ -44483,6 +45368,11 @@
 "first_seen": "2026-12-24",
 "source": "zenodo",
 "title": "Autonomous Experimentation and Flow-Control Design by Large Language Model Agents - Reproducibility Package"
+},
+"url:https://zenodo.org/records/25558056": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Research data and code: Endogenous Memory Supply for DNN Accelerators on Shared-Memory FPGA SoCs"
 },
 "url:https://zenodo.org/records/25558533": {
 "first_seen": "2026-12-23",
@@ -46398,5 +47288,330 @@
 "first_seen": "2026-12-28",
 "source": "zenodo",
 "title": "phaseless-inverse-medium-lean: Lean 4 formalization of \"Optimal logarithmic stability and finite measurements in phasele"
+},
+"url:https://zenodo.org/records/25719706": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "QuadFDB: Real Flight Data for Quadrotor Motor Fault Diagnosis"
+},
+"url:https://zenodo.org/records/25733251": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Misfire and valve clearance faults detection in the combustion engines based on a multi-sensor vibration signal monitori"
+},
+"url:https://zenodo.org/records/25737290": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Improved One-Sided Berry–Esseen Bounds for Self-Normalized Sums and Student's t via Certified Ball Arithmetic"
+},
+"url:https://zenodo.org/records/25737397": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Steering-Aware Covariance Gating for Adaptive Beamforming via Spatial-Sign Eigenvector Uncertainty"
+},
+"url:https://zenodo.org/records/25737481": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Certified Complex-Eigenvalue Enclosures and Exact Operator-Norm Closure for Graded Thermoelastic Beams"
+},
+"url:https://zenodo.org/records/25744019": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "AN EXPLAINABLE HYBRID ARTIFICIAL INTELLIGENCE FRAMEWORK FOR INTELLIGENT DATA RECONCILIATION AND ANOMALY DIAGNOSIS IN LEG"
+},
+"url:https://zenodo.org/records/25744709": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "SpaceWx-Bench: A Multimodal Benchmark for Space Weather Forecasting and Warning under Operational Constraints"
+},
+"url:https://zenodo.org/records/25745483": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Weekly Productivity Data of an Industrial Construction Project"
+},
+"url:https://zenodo.org/records/25745644": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Dataset from PTEN Alterations Signal Poorer Survival Across Second-Line Therapies in Recurrent IDH-Wildtype Glioblastoma"
+},
+"url:https://zenodo.org/records/25747579": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "PISG-Proxy v10: Reproducibility Package for \"Process-Informed Supervisory Safety Gating for Dissolved-Oxygen Setpoint Ov"
+},
+"url:https://zenodo.org/records/25747594": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Lineage and Release Timing in Correlated Errors of Open-Weight Language Models: A Pair-Level Study (code and results)"
+},
+"url:https://zenodo.org/records/25747749": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Clinical Legal Education and the Syndicated Classroom Model in Nigeria: A Compatibility Analysis"
+},
+"url:https://zenodo.org/records/25748002": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "MatterAtlas Flow: Constricted-Channel Diffusion and Two-Scale Membrane Benchmark"
+},
+"url:https://zenodo.org/records/25748500": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Dataset for Transdimensional Bayesian inversion of 2D Magnetotelluric data with Axial Anisotropy and Static Shift"
+},
+"url:https://zenodo.org/records/25748724": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Lectures historiennes et critique computationnelle : argumentation et administration de la preuve"
+},
+"url:https://zenodo.org/records/25749209": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "gptme"
+},
+"url:https://zenodo.org/records/25749667": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Evaluation Data for Beyond Task Success: Contract-Grounded Process Auditing for Multi-Step GUI Tasks"
+},
+"url:https://zenodo.org/records/25749844": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Multi-Hazard NCEI Storm Event Sets"
+},
+"url:https://zenodo.org/records/25750989": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Open benchmark for grouped validation of hybrid physics and machine-learning models (partitions, refitted laws and out-o"
+},
+"url:https://zenodo.org/records/25751011": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Satellite sampling and forest carbon uptake anomalies at 54 flux towers, 2019–2024"
+},
+"url:https://zenodo.org/records/25751226": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Graph Theory and Machine Learning-Based Anomaly Detection in Computer Networks"
+},
+"url:https://zenodo.org/records/25751276": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Reproducibility Data and Code for Calibration Identifiability and Uncertainty Bounds for Silicon and Silicon Carbide Det"
+},
+"url:https://zenodo.org/records/25751346": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Mathematical Optimization Techniques for Congestion Control in Computer Networks"
+},
+"url:https://zenodo.org/records/25751441": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Example data for multiomeR: 12 human heart samples from ENCODE, 2,000 nuclei each"
+},
+"url:https://zenodo.org/records/25751469": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "MolParetoBO: code, data and results for \"Pareto-Guided Active Learning for Drug Delivery Design\""
+},
+"url:https://zenodo.org/records/25751532": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Data-to-Knowledge Package for the AquaINFRA Marine Modeling System Workflows (Catalan Coast, Malta, and Land-Sea Connect"
+},
+"url:https://zenodo.org/records/25751536": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Exact verification of LLM-generated changes to BPMN and DMN models using edit contracts (data, programs and results, v1."
+},
+"url:https://zenodo.org/records/25751970": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Input Datasets for Nonlinear Finite Element Modelling of Magnetic Components: Material Characteristics, Geometries and M"
+},
+"url:https://zenodo.org/records/25752009": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Liane-Wang/GraphR-2: GraphR² v1.0.0"
+},
+"url:https://zenodo.org/records/25752117": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Determination of Spring Constant Using Static and Dynamic Methods – Group 3-E"
+},
+"url:https://zenodo.org/records/25752158": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Vertical clearances extracted from the SCAT dataset (Sweden, 2016-2017)"
+},
+"url:https://zenodo.org/records/25752261": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Collaborative Curriculum Development: An Ontological Approach"
+},
+"url:https://zenodo.org/records/25752317": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Patient-level coverage, escape risk and masking-aware safety of known colorectal cancer CAR T-cell antigens: code and de"
+},
+"url:https://zenodo.org/records/25752333": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Gödel's Topological Classification of Rotating Universes Is Incomplete"
+},
+"url:https://zenodo.org/records/25752493": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Data and analysis code for \"When Can Formal Authentication Evidence Be Reused? A Critical Survey for Networked Systems\""
+},
+"url:https://zenodo.org/records/25752540": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Data and code for: Long-term spatial changes in fishing grounds in the Aegean Sea"
+},
+"url:https://zenodo.org/records/25752579": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Integrating National Education Policy Frameworks and Neurocognitive Models to Enhance Graduate Employability in Indian H"
+},
+"url:https://zenodo.org/records/25752671": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Exact Smooth Switch Reduction and Interval Certification of Continuous-Fee Dual Potentials for Two-Channel Critical Quan"
+},
+"url:https://zenodo.org/records/25752997": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Source data and code for: flavonoids and related phenolics in the cultivated Saccharum complex (Poaceae)"
+},
+"url:https://zenodo.org/records/25753014": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Coding matrix and codebook for: SocioEconomic Challenges of Imported Artificial Intelligence in Defense and Aviation, 20"
+},
+"url:https://zenodo.org/records/25753040": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Code and aggregated results for \"Predicted risk complements schools' past results in targeting support for low mathemati"
+},
+"url:https://zenodo.org/records/25753131": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "\"Un jour viendra peut-être\": 27 coded personal notices in Le Journal (Paris), July to December 1901, read from the machi"
+},
+"url:https://zenodo.org/records/25753174": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Torus-Quotient Dual-Rail Bivariate Bicycle Quantum Memories Under Persistent-Vacuum Erasure Physics"
+},
+"url:https://zenodo.org/records/25753416": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Yellow River Station 557.7 nm All-Sky Imager Dataset for the 26 November 2007 Throat Aurora Event"
+},
+"url:https://zenodo.org/records/25753444": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Benchmark of cgload, three other GFF3 loaders, the cgload portal and BLAST on 30 RefSeq genomes: results."
+},
+"url:https://zenodo.org/records/25753521": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "A Disproof of Euler's Convergence Conditions for Mean Proportionals"
+},
+"url:https://zenodo.org/records/25753570": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "A Universal Explicit Constant Strictly Below One in the One-Dimensional Wasserstein-1 Mean Central Limit Theorem"
+},
+"url:https://zenodo.org/records/25753583": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Dataset paper \"Conservation status, ecological functioning and greenhouse gas emissions across different lentic ecosyste"
+},
+"url:https://zenodo.org/records/25753760": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "WHEN AI GETS IT WRONG: DETECTING, EXPLAINING, AND MITIGATING FAILURE PATTERNS IN INTELLIGENT COMPUTING SYSTEMS"
+},
+"url:https://zenodo.org/records/25753773": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Correlation bounds for perfect matchings in uniform hypergraphs"
+},
+"url:https://zenodo.org/records/25753814": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Improving fairness auditing in classifiers through cooperative structures in Cote d'Ivoire"
+},
+"url:https://zenodo.org/records/25753875": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Localized Bond Response in the Three-Dimensional Ising Model"
+},
+"url:https://zenodo.org/records/25753881": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Metriqa – Scientific Image Analysis"
+},
+"url:https://zenodo.org/records/25753891": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Simulation Data for How Many Amplitude Readings Certify an Input-Resistor Change in an Inverting Amplifier?"
+},
+"url:https://zenodo.org/records/25753914": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Can LLMs Jump Together? Collective Abduction and the Rediscovery of the Equivalence Principle"
+},
+"url:https://zenodo.org/records/25753920": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Migration Governance, Gender and the Identification of Trafficked Women: Evidence From Greece"
+},
+"url:https://zenodo.org/records/25753932": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Effects of okadaic acid and phytoplankton ingestion on nr1j1, cyp, and abcb1 gene expression in Mytilus galloprovinciali"
+},
+"url:https://zenodo.org/records/25753939": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Vaccination delivery through municipal services in Netherlands: Analysis and Recommendations"
+},
+"url:https://zenodo.org/records/25753972": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Tobacco control compliance in fishing communities and Croatia"
+},
+"url:https://zenodo.org/records/25753979": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Wait-Induced Relaxation Asymmetry and Outcome-Conditioned Coherent Phase Kicks in Sequential Superconducting Qubit Reuse"
+},
+"url:https://zenodo.org/records/25754009": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Time and space for testing matrix singularity with analytic registers"
+},
+"url:https://zenodo.org/records/25754039": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Collective action in neighborhoods for older adults in Tunisia: Evidence and Implications"
+},
+"url:https://zenodo.org/records/25754085": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Data for \"Accuracy and transfer validation of impedance-based lithium-ion battery thermometry: A systematic review\""
+},
+"url:https://zenodo.org/records/25754259": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Green cloud workload placement in refugee-hosting districts in Oman: Challenges and Opportunities"
+},
+"url:https://zenodo.org/records/25754371": {
+"first_seen": "2026-12-29",
+"source": "zenodo",
+"title": "Power and Stretched-Exponential Spectra for Algebra Length"
 }
 }

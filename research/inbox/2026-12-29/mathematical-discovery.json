@@ -1,0 +1,426 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Universal Explicit Constant Strictly Below One in the One-Dimensional Wasserstein-1 Mean Central Limit Theorem",
+  "url": "https://zenodo.org/records/25753570",
+  "published": "2026-12-29",
+  "authors": [
+   "Shu, Chaoxi",
+   "Yang, Zong",
+   "Cai, Xintian",
+   "Peng, Qing"
+  ],
+  "summary": "Consider a normalized sum W of independent centered random variables with finite third moments and Lyapunov ratio ℓ₃. In the one-dimensional Wasserstein-1 metric W₁(W,Z), the sharpest previously established universal non-asymptotic constant in W₁(W,Z) ≤ c₁ℓ₃ is c₁ = 1, proved independently by Goldstein and Tyurin. We break this barrier strictly below unity for all sample sizes and all ℓ₃ &gt; 0. Specifically, we prove c₁ ≤ 0.961 for identically distributed summands (certified ≤ 0.960842) and c₁ ≤ 0.980 for general independent summands (certified ≤ 0.979023), along with a uniform small-ℓ₃ upper bound of 0.681 (certified ≤ 0.680221) and a single-variable bound of 0.683 (certified ≤ 0.682218). Our proof combines a Bohr–Favard Fourier smoothing bound requiring no fourth moment with a layer-cake Stein overlap estimate constrained by total variation. All analytical steps are self-contained apart from Goldstein's single-summand zero-bias inequality and classical tools; finite-domain inequalities are certified via 60-digit outward-rounded ball arithmetic (python-flint), accompanied by a Lean 4.15.0 algebraic verification module and a clean reproducibility archive. Version 2 updates the man",
+  "doi": "10.5281/zenodo.25753570",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Reusing Trainable States, Not Just Solutions: Policy-Archive Search at Test Time for Automated Discovery",
+  "url": "https://arxiv.org/abs/2612.44312v1",
+  "published": "2026-12-28",
+  "authors": [
+   "Haijian Lu",
+   "Yuanhao Zeng",
+   "Kai Wu",
+   "Wei Wang",
+   "Jing Liu"
+  ],
+  "summary": "Test-time discovery can accumulate two coupled histories: the solutions found during search and the trainable policies produced by successive test-time updates. Test-time search with frozen language models reuses discovered solutions, while test-time training additionally updates the model using verifier feedback on newly generated candidates. Yet such methods typically continue training from the most recently updated policy; earlier policies are never again eligible for an update. Solution reuse preserves sampled outcomes, but not the earlier proposal distributions that produced them. Moreover, a policy's proposal behavior depends on the evolving context provided by previously discovered solutions---the Solution Archive. A later Solution Archive can therefore elicit different behavior from a frozen historical policy. Empirically, re-evaluating policies saved at different training stages under the same later Solution Archive reorders their relative performance---earlier states can even outperform the latest one. The starting point of each update is therefore a search decision, not a fixed sequence. We introduce PAST (Policy-Archive Search at Test Time), which extends reuse from sol",
+  "doi": null,
+  "arxiv_id": "2612.44312v1",
+  "query": "abs:\"mathematical discovery\" AND abs:\"language model\"",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Localized Bond Response in the Three-Dimensional Ising Model",
+  "url": "https://zenodo.org/records/25753875",
+  "published": "2026-12-29",
+  "authors": [
+   "Xu, Shuyang"
+  ],
+  "summary": "We give a lower bound on the response of a prescribed spin pair to the couplings of a single axial direction in a prescribed distant cube. The two spin locations may be at very different distances from the cube. The bound uses two-point powers strictly between one and three halves, and applies both at criticality and on the high-temperature side up to the susceptibility length. It gives an inverse-volume lower bound for a single bond against two separated block spins, including an annular square, and a local lower bound on the susceptibility response. We also obtain a lower bound on the two-point loss at every distance and upper powers strictly below one for the length and two for the susceptibility along a cooling ray. The proof confines one connection to a narrow tube and forces the current cut into the chosen cube. Version 2 corrects the prefactor in the displayed definition of q to one half, restoring the parameter region of Theorem 1.1 of DOI 10.5281/zenodo.25723013. The two-point hypotheses and proofs are unchanged. AI systems were used extensively in the mathematical exploration, drafting and internal checking of this preprint.",
+  "doi": "10.5281/zenodo.25753875",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Improved One-Sided Berry–Esseen Bounds for Self-Normalized Sums and Student's t via Certified Ball Arithmetic",
+  "url": "https://zenodo.org/records/25737290",
+  "published": "2026-12-29",
+  "authors": [
+   "Shu, Chaoxi",
+   "Cai, Xintian",
+   "Peng, Qing"
+  ],
+  "summary": "For self-normalized sums Tₙ of independent centered random variables with finite third absolute moments, we bound P(Tₙ ≤ x) − Φ(x) and its lower-tail mirror for x ≥ 0. The constants multiplying the third-order Lyapunov ratio are 3.10 for identically distributed summands and 3.75 in the general independent case. These one-sided bounds do not control upper-tail Type-I error at positive thresholds. The corresponding constants for Student's t against the standard normal distribution are 3.126967 and 3.772109. The proof uses the external uniform bounds stated in the paper and the non-uniform constants 7.98 and 11.2 from https://doi.org/10.5281/zenodo.25647298. The archive contains the certificate trees, a ball-arithmetic verifier, plotting data and scripts, and Lean proofs of selected algebraic steps. The preprint, supplement, data and certificates are licensed under CC BY 4.0. The code and Lean modules are licensed under the MIT License.",
+  "doi": "10.5281/zenodo.25737290",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 2,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Tobacco control compliance in fishing communities and Croatia",
+  "url": "https://zenodo.org/records/25753972",
+  "published": "2008-12-01",
+  "authors": [
+   "Abiodun, Meera",
+   "Nelson, Elif",
+   "Clark, Dalia"
+  ],
+  "summary": "For practitioners and decision-makers in Croatia, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible as far as tobacco control compliance in fishing communities in Croatia is concerned. The study treats tobacco control compliance in fishing communities as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. For researchers, the study offers a reproducible account of how tobacco control compliance in fishing communities can be investigated in a setting where data are partial and context is consequential. Overall, the study provides a large, context-sensitive account of tobacco control compliance in fishing communities that can inform future research, policy refinement, and professional practice in comparable settings. The research design uses comparative case study, chosen because it permits a structured reading of evidence under the conditions that characterize Croatia in Croatia in relation to tobacco control compliance in fishing communities. The results also indicate that small operational adjust",
+  "doi": "10.83842/nyapbv82",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Improving fairness auditing in classifiers through cooperative structures in Cote d'Ivoire",
+  "url": "https://zenodo.org/records/25753814",
+  "published": "2008-12-01",
+  "authors": [
+   "Schulz, Ines",
+   "Muller, Anya",
+   "Xu, Samir"
+  ],
+  "summary": "By comparing observed patterns with documented expectations, the study identifies where progress is plausible in the short term and where deeper structural change would be required in Cote d'Ivoire in relation to fairness auditing in classifiers through cooperative structures. The evidence base combines policy documents spanning 2001-2006 with around 52 documents, allowing the analysis to connect documented patterns with interpretive judgement where fairness auditing in classifiers through cooperative structures is concerned in Cote d'Ivoire. The results also indicate that small operational adjustments can matter substantially when they target clearly identified bottlenecks and when responsibilities are unambiguous for fairness auditing in classifiers through cooperative structures in Cote d'Ivoire. The study treats fairness auditing in classifiers through cooperative structures as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (C",
+  "doi": "10.83842/9hhwv329",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Migration Governance, Gender and the Identification of Trafficked Women: Evidence From Greece",
+  "url": "https://zenodo.org/records/25753920",
+  "published": "2026-11-18",
+  "authors": [
+   "Cimino, Francesca"
+  ],
+  "summary": "The early identification of trafficking victims is widely recognised as a key component of protection policies, yet little is known about how identification procedures operate in contexts shaped by restrictive migration governance. This article analyses the identification of women victims of trafficking in Greece between 2015 and 2019 through a gender‐sensitive and intersectional lens. Drawing on seventeen interviews with policy implementers and policy experts, together with field observations, it examines whether identification procedures reflected a victim‐centred approach and how EU and national migration policies shaped frontline practices. Findings show that identification often occurred within overcrowded and unsafe settings where the interaction between gender, nationality, migration status, socio‐economic resources and migration trajectories was insufficiently considered. Procedures relied heavily on victims' self‐reporting, while the hotspot framework, geographical restrictions and fragmented responsibilities hindered proactive detection. The article argues that these dynamics revealed a tension between formal commitments to early identification and the operational priorit",
+  "doi": "10.5281/zenodo.25753920",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "other-nc"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "MOSAIC: Memory-Organized Search with Anti-Imitation Crossover for Training-Free Microarchitecture Optimization",
+  "url": "https://arxiv.org/abs/2611.31733v2",
+  "published": "2026-11-24",
+  "authors": [
+   "Kaushal Mhapsekar",
+   "Bita Aslrousta",
+   "Paula Contreras",
+   "Azam Ghanbari",
+   "Samira Mirbagher Ajorpaz"
+  ],
+  "summary": "Large language models can generate cache replacement policies that raise hit rates without accelerating execution. MOSAIC studies how memory, parent selection and novelty assessment guide a frozen language model. V0 combines summary memory with crossover. On omnetpp, all five V1 variants surpassed least recently used (LRU) replacement in mean peak total last-level cache (LLC) hit rate during trace replay, with most extra hits from writebacks. Adding a lease improved peak hit rate by 0.473% for MOSAIC-Archive and 0.462% for MOSAIC-Split. Only the lease variants improved mean instructions per cycle (IPC) over LRU in the first ChampSim window, by 0.216% and 0.255%. Across five hardware tasks, exploring more mechanism families improved cache replacement transfer but increased branch prediction errors on every held-out workload. MOSAIC V2 screens ideas before writing code. Across three 25-iteration searches per method, mean model-assessed overlap with the nearest published eviction rule was 0.399, or 53.44% lower than AlphaEvolve-style search, 54.61% lower than Graph of Thoughts (GoT), and 52.95% lower than FunSearch-style Top-k. The same model family generated and judged policies, so n",
+  "doi": null,
+  "arxiv_id": "2611.31733v2",
+  "query": "abs:\"FunSearch\" OR abs:\"AlphaEvolve\"",
+  "projects": {
+   "mathematical-discovery": 2,
+   "virtual-chip": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Torus-Quotient Dual-Rail Bivariate Bicycle Quantum Memories Under Persistent-Vacuum Erasure Physics",
+  "url": "https://zenodo.org/records/25753174",
+  "published": "2026-12-28",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Unvirtualized Gross [[144,12,12]] bivariate bicycle (BB) quantum low-density parity-check codes require 288 active physical qubits with degree-6 Tanner-graph connectivity (864 Tanner-graph couplers, including 288 long-range non-planar), motivating 2.5D multimode bosonic virtualization with erasure-biased dual-rail cavity qubits. We analyze a y -fiber torus-quotient folding architecture combining a cyclic Z -check port shift (&minus;3 mod &ell;), sequential check-port reuse across waves, and a separated-block CNOT schedule ( A 1 , A 2 , A 3 , B 3 , B 2 , B 1 ). Main results: Machine-checked Lean 4.16.0 proofs: Formal verification ( lean/QuotientVirtualMemoryTheorems.lean , zero sorry ) establishes parametric cyclic x -offset alignment for &ell; &ge; 4 and exact maximal-folding ( f y = 1) inter-port coupler counts: 48 degree-4 vs. 84 degree-7 unshifted on Gross (1.75&times; reduction; 18&times; vs. 864 unvirtualized) and 24 degree-4 vs. 36 degree-6 on BB-72 (1.50&times;), while compiled schedules yield 144 vs. 192 (1.33&times;) at P = 48 and 288 vs. 324 (1.125&times;, 11.1% reduction) at P = 72 (excluding 288 local memory-to-port beamsplitters; total physical bosonic data + check mod",
+  "doi": "10.5281/zenodo.25753174",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Power and Stretched-Exponential Spectra for Algebra Length",
+  "url": "https://zenodo.org/records/25754371",
+  "published": "2026-12-29",
+  "authors": [
+   "Li, Yangcheng"
+  ],
+  "summary": "For a finite list of multilinear identities with integer coefficients, let $\\Lambda(N)$ be the maximum length needed to span a model of dimension at most $N$ by words in a generating subspace. We ask which growth laws can be obtained by varying the list. Over a fixed finite field, the power $N^q$ with $q&gt;1$ occurs up to constant factors if and only if another list realizes $\\log_2\\Lambda(N)\\asymp N^{1-1/q}$. The same criterion applies to $N^q(\\log N)^r$ for any polynomial-time computable $r$. It requires bounded additive error in approximating $(1-1/q)m$ by the largest normalized output of a nondeterministic machine on $1^m$ in time $2^{O(m)}$. For $\\log_2\\Lambda(N)\\sim cN^{1-1/q}$ the error must tend to zero and the positive coefficient $c$ must be limit-computable. These conditions also suffice. The realizing lists work over every field and can use a single bilinear product. The proof separates verification of a vertex from doubling along an edge and counts the dimensions contributed by partially completed products.",
+  "doi": "10.5281/zenodo.25754371",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Time and space for testing matrix singularity with analytic registers",
+  "url": "https://zenodo.org/records/25754009",
+  "published": "2026-12-29",
+  "authors": [
+   "Xu, Shuyang"
+  ],
+  "summary": "For every fixed polynomial time exponent p, there is a positive exponent eta for which matrix singularity over the reals cannot be decided simultaneously in n^p steps and n^eta real registers, even with bounded two-sided error. The model allows adaptive discrete branching, nonuniform real constants, dense affine input reads and arbitrary real-analytic register updates. At almost every point of the rank-(n-1) hypersurface the probability of respecting both bounds is at most twice the worst-case error. The proof extracts a short path polynomial from a local equation of the decision boundary and tolerates arbitrary finite orders of vanishing. It uses the time expansion of Xu (Zenodo 25751271) and the short-path border formula bound of OpenAI. Other consequences concern positive definiteness and semidefiniteness, nonzero polynomial multiples of the determinant, and exact comparisons of weighted path sums with an input threshold. For a family of permutation branching programs of length N and width N^(1/3), a further consequence rules out simultaneous polynomial time and polylogarithmic analytic registers for exact comparison of acceptance probability with one half. The coin biases are r",
+  "doi": "10.5281/zenodo.25754009",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Correlation bounds for perfect matchings in uniform hypergraphs",
+  "url": "https://zenodo.org/records/25753773",
+  "published": "2026-12-29",
+  "authors": [
+   "Xu, Shuyang"
+  ],
+  "summary": "Fix positive integers d_1, ..., d_s of sum at least two. Partition d_i N labeled vertices of color i, for all i, into N unordered blocks using exactly d_i vertices of color i in each block. The matching polynomial assigns one variable to each possible block and sums the products over all such partitions. This includes the hafnian and multidimensional permanents. For any fixed size exponent p, the absolute coefficient cosine with every sum of at most 2^(N^delta) arithmetic circuits of size at most N^p each is at most 2^(-N^delta) for some positive delta and all large N. The estimate extends to the Zariski closure of the full degree-N homogeneous components and to independent circularly symmetric complex inputs of unit second moment with all moments finite, in particular standard complex Gaussians. A fixed-subspace estimate for permutation representations on tuples controls the matching average even with repeated vertices. The proof uses the matrix projection and mixed coefficient bounds of Zenodo 25753100 and 25752405, based on Euclidean and arithmetic tensor geometry.",
+  "doi": "10.5281/zenodo.25753773",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Research data and code: Endogenous Memory Supply for DNN Accelerators on Shared-Memory FPGA SoCs",
+  "url": "https://zenodo.org/records/25558056",
+  "published": "2026-12-29",
+  "authors": [
+   "Huynh, Xuan Phung"
+  ],
+  "summary": "Code, configurations, registered results and board measurement logs behind the numbers reported in the article Endogenous Memory Supply for DNN Accelerators on Shared-Memory FPGA SoCs: A Fixed-Point Formulation and Port-Set Interference and its supplementary material. The archive holds the parameterised accelerator for high-level synthesis, the Vivado block designs, the PYNQ-Z2 board code (deployment, performance-monitor readout, traffic-generator control), the fixed-point supply-map solver and search, the experiment and analysis scripts, the test suite, every registered run folder, the board measurement logs, the table and figure generators, the Lean 4 proofs and the run registrations. The README explains how to reproduce the tables, figures and registered analyses without the board, and the provenance index maps each run to the article. FPGA bitstreams and build logs are not included, because they embed vendor IP and build-host details; host names, addresses and credentials are replaced by placeholders. Correction in version 1.1. Version 1.0 holds the board runs of 2026-12-21 with two traffic generators. Those runs did not control the time between the starts of the generators. Wh",
+  "doi": "10.5281/zenodo.25558056",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 4,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 7,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and analysis code for \"When Can Formal Authentication Evidence Be Reused? A Critical Survey for Networked Systems\"",
+  "url": "https://zenodo.org/records/25752493",
+  "published": "2026-12-29",
+  "authors": [
+   "Chen, Chien-Ming",
+   "Liu, Shuangshuang",
+   "Kumari, Saru",
+   "G, Thippa Reddy",
+   "Shojafar, Mohammad",
+   "Hölbl, Marko"
+  ],
+  "summary": "This dataset accompanies the critical survey &ldquo;When Can Formal Authentication Evidence Be Reused? A Critical Survey for Networked Systems.&rdquo; The dataset documents the literature search and study selection, the sources and evidence roles of 62 research reports, and ten cross-protocol case assessments. It includes the planned Web of Science search expressions, configuration-level verification outcomes, and the evidence used to assess the applicability of earlier authentication results following changes to protocol specifications, security requirements, or modeling assumptions. The accompanying analysis covers 192 authentication targets across SAML and EMV configurations, together with eIDAS and 5G EAP-TLS results. The archive contains 43 verification records, including 31 primary runs and 12 preliminary runs, with repository revisions, input hashes, verification commands, and recorded outcomes. Python scripts are provided to reproduce the configuration comparisons and check the consistency of the reported results. Instructions are available in README.md. The offline checks require Python 3.10 or later and use only the standard library. Original data and documentation are li",
+  "doi": "10.5281/zenodo.25752493",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Green cloud workload placement in refugee-hosting districts in Oman: Challenges and Opportunities",
+  "url": "https://zenodo.org/records/25754259",
+  "published": "2008-12-01",
+  "authors": [
+   "Wright, Katarina",
+   "Reed, Jabari",
+   "Bennett, Jasmin"
+  ],
+  "summary": "The central objective is to explain how green cloud workload placement in refugee-hosting districts is shaped by local institutions, resource conditions, and practical implementation choices in Oman. The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value in the Oman experience of green cloud workload placement in refugee-hosting districts. The research design uses algorithmic comparison, chosen because it permits a structured reading of evidence under the conditions that characterize Oman in the Oman experience of green cloud workload placement in refugee-hosting districts. The results also indicate that small operational adjustments can matter substantially when they target clearly identified bottlenecks and when responsibilities are unambiguous where green cloud workload placement in refugee-hosting districts is concerned in Oman. The analysis finds that outcomes for green cloud workload placement in refugee-hosting districts in Oman are uneven rather than uniform, with performance shaped by coordination quality, technical capacity, and the reliabil",
+  "doi": "10.83842/y6zfz415",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Collective action in neighborhoods for older adults in Tunisia: Evidence and Implications",
+  "url": "https://zenodo.org/records/25754039",
+  "published": "2008-12-01",
+  "authors": [
+   "Bakker, Takeshi",
+   "Iwu, Maya",
+   "Gruber, Leila"
+  ],
+  "summary": "Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (Tunisia Ministry of Finance 2000) in the Tunisia experience of collective action in neighborhoods for older adults. The argument is intentionally specific to Tunisia and sociology, because generic prescriptions risk hiding the mechanisms that matter most in practice in the Tunisia experience of collective action in neighborhoods for older adults. The evidence base combines administrative records spanning 1997-2002 with around 24 documents, allowing the analysis to connect documented patterns with interpretive judgement in Tunisia in relation to collective action in neighborhoods for older adults. Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation for collective action in neighborhoods for older adults in Tunisia. For practitioners and decision-makers in Tunisia, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence inte",
+  "doi": "10.83842/119zb023",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Vaccination delivery through municipal services in Netherlands: Analysis and Recommendations",
+  "url": "https://zenodo.org/records/25753939",
+  "published": "2008-12-01",
+  "authors": [
+   "Howard, Mateo",
+   "Zielinska, Victor",
+   "Lopez, Tariq",
+   "Wright, Marta",
+   "Kaur, Lina"
+  ],
+  "summary": "Background: Prior work offers useful starting points, but it often leaves local mechanisms under-specified; this study therefore emphasizes the setting in which decisions are actually made (Evans &amp; Long, 1976) where vaccination delivery through municipal services is concerned in Netherlands. Background: Attention is given to reliability, which serves as the main evaluative lens for interpreting the evidence and organizing the argument in the Netherlands experience of vaccination delivery through municipal services. Background: This postdoctoral study examines vaccination delivery through municipal services in Netherlands, situating the problem within the broader field of public health. Objective: The central objective is to explain how vaccination delivery through municipal services is shaped by local institutions, resource conditions, and practical implementation choices in Netherlands. Objective: The evidence base combines policy documents spanning 2002-2007 with around 312 sites, allowing the analysis to connect documented patterns with interpretive judgement in Netherlands in relation to vaccination delivery through municipal services. Objective: The research design uses ho",
+  "doi": "10.83842/78dev882",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "mradermacher/lean-world-model-qwen3-8b-reasoning-grpo-GGUF",
+  "url": "https://huggingface.co/mradermacher/lean-world-model-qwen3-8b-reasoning-grpo-GGUF",
+  "published": "2026-10-17",
+  "authors": [
+   "mradermacher"
+  ],
+  "summary": "model · - · indirme 1000 · beğeni 0 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 1000,
+   "likes": 0,
+   "pipeline_tag": null,
+   "license": "apache-2.0"
+  }
+ }
+]

@@ -1,0 +1,713 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+  "url": "https://arxiv.org/abs/2612.41603v1",
+  "published": "2026-12-25",
+  "authors": [
+   "Ayush Vyas",
+   "Sagar Tamang"
+  ],
+  "summary": "Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical techniques that make CPU-only inference viable for an always-on, privacy-preserving speech pipeline: cascaded detection so expensive models only run on real speech; conditional, mixed-strength audio cleaning rather than full denoising; model selection scored on CPU real-time factor and RAM, not accuracy alone; quantization and thread-count tuning for the actual chip a pipeline will run on; and routing identity decisions to a cheap, purpose-built classifier instead of an LLM. Each technique is explained from first principles and supported by two kinds of evidence: published research on speech enhancement, quantization, and small-model behavior, and real measurements from an end-to-end CPU-only pipeline (CPUTalks, built for a personal memory-capture application, Hemory), most of them measured on a mid-range Android phone and one (speaker verification) on x86 server hardware pending an on-device timing pass. Where the two disagree, or where a technique's benefit i",
+  "doi": null,
+  "arxiv_id": "2612.41603v1",
+  "query": "abs:\"small language model\" AND abs:\"on-device\"",
+  "projects": {
+   "future-technologies": 3,
+   "virtual-chip": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "leonickson1/localLLM",
+  "url": "https://github.com/leonickson1/localLLM",
+  "published": "2026-12-28",
+  "authors": [
+   "leonickson1"
+  ],
+  "summary": "Privacy-first iOS app with on-device LLM inference via llama.cpp. Chat with local models, get AI health insights from HealthKit, and track finances from PDF statements. (★37, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Neuron-like Material Chaos Enables Energy-Efficient Machine Learning",
+  "url": "https://arxiv.org/abs/2612.43577v1",
+  "published": "2026-12-23",
+  "authors": [
+   "Vivek Dey",
+   "Jaise Johnson",
+   "Guna Sai Chintada",
+   "Pramod Yadav",
+   "Uddipan Ghosh",
+   "Shubham Kumar Parate",
+   "Anchal Chaudhary",
+   "Utkarsh Khandelwal",
+   "Anshu Pandey",
+   "Ankit Rao"
+  ],
+  "summary": "Chaos is ubiquitous in biological systems, from the bursting dynamics of individual neurons to the collective activity of neural networks. Yet its potential remains largely unexplored in brain2 inspired computing, raising the question of whether a more energy-efficient paradigm has been overlooked. Here, we introduce chaos-based in-materio learning, in which chaos in physical material systems serves as the computational platform. We establish signals from primary hippocampal neurons, and avalanches in material platforms, including percolative 2D memristive networks, nanoparticle assemblies, and Barkhausen's noise in ferroelectrics, are manifestations of chaotic dynamics with positive Lyapunov exponents. Leveraging them as sources, we realize the first hardware implementation of Neurochaos Learning and demonstrate classification tasks from small datasets to benchmarks such as MNIST, with F1 scores between 0.75-0.9 for mildly chaotic sources (0 < λ < 1). Despite its simplicity, our architecture surpasses deep learning (DL) in continual-learning tasks and remains robust against noise. Crucially, mitigation of catastrophic forgetting, a fundamental problem with DL, enables an energy ad",
+  "doi": null,
+  "arxiv_id": "2612.43577v1",
+  "query": "abs:\"neuromorphic\" AND abs:\"energy efficiency\"",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "tessercode/picospinn",
+  "url": "https://github.com/tessercode/picospinn",
+  "published": "2026-12-28",
+  "authors": [
+   "tessercode"
+  ],
+  "summary": "A small SpiNNaker-style neuromorphic computer: spiking neural networks in real time on a tile of four RP2350 boards, with a bit-exact simulator, a browser-based Studio, open hardware and three experiment notebooks. (★0, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "neuromorphic simulator",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data for \"Accuracy and transfer validation of impedance-based lithium-ion battery thermometry: A systematic review\"",
+  "url": "https://zenodo.org/records/25754085",
+  "published": "2026-12-29",
+  "authors": [
+   "Liu, Bingsheng",
+   "Tang, Sijie"
+  ],
+  "summary": "This dataset supports a systematic review of impedance-based temperature estimation in lithium-ion batteries. It covers 66 reports from 60 experimental families identified through 10 September 2026, with 31 primary error outcomes from 20 families. The archive includes study characteristics, screening and risk-of-bias judgments, extracted accuracy outcomes, sensitivity analyses, figure data and associated scripts. It excludes publisher full texts and licensed database exports. Third-party material remains subject to the licences and source notices documented in the archive. The original protocol is registered separately at https://doi.org/10.17605/OSF.IO/7SMPN.",
+  "doi": "10.5281/zenodo.25754085",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Input Datasets for Nonlinear Finite Element Modelling of Magnetic Components: Material Characteristics, Geometries and Meshes",
+  "url": "https://zenodo.org/records/25751970",
+  "published": "2026-12-29",
+  "authors": [
+   "Lasek, Paweł"
+  ],
+  "summary": "This repository provides input datasets for reproducible nonlinear finite element modelling of magnetic components, with particular emphasis on inductive components used in power electronic systems. The dataset comprises three complementary categories of research data: Magnetic material characteristics: tabulated magnetisation characteristics and associated material metadata for the representation of nonlinear magnetic constitutive relationships. Geometries: parametric geometry definitions of magnetic components, including magnetic cores, winding regions, and surrounding computational domains. Finite element meshes: discretised computational domains with physical group definitions, material-region assignments, and boundary markers. The initial version focuses on the E65/32/27 magnetic core geometry and the 3C94 ferrite material. The datasets are intended for use with Gmsh and FEniCSx, supporting numerical investigations of nonlinear magnetic field distributions, magnetic energy, flux linkage, and inductance characteristics. The repository is designed to serve as a continuously extensible research database, supporting future investigations involving different magnetic materials, ope",
+  "doi": "10.5281/zenodo.25751970",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Misfire and valve clearance faults detection in the combustion engines based on a multi-sensor vibration signal monitoring",
+  "url": "https://zenodo.org/records/25733251",
+  "published": "2018-11",
+  "authors": [
+   "Jafarian, Kamal",
+   "mobin, mohammadsadegh",
+   "Jafari-Marandi, Ruholla",
+   "Rabiei, Elaheh"
+  ],
+  "summary": "Fault diagnosis of the rotary machines is investigated through different kinds of signals. However, the literature shows that the vibration signal analysis is the most commonly used and effective approach. This research investigates the engine faults, including the misfire and valve clearance faults, using the vibration data captured by four sensors placed in different locations of the automobile engine and under different experimental circumstances. The application of the Fast Fourier Transform (FFT) is proposed as a feature extraction methodology which leads to the extraction of 16 features. In addition, four features are extracted using the acquired signals eigenvalues. The statistical approach is proposed to select features for classification of the engine's state. The Artificial Neural Networks (ANN), Support Vector Machines (SVM), and k Nearest Neighbor (kNN) classification algorithms are employed to predict if the motor works healthily based on the selected features and, if not, what kind of faults is in the engine. The performance of ANN, SVM, and kNN in fault diagnosis is analyzed considering different scenarios, features, and based on multiple performance metrics. Compari",
+  "doi": "10.1016/j.measurement.2018.04.062",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Collaborative Curriculum Development: An Ontological Approach",
+  "url": "https://zenodo.org/records/25752261",
+  "published": "2021-12-15",
+  "authors": [
+   "Dirikolu, İlter",
+   "Ünalır, Murat Osman"
+  ],
+  "summary": "With the pandemic process, the importance of e-learning environments has increased. Regardless of whether the pandemic continues or not, expectations are increasing for e-learning to continue as blended learning. Within the scope of the \"Connect4PLM: E-Learning Content Creation for Interdisciplinary Master of Science Program in Product Lifecycle Management (PLM) within European Communities\" project, which includes Germany, Austria, Spain and Turkey, an e-learning content specific to the PLM field is created and, in this context, a study is carried out on developing a collaborative education program. Within the scope of this study, based on the open-source Moodle e-learning platform, it was expanded to obtain an e-learning platform specific to the PLM field, and an ontology was developed in this context for the expansion of collaborative teaching programs. Ontologies are flexible and extensible data models. Ontologies should be used to integrate e-learning contents of different standards and to support interoperability in a platform-independent manner. The use of ontologies ensures the sustainability and continuity of curricula, while also enabling them to be updated in a collaborat",
+  "doi": "10.5281/zenodo.25752261",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "WHEN AI GETS IT WRONG: DETECTING, EXPLAINING, AND MITIGATING FAILURE PATTERNS IN INTELLIGENT COMPUTING SYSTEMS",
+  "url": "https://zenodo.org/records/25753760",
+  "published": "2026-02-28",
+  "authors": [
+   "Kashif Ali",
+   "Sandeep Kumar",
+   "Shahrukh Khan"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25753760",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Giant Piezo-Shear in Layered Ferroelectric In2Se3 and driven electronic instabilities",
+  "url": "https://arxiv.org/abs/2612.44433v1",
+  "published": "2026-12-28",
+  "authors": [
+   "Jishnu Ghosh",
+   "Binoy Krishna De",
+   "Shubham Parate",
+   "Anshuman Patra",
+   "Arup Basak",
+   "Shreyas Agarwal",
+   "Vivek Dey",
+   "Krishnendu Mukhopadhyay",
+   "Abhinav Agarwal",
+   "Gopesh Kumar Gupta"
+  ],
+  "summary": "Shear-driven ferroelastic phase transitions offer pathways to ultra-low-power, adaptive electronic functionalities, but require materials platforms that combine strong electromechanical coupling with polymorphism, CMOS integrability, and scalability. Conventional perovskite ferroic oxides exhibit large responses, yet are limited by integration challenges and the degradation of ferroic order at reduced dimensions, motivating the search for alternative ferroelastic semiconducting platforms. Here we show that alpha-In2Se3, a layered ferroelectric (and ferroelastic) semiconductor, exhibits the highest piezoelectric shear coefficient (d15 = 2800 pm/V) among various material systems, surpassing even the giant responses shown by Pb-based relaxor ferroelectrics. This large response enables efficient conversion of modest in-plane electric fields (7 kV/cm) into a large shear response (eigenstrain = 0.5%), driving reversible martensitic phase transitions. In transistor geometries, the transition produces gate-tunable electronic instabilities, i.e., negative differential resistance in output characteristics, accompanied by correlated electromechanical instabilities. Electron microscopy reveals",
+  "doi": null,
+  "arxiv_id": "2612.44433v1",
+  "query": "abs:\"neuromorphic\" AND abs:\"energy efficiency\"",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Wait-Induced Relaxation Asymmetry and Outcome-Conditioned Coherent Phase Kicks in Sequential Superconducting Qubit Reuse",
+  "url": "https://zenodo.org/records/25753979",
+  "published": "2026-12-28",
+  "authors": [
+   "Kadlec, Robert"
+  ],
+  "summary": "Reset-free mid-circuit qubit reuse avoids active reset pulse latency and feedback overhead on superconducting transmons by tracking measurement outcomes in software Pauli frames (without eliminating higher-level leakage), yet real hardware imposes distinct incoherent and coherent costs across bases. We present a pre-registered, locally hash-locked five-run experimental campaign (40,960 shots across a single 19-minute hardware window with zero excluded runs) executed natively on the four-transmon linear chain (q5, q2, q0, q1) of QuTech Tuna-9 under Holm-Bonferroni family-wise error control (alpha = 0.05, M_conf = 4). Simultaneous four-transmon GHZ preparation passes the two-setting witness W_2 = 1.1729 +/- 0.0094 &gt; 1 (Holm p = 7.82 x 10^-5; H1: PASS), well above the independent local readout-asymmetry biseparable upper bounds under s_i = a_i + b_i - 1 &gt;= 0 (outward-rounded 0.904609 PPT-certified; 0.9678 closed-form). In three-transmon reset-free sequential emission (RF_k2), our derived three-setting fidelity lower bound passes F_LB = 0.6202 +/- 0.0127 &gt; 0.50 (Holm p = 0.0007; H3: PASS as an individual threshold test, not a standalone GME claim), while the two-setting witnes",
+  "doi": "10.5281/zenodo.25753979",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Example data for multiomeR: 12 human heart samples from ENCODE, 2,000 nuclei each",
+  "url": "https://zenodo.org/records/25751441",
+  "published": "2026-12-29",
+  "authors": [
+   "Koefoed, Thomas Gade",
+   "He, Shanshan",
+   "Krizic, Kata",
+   "Kapel, Benedicte Schultz",
+   "Martinez, Raquel Sanz",
+   "Rasmussen, Simon",
+   "Hansen, Torben",
+   "Pikkupeura, Laura Maarit",
+   "Thodberg, Malte"
+  ],
+  "summary": "This dataset lets users try multiomeR , including its comparison of donor groups, on a desktop computer. It holds 12 samples of the left ventricle of the human heart, from 12 donors: three women and three men with healthy hearts, and three women and three men with heart disease. In each sample, gene expression and chromatin accessibility were measured in the same nuclei. The data are reduced, and results from them are an example of the software, not a finding about the heart. For research, use the complete samples from ENCODE. ENCODE series Donor Sex Age Health status in ENCODE Nuclei called Nuclei here ENCSR673CAA ENCDO817MDD female 48 healthy 11,939 2,000 ENCSR703OZJ ENCDO068KYD female 51 healthy 16,085 2,000 ENCSR730AXV ENCDO166SII female 50 healthy 12,246 2,000 ENCSR000ULP ENCDO123GXG male 37 healthy 5,665 2,000 ENCSR100UGC ENCDO107KXS male 44 healthy 13,231 2,000 ENCSR623PHF ENCDO266KDE male 39 healthy 25,764 2,000 ENCSR487MGY ENCDO423HZU female 42 nonischemic (EF 29%, LVEDD 7.2) 12,300 2,000 ENCSR535LSU ENCDO750LVJ female 53 ischemic (EF 29%, LVEDD 6.5) 14,850 2,000 ENCSR060VMC ENCDO435KUZ female 68 ischemic 13,288 2,000 ENCSR305JVN ENCDO038QFX male 68 nonischemic (EF 21%, LV",
+  "doi": "10.5281/zenodo.25751441",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data-to-Knowledge Package for the AquaINFRA Marine Modeling System Workflows (Catalan Coast, Malta, and Land-Sea Connection)",
+  "url": "https://zenodo.org/records/25751532",
+  "published": "2026-12-29",
+  "authors": [
+   "Galiana, Savitri",
+   "Buurman, Merret",
+   "Konkol, Markus",
+   "Batlle-Morera, Amanda",
+   "Ballabrera-Poy, Joaquim",
+   "Garcia, Xavier",
+   "Pesquer Mayos, Lluís"
+  ],
+  "summary": "Description This record is a Data-to-Knowledge Package (D2K-Package) that links the data, workflows and software underlying the AquaINFRA Marine Modeling System workflows for the Catalan coast (Storm Gloria, January 2020) and the Malta sea region, together with the land&ndash;sea connection workflow coupling the SWAT+ La Tordera land model to the MITgcm Catalan coast marine model. A D2K-Package is a linked research object that groups the components required to reproduce a computational analysis: input data, a source-code toolbox, and the derived research components (workflows, web API services, virtual labs). It promotes reuse by allowing researchers to review, execute and modify the components efficiently. This package is deposited on Zenodo and is intended to be findable via the AquaINFRA Interaction Platform. Package components The package contains the following components, each linked to its own Zenodo or B2SHARE record. Input datasets (3): Input test data for the AquaINFRA Marine Modeling System Galaxy workflows: Gloria Storm on the Catalan coast (DOI: 10.5281/zenodo.17743400) &mdash; test river data, river configuration file, bathymetry and vertical discretization for the Cat",
+  "doi": "10.5281/zenodo.25751532",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset paper \"Conservation status, ecological functioning and greenhouse gas emissions across different lentic ecosystem types\"",
+  "url": "https://zenodo.org/records/25753583",
+  "published": "2026-12-29",
+  "authors": [
+   "Morant, Daniel",
+   "Camacho, Antonio",
+   "Pedrón, Marta",
+   "Rochera, Carlos",
+   "Picazo, Antonio",
+   "Grillo, Daniel",
+   "Camacho-Santamans, Alba",
+   "Hidalgo, Rafael"
+  ],
+  "summary": "This dataset supports the paper \"Conservation status, ecological functioning and greenhouse gas emissions across different lentic ecosystem types\" (Morant et al., submitted to Limnology and Oceanography). It contains carbon dioxide (CO₂) and methane (CH₄) flux data from 75 lakes, ponds and wetlands in the Atlantic, Alpine and Mediterranean biogeographical regions of Spain. The sites represent seven Habitat Types of Community Interest of the EU Habitats Directive (1150*, 3110, 3140, 3150, 3160, 3170* and 3190). Each site was sampled once between March and July 2025, normally with three replicate incubations, using opaque floating chambers connected to a LI-COR LI-7810 portable gas analyzer. Contents: Raw data: gas concentration time series recorded at approximately one-second intervals during each incubation (CO₂ in ppm, CH₄ in ppb). Clean data: quality-controlled fluxes per incubation and site (mg C m⁻&sup2; h⁻&sup1;). Review of the GHG analysis: concentration-versus-time plots with fitted linear regressions, used for the visual quality control of each incubation. R script: data processing, flux calculation, statistical analyses and figures. Notes: site LLCH has no valid incubation",
+  "doi": "10.5281/zenodo.25753583",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset from PTEN Alterations Signal Poorer Survival Across Second-Line Therapies in Recurrent IDH-Wildtype Glioblastoma",
+  "url": "https://zenodo.org/records/25745644",
+  "published": "2026-12-29",
+  "authors": [
+   "Lombardi, Giuseppe",
+   "Vizzaccaro, Salvatore"
+  ],
+  "summary": "In this retrospective multicenter study, it has been evaluated the prognostic impact of PTEN alterations in 226 adults with recurrent IDH-wildtype glioblastoma treated with second-line regorafenib, nitrosoureas, or bevacizumab. Identified in 57% of patients, PTEN alterations were independently associated with shorter overall survival&mdash;most clearly in those receiving regorafenib or nitrosoureas&mdash;regardless of MGMT promoter methylation status. Since no significant PTEN-by-treatment interaction was observed, the study supports PTEN status as an adverse prognostic biomarker for patient stratification at recurrence rather than a guide for drug selection.",
+  "doi": "10.5281/zenodo.25745644",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Simulation Data for How Many Amplitude Readings Certify an Input-Resistor Change in an Inverting Amplifier?",
+  "url": "https://zenodo.org/records/25753891",
+  "published": "2026-12-29",
+  "authors": [
+   "He, Yuanlin"
+  ],
+  "summary": "This dataset supports the study &ldquo;How Many Amplitude Readings Certify an Input-Resistor Change in an Inverting Amplifier?&rdquo; It contains numerical results and circuit simulation data for evaluating amplitude-based certification of input-resistor changes in inverting amplifiers. The dataset includes 96 circuit parameter configurations, 384 display vectors, 150 AC simulation points, selected terminal solutions, and 96 simulated measurement configurations. The archived data support comparisons of certification rules, numerical verification of circuit responses, and analysis of measurement uncertainty and loading effects. The archive contains 33 data files in JSON and DAT formats, a README describing the data structure and units, and a SHA-256 checksum manifest. All results are derived from numerical calculations and circuit simulations. No physical hardware measurements or proprietary device models are included.",
+  "doi": "10.5281/zenodo.25753891",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "virtual-chip": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Effects of okadaic acid and phytoplankton ingestion on nr1j1, cyp, and abcb1 gene expression in Mytilus galloprovincialis dataset",
+  "url": "https://zenodo.org/records/25753932",
+  "published": "2026-12-29",
+  "authors": [
+   "Gómez-Román, Maria Paula",
+   "Boo, Sergio",
+   "Fonseca, Elza",
+   "Araújo, Mário",
+   "Vasconcelos, Vitor",
+   "Prieto, Ana I.",
+   "Jos, Angeles",
+   "Campos, Alexandre"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25753932",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Disproof of Euler's Convergence Conditions for Mean Proportionals",
+  "url": "https://zenodo.org/records/25753521",
+  "published": "2026-12-29",
+  "authors": [
+   "Hong, C. M."
+  ],
+  "summary": "In Euler's algorithm for extracting s = R^(1/d), the largest error among the d adjacent ratios decreases at every inexact step. Yet each ratio loses accuracy with natural density &pi;⁻&sup1; arctan((s &minus; 1) cot(&pi;/d)) for d &ge; 3, rational R &gt; 1, irreducible Xᵈ &minus; R over ℚ and positive rational initial data. We give the density of losses by a factor exceeding M &ge; 1 and count how many ratios lose accuracy together. For Khovanskii's matrix we give the sharp signed threshold, the exact rate for each nonconstant entry ratio and an integer selection rule, complementing M&uuml;ller's real optimum. We disprove Euler's claim that positive weights are necessary and his unrestricted square-root comparison. We verify our mathematical results in Lean.",
+  "doi": "10.5281/zenodo.25753521",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Gödel's Topological Classification of Rotating Universes Is Incomplete",
+  "url": "https://zenodo.org/records/25752333",
+  "published": "2026-12-29",
+  "authors": [
+   "Hong, C. M."
+  ],
+  "summary": "In his 1950 congress lecture, published in 1952, G&ouml;del assigned spherical or elliptical topology to a class of rotating universes. In the terminology that distinguishes the three-sphere from its antipodal quotient, a third possibility is missing. We construct a globally hyperbolic rotating dust spacetime with nonconstant density and space of matter lines L(4, 1). We prove that it admits no C&sup2; Lorentzian extension, even one breaking all the symmetries. The additional topology comes from a half-turn in the connected transitive group. More generally, the compact connected homogeneous three-manifolds carrying invariant initial data with nonzero momentum are precisely S&sup3;, ℝP&sup3; and L(4, 1), up to diffeomorphism. The weaker conclusion that space admits a spherical metric survives.",
+  "doi": "10.5281/zenodo.25752333",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Yellow River Station 557.7 nm All-Sky Imager Dataset for the 26 November 2007 Throat Aurora Event",
+  "url": "https://zenodo.org/records/25753416",
+  "published": "2026-12-29",
+  "authors": [
+   "Fan, TianShu",
+   "Liu, Jianjun",
+   "Han, Desheng"
+  ],
+  "summary": "This dataset contains nine 557.7 nm all-sky imager (ASI) frames acquired at the Chinese Arctic Yellow River Station (YRS, Ny-&Aring;lesund, Svalbard) between 10:54:00 and 10:58:00 UT on 26 November 2007 (30 s cadence), supporting Figure 1 of the JGR: Space Physics manuscript on the dynamic evolution of a throat aurora&ndash;associated magnetopause crack.",
+  "doi": "10.5281/zenodo.25753416",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for Transdimensional Bayesian inversion of 2D Magnetotelluric data with Axial Anisotropy and Static Shift",
+  "url": "https://zenodo.org/records/25748500",
+  "published": "2026-12-29",
+  "authors": [
+   "Bajpai, Amit",
+   "Ghosal, Koustav",
+   "Singh, Arun",
+   "Singh, Upendra Kumar"
+  ],
+  "summary": "Data and figure scripts for trans-dimensional Bayesian inversion of 2D anisotropic magnetotelluric data This dataset accompanies a study of trans-dimensional Bayesian inversion of 2D magnetotelluric (MT) data, in which each Voronoi cell is either isotropic or axially anisotropic (&rho;x along strike, &rho;y along the profile, &rho;z vertical). Static shifts can be estimated jointly with resistivity.",
+  "doi": "10.5281/zenodo.25748500",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for: Long-term spatial changes in fishing grounds in the Aegean Sea",
+  "url": "https://zenodo.org/records/25752540",
+  "published": "2026-12-29",
+  "authors": [
+   "Kuleli, Tuncay"
+  ],
+  "summary": "This dataset contains the analysis code and derived numerical results supporting the study &ldquo;Long-term spatial changes in fishing grounds in the Aegean Sea&rdquo;. Global Fishing Watch AIS-based apparent fishing activity records cover 2012&ndash;2024, with the primary seasonally standardised comparison contrasting 2013&ndash;2016 and 2021&ndash;2024. The archive includes analysis scripts, derived spatial outputs, 23 English table CSVs, the study boundary, nine reference figures and reproduction instructions. The original GFW source dataset is available at https://doi.org/10.5281/zenodo.14982712 and is not redistributed here. Data, figures and documentation are licensed under CC BY-NC 4.0; Python code is separately licensed under MIT.",
+  "doi": "10.5281/zenodo.25752540",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Source data and code for: flavonoids and related phenolics in the cultivated Saccharum complex (Poaceae)",
+  "url": "https://zenodo.org/records/25752997",
+  "published": "2026-12-29",
+  "authors": [
+   "Aktas, Fatih",
+   "Rahayu, Farida"
+  ],
+  "summary": "Machine-readable inventory, supplementary tables and code accompanying the manuscript \"Chemophenetics of the cultivated Saccharum complex (Poaceae): an evidence-graded appraisal of the published occurrence records\". The dataset records 69 compound entries (146 occurrence records) of flavonoids and related phenolics reported from the cultivated Saccharum complex, each resolved by taxon as reported, plant part or processing stream, level of structural evidence (A, B, B/C, C, N) and distinctiveness tier (1&ndash;4). The record also contains the structure-based cross-check, the search log, the comparison with earlier reviews, the structure file, Tables 1 and 2, Figures 1 and 3, a script that regenerates the figures and a script that recomputes every count reported in the manuscript. Version 2.1.0 is the second revision after peer review. A supplementary search of the proceedings of the International Society of Sugar Cane Technologists, with citation searching, added five reports (Williams et al., 1974; Paton et al., 1977; Daniels et al., 1980; Mishra and Misra, 1980; Li et al., 2010). These added entries 56&ndash;70, new records for entries 5, 7 and 17, the taxon codes SE, SS and F1, a",
+  "doi": "10.5281/zenodo.25752997",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "ai-saasavran": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 360,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Coding matrix and codebook for: SocioEconomic Challenges of Imported Artificial Intelligence in Defense and Aviation, 2023–2026",
+  "url": "https://zenodo.org/records/25753014",
+  "published": "2026-12-29",
+  "authors": [
+   "Burton, Sharon L."
+  ],
+  "summary": "This dataset supports the article \"SocioEconomic Challenges of Imported Artificial Intelligence in Defense and Aviation, 2023&ndash;2026.\" It contains the codebook, the coding matrix for 31 public documents issued from 2023 to 2026, the rating decision rules, and illustrative exposure ratings for five uses of artificial intelligence in defense and aviation. Each document was coded for the asset governed, legal force, origin criterion, treatment of derivative or embedded models, defense or aviation use, and socioeconomic mechanism. The first coding matrix for the original 21 documents was built from the manuscript with an AI tool (Claude, Anthropic). The tool also proposed codes for the ten documents added during peer review and for the elements added later. The author checked the codes against the sources, except for No. 4, which was checked only by the AI tool. No second coder took part, and the ratings are illustrative and have not been validated. Version 2 corrects the description of how the first codes were made. All documents analyzed are publicly available.",
+  "doi": "10.5281/zenodo.25753014",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "\"Un jour viendra peut-être\": 27 coded personal notices in Le Journal (Paris), July to December 1901, read from the machine-scanned text",
+  "url": "https://zenodo.org/records/25753131",
+  "published": "2026-12-29",
+  "authors": [
+   "Prizmic, Mark Vladimir"
+  ],
+  "summary": "The Paris daily Le Journal printed private messages in its \"Petite correspondance\" column, many of them in simple ciphers. This working paper gives readings of 27 coded notices from the second half of 1901 that were not found in any earlier list. In each of them at least 90% of the coded words are read: 684 of 700 in all (97.7%). The readings come from the machine-scanned text of the newspaper, not from the page images. 556 of the 700 words come out of the uncorrected scan text letter for letter; the other 128 words read rest on repairs of scan errors, every one of them listed in the data file. A check against the page images is planned for version 2, and single words may change. The keys are simple: fixed shifts, a reversed alphabet, words or whole notices written backwards, a shift combined with reversed words, and one system in which only the vowels are exchanged. Earlier work by CypherSolver, Bryce Adams (who first published the keys of the writers A. C. X. Z. and A. R. L.) and Malcolm Werchota (the D. 11. series) is credited. L.-M. Lorin's embargoed dataset (Zenodo 25693905) could not be compared. The data file holds the uncorrected scan text, keys, readings, English translati",
+  "doi": "10.5281/zenodo.25753131",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Weekly Productivity Data of an Industrial Construction Project",
+  "url": "https://zenodo.org/records/25745483",
+  "published": "2026-12-29",
+  "authors": [
+   "CAF, Yusuf Kenan",
+   "Calis, Gulben"
+  ],
+  "summary": "This dataset contains weekly site records from the construction of an industrial facility. It covers 155 numbered working weeks and four disciplines, with 567 discipline-week records in total. The data were collected for a master's thesis on construction productivity at Ege University. File structure The dataset is a single Excel workbook (.xlsx) with one sheet per discipline and a final Notes sheet. Each row is one work week. Discipline Records Weeks covered Quantity unit Structural steel 150 WW001&ndash;WW150 tonnes Piping 144 WW012&ndash;WW155 weld diameter-inches (wdi) Electrical 137 WW006, WW020&ndash;WW155 metres Instrumentation 136 WW020&ndash;WW155 metres Variables Work week, discipline, and period (before or after the planned shutdown; the \"after\" period starts at WW082) Weekly average number of workers and man-hours spent Weekly and cumulative equivalent quantity completed Weather: weekly maximum temperature (&deg;C), number of days below 10 &deg;C and above 30 &deg;C, total precipitation (mm), number of rainy days, average maximum wind speed (m/s), and number of days with wind above 15 m/s Planned and actual working days per week Reason for lost working time, where appli",
+  "doi": "10.5281/zenodo.25745483",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and aggregated results for \"Predicted risk complements schools' past results in targeting support for low mathematics performance in Colombia\"",
+  "url": "https://zenodo.org/records/25753040",
+  "published": "2026-12-29",
+  "authors": [
+   "Jimenez Flores, Oscar Juan",
+   "Jimenez Flores, Juan Carlos",
+   "Jimenez Castilla, Juan Ubaldo"
+  ],
+  "summary": "This record contains the code and the aggregated results that support the manuscript \"Predicted risk complements schools' past results in targeting support for low mathematics performance in Colombia\". The study trains a model of low mathematics performance on the 2015&ndash;2019 cohorts of the Colombian Saber 11 examination, tests its ranking and calibration on the 2020 and 2022 cohorts, audits its errors by group, and tests whether the predicted risk improves the allocation of a support quota to schools over the schools' past results. The source data are the individual Saber 11 results that the Instituto Colombiano para la Evaluaci&oacute;n de la Educaci&oacute;n (ICFES) publishes on the open-data portal of the Government of Colombia, as the data sets Resultados &uacute;nicos Saber 11 (https://www.datos.gov.co/d/kgxf-xxbe) and Saber 11&deg; 2020-2 (https://www.datos.gov.co/d/rnvb-vnyh), under a Creative Commons Attribution-ShareAlike 4.0 licence. The analytic sample has 3,067,887 students in six cohorts. The record holds no student-level or school-level file, to limit the risk of re-identification. The first script downloads the source files. The folder code/ holds 17 Python scri",
+  "doi": "10.5281/zenodo.25753040",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CoBRAIN Knowledge Base",
+  "url": "https://zenodo.org/records/25528309",
+  "published": "2026-12-29",
+  "authors": [
+   "CoBRAIN Project",
+   "GHEDINI, EMANUELE",
+   "Bolelli, Giovanni",
+   "Bianchin, Alvise",
+   "Brigadoi, Michele",
+   "Dosta, Sergi"
+  ],
+  "summary": "CoBRAIN Knowledge Base &ndash; RDF Triplestore Export (N-Quads) This record contains an N-Quads ( .nq ) dump of the CoBRAIN Knowledge Base (KB) , an RDF triplestore deployed by the University of Bologna (UNIBO) using Ontotext GraphDB within the Horizon Europe project CoBRAIN ( Integrated Computational-Experimental Material Engineering of Thermal Spray Coatings , Grant Agreement No. 101092211 , 2023&ndash;2026). The Knowledge Base provides a FAIR, semantically interoperable framework integrating heterogeneous thermal spray processing, materials characterisation, and common reference data under a unified graph structure. To preserve provenance and enable granular access control, each dataset and ontology is stored in its own named graph (identified by a URN), which is retained in this N-Quads serialization. Ontological Framework The knowledge graph is structured around two foundational ontologies: EMMO-LITE ( urn:elite ) &ndash; A lightweight version of the Elementary Multiperspective Material Ontology (EMMO v0.0.6, https://w3id.org/emmo/0.0.6/elite ). CoBRAIN Ontology ( urn:cobrain:ontology ) &ndash; Domain ontology for thermal spraying coatings (High Entropy Alloy binders and carbi",
+  "doi": "10.5281/zenodo.25528309",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Multi-Hazard NCEI Storm Event Sets",
+  "url": "https://zenodo.org/records/25749844",
+  "published": "2026-12-29",
+  "authors": [
+   "Green, Joshua"
+  ],
+  "summary": "This repository contains cleaned versions of the NCEI Storm Event Database (1950-2024; 1996-2024) and 6 sets of 4 types of hazard events sets curated from the 1996-2024 version of the cleaned database. Each of the 6 set of hazard event sets involves a different filtered subset of the cleaned database.&nbsp; Impact thresholds (injury, death, property/building damage, and crop damage) are used to define the minimum impact for including events in the hazard event sets. Temporal lag window is the period of temporal overlap used to define multi-hazard interaction and thus distinguish single-hazard and multi-hazard events.&nbsp; Each of the 6 sets of filtered hazards contain the below 4 event sets. -(AE) All Hazard Events - (SH) Single-Hazard Only Events - (MHP) Multi-Hazard Event Pairs - (MH) Unique Multi-Hazard Events &nbsp; The Cleaned NCEI Storm Event Database and various curated event sets were produced using Python scripts avaliable on Github.&nbsp; - https://github.com/jagreen1/MultiHazard_NCEI_Storm_Eventset_Tools Please cite the datasets and preprocessing script if used in any publications: Green, J. (2026) NCEI Storm Multihazard Eventset. [Dataset]. Zenodo. https://doi.org/10.5",
+  "doi": "10.5281/zenodo.25749844",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 225,
+   "license": "cc-by-sa-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Photon-Ettingshausen Cooling of Graphene Through Nonreciprocal Near-Field Radiation",
+  "url": "https://doi.org/10.1109/jstqe.2026.3764300",
+  "published": "2027-07",
+  "authors": [
+   "Changjian Li",
+   "Fenglin Xian",
+   "Jingfei Ye",
+   "Gaige Zheng"
+  ],
+  "summary": "",
+  "doi": "10.1109/jstqe.2026.3764300",
+  "arxiv_id": null,
+  "query": "photonic computing accelerator",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ }
+]

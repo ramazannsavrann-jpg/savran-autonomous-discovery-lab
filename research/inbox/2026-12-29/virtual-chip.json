@@ -1,0 +1,303 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Research data and code: Endogenous Memory Supply for DNN Accelerators on Shared-Memory FPGA SoCs",
+  "url": "https://zenodo.org/records/25558056",
+  "published": "2026-12-29",
+  "authors": [
+   "Huynh, Xuan Phung"
+  ],
+  "summary": "Code, configurations, registered results and board measurement logs behind the numbers reported in the article Endogenous Memory Supply for DNN Accelerators on Shared-Memory FPGA SoCs: A Fixed-Point Formulation and Port-Set Interference and its supplementary material. The archive holds the parameterised accelerator for high-level synthesis, the Vivado block designs, the PYNQ-Z2 board code (deployment, performance-monitor readout, traffic-generator control), the fixed-point supply-map solver and search, the experiment and analysis scripts, the test suite, every registered run folder, the board measurement logs, the table and figure generators, the Lean 4 proofs and the run registrations. The README explains how to reproduce the tables, figures and registered analyses without the board, and the provenance index maps each run to the article. FPGA bitstreams and build logs are not included, because they embed vendor IP and build-host details; host names, addresses and credentials are replaced by placeholders. Correction in version 1.1. Version 1.0 holds the board runs of 2026-12-21 with two traffic generators. Those runs did not control the time between the starts of the generators. Wh",
+  "doi": "10.5281/zenodo.25558056",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 4,
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 7,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "MOSAIC: Memory-Organized Search with Anti-Imitation Crossover for Training-Free Microarchitecture Optimization",
+  "url": "https://arxiv.org/abs/2611.31733v2",
+  "published": "2026-11-24",
+  "authors": [
+   "Kaushal Mhapsekar",
+   "Bita Aslrousta",
+   "Paula Contreras",
+   "Azam Ghanbari",
+   "Samira Mirbagher Ajorpaz"
+  ],
+  "summary": "Large language models can generate cache replacement policies that raise hit rates without accelerating execution. MOSAIC studies how memory, parent selection and novelty assessment guide a frozen language model. V0 combines summary memory with crossover. On omnetpp, all five V1 variants surpassed least recently used (LRU) replacement in mean peak total last-level cache (LLC) hit rate during trace replay, with most extra hits from writebacks. Adding a lease improved peak hit rate by 0.473% for MOSAIC-Archive and 0.462% for MOSAIC-Split. Only the lease variants improved mean instructions per cycle (IPC) over LRU in the first ChampSim window, by 0.216% and 0.255%. Across five hardware tasks, exploring more mechanism families improved cache replacement transfer but increased branch prediction errors on every held-out workload. MOSAIC V2 screens ideas before writing code. Across three 25-iteration searches per method, mean model-assessed overlap with the nearest published eviction rule was 0.399, or 53.44% lower than AlphaEvolve-style search, 54.61% lower than Graph of Thoughts (GoT), and 52.95% lower than FunSearch-style Top-k. The same model family generated and judged policies, so n",
+  "doi": null,
+  "arxiv_id": "2611.31733v2",
+  "query": "abs:\"FunSearch\" OR abs:\"AlphaEvolve\"",
+  "projects": {
+   "mathematical-discovery": 2,
+   "virtual-chip": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+  "url": "https://arxiv.org/abs/2612.41603v1",
+  "published": "2026-12-25",
+  "authors": [
+   "Ayush Vyas",
+   "Sagar Tamang"
+  ],
+  "summary": "Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical techniques that make CPU-only inference viable for an always-on, privacy-preserving speech pipeline: cascaded detection so expensive models only run on real speech; conditional, mixed-strength audio cleaning rather than full denoising; model selection scored on CPU real-time factor and RAM, not accuracy alone; quantization and thread-count tuning for the actual chip a pipeline will run on; and routing identity decisions to a cheap, purpose-built classifier instead of an LLM. Each technique is explained from first principles and supported by two kinds of evidence: published research on speech enhancement, quantization, and small-model behavior, and real measurements from an end-to-end CPU-only pipeline (CPUTalks, built for a personal memory-capture application, Hemory), most of them measured on a mid-range Android phone and one (speaker verification) on x86 server hardware pending an on-device timing pass. Where the two disagree, or where a technique's benefit i",
+  "doi": null,
+  "arxiv_id": "2612.41603v1",
+  "query": "abs:\"small language model\" AND abs:\"on-device\"",
+  "projects": {
+   "future-technologies": 3,
+   "virtual-chip": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Lineage and Release Timing in Correlated Errors of Open-Weight Language Models: A Pair-Level Study (code and results)",
+  "url": "https://zenodo.org/records/25747594",
+  "published": "2026-12-29",
+  "authors": [
+   "Selvaraj, Sudharsan",
+   "S, Usha Kiruthika",
+   "S, Kanaga Suba Raja"
+  ],
+  "summary": "Code, frozen sample lists and analysis outputs for a pair-level study of correlated errors in open-weight language models. When two models answer the same multiple-choice question wrongly, the study measures how often they choose the same wrong option, and how that agreement relates to shared declared lineage (a common base model) and to release timing. The archive contains the Python package lineage_era (Open LLM Leaderboard pipeline: Hugging Face metadata, lineage resolution, extraction and validation, simulation check, pair-level analysis), the scripts behind every analysis, table and figure, the committed result files, frozen model lists, the dated analysis plan with its three amendments, reproducibility documentation and dated audit records. Each analysis is labelled as pre-specified or post hoc. The leaderboard's per-item prediction files and metadata declare no license and are therefore not included; the scripts regenerate them from the public source and verify them against recorded SHA-256 hashes (about 11 GB download). See README.md for installation, tests and the full reproduction sequence. Documents of an earlier, withdrawn per-model study are kept as history and are mar",
+  "doi": "10.5281/zenodo.25747594",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Simulation Data for How Many Amplitude Readings Certify an Input-Resistor Change in an Inverting Amplifier?",
+  "url": "https://zenodo.org/records/25753891",
+  "published": "2026-12-29",
+  "authors": [
+   "He, Yuanlin"
+  ],
+  "summary": "This dataset supports the study &ldquo;How Many Amplitude Readings Certify an Input-Resistor Change in an Inverting Amplifier?&rdquo; It contains numerical results and circuit simulation data for evaluating amplitude-based certification of input-resistor changes in inverting amplifiers. The dataset includes 96 circuit parameter configurations, 384 display vectors, 150 AC simulation points, selected terminal solutions, and 96 simulated measurement configurations. The archived data support comparisons of certification rules, numerical verification of circuit responses, and analysis of measurement uncertainty and loading effects. The archive contains 33 data files in JSON and DAT formats, a README describing the data structure and units, and a SHA-256 checksum manifest. All results are derived from numerical calculations and circuit simulations. No physical hardware measurements or proprietary device models are included.",
+  "doi": "10.5281/zenodo.25753891",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "virtual-chip": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Determination of Spring Constant Using Static and Dynamic Methods – Group 3-E",
+  "url": "https://zenodo.org/records/25752117",
+  "published": "2026-12-24",
+  "authors": [
+   "Tosun, Uğurcan",
+   "Öztürk, Aybars",
+   "Yorulmaz, Yusuf Kaan"
+  ],
+  "summary": "This dataset contains experimental recordings, photographs, Tracker motion analysis data, and a reconstructed Gnuplot fitting script for the determination of the spring constant using static and dynamic methods. The experiment was conducted by Group 3-E for the ME101 Introduction to Mechanical Engineering course at Yeditepe University.",
+  "doi": "10.5281/zenodo.25752117",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Can LLMs Jump Together? Collective Abduction and the Rediscovery of the Equivalence Principle",
+  "url": "https://zenodo.org/records/25753914",
+  "published": "2026-12-29",
+  "authors": [
+   "Vesco, Guglielmo"
+  ],
+  "summary": "Could an artificial intelligence restricted to the scientific knowledge available in 1905 formulate Einstein's equivalence principle and thereby open a route toward general relativity? Zahavy's position paper LLMs can't jump identifies the transition from established knowledge to a new explanatory premise as an abductive bottleneck, arguing that Einstein's physical intuition supplied something that present text-based language models lack. In response, Yong Zheng-Xin argues that interconnected knowledge may enable alternative, more deductive routes to the same theory. We propose a third, compatible perspective: the relevant unit of scientific creativity may be not an individual large language model (LLM), but an organized population of interacting agents. Two distinct mechanisms might support such collective abduction: (i) recognition and development of a rare, unconventional hypothesis and (ii) constructive emergence of a hypothesis through the exchange of individually conventional observations, deductions, and questions. Newtonian free fall illustrates why merely recognizing a mechanical correspondence is insufficient: the substantive leap is to ask whether that correspondence ext",
+  "doi": "10.5281/zenodo.25753914",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AN EXPLAINABLE HYBRID ARTIFICIAL INTELLIGENCE FRAMEWORK FOR INTELLIGENT DATA RECONCILIATION AND ANOMALY DIAGNOSIS IN LEGACY-TO-CLOUD MIGRATION",
+  "url": "https://zenodo.org/records/25744019",
+  "published": "2026-12-29",
+  "authors": [
+   "Somnath Jadhav"
+  ],
+  "summary": "Legacy-to-cloud migration is not complete when data has merely been copied to a target platform. Organizations must establish that records, relationships, business measures and transformation semantics have been preserved. This paper proposes an explainable hybrid artificial intelligence framework for intelligent data reconciliation and anomaly diagnosis across heterogeneous database environments. The framework combines deterministic integrity constraints, schema and record matching, statistical profiling, supervised discrepancy classification, unsupervised anomaly scoring, provenance-linked explanations and a defined business-impact priority score. The evaluation protocol uses TPC-DS as the primary structured-data migration benchmark and the Amazon&ndash;Google Products and Abt&ndash;Buy datasets, in their Magellan benchmark form, as independent record-linkage tests. The paper reports the generated TPC-DS row counts at scale factors 1 and 10, the pair counts of both product datasets, a faultinjection plan covering ten fault classes, entity-disjoint data splits, model settings, baselines, ablations and explanation-quality procedures. Reconciliation, matching and diagnosis have not ",
+  "doi": "10.5281/zenodo.25744019",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Integrating National Education Policy Frameworks and Neurocognitive Models to Enhance Graduate Employability in Indian Higher Education Institutions",
+  "url": "https://zenodo.org/records/25752579",
+  "published": "2026-12-29",
+  "authors": [
+   "Paul A., Stephen",
+   "Vikram, G.",
+   "Juliet, Sujitha",
+   "Samueal, Samkutty",
+   "Kulandai, Arockiam"
+  ],
+  "summary": "Graduate employability in the current job market is not simply about securing an entry-level position. It requires the ability to adapt, learn continuously, and navigate in an ever-dynamic professional market landscape. Traditional employability models focus on skills for junior-level positions and undermine the dynamic cognitive and adaptive capabilities needed for long-term career success. This study examines the employability aspects from the students&rsquo; perspective, focusing on their interpretations and experience on national policies for education namely, the National Education Policy (NEP, 2020) and the National Skill Development Policy (NSDP, 2015), institutional learning ecosystems and engagement in experiential learning. This helps bridge the gap by developing a brain-informed employability model that integrates experiential learning, social innovation engagement, and national education policy frameworks for better employability. The research mines the survey data from higher education students in India. Structural equation modelling was performed on a dataset of 350 respondents to examine multi-level pathways. The results represent a positive cascading process in whic",
+  "doi": "10.5281/zenodo.25752579",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and analysis code for \"When Can Formal Authentication Evidence Be Reused? A Critical Survey for Networked Systems\"",
+  "url": "https://zenodo.org/records/25752493",
+  "published": "2026-12-29",
+  "authors": [
+   "Chen, Chien-Ming",
+   "Liu, Shuangshuang",
+   "Kumari, Saru",
+   "G, Thippa Reddy",
+   "Shojafar, Mohammad",
+   "Hölbl, Marko"
+  ],
+  "summary": "This dataset accompanies the critical survey &ldquo;When Can Formal Authentication Evidence Be Reused? A Critical Survey for Networked Systems.&rdquo; The dataset documents the literature search and study selection, the sources and evidence roles of 62 research reports, and ten cross-protocol case assessments. It includes the planned Web of Science search expressions, configuration-level verification outcomes, and the evidence used to assess the applicability of earlier authentication results following changes to protocol specifications, security requirements, or modeling assumptions. The accompanying analysis covers 192 authentication targets across SAML and EMV configurations, together with eIDAS and 5G EAP-TLS results. The archive contains 43 verification records, including 31 primary runs and 12 preliminary runs, with repository revisions, input hashes, verification commands, and recorded outcomes. Python scripts are provided to reproduce the configuration comparisons and check the consistency of the reported results. Instructions are available in README.md. The offline checks require Python 3.10 or later and use only the standard library. Original data and documentation are li",
+  "doi": "10.5281/zenodo.25752493",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reproducibility Data and Code for Calibration Identifiability and Uncertainty Bounds for Silicon and Silicon Carbide Detectors",
+  "url": "https://zenodo.org/records/25751276",
+  "published": "2026-12-29",
+  "authors": [
+   "Dalporto, BALDO ALBERTO LUIGI"
+  ],
+  "summary": "This dataset contains the reproducibility materials accompanying the revised manuscript &ldquo;Calibration Identifiability and Uncertainty Bounds for Silicon and Silicon Carbide Detectors.&rdquo; It includes the Python source code, model parameters, numerical results, verification outputs, and documentation required to reproduce the analytical and computational results. The numerical analyses use explicitly defined synthetic parameters and include uncertainty propagation, sensitivity analysis, and Monte Carlo verification. No new experimental measurements are reported. The materials support computational reproducibility and do not constitute independent experimental validation of the model.",
+  "doi": "10.5281/zenodo.25751276",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Vertical clearances extracted from the SCAT dataset (Sweden, 2016-2017)",
+  "url": "https://zenodo.org/records/25752158",
+  "published": "2026-12-29",
+  "authors": [
+   "El Ouanbi, Khalid"
+  ],
+  "summary": "This dataset lists 731,105 vertical clearances from the Swedish Civil Air Traffic Control (SCAT) dataset, one row per clearance, over 13 one-week periods from October 2016 to September 2017. Records that only repeat the previous cleared level are removed. Each row gives the time of the clearance, the cleared level, the previous cleared level, the aircraft type, and, when available, the measured level and the altitude selected by the crew at that time. The data are derived from SCAT by J. Nilsson and J. Unger (CC BY 4.0), which must also be cited. The authors of SCAT and LFV did not review or endorse this work. See README.md for the columns and the limits.",
+  "doi": "10.5281/zenodo.25752158",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "An energy-aware robust sliding mode control strategy for heterogeneous fractional-order tumour-immune dynamics",
+  "url": "https://doi.org/10.1504/ijaac.2028.10083080",
+  "published": "2028",
+  "authors": [
+   "Narges Seraj",
+   "Mehdi Siahi",
+   "Fereydoon Nowshiravan Rahatabad",
+   "Soodabeh Soleymani"
+  ],
+  "summary": "",
+  "doi": "10.1504/ijaac.2028.10083080",
+  "arxiv_id": null,
+  "query": "SHA-256 ASIC energy efficiency",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {}
+ }
+]
