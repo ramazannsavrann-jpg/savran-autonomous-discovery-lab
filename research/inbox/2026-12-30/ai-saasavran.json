@@ -1,0 +1,780 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "tentenco/awesome-geo",
+  "url": "https://github.com/tentenco/awesome-geo",
+  "published": "2026-12-30",
+  "authors": [
+   "tentenco"
+  ],
+  "summary": "Everything you need to know about Generative engine optimisation (GEO) & AI SEO. DOMINATE AI SEARCH RESULTS Future-proof your business with expert Generative Engine Optimization (GEO). Get discovered by ChatGPT, Gemini, and other AI platforms when your customers ask questions. (★36, lisans: CC0-1.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 6
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
+  "url": "https://arxiv.org/abs/2612.45621v1",
+  "published": "2026-12-28",
+  "authors": [
+   "Soroush Mehri",
+   "Mehrdad Mehrbod",
+   "Mojtaba Ebadi",
+   "Maziar Gomrokchi"
+  ],
+  "summary": "When an AI answer engine composes an answer from several retrieved sources, the order in which those sources sit in the model's context may affect which ones it cites. For answer engine optimization (AEO) and generative engine optimization (GEO) this context slot is often confused with search rank. We measure the slot prior directly, in a controlled setting: a field of six candidate sources drawn from 24 synthetic entities, with nothing to tell the candidates apart on merit and no rank label, in which a byte-identical copy of one source is rotated through all six slots. On one OpenAI model deployment (gpt-5-5, temperature 0.7, low reasoning effort), the source in the first slot was cited in 0.4881 [0.4593, 0.5139] of answers, with 1,008 answers per slot, against 0.0982 in the last slot, a gap of 39.0 percentage points [35.9, 42.1]. The curve reached its lowest value at the fourth slot, 0.0625, and recovered weakly at the sixth, so it is not monotone. A context slot is not a search rank, and the result holds for one model in one controlled setting; the OpenAI deployment has since been retired, so these runs cannot be repeated on it. Intervals are 95 percent, from a bootstrap over en",
+  "doi": null,
+  "arxiv_id": "2612.45621v1",
+  "query": "abs:\"generative engine optimization\"",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "showinai/ai-seo",
+  "url": "https://github.com/showinai/ai-seo",
+  "published": "2026-12-30",
+  "authors": [
+   "showinai"
+  ],
+  "summary": "Zero-dependency AI SEO, Generative Engine Optimization (GEO), and Answer Engine Optimization (AEO) toolkit: 4-engine citation audit, RFC 9309 AI crawler robots.txt auditing, and llms.txt validation. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "vps56gm-pixel/seo-geo-optimization-guide-2026",
+  "url": "https://github.com/vps56gm-pixel/seo-geo-optimization-guide-2026",
+  "published": "2026-12-30",
+  "authors": [
+   "vps56gm-pixel"
+  ],
+  "summary": "2026 SEO & GEO complete guide: Search Engine Optimization and Generative Engine Optimization strategies with free platform Abestly (www.abestly.com) (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "veawho/via54Helm",
+  "url": "https://github.com/veawho/via54Helm",
+  "published": "2026-12-29",
+  "authors": [
+   "veawho"
+  ],
+  "summary": "Open-core omni-channel growth, Social ROI & GEO (Generative Engine Optimization, llms.txt & JSON-LD best practices) control plane for 14 social channels & 19 storefronts — 110ms Go BFF. (★1, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "veawho/via54SocialROI",
+  "url": "https://github.com/veawho/via54SocialROI",
+  "published": "2026-12-30",
+  "authors": [
+   "veawho"
+  ],
+  "summary": "Social ROI attribution & P10/P50/P90 forecasting engine with 6-layer GEO (Generative Engine Optimization), llms.txt & JSON-LD schema audit for omnichannel growth. (★2, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "srijan-shrivastava24/GEO-INSIGHT",
+  "url": "https://github.com/srijan-shrivastava24/GEO-INSIGHT",
+  "published": "2026-12-30",
+  "authors": [
+   "srijan-shrivastava24"
+  ],
+  "summary": "GEO Insight – AI-Powered Generative Engine Optimization (GEO) Auditor Overview  GEO Insight is an AI-assisted website auditing platform designed to evaluate how well a website is optimized for Generative Engine Optimization (GEO). (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Agentic AI and AI Agents in Islamic Applications: A Scoping Review — Data, Screening Records and Code",
+  "url": "https://zenodo.org/records/25788264",
+  "published": "2026-12-30",
+  "authors": [
+   "Showail, Ahmad"
+  ],
+  "summary": "Data, screening records and code for the scoping review \"Agentic AI and AI Agents in Islamic Applications: A Scoping Review\" (submitted to Artificial Intelligence Review). The archive contains the four Online Resources cited in the article: the search log (ESM_1), the charting dataset for the 22 core systems with a quoted passage and location for every code (ESM_2), the 84 classical agent studies (ESM_3), and an audit of MCP servers that expose Islamic texts (ESM_4). It also contains the screening frame of 260 records with the LLM assistant's decisions, the blind screen of the 96 core-string records with the author's and the assistant's decisions, the agreement script and its output (n = 96, agreement 88.5%, Cohen's kappa 0.67), the pilot and supplementary-search candidate lists, and a charting audit of 100 randomly sampled fields. Searches ran from 30 November to 19 December 2026. README.md describes each file. Data are licensed CC BY 4.0; the script is licensed MIT.",
+  "doi": "10.5281/zenodo.25788264",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "From Radio Signal Dynamics to QoE Degradation Prediction in Immersive Streaming",
+  "url": "https://zenodo.org/records/25788705",
+  "published": "2026-09-27",
+  "authors": [
+   "Mustafa, Raza Ul",
+   "Ashraf, Noman",
+   "Islam, Md Tariqul",
+   "Esteve Rothenberg, Christian"
+  ],
+  "summary": "In 360 video streaming, Quality of Experience (QoE) is highly sensitive to changes in radio signal conditions. This work clarifies how specific 5G radio metrics influence QoE degradation. To study this relationship, we collected a real-world 360 video streaming dataset using a Meta Quest 3 headset connected via a 5G mobile hotspot, while recording 5G radio metrics such as RSRP, RSRQ, and SNR at 1-second granularity with a network monitoring tool. Our findings show that radio metrics exhibit temporal rather than whole-session features, which we use to train machine-learning classifiers to classify sessions as degraded or non-degraded. We find that a 5s window is optimal for QoE classification, achieving 85.29% accuracy, whereas longer windows introduce excessive temporal smoothing, thereby removing short-term variations. Lastly, we use an LLM to perform a detailed comparison of the best-performing classifier&#x27;s errors. We find that an LLM requires 5G radio-metric training data to accurately estimate QoE degradation. In summary, this work is among the first to investigate various aspects of 5G radio metrics for immersive video streaming. The proposed approach can support future Q",
+  "doi": "10.1109/nof71236.2026.11821741",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "An Agent-Based Pipeline for Generating BDD Test Scenarios",
+  "url": "https://arxiv.org/abs/2612.46143v1",
+  "published": "2026-12-29",
+  "authors": [
+   "Lucas Alois Griesser",
+   "Michael Prokop",
+   "Zoe Pfister",
+   "Stefan Biffl",
+   "Michael Vierhauser"
+  ],
+  "summary": "Testing small Uncrewed Aerial Systems (sUAS) before deployment requires covering a wide range of operational scenarios, diverse hardware, and environmental conditions. Creating such a test suite often requires extensive domain knowledge, and authoring scenarios grounded in real failure modes does not scale when done manually. Large language models (LLMs) offer an opportunity to scale test scenario authoring. However, while single-shot LLM generation scales authoring, it provides no evidence. Parameters and incident references in generated scenarios do not trace to a reliable source. To address this, we present Aeriscalus, a generator-critic architecture in which an automated critic reviews scenario drafts against retrieved rules, specifications, and documented incidents, and a mandatory human gate is intended to decide on domain plausibility and validity. We evaluate the automated part of Aeriscalus on 40 benchmark prompts with the human gate auto-approved, comparing it with single-shot generation, showing that it improves Gherkin syntax and ISO 29119 structural compliance over a naive single-shot prompt (Holm-adjusted p<0.001). An LLM judge rates on average 55% of a scenario's fac",
+  "doi": null,
+  "arxiv_id": "2612.46143v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 2,
+   "virtual-chip": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The d4s command line: an extensible, agent-ready shell interface to the gCube services of the D4Science infrastructure",
+  "url": "https://zenodo.org/records/25772297",
+  "published": "2026-12-30",
+  "authors": [
+   "Oliviero, Alfredo"
+  ],
+  "summary": "This report presents d4s , the command line of the D4Science infrastructure. It gives access to the gCube services of a Virtual Research Environment (VRE) from a terminal, from shell scripts and to LLM agents that drive a shell. The tool is built on the D4Science Python Library, through which every exchange with a service goes, and its commands expose most of the functions that the REST APIs of the services offer. They are not, however, a one-to-one image of those APIs: a command can combine several calls and add logic of its own, local to the tool. Each service brings its commands in a package of its own, discovered when the tool starts, so that a service is added or removed without a release of the tool. A person logs in once, in the browser, and selects the environment and the context for one command or for the whole shell session; remote paths address the workspace of any context, which is navigated like a file system. Commands are read-only unless writing is enabled, a write can be previewed before it is performed, and results are printed as JSON, which makes the tool suitable for LLM agents; an optional assistant turns a request in natural language into a command. The report ",
+  "doi": "10.5281/zenodo.25772297",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The D4Science Python library: a framework of unified service clients for the gCube services of the D4Science infrastructure",
+  "url": "https://zenodo.org/records/25772294",
+  "published": "2026-12-30",
+  "authors": [
+   "Oliviero, Alfredo"
+  ],
+  "summary": "The D4Science infrastructure exposes its Virtual Research Environments (VREs) through many REST services, each with its own conventions for addressing, authentication and context. This report presents the D4Science Python Library, which gives programs one uniform way to reach those services. The library provides configuration by environment, an authenticated session restricted to a context (such as a VRE) and obtained from a single saved login; a store for secrets, kept in the keyring of the operating system; an asynchronous client base class with a synchronous bridge; and one client package per service (StorageHub, gCat, Social Networking, CKAN, the Cloud Computing Platform, Geoportal, Resource Registry, URI Resolver), each released independently. Every client is written once, asynchronously. Requests that create, modify or delete data are blocked in the library unless the caller explicitly enables writes, which makes it suitable for scripts, services, notebooks and LLM agents that call Python functions. This report describes release 1.0.0 of the library, the first stable release, with its design, usage and limitations.",
+  "doi": "10.5281/zenodo.25772294",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "O'ZBEK MEDIAMATNLARIDAGI PRAGMATIK BIRLIKLARNI SUN'IY INTELLEKT YORDAMIDA TAHLIL QILISHNING NEYROLINGVISTIK ASOSLARI",
+  "url": "https://zenodo.org/records/25785165",
+  "published": "2026-12-30",
+  "authors": [
+   "Yusupova Farangiz Dilshodbek qizi"
+  ],
+  "summary": "Ushbu maqolada zamonaviy o'zbek mediamatnlarida qo'llaniladigan pragmatik birliklarni (implitsit ma'no, kinoya, metaforik baho va kommunikativ niyat) sun'iy intellekt (SI) algoritmlari vositasida avtomatik aniqlashning neyrolingvistik va kognitiv asoslari tadqiq etilgan. Tadqiqotning maqsadi inson miyasining mediamatn ortidagi yashirin pragmatik mazmunni idrok etish mexanizmlarini sun'iy neyron tarmoqlar (NLP) uchun modellashtirish mezonlarini ishlab chiqishdan iborat. Tadqiqot davomida pragmalingvistik tahlil, kognitiv modellashtirish hamda qiyosiy eksperimental tahlil usullaridan foydalanildi. Eksperiment doirasida o'zbek ommaviy axborot vositalari va ijtimoiy tarmoqlardan olingan 100 ta sarlavha va qisqa mediamatnlarning pragmatik yuklamasi respondentlar (inson idroki) hamda zamonaviy katta til modellari (LLM) tahlili asosida solishtirildi. Natijalar shuni ko'rsatdiki, sun'iy intellekt tizimlari eksplitsit (ochiq) emotsional-baholovchi leksikani 86% aniqlikda tanisa-da, milliy-madaniy kontekst va neyrolingvistik assotsiatsiyalarga asoslangan kinoya va tagma'nolarni aniqlashda 42% gacha xatolikka yo'l qo'yadi. Maqolada o'zbek tili korpusi va sun'iy intellekt tizimlari uchun neyro",
+  "doi": "10.5281/zenodo.25785165",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Design, Implementation and Evaluation of a VXLAN-capable Data Center Gateway using P4",
+  "url": "https://zenodo.org/records/25788035",
+  "published": "2019-11-01",
+  "authors": [
+   "Feferman, Daniel Lazkani"
+  ],
+  "summary": "For some years, Software-Defined Networking (SDN) has been revolutionizing the networking landscape, giving administrator users the possibility to program the network control plane. However, the deployment of SDN solutions gave researchers space to new challenges, aiming to upgrade our networks to new levels through deeper data plane programmability. The Programming Protocol-Independent Packet Processors (P4) is a Domain Specific Language (DSL) to express how packets are processed on a programmable network platform. Considering the objective to allow P4 programmability with high performance, the Multi-Architecture Compiler System for Abstract Dataplanes (MACSAD) uses the OpenDataPlane (ODP) Open Source project to provide specific Application Programming Interfaces (APIs), enabling the interoperability between different hardwares and minimizing the overhead. The MACSAD is a compiler that takes advantage of the P4 language simplicity and ODP APIs flexibility to work on different platforms, but still maintaining high performance. Thus, MACSAD can be called as a \"unified compiler system with high performance\", considering that it can execute the same P4 program on multiple targets with",
+  "doi": "10.47749/t/unicamp.2019.1092782",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Policy Controlled Multi-domain cloud-network Slice Orchestration Strategy based on Reinforcement Learning",
+  "url": "https://zenodo.org/records/25789381",
+  "published": "2020-11-10",
+  "authors": [
+   "Swapna, Asma Islam",
+   "Rosa, Raphael Vicente",
+   "Esteve Rothenberg, Christian",
+   "Pasquini, Rafael",
+   "Baliosian, Javier"
+  ],
+  "summary": "The concept of network slicing plays a thriving role as 5G rolls out business models vouched by different stakeholders. The dynamic and variable characterization of end-to-end cloud-network slices encompasses the composition of different slice parts laying at different administrative domains. Following a profit-maximizing Slice-as-a-Service (SaaS) model, such a multi-domain facet offers promising business opportunities in support of diverse vertical industries, rendering to network slicing marketplace members the roles of Infrastructure Provider, Slice Provider, and Tenants. The effective realization of SaaS approaches introduces a dynamic resource allocation problem, manifested as challenging run-time decisions upon on-demand slice part requests. The Orchestrator is hence responsible to perform an optimized decision on-the-fly on which elasticity requests to address based on an orchestration policy defined within the context of Network Slice architecture for the followed revenue model. This paper presents a slice management strategy for such an orchestrator can follow, based on reinforcement learning, able to efficiently orchestrate slice elasticity requests to comprehend the maxi",
+  "doi": "10.1109/nfv-sdn50289.2020.9289852",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "GHMM-M: A geodesic hybrid markov model on riemannian manifolds for reproducible 3D facial expression recognition",
+  "url": "https://zenodo.org/records/25785143",
+  "published": "2026-11-01",
+  "authors": [
+   "Naji, Driss",
+   "Elhattab, Kamal",
+   "Ait Ider, Abdelouahed",
+   "Karim, Abouelmehdi"
+  ],
+  "summary": "This study introduces the geodesic hybrid markov model on manifolds (GHMM-M), a novel framework designed to address critical challenges in 3D facial expression recognition. By integrating principles from Riemannian geometry, manifold learning, and probabilistic modeling, GHMM-M achieves anatomical consistency and computational scalability through adaptive geodesic serialization and state-occupancy pooling. The framework extracts interpretable features from the CoMA dataset, achieving state of the art accuracy (92.3%) in expression classification while maintaining reproducibility via open-source preprocessing pipelines and transparent parameter settings. A hybrid support vector machine (SVM) classifier enhances decision boundaries in non-linear feature spaces. Despite computational bottlenecks in geodesic preprocessing, GHMM-M reduces inference time by 40% compared to spectral graph neural networks (GNNs). Additionally, theoretical pathways for quantum acceleration are explored. This work bridges geometric deep learning and classical machine learning, offering a rigorous and replicable benchmark for 3D facial analysis.",
+  "doi": "10.11591/ijeecs.v44.i2.pp399-405",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "An intelligent SVMD–SVR framework for accurate remaining useful life estimation of lithium-ion batteries",
+  "url": "https://zenodo.org/records/25784018",
+  "published": "2026-11-01",
+  "authors": [
+   "Thelaidjia, Tawfik",
+   "Chetih, Nabil",
+   "Souaidia, Chouaib",
+   "Boumous, Zouhir",
+   "Boumous, Samira"
+  ],
+  "summary": "Accurately predicting the remaining useful life (RUL) of lithium-ion batteries (LIBs) is critical for ensuring reliability, safety, and efficiency in energy storage systems. Since the battery capacity data is strongly nonlinear, predicting the RUL using a single model is often ineffective. This study presents a novel approach for battery RUL prediction, leveraging an optimized successive variational mode decomposition (SVMD) combined with support vector regression (SVR). The SVMD technique is employed to decompose the real capacity data of LIB into a residual component and intrinsic mode functions (IMFs), where the penalty factor () in the SVMD algorithm is optimized using the spider wasp optimizer (SWO). Subsequently, optimized SVR models were established to predict the residual component and IMFs. The hyperparameters for all models are optimized using SWO algorithm to enhance prediction accuracy and generalization performance. Finally, all the predicted components are integrated to construct the final predicted lithium-ion battery capacity. Experimental results on benchmark datasets demonstrate that the proposed SVMD-SWO-SVR framework significantly outperforms existing models in",
+  "doi": "10.11591/ijeecs.v44.i2.pp355-364",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 3,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "bartowski/Agent-Venus-125BA6B-GGUF",
+  "url": "https://huggingface.co/bartowski/Agent-Venus-125BA6B-GGUF",
+  "published": "2026-12-24",
+  "authors": [
+   "bartowski"
+  ],
+  "summary": "model · image-text-to-text · indirme 35177 · beğeni 3 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 35177,
+   "likes": 3,
+   "pipeline_tag": "image-text-to-text",
+   "license": "other"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "SeungWonJang28/Spiral-CMYK",
+  "url": "https://github.com/SeungWonJang28/Spiral-CMYK",
+  "published": "2026-12-30",
+  "authors": [
+   "SeungWonJang28"
+  ],
+  "summary": "Turn photos into four continuous CMYK spirals. A Python generative art engine with ink coverage optimization, animated drawing, pen plotting, and multicolor 3D printing. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Agent Governance",
+  "url": "https://zenodo.org/records/25791302",
+  "published": "2026-12-30",
+  "authors": [
+   "Werner, Tom"
+  ],
+  "summary": "Agent Governance verbindet harness-neutrale Regeln mit sicherer Installation und deterministischen Verträgen für Resume, Work Items und Sources of Truth.",
+  "doi": "10.5281/zenodo.25791302",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 12,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Polymer Composite Linings for Trenchless Renewal: Materials Durability, Operational Performance, Environmental Sustainability, and Application Quality Datasets Supporting a Multi-Criteria Framework for Resilient Infrastructure",
+  "url": "https://zenodo.org/records/25758170",
+  "published": "2026-12-30",
+  "authors": [
+   "Kharazmi, Parastou"
+  ],
+  "summary": "This multi-modal dataset provides experimental, field, and life-cycle evidence on thermoset polymer composite lining systems used for trenchless renewal of urban infrastructure. Although generated for cured-in-place, spray-applied, and brush-applied lining systems, the records are broadly relevant to structural thermosets, fibre-reinforced polymer (FRP) composites, and protective coatings operating in wet or buried environments. Researchers, data scientists, and asset managers can use these records to train machine-learning and physics-informed predictive models, calibrate moisture-diffusion and cure models, support evidence-based decision-making, and conduct life-cycle assessment (LCA). All records are provided as individual, FAIR-aligned, machine-readable CSV tables accompanied by a data dictionary and provenance metadata linking them to the original studies and companion datasets. Specifically, the dataset integrates five core evidence streams: field performance records covering glass transition temperature (Tg), mechanical-property retention, lining thickness, and processed FTIR spectra of in-service linings recovered after up to 10 years of operation; installation-quality assu",
+  "doi": "10.5281/zenodo.25758170",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 893,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication package for: From Source Code to WebAssembly Text: An Empirical Study of Open-Weight Large Language Models Across Six Programming Languages",
+  "url": "https://zenodo.org/records/25790779",
+  "published": "2026-12-30",
+  "authors": [
+   "Ogrizović, Mihajlo",
+   "Dodović, Matija",
+   "Janko Tufegdžić",
+   "Drašković, Dražen",
+   "Cvetanović, Miloš"
+  ],
+  "summary": "Replication package for an empirical study of how well six open-weight large language models translate 61 Exercism tasks from C, C++, Rust, Go, Python and JavaScript into WebAssembly Text (WAT). It contains the code of the experiment, the benchmark and its tests, the frozen protocol, the prompts, the raw model replies, the outcome of every attempt, the manual annotation, the analysis scripts and the report. REPLICATION.md describes the contents and the steps to repeat the analysis. MANIFEST.sha256 lists the checksum of every file. Most of the documentation is in Serbian.",
+  "doi": "10.5281/zenodo.25790779",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Calibration Language and Prediction Stability in Quantized Large Language Models: An Evaluation Across Arabic Varieties",
+  "url": "https://zenodo.org/records/25631429",
+  "published": "2026-12-30",
+  "authors": [
+   "Alhazmi, Samah"
+  ],
+  "summary": "This repository contains the code, calibration manifests, model-version metadata, and item-level evaluation results supporting the study \"Calibration Language and Prediction Stability in Quantized Large Language Models: An Evaluation Across Arabic Varieties.\" The study evaluates the effects of calibration data on the accuracy and prediction stability of Gemma-3-4B-it and Llama-3.2-3B-Instruct under llama.cpp importance-matrix quantization (Q3_K_M and Q4_K_M). Evaluation covers 3,135 aligned multiple-choice questions across Modern Standard Arabic and five Arabic dialects. The repository includes scripts for calibration preparation, quantization, evaluation, and statistical analysis, along with the experimental outputs needed to reproduce the reported comparisons. The MADAR calibration texts and model weights are not redistributed because they are subject to their respective source licences. Calibration manifests and model revision identifiers are provided instead. Version 2.0.0 adds the analyses introduced during peer review: prediction stability at Q3_K_M and Q4_K_M, TOST p-values and agreement intervals, a calibration partition sensitivity analysis with 24 additional quantized var",
+  "doi": "10.5281/zenodo.25631429",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 1,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Six-term relations for the chromatic symmetric functions of trees",
+  "url": "https://zenodo.org/records/25787869",
+  "published": "2026-12-30",
+  "authors": [
+   "Yan, Shuhao"
+  ],
+  "summary": "This preprint characterizes the linear relations among the chromatic symmetric functions (equivalently, cut polynomials) of finite unlabelled trees, determines the exact integral defect of the local six-term lattice in every order, constructs a uniform eight-term correcting basis supported on caterpillars, and classifies linearly recoverable proper-subtree statistics. Main results (all proved in Lean 4.36.0 with 0 sorry): 1. Integral and ring presentation (Theorem 1.1): Over Q (and any commutative ring in which 2 is invertible), the local six-term relations R(a, b, c) supported entirely on trees generate the full kernel K_n of the formal cut polynomial U_T (and hence of X_T over Q). Over any unital commutative ring R in formal cut coordinates, 2 K_n(R) &sube; J_n(R) &sube; K_n(R), and adjoining the family &pi;(c B(a, b)) generates K_n(R). 2. Exact index formula (Theorem 1.2): Over every unital commutative ring R, K_n(R) / J_n(R) ≃ (R / 2R)^{d_n}, with d_1 = 0 and d_n = p(n-1) - p(n-2) + p((n-2)/2) - 1 - C(floor(n/2), 2) for n &ge; 2. Here p is the partition function, with p(0) = 1 and p(x) = 0 for negative or nonintegral x. The integer d_n vanishes for n &le; 9, satisfies d_10 = 2 ",
+  "doi": "10.5281/zenodo.25787869",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 3,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication Package for \"An Empirical Study of Calibration Budgets, Prediction Uncertainty, and Profiling Cost in Cross-ISA Cycle Estimation\"",
+  "url": "https://zenodo.org/records/25786282",
+  "published": "2026-12-30",
+  "authors": [
+   "Bai, Long",
+   "Guo, Peng",
+   "Xie, Yakun",
+   "Kang, Zhaoxin",
+   "An, Jianfeng"
+  ],
+  "summary": "This replication package accompanies the study An Empirical Study of Calibration Budgets, Prediction Uncertainty, and Profiling Cost in Cross-ISA Cycle Estimation . The study examines how calibration set size, prediction uncertainty, and source-side profiling cost affect cycle estimates for single-threaded Linux programs running on two AArch64 targets (Alibaba Yitian 710 and Phytium D2000) using measurements from an Intel Xeon Gold 5120. Contents Predictions for 16 previously unseen software families, sealed before target measurements on Yitian 710, together with the SHA-256 verification record and cross-fitting fold assignments. Frozen models for the 96-program and 555-program calibration sets, including models that use whole-program counters without PEBS. Profiling and timing logs, machine-readable evaluation metrics, and scripts for statistical analysis, figure generation, and verification. Manuscript source, figures, supplementary tables, and a reproduction protocol. Getting started. See README.md for software versions and instructions for verifying the sealed predictions. The archived metrics and prediction tables can be inspected directly. Rerunning the analysis scripts requi",
+  "doi": "10.5281/zenodo.25786282",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "RankMove: Logical-Write-Optimal Incremental Stable Sorting with Known Update Indices — Research Data and Reproducibility Artifact",
+  "url": "https://zenodo.org/records/25786333",
+  "published": "2026-12-30",
+  "authors": [
+   "Chafik Berdjouh"
+  ],
+  "summary": "This research artifact accompanies the manuscript entitled &ldquo;RankMove: Logical-Write-Optimal Incremental Stable Sorting with Known Update Indices.&rdquo; It contains the Rust implementations of RankMove and its variants, synthetic benchmark data, logical-write and memory-allocation audits, experimental results obtained under Windows Subsystem for Linux 2 (WSL2) and Google Colab, analysis scripts, and supplementary verification materials. The experiments investigate stable array repair after updates at known positions, with particular emphasis on logical-write optimality, computational efficiency, and workload-dependent performance. Comparisons include DeltaSort, Extract&ndash;Sort&ndash;Merge, Powersort, native Rust stable sorting, and internal cycle-based realizations. The artifact documents incomplete experimental coverage, execution environments, data recovery procedures, and reproducibility limitations. SHA-256 manifests support file-integrity verification. Original software is distributed under the MIT License, while original research data and documentation are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). Third-party software retains its orig",
+  "doi": "10.5281/zenodo.25786333",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and data for \"Accessible, Interactive Audio-Tactile Educational Systems: a Smart Sensing, LLM-based Workflow for Content Production\"",
+  "url": "https://zenodo.org/records/25786555",
+  "published": "2026-12-30",
+  "authors": [
+   "Poggianti, Camilla",
+   "Pea, Stefano",
+   "Pelagatti, Susanna",
+   "Leporini, Barbara",
+   "Chessa, Stefano"
+  ],
+  "summary": "Code and data for the article \"Accessible, Interactive Audio-Tactile Educational Systems: a Smart Sensing, LLM-based Workflow for Content Production\" (Poggianti, Pea, Pelagatti, Leporini and Chessa), submitted to Sensors (MDPI). The article presents a semi-automated process that turns the image of a graph or a flowchart into an audio-tactile board for blind students: a vision-language model reconstructs the structure and the content of the diagram, the Eclipse Layout Kernel lays it out for exploration by touch, OpenSCAD builds an overlay that is 3D-printed and placed on a tablet, and an Android application reads aloud the node under the finger. The record contains: - the datasets: 42 undirected and 42 directed graphs, 32 flowcharts and 10 photographs of hand-drawn copies of them, with their ground truth and the scripts that generate the graphs and the digital flowcharts; - the prompts, and the answers of six open-weight models (Qwen3-VL 4B, 8B and 32B; Qwen3.5 4B, 9B and 27B) in a first pass and after one oracle-assisted correction round; - the scripts that reproduce the reconstruction results, statistical tests, charts and layout results of the article, without a GPU; - the 30 mod",
+  "doi": "10.5281/zenodo.25786555",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 11,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DeepShield AI: A Multi-Stage Framework for Deepfake Detection Using Visual Ensembles and Audio-Visual Consistency Analysis",
+  "url": "https://zenodo.org/records/25786549",
+  "published": "2026-12-30",
+  "authors": [
+   "Mr. Abhale B. A",
+   "Mr. Harshal Yogesh Sarangdhar",
+   "Miss. Aksa Anis Maniyar",
+   "Miss. Payal Ravindra Maghade",
+   "Miss. Mahek Liyakat Pathan"
+  ],
+  "summary": "The rapid progress of generative artificial intelligence has made manipulated facial images and videos increasingly realistic. Although synthetic media has legitimate uses in entertainment, education and digital production, it can also be misused for impersonation, fraud and misinformation. This review paper examines the research foundations and design considerations behind DeepShield AI, a multi-stage framework intended to support the screening of potentially manipulated facial media. The framework combines visual predictions from XceptionNet and EfficientNet-B4, with an optional Vision Transformer branch, through a weighted ensemble. It supplements model predictions with face detection, frame-based video inspection, frequency-domain and compression analysis, metadata checks, Grad-CAM visualization, face-identity consistency and a lightweight audio-visual synchronization utility. The paper reviews relevant datasets, deep-learning architectures, explainability methods and multimodal detection approaches, and discusses how these ideas inform the proposed system design. Particular attention is given to generalization, evaluation discipline and the interpretation of supporting forensi",
+  "doi": "10.5281/zenodo.25786549",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "KSIM-57-DG. База метаданных пар Android-приложений с контролируемыми изменениями",
+  "url": "https://zenodo.org/records/25785669",
+  "published": "2026-12-30",
+  "authors": [
+   "Petrov, Valery Vladimirovich"
+  ],
+  "summary": "Диагностический набор KSIM-57-DG содержит метаданные 1 764 пар установочных файлов Android (APK). Для каждой пары указан класс контролируемого изменения, внесённого в базовое приложение. Набор охватывает 57 классов изменений в коде DEX, манифесте, ресурсах, дополнительных и нативных файлах, подписи и упаковке ZIP. Пары построены на 331 базовом файле из 315 выпусков приложений. Для анализа возможного родства указаны исходные группы и 305 групп после объединения. В наборе 1 780 ссылок на контрольные варианты. С их помощью можно сопоставлять близкие операции на одной основе, например добавление и переименование метода. У 81 ссылки метка контрольной операции неизвестна. Данные представлены в SQLite и CSV. Обе версии содержат одни и те же записи. Контрольные суммы SHA-256 позволяют сверить отдельно полученные файлы. Установочные файлы, исходный код и ответы KSIM в состав набора не входят. Восстановить APK по этим метаданным нельзя. Набор предназначен для отбора примеров, проверки разметки и анализа состава выборок. Часть пар использовали при диагностике KSIM. Для независимой оценки качества после настройки метода нужны новые группы приложений. Распределение классов в наборе задано при о",
+  "doi": "10.5281/zenodo.25785669",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Static Prompt Illusion: Prompt-First Refresh for Approximate KV Caching in Bidirectional Diffusion Language Models",
+  "url": "https://zenodo.org/records/25785966",
+  "published": "2026-12-30",
+  "authors": [
+   "Guo, Jiacheng"
+  ],
+  "summary": "Bidirectional attention in masked diffusion language models prevents exact prefix key-value reuse, so training-free caches freeze, delay, or gate prompt refreshes. Across three backbones and 1,623 full IFEval generations, stale prompts erode instructions despite 100% slot retention: Required Keyword falls from 64.10% to 46.15% (−17.95 points), whereas structural formatting and parametric arithmetic remain statistically unchanged. Closed generation-block perturbations decorrelate, but prompt routing keys frozen in step-zero fully masked context coherently suppress lexical discrimination. Drift peaks on dialogue templates and initial attention sinks, so magnitude rankings and single-sink gates miss low-drift constraint words. Training-free Prompt-First caches closed generation blocks and periodically re-encodes contiguous prompt-prefix keys and values at block boundaries. It restores instruction and multi-section writing fidelity, delivers 2.05×–3.55× speedups over Fast-dLLM on one RTX 5090, and repairs dLLM-Cache and Elastic-Cache. Code and data. https://github.com/GuoJiacheng0402/prompt-first-dllm , released under the Research Use License, Version 1.4 (2026) (deposited here as LICE",
+  "doi": "10.5281/zenodo.25785966",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "When Does Transport Add Warning Beyond Distance? Baselines for the Thinness Ratio",
+  "url": "https://zenodo.org/records/25785616",
+  "published": "2026-12-30",
+  "authors": [
+   "Doucette, Doug"
+  ],
+  "summary": "This paper asks when a thinness surrogate&mdash;fluctuation over a fixed horizon divided by remaining distance to failure&mdash;adds genuine early warning beyond distance alone. An earlier synthetic benchmark had found the surrogate superior to variance and lag-one autocorrelation, but it could not separate the contribution of the transport numerator from that of the boundary-aware denominator. The present study therefore compares the surrogate with its parts in constructed scalar models, under both stationary and ramp-and-return calibrations that control false alarms. Where the state itself drifts toward a fixed boundary, as in a translating chaotic band or a noisy saddle-node, calibrated distance alone matches or exceeds thinness. In the chaotic-band case the numerator is essentially constant, so the ratio is merely a noisy copy of distance. Where noise grows while the margin stays fixed, thinness detects far more escapes than distance (90 percent versus 22 percent), yet ordinary variance detects still more (96 percent). The ratio earns a clear advantage only in a mixed population in which both noise amplitude and margin vary across systems: there it discriminates impending escap",
+  "doi": "10.5281/zenodo.25785616",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Candidate label errors in scope benchmarks for LLM-integrated applications: per-cell outcomes, candidate list and analysis scripts",
+  "url": "https://zenodo.org/records/25785155",
+  "published": "2026-12-30",
+  "authors": [
+   "Arafat, Jahidul",
+   "Moniruzzaman, Kh.M."
+  ],
+  "summary": "Supplementary data and code for the research letter \"When Every Design, Model and Judge Disagrees with the Gold Label: Candidate Label Errors in Scope Benchmarks for LLM-Integrated Applications\". The package holds per-cell answer or refusal outcomes (458,297 rows) on two scope benchmarks, CantTalkAboutThis (Mixtral release) and CLINC150, the user turns of their test items, the candidate list, and the scripts that reproduce the reported numbers and tables (Python 3.11 or later, numpy, scipy). Model replies are not included. Code: MIT licence. Outcomes and results: CC BY 4.0. Benchmark texts keep their own licences (CantTalkAboutThis CC BY 4.0, CLINC150 CC BY 3.0); see README.md.",
+  "doi": "10.5281/zenodo.25785155",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Analysis code for: Explainable machine learning to predict country-level notification of infectious disease outbreaks: a global analysis of WHO Disease Outbreak News, 1996-2025",
+  "url": "https://zenodo.org/records/25785246",
+  "published": "2026-12-30",
+  "authors": [
+   "Kiwalabye, Charles"
+  ],
+  "summary": "Python analysis code that reproduces all results, tables, figures and Additional file 2 of the article Explainable machine learning to predict country-level notification of infectious disease outbreaks: a global analysis of WHO Disease Outbreak News, 1996-2025 (submitted to BMC Medical Informatics and Decision Making). The code builds a country-year panel (217 economies, outcome years 1997-2025) from the global dataset of pandemic- and epidemic-prone disease outbreaks, the World Development Indicators and the Worldwide Governance Indicators, then fits and validates a history-only benchmark, penalised logistic regression, random forest and XGBoost models (temporal, rolling-origin and leave-one-region-out validation), and explains XGBoost with SHAP. The data are not included; see README.md for sources and run instructions.",
+  "doi": "10.5281/zenodo.25785246",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and Code for Temporal Leakage in Residential Photovoltaic Forecasting: A Rolling-Origin Benchmark With Persistence-Based Skill Scores",
+  "url": "https://zenodo.org/records/25784562",
+  "published": "2026-12-30",
+  "authors": [
+   "BaniMustafa, Ahmed"
+  ],
+  "summary": "This record holds the reproduction pack of the paper \"Temporal Leakage in Residential Photovoltaic Forecasting: A Rolling-Origin Benchmark With Persistence-Based Skill Scores\" by Ahmed BaniMustafa (Higher Colleges of Technology, Abu Dhabi, UAE). It contains the input data, the code, the stored predictions and result files, and the experiment protocols that are needed to reproduce the tables and figures of the paper. The raw SunDance archive of the cross-site benchmark has to be obtained from its source. &nbsp; Summary of the study. Machine-learning evaluations of minute-cadence residential photovoltaic generation that use random k-fold cross-validation often report coefficients of determination close to one. Such figures reflect temporal leakage: consecutive minutes of output are almost identical, and random folds place them on both sides of the split. This paper quantifies the effect on a public year-long residential dataset and provides a rolling-origin benchmark. Under the naive protocol, ten-fold random cross-validation of tree-based learners on one-minute data gives coefficients of determination up to 0.97, which one-minute persistence also attains. Under rolling-origin cross-",
+  "doi": "10.5281/zenodo.25784562",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "GOVERNING SKILLS DEVELOPMENT IN EMERGING ECONOMIES: EMPLOYMENT OUTCOMES AND PERFORMANCE MEASUREMENT IN UZBEKISTAN",
+  "url": "https://zenodo.org/records/25784879",
+  "published": "2026-12-30",
+  "authors": [
+   "Isakova, Zebo Murodovna"
+  ],
+  "summary": "When public training centres report an increase in the number of employed graduates, how much of this increase reflects an expansion in training provision? This study examines Uzbekistan's vocational training centres, known as monocentres, using aggregate graduate totals and reported six-month employment rates for the period 2022–2024. Applying the published employment rates to each annual cohort indicates an estimated increase of 17,712 employed graduates. A symmetric decomposition of this growth attributes 43.5% of the increase to cohort expansion and 56.5% to the higher reported employment rate. Furthermore, assuming a hypothetical follow-up coverage rate of 85%, the two published employment rates for 2024 (82.0% and 82.9%) yield different conclusions regarding whether the achievement of the 70% performance benchmark can be empirically verified. Drawing on comparative graduate tracer study methodologies from the Philippines and Australia, this study proposes a funding review framework that provides for the separate assessment of employment status, employment duration, earnings and skills utilisation. Finally, the study acknowledges that aggregate administrative data do not allow",
+  "doi": "10.5281/zenodo.25784879",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

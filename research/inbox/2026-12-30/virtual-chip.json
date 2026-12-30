@@ -1,0 +1,415 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quantized CNV Equalization for MIMO Channels with Memory on a Zynq FPGA",
+  "url": "https://zenodo.org/records/25790165",
+  "published": "2026-01-01",
+  "authors": [
+   "Poma, Jeison Alfredo Magallanes",
+   "Soares, Jonathan Aguiar",
+   "Freitas, Icaro Menezes Saraiva de",
+   "Esteve Rothenberg, Christian",
+   "Arantes, Dalton Soares",
+   "Cavallari, Marco Roberto"
+  ],
+  "summary": "Embedded machine learning enables latencysensitive signal processing at the network edge, but neural receivers on small FPGA platforms require careful quantization and hardware co-design.This paper presents a quantized convolutional neural network (CNN) equalizer for a real-valued 2 × 2 BPSK MIMO channel with finite memory, implemented on a Digilent Zybo-Z7-20 Zynq-7020 board using Brevitas, QONNX, FINN, Vivado and PYNQ.In this work, CNV denotes a FINNcompatible quantized CNN topology used for FPGA-oriented dataflow synthesis.We evaluate input, weight and activation bit widths, compare the selected hardware design against memoryaware ZF and LMMSE references, and analyze the effect of increasing the channel-memory span.The selected compact design reaches 96.19% hardware vector accuracy at 12 dB and approximately 1.32 Msamples/s.The experiments use pregenerated data and a fixed channel realization; therefore, the results represent an embedded FPGA proof of concept rather than validation of cross-channel or over-the-air robustness.",
+  "doi": "10.14209/sbrt.2026.1571299902",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 5
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FPGA-Embedded Machine Learning Equalizer for a MIMO BPSK System on a ZCU104 MPSoC",
+  "url": "https://zenodo.org/records/25789975",
+  "published": "2026-01-01",
+  "authors": [
+   "Freitas, Icaro Menezes Saraiva de",
+   "Soares, Jonathan Aguiar",
+   "Leão, Pedro Arthur Bessa",
+   "Esteve Rothenberg, Christian",
+   "Arantes, Dalton Soares"
+  ],
+  "summary": "This paper reports an FPGA implementation of a quantized neural equalizer for a real-valued MIMO/BPSK link.A synthetic channel emulator generates fixed-channel 2 × 2 and 4 × 4 MIMO data, and a fully connected quantized network is trained with Brevitas, compiled with FINN, and validated on a Xilinx ZCU104 MPSoC.We evaluate input, weight, activation quantization, network size, resource use, and hardware throughput.On 2 × 2 BPSK at 12 dB, a 2W2A, 8 × 8 × 8 model reaches 99.99% software and hardware accuracy with 4.44 Msamples/s on board -the highest measured throughput among all evaluated configurations.A network capacity threshold is identified: the 4 × 4 × 4 model is the smallest architecture achieving near-optimal accuracy, while the 2 × 2 × 2 model fails to learn a useful equalization mapping, achieving accuracy well below any practical operating point for a four-class problem.",
+  "doi": "10.14209/sbrt.2026.1571300000",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "An Agent-Based Pipeline for Generating BDD Test Scenarios",
+  "url": "https://arxiv.org/abs/2612.46143v1",
+  "published": "2026-12-29",
+  "authors": [
+   "Lucas Alois Griesser",
+   "Michael Prokop",
+   "Zoe Pfister",
+   "Stefan Biffl",
+   "Michael Vierhauser"
+  ],
+  "summary": "Testing small Uncrewed Aerial Systems (sUAS) before deployment requires covering a wide range of operational scenarios, diverse hardware, and environmental conditions. Creating such a test suite often requires extensive domain knowledge, and authoring scenarios grounded in real failure modes does not scale when done manually. Large language models (LLMs) offer an opportunity to scale test scenario authoring. However, while single-shot LLM generation scales authoring, it provides no evidence. Parameters and incident references in generated scenarios do not trace to a reliable source. To address this, we present Aeriscalus, a generator-critic architecture in which an automated critic reviews scenario drafts against retrieved rules, specifications, and documented incidents, and a mandatory human gate is intended to decide on domain plausibility and validity. We evaluate the automated part of Aeriscalus on 40 benchmark prompts with the human gate auto-approved, comparing it with single-shot generation, showing that it improves Gherkin syntax and ISO 29119 structural compliance over a naive single-shot prompt (Holm-adjusted p<0.001). An LLM judge rates on average 55% of a scenario's fac",
+  "doi": null,
+  "arxiv_id": "2612.46143v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 2,
+   "virtual-chip": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "How Hungry is AI? Benchmarking the Energy, Water, and Carbon Footprint of LLM Inference",
+  "url": "https://doi.org/10.1145/3830021",
+  "published": "2026-12-29",
+  "authors": [
+   "Nidhal Jegham",
+   "Marwan F. Abdelatti",
+   "Chan Young Koh",
+   "Lassad Elmoubarki",
+   "Abdeltawab Hendawi"
+  ],
+  "summary": "This article introduces an infrastructure-aware benchmarking framework to quantify the operational environmental footprint of LLM inference across 30 state-of-the-art models in commercial datacenters. The framework combines public API performance data with company- and region-specific environmental multipliers and statistical inference of hardware configurations. We additionally utilize cross-efficiency Data Envelopment Analysis (DEA) to rank models by performance relative to environmental costs, and provide a dynamically updated dashboard that visualizes model-level energy, water, and carbon metrics. Results show that the most energy-intensive models exceed 29Wh per long prompt, more than 65 times that of the most efficient systems. Even a 0.42Wh short query, when scaled to 772 billion queries (80%/20% split between short and medium-length prompts), aggregates to annual electricity comparable to 35,000–42,000 U.S. homes, evaporative freshwater equal to the annual drinking needs of 1.2–1.4 million people, and carbon emissions requiring a Chicago-sized forest to offset. These findings highlight a growing paradox: As AI becomes cheaper and faster, global adoption drives disproportion",
+  "doi": "10.1145/3830021",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 421,
+   "type": "article",
+   "venue": "Communications of the ACM",
+   "oa_url": "https://arxiv.org/pdf/2505.09598",
+   "openalex_id": "https://openalex.org/W4415137654"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ML-Based QoT Estimation in Greenfield Optical Network Design with Amplifier Imperfections",
+  "url": "https://zenodo.org/records/25789899",
+  "published": "2025-08-13",
+  "authors": [
+   "Escallón-Portilla, Andrés Felipe",
+   "Mayer, Kayol Soares",
+   "Soares, Jonathan Aguiar",
+   "Arantes, Dalton Soares",
+   "Esteve Rothenberg, Christian",
+   "Mello, Darli Augusto de Arruda"
+  ],
+  "summary": "ML-based QoT estimation has been recently investigated as a relevant method for the planning and operation of optical networks. While analytical Gaussian noise models offer suitable QoT estimates, their accuracy is considerably impaired if the model parameters differ substantially from those encountered in real physical networks. To alleviate this problem, ML-based QoT estimation offers better QoT estimates if the model is trained with performance parameters obtained from established field connections. The class of QoT estimation algorithms considered in this paper receives structural parameters as inputs and produces an estimated GSNR as output. We consider the case of greenfield network deployment, where a new network is implemented from scratch based on the QoT data collected from other networks. The impact of a heterogeneous training dataset with the accumulation of amplifier imperfections on the performance of the QoT estimator is investigated. We use Shapley additive explanations to quantify the contribution of particular structural parameters to ML-based GSNR estimation and reduce QoT estimation complexity. Our findings reveal that while QoT estimation for large networks rem",
+  "doi": "10.1109/colcom66267.2025.11185774",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CSC-YOLO: Enhanced YOLOv8 Algorithm for Small Traffic Sign Detection and Recognition",
+  "url": "https://zenodo.org/records/25784834",
+  "published": "2026-12-28",
+  "authors": [
+   "Lin, Chih-Hsueh",
+   "Suwattanapunkul, Taweelap",
+   "Wang, Lung-Jen"
+  ],
+  "summary": "The rise of autonomous vehicles highlights the need for effective accident prevention systems to overcome human limitations in vehicle control. This research proposes a novel technique, the CSC-YOLO network, which incorporates the Convolutional Block Attention Module (CBAM) into the backbone and modifies the object detection head in the YOLOv8s network to enhance the feature extraction for small objects. Additionally, we introduce the C2fC module, which collabo-rates with the C2f module and CBAM within the network's neck to improve multi-scale feature fusion and representation learning. The CSC-YOLO algorithm specifically targets the detection of tiny and complex objects, overcoming the limitations of conventional object detection methods in small traffic sign detection. Trained and evaluated using the Tsinghua-Tencent 100K (TT100K) dataset, which contains a diverse collection of traffic sign images captured under various real-world conditions, CSC-YOLO demonstrates superior results with an increase in the F1 score of 6%, a mean Average Precision (mAP) increase of 6% at IoU 0.5, and a mAP50-95 increase of 4.8%compared to the baseline YOLOv8s. Furthermore, the proposed method has be",
+  "doi": "10.3897/jucs.178469",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Lévy Flight–Inspired Particle Swarm Optimization Algorithm for Enhanced Global Search",
+  "url": "https://zenodo.org/records/25784764",
+  "published": "2026-12-28",
+  "authors": [
+   "Kaya, Yasin",
+   "Kılıç, Fatih"
+  ],
+  "summary": "Particle Swarm Optimization (PSO) is a population-based stochastic optimization technique inspired by the collective behavior observed in biological swarms. It has been extensively utilized for global optimization across diverse engineering fields. Despite its widespread use, standard PSO often prematurely converges and stagnates in local optima due to limited global exploration. To overcome these challenges, this study proposes an enhanced PSO variant, termed PSO-LF, which incorporates a Lévy flight-based movement strategy. In this approach, weaker particles in the swarm are periodically identified and perturbed using Lévy-distributed random steps. This strategy improves exploration by enabling particles to escape local minima and investigate new, potentially optimal regions of the solution space. The effectiveness of PSO-LF is assessed using 23 established benchmark functions and compared with both conventional PSO and the Cuckoo Search (CS) algorithm, which also utilizes Lévy flights. Experimental results show that PSO-LF achieves higher optimization accuracy on 21 out of 23 benchmark functions and demonstrates substantially faster convergence. These results suggest that integra",
+  "doi": "10.3897/jucs.181259",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "[RETIRED] Lower oligodendrocyte NAA40 RNA in Alzheimer's disease implicates histone acetylation in myelin maintenance [Hypothesis #119 · NAA40]",
+  "url": "https://zenodo.org/records/25784751",
+  "published": "2026-12-28",
+  "authors": [
+   "kylebamboo"
+  ],
+  "summary": "&lt;!-- HIGH_BAR_RETIREMENT_BANNER --&gt; &gt; [RETIRED UNDER STRICTER HIGH-BAR SCIENTIFIC AUDIT] &gt; Retired Date: 2026-12-30 &gt; Reason: Retired after Stage-3d three-lab revision did not achieve unanimous high-bar clearance (TRIO_DECLINED_REVISION). &gt; Closest Prior Work Cited in Audit: The closest mechanistic precedent in the supplied record is Effects of Oncohistone Mutations and PTM Crosstalk on the N-Terminal Acetylation Activities of NatD (PMID 35044762), which shows that H4 Ser1 phosphorylation inhibits NatD-mediated N-terminal acetylation in biochemical assays. Histone N-terminal acetyltransferase NAA40 links one-carbon metabolism to chemoresistance (PMID 34785778) provides the closest cellular precedent for antagonism between these marks. &gt; Failed High-Bar Principles: CHEAPEST_KILL_FIRST , NO_NARROWING_REVISIONS , EXPERIMENT_OR_DELETE_CLAIM , ABLATE_EVERY_COMPONENT &gt; _Preserved below unchanged for archival transparency; removed from the active hypothesis catalog._ --- Cross-Silo Bridge: The substrate-bound NatD structure explains how NAA40 recognizes the H4 and H2A N termini (PMID 25619998). Histone-mark antagonism observed outside neurodegeneration motivates a ",
+  "doi": "10.5281/zenodo.25784751",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Editorial",
+  "url": "https://zenodo.org/records/25784756",
+  "published": "2026-12-28",
+  "authors": [
+   "Gütl, Christian"
+  ],
+  "summary": "Dear Readers, At the end of this year, it gives me great pleasure to announce another regular issue of J.UCS. In this issue, various topical aspects of computer science are covered in 5 articles by 15 authors from 4 countries &ndash; Brazil, Slovak Republic, Taiwan, T&uuml;rkiye. I would like to thank all the authors for their sound research and the editorial board and guest reviewers for the highly valuable review effort and suggestions for improvement. These contributions, together with the generous support of the KOALA initiative, maintain the quality of our journal. I am looking forward to continuing my work as Editor-in-Chief with the J.UCS community also in 2027. In an ongoing effort to further strengthen our journal, we are interested in high-quality proposals for special issues on new topics and trends. Please consider yourself and encourage your colleagues to submit high-quality articles or special issue proposals to our journal. In the last regular issue in 2026, I am very pleased to introduce 5 accepted articles covering various aspects of computer science. Alexsandro Meurer Schneider, Denio Duarte, Geomar A. Schreiner, and Andrei de A. S. Braga from Brazil focus in thei",
+  "doi": "10.3897/jucs.227858",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "GFRP Plate Dataset with Multiple Embedded PTFE Inserts and Variable Excitation Positions (50 kHz)",
+  "url": "https://zenodo.org/records/25783294",
+  "published": "2026-12-30",
+  "authors": [
+   "Radzieński, Maciej",
+   "Zhu, Kai"
+  ],
+  "summary": "This dataset comprises both numerical and experimental data (MATLAB) of full-field guided wave propagation in GFRP (Glass Fiber Reinforced Polymer) panels. It serves as a benchmark for researchers to validate proposed methods and compare results in future studies. 6_chirp.mat (Numerical) The file contains a simulated broadband wavefield over a 500&nbsp;&times;&nbsp;500&nbsp;mm area. The grid has 512&nbsp;&times;&nbsp;512 points with 512 samples per point at 1.022&nbsp;MHz. For the numerical case shown in Figure 4(a), the paper reports a central 50&nbsp;kHz tone burst and a 1&nbsp;mm deep ellipsoidal recess in a 2&nbsp;mm thick plate. Central and off-center excitation (Experimental) The 500&nbsp;&times;&nbsp;500&nbsp;&times;&nbsp;2&nbsp;mm GFRP plate contains 12 woven fabric plies. Four circular PTFE inserts, each 20&nbsp;mm in diameter, lie at different depths along the horizontal and vertical centerlines. Each insert is 125&nbsp;mm from the plate center. A 10&nbsp;mm diameter PZT on the back surface excited the plate at 50&nbsp;kHz. In configuration (b), the PZT was at the center. In (c), it was 60&nbsp;mm to the right and 100&nbsp;mm above the center. In (d), the offsets were 10&",
+  "doi": "10.5281/zenodo.25783294",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "An Intelligent Machine Learning-Based Framework for Cyber Threat Detection in Digital Business Ecosystems: An Explainable Network Intrusion-Detection Evaluation",
+  "url": "https://zenodo.org/records/25784498",
+  "published": "2026-12-30",
+  "authors": [
+   "Hemant Kumar",
+   "Shefali Aggarwal"
+  ],
+  "summary": "The reported experiments comprise exploratory binary and multiclass CIC-IDS2017 baselines; the original five-seed CIC-IDS2017 repeated-sampling evaluation; a separately conducted common-11-class reconstruction; a separate TreeSHAP and sigmoid-calibration rerun; a chronological capture-day diagnostic; sampled UNSW-NB15 within-dataset analysis; binary CIC-to-UNSW transfer; feature-distribution and threshold-sensitivity diagnostics; and a transductive CORAL comparison. In the original five-seed report, class eligibility was assessed separately within each seed, so class coverage varied between runs. Random Forest achieved mean macro-F1 of 89.742% (SD 2.598 percentage points), compared with 85.742% (SD 3.437) for Extra Trees and 87.122% (SD 4.258) for validation-weighted soft voting. A separate common-11-class reconstruction produced different estimates and is explicitly reported as a distinct analysis, not pooled with the original report. The ensemble did not consistently outperform Random Forest. The capture-day diagnostic showed attack recall below 1% for both base learners at validation-selected thresholds. In sampled binary CIC-to-UNSW transfer, attack recall was weak. A five-seed",
+  "doi": "10.5281/zenodo.25784498",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dados suplementares e trilha de auditoria da revisão integrativa sobre grandes desastres hidrológicos ocorridos entre 2021 e 2024",
+  "url": "https://zenodo.org/records/25790405",
+  "published": "2026-12-30",
+  "authors": [
+   "Fabiana de Farias, Karla",
+   "Schmitt, Jairo Lizandro",
+   "Da Mata-Oliveira, Igor"
+  ],
+  "summary": "Este conjunto re&uacute;ne os materiais suplementares e a trilha de auditoria do artigo \"Do evento extremo ao desastre: revis&atilde;o integrativa de sete grandes desastres hidrol&oacute;gicos em contextos contrastantes\". O artigo &eacute; uma revis&atilde;o integrativa com busca sistematizada (Web of Science, Scopus, ScienceDirect e SciELO) e s&iacute;ntese comparativa de sete desastres ocorridos entre 2021 e 2024: Vale do Ahr, Zhengzhou, Paquist&atilde;o, Nig&eacute;ria, Derna, Val&ecirc;ncia e Rio Grande do Sul. O corpus final tem 81 fontes: 26 artigos localizados nos registros das bases, 33 fontes da leitura explorat&oacute;ria, 15 documentos institucionais e 7 estudos de atribui&ccedil;&atilde;o clim&aacute;tica. O dep&oacute;sito cont&eacute;m: - a matriz de auditoria das 74 fontes iniciais (S1); - as tabelas derivadas do EM-DAT usadas na sele&ccedil;&atilde;o dos casos (S2); - os registros da triagem com os crit&eacute;rios E01&ndash;E13 (S3); - os quadros sobre os estudos de atribui&ccedil;&atilde;o e os indicadores de impacto (S4&ndash;S6), em portugu&ecirc;s e ingl&ecirc;s. Os textos integrais e a exporta&ccedil;&atilde;o bruta do EM-DAT n&atilde;o est&atilde;o inclu&iacu",
+  "doi": "10.5281/zenodo.25790405",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 8,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Virial coefficients of helium-4 (B4–B8) and natural neon (B5–B6) from path-integral Monte Carlo and semiclassical calculations",
+  "url": "https://zenodo.org/records/25783242",
+  "published": "2026-12-30",
+  "authors": [
+   "Garberoglio, Giovanni",
+   "Hellmann, Robert"
+  ],
+  "summary": "This dataset contains the density virial coefficients B4&ndash;B8 of helium-4 and B5&ndash;B6 of natural neon, calculated from state-of-the-art ab initio two-, three-, and four-body potentials. Path-integral Monte Carlo values (Boltzmann statistics) are given for B4&ndash;B7 of helium-4 and for neon; semiclassical (Feynman&ndash;Hibbs) values are given for all coefficients. The temperatures range from 20 K (helium) or 40 K (neon) to 2000 K, except for the path-integral B7 of helium-4, which extends to 1000 K. Each file lists the total and its individual contributions, with standard statistical uncertainties. The four-body contribution is not included in B6&ndash;B8 of helium-4. See the README.md for details.",
+  "doi": "10.5281/zenodo.25783242",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Forecast-information quality in renewable-rich power grids: bibliometric evidence and network-constrained dispatch experiments",
+  "url": "https://zenodo.org/records/25789601",
+  "published": "2026-12-30",
+  "authors": [
+   "Strielkowski, Wadim"
+  ],
+  "summary": "These are the research materials, dataset, and Python code for the paper \"Forecast-information quality in renewable-rich power grids: bibliometric evidence and network-constrained dispatch experiments\"",
+  "doi": "10.5281/zenodo.25789601",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "tomaszbartus/GeodiversityTools: Geodiversity Tools v1.0.0",
+  "url": "https://zenodo.org/records/25789797",
+  "published": "2026-12-30",
+  "authors": [
+   "Tomasz Bartuś"
+  ],
+  "summary": "GEODIVERSITY TOOLS FOR ARCGIS PRO Release Notes - Version 1.0.0 Date: 2026-12-12 ================ HIGHLIGHTS Three new tools: R_SDm (Modified Standard Deviation), R_SDcm (Modified Circular Standard Deviation) and AR (Aggregating Ratings). New centralized core module (geodiversity_core) shared by all tools. Non-destructive processing: every tool now writes a new, standalone feature class and never modifies the input analytical grid. Unified diversity-domain naming for output feature classes and fields. Optional auxiliary layers for R_M (profile lines and extreme points). Complete, updated user documentation in English and Polish. ================ NEW TOOLS Modified Standard Deviation (R_SDm) Measures the variability of continuous raster features after excluding flat areas. Pixels whose discriminating raster value (e.g. slope) does not exceed a user-defined threshold receive NoData, which removes artifacts such as aspect noise on flat terrain. Modified Circular Standard Deviation (R_SDcm) Circular (directional) counterpart of R_SDm. The same slope-based filtering is applied before the circular statistics are calculated, so the result describes directional variability only for pixels ",
+  "doi": "10.5281/zenodo.25789797",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "OpenBench Streamflow Lite: daily and monthly river discharge stations from the GRDC WMO 2025 dataset",
+  "url": "https://zenodo.org/records/25785234",
+  "published": "2026-12-30",
+  "authors": [
+   "OpenBench Project"
+  ],
+  "summary": "OpenBench Streamflow Lite, version 3.0.0. Discharge in this independent, noncommercial adaptation comes exclusively from the special GRDC release for the WMO State of Global Water Resources Report 2025. It is not an official GRDC or WMO product. Daily discharge covers 3,011 stations in 40 countries from 30 December 1942 to 31 December 2025 (37,392,189 valid values). Monthly discharge covers 3,019 stations in 41 countries from January 1943 to February 2026 (1,231,557 valid values). The monthly axis starts with an empty December 1942. Individual station coverage varies. All available source dates are retained. Discharge is in cubic metres per second. Day labels use noon, month labels use day 15. No time zone conversion or gap filling was applied. Missing values were decoded to NaN, zero flow retained, and GRDC station numbers prefixed with WMO2025_. Daily means are provider values. Monthly means use GRDC calculations where available and original provider values otherwise. See source_flag. OpenBench adds CaMa-Flood allocations on 3, 6 and 15 arc-minute grids. Unallocated sites are retained. No hourly data are included. New in version 3.0.0 The CaMa-Flood allocation now distinguishes u",
+  "doi": "10.5281/zenodo.25785234",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Navigator-derived respiratory traces during free-breathing MRI in healthy volunteers and patients: the GUIDING-U study",
+  "url": "https://zenodo.org/records/25786808",
+  "published": "2026-12-30",
+  "authors": [
+   "van Gameren, Frédérique P. D.",
+   "Borman, Pim T. S.",
+   "Heuvelink, Annerieke",
+   "Zomer, Amy",
+   "Rutgers, Reijer H. A.",
+   "Meijers, Lieke T. C.",
+   "Damen, Saskia L. C.",
+   "Keijnemans, Katrinus",
+   "Intven, Martijn",
+   "van Vulpen, Jonna K."
+  ],
+  "summary": "This dataset contains respiratory traces acquired during free-breathing MRI in 12 healthy volunteers and 15 patients participating in the GUIDING-U study. Respiratory motion was monitored throughout MRI acquisition using a one-dimensional respiratory navigator (1D-RNAV) positioned at the liver&ndash;lung interface. The dataset comprises 42 baseline respiratory traces acquired during free breathing: 12 from healthy volunteers (one per volunteer) and 30 from patients (two per patient). The GUIDING-U study investigated the impact of audiovisual breathing guidance on navigator-triggered MRI and four-dimensional MRI (4D-MRI) for radiotherapy applications in the thorax and upper abdomen. The dataset is made publicly available to support reproducibility, the characterization of natural respiratory motion, and the development and evaluation of respiratory motion management strategies for MRI and radiotherapy.",
+  "doi": "10.5281/zenodo.25786808",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

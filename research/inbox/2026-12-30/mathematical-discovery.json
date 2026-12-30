@@ -1,0 +1,352 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Shadows and Objects: Observational Limits on Producibility by Turing Machines",
+  "url": "https://zenodo.org/records/25763883",
+  "published": "2026-12-29",
+  "authors": [
+   "Lakatos, Róbert"
+  ],
+  "summary": "The record contains the Hungarian original and an English translation. The debate on the difference between humans and machines usually asks what the mind can do. This paper asks whether such a difference could be noticed from outside. The respondent is modelled as an infinite sequence of answers and the judge as a rule of judgement, and the concepts of formal learning theory are used to study what can be verified or refuted. From yes&ndash;no answers no judge can verify that the respondent is not a Turing machine, not even in the limit. Asking questions does not help, and neither does randomness that is more reliable than a coin toss. A machine judge can verify neither the presence of a specific non-computable ability nor that the respondent is a machine. With checkable witnesses, exactly the claims to hyperarithmetical abilities can be made refutable with certainty. For separated devices, questions unpredictable for machines can reveal that not all of them are machines. Every exception comes at the price of weaker certainty or of an assumption that observation cannot verify. All 22 numbered statements are formalized in Lean 4, and their finite versions can be tried out in a brows",
+  "doi": "10.5281/zenodo.25763883",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Six-term relations for the chromatic symmetric functions of trees",
+  "url": "https://zenodo.org/records/25787869",
+  "published": "2026-12-30",
+  "authors": [
+   "Yan, Shuhao"
+  ],
+  "summary": "This preprint characterizes the linear relations among the chromatic symmetric functions (equivalently, cut polynomials) of finite unlabelled trees, determines the exact integral defect of the local six-term lattice in every order, constructs a uniform eight-term correcting basis supported on caterpillars, and classifies linearly recoverable proper-subtree statistics. Main results (all proved in Lean 4.36.0 with 0 sorry): 1. Integral and ring presentation (Theorem 1.1): Over Q (and any commutative ring in which 2 is invertible), the local six-term relations R(a, b, c) supported entirely on trees generate the full kernel K_n of the formal cut polynomial U_T (and hence of X_T over Q). Over any unital commutative ring R in formal cut coordinates, 2 K_n(R) &sube; J_n(R) &sube; K_n(R), and adjoining the family &pi;(c B(a, b)) generates K_n(R). 2. Exact index formula (Theorem 1.2): Over every unital commutative ring R, K_n(R) / J_n(R) ≃ (R / 2R)^{d_n}, with d_1 = 0 and d_n = p(n-1) - p(n-2) + p((n-2)/2) - 1 - C(floor(n/2), 2) for n &ge; 2. Here p is the partition function, with p(0) = 1 and p(x) = 0 for negative or nonintegral x. The integer d_n vanishes for n &le; 9, satisfies d_10 = 2 ",
+  "doi": "10.5281/zenodo.25787869",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 3,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Local Consistency and Proof Complexity for Finite Group Coset Constraints",
+  "url": "https://zenodo.org/records/25790733",
+  "published": "2026-12-30",
+  "authors": [
+   "Li, Yangcheng"
+  ],
+  "summary": "How far can algebraic proofs improve on ordinary local consistency for an individual system of finite group coset constraints? For an inconsistent instance let $w$ be the first radius at which a local table empties. If the field characteristics avoid the group orders, the synchronized algebraic width $\\lambda$ satisfies $\\lambda\\le w\\le3\\lambda-1$. The upper bound is attained at $\\lambda=3$. Its leading coefficient is optimal even for parity constraints of arity at most three. It is also optimal for the minimum formal degree in polynomial calculus with resolution (PCR). The proof uses commuting averages over normal projection kernels and works for nonabelian groups. These averages also give a positive semidefinite real moment form. With bounded group orders and arity, the minimum size $s$ of a refutation of the direct encoding satisfies $cw^2/n\\le\\log(2+s)\\le Cw\\log(en/w)$ on $n$ coordinates, even for proofs combining several fields, resolution, real sums of squares, clause exchange and branching.",
+  "doi": "10.5281/zenodo.25790733",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Al-Ghazālī Is Wrong About Certainty. There Is No Judge Behind Reason.",
+  "url": "https://zenodo.org/records/25790219",
+  "published": "2026-12-30",
+  "authors": [
+   "Islam, Mohammad F."
+  ],
+  "summary": "This paper charges al-Ghazālī's account of certainty at its core, in his own words. In al-Munqidh min al-Ḍalāl, the errors of sight ground the fear that beyond reason stands another judge that will judge reason false; his cure was a light cast into the breast, not proof, and prophecy is later set at a stage beyond reason from which reason is deposed. In the Iḥyāʾ, reason is made a king seated in the heart, with hearing and sight its soldiers and spies. Proven in core Lean 4 (fifteen laws, every law on no axiom): a judge overturns only a reading below the whole; no judge overturns the whole, because every judge reads through it; his doubt re-enacts the root it doubts, and an external proof adds nothing to a self-grounding root — two theorems carried from the kernel of the author's Epistemic Completion paper. On the paper's premise that the state is three, the stage beyond reason is refused in all four of its cases, and the king who knows by the reports of two faculties is himself below the whole. Companion kernel: Ghazali_Certainty_Kernel.lean (381 lines). Third in the author's indictment series on the classical masters, after the four papers on Ibn ʿArabī.",
+  "doi": "10.5281/zenodo.25790219",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Delivering Application-Layer Traffic Optimization Services based on Public Routing Data at Internet eXchange Points",
+  "url": "https://zenodo.org/records/25790229",
+  "published": "2016-06-01",
+  "authors": [
+   "Peréz, Danny Alex Lachos",
+   "Brito, Samuel Henrique Bucke",
+   "Fontes, Ramon dos Reis",
+   "Esteve Rothenberg, Christian"
+  ],
+  "summary": "Application-Layer Traffic Optimization (ALTO) is a recently standardized protocol that provides abstract network topology and cost maps in addition to endpoint information services that can be consumed by applications in order to become network-aware and take optimized decisions regarding traffic flows. In this paper, we propose a public service based on the ALTO specification using public routing information available at the Brazilian Internet eXchange Points (IXPs). Our ALTO server prototype takes the acronym of AaaS (ALTO-as-a-Service) and is based on over 2.5GB of real BGP data from the 25 Brazilian IX.br public IXPs. We evaluate our proposal in terms of functional behaviour and performance via proof of concept experiments which point to the potential benefits of applications being able to take smart endpoint selection decisions when consuming the developer-friendly ALTO APIs.",
+  "doi": "10.5281/zenodo.25790229",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Coord3D",
+  "url": "https://zenodo.org/records/25791658",
+  "published": "2026-12-30",
+  "authors": [
+   "Matsuo, Yosuke"
+  ],
+  "summary": "A browser tool that reads Cartesian coordinates pasted from the supporting information of papers or opened from files, shows the structures in 3D, and saves them as XYZ, Gaussian and ORCA input, CSV, PDB, MOL, SDF and MOL2. It repairs line breaks, minus signs, page numbers and side-by-side tables in text copied from PDF files, lists corrections and unreadable lines, checks bonds and close contacts, and assigns bond orders and formal charges from the charge and multiplicity. All processing runs in the browser. The 3D view uses 3Dmol.js, which is bundled under its own BSD 3-Clause License. Web version: https://yosuke-matsuo.github.io/coord3d/",
+  "doi": "10.5281/zenodo.25791658",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 4,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Tseitin Refutations and Recovery at Critical Carving Width",
+  "url": "https://zenodo.org/records/25790942",
+  "published": "2026-12-30",
+  "authors": [
+   "Li, Yangcheng"
+  ],
+  "summary": "For an odd Tseitin system on a connected graph, delete one vertex equation. The other equations force the opposite charge at that vertex. We prove that recovering its complete parity table takes exactly the reduced polynomial calculus degree of refuting the original system, over every field of characteristic different from two. One tree certifies all choices of the omitted vertex. When the carving width is twice the degree bound $r$, we give an exact cut test for attaining degree $r$ with complete tables. Beyond checking the tree edges, a node of valency at least five needs only cuts of two or three consecutive branches. We classify the simple cubic graphs that admit degree-three refutations when they have at least fourteen vertices and each cut of size below six has a shore of at most three vertices. The equality between refutation and recovery depends on the degree convention. In formal polynomial calculus a seven-vertex graph has refutation degree four and recovery degree four at three vertices but five at the other four.",
+  "doi": "10.5281/zenodo.25790942",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Unconditional Odd-c Fixed-Barrier Power-Saving Bounds (PT #308-#334), Zero-Axiom Multi-Block Cycle Finiteness & (1^A, 0^B)-Free Chernoff Classification (SB #742-#751), and Odd-Prime p-Adic Syracuse L^q / Mellin / Prefix-Flattening Bounds (SB #722-#741): Lean 4 Formalisation",
+  "url": "https://zenodo.org/records/25789914",
+  "published": "2026-12-30",
+  "authors": [
+   "Pang, Ignatius"
+  ],
+  "summary": "collatz-lean4-draft-manuscripts provides standalone, self-contained Lean 4 ( v4.36.0 ) formalisation extracts and exact Python/SymPy/Rust verification suites distilled from collatz-lean4-verified . Release v1.82.0 reaches 1,085 = 751 (SB) + 334 (PT) #print axioms -verified principal Lean v4.36.0 declarations across 1,348 = 1,058 (SB) + 290 (PT) .lean files ( 683,344 lines : 525,584 SB + 157,760 PT; zero sorryAx , zero Lean.ofReduceBool , zero maxHeartbeats overrides, and zero oversized (&gt;= 1,000-line) files across both suites , alongside the separate 5-file Lean v4.34.1 stern-brocot-delta2-cycles/oai-bridge-lean4/ bridge): stern-brocot-delta2-cycles/lean4/ ( 1,058 .lean files: 1,057 zero- sorry targets + isolated Mathlib-only Challenge.lean , 751/751 audited declarations, 0 oversized) and post-tao-density-bridge/lean4/ ( 290 .lean files, 157,760 lines, 334/334 audited declarations, 0 oversized, 0 near-limit). All 6/6 independent kernels passed Linux bwrap -sandboxed --paranoid lake comparator checks with EXIT=0 (archived fast 4/4 + full 20/20 ). Additions in v1.82.0 (+57 declarations: PT #308 - #334 Unconditional Odd- c Fixed-Barrier Power-Saving Records &amp; Quantitative Traje",
+  "doi": "10.5281/zenodo.25789914",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 428,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The exact magnetic jump in the inverse-square Gaussian Nishimori chain",
+  "url": "https://zenodo.org/records/25790070",
+  "published": "2026-12-30",
+  "authors": [
+   "Matuzas, Jonas"
+  ],
+  "summary": "How large is the jump in the long-distance spin correlation when an inverse-square spin glass first orders? We study the zero-field Gaussian Ising chain on the Nishimori line. Each unordered pair of sites at distance d has an independent coupling with mean and variance &lambda;/d&sup2;, including nearest neighbors. We first take the free-volume limit at fixed separation and then let the separation tend to infinity. Denote the resulting disorder-averaged correlation by M(&lambda;). We prove that order begins at a finite positive &lambda; c and that &lambda; c M(&lambda; c ) = 2. Thus M jumps from zero to 2/&lambda; c and is continuous at every other positive coupling. The proof uses the representation of the spin system by noisy observations of spin products. Estimating a relative sign across a gap shows that order requires &lambda;M &ge; 2. If &lambda;M &gt; 2, the overlap of two replicas has a single macroscopic sign along a sequence of free intervals. This allows reconstruction at slightly smaller coupling and proves left continuity. Strict inequality at the first ordered point is therefore impossible. When the nearest-neighbor strength is adjustable, some finite strength yields ",
+  "doi": "10.5281/zenodo.25790070",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Al-Ghazālī Is Wrong About Being. The World Is Not Nothing.",
+  "url": "https://zenodo.org/records/25790244",
+  "published": "2026-12-30",
+  "authors": [
+   "Islam, Mohammad F."
+  ],
+  "summary": "This paper charges al-Ghazālī's account of being at its core, in his own words. In Mishkāt al-Anwār he divides being into what a thing has of itself and what it has from another, and finds that what has its being from another, considered in itself, is pure nothing; every thing has two faces, and the existent is the face of Allah alone. Proven in core Lean 4 (sixteen laws, every law on no axiom): the thing as itself — his fī nafsihi, fī dhātihi, min ḥaythu dhātihi, and its face toward itself — is read by the reading that needs no other, and that reading is the whole, and the whole is not nothing; a reading that sends every thing to one value, whether the value is nothing or the face of its Maker, holds exactly what the empty reading holds, and cannot tell this from that. His own page, a paragraph before, says the dark thing is existent in itself, and his lights of the dominion stand ranked in an order no face-reading returns. Companion kernel: Ghazali_Being_Kernel.lean (273 lines).",
+  "doi": "10.5281/zenodo.25790244",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Al-Ghazālī Is Wrong About Cause. Fire Burns.",
+  "url": "https://zenodo.org/records/25790235",
+  "published": "2026-12-30",
+  "authors": [
+   "Islam, Mohammad F."
+  ],
+  "summary": "This paper charges al-Ghazālī's account of cause at its core, in his own words. The Seventeenth Discussion of Tahāfut al-Falāsifa holds that the bond between what custom calls cause and effect is not necessary, that fire, being inanimate, has no act, and that observation shows the burning happening at the meeting of fire and cotton, not by it; beneath it lies the First Discussion's will, an attribute whose very self is to tell a thing from its like. Proven in core Lean 4 (eighteen laws, every law on no axiom): he is right that the pair, fire and cotton, does not settle the burning — the credit is his — but the meeting, read at the whole, holds the burning with the fire and the cotton in one state, where no verdict is a will; and his own second path, granting that fire was created with a nature to burn, gives the 'by' back. An appendix censuses the Book's 'by it' (bihi) across twenty-five verses. Companion kernel: Ghazali_Cause_Kernel.lean (277 lines).",
+  "doi": "10.5281/zenodo.25790235",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "KEEPSAKE: an oracle, measurement harness and raw logs for DDS reliability-contract violations under network outages",
+  "url": "https://zenodo.org/records/25790237",
+  "published": "2026-12-30",
+  "authors": [
+   "Kutlu, Zeynel"
+  ],
+  "summary": "Artifact for the manuscript KEEPSAKE: An Oracle for Reliability-Contract Violations in DDS under Network Outages . It contains the oracle, the writer-side mechanism that repairs the defect the oracle exposes, the measurement harness that exercises both, and every raw record from which every number in the paper is derived. No value in the paper's tables or figures is typed by hand. Version 1.5.1 supersedes 1.5.0, and the manuscript's numbers come from this version. No measurement changed: every raw record under data/ and escrow/ is byte-for-byte the file 1.5.0 carried, and every table and figure derived from them is unchanged. The oracle corpus is still the 83-cell corpus first published in 1.4.9, and the mechanism leg is the one 1.5.0 added. What is new is one measurement of a different kind, about the three subject systems rather than about their behaviour. Provenance of the subject systems. The paper states that Fast DDS, CycloneDDS and OpenDDS are long-lived code bases built by teams through a review-based process, at the scale that requires development by teams rather than individuals. That is a claim about software, so it is measured rather than asserted. oracle/make_provenanc",
+  "doi": "10.5281/zenodo.25790237",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 32,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Layer2Seg: A unified, lightweight predictor of inference time and energy for on-the-edge DNN partitioning",
+  "url": "https://doi.org/10.1016/j.future.2026.108997",
+  "published": "2027-06",
+  "authors": [
+   "Chengjin Lyu",
+   "Mohsen Nourazar",
+   "Bart Goossens"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.future.2026.108997",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Frequency-asymmetric inference-time scaling via multi-evidence fusion verification for diffusion-based underwater image enhancement",
+  "url": "https://doi.org/10.1016/j.inffus.2026.105099",
+  "published": "2027-06",
+  "authors": [
+   "Zijian Liu",
+   "Xingmei Wang",
+   "Chengyi Xu",
+   "Xiaoyu Yang"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.inffus.2026.105099",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Uncertainty-aware safety portfolio design for semi-automated container terminals: A system-theoretic Bayesian network approach",
+  "url": "https://doi.org/10.1016/j.ress.2026.114173",
+  "published": "2027-07",
+  "authors": [
+   "Mehmet Serdar Celik",
+   "Doğukan Hazar Arslankurt"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.ress.2026.114173",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "A calibrated stochastic failure-generation framework for floating offshore wind turbines under metocean conditions and random shocks",
+  "url": "https://doi.org/10.1016/j.ress.2026.114021",
+  "published": "2027-07",
+  "authors": [
+   "Alberto Pliego Marugán",
+   "Jesús María Pinar-Pérez",
+   "Fausto Pedro García Márquez",
+   "César Byron Guevara Maldonado"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.ress.2026.114021",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

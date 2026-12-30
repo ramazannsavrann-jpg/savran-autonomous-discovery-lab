@@ -1,0 +1,792 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
+  "url": "https://arxiv.org/abs/2612.46468v1",
+  "published": "2026-12-29",
+  "authors": [
+   "Muzammil Behzad"
+  ],
+  "summary": "AI agents on Internet of Things (IoT) devices increasingly pair an always-on small language model (SLM) with on-demand large language models (LLMs) at the edge or in the cloud. Evaluating these agents requires more than model accuracy because their practical value depends on task success, end-to-end latency, device energy, transmitted bytes, monetary cost, resilience to intermittent connectivity, and the privacy and security of data sent upstream. To unify these perspectives, this paper reviews the research on agent benchmarks, efficiency benchmarks, LLM routing, and IoT and edge simulation to examine end-to-end evaluation of small-large model collaboration. We formalize the collaborative agent as a routed, multi-tier decision process and define metrics that decompose latency, energy, communication, and cost across the device, network, edge, and cloud. We also present a taxonomy with four dimensions and ten metric families, covering effectiveness, efficiency, collaboration and resilience, and trustworthiness and statistical validity. The taxonomy includes formal definitions for more than twenty metrics. Our comparison of nineteen benchmarks and frameworks finds broad coverage of ta",
+  "doi": null,
+  "arxiv_id": "2612.46468v1",
+  "query": "abs:\"small language model\" AND abs:\"on-device\"",
+  "projects": {
+   "future-technologies": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "fyang72asu/edgemind-runtime-bootstrap",
+  "url": "https://github.com/fyang72asu/edgemind-runtime-bootstrap",
+  "published": "2026-12-30",
+  "authors": [
+   "fyang72asu"
+  ],
+  "summary": "A cross-platform, local-first AI runtime for edge devices, enabling on-device LLM inference and OpenAI-compatible APIs across macOS, Android, HarmonyOS NEXT, and Linux. (★0, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "An intelligent SVMD–SVR framework for accurate remaining useful life estimation of lithium-ion batteries",
+  "url": "https://zenodo.org/records/25784018",
+  "published": "2026-11-01",
+  "authors": [
+   "Thelaidjia, Tawfik",
+   "Chetih, Nabil",
+   "Souaidia, Chouaib",
+   "Boumous, Zouhir",
+   "Boumous, Samira"
+  ],
+  "summary": "Accurately predicting the remaining useful life (RUL) of lithium-ion batteries (LIBs) is critical for ensuring reliability, safety, and efficiency in energy storage systems. Since the battery capacity data is strongly nonlinear, predicting the RUL using a single model is often ineffective. This study presents a novel approach for battery RUL prediction, leveraging an optimized successive variational mode decomposition (SVMD) combined with support vector regression (SVR). The SVMD technique is employed to decompose the real capacity data of LIB into a residual component and intrinsic mode functions (IMFs), where the penalty factor () in the SVMD algorithm is optimized using the spider wasp optimizer (SWO). Subsequently, optimized SVR models were established to predict the residual component and IMFs. The hyperparameters for all models are optimized using SWO algorithm to enhance prediction accuracy and generalization performance. Finally, all the predicted components are integrated to construct the final predicted lithium-ion battery capacity. Experimental results on benchmark datasets demonstrate that the proposed SVMD-SWO-SVR framework significantly outperforms existing models in",
+  "doi": "10.11591/ijeecs.v44.i2.pp355-364",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 3,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "honsunrise/nsh-llm",
+  "url": "https://github.com/honsunrise/nsh-llm",
+  "published": "2026-12-30",
+  "authors": [
+   "honsunrise"
+  ],
+  "summary": "Offline, privacy-preserving on-device AI inference (ONNX Runtime, local embeddings, and Whisper) for Rust and Native Shell (nshm) (★0, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "mrsarac/cactus-rs",
+  "url": "https://github.com/mrsarac/cactus-rs",
+  "published": "2026-12-30",
+  "authors": [
+   "mrsarac"
+  ],
+  "summary": "Rust bindings for the Cactus on-device AI inference engine (★12, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "FuJacob/cotabbyinference",
+  "url": "https://github.com/FuJacob/cotabbyinference",
+  "published": "2026-12-30",
+  "authors": [
+   "FuJacob"
+  ],
+  "summary": "A C++ inference engine wrapping llama.cpp for on-device LLM inference on macOS, designed for Cotabby. (★2, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "String Theory and Phase: Mathematical Correspondence and Current Interpretation",
+  "url": "https://zenodo.org/records/25790989",
+  "published": "2026-12-30",
+  "authors": [
+   "Doumbouya, Lisa Michelle"
+  ],
+  "summary": "String Theory and Phase &mdash; Mathematical Correspondences and Current Evidence Version 0.51 | Zenodo Description This paper investigates whether the mathematical structures of string theory can be expressed through the underlying relationships between amplitudes, relative phases, energy redistribution and the formation of nested systems. Within the Harmonic Physics framework, the string represents the geometry of a phase interaction. The investigation explores how vibration, resonance, tension, winding, scattering, coupling and energy transfer can be described through phase relationships, while examining which physical properties require additional assumptions. The manuscript brings together 29 mathematical rules and their supporting investigations, connecting string-theory calculations with the wider Phase Theory mathematical framework. The research includes: Compact momentum, winding and T-duality. Open- and closed-string scattering amplitudes. Phase closure, recursive nesting and string reconnection. String tension, vibration and resonance. Energy redistribution through three-string junctions. Quantum states, interaction bands and nonlinear energy transfer. Optical registrati",
+  "doi": "10.5281/zenodo.25790989",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 68,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset: Digital Transformation and Tourism Carbon Emission Efficiency",
+  "url": "https://zenodo.org/records/25784713",
+  "published": "2026-12-30",
+  "authors": [
+   "Kang, Weiyi"
+  ],
+  "summary": "This dataset contains panel data used to examine the nonlinear effects of digital transformation on tourism carbon emission efficiency. Variables include tourism carbon emission efficiency (THQ, THQ_new), digital transformation indicators (CCD, C_val, T_val), control variables, mediating variables, marketization indicators (market, government&ndash;market relationship, development of the non-state-owned economy, product market development, factor market development, market intermediary organizations and legal institutional environment), environmental regulation intensity, tourism revenue, and digital infrastructure measures (length of long-distance optical cable lines, number of internet access ports, mobile phone penetration rate, number of tourist attractions rated A or above, GTI, GDM). The data support bias correction, turning-point inference, and threshold identification analyses.",
+  "doi": "10.5281/zenodo.25784713",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dual Stream Networks for 3d Human Pose and Shape Estimation",
+  "url": "https://zenodo.org/records/25790857",
+  "published": "2025-06-02",
+  "authors": [
+   "Pastaltzidis, Ioannis",
+   "Dimitriou, Nikolaos",
+   "Krinidis, Stelios",
+   "Tzovaras, Dimitrios"
+  ],
+  "summary": "This work addresses the problem of 3D human pose and shape estimation from monocular video. While significant progress has been made in this domain, most existing approaches focus solely on forward human motion and neglect the reverse process. To overcome this oversight, we propose dual stream networks consisting of decoders that analyze both forward and reverse human motion. The network outputs are fused using residual connectors, which effectively integrate the predictions. Exploiting temporal transformers further enhance accuracy. Our method achieves state-of-the-art results on wellestablished datasets in terms of both 3D error and temporal consistency metrics, demonstrating its robustness and effectiveness. Furthermore, our network operates at over 150 FPS, making it suitable for real-time inference.",
+  "doi": "10.1109/ICIP55913.2025.11084448",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "GHMM-M: A geodesic hybrid markov model on riemannian manifolds for reproducible 3D facial expression recognition",
+  "url": "https://zenodo.org/records/25785143",
+  "published": "2026-11-01",
+  "authors": [
+   "Naji, Driss",
+   "Elhattab, Kamal",
+   "Ait Ider, Abdelouahed",
+   "Karim, Abouelmehdi"
+  ],
+  "summary": "This study introduces the geodesic hybrid markov model on manifolds (GHMM-M), a novel framework designed to address critical challenges in 3D facial expression recognition. By integrating principles from Riemannian geometry, manifold learning, and probabilistic modeling, GHMM-M achieves anatomical consistency and computational scalability through adaptive geodesic serialization and state-occupancy pooling. The framework extracts interpretable features from the CoMA dataset, achieving state of the art accuracy (92.3%) in expression classification while maintaining reproducibility via open-source preprocessing pipelines and transparent parameter settings. A hybrid support vector machine (SVM) classifier enhances decision boundaries in non-linear feature spaces. Despite computational bottlenecks in geodesic preprocessing, GHMM-M reduces inference time by 40% compared to spectral graph neural networks (GNNs). Additionally, theoretical pathways for quantum acceleration are explored. This work bridges geometric deep learning and classical machine learning, offering a rigorous and replicable benchmark for 3D facial analysis.",
+  "doi": "10.11591/ijeecs.v44.i2.pp399-405",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs",
+  "url": "https://arxiv.org/abs/2612.46551v1",
+  "published": "2026-12-29",
+  "authors": [
+   "Wei Zhang"
+  ],
+  "summary": "Deploying small language models (0.8B-8B-A1B) on mobile devices is constrained by LPDDR5 bandwidth, RAM/storage budgets, and uneven CPU/GPU kernel coverage. Extreme ternary (TQ2_0) and 1-bit (Q1_0) formats work on 35B-class MoEs but fail on 0.8B-2B dense models and narrow-expert MoEs (Ling-3.0-tiny). Auditing llama.cpp (b12774) shows ARM64 online CPU_REPACK accelerates 4-bit formats (Q4_0, Q4_K), whereas Q2_K and TQ2_0 lack ARM64 repack kernels, creating a decode-versus-prefill split. We present SLIM-Q, an empirical study pairing tied-embedding compression (Q6_K -> Q4_K) and script-scoped zero-dequantization BPE-closure pruning with optional role-asymmetric quantization (keeping full-attention, boundary, and ffn_down layers in Q4_0/Q4_K while quantizing interior DeltaNet or MoE gate/up experts to Q2_K). On a 200-case suite, SLIM-Q-4M reduces Qwen3.5-2B GGUF size by 16.4% (1020.7 MiB) at 83.0% accuracy with +18.5% x86 decode (+17.4% Pixel 7 Pro, -4.8% wall time); SLIM-Q-24R reaches 820.0 MiB (-32.9%) at 80.0% accuracy and +30.6% Pixel 7 Pro decode, trading prefill (59.20 vs. 97.67 t/s; 70.66 t/s with our NEON q2_K_8x8 kernel). On F16-origin public benchmarks (WikiText-2 BPB, BFCL-20",
+  "doi": null,
+  "arxiv_id": "2612.46551v1",
+  "query": "abs:\"small language model\" AND abs:\"on-device\"",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Systematic Review of Machine Learning Models for Predicting Childhood Stunting: An Emphasis on Interpretability and Causal Inference",
+  "url": "https://zenodo.org/records/25767507",
+  "published": "2026-12-29",
+  "authors": [
+   "Engda, Abebaw",
+   "Meshesha, Million",
+   "DELELE, TADESSE GUADU"
+  ],
+  "summary": "&nbsp; All data extracted and analysed in this review are provided in the article and its Supporting Information, including the study-level dataset used for Tables 3&ndash;5 (S2 Appendix B) and the risk-of-bias judgments (S3 Appendix C).",
+  "doi": "10.5281/zenodo.25767507",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Two-channel model data for the paper 'Two-channel physics in a lightly doped antiferromagnetic Mott insulator revealed by two-hole spectroscopy'",
+  "url": "https://zenodo.org/records/25752812",
+  "published": "2026-12-29",
+  "authors": [
+   "Bermes, Pit"
+  ],
+  "summary": "DATASET README ============== Data for \"Two-channel physics in a lightly doped antiferromagnetic Mott insulator revealed by two-hole spectroscopy\" Dataset version: 1.1.0 README last updated: 2026-12-29 Language: English &nbsp; 0. Changes&nbsp; ----------- We changed the momentum grid convention to make it uniform across all data arrays. For details see Sec.4 of the README. 1. OVERVIEW ----------- This dataset contains numerical input data for the effective two-channel model introduced in the associated paper. It provides the bare dispersions $\\epsilon^\\text{sc}_{k,n}$ of magnetic polarons, denoted (sc) in the paper, the interchannel interaction matrix elements $V_{k,p}^{n,n'}$, which couple &nbsp; &nbsp; &nbsp;two magnetic polarons to a tightly bound bipolaronic (cc) state, the bare spectral weights of the (cc) witohut coupling to the (sc) continuum the (cc) self energy $\\Pi(k,\\nu)$, the fit parameter $\\Delta E$, the parameters $J_\\perp$, the frequency grids The data support the effective-model calculations in the paper, including the analysis of the hybridization between the magnetic-polaron and bipolaronic pairing channels. They do not contain the matrix-product-state time-evolut",
+  "doi": "10.5281/zenodo.25752812",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 603,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "How Hungry is AI? Benchmarking the Energy, Water, and Carbon Footprint of LLM Inference",
+  "url": "https://doi.org/10.1145/3830021",
+  "published": "2026-12-29",
+  "authors": [
+   "Nidhal Jegham",
+   "Marwan F. Abdelatti",
+   "Chan Young Koh",
+   "Lassad Elmoubarki",
+   "Abdeltawab Hendawi"
+  ],
+  "summary": "This article introduces an infrastructure-aware benchmarking framework to quantify the operational environmental footprint of LLM inference across 30 state-of-the-art models in commercial datacenters. The framework combines public API performance data with company- and region-specific environmental multipliers and statistical inference of hardware configurations. We additionally utilize cross-efficiency Data Envelopment Analysis (DEA) to rank models by performance relative to environmental costs, and provide a dynamically updated dashboard that visualizes model-level energy, water, and carbon metrics. Results show that the most energy-intensive models exceed 29Wh per long prompt, more than 65 times that of the most efficient systems. Even a 0.42Wh short query, when scaled to 772 billion queries (80%/20% split between short and medium-length prompts), aggregates to annual electricity comparable to 35,000–42,000 U.S. homes, evaporative freshwater equal to the annual drinking needs of 1.2–1.4 million people, and carbon emissions requiring a Chicago-sized forest to offset. These findings highlight a growing paradox: As AI becomes cheaper and faster, global adoption drives disproportion",
+  "doi": "10.1145/3830021",
+  "arxiv_id": null,
+  "query": "hardware accelerator energy efficiency",
+  "projects": {
+   "future-technologies": 2,
+   "virtual-chip": 2
+  },
+  "meta": {
+   "cited_by_count": 421,
+   "type": "article",
+   "venue": "Communications of the ACM",
+   "oa_url": "https://arxiv.org/pdf/2505.09598",
+   "openalex_id": "https://openalex.org/W4415137654"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Glue ear in children: a quick sound test read by a quantum computer, results of a pre-registered open study of 2,000 ears",
+  "url": "https://zenodo.org/records/25790281",
+  "published": "2026-12-30",
+  "authors": [
+   "Rao M., Jaideep",
+   "Lalitha"
+  ],
+  "summary": "The World's First Quantum Computing Application in Otology, Run on a Real Quantum Processor. (to our knowledge, December 2026) Results record, version 2.0. We published the protocol as version 1.0 of this record ( https://doi.org/10.5281/zenodo.25789403 ) on 30 December 2026, before any run of this study on quantum hardware. The hardware run followed on the same day, on the IBM quantum processor ibm_fez, with all 156 qubits in use. All four registered jobs finished, and all six pass marks were met. Question. Glue ear is fluid behind the eardrum. It dulls hearing, and many children do not complain, so it can go unnoticed. A healthy ear takes in much of a soft sound; an ear full of fluid sends most of it back. Can a quantum computer read this from a quick sound test and say which ears hold fluid? Results. We tested the method on 2,000 ears of 1,047 children. Each ear got one number from the quantum processor, the quantum score. The AUC is the chance that an ear with fluid has a higher score than a healthy ear: 0.5 is guessing and 1 is perfect. In 143 ears of children in American hospitals the AUC was 0.932 (95% interval 0.880 to 0.973). At the registered limit the score found 57 of 7",
+  "doi": "10.5281/zenodo.25790281",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PERFORMANCE EVALUATION OF MACHINE LEARNING TECHNIQUES FOR DOS DETECTION IN WIRELESS SENSOR NETWORK",
+  "url": "https://zenodo.org/records/25790417",
+  "published": "2026-12-30",
+  "authors": [
+   "Alsulaiman, Lamai"
+  ],
+  "summary": "The nature of Wireless Sensor Networks (WSN) and the widespread of using WSN introduce many security threats and attacks. An effective Intrusion Detection System (IDS) should be used to detect attacks. Detecting such an attack is challenging, especially the detection of Denial of Service (DoS) attacks. Machine learning classification techniques have been used as an approach for DoS detection. This paper conducted an experiment using Waikato Environment for Knowledge Analysis (WEKA)to evaluate the efficiency of five machine learning algorithms for detecting flooding, grayhole, blackhole, and scheduling at DoS attacks in WSNs. The evaluation is based on a dataset, called WSN-DS. The results showed that the random forest classifier outperforms the other classifiers with an accuracy of 99.72%.",
+  "doi": "10.5281/zenodo.25790417",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sparse photonic glasses: structures, spectra and near fields",
+  "url": "https://zenodo.org/records/25585184",
+  "published": "2026-12-30",
+  "authors": [
+   "Steiner, Ullrich"
+  ],
+  "summary": "Sphere packings (GSD), FDTD spectra with complete Tidy3D run definitions, near-field monitors, PACSim run records and Dataset S1 (interactive 3D views) for the paper 'Sparse photonic glasses rival the colour saturation of opals without iridescence' (U. Steiner, 2026). Code: https://github.com/UlliSteiner/sparse-photonic-glasses (doi:10.5281/zenodo.225585126).",
+  "doi": "10.5281/zenodo.25585184",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Toward Cloud Computing: Security and Performance",
+  "url": "https://zenodo.org/records/25789875",
+  "published": "2026-12-30",
+  "authors": [
+   "International Journal on Cloud Computing: Services and Architecture (IJCCSA)"
+  ],
+  "summary": "Security and performance are basic requirements for any system. They are considered the criteria for the measurement of any progress in a security system. Security is an indicator that affects the level of performance through the threats that influence the performance of parts of the cloud during the rendering of services. Both security and performance demonstrate the efficiency of cloud computing which indicates that the performance and security are measurements for the extent of the development of the cloud. In this paper, the relationship between performance and security will be examined to know the extent of their impact on the progress of cloud computing.",
+  "doi": "10.5281/zenodo.25789875",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sparse photonic glasses: code and data",
+  "url": "https://zenodo.org/records/25789976",
+  "published": "2026-12-30",
+  "authors": [
+   "Steiner, Ullrich"
+  ],
+  "summary": "Code for the paper 'Sparse photonic glasses rival the colour saturation of opals without iridescence' (U. Steiner, 2026): generators of sphere packings, arrest of charged colloidal liquids by oppositely charged partner particles (PACSim), UV-crosslinking and drying models (OpenMM), FDTD drivers (Tidy3D, Meep), absorber models, colour calculation, and one script per figure with the data the figures need. The structures, full FDTD run definitions and near-field monitors are in the companion dataset.",
+  "doi": "10.5281/zenodo.25789976",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 8,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Layer2Seg: A unified, lightweight predictor of inference time and energy for on-the-edge DNN partitioning",
+  "url": "https://doi.org/10.1016/j.future.2026.108997",
+  "published": "2027-06",
+  "authors": [
+   "Chengjin Lyu",
+   "Mohsen Nourazar",
+   "Bart Goossens"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.future.2026.108997",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "future-technologies": 2,
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supporting Dataset for the article \"On-Chip Nonlinear Frequency Conversion via Hybrid Integration of 2D Materials\"",
+  "url": "https://zenodo.org/records/23207706",
+  "published": "2026-11-17",
+  "authors": [
+   "Tomazio, Nathália",
+   "Alves Matos, Daniel",
+   "Cadore, Alisson Ronieri",
+   "Wiederhecker, Gustavo",
+   "de Matos, Christiano"
+  ],
+  "summary": "This dataset contains the numerical simulation models, analytical derivation, and data processing scripts supporting the article \"On-chip nonlinear frequency conversion via hybrid integration of 2D materials\", published in APL Photonics 11(12), 2026 ( https://doi.org/10.1063/5.0347950 ). The files model second-harmonic generation (SHG) from 1550 nm to 775 nm in waveguides integrated with monolayer MoS2 and reproduce Figures 3 and 4. How to use Each file name starts with the equation or figure it supports. Files starting with \"Fig4_\" support Figure 4 as a whole. Download all files into the same folder before running the notebooks. Equation (1) Eq1_analytical_derivation.pdf : step-by-step analytical derivation of Equation (1). Figure 3(b,c): field products along the MoS2 flake Fig3bc_COMSOL_mode_fields.mph : COMSOL model used to calculate the electric fields of the modes. Fig3bc_field_[wavelength] [mode] [component]_[part].txt (12 files): electric fields exported from COMSOL along the MoS2. Wavelength: 1550nm (fundamental) or 775nm (second harmonic). Mode: TE0 or TM2. Component: Ex or Ez. Part: real or imag. Each file has two columns: arc length (m) and field component divided by the",
+  "doi": "10.5281/zenodo.23207706",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MFAD: Model-Factory Acoustic anomaly Dataset (v1)",
+  "url": "https://zenodo.org/records/25626424",
+  "published": "2026-12-28",
+  "authors": [
+   "Tomono, Takao",
+   "Tsujimura, Kazuya",
+   "Tanaka, Hidenori"
+  ],
+  "summary": "MFAD is a set of machine-sound recordings of a model factory line with four devices &mdash; a conveyor (C1), a vacuum evaporator (P1) and two spray units (S1, S2) &mdash; installed in a soundproof room at the TOPPAN Technical Research Institute (TOPPAN Holdings Inc.), Japan, recorded in January&ndash;March 2026 while T. Tomono was with Keio University. Each take was recorded at the same time with three shotgun microphones in three corners of the room and a 4-channel 360-degree microphone (Zoom H3-VR, first-order Ambisonics) between the devices. The dataset covers normal operation (all devices running, and each device running alone), one anomalous device running alone, one anomalous device while the other devices run normally, and two anomalous devices at the same time while the other devices run normally (13 pairs), for eight anomaly types. The recordings were aligned across microphones and cut into takes of 180 s (continuous operation) and 20 s (separate recordings): 2730 mono WAV files, 44.1 kHz (shotgun 16 bit, Zoom 24 bit). metadata.csv lists every file with its case, labels, anomaly description, recording date, take, duration, ZIP file and SHA-256 checksum. Anomaly and pair nu",
+  "doi": "10.5281/zenodo.25626424",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "qfront-bench results for \"Before the qubits\", version 2: extension and reference arm",
+  "url": "https://zenodo.org/records/25757163",
+  "published": "2026-12-29",
+  "authors": [
+   "Laamiri, Ouail",
+   "Ahnouch, Mohamed",
+   "Elaachak, Lotfi",
+   "Ghadi, Abderrahim"
+  ],
+  "summary": "&nbsp;This is version 2 of the results archive (version 1: doi:10.5281/zenodo.24970973, core results, unchanged and still the source of the confirmatory tests H1, H3 and H4). It adds the results of the analyses planned after the core results, which are labelled as extension or exploratory in the paper. Code: qfront-bench v1.1.0, doi:10.5281/zenodo.25756747 (the extension runs used commit 801f71a; the extension protocol was frozen at commit 80683fe before any extension run).",
+  "doi": "10.5281/zenodo.25757163",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 16,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "sourodeepkundu2025-hub/iitp-qkd-neuromorphic-sim",
+  "url": "https://github.com/sourodeepkundu2025-hub/iitp-qkd-neuromorphic-sim",
+  "published": "2026-12-30",
+  "authors": [
+   "sourodeepkundu2025-hub"
+  ],
+  "summary": "Coupled DV/CV-QKD optical fiber channel, 6-node SDN trusted-relay key-pool router & silicon resonant-tunneling quantum-neuromorphic spiking neuron simulator (IIT Patna ANRF/SERB study). (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "neuromorphic simulator",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "OpenBench Sediment: river discharge, suspended sediment concentration and load at daily, monthly and annual stations",
+  "url": "https://zenodo.org/records/25789243",
+  "published": "2026-12-30",
+  "authors": [
+   "OpenBench Project"
+  ],
+  "summary": "OpenBench Sediment 0.4.0 provides station time series for model evaluation. The daily product contains 7,380 station records on a 1908–2026 calendar axis (partial final year), the monthly product 17 spanning 1938–2000, and the annual product 31 spanning 1912–2020. Counts across frequencies may overlap. Each product uses its own source matrix. Availability varies by station, period and variable. This distribution edition adds 948 daily stations relative to 0.3.0. It incorporates 928 daily USGS station records, 20 Canadian HYDAT records and the Lijin gauge in China. USGS 12355000 was linked to Canadian station 08NP001 and supplies only gaps (1,297 days) in the existing series. The monthly and annual observations are unchanged. Additional Chinese bulletin and Yellow River authority records without verified redistribution terms are excluded. No inter-frequency aggregation was used. New source imports use method 2. See the per-value source codes. U.S. Geological Survey, USGS Water Data for the Nation , archive completed 2026-10-03. Environment and Climate Change Canada, Water Survey of Canada, HYDAT 2026-07-17. Contains information licensed under the Open Government Licence – Canada . L",
+  "doi": "10.5281/zenodo.25789243",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Wave-driven modes of shoreline variability in a fetch-limited coast. shoreCAT dataset",
+  "url": "https://zenodo.org/records/25790152",
+  "published": "2026-12-30",
+  "authors": [
+   "Calvillo Melero, Benjamí"
+  ],
+  "summary": "This repository contains the shoreline dataset and code supporting the paper \"Wave-driven modes of shoreline variability in a fetch-limited coast\".",
+  "doi": "10.5281/zenodo.25790152",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Soil dataset from poplar cultivation sites in northern Italy plains",
+  "url": "https://zenodo.org/records/25789643",
+  "published": "2026-12-30",
+  "authors": [
+   "Rizza, Daniele",
+   "Chiarabaglio, Pier Mario",
+   "Barbetti, Roberto"
+  ],
+  "summary": "The soil sampling activities conducted in the plains of northern Italy adhered to the methodology outlined in the poplar inventory dataset by Rizza et al. (2023). The dataset consisted of 2,322 clusters that were georeferenced on a three-kilometre UTM grid, systematically distributed across an area spanning 4,179,600 hectares. Each cluster comprised nine subunits aligned with the points on a 500-meter square grid.&nbsp; The soil sampling took place between 1994 and 1996 and focused on locations with poplar plantations that were at least five years old in 1994. To obtain the samples, a pedological profile was manually excavated, and each layer was identified. One kilogram of soil was collected from each layer. Each soil sample was labelled with the region's sampling letter, cluster number, and element number. A maximum of five depths were examined for each sample. The texture characteristics (fine sand, coarse sand, fine silt, coarse silt, and clay) and certain chemical properties (limited to the first horizon) were documented, including NH4+, NO3-, CaCO3, P2O5, pH, organic matter, and soil carbon.&nbsp; Moreover, the presence of irrigation was recorded, and for the first layer, the",
+  "doi": "10.5281/zenodo.25789643",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 419,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SiMU Market study: anonymised participant-level data",
+  "url": "https://zenodo.org/records/25789377",
+  "published": "2026-12-30",
+  "authors": [
+   "Marino, Emanuele",
+   "Talarico, Federica",
+   "Drago, Manuel Fortunato",
+   "Cozza, Marco",
+   "Barbieri, Loris",
+   "Brunelli, Elvira",
+   "Crispino, Francesca",
+   "Russo, Manuela",
+   "Carnevale, Vittoria",
+   "Bruno, Fabio"
+  ],
+  "summary": "This dataset contains the anonymised participant-level data of a study evaluating SiMU Market, a tangible, gamified and feedback-based supermarket simulation for sustainability education at the Rimuseum &ndash; Museum of the Environment, University of Calabria, Italy. Data were collected from 180 students of the Degree Programme in Primary Education Sciences, randomly assigned to three groups of 60: G1 (baseline), G2 (45-minute face-to-face lesson) and G3 (SiMU Market simulation). The Excel file contains four sheets: Demographics (group, gender, age band, to avoid identification); Knowledge test (option chosen in each of 13 multiple-choice items); SUS (responses to the 10 items of the System Usability Scale); Codebook (variables and answer key). The data support the article \"Evaluating SiMU Market as a Tangible Gamified Learning Experience for Sustainability Education among Prospective Primary School Teachers\" (under review).",
+  "doi": "10.5281/zenodo.25789377",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for onboard road-type classification using Machine-Learning Clustering models in a Renault Clio III vehicle",
+  "url": "https://zenodo.org/records/25785304",
+  "published": "2026-12-30",
+  "authors": [
+   "Gomez Vázquez, Mario",
+   "Gamazo-Real, Jose-Carlos"
+  ],
+  "summary": "Data repository with&nbsp; the raw and synthesized data of a journal paper under review. In this version (v2) of the dataset, the testing has been expanded to better compare the STM-Means system with other existing methods (CluStream and STREAM K-Means). Consequently, the test data in the repository has been modified, and the script used to apply these other clustering methods to the same dataset has been included. The main changes are: Table 1 to include the missing parameter steering wheel torque (SWT). Description of the training data to include the missing parameter&nbsp; SWT as a column name, and update of the corresponding files in Table 2. Description and content of the testing data, and update of the corresponding files in Table 3. Description of the file &ldquo;Init.txt&rdquo;. Description to the new Python script &ldquo;stream_clustering_comparison_river.py&rdquo; and the corresponding files in Table 4. The dataset provided is obtained from a Renault Clio III vehicle (model year 2007) by accessing the CAN bus through the OBD‑II port. Table 1 lists all the parameters extracted from the CAN bus, comprising approximately 40,000 data records collected during driving sessions ",
+  "doi": "10.5281/zenodo.25785304",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 799,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Black Holes as Temporal Anchors",
+  "url": "https://zenodo.org/records/25790150",
+  "published": "2026-12-30",
+  "authors": [
+   "Doumbouya, Lisa"
+  ],
+  "summary": "Phase Closure, the Opening of Time, and Resolution-Limited Information Persistence &mdash; Version 2.5 This paper investigates black holes within the Harmonic Physics framework, exploring the relationship between phase, time, gravitational collapse, information persistence and the emergence of observable geometry. The central proposal is that time arises through distinguishable phase relationships and their registration. A black hole may therefore represent a fundamental limit on the availability of the phase relationships required to sustain a measurable temporal reference. The investigation distinguishes the established event horizon of general relativity from a proposed deeper terminal condition in which internally accessible phase differentiation is exhausted. This raises the possibility that the closure of one temporal structure may provide the initial conditions for the opening of another. Version 2.5 expands the investigation to include: Rotating black holes, Kerr geometry and the relationship between angular momentum and phase closure. Black-to-white-hole transitions and the mathematical conditions required for reopening. String theory corrections to black-hole geometry and",
+  "doi": "10.5281/zenodo.25790150",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 45,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AI-DRIVEN INNOVATIONS IN HEALTHCARE AND PHARMACEUTICAL SCIENCES",
+  "url": "https://zenodo.org/records/25790258",
+  "published": "2026-12-30",
+  "authors": [
+   "Md Faiyaz",
+   "Alisha Singh",
+   "Lalit Kumar",
+   "Shahadat Hussain",
+   "Neha yadav",
+   "Md Gulzar Ahmad"
+  ],
+  "summary": "Artificial Intelligence (AI) is changing healthcare by making data management, diagnostics, treatment personalization,&nbsp; patient monitoring, and operations more effective. Technologies like machine learning, deep learning, natural language&nbsp; processing, and predictive analytics are helping with everything from drug discovery and hospital pharmacy to automated&nbsp; diagnostic tools such as MRI and CT imaging. For example, AI-assisted radiology is enhancing the accuracy of MRI and CT&nbsp; scan interpretations, reducing diagnostic errors, and speeding up turnaround times. Predictive analytics in patient&nbsp; monitoring systems can foresee potential health deteriorations, allowing proactive interventions. Still, using AI in healthcare&nbsp; comes with challenges, such as data privacy and security, ethical and legal issues, interoperability, and the difficulties of&nbsp; working with both humans and AI. Many healthcare professionals and members of the public are also hesitant to accept AI&nbsp; because of worries about safety, reliability, and access. This study reviews how AI is used in healthcare, its benefits, and the&nbsp; barriers to putting it into practice. It points o",
+  "doi": "10.5281/zenodo.25790258",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for: Feeding habits and spatiotemporal niches of larvae of the endangered diving beetle, Graphoderus adamsii",
+  "url": "https://zenodo.org/records/25790161",
+  "published": "2026-12-30",
+  "authors": [
+   "Watanabe, Reiya"
+  ],
+  "summary": "This dataset contains data on the feeding habits, microhabitat use, and phenology of five dytiscid species inhabiting paddy fields in Japan, with particular emphasis on the endangered species Graphoderus adamsii . The data were collected to characterize the ecological niche of G. adamsii larvae and examine niche differentiation among coexisting dytiscid species. The dataset comprises six Excel files containing: Microhabitat use of dytiscid larvae under field conditions Field observations of feeding habits, including the taxonomic identity, body size, and habitat-related traits of prey animals. Seasonal changes in the abundance of dytiscid larvae and potential prey animals in paddy fields. Head widths of third-instar larvae of five dytiscid species. Prey consumption by larvae in laboratory feeding experiments. Activity and microhabitat use of third-instar larvae under laboratory conditions. Each Excel file contains two worksheets: &ldquo;data,&rdquo; which contains the data, and &ldquo;README,&rdquo; which provides descriptions of the variables.",
+  "doi": "10.5281/zenodo.25790161",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Mechanical & Physiological Flash & fit 3d command surgery for human beings",
+  "url": "https://zenodo.org/records/25789962",
+  "published": "2026-12-30",
+  "authors": [
+   "Sunte, Jitendra"
+  ],
+  "summary": "In mechanical and design engineering, there are a number of 2D and 3D commands available for the assembly of many parts and forms mechanisms and products which are used in day-to-day practical life. So the most assembly commands are available, usually flash &amp; fit, while designing. In the fabrication of many parts broken, then welding is applicable. But in this article, joining at the surgery level used in physiological human beings is through bio-liquids or bio-chemicals, which act as the joining process, the same as welding. These are the metal/non-metal welding processes seen in mechanical engineering, and same process applied to physiology at the surgery level or non-surgery level by using bio-liquid chemicals which join the different parts of the human body.",
+  "doi": "10.5281/zenodo.25789962",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "DataSet from: Phase Singularities as a Route to Partial Incoherence in Coupled Oscillators-- From Experiment to Theory",
+  "url": "https://zenodo.org/records/23361567",
+  "published": "2026-12-30",
+  "authors": [
+   "Thomé, Nicolas",
+   "Murakami, Yukiteru"
+  ],
+  "summary": "This repository contains the experimental and numerical data supporting the manuscript &ldquo;Phase Singularities as a Route to Partial Incoherence in Coupled Oscillators &ndash; From Experiment to Theory&rdquo;. The experimental datasets include the raw measurements underlying Figures 1 and 5, the processed experimental data presented in Figures 2 and 4, and additional experimental data supporting the Supplementary Information. The numerical datasets comprise simulations of 5,000 globally coupled heterogeneous Stuart&ndash;Landau oscillators, including coupling-dependent mean frequencies, amplitude extrema, synchronization order parameters, and saved simulation states. Rotating-frame trajectories, Fourier spectra, and supplementary linear stability data are also provided. The archived datasets, together with the accompanying simulation and plotting code, enable the reproduction of Figures 2&ndash;4 and 6 and the associated supplementary figures. The numerical code and reproducible computational environment are available in the accompanying Code Ocean capsule: https://doi.org/10.24433/CO.4515758.v1 .&nbsp;",
+  "doi": "10.5281/zenodo.23361567",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 3,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Social representations of later life in 30 international short films: Research dataset",
+  "url": "https://zenodo.org/records/25789583",
+  "published": "2026-12-30",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "This dataset supports a quantitative content analysis of social representations of later life in 30 international short films released between 1984 and 2024, selected through purposive sampling from the Short of the Week platform. The dataset comprises 30 film-level records, 783 scene-level records and 158 coded assignments corresponding to 28 of the 30 predefined dimensions of later life. It includes narrative, audiovisual and communicative characteristics, together with the overall representation of ageing. The data are provided in XLSX and CSV formats and organised into six complementary tables: README, Short Films, Scenes, Ageing Dimensions, Codebook and Data Quality. The accompanying documentation provides variable definitions, coding categories and information regarding data quality and consistency checks. The dataset is intended to facilitate research transparency, reproducibility and secondary analyses within the fields of social and cultural gerontology, ageism and audiovisual media studies.",
+  "doi": "10.5281/zenodo.25789583",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

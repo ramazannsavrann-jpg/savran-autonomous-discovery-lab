@@ -1,0 +1,40 @@
+id: P-ai-saasavran-20261230-43
+project: ai-saasavran
+status: proposed
+evidence_class: E
+created: '2026-12-30'
+source:
+  title: 'Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model'
+  url: https://arxiv.org/abs/2612.45621v1
+  reliability: preprint
+  published: '2026-12-28'
+  cited_by_count: 0
+claim:
+  text: r slot, against 0.0982 in the last slot, a gap of 39.0 percentage points [35.9, 42.1]. The curve reached
+    its lowest value
+  value: 39.0
+  unit: pp
+  metric: quality
+opportunity_score: 7.0
+score_parts:
+  relevance: 4
+  claims: 2
+  complexity: 0
+  novelty: 1
+  reproducible: 0
+  impact: 0.0
+question: Kaynaktaki iddia (39 pp (quality)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine
+  uyarlanabilir mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 39 pp (quality) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile
+  ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: 'python -m lab hypothesis new ai-saasavran "Context-Slot Priors in AI Source Selection for AEO and GEO:
+  " --source https://arxiv.org/abs/2612.45621v1'
