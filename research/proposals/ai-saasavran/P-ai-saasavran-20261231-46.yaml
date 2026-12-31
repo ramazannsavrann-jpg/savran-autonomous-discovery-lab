@@ -1,0 +1,40 @@
+id: P-ai-saasavran-20261231-46
+project: ai-saasavran
+status: proposed
+evidence_class: E
+created: '2026-12-31'
+source:
+  title: 'LPI-MoE: Hierarchical Expert Routing and Adaptive Recurrent Inference'
+  url: https://zenodo.org/records/25830210
+  reliability: open-dataset
+  published: '2026-12-31'
+  cited_by_count: 0
+claim:
+  text: r the tested flat dynamic routing baseline, and a 95.76% reduction in output RMSE across five recurrent
+    in
+  value: 95.76
+  unit: '%'
+  metric: other
+opportunity_score: 5.0
+score_parts:
+  relevance: 1
+  claims: 2
+  complexity: 0
+  novelty: 0
+  reproducible: 2
+  impact: 0.0
+question: Kaynaktaki iddia (95.76 % (other)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine
+  uyarlanabilir mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 95.76 % (other) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile
+  ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: 'python -m lab hypothesis new ai-saasavran "LPI-MoE: Hierarchical Expert Routing and Adaptive Recurrent
+  " --source https://zenodo.org/records/25830210'

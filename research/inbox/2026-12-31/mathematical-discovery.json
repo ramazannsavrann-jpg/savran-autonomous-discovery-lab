@@ -1,0 +1,363 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exponential time to reach equilibrium in OMWU with a fixed payoff alphabet",
+  "url": "https://zenodo.org/records/25754892",
+  "published": "2026-12-29",
+  "authors": [
+   "Wang, Yuanhongde"
+  ],
+  "summary": "AI-assisted independent proof related to Daskalakis and Panageas (ITCS 2019, §5, p.27:12). Lazarsfeld et al.&#x27;s known absence of a uniform strategy-distance convergence rate is explicitly credited. Fixed payoff alphabet, d-by-d zero-sum game with unique fully mixed solution, and exponential lower bound through 2^(d−4) updates for every constant step in (0,1); unrestricted rational games also have no finite uniform hitting time. The exact unrestricted extremal strategy-distance formula is a paper argument. 22 standard-only Lean axiom reports; independent compatible Lean 4.37 recheck of exact Key.lean passed. No first-solution claim. Problem source: Daskalakis and Panageas · ITCS 2019, LIPIcs 124, 27:1–27:18 ; Section 5, p. 27:12 · convergence time ; Section 4, p. 27:11 · strategy error ; Lazarsfeld et al. · Theorem 5.1 and Appendix K ; Zou · Theorems 1 and 2, duality gap and multiblock construction ; Wei–Lee–Zhang–Luo · ICLR 2021, Theorem 3, game-dependent linear rate ; Daskalakis and Panageas · revised author version v5, appendix correction . Verification scope: Lean 4.36.0 with prebuilt Mathlib; 22 standard-axiom reports. The matrix formula for the row update exponent, fixed a",
+  "doi": "10.5281/zenodo.25754892",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 5
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Left and right turns in path compression: a top-down proof of the inverse-Ackermann bound",
+  "url": "https://zenodo.org/records/25833692",
+  "published": "2026-12-29",
+  "authors": [
+   "Wang, Yuanhongde"
+  ],
+  "summary": "AI-assisted independent proof of the known inverse-Ackermann bound responding to Tarjan&#x27;s Dagstuhl Seminar 25191 §5.3 p.17 question; explicitly credits the 2013 exercise attributed to Seidel and its scalar rank-bound implication. A cut-tree charging proof treats rank or size linking; general power profile and certificate obstruction concern this proof object, not a data-structure lower bound. Lean 4.37 with Std only, exact independently rechecked 18 standard-only reports. Concrete forest semantics, runtime, general power construction, and obstruction are paper proofs. No first proof or priority claim. Problem source: R. E. Tarjan, Dagstuhl Reports 15(5) (2025), §5.3, p. 17 ; Seidel and Sharir, SIAM J. Comput. 34(3), 515–525 (2005), Main Lemma ; Seidel and Sharir, author version, §§2, 4–5 ; Tarjan, J. ACM 22(2), 215–225 (1975), pp. 219, 221 ; Princeton COS 528, Spring 2013, Problem Set 1, Problem 3, from Seidel ; Seidel, Path Compression and Making the Inverse Ackermann Function Appear Natural(ly), slides ; Figueira et al., LICS 2011, §VI, controlled lexicographic descent ; Huang, Lambert, Nie and Peng · Simpler Analyses of Union-Find, §6 ; CslibFrontier · DisjointSet.Tarjan, r",
+  "doi": "10.5281/zenodo.25833692",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Upgraded Pure-Mathlib Odd-Prime Syracuse Atlas Contract (SB #762 >= 632/1000, alpha_max < 9/7, 5/5 Local & 6/6 Linux CI Kernels), Subcritical p = 3 / p = 5 Shell & Bellman Scaling, and Zero-Compute Wall 1C Paper-Gate (DE-0682; 1,101 Zero-Axiom Lean 4 Declarations)",
+  "url": "https://zenodo.org/records/25832607",
+  "published": "2026-12-31",
+  "authors": [
+   "Pang, Ignatius"
+  ],
+  "summary": "collatz-lean4-draft-manuscripts provides standalone, self-contained Lean 4 ( v4.36.0 ) formalisation extracts and exact Python/SymPy/Rust verification suites distilled from collatz-lean4-verified . Release v1.88.0 preserves all 1,101 = 762 (SB) + 339 (PT) #print axioms -verified principal Lean v4.36.0 declarations in 1,420 = 1,106 (SB) + 314 (PT) .lean files ( 724,164 lines : 553,175 SB + 170,989 PT; zero sorryAx , zero Lean.ofReduceBool , zero maxHeartbeats overrides, zero oversized files across both suites; DE-0001..DE-0682 , AF-0001..AF-0007 ). Additions in v1.88.0 (Upgraded Paper 2 AtlasChallenge.lean Contract for SB #762 , Refreshed Paper 2 PDF &amp; 300 DPI Figure 5, Phase B1/B2 Subcritical p = 3 &amp; Supercritical p = 5 p5_twin Shell/Bellman Scaling, &amp; Phase C Zero-Compute Wall 1C Paper-Gate DE-0682 ): (1) Upgraded Paper 2 Standalone Pure-Mathlib Contract &amp; Multi-Kernel Verification: upgrades Theorem 5 of stern-brocot-delta2-cycles/lean4/AtlasChallenge.lean ( 251 L, zero internal imports) and zero- sorry AtlasSolution.lean ( 481 L) to SB #762 ( p5_twin_pure_kernel_fekete_floor_and_alpha_max_lt_nine_sevenths : 632/1000 &lt;= rho_*(5, s_*(5)) and alpha_max &lt; 9/7 &l",
+  "doi": "10.5281/zenodo.25832607",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 461,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Every positive integer is the number of groups of some odd order: a solution of Kourovka Problem 15.99",
+  "url": "https://zenodo.org/records/25832560",
+  "published": "2026-12-31",
+  "authors": [
+   "Ishii, Takumi"
+  ],
+  "summary": "AI-generated proposed solution; not yet verified by a human mathematician. Version A, 31 December 2026. Let f(n) be the number of isomorphism classes of groups of order n. This manuscript proposes an affirmative solution to Kourovka Notebook Problem 15.99, including the stronger statement that for every positive integer k there exists an odd positive integer n with f(n) = k. The argument combines explicit group-counting formulas, certified finite computations, and a circle-method argument for a five-prime linear equation. Both final statements were accepted by Lean 4.35.0 in the pinned proof environment, with only propext, Classical.choice and Quot.sound in the axiom reports. The whole development has not yet been independently rebuilt from source. The mathematical argument, programs and Lean code were produced by AI systems under the author&rsquo;s direction; no human referee has checked the manuscript. See the paper for detailed disclosures, dependencies, proof status and reproducibility limitations. Lean source, paper source, certificates and reproduction instructions: https://github.com/takumi-SDVT/math-physics-proofs/tree/main/kourovka-15.99",
+  "doi": "10.5281/zenodo.25832560",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A deletion proof of Škorić's binomial conjecture and the Sudheesh–Nair variance identity",
+  "url": "https://zenodo.org/records/25832182",
+  "published": "2026-12-31",
+  "authors": [
+   "Ma, Haobo",
+   "Zhang, Wenlin"
+  ],
+  "summary": "Uniform deletion proves Škorić's Conjecture 1 [2, §6.2, p. 966, (35)] on decreasing normalized binomial means by recovering, for caps below the row length, an equivalent form of the conditional variance identity of Sudheesh and Nair (2010, [3, p. 83, Example 1]). The comparison also follows from Zhu, Li and Hayashi (2022, [4, p. 10, Lemma 3.5]). For general weights the deletion argument gives a covariance formula with an equality criterion and extends to normalized factorial moments. We recover Škorić's even endpoint, evaluate the odd endpoint and prove that both minima are unique.",
+  "doi": "10.5281/zenodo.25832182",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Simultaneously sharp leading terms for binary heap construction networks",
+  "url": "https://zenodo.org/records/25833253",
+  "published": "2026-12-31",
+  "authors": [
+   "Teranishi, Yuki"
+  ],
+  "summary": "A comparator network rearranges n keys into a complete binary max-heap on the same n wires. The sequence of comparisons depends only on n. We prove that a single network can attain both n lg lg n + O(n) comparisons and depth lg n + O((lg lg n)^3), where lg denotes the binary logarithm. Both leading coefficients are optimal. The bounds include incomplete last levels and repeated keys. We prove a depth lower bound of lg n + (lg lg n) lg lg lg n - O(lg lg n). For every width through twelve we exhibit a network attaining both exact minima. When comparisons are confined to parent-child edges, the optimal leading depth coefficient is three even for schedules that need not be periodic. The 18-page manuscript is accompanied by Lean 4 proofs, a dependency lock, the LaTeX source and figures, Python checks and an executable example. Reproduction instructions are in anc/README.txt. The asymptotically sharp upper bound is an existence result. The executable example uses the small optimal circuits through twelve inputs and the tree-edge schedule above that. Use of generative AI. The author set the research goals and determined the direction of the study. The author worked with OpenAI Codex on th",
+  "doi": "10.5281/zenodo.25833253",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Analysis plan v19 for the second resubmission of \"Reference-aware cross-cell SOH evaluation\" (IEEE Access, Access-2026-66264)",
+  "url": "https://zenodo.org/records/25832506",
+  "published": "2026-12-31",
+  "authors": [
+   "Cai, Ming-Jia",
+   "Dai, Hong-Jie",
+   "Wu, Tsung-Hsun"
+  ],
+  "summary": "Analysis plan v19 extends plan v18 (10.5281/zenodo.24890775). It fixes, before the formal analysis, the evaluation on an external test set of four NCR18650GA cells of one new test batch (first 500 cycles of each cell; same cell model and laboratory as the authors' earlier cells), the additional inference procedures for few clusters, and the sensitivity of the comparison to the equivalence margin (0.24, 0.5, and 1.0 percentage points). The file was frozen locally on 2026-12-31 at 11:32:53 UTC, local machine clock (SHA-256 6d82b7ac2e8f0b750d1bd6b49ef0afcb0f7157e97cba1a970c92fe8353742d30). At the time of the freeze, the structure of the time-series files of the four cells had been inspected (Appendix M lists every documented contact), and no incremental-capacity feature, state-of-health value, estimate, or error had been computed for these cells. The rules for these cells that were proposed after their test settings and step structure had been seen are marked as such in the plan. Section 7.9 and Appendix N record the status of the confirmations by the authors, including three original dates that were not obtained; the public time stamp does not replace them. The plan is written in Tra",
+  "doi": "10.5281/zenodo.25832506",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 53,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Cybergenic Preclinical Oncology Panel Audit: Multi-Omic Commercial Proof Pack v2.3 (CG-TPD-01, CG-ADC-01, CG-ISO-02 v2.1 & N=8,527 Multi-Center Clinical Validation)",
+  "url": "https://zenodo.org/records/25831861",
+  "published": "2026-12-31",
+  "authors": [
+   "Cybergenic Research Team"
+  ],
+  "summary": "Pre-registered, non-circular, commercially license-clean method-level validation summary for Cybergenic Confidential Preclinical Panel Audit (https://cybergenic.im/model-match/panel-audit) covering all three live server-only pillars: (1) CG-TPD-01 targeted protein degradation (PROTAC &amp; molecular glue) machinery and clinical MS/K-GG assay-blindness fidelity (SHA-256 4e13c684; 990 clinical tumours across 10 unseen NCI PDC proteomes, 248 disjoint clinical K-GG ubiquitylomes, 1,673 DepMap 24Q4 CC BY 4.0 models, PRISM 19Q4 secondary 8-pt AUC: bulk E3 RNA retained-intron stripping +0.109 protein lift p=1.01e-6 cutting Q4 traps 64-70%, protein-mandatory core CRL/COP9 gating 49.3-52.1% traps &amp; obligate-heteromer rho=0.612, tryptic K-GG &amp; unfractionated DIA-MS E3 dropout abstentions p=3.15e-5, CRISPR E3 escape asymmetry p=0.00269, and epithelial peptidomimetic/bivalent efflux q=9.85e-8 to 0.030 + continuous glue E3 RNA q=1.05e-5; 6 sub-claims killed &amp; excluded); (2) CG-ADC-01 ADC/bispecific surface-target plateau-collapse gating (OR=3.16 p=1.71e-8), 23-target surface coverage, GRCh38 coding-isoform decoy atlas (rho=0.903), CLDN18.1/18.2 dual-blindness guards, and 9/10 epithe",
+  "doi": "10.5281/zenodo.25831861",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Pan-Arctic AVHRR daily land surface temperature (LST) 1981-2017 [Daytime data] (Pan-Arctic AVHRR LST)",
+  "url": "https://zenodo.org/records/15450318",
+  "published": "2025-05-17",
+  "authors": [
+   "Dupuis, Sonia"
+  ],
+  "summary": "This data collection contains 42 years of daily daytime AVHRR &nbsp;Global Area Coverage (GAC) &nbsp;land surface temperature (LST) data. This dataset covers the 1981-2023 perdiod and covers the whole globe above 50&deg; latitude. The spatial extent of the dataset is the following : (-180&deg;, 50&deg;N) ; (180&deg;, 90&deg;N) Description: This dataset comprises land surface temperature (LST) at GAC resolution for the circumpolar Arctic (&gt; 50&deg; North) based on AVHRR data for the 1981-2017 period (the data for tehy years 2018-2023 can be found here: ). LST have been retrieved from the thermal infrared bands from the AVHRR sensors onboard of the NOAA and MetOp satellite series. Details about the LST processing procedure can be found in Dupuis et al. (2024). The dataset has been filtered from clouds with the probabilistic cloud mask from the CLARA-A3 dataset (Karlsson et al., 2023, 10.5194/essd-15-4901-2023). The dataset has been validated against in situ data from the SURFRAD (https://gml.noaa.gov/grad/surfrad/overview.html), ARM (https://arm.gov/capabilities/observatories/nsa) and KIT (https://www.imk-asf.kit.edu/english/skl_stations.php) networks as well as a few Arctic stati",
+  "doi": "10.5281/zenodo.15450318",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 1,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "kingjones777/BTL-4-ROCmFP4-STRIX_LEAN-GGUF",
+  "url": "https://huggingface.co/kingjones777/BTL-4-ROCmFP4-STRIX_LEAN-GGUF",
+  "published": "2026-08-07",
+  "authors": [
+   "kingjones777"
+  ],
+  "summary": "model · image-text-to-text · indirme 1231 · beğeni 0 · lisans yok",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 1231,
+   "likes": 0,
+   "pipeline_tag": "image-text-to-text",
+   "license": "yok"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A crossing lemma with constant 2/27 for the independent odd crossing number",
+  "url": "https://zenodo.org/records/25832939",
+  "published": "2026-12-31",
+  "authors": [
+   "Hungerländer, Philipp"
+  ],
+  "summary": "The independent odd crossing number iocr(G) of a graph G is the smallest number of pairs of edges that have no common endpoint and cross an odd number of times, taken over all drawings of G in the plane. It is a lower bound for the crossing number, the pair crossing number, the odd crossing number and the algebraic crossing number. We prove that iocr(G) ≥ 2/27 · e³/n² · (1 − 16 · (n/e) 1/2 ) for every simple graph with n ≥ 1 vertices and e ≥ 1 edges. So for all these crossing numbers every constant below 2/27 is possible in the crossing lemma if e/n is sufficiently large. This was known for the crossing number. For the independent odd crossing number the best earlier constants were 1/18, due to Nie, and 8/135 in a recent preprint of the author. For bipartite graphs we get every constant below 4/27. We also consider drawings on other closed connected surfaces. For the projective plane, the torus and the Klein bottle the bounds above are true without any change. On every closed connected surface every constant below 2/27 is possible if e/n is sufficiently large and e/n² is sufficiently small. For the crossing numbers of complete graphs on the projective plane, the torus and the Klein",
+  "doi": "10.5281/zenodo.25832939",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Information-Theoretic Limits of Estimation under Calibration Uncertainty and Restricted Recording",
+  "url": "https://zenodo.org/records/25831981",
+  "published": "2026-12-31",
+  "authors": [
+   "Merdy, Kevin L."
+  ],
+  "summary": "We investigate how calibration uncertainty and restricted recording limit the reliable estimation of a physical quantity. With its prior distribution fixed, we define a calibration threshold as the smallest forward relative-entropy radius at which no estimator can uniformly improve on the prior mean under squared-error loss. For additive Gaussian measurements this threshold is half the signal-to-noise ratio (SNR), the established Gaussian umlaut information. We characterize the threshold by conditional mean independence and derive the scalar minimax risk curve for a Gaussian prior. Our main result concerns finite recording. For general fixed priors with a finite square-exponential moment, the optimal loss of calibration tolerance with at most M deterministic labels is asymptotic to (&pi;&radic;3/4) &middot; SNR &middot; M⁻&sup2;, even when arbitrary measurable recording cells are allowed. This extends the established high-rate law for binary Gaussian detection. For trusted symmetric binary recorders, an exact attenuation identity gives the minimax risk at every radius and shows that a high threshold can coexist with nearly prior-only risk. We also give finite-sample lower certifica",
+  "doi": "10.5281/zenodo.25831981",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "research dataset 2026",
+  "url": "https://zenodo.org/records/25831643",
+  "published": "2026-12-31",
+  "authors": [
+   "Anonymouse"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25831643",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Self-recovering aqueous Zn batteries via electrocatalytic hydrogen oxidation in lean-electrolyte systems",
+  "url": "https://doi.org/10.1016/j.ces.2026.125918",
+  "published": "2027-05",
+  "authors": [
+   "Dinghui Fan",
+   "Daliang Han",
+   "Anni Liu",
+   "Jiaqi Wen",
+   "Changjun Cui",
+   "Xiaolin Ye",
+   "Bo Zhang",
+   "Feifei Wang",
+   "Chunpeng Yang",
+   "Quan-Hong Yang"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.ces.2026.125918",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Intelligent generation method of dance animation based on mixed-density network",
+  "url": "https://doi.org/10.1016/j.tsc.2026.102479",
+  "published": "2027-06",
+  "authors": [
+   "Wenzhe Wang",
+   "Bo Zhang"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.tsc.2026.102479",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Digital-twin-assisted robotic multi-bolt tightening with template-relative localization and pre-execution trajectory verification",
+  "url": "https://doi.org/10.1016/j.rcim.2026.103502",
+  "published": "2027-06",
+  "authors": [
+   "Mingyang Liu",
+   "Xinlin Bai",
+   "Yinjin Sun",
+   "Zhigang Xu",
+   "Mingyi Yang",
+   "Yueling Chen",
+   "Lei Hou"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.rcim.2026.103502",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]

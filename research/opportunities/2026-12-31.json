@@ -1,0 +1,859 @@
+{
+ "date": "2026-12-31",
+ "days": 7,
+ "projects": {
+  "ai-saasavran": [
+   {
+    "title": "Static Prompt Illusion: Prompt-First Refresh for Approximate KV Caching in Bidirectional Diffusion Language Models",
+    "url": "https://zenodo.org/records/25785966",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-30",
+    "score": 10.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 6,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 2.05,
+      "unit": "x",
+      "metric": "speed",
+      "text": "tion and multi-section writing fidelity, delivers 2.05×–3.55× speedups over Fast-dLLM on one RTX 5090, an"
+     },
+     {
+      "value": 3.55,
+      "unit": "x",
+      "metric": "speed",
+      "text": "nd multi-section writing fidelity, delivers 2.05×–3.55× speedups over Fast-dLLM on one RTX 5090, and repa"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
+    "url": "https://arxiv.org/abs/2612.45621v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-12-28",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 4,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 39.0,
+      "unit": "pp",
+      "metric": "quality",
+      "text": "r slot, against 0.0982 in the last slot, a gap of 39.0 percentage points [35.9, 42.1]. The curve reached its lowest value"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first"
+    ],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "GHMM-M: A geodesic hybrid markov model on riemannian manifolds for reproducible 3D facial expression recognition",
+    "url": "https://zenodo.org/records/25785143",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-11-01",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 2,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 40.0,
+      "unit": "%",
+      "metric": "speed",
+      "text": "c preprocessing, GHMM-M reduces inference time by 40% compared to spectral graph neural networks (GNNs)"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "novel",
+     "state of the art"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Orthographic Variation and Structured Tool-Call Generation in Romanized Hinglish: A Pilot Study of Rule-Based Normalization",
+    "url": "https://zenodo.org/records/25828826",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-31",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 4,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 90.7,
+      "unit": "%",
+      "metric": "quality",
+      "text": ", normalization improved tool identification from 90.7% to 98.1% and decision accuracy from 96.3% to 100%"
+     },
+     {
+      "value": 98.1,
+      "unit": "%",
+      "metric": "quality",
+      "text": "zation improved tool identification from 90.7% to 98.1% and decision accuracy from 96.3% to 100%. Exact t"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "LPI-MoE: Hierarchical Expert Routing and Adaptive Recurrent Inference",
+    "url": "https://zenodo.org/records/25830210",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-31",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 95.76,
+      "unit": "%",
+      "metric": "other",
+      "text": "r the tested flat dynamic routing baseline, and a 95.76% reduction in output RMSE across five recurrent in"
+     },
+     {
+      "value": 71.4,
+      "unit": "%",
+      "metric": "other",
+      "text": "odel evaluations from 21 to 6.006, representing a 71.4% reduction, while maintaining 100% task success at"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "QuadFDB: Real Flight Data for Quadrotor Motor Fault Diagnosis",
+    "url": "https://zenodo.org/records/25719706",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-29",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 1,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 10.0,
+      "unit": "%",
+      "metric": "other",
+      "text": "get multipliers. A multiplier of 0.90 specifies a 10% reduction in the PWM command. Ten flights per con"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Torus-Quotient Dual-Rail Bivariate Bicycle Quantum Memories Under Persistent-Vacuum Erasure Physics",
+    "url": "https://zenodo.org/records/25753174",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-28",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 11.1,
+      "unit": "%",
+      "metric": "resource",
+      "text": "&times;) at P = 48 and 288 vs. 324 (1.125&times;, 11.1% reduction) at P = 72 (excluding 288 local memory-"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "When exact momentum and energy exchange distorts particle diffusion: a finite-population bound and a guarded collision update",
+    "url": "https://zenodo.org/records/25650421",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-26",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(N⁻&sup2;)"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
+    "url": "https://arxiv.org/abs/2612.45210v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-12-28",
+    "score": 4.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 15.7,
+      "unit": "pp",
+      "metric": "quality",
+      "text": "isons, reasoning increases mean Indic accuracy by 15.7 percentage points, versus 6.4 points in English, and reduces the me"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "GOVERNING SKILLS DEVELOPMENT IN EMERGING ECONOMIES: EMPLOYMENT OUTCOMES AND PERFORMANCE MEASUREMENT IN UZBEKISTAN",
+    "url": "https://zenodo.org/records/25784879",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-30",
+    "score": 4.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 1,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 56.5,
+      "unit": "%",
+      "metric": "other",
+      "text": "tes 43.5% of the increase to cohort expansion and 56.5% to the higher reported employment rate. Furthermo"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ],
+  "future-technologies": [
+   {
+    "title": "How Hungry is AI? Benchmarking the Energy, Water, and Carbon Footprint of LLM Inference",
+    "url": "https://doi.org/10.1145/3830021",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2026-12-29",
+    "score": 14.72,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 8.72
+    },
+    "claims": [
+     {
+      "value": 65.0,
+      "unit": "x",
+      "metric": "other",
+      "text": "ive models exceed 29Wh per long prompt, more than 65 times that of the most efficient systems. Even a 0.42Wh"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "state-of-the-art"
+    ],
+    "code_available": false,
+    "cited_by_count": 421,
+    "evidence_class": "E"
+   },
+   {
+    "title": "GHMM-M: A geodesic hybrid markov model on riemannian manifolds for reproducible 3D facial expression recognition",
+    "url": "https://zenodo.org/records/25785143",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-11-01",
+    "score": 8.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 2,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 40.0,
+      "unit": "%",
+      "metric": "speed",
+      "text": "c preprocessing, GHMM-M reduces inference time by 40% compared to spectral graph neural networks (GNNs)"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "novel",
+     "state of the art"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "BCC-MISTRAL: Mode-Resolved Infrared Stark Tensor Response Atlas",
+    "url": "https://zenodo.org/records/25823827",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-31",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(F)"
+    ],
+    "novelty": [
+     "first"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "LPI-MoE: Hierarchical Expert Routing and Adaptive Recurrent Inference",
+    "url": "https://zenodo.org/records/25830210",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-31",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 95.76,
+      "unit": "%",
+      "metric": "other",
+      "text": "r the tested flat dynamic routing baseline, and a 95.76% reduction in output RMSE across five recurrent in"
+     },
+     {
+      "value": 71.4,
+      "unit": "%",
+      "metric": "other",
+      "text": "odel evaluations from 21 to 6.006, representing a 71.4% reduction, while maintaining 100% task success at"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "The modularity of preferential attachment graphs",
+    "url": "https://zenodo.org/records/25627202",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-25",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(h^(-1/2))"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs",
+    "url": "https://arxiv.org/abs/2612.46551v1",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-12-29",
+    "score": 4.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 16.4,
+      "unit": "%",
+      "metric": "quality",
+      "text": "suite, SLIM-Q-4M reduces Qwen3.5-2B GGUF size by 16.4% (1020.7 MiB) at 83.0% accuracy with +18.5% x86 de"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ],
+  "mathematical-discovery": [
+   {
+    "title": "The critical density of activated random walk on the line at high sleep rate",
+    "url": "https://zenodo.org/records/25627137",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-25",
+    "score": 8.0,
+    "score_parts": {
+     "relevance": 3,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 1,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(log λ)"
+    ],
+    "novelty": [
+     "first"
+    ],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "MOSAIC: Memory-Organized Search with Anti-Imitation Crossover for Training-Free Microarchitecture Optimization",
+    "url": "https://arxiv.org/abs/2611.31733v2",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-11-24",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 2,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 53.44,
+      "unit": "%",
+      "metric": "other",
+      "text": "the nearest published eviction rule was 0.399, or 53.44% lower than AlphaEvolve-style search, 54.61% lower"
+     },
+     {
+      "value": 54.61,
+      "unit": "%",
+      "metric": "other",
+      "text": "9, or 53.44% lower than AlphaEvolve-style search, 54.61% lower than Graph of Thoughts (GoT), and 52.95% lo"
+     },
+     {
+      "value": 52.95,
+      "unit": "%",
+      "metric": "other",
+      "text": "h, 54.61% lower than Graph of Thoughts (GoT), and 52.95% lower than FunSearch-style Top-k. The same model"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first",
+     "surpassed"
+    ],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Boolean Definition Depth in Polynomial Calculus",
+    "url": "https://zenodo.org/records/25716223",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-28",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(1)",
+     "O(\\log N+x)",
+     "O(\\log\\log\\log N)"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Power and Stretched-Exponential Spectra for Algebra Length",
+    "url": "https://zenodo.org/records/25754371",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-29",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(m)"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Simultaneously sharp leading terms for binary heap construction networks",
+    "url": "https://zenodo.org/records/25833253",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-31",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O((lg lg n)^3)",
+     "O(lg lg n)",
+     "O(n)"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Torus-Quotient Dual-Rail Bivariate Bicycle Quantum Memories Under Persistent-Vacuum Erasure Physics",
+    "url": "https://zenodo.org/records/25753174",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-28",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 11.1,
+      "unit": "%",
+      "metric": "resource",
+      "text": "&times;) at P = 48 and 288 vs. 324 (1.125&times;, 11.1% reduction) at P = 72 (excluding 288 local memory-"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ],
+  "virtual-chip": [
+   {
+    "title": "How Hungry is AI? Benchmarking the Energy, Water, and Carbon Footprint of LLM Inference",
+    "url": "https://doi.org/10.1145/3830021",
+    "source": "openalex",
+    "reliability": "indexed-publication",
+    "published": "2026-12-29",
+    "score": 14.72,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 1,
+     "reproducible": 0,
+     "impact": 8.72
+    },
+    "claims": [
+     {
+      "value": 65.0,
+      "unit": "x",
+      "metric": "other",
+      "text": "ive models exceed 29Wh per long prompt, more than 65 times that of the most efficient systems. Even a 0.42Wh"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "state-of-the-art"
+    ],
+    "code_available": false,
+    "cited_by_count": 421,
+    "evidence_class": "E"
+   },
+   {
+    "title": "MOSAIC: Memory-Organized Search with Anti-Imitation Crossover for Training-Free Microarchitecture Optimization",
+    "url": "https://arxiv.org/abs/2611.31733v2",
+    "source": "arxiv",
+    "reliability": "preprint",
+    "published": "2026-11-24",
+    "score": 7.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 2,
+     "reproducible": 0,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 53.44,
+      "unit": "%",
+      "metric": "other",
+      "text": "the nearest published eviction rule was 0.399, or 53.44% lower than AlphaEvolve-style search, 54.61% lower"
+     },
+     {
+      "value": 54.61,
+      "unit": "%",
+      "metric": "other",
+      "text": "9, or 53.44% lower than AlphaEvolve-style search, 54.61% lower than Graph of Thoughts (GoT), and 52.95% lo"
+     },
+     {
+      "value": 52.95,
+      "unit": "%",
+      "metric": "other",
+      "text": "h, 54.61% lower than Graph of Thoughts (GoT), and 52.95% lower than FunSearch-style Top-k. The same model"
+     }
+    ],
+    "complexity": [],
+    "novelty": [
+     "first",
+     "surpassed"
+    ],
+    "code_available": false,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Aflatoxin contamination in unrecorded beers from Kenya – A health risk beyond ethanol",
+    "url": "https://zenodo.org/records/25788371",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2017-04-05",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 3,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 10.0,
+      "unit": "x",
+      "metric": "other",
+      "text": "s pose a risk to the consumer, this risk is about 10 times lower than the risk of ethanol. The Joint FAO/WHO"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "INSTINCT: Zero-Shot eFPGA Floorplanning with a Reinforcement Learning Policy (efpga-rl-placement v1.0.0)",
+    "url": "https://zenodo.org/records/25830874",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-31",
+    "score": 6.0,
+    "score_parts": {
+     "relevance": 2,
+     "claims": 2,
+     "complexity": 0,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [
+     {
+      "value": 31.23,
+      "unit": "%",
+      "metric": "energy",
+      "text": "NCT reduces the area-delay-power (ADP) product by 31.23% on average compared with island-style fabrics in"
+     }
+    ],
+    "complexity": [],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Adaptive Deep Reinforcement Learning for Cold-Chain Routing in Lagos: Regret Bounds Under Demand Drift and Spoilage-Risk Guarantees",
+    "url": "https://zenodo.org/records/25714819",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-28",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(T^{-1/2})"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   },
+   {
+    "title": "Black-hole capture convexity, photon-ring stress deficits, radial degeneracy, and Event Horizon Telescope comparisons",
+    "url": "https://zenodo.org/records/25622381",
+    "source": "zenodo",
+    "reliability": "open-dataset",
+    "published": "2026-12-25",
+    "score": 5.0,
+    "score_parts": {
+     "relevance": 1,
+     "claims": 0,
+     "complexity": 2,
+     "novelty": 0,
+     "reproducible": 2,
+     "impact": 0.0
+    },
+    "claims": [],
+    "complexity": [
+     "O(N^-1)"
+    ],
+    "novelty": [],
+    "code_available": true,
+    "cited_by_count": 0,
+    "evidence_class": "E"
+   }
+  ]
+ }
+}

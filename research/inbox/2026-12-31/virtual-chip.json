@@ -1,0 +1,382 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Picnic sites in Victoria, Vicmap Features of Interest",
+  "url": "https://zenodo.org/records/25831482",
+  "published": "2026-12-29",
+  "authors": [
+   "Department of Transport and Planning"
+  ],
+  "summary": "About 840 picnic sites that Vicmap Features of Interest maps as points in and near Victoria, one row per site, with its name, parent feature, Vicmap identifiers and coordinates. This is the 2026-12-29 version of this dataset on publicdata.au, with 844 rows and 22 fields. The same version is kept at https://publicdata.au/d/vic-picnic-sites/v/2026-12-29/ in 11 formats, with every earlier version and a query API. Each Zenodo version of this record is one publicdata.au version. The data is published by Department of Transport and Planning under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . The licence requires this attribution: Department of Transport and Planning, Victorian Government, Vicmap Features - Features of Interest (FOI) Point (Vicmap layer foi_point), sourced 28 December 2026, https://discover.data.vic.gov.au/dataset/vicmap-features-features-of-interest-foi-point, licensed under CC BY 4.0. This is an independent republication. The publisher has not endorsed this site. The rows are in data.parquet, data.csv, data.json and data.xlsx. schema.json describes the fields, and publicdata.json names the version, licence, attribution and the SHA-256 of the publisher's file",
+  "doi": "10.5281/zenodo.25831482",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 124,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "INSTINCT: Zero-Shot eFPGA Floorplanning with a Reinforcement Learning Policy (efpga-rl-placement v1.0.0)",
+  "url": "https://zenodo.org/records/25830874",
+  "published": "2026-12-31",
+  "authors": [
+   "Garaga, Karthikeya",
+   "Gonuguntla, Lohith Prapoorna Chandra",
+   "Rao, Madhav"
+  ],
+  "summary": "Archival software release (v1.0.0, commit 7c81688) accompanying the FPGA '27 paper \"INSTINCT: Zero-Shot eFPGA Floorplanning with a Reinforcement Learning Policy\" (Karthikeya Garaga, Lohith Prapoorna Chandra Gonuguntla, and Madhav Rao; DOI: 10.1145/3831584.3874804). INSTINCT is a reinforcement learning policy that chooses an embedded FPGA (eFPGA) grid shape and places each DSP and BRAM hard block on a fixed-capacity grid so a single trained policy applies without retraining across circuits of different sizes. Trained on 11 circuits with three seeds and evaluated zero-shot on six unseen circuits (up to 3.4x the tiles of the largest training grid) using Verilog-to-Routing (VTR), INSTINCT reduces the area-delay-power (ADP) product by 31.23% on average compared with island-style fabrics in a single VTR run per circuit.",
+  "doi": "10.5281/zenodo.25830874",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Forecasts of psychotherapy trial results for 2027",
+  "url": "https://zenodo.org/records/25831658",
+  "published": "2026-12-31",
+  "authors": [
+   "Otared, Nastaran"
+  ],
+  "summary": "This dataset contains 216 forecasts of the results of psychotherapy trials to be published in 2027. The forecasts were fixed on December 30, 2026. The second file holds the SHA-256 checksum of the forecast file.",
+  "doi": "10.5281/zenodo.25831658",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The total margin of exposure of ethanol and acetaldehyde for heavy drinkers consuming cider or vodka",
+  "url": "https://zenodo.org/records/25788183",
+  "published": "2015-06-25",
+  "authors": [
+   "Lachenmeier, Dirk W.",
+   "Gill, Jan S.",
+   "Chick, Jonathan",
+   "Rehm, Jürgen"
+  ],
+  "summary": "Heavy drinkers in Scotland may consume 1600 g ethanol per week. Due to its low price, cider may be preferred over other beverages. Anecdotal evidence has linked cider to specific health hazards beyond other alcoholic beverages. To examine this hypothesis, nine apple and pear cider samples were chemically analysed for constituents and contaminants. None of the products exceeded regulatory or toxicological thresholds, but the regular occurrence of acetaldehyde in cider was detected. To provide a quantitative risk assessment, two collectives of exclusive drinkers of cider and vodka were compared and the intake of acetaldehyde was estimated using probabilistic Monte–Carlo type analysis. The cider consumers were found to ingest more than 200-times the amount of acetaldehyde consumed by vodka consumers. The margins of exposure (MOE) of acetaldehyde were 224 for the cider and over 220,000 for vodka consumers. However, if the effects of ethanol were considered in a cumulative assessment of the combined MOE, the effect of acetaldehyde was minor and the combined MOE for both groups was 0.3. We suggest that alcohol policy priority should be given on reducing ethanol intake by measures such as",
+  "doi": "10.1016/j.fct.2015.05.006",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Aflatoxin contamination in unrecorded beers from Kenya – A health risk beyond ethanol",
+  "url": "https://zenodo.org/records/25788371",
+  "published": "2017-04-05",
+  "authors": [
+   "Okaru, Alex O.",
+   "Abuga, Kennedy O.",
+   "Kibwage, Isaac O.",
+   "Hausler, Thomas",
+   "Luy, Burkhard",
+   "Kuballa, Thomas",
+   "Rehm, Jürgen",
+   "Lachenmeier, Dirk W."
+  ],
+  "summary": "Samples of unrecorded opaque beers (n = 58; 40 based on maize, 5 on sorghum and 13 on other plants) and recorded wines (n = 8) in Kenya were screened for aflatoxins using a rapid ELISA technique followed by confirmation using liquid chromatography-tandem mass spectrometry. Six of the maize beers were obtained from Kibera slums in Nairobi County. Aflatoxin contamination was detected in six unrecorded beers (10%), but in none of the recorded wines. Remarkably, three of the aflatoxin positive samples were from the Kibera slums. The mean concentration of aflatoxins in the positive samples was 3.5 µg/L (range 1.8–6.8 µg/L), corresponding for an average consumption of 500 mL (1 standard drink) to a margin of exposure (MOE) of 36 (range: 15–58), which is considered as 'risk'. On the other hand, the alcoholic strength of the aflatoxin positive samples had a mean of 4.3% vol (range 3.5–4.8%) corresponding to a MOE of 2.5 (range of 2.2–3.0) for the equivalent consumption volume. While aflatoxins pose a risk to the consumer, this risk is about 10 times lower than the risk of ethanol. The Joint FAO/WHO Expert Committee on Food Additives sets no acceptable daily intake for aflatoxins since they",
+  "doi": "10.1016/j.foodcont.2017.04.006",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "Ani-DNN/Verify-Verilog",
+  "url": "https://huggingface.co/datasets/Ani-DNN/Verify-Verilog",
+  "published": "2026-01-29",
+  "authors": [
+   "Ani-DNN"
+  ],
+  "summary": "dataset · - · indirme 138 · beğeni 3 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "dataset:verilog",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "kind": "dataset",
+   "downloads": 138,
+   "likes": 3,
+   "pipeline_tag": null,
+   "license": "mit"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "In situ deposition of carbonate and sulfate minerals in a microfluidic pore network",
+  "url": "https://zenodo.org/records/20843301",
+  "published": "2026-12-21",
+  "authors": [
+   "Liu, Na",
+   "Cheng, Chaojie",
+   "Viveros, Frank E.",
+   "Ostertag-Henning, Christian",
+   "Fernø, Martin"
+  ],
+  "summary": "This dataset contains the Raman spectroscopy data, original microscopy images, and processed image datasets supporting the study &ldquo;In situ deposition of carbonate and sulfate minerals in a microfluidic pore network&rdquo; ( https://doi.org/10.1039/d6lc01126h ). The dataset includes: original optical microscopy images acquired during mineral precipitation and sequential mineralization experiments; Raman spectra and spatially resolved Raman measurements used to identify and distinguish gypsum, calcite, and vaterite within the microfluidic pore network. The experiments were conducted using a silicon&ndash;glass microfluidic pore network in which calcium carbonate phases were generated through microbially induced calcium carbonate precipitation and gypsum was introduced through chemically induced precipitation. The deposited data support the analysis of gypsum precipitation under different reactant concentrations and mixing pathways, as well as the effect of mineralization sequence on the final multi-mineral architecture. The data provide the experimental basis for the figures and quantitative analyses reported in the associated manuscript. File names and folder structures disting",
+  "doi": "10.5281/zenodo.20843301",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 4,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Road stopping places on state roads, Western Australia",
+  "url": "https://zenodo.org/records/25831462",
+  "published": "2026-12-25",
+  "authors": [
+   "Main Roads Western Australia"
+  ],
+  "summary": "The road stopping places and rest areas on Western Australia&#x27;s state roads, with each site&#x27;s type, 24 hour stay rule, location and facilities, from Main Roads Western Australia. This is the 2026-12-25 version of this dataset on publicdata.au, with 1,678 rows and 38 fields. The same version is kept at https://publicdata.au/d/wa-road-stopping-places/v/2026-12-25/ in 11 formats, with every earlier version and a query API. Each Zenodo version of this record is one publicdata.au version. The data is published by Main Roads Western Australia under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . The licence requires this attribution: Main Roads Western Australia, Government of Western Australia, Road Stopping Places, https://catalogue.data.wa.gov.au/dataset/mrwa-road-stopping-places, accessed 28 December 2026, licensed under CC BY 4.0. The Commissioner of Main Roads is the creator and owner of the data and Licenced Material, which is accessed pursuant to a Creative Commons (Attribution) Licence, which has a disclaimer of warranties and limitation of liability. This is an independent republication. The publisher has not endorsed this site. The rows are in data.parquet, ",
+  "doi": "10.5281/zenodo.25831462",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 187,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Indecisiveness Scale and choice times in an online study with two response formats (Study A)",
+  "url": "https://zenodo.org/records/25724195",
+  "published": "2026-12-28",
+  "authors": [
+   "Deroy, Ophelia",
+   "Bahrami, Bahador",
+   "Moore, Imogen"
+  ],
+  "summary": "Trial-level and participant-level data from an online study of US adults (Amazon Mechanical Turk via CloudResearch; 191 participants, 186 analysed) who completed the 15-item Indecisiveness Scale in an agreement or a frequency response format (randomly assigned) and then made timed choices: 20 between two clothing items, 20 between two mugs, and 3 from a longer menu. Includes self-reported gender, age and education, exclusion flags and a codebook. Pre-registration: https://osf.io/23zna Python code reproduces the analyses of two papers: (1) format_analysis.py, the response-format study (pre-registered hypotheses H1–H5), using only these data; (2) studyA_analysis.py and pooled_and_item_analyses.py, a paper on age and gender differences in self-reported indecisiveness that combines these data with an independent published dataset (Sulik et al., 2026, Health Psychology; https://osf.io/xf8zv, CC BY 4.0), which the script downloads from OSF and which is not included here. Outputs (result tables and figures) are included. See README.md. Data: CC BY 4.0. Code: MIT licence.",
+  "doi": "10.5281/zenodo.25724195",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Rest areas and camp grounds in Victoria, Vicmap Features of Interest",
+  "url": "https://zenodo.org/records/25831471",
+  "published": "2026-12-29",
+  "authors": [
+   "Department of Transport and Planning"
+  ],
+  "summary": "About 560 rest areas and 1,700 camp grounds that Vicmap Features of Interest maps as points in and near Victoria, one row per site, with its name, subtype, Vicmap identifiers and coordinates. This is the 2026-12-29 version of this dataset on publicdata.au, with 2,262 rows and 22 fields. The same version is kept at https://publicdata.au/d/vic-rest-areas-camp-grounds/v/2026-12-29/ in 11 formats, with every earlier version and a query API. Each Zenodo version of this record is one publicdata.au version. The data is published by Department of Transport and Planning under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . The licence requires this attribution: Department of Transport and Planning, Victorian Government, Vicmap Features - Features of Interest (FOI) Point (Vicmap layer foi_point), sourced 28 December 2026, https://discover.data.vic.gov.au/dataset/vicmap-features-features-of-interest-foi-point, licensed under CC BY 4.0. This is an independent republication. The publisher has not endorsed this site. The rows are in data.parquet, data.csv, data.json and data.xlsx. schema.json describes the fields, and publicdata.json names the version, licence, attribution and the SHA-",
+  "doi": "10.5281/zenodo.25831471",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 109,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Mid-Density Structural Barriers and a Reproducible Full Order-9 Flag Algebra Benchmark for Erdős Problem #23",
+  "url": "https://zenodo.org/records/25828208",
+  "published": "2026-12-31",
+  "authors": [
+   "Xiang, Chucheng"
+  ],
+  "summary": "Preprint (22 pages, synced with published hexagon:2612.00911v2 ), barrier verification scripts, first-principles exact rational order-7 LDL T certificates, negative regression tests, and open reproducible Full Order-9 numerical Flag Algebra SDP benchmark for Erd&#337;s Problem #23 (making triangle-free graphs bipartite by deleting at most n 2 /25 edges). Explicitly does not prove D 2 &le; 1/25 and does not beat Balogh, Clemen, and Lidick&yacute; (EuroComb 2021, arXiv:2103.14179)'s claimed D 2 &le; 1/23.5; contributes: (1) six non-Flag-Algebra barrier theorems (Theorems 3.1 to 3.6) on the unclosed mid-density band d &isin; (0.2486, 0.3197), showing that the 16-vertex Clebsch graph srg(16,5,0,2) refutes cut rules (1), (2), (4), and k-flip local search for k &le; 2 (whereas every 3-flip-stable cut of the 16-vertex Clebsch graph is globally optimal with 8 edges) while its balanced blow-ups G Cl [t] (starting at the 32-vertex blow-up G Cl [2] for k = 3) extend the local-search obstruction to every fixed k, plus a sharpened inductive edge-neighborhood p(C 4 ) bound for a.e. d-regular {0,1}-valued global maximizers with comparisons to the October 17, 2026 Erd&#337;s Problems Research Wiki",
+  "doi": "10.5281/zenodo.25828208",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 9,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Judgment Guard: The Evaluation of Human Authority in AI Agents",
+  "url": "https://zenodo.org/records/25828062",
+  "published": "2026-12-31",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "In July 2024, Raven Kinser applied for a driver's license in Virginia. She had previously registered as an organ donor in Michigan. The Virginia application included a box for individuals wishing to register as donors, which she left empty. According to the account of her family, she had changed her mind. Six months later, Kinser was declared dead at a hospital in Newport News at the age of 25. Her parents say they were informed that her earlier authorization remained controlling. The donation proceeded. Two months afterward, the family received her Virginia driver's license. It carried no donor designation. The organization responsible for the donation declined to discuss her individual circumstances, citing privacy requirements, and described its practice of consulting registries to establish the latest valid decision. The available accounts leave unresolved what became of Kinser's subsequent expression of intent. Judgment Guard: The Evaluation of Human Authority in AI Agents examines what evidence is required to establish that an artificial intelligence system has acted upon a person's judgment. A system may produce the outcome a person requested because it recognized and implem",
+  "doi": "10.5281/zenodo.25828062",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Aggregate evaluation results for event-scale satellite precipitation downscaling in Hubei, China",
+  "url": "https://zenodo.org/records/25823396",
+  "published": "2026-12-31",
+  "authors": [
+   "Hu, Jixiang",
+   "Gao, Wei",
+   "Liao, Zhenmin",
+   "Deng, Shuying"
+  ],
+  "summary": "This dataset contains aggregate evaluation results for event-scale satellite precipitation downscaling in Hubei, China. The twelve CSV files summarize sample partitions, comparisons with IMERG and conventional methods, the individual and joint contributions of five cloud properties, CNN, ViT and CNN&ndash;ViT performance, selected paired bootstrap intervals, and spatial smoothing for the Wuhan event. The README defines the variables, units and evaluation procedures. Gauge observations were supplied for research use only. The archive excludes individual observations, station identifiers, coordinates, record-level predictions, source imagery and software.",
+  "doi": "10.5281/zenodo.25823396",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "AFM-SCFS-DATASETS, annotations and trained model for image-based unbinding event localization in single-cell force spectroscopy",
+  "url": "https://zenodo.org/records/25831226",
+  "published": "2026-12-31",
+  "authors": [
+   "Zhang, Du",
+   "Zhang, Yonghui",
+   "Liu, Chunfeng",
+   "Dong, Mingdong",
+   "Tian, Yanling"
+  ],
+  "summary": "This dataset accompanies the manuscript \"Image-Based Unbinding Event Localization for Quantitative AFM Single-Cell Force Spectroscopy\" .",
+  "doi": "10.5281/zenodo.25831226",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Generative AI-Based Intelligent Learning Assistants (Dataset)",
+  "url": "https://zenodo.org/records/25831555",
+  "published": "2026-12-31",
+  "authors": [
+   "García-Peñalvo, Francisco José"
+  ],
+  "summary": "Data from the systematic mapping study \"Beyond the Chatbot: A Systematic Mapping Study of Generative AI-Based Intelligent Learning Assistants\". The dataset covers the 863 records retrieved from Scopus on 18 November 2026 and the 205 studies included. It contains the decision and the reason for each record; the 31 coded variables, with the quotation and page number for each value; the appraisal of reporting completeness; the taxonomy and classification of each study; the codebook; the double coding of 44 studies; and two tests that estimate what the search missed. Version 2.0 replaces version 1.0. The corpus went from 218 to 205 studies, and all of them were recoded using a new codebook. An AI assistant (Claude, Anthropic) proposed codes and quotations, and the author validated them. The 829 values for reporting completeness that were not checked individually are marked in the data. Abstracts from Scopus are not included. Quotations belong to their authors and publishers and are outside the license of this dataset.",
+  "doi": "10.5281/zenodo.25831555",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 38,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset Routine Fluoroscopy-Guided Arthrocentesis Under Sedation prior to Revision Total Hip Arthroplasty",
+  "url": "https://zenodo.org/records/25831152",
+  "published": "2026-12-31",
+  "authors": [
+   "Bienkens, Sien",
+   "Vles, Georges"
+  ],
+  "summary": "This dataset contains anonymized clinical, laboratory and microbiological data used in the study:&nbsp;\"Routine Fluoroscopy-Guided Arthrocentesis Under Sedation Prior to Revision Total Hip Arthroplasty\". The dataset contains all variables required to reproduce the analyses reported in the manuscript. Variable definitions are provided in the Data_dictionary worksheet. &nbsp; * Updated Version: Minor corrections were made to a limited number of erroneous data entries. The overall dataset structure remains unchanged. &nbsp;",
+  "doi": "10.5281/zenodo.25831152",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 40,
+   "license": "cc-by-4.0"
+  }
+ }
+]

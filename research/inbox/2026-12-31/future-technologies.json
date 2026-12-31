@@ -1,0 +1,717 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "morlieb/apex-infer",
+  "url": "https://github.com/morlieb/apex-infer",
+  "published": "2026-12-30",
+  "authors": [
+   "morlieb"
+  ],
+  "summary": "High-performance on-device LLM inference engine for modern flagship Android SoCs (ARMv8.6+ i8mm + Vulkan 1.3 DP4A + Hybrid CPU/GPU Split + Agent Harness API) (★0, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "KilluaXSR/SolSon-Android-Offline-AI",
+  "url": "https://github.com/KilluaXSR/SolSon-Android-Offline-AI",
+  "published": "2026-12-31",
+  "authors": [
+   "KilluaXSR"
+  ],
+  "summary": "Open-source offline AI assistant for Android. Run local LLMs using GGUF and llama.cpp, with privacy-focused on-device inference, low-resource model support, and optional online features. (★1, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "CadenGithubB/HardwareOne_LLM_Tool",
+  "url": "https://github.com/CadenGithubB/HardwareOne_LLM_Tool",
+  "published": "2026-12-31",
+  "authors": [
+   "CadenGithubB"
+  ],
+  "summary": "Browser-based converter: HuggingFace safetensors → INT8 binary for ESP32-S3 on-device LLM inference (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Ron-warrior/vargfell",
+  "url": "https://github.com/Ron-warrior/vargfell",
+  "published": "2026-12-31",
+  "authors": [
+   "Ron-warrior"
+  ],
+  "summary": "On-device Android LLM app with its own from-scratch Rust inference engine (no llama.cpp), built for the Xiaomi Poco F6 / Redmi Turbo 3 (Snapdragon 8s Gen 3, 12 GB RAM). (★0, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "cebernic/zizai_ai_ime_home",
+  "url": "https://github.com/cebernic/zizai_ai_ime_home",
+  "published": "2026-12-31",
+  "authors": [
+   "cebernic"
+  ],
+  "summary": "自在极意 AI 拼音输入法：完全离线运行的智能中文拼音输入法，支持 CUDA / OpenVINO / DirectML 多架构本地推理加速。 | A Fully Offline AI-Powered Chinese Pinyin IME with Hardware-Accelerated On-Device Inference. (★1, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Modeling minimum miscibility pressure during pure and impure CO2 flooding using hybrid of radial basis function neural network and evolutionary techniques",
+  "url": "https://zenodo.org/records/25825508",
+  "published": "2018-05-15",
+  "authors": [
+   "Karkevandi-Talkhooncheh, Abdorreza",
+   "Rostami, Alireza",
+   "Hemmati Sarapardeh, Abdolhossein",
+   "Ahmadi, Mohammad",
+   "Husein, Maen",
+   "dabir, bahram"
+  ],
+  "summary": "Minimum miscibility pressure (MMP) is the most significant parameter monitoring the efficiency of CO 2 flooding by establishing the miscibility condition in the oil reservoirs resulting in a higher ultimate oil recovery factor. To date, considerable investigations on CO 2 -MMP determination have been implemented; however, developing more universal models is still needed. In the present study, a number of network-based strategies, named as radial basis function neural network optimized with five evolutionary algorithms (RBF-EAs); namely genetic algorithm (GA), particle swarm optimization (PSO), imperialist competitive algorithm (ICA), ant colony optimization (ACO), and differential evolution (DE), were developed for estimating pure/impure CO 2 -MMP. The most comprehensive source of data including about 270 CO 2 -MMP values was utilized for RBF modeling. Crossplot, cumulative frequency diagram, and trend analysis as visual tools, and root mean square error (RMSE), average absolute percent relative error (AAPRE) and determination coefficient (R 2 ) as the statistical parameters, were utilized in this study to evaluate the comprehensiveness of the developed RBF tools. It was found that",
+  "doi": "10.1016/j.fuel.2018.01.101",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Systematic Review and Meta-Analysis of Quantum Gravity at the Planck Scale",
+  "url": "https://zenodo.org/records/25832220",
+  "published": "2025-10-16",
+  "authors": [
+   "Thornton, Owen R"
+  ],
+  "summary": "Metadata record for the article originally published on Medium. Source: https://medium.com/@othornt/a-systematic-review-and-meta-analysis-of-quantum-gravity-at-the-planck-scale-ba0f764d48ef",
+  "doi": "10.5281/zenodo.25832220",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "LPI-MoE: Hierarchical Expert Routing and Adaptive Recurrent Inference",
+  "url": "https://zenodo.org/records/25830210",
+  "published": "2026-12-31",
+  "authors": [
+   "Kanth, Chaman"
+  ],
+  "summary": "This preprint introduces LPI-MoE, an experimental computational architecture combining sparse mixture-of-experts inference, recursive hierarchical routing, dynamic expert selection, damped residual correction and adaptive recurrent computation. The implemented numerical model contains 10,000 quantized local experts, with only 100 experts activated per inference pass, achieving 99% activation sparsity within 40,048 bytes of stored model parameters. Experimental evaluation demonstrates exact hierarchical expert selection, a 4.26&times; inference speedup over the tested flat dynamic routing baseline, and a 95.76% reduction in output RMSE across five recurrent inference loops. A specialized grid router nevertheless achieves lower latency. On a separate benchmark of 3,000 numerical inverse problems, adaptive stopping reduces average model evaluations from 21 to 6.006, representing a 71.4% reduction, while maintaining 100% task success at the specified residual threshold of 0.005. Fixed-depth inference achieves lower RMSE. The study further investigates hierarchical SSD&ndash;RAM&ndash;VRAM expert residency, parameter reuse, virtual expert representations and verification-aware inference",
+  "doi": "10.5281/zenodo.25830210",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "abhinavnagar29/kaven",
+  "url": "https://github.com/abhinavnagar29/kaven",
+  "published": "2026-12-31",
+  "authors": [
+   "abhinavnagar29"
+  ],
+  "summary": "A personal AI that runs on my own laptop: agent loop, a C sandbox for the code it writes, record-and-replay evals, a model gateway, hybrid search, and a C++ inference engine. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quantum Reconstruction from a Short Exchange",
+  "url": "https://zenodo.org/records/25832825",
+  "published": "2026-12-31",
+  "authors": [
+   "Li, Yangcheng"
+  ],
+  "summary": "How much of quantum theory can be inferred from one continuous physical exchange? We study finite-dimensional causal theories in which identical sites generate all system types. During the exchange, two pair states with identical product statistics must retain identical product statistics. These statistics need not determine the pair state. We measure length by accumulating the largest rotation angle of each increment. If the exchange is available beside one idle site and the motion of the pair statistics has length below $2\\pi$, the cones of product statistics on all powers are complex quantum cones. To decide if any state information is missing, one must also control the full motion with spectators. If product measurements first fail to separate states at $k$ sites, an exchange through $k+2$ sites costs at least an additional $\\pi$ already at $k+1$. The allowance of two sites is independent of dimension. Full lengths below $2\\pi$ at unbounded widths force local tomography and give all finite quantum instruments in operational closure. We characterize exact implementation and exhibit equality examples at every first failure $k\\ge2$.",
+  "doi": "10.5281/zenodo.25832825",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CYBER ATTACKS ON INTRUSION DETECTION SYSTEM",
+  "url": "https://zenodo.org/records/25832695",
+  "published": "2026-12-31",
+  "authors": [
+   "Priyanka Sharma, Priyanka Sharma"
+  ],
+  "summary": "Soft Computing techniques are fast growing technology used for problem solving, Information security is of essence factor in the age of computer world. Protecting information, systems and resources from unauthorized use, duplication, modification ,adjustment or any kind of cause which damage the resources such that it cannot be repaired or no longer exist to the real user is one of the part of soft computing. Researcher proposed several mechanism to fight against cyber attacks. Several existing techniques available intrusion detection systems are responsible to face upcoming cyber attacks. Soft computing is one of the best presently using techniques which is applied in Intrusion Detection System to manage network traffic and use to detect cyber attacks with increased efficiency and accuracy.",
+  "doi": "10.5281/zenodo.25832695",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Who will verify the documents we already have? Policy paper on signed and sealed records and the UK's post-quantum transition",
+  "url": "https://zenodo.org/records/25832092",
+  "published": "2026-12-31",
+  "authors": [
+   "Shabad, Vsevolod"
+  ],
+  "summary": "You kept the document. Can you still prove it's genuine if quantum computers can forge its signature? When a government department switches to post-quantum cryptography (PQC), it changes how it signs new documents. The ones it issued years ago still carry the old signatures. Advances in mathematics could make those signatures unreliable even before powerful quantum computers arrive. If that happens, having the file may not be enough. UK central government organisations must draw up migration plans by April 2027. I compare three options: keep the existing rules, renew protection on every old signature and seal, or ask public bodies to show what evidence they can provide for documents they issue or hold by law. I recommend the third and propose naming who will do that work in the April plans. I suggest two tests. Can an authority abroad tell which version of a power of attorney came with a UK e-Apostille? Can an examiner tell which version of a land transfer the parties signed and which was lodged with HM Land Registry? The second round of each test asks what can be proved without relying on the old signature. Where existing rules and contracts leave a gap, I propose that issuers of ",
+  "doi": "10.5281/zenodo.25832092",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quantum Instruments Before Local Tomography: Retaining and Replacing Physical Carriers",
+  "url": "https://zenodo.org/records/25832471",
+  "published": "2026-12-31",
+  "authors": [
+   "Li, Yangcheng"
+  ],
+  "summary": "A laboratory can return a measured carrier or supply a fresh one in the reported state. Can a reference tell the difference? We study a finite-dimensional causal theory with a two-site interaction that is reversible on the isolated pair. We assume jointly irreducible marginal slopes with setting dependence and nonnegative log-determinant curvature of the product probability table. Forward continuity and the semigroup law through three sites suffice to implement every finite quantum instrument on the product statistics by a physical projection. A second construction returns the visible output to the original carriers. Reversibility through one site beyond the old register suffices to preserve all extra coordinates, and examples show why this additional site matters. Implementations are limits of normalized instruments. With the extra coordinates preserved, the distance to the entire class of instruments whose outputs are invariant under projection after the outcome is forgotten equals the distance from the through wire to the projection. The competing instrument may read the extra coordinates and report them. We give a sharp bound for approximate output invariance and show how fixed",
+  "doi": "10.5281/zenodo.25832471",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Quantum-Inspired Optimization for Channel Capacity Maximization in Fluid-MIMO Systems",
+  "url": "https://zenodo.org/records/25832487",
+  "published": "2026-07-14",
+  "authors": [
+   "Zheng, Gan",
+   "KRIKIDIS, IOANNIS",
+   "Zhang, Juping",
+   "Wong, Kai-Kit",
+   "Chae, Chan-Byoung",
+   "Ottersten, Bjorn"
+  ],
+  "summary": "This paper proposes a quantum-inspired optimization framework to maximize the channel capacity of multipleinput multiple-output (MIMO) fluid antenna systems through optimal port selection at both transmitter and receiver sides. The port selection problem is a challenging large-scale blackbox binary optimization task whose complexity grows exponentially with the number of ports. We first approximate it as a quadratic unconstrained binary optimization (QUBO) problem with one-hot constraints and design a penalty-based reformulation. We then employ the simulated bifurcation (SB) algorithm, a quantum-inspired solver, as an efficient solution sampler to explore the large search space. Numerical simulations show that our method achieves over 99% of the exhaustive search capacity while maintaining scalability, yielding substantial gains compared with fixed MIMO systems and classical relaxation-based schemes.",
+  "doi": "10.1109/ICC59461.2026.11587904",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "WSGNN: Weak-Strong Ties-Aware Graph Neural Network for Link Prediction",
+  "url": "https://zenodo.org/records/25833066",
+  "published": "2026-11-27",
+  "authors": [
+   "Han, Lihong",
+   "Yang, Kan",
+   "Tang, Zihan",
+   "Li, Kuen-Wei",
+   "Li, Kuan-Ching"
+  ],
+  "summary": "Social network link prediction aims to reveal potential or future connections in a network by leveraging structural features or node attribute information. In recent years, graph neural network (GNN)-based link prediction methods have attracted widespread attention in link prediction. However, link prediction methods based on graph neural networks (GNNs) rarely consider network features from the perspective of strong and weak connections, thereby overlooking the representational ability of long-tail nodes during the message-passing process. To address the role of long-tail node features in the information propagation process of GNN-based link prediction methods, we propose a novel Weak-Strong Ties-Aware Graph Neural Network (WSGNN), characterizing node roles by combining degree centrality and betweenness centrality, and construct a parameterized module to enhance nodes based on centrality scores. The WSGNN achieves awareness of both strong and weak associations through two functional modules: a strong association perception module and a weak association enhancement module. The strong association perception module captures strong connections between nodes using degree centrality fea",
+  "doi": "10.9781/ijimai.2026.2267",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Video Streaming Meta Platform Based on the Service-Oriented Architecture (SOA) Approach",
+  "url": "https://zenodo.org/records/25832645",
+  "published": "2026-11-27",
+  "authors": [
+   "Muñoz-Terol, Rafael",
+   "De-Juan-Vigaray, María Dolores",
+   "Aragonés, Jaume"
+  ],
+  "summary": "&nbsp;The integration of heterogeneous video streaming services into a single environment remains challenging because platforms differ in their authentication mechanisms, application programming interfaces, metadata structures, and content-delivery procedures. This study proposes and implements a Service-Oriented Architecture-based Video Streaming Meta Platform (VSMP) that provides unified access to audiovisual resources from three streaming services: the University of Alicante platform, YouTube, and Vimeo. The prototype uses standardized service interfaces to retrieve, organize, and present video metadata and embedded content without hosting or redistributing the original audiovisual files. Its technical feasibility was assessed through functional integration tests and controlled load tests examining response times across the three connected services. The load-test results provide an initial assessment of the prototype&rsquo;s response times under controlled experimental conditions. Although the SOA-based design facilitates the integration of heterogeneous streaming services through standardized interfaces, the present evaluation does not establish large-scale scalability or comme",
+  "doi": "10.9781/ijimai.2026.2217",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "UFO / UAP Falldaten 1972–2026 – GEP case data, open edition",
+  "url": "https://zenodo.org/records/25833180",
+  "published": "2026-12",
+  "authors": [
+   "Gesellschaft zur Erforschung des UFO-Phänomens (GEP) e.V.",
+   "Ammon, Danny",
+   "Günter, T.A.",
+   "Kramer, André",
+   "Peiniger, Hans-Werner"
+  ],
+  "summary": "Deutsche Beschreibung weiter unten. USAGE NOTICE This dataset is published under the Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0). Commercial use is not permitted. For commercial licensing enquiries, please contact info@ufo-forschung.de. We kindly ask everyone who uses these data to notify us at info@ufo-forschung.de when they start, stating their institution and a short summary of their research goals. This helps us document how the data are used and inform users about corrections and changes to the data structure. Websites, maps or applications built on this dataset by third parties are not operated or endorsed by GEP e.V. Case data of the Gesellschaft zur Erforschung des UFO-Phänomens (GEP) e.V. on reported observations of unidentified aerial phenomena (UFO/UAP) and related experiences, mainly from Germany, from 1972 to the month stated in the version. The dataset is updated monthly. Each version is a complete snapshot of the GEP case database at the end of that month; cases may be added, corrected or reclassified between versions. Versions are named YYYY.MM; the December version carries only the year (YYYY), as it completes the data of tha",
+  "doi": "10.5281/zenodo.25833180",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 6861,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "UFO / UAP Falldaten 1972–2026 – GEP case data, full edition (restricted access)",
+  "url": "https://zenodo.org/records/25833175",
+  "published": "2026-12",
+  "authors": [
+   "Gesellschaft zur Erforschung des UFO-Phänomens (GEP) e.V.",
+   "Ammon, Danny",
+   "Günter, T.A.",
+   "Kramer, André",
+   "Peiniger, Hans-Werner"
+  ],
+  "summary": "Deutsche Beschreibung weiter unten. Full edition of the case data of the Gesellschaft zur Erforschung des UFO-Phänomens (GEP) e.V. on reported observations of unidentified aerial phenomena (UFO/UAP) and related experiences, mainly from Germany, from 1972 to the month stated in the version. The dataset is updated monthly; each version is a complete snapshot of the GEP case database at the end of that month. Versions are named YYYY.MM; the December version carries only the year (YYYY), as it completes the data of that year. In addition to the open edition 10.5281/zenodo.10547072 , this edition contains the full postcode, place name, exact local and UTC time and the narrative of each case (\"Sachverhalt\"), summarised by GEP case investigators. The files are available on request only, so that the GEP knows where and how the data are reused. Access is granted for non-commercial research under the data use agreement shown in the access request form. The notes on the classification fields (intake classification after Hynek, investigation result after Hendry, verification after Henke, empty fields as missing values) and the codebook (codebuch.md) are the same as for the open edition. The co",
+  "doi": "10.5281/zenodo.25833175",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Pan-Arctic AVHRR daily land surface temperature (LST) 2018-2023 [Daytime data] (Pan-Arctic AVHRR LST)",
+  "url": "https://zenodo.org/records/25792312",
+  "published": "2026-12-30",
+  "authors": [
+   "Dupuis, Sonia"
+  ],
+  "summary": "This dataset comprises land surface temperature (LST) at GAC resolution (~4 km) resolution for the circumpolar Arctic (&gt; 50&deg; North) based on AVHRR data for the 2018-2023 period. LST have been retrieved from the thermal infrared bands from the AVHRR sensors onboard of the NOAA and MetOp satellite series. Details about the LST processing procedure can be found in Dupuis et al. (2024). The dataset has been filtered from clouds with the probabilistic cloud mask from the CLARA-A3 dataset (Karlsson et al., 2023, 10.5194/essd-15-4901-2023). The dataset has been validated against in situ data from the SURFRAD (https://gml.noaa.gov/grad/surfrad/overview.html), ARM (https://arm.gov/capabilities/observatories/nsa) and KIT (https://www.imk-asf.kit.edu/english/skl_stations.php) networks as well as a few Arctic stations from the BSRN network (https://bsrn.awi.de/). &nbsp; Data &amp; File Overview: The dataset contains twice daily LST observations for each platform (day and night). Each file contains LST observations in the GAC format and in the enhanced resolution for the daytime or the nighttime overpass. Each file also contains information on the overpass time, satellite and sun zenith ",
+  "doi": "10.5281/zenodo.25792312",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MSMEs in India: Contribution to GDP, Employment, Opportunities and Challenges",
+  "url": "https://zenodo.org/records/25315200",
+  "published": "2026-12-30",
+  "authors": [
+   "Dishamani Nath"
+  ],
+  "summary": "The Micro, Small, and Medium Enterprises (MSME) sector is widely recognized as the \"Engine of Growth\" for the Indian economy, driving grassroots entrepreneurship, reducing regional imbalances, and facilitating inclusive development. Utilizing a secondary dataset spanned across 2022&ndash;2025, this study examines the macroeconomic impact of MSMEs on India&rsquo;s economic growth&mdash;specifically focusing on employment generation&mdash;through a statistical analysis of means (M) and standard deviations (SD), while evaluating the localized opportunities and structural challenges faced by rural and urban entrepreneurs. Furthermore, the paper highlights the essential benefits created by the sector as well as the prominent bottlenecks it encounters, noting how the Government of India, recognizing this immense impact, has undertaken numerous targeted initiatives to enhance national GDP and employment levels by actively supporting small businesses, encouraging innovation, and improving structural access to finance and markets.",
+  "doi": "10.5281/zenodo.25315200",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for \"A few studies shape gene selection across five allergic diseases\"",
+  "url": "https://zenodo.org/records/25833534",
+  "published": "2026-12-31",
+  "authors": [
+   "Süleyman, Ayşe",
+   "Dolu, Kazım Okan"
+  ],
+  "summary": "This dataset documents how diagnoses and individual publications affect gene selection across atopic dermatitis, asthma, allergic rhinitis, food allergy and eosinophilic esophagitis. It contains aggregate data only. No individual genotypes or patient records are included. Version 2 retains the frozen Open Targets Platform 26.09 responses, GTEx v10 tissue medians and source workbook from version 1 (https://doi.org/10.5281/zenodo.25809367). It updates the trait classifications, analysis code and figures. The expanded gene guide tracks 140 genes across 13 additional analyses. Two new tables report which genes dropped from the selected list after excluding Mbatchou et al. (losses.csv) and how omitting each of 95 publications affected selection under two evidence rules and two accession sets (publication_comparison.csv). Extract 06_Supporting_Data.zip and open README.txt in the Supporting_Data folder. The gene guide and both new tables are in 04_sensitivity. Run python3 check_archive.py from Supporting_Data to verify the files and recalculate the primary counts. To reproduce 54 result tables and four figures offline, follow the setup instructions in README.txt and run python3 reproduce.",
+  "doi": "10.5281/zenodo.25833534",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset and analysis code for: Quantifying perception–practice gaps in climate-relevant agriculture: A paired analysis of farmers' responses in the Western Himalayas, India",
+  "url": "https://zenodo.org/records/25833346",
+  "published": "2026-12-31",
+  "authors": [
+   "Singh, Akanksha",
+   "Choudhary, Gitanshu",
+   "Uday, Kala Venkata",
+   "Dutt, Varun"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25833346",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PRC Platform Dataset 1.7.0",
+  "url": "https://zenodo.org/records/25795446",
+  "published": "2026-12-31",
+  "authors": [
+   "Kochetkov, Dmitry"
+  ],
+  "summary": "PRC Platform Dataset 1.7.0 &mdash; release archive of run run_20261201_01 . An open, reproducible dataset of research works flowing through Publish-Review-Curate (PRC) platforms. Platforms are classified by who initiates the evaluation and described by two workflow features (whether the service publishes the work; what the evaluation produces for it) and a register of evidence fields. Counts are derived from the Crossref REST API and Sciety docmaps and, for two rows, from the JOSS catalogue and from Wikiversity with Wikidata; they are organised as one series of yearly counts per register item. Source code, configuration, documentation, the published tables and figures and the decision log are in the repository https://github.com/essentia2020/prc-platform-dataset (tag of this release). Contents of the archive (805 ZIP members, file prc-platform-dataset_run_20261201_01_v1.7.0.zip , SHA-256 59e2949c3cecf002365f04d22cf60c3a837a1ef7ec2959a19fbe5c22ca961ee1): the record files data/processed/records_&lt;row_id&gt;.csv (one line per work record, evaluation record and evaluation relation), works_included.csv (one line per work, included or excluded, with the counting event and the exclusion",
+  "doi": "10.5281/zenodo.25795446",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 46,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Wealth and violence of rebels: replicating Jeremy Weinstein's resource endowment hypothesis",
+  "url": "https://zenodo.org/records/25832892",
+  "published": "2026-12-31",
+  "authors": [
+   "Banáš, Filip"
+  ],
+  "summary": "Data from replicating Jeremy Weinstein's 'resource endowment theory', originally from the book 'Inside Rebellion: The Politics of Insurgent Violence'. The .zip file includes both .xlsx dataset and several .spv files with four combinations of results (as per robustness check) + replication script. The refined version of the hypothesis test includes new cases, more granulated dependent variable, newly operationalised main explanatory variables, and several additional controls - all reflecting advances in the field since the original Weinstein's publication. The current (fourth) version includes both finalised variants of the files included in the analysis.",
+  "doi": "10.5281/zenodo.25832892",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 28,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "BCC-MISTRAL: Mode-Resolved Infrared Stark Tensor Response Atlas",
+  "url": "https://zenodo.org/records/25823827",
+  "published": "2026-12-31",
+  "authors": [
+   "Dobado, Jose A."
+  ],
+  "summary": "BCC-MISTRA L is the first fragment of the BIBLIOTHECA CC &mdash; a layered,&nbsp;content-addressable library of molecular data. It is an atlas of the&nbsp; infrared Stark effect : for each molecule it records how the wavenumber&nbsp;and infrared intensity of each of its infrared-active vibrational modes&nbsp;respond to an applied uniform electric field. This record is its v1 data release: 100 chemical species across 18 families , with quantified&nbsp;uncertainty, machine-readable and open. Level of theory : PBE0/def2-TZVPPD, 34 field conditions (2.57&ndash;5.14 MV/cm); per mode, the field expansion &Delta;O(F) = c₀ + a&middot;F + FᵀBF is fitted with a 95 % confidence interval on every coefficient. Provided as per-family zips (raw + derived layers + geometries), flat CSV, a SQLite database and a SHA-256 manifest. License: CC BY 4.0. Full contents, data dictionary and validation report: see README.md in&nbsp;this record.",
+  "doi": "10.5281/zenodo.25823827",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "THE LOJJY THEORY (Jimi)_ Sub-Nanoscale & Sub-Technological Atlas (SN-001 to SN-126).",
+  "url": "https://zenodo.org/records/25832764",
+  "published": "2026-12-31",
+  "authors": [
+   "ALGHANIM, HAMED ABDULRAZZAQ HAMADE"
+  ],
+  "summary": "Jimi Sub-Nanoscale &amp; Sub-Technological Atlas 1. Introduction (30 Lines, 12&ndash;15 Words per Line) This atlas presents a speculative theoretical framework exploring sub-nanoscale and sub-technological conceptual regimes across disciplines. Developed as an extension of the Lojjy Theory, it preserves explicit comparative modeling boundaries throughout. Readers should approach every diagram as a structured visual analogy rather than laboratory proof. No empirical physics measurements, chemical syntheses, or validated hardware claims are asserted within these pages. The diminutive moniker Jimi honors collaborative inquiry while maintaining clear naming separation for academic dissemination. Across eighteen batches, one hundred twenty-six plates map boundary shifts, delays, and sheath balances. Each sequence pairs hypothetical left-panel regimes with dark-ring sheath motifs on the opposing side. Four reference variables anchor the visual grammar: delta phi, tau zero, dissipation, and psi-omega. Delta phi represents comparative phase or potential collar displacement across conceptual boundary transition zones. Tau zero denotes reference timing windows, latency intervals, and equilib",
+  "doi": "10.5281/zenodo.25832764",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ECG rhythm function from three QRS anchors: derived data and analysis code",
+  "url": "https://zenodo.org/records/25831380",
+  "published": "2026-12-31",
+  "authors": [
+   "Butsii, Roman",
+   "Lupenko, Serhii",
+   "Zozulya, Andrii"
+  ],
+  "summary": "This dataset and analysis code accompany the manuscript &ldquo;A two-parameter estimate of the ECG rhythm function from three QRS anchors&rdquo; by Roman Butsii, Serhii Lupenko and Andrii Zozulya. Three consecutive QRS times define a continuous, strictly increasing map between adjacent RR intervals. The two outer zones preserve timing relative to the respective QRS anchors. Their widths are fixed at 0.55 and 0.25 times the shorter interval after selection on the LUDB training and validation partitions. A linear transition connects them. The time map has an exact inverse in continuous time and can be evaluated without knowing the wave identity. The release provides the parameter search, data partitions, derived landmark observations, noise assignments, repeated-transfer results, a SQLite database with worked queries, Python and C++ code, figures and checksums. Comparisons include uniform scaling, constrained heart-rate correction, correlation-based dynamic time warping and a label-dependent fixed-delay rule. The primary outcome measures transfer of an existing P onset, P offset or T offset. It does not assess automatic delineation. Observations are indexed by recording, lead, QRS tr",
+  "doi": "10.5281/zenodo.25831380",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and Supplementary Materials for \"Temporal Regularity in Responsive Visual Environments: Effects on Bodily Calibration and Perceived Action–Response Relations\"",
+  "url": "https://zenodo.org/records/25831646",
+  "published": "2026-12-31",
+  "authors": [
+   "Zhang, Liwen"
+  ],
+  "summary": "This dataset accompanies a study of temporal regularity in a responsive visual environment. Forty-five participants experienced one of three conditions with immediate feedback, a fixed 4-second delay or variable delays of 2, 4 and 6 seconds. Version 1.1 includes the Mandarin questionnaire items and English translations, response frequencies, aggregate movement and timing data, tracking coverage, interview coding counts and statistical results. Python scripts recalculate the statistics from the aggregate tables. Individual records are omitted to limit linkage across data sources.",
+  "doi": "10.5281/zenodo.25831646",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 71,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Thermo-mechanical finite-element dataset, extracted targets and surrogate-model code for a C/SiC corrugated-core thermal protection panel",
+  "url": "https://zenodo.org/records/25830970",
+  "published": "2026-12-31",
+  "authors": [
+   "FANG, Guangwu"
+  ],
+  "summary": "Dataset and code accompanying the manuscript \"Effect of label roughness on the attainable accuracy of surrogate models for thermal protection structures\" (Aerospace Science and Technology, under review). The deposit contains 5376 coupled thermo-mechanical finite-element solutions of a C/SiC corrugated-core thermal protection panel computed with Abaqus/Standard 6.14: the 15-column design matrix, 22 extracted scalar targets, the through-thickness stress profiles at the native solver instants, the scalar time histories, the POD spectrum, every result file quoted in the manuscript, and the scripts that generate the samples, build the dataset, train and evaluate the surrogate models, and draw the figures. Contents: README.md; data/ (11 files); results/ (35 files); scripts/ (35 files); scripts/figures/ (17 files); figures/ (15 files). All arrays and result tables are on 5376 samples. The raw Abaqus output (2.7 GB) and the input-deck generator are not included; every derived quantity can be regenerated from the archived arrays with the deposited scripts.",
+  "doi": "10.5281/zenodo.25830970",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "iamsriom/KDD2027_Cypher2Text: Cypher2Text – KDD 2027 Official Research Artifact (v1.0.0)",
+  "url": "https://zenodo.org/records/25832738",
+  "published": "2026-12-31",
+  "authors": [
+   "iamsriom"
+  ],
+  "summary": "Cypher2Text – KDD 2027 Official research artifact for the paper: Cypher2Text: Schema-Guided Generation with Structural Encoding and Large Language Models Accepted at the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2027), Research Track. Authors Sriom Chakrabarti Arijit Khan Borun Shi Makbule Gulcin Ozsoy Contents CSEncoder architecture Magnetic Laplacian positional encoding Shortest-path distance structural encoding IDF-based rarity-aware attention Contrastive pretraining and fine-tuning Hard-negative mining Schema-aware retrieval Cypher-to-Text and Text-to-Cypher generation Human evaluation worksheets Installation and reproduction instructions Reproduction Please refer to README.md and RUN.md for installation, dataset access, training and execution instructions. Model checkpoints and large intermediate outputs can be generated using the provided scripts. Paper DOI https://doi.org/10.1145/3862868.3871286 Software License MIT",
+  "doi": "10.5281/zenodo.25832738",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Capital Under Constraint: Private Equity Forecasts for 2027 Across the Five Structural Verticals",
+  "url": "https://zenodo.org/records/25832497",
+  "published": "2026-12-31",
+  "authors": [
+   "Mamun, Syed Muntasir"
+  ],
+  "summary": "Global private equity enters 2027 defined by a sharp structural paradox. Transaction activity and exits rebounded decisively in 2025&mdash;buyout deal value rose 44 per cent to USD 904 billion and buyout exits climbed 47 per cent to USD 717 billion (Bain &amp; Company, 2026)&mdash;yet cash returned to limited partners remained trapped near 14 per cent of net asset value for a fourth consecutive year, buyout fundraising fell 16 per cent to USD 395 billion, and roughly 32,000 unsold portfolio companies worth USD 3.8 trillion continue to weigh on fund lifecycles. Simultaneously, private equity secondaries reached a record USD 233&ndash;USD 240 billion in 2025 (Lazard, 2026; McKinsey &amp; Company, 2026), sovereign wealth funds crossed USD 15 trillion in assets under management and deployed a record USD 278 billion directly (Global SWF, 2026), and infrastructure fundraising hit a historic peak of nearly USD 200 billion. This 37-page KSCCN foresight monograph synthesises empirical 2025&ndash;2026 market data with an original five-vertical geopolitical architecture to forecast private equity performance, deal structures, and risk-return dispersion across 2027. It integrates five structur",
+  "doi": "10.5281/zenodo.25832497",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for: The Role of Functionality-Related Trust in the Intention to Continue Using AI-Based Tools for Personal Financial Decision-Making in Vietnam: An Extended TAM Approach",
+  "url": "https://zenodo.org/records/25832537",
+  "published": "2026-12-31",
+  "authors": [
+   "Tran, Trong-Hong-Phuc",
+   "Nguyen, Duy-Thinh",
+   "Nguyen, Quynh-Nhu",
+   "Nguyen, Dinh-Linh",
+   "Vo, Ngoc-Hien"
+  ],
+  "summary": "Item-level survey data (N = 222), codebook and SmartPLS 4 output (PLS algorithm, bootstrapping with 5,000 resamples) for the study \"The Role of Functionality-Related Trust in the Intention to Continue Using AI-Based Tools for Personal Financial Decision-Making in Vietnam: An Extended TAM Approach\" (FPT University, Ho Chi Minh City Campus, Vietnam). Sample: 410 responses; 264 met the eligibility criteria and 42 straight-lining responses were removed (N = 222). Items use a 5-point Likert scale (1 = strongly disagree, 5 = strongly agree). Respondents gave informed consent; personal identifiers, timestamps and open-ended answers were removed before sharing. See README.txt and the codebook for details. Contact: Ngoc-Hien Vo (hienvn2@fe.edu.vn)",
+  "doi": "10.5281/zenodo.25832537",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 103,
+   "license": "cc-by-4.0"
+  }
+ }
+]

@@ -1,0 +1,735 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Digipuush/GEO-Optimization-Guide",
+  "url": "https://github.com/Digipuush/GEO-Optimization-Guide",
+  "published": "2026-12-30",
+  "authors": [
+   "Digipuush"
+  ],
+  "summary": "A comprehensive guide to Generative Engine Optimization (GEO), AI search visibility, brand mentions, content optimization, and strategies to improve brand representation across ChatGPT, Gemini, Claude, Perplexity and Google AI Overviews. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 9
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "adambouadjadj/LLM-Radar",
+  "url": "https://github.com/adambouadjadj/LLM-Radar",
+  "published": "2026-12-31",
+  "authors": [
+   "adambouadjadj"
+  ],
+  "summary": "Track brand visibility across ChatGPT, Perplexity, Gemini and other LLMs — AI-powered GEO monitoring tool (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 7
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "AntonioBlago/peec-ai-skills",
+  "url": "https://github.com/AntonioBlago/peec-ai-skills",
+  "published": "2026-12-31",
+  "authors": [
+   "AntonioBlago"
+  ],
+  "summary": "Production-tested Claude Code skills for Peec AI brand-visibility tracking in LLM search (ChatGPT, Perplexity, Gemini, Google AI Overviews). Includes ai-visibility-setup (9-phase project configuration) and peec-content-intel (content gap analysis + brief generation). (★10, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 6
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "AntonioBlago/llm-visibility-framework",
+  "url": "https://github.com/AntonioBlago/llm-visibility-framework",
+  "published": "2026-12-31",
+  "authors": [
+   "AntonioBlago"
+  ],
+  "summary": "Statistical framework for measuring brand visibility and rankings across LLMs (Claude, GPT-4o, Gemini) (★1, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Manufactured Confidence: A Factorial Analysis of Epistemic Humility",
+  "url": "https://arxiv.org/abs/2612.48129v1",
+  "published": "2026-12-30",
+  "authors": [
+   "Matej Martinc"
+  ],
+  "summary": "Large language models (LLMs) often struggle with epistemic humility, frequently hallucinating by fabricating certainty when faced with unanswerable questions. To systematically quantify this vulnerability, we introduce a dynamic, automated factorial pipeline that disentangles three critical LLM capabilities: generating adversarial questions (Generator), abstaining from ungrounded guessing (Student), and detecting hallucinations (Judge). We evaluate the open-weight Gemma 3 and Qwen 3 model families (ranging from 4B to 32B parameters) across five categories of inherently unanswerable prompts and one category of obscure factual trivia, in both English and Slovenian. Our findings reveal that epistemic resilience improves with model size, but varies significantly by question category and language. While large, non-thinking LLM judges achieve moderate agreement with human judges, smaller models prove unreliable as evaluators. Furthermore, we expose a compounding effect in multi-turn interactions: an initial hallucination poisons the context window, triggering an autoregressive \"snowball\" effect that significantly increases the likelihood of continued fabrications as conversations deepen.",
+  "doi": null,
+  "arxiv_id": "2612.48129v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Validity for AI Evaluation: Perspectives from Ten Fields",
+  "url": "https://zenodo.org/records/25831393",
+  "published": "2026-12-31",
+  "authors": [
+   "Tower, Elliot"
+  ],
+  "summary": "I evaluations report scores to support claims about what a system can do. A score depends on the evaluation as well as the system: the same outputs can score differently under another harness, grader or reporting rule. Recent work treats AI evaluation as a measurement problem and asks when a score supports a claim. In this work, we draw on a broad selection of ten fields outside AI, chosen to reach beyond psychometrics alone: psychometrics, the philosophy of science, the philosophy of measurement, metrology, representational measurement theory, content analysis, epidemiology, epistemology, the sociology of science and argument-based validity theory. From each field we adapt one idea into a practical recommendation for AI evaluation, illustrated on two examples: a coding agent graded by unit tests and a summarization system graded by an LLM judge. We develop three of the recommendations in detail. (1) A score's uncertainty includes sources that repeated runs cannot reveal; we propose an uncertainty budget and a comparison of the same system under independent harnesses. (2) Agreement between graders is stronger evidence when they apply the same definition and their errors are known t",
+  "doi": "10.5281/zenodo.25831393",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PreciseRemarks v5 — Code, Data, Alive2 Proofs, and Artifact (v5.2)",
+  "url": "https://zenodo.org/records/25831700",
+  "published": "2026-12-31",
+  "authors": [
+   "Singh, Dhananjay",
+   "Kumari, Sangeeta",
+   "Sharma, Rekha"
+  ],
+  "summary": "Clean code-and-data archival release for PreciseRemarks v5 : Dhananjay Singh, Sangeeta Kumari, and Rekha Sharma — Department of ICFAI Tech, ICFAI University, Jaipur, India What's Included Read-only LLVM 18 pass plugin ( compiler/PreciseRemarks.cpp , 1,284 lines; PreservedAnalyses::all() ). Frozen prior to HELDOUT-V5 LLM trials at git tag v5.0-pass-frozen ( 78eb59a ). 10,011 zero-error trials across two Gemini Flash-lite models (5,211 trials) and open-weight Qwen/Qwen2.5-Coder-7B-Instruct via vLLM (4,800 trials, incl. v5 CLOCK_MONOTONIC timings). 35-loop untouched held-out suite ( data/heldout_v5/ , results/results_heldout_v5_35lite.csv , results/results_qwen25_coder_7b_v5.csv ). Statistical &amp; figure scripts ( src/analyze_v5_stats.py , src/build_v4_figures.py ). Formal verification &amp; manual audit ( results/alive2_formal_proofs.txt , results/remark_accuracy_manual_audit.csv ). Standalone secret-free archives ( version1.zip – version4.zip ). No .env , API keys, or paper drafts are included.",
+  "doi": "10.5281/zenodo.25831700",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "Mutation-Guided Hallucination Repair in Large Language Models",
+  "url": "https://arxiv.org/abs/2612.47890v1",
+  "published": "2026-12-30",
+  "authors": [
+   "Borui Yang",
+   "Zeyu Sun",
+   "Md Afif Al Mamun",
+   "Gias Uddin",
+   "Fanjiang Xu",
+   "Jie M. Zhang"
+  ],
+  "summary": "Large language models (LLMs) can produce plausible but incorrect answers and code. Many existing methods focus on detection, require external evidence or model adaptation, or assess consistency across perturbed inputs. We propose MutRepair, a self-contained framework that repairs hallucinations by applying metamorphic mutations to model outputs. Starting from an initial response, MutRepair generates variants guided by metamorphic relations, independently examines and repairs each candidate under an explicit fault assumption, and uses LLM-as-Judge Aggregation to select the final output. Task-specific mutation operators adapt this workflow to factual question answering and code generation. MutRepair works with both open- and closed-source LLMs without external knowledge, tools, or retraining. We evaluate four LLMs on three factual question-answering benchmarks and one executable code-generation benchmark. On factual question answering, MutRepair achieves the lowest overall recheck hallucination rate (RHR) for every model, reducing RHR by 9.2%-47.1% relative to the strongest baseline while keeping the overall over-correction rate below 3% for each model. On code generation, MutRepair ",
+  "doi": null,
+  "arxiv_id": "2612.47890v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Gold standard and LLM outputs for deontic rule extraction from an airline customer-service SOP",
+  "url": "https://zenodo.org/records/25791667",
+  "published": "2026-12-30",
+  "authors": [
+   "Sthevanie, Febryanti"
+  ],
+  "summary": "",
+  "doi": "10.5281/zenodo.25791667",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Review records, benchmark data and WARRANT code for Linking Explicit World Models to Safe Embodied Intelligence: A Critical Review and Research Agenda",
+  "url": "https://zenodo.org/records/25825010",
+  "published": "2026-12-31",
+  "authors": [
+   "Wei, Ran",
+   "Zhu, Le",
+   "Wang, Haochi",
+   "Woodcock, Jim",
+   "Tian, Yuan",
+   "Ji, Xiangyang"
+  ],
+  "summary": "Version 3 accompanies the critical review of explicit world models and physical safety. The 30 December 2026 register lists 193 sources, including 158 analytical sources and 35 sources for methods, foundations or context. It identifies the sources for each of the 40 comparisons in Table 2 and 116 in Table S1. The review records explain five screening decisions and three checks of source interpretations. Four studies by Verhagen et al., Duan et al., Zhou et al. and Wang et al. join the 189 sources in version 2. Halder et al. were already included. The original search and screening records are unchanged. The version 1 register contains 173 sources. Its description and README incorrectly reported 178. The benchmark and assurance files are unchanged from version 2. Across 46 simulated episodes, both implementations matched all 41 reviewed task decisions and passed six database policies. The separate WARRANT assurance archive includes the source code, model provenance and results of 46 tests. Repeating those tests requires authorised copies of six Principia Ecore files. Data and documentation are licensed under Creative Commons Attribution 4.0 International. The December code archives i",
+  "doi": "10.5281/zenodo.25825010",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 89,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "ScopingTool v2: Benchmark-aware reduced-form techno-economic screening workbook for hydrogen- and biomass-derived fuel pathways",
+  "url": "https://zenodo.org/records/25830021",
+  "published": "2026-12-31",
+  "authors": [
+   "Kyriakarakos, George"
+  ],
+  "summary": "ScopingTool v2 is an open, spreadsheet-based techno-economic screening framework accompanying the peer-reviewed article &ldquo;A benchmark-aware reduced-form techno-economic screening framework for hydrogen- and biomass-derived fuel pathways&rdquo;, published in Fuel, Volume 434, Article 142372. The workbook supports comparative screening of ammonia, methanol, Fischer&ndash;Tropsch diesel, FT-SPK/A, biomass-to-liquids diesel and hybrid biomass-power-to-liquids pathways under explicit conversion boundaries and a common 2020 EUR reporting convention. Version 2 incorporates the scientific and methodological revisions introduced during peer review, including live benchmark reconstruction, explicit evidence classification, parameterized uncertainty allowances, paired uncertainty analysis, monetary-basis documentation, sensitivity analysis and conditional parity assessment. The release includes the editable workbook, user documentation, reproducibility exports, citation metadata, licensing information and integrity checksums. The framework is intended for early-stage technology screening. Its results require further project-specific assessment before investment or engineering decisions. ",
+  "doi": "10.5281/zenodo.25830021",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 25,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Risk assessment of thujone in foods and medicines containing sage and wormwood – Evidence for a need of regulatory changes?",
+  "url": "https://zenodo.org/records/25787742",
+  "published": "2010-08-19",
+  "authors": [
+   "Lachenmeier, Dirk W.",
+   "Uebelacker, Michael"
+  ],
+  "summary": "Thujone is a natural substance found in plants commonly used in foods and beverages, such as wormwood and sage, as well as in herbal medicines. The current limits for thujone in food products are based on short-term animal studies from the 1960s, which provided evidence for a threshold-based mechanism, yet only allowed for the derivation of preliminary values for acceptable daily intakes (ADI) based on the no-observed effect level (NOEL). While the 2008 European Union Regulation on flavourings deregulated the food use of thujone, the European Medicines Agency introduced limits for the substance in 2009. The present study re-evaluates the available evidence using the benchmark dose (BMD) approach instead of NOEL, and for the first time includes data from a long-term chronic toxicity study of the National Toxicology Program (NTP). The NTP data provide similar results to the previous short-term studies. Using dose–response modelling, a BMD lower confidence limit for a benchmark response of 10% (BMDL10) was calculated as being 11 mg/kg bw/day for clonic seizures in male rats. Based on this, we propose an ADI of 0.11 mg/kg bw/day, which would not be reachable even for consumers of high-",
+  "doi": "10.1016/j.yrtph.2010.08.012",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Decoupling Governance From Consensus: An Anchor-Only Architecture for EHDS Based on eIDAS 2.0",
+  "url": "https://zenodo.org/records/25829164",
+  "published": "2026-06-04",
+  "authors": [
+   "Correa, Elder Bruno Evaristo",
+   "Ferreira, João C. A.",
+   "Abelém, Antonio J. G."
+  ],
+  "summary": "The European Health Data Space (EHDS) requires interoperable and secure infrastructures capable of supporting cross-border health data exchange while remaining aligned with the General Data Protection Regulation (GDPR). Existing Distributed Ledger Technology (DLT)-based approaches remain predominantly ledger-centric, coupling governance logic with consensus execution and introducing nondeterministic scalability, high computational overhead, and structural conflicts with GDPR principles such as data minimization and the Right to be Forgotten. This paper proposes the Machine-Readable Governance (MRG) Anchor-Only architecture, a federated and infrastructure-agnostic model that decouples governance semantics from blockchain execution. Leveraging eIDAS 2.0 components—Decentralized Identifiers (DIDs) and Verifiable Credentials (VCs)—the architecture externalizes identity verification, policy evaluation, and purpose-bound access control to decentralized off-chain agents operating at the network edge. The blockchain is reduced to a passive semantic anchoring layer recording only fixed-size 32-byte cryptographic commitments derived from deterministic canonicalization (RFC 8785). A Proof-of-",
+  "doi": "10.1109/access.2026.3700449",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Design, Formal Verification, and Evaluation of a Post-Quantum EDHOC Variant for UAV Communications",
+  "url": "https://zenodo.org/records/25829601",
+  "published": "2026-09-01",
+  "authors": [
+   "Meneses, Rodrigo Duarte de",
+   "Teixeira, Caio",
+   "Henriques, Marco Amaral"
+  ],
+  "summary": "Unmanned Aerial Vehicle (UAV) swarms require secure and efficient protocols for communication in dynamic and adversarial environments. This paper presents a post-quantum authenticated key exchange protocol for UAV communications, inspired by recent post-quantum extensions of EDHOC. The protocol is modeled in SAPIC+ and verified in the Tamarin Prover under a Dolev–Yao adversary, establishing executability, mutual authentication, key secrecy, and forward secrecy properties. Communication overhead and handshake latency are estimated using standardized parameter sizes and benchmark data for ARM Cortex-M4 and x86 platforms, showing how the choice of post-quantum primitives affects the feasibility of authenticated key exchange in constrained UAV deployments.",
+  "doi": "10.5753/sbseg.2026.27127",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-nc-nd-4.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "webmp3/Sakura-Agent-Venus-125BA6B-GGUF",
+  "url": "https://huggingface.co/webmp3/Sakura-Agent-Venus-125BA6B-GGUF",
+  "published": "2026-12-24",
+  "authors": [
+   "webmp3"
+  ],
+  "summary": "model · image-text-to-text · indirme 41855 · beğeni 4 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 41855,
+   "likes": 4,
+   "pipeline_tag": "image-text-to-text",
+   "license": "other"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "kyunle/Agent-Venus-125BA6B-NVFP4-DQ8-basalt",
+  "url": "https://huggingface.co/kyunle/Agent-Venus-125BA6B-NVFP4-DQ8-basalt",
+  "published": "2026-12-28",
+  "authors": [
+   "kyunle"
+  ],
+  "summary": "model · image-text-to-text · indirme 40264 · beğeni 2 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 40264,
+   "likes": 2,
+   "pipeline_tag": "image-text-to-text",
+   "license": "other"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Electoral Administration in Indonesia and Finland: A Neo-Institutionalist Comparison",
+  "url": "https://zenodo.org/records/25829825",
+  "published": "2026-12-30",
+  "authors": [
+   "Ahmad Sabiq",
+   "Tobirin"
+  ],
+  "summary": "An independent institutional model is expected to be impartial and accountable in administering elections, whereas a governmental model is considered susceptible to conflicts of interest. This qualitative study examines that assumption by comparing Indonesia&rsquo;s independent and Finland&rsquo;s governmental models through institutional logics, isomorphism, and decoupling. These neo-institutionalist concepts guide the document analysis of statutes, regulations, institutional records, court and ethics rulings, civil society reports, and academic studies; 2024 Perceptions of Electoral Integrity (PEI) 11.0 overall scores (47 for Indonesia; 85 for Finland) and stage sub-scores serve as a descriptive benchmark. Post-New Order reforms separated Indonesia&rsquo;s General Elections Commission (KPU) from the executive branch. Yet its budget still depends on executive submission, parliamentary approval, and Ministry of Finance cost ceilings, while election-stage regulations require consultation with parliament and the executive. Civil registration sits outside its mandate, and enforcement is split across multiple agencies. Under these constraints, the KPU turns to defensive formalism and r",
+  "doi": "10.5281/zenodo.25829825",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "brink: an open-source limit-equilibrium slope-stability engine for AI agents",
+  "url": "https://zenodo.org/records/25832799",
+  "published": "2026-12-31",
+  "authors": [
+   "Soranzo, Enrico"
+  ],
+  "summary": "brink is an open-source two-dimensional limit-equilibrium slope-stability engine (Ordinary, Bishop simplified, Janbu, Spencer, Morgenstern-Price/GLE) with circular and non-circular slip-surface searches, verified against published benchmark problems, and designed to be driven by AI agents: a YAML input format with a JSON Schema, a command line, a Python API, an MCP server and figures of models and results. brink is a developing engineering tool under verification; it does not replace qualified engineering judgement or independent review.",
+  "doi": "10.5281/zenodo.25832799",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 12,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Comparison and Transfer in AI Safety Evaluations: A Framework, an Audit of Five Published Claims and Deterministic Pre-Run Check Software",
+  "url": "https://zenodo.org/records/25831845",
+  "published": "2026-12-31",
+  "authors": [
+   "Tower, Elliot"
+  ],
+  "summary": "An evaluation result holds under conditions: a system version, a task population, an environment, a way of measuring. Documentation proposals ask authors to state those conditions, and some ask that each be assessed against the setting where the result will be used. An agent optimizing a score reaches whatever its environment allows, so a boundary that is only described constrains nothing. Three disclosures of cybersecurity evaluations, published between 21 July and 4 August 2026, show the connection failing at three points. OpenAI's record does not fix whose boundary governed a third-party harness. AISI gave some runs a prompt that excluded the host their task required, and seven of the ten runs of one model that received it attacked that host anyway. Anthropic's prompt and task agreed while the machines had the internet access the prompt denied, which no comparison among documents could detect. We give a scope audit that codes a published claim on six dimensions of its scope at three operations: whether each condition is declared, whether the record compares it with the artifacts that produced the evidence, and whether the record compares it with the setting where the result is u",
+  "doi": "10.5281/zenodo.25831845",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "gptme",
+  "url": "https://zenodo.org/records/25831914",
+  "published": "2026-12-31",
+  "authors": [
+   "Bjäreholt, Erik"
+  ],
+  "summary": "An open-source AI agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web.",
+  "doi": "10.5281/zenodo.25831914",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 103,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Exact Levenshtein Distance Matrices on Apple Silicon with ARM64 NEON and Scalar Carry Chains",
+  "url": "https://zenodo.org/records/25831550",
+  "published": "2026-12-31",
+  "authors": [
+   "Demin, Daniil"
+  ],
+  "summary": "LevNEON computes dense matrices of exact, global, unit-cost Levenshtein distances between byte strings. Its C++20 implementation packs short patterns into ARM64 NEON lanes and interleaves vector pairs with scalar add-with-carry chains for singleton queries. Both paths recover the score from the last dynamic programming column. On an Apple M3 Pro, the geometric mean speedup over the fastest baseline median per case was 2.221× for ten pyJedAI batches, 2.776× for ten prespecified queries and 1.913× for five external batches. The eight-thread comparison across all fifteen matrices gave 1.702×. All 14 checks passed for the pinned snapshots, with 90/90 paired D batch wins, 90/90 D singleton wins and 135/135 eight-thread wins. External length probes won 224/225 rounds. The paper includes separate controls for hoisted setup, matrix transposition and RapidFuzz block size. The baselines are RapidFuzz C++ 4.2.0 (324549a7) and StringZilla main (71e4ca7a). The latter reports 6.0.0-rc.1 in VERSION and 6.0.0 in its header macros. There was no final v6.0.0 tag upstream on 31 December 2026.",
+  "doi": "10.5281/zenodo.25831550",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Lossless BF16 Weight Compression on ARM64 with Frequency Regrouping and Fused Table Lookups",
+  "url": "https://zenodo.org/records/25831533",
+  "published": "2026-12-31",
+  "authors": [
+   "Demin, Daniil"
+  ],
+  "summary": "This preprint presents a bit-exact codec for BF16 language model weights. A tile-specific permutation groups exponent and fraction bins by frequency. Paired Huffman symbols and a fused ARM64 table lookup restore the original words. On an Apple M3 Pro, held-out SmolLM2-135M layers and the SmallDoge/Doge-60M checkpoint required 10.605 and 10.568 bits per weight. The respective savings over the smallest ZipNN 0.5.4 totals were 0.566% and 0.506%. Median decode rates were 7.296 and 7.421 GB/s with one worker and 39.249 and 39.871 GB/s with eight. These in-memory measurements cover one host and two checkpoints. The accompanying archive includes C++20 sources, a reproducible benchmark, 1,188 timing observations and per-tensor sizes. The codec restored all 482 tensors and all 65,536 BF16 bit patterns exactly. The paper separates trial-level evidence from an additional idle-host replay and stress-test summaries. Model weights are excluded. Correspondence with Daniil Demin is welcome at demindanial@gmail.com.",
+  "doi": "10.5281/zenodo.25831533",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FERMI-Inspired Synthetic Social Graph Dataset for Network Modelling and Benchmarking (FERMI-SG)",
+  "url": "https://zenodo.org/records/25818015",
+  "published": "2026-12-31",
+  "authors": [
+   "LAPPAS, Pantelis",
+   "Evangelatos, Spyridon"
+  ],
+  "summary": "FERMI-SG: Synthetic Social Graph Dataset for Network Modelling and Benchmarking FERMI-SG is an openly reusable synthetic social graph dataset inspired by the social media graph representation developed within the European Union's Horizon Europe project FERMI (Fake nEws Risk MItigator). The dataset is designed to support controlled experiments in graph modelling, network analysis, information diffusion, community detection, temporal prediction and graph-based machine learning. Dataset characteristics The collection comprises 60 synthetic graphs organised into 15 matched experimental blocks, combining three graph sizes, five random seeds and four configurable propagation scenarios: Star Branching Branching directed acyclic graph (Branching DAG) Community directed acyclic graph (Community DAG) Across the collection, the dataset contains 384,000 post records, 445,798 directed relationships, 224,000 synthetic account records and 3,840 primary cascade records. These totals include deliberately repeated synthetic populations and event schedules within matched experimental blocks. Contents and research applications The dataset includes JSON and CSV graph representations, synthetic account ",
+  "doi": "10.5281/zenodo.25818015",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "code and results for \"Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache\"",
+  "url": "https://zenodo.org/records/25830615",
+  "published": "2026-12-31",
+  "authors": [
+   "Aparicio, Juan",
+   "Barber, Xavier",
+   "Juanjo, Milla"
+  ],
+  "summary": "Research code, frozen evaluation plans and per-example results for the paper \"Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache\". FaP is a training-free transform coder that stores the key-value cache of a language model at about 3 bits per element, metadata included. The record contains the implementation of FaP and of the baselines, the scores and generated answers behind every table, and scripts that rebuild the tables without a GPU. Benchmark prompts, reference answers and model weights are not redistributed. The code simulates the compressed cache in PyTorch and does not include a fast attention kernel.",
+  "doi": "10.5281/zenodo.25830615",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "When Neural Geometry Benchmarks Fail: Recording Yield and Session Instability Confound Cross-Region and Brain–Model Comparisons",
+  "url": "https://zenodo.org/records/25830849",
+  "published": "2026-12-31",
+  "authors": [
+   "Tower, Elliot"
+  ],
+  "summary": "Geometric metrics of neural population activity are used to rank brain regions and as the biological reference for scoring AI models. This paper audits 19 such metrics on Neuropixels recordings from 12 mouse brain regions against optogenetic silencing. No metric predicts the behavioral effect of silencing after controlling for neuron count. Three measurement problems are described. Norm-based metrics grow with the square root of the number of recorded neurons. Session-to-session reliability is low: at the available number of sessions, 13 of 16 metrics could not reach the corrected detection threshold even if their true correlation with silencing were perfect. Norms of trial averages also grow when fewer trials are averaged, which accounts for an apparent increase in one metric, evidence gain, on photoinhibited trials before the stimulus appears. This paper builds on an earlier preprint (https://zenodo.org/records/21913629), adapting it for a machine learning and mechanistic interpretability audience, and fixing errors in results on photoinhibition and on the classification of null results.",
+  "doi": "10.5281/zenodo.25830849",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication package for \"Verifying Rust Deep Learning Against PyTorch: Calibrated Correctness, Upstream Bugs, Accuracy Parity, and a Systems Decomposition of Burn and cutile-rs\"",
+  "url": "https://zenodo.org/records/25321210",
+  "published": "2026-12-31",
+  "authors": [
+   "Ridwan, Muhammad",
+   "Rafif, Sulthan"
+  ],
+  "summary": "Code, benchmark records, run logs and the frozen protocol behind the article \"Verifying Rust Deep Learning Against PyTorch: Calibrated Correctness, Upstream Bugs, Accuracy Parity, and a Systems Decomposition of Burn and cutile-rs\". The study compares Burn 0.22.1 (CubeCL CUDA backend and cutile-rs kernels) with PyTorch 2.14.1 on one NVIDIA RTX 3050 Laptop GPU: calibrated step-0 verification, three upstream bugs, accuracy equivalence on Imagenette and Oxford-IIIT Pet, training throughput, kernel microbenchmarks, energy and start-up cost. The four archives merge into one repository folder; README_ARCHIVE.md gives the commands and lists what is not included (model checkpoints, raw datasets, initial weights, float64 kernel dumps, Nsight binary reports).",
+  "doi": "10.5281/zenodo.25321210",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "LPI-MoE: Hierarchical Expert Routing and Adaptive Recurrent Inference",
+  "url": "https://zenodo.org/records/25830210",
+  "published": "2026-12-31",
+  "authors": [
+   "Kanth, Chaman"
+  ],
+  "summary": "This preprint introduces LPI-MoE, an experimental computational architecture combining sparse mixture-of-experts inference, recursive hierarchical routing, dynamic expert selection, damped residual correction and adaptive recurrent computation. The implemented numerical model contains 10,000 quantized local experts, with only 100 experts activated per inference pass, achieving 99% activation sparsity within 40,048 bytes of stored model parameters. Experimental evaluation demonstrates exact hierarchical expert selection, a 4.26&times; inference speedup over the tested flat dynamic routing baseline, and a 95.76% reduction in output RMSE across five recurrent inference loops. A specialized grid router nevertheless achieves lower latency. On a separate benchmark of 3,000 numerical inverse problems, adaptive stopping reduces average model evaluations from 21 to 6.006, representing a 71.4% reduction, while maintaining 100% task success at the specified residual threshold of 0.005. Fixed-depth inference achieves lower RMSE. The study further investigates hierarchical SSD&ndash;RAM&ndash;VRAM expert residency, parameter reuse, virtual expert representations and verification-aware inference",
+  "doi": "10.5281/zenodo.25830210",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Executive Force of Language: Artificial Intelligence and the Authority to Act on a Transmitted Instruction",
+  "url": "https://zenodo.org/records/25829916",
+  "published": "2026-12-31",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "In January 2017, a six-year-old girl in Dallas asked an Amazon Alexa device whether it would play dollhouse with her and get her a dollhouse. A dollhouse subsequently arrived at the family's home, accompanied by four pounds of cookies. When a television station in San Diego reported the incident, morning news anchor Jim Patton expressed his affection for the little girl by repeating her account of what Alexa had done. Viewers subsequently contacted the station to report that their own devices had attempted to order dollhouses after hearing the broadcast. The number of affected devices remains uncertain, and the reported attempts do not establish that additional purchases were completed. Nevertheless, a man recounting a child's experience had occasioned attempts to execute a transaction in households he had never entered. He had neither requested a dollhouse nor addressed the people whose devices attempted to purchase one. The Executive Force of Language: Artificial Intelligence and the Authority to Act on a Transmitted Instruction examines the conditions under which language acquires the authority to occasion action by an artificial intelligence system. Its governing proposition is",
+  "doi": "10.5281/zenodo.25829916",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "asad/ReactionDecoder: RDT v4.2.2",
+  "url": "https://zenodo.org/records/25829821",
+  "published": "2026-12-31",
+  "authors": [
+   "Syed Asad Rahman",
+   "Srikanth Nagella",
+   "John Mayfield",
+   "Bitdeli Chef"
+  ],
+  "summary": "Updates the Lin benchmark comparison with the verified RDT Pro single-map results.",
+  "doi": "10.5281/zenodo.25829821",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 200,
+   "license": "lgpl-3.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for: Cross-dataset agreement can conceal temporal instability in satellite-based drought screening",
+  "url": "https://zenodo.org/records/25828501",
+  "published": "2026-12-31",
+  "authors": [
+   "Mofarahi, Mohammad Sajjad",
+   "Moridi, Ali"
+  ],
+  "summary": "Replication package for a manuscript under peer review titled \"Cross-dataset agreement can conceal temporal instability in satellite-based drought screening\" (Mohammad Sajjad Mofarahi and Ali Moridi, Shahid Beheshti University). The archive contains de-identified settlement-level datasets for Fars Province, southern Iran (2007&ndash;2025; 1,878 primary settlements across 89 hydrological study areas), executable Python 3.12 and Google Earth Engine scripts (21 scripts in 01_Code/) reproducing all regression, stress-test, screening, sampling-noise benchmark, manuscript figure (NW_04 and NW_11), and graphical abstract (NW_15) outputs, pre-computed summary tables (NW_T1&ndash;NW_T11, A7, and A8), the original analysis plan and amendments (A1&ndash;A8, in Persian) with an English deviation summary (DEVIATIONS.md), software requirements, and SHA-256 checksums. Static figure files are not bundled because they are regenerated directly by the archived scripts (script naming vs. manuscript numbering: Fig1 = Fig. 1, Fig5 = Fig. 2, Fig2 = Fig. 3, Fig3 = Fig. 4, Fig4 = Fig. 5). Raw piezometric series and groundwater-well census records (including well coordinates) belong to the Fars Regional Wat",
+  "doi": "10.5281/zenodo.25828501",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 5,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Research Data and Source Code for Privacy–Availability–Efficiency Trade-offs in Offline Authorization for Intermittently Connected Internet of Medical Things Systems",
+  "url": "https://zenodo.org/records/25828963",
+  "published": "2026-12-31",
+  "authors": [
+   "Bandrapa, Deevena Raju"
+  ],
+  "summary": "This repository contains research data, Python source code, simulation results, experimental configurations, cryptographic benchmark results, and supporting documentation associated with the research article entitled &ldquo;Privacy&ndash;Availability&ndash;Efficiency Trade-offs in Offline Authorization for Intermittently Connected Internet of Medical Things Systems.&rdquo; The deposited materials support the reproducibility of the theoretical and computational findings. All experimental datasets are synthetically generated.",
+  "doi": "10.5281/zenodo.25828963",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Power to Determine Who Counts: Artificial Intelligence and the Selection of Cases in Performance Measurement",
+  "url": "https://zenodo.org/records/25829201",
+  "published": "2026-12-31",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "In October 2024, the United States Social Security Administration reported an average speed of answer of 13 minutes. Callers who remained on the telephone waited an average of 51 minutes. Those who accepted a callback waited an average of one hour and 49 minutes before the telephone rang. A caller who accepted the first available callback before spending a minute on hold contributed zero minutes to the reported average. The agency's inspector general examined the calculation and found that it had been performed correctly. The measure recorded the time callers spent actively waiting on hold. For the fiscal year ending in September 2025, the agency reported an average speed of answer of 15 minutes, answered approximately 9.3 million calls directly and completed another 23.8 million callbacks. The interval between accepting a callback and receiving it remained outside the reported waiting time. The Power to Determine Who Counts: Artificial Intelligence and the Selection of Cases in Performance Measurement examines the authority exercised through the selection of observations included in a measure of institutional or computational performance. An organization can improve a reported res",
+  "doi": "10.5281/zenodo.25829201",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Orthographic Variation and Structured Tool-Call Generation in Romanized Hinglish: A Pilot Study of Rule-Based Normalization",
+  "url": "https://zenodo.org/records/25828826",
+  "published": "2026-12-31",
+  "authors": [
+   "Arvind Rathore B"
+  ],
+  "summary": "Romanized Hinglish contains spelling, vowel-omission, abbreviation, and spacing variants that may affect language-model tool calls. This pilot evaluates Qwen3.5 2B on 20 manually written instructions, each represented in three forms, using raw inputs and a 23-rule deterministic normalizer. Across 108 primary model calls, normalization improved tool identification from 90.7% to 98.1% and decision accuracy from 96.3% to 100%. Exact timestamp accuracy rose from 52.8% to 58.3%, while exact text-slot and full-call matches remained 1.9%. Results are preliminary and do not establish real-world tool-execution reliability.",
+  "doi": "10.5281/zenodo.25828826",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]
