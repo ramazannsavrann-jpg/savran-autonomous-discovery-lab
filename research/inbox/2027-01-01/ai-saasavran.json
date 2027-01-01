@@ -1,0 +1,712 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "ckgiri/Awesome-GEO",
+  "url": "https://github.com/ckgiri/Awesome-GEO",
+  "published": "2026-12-31",
+  "authors": [
+   "ckgiri"
+  ],
+  "summary": "Curated Generative Engine Optimization (GEO) list: get cited by ChatGPT, Google AI Overviews, Gemini, Perplexity and Claude. 76 papers, 11 guides, tools, templates. (★1, lisans: CC0-1.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 6
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "From Brand Preference to Position Bias: How Marketing Claims Reshape LLM Product Recommendations",
+  "url": "https://arxiv.org/abs/2612.49494v1",
+  "published": "2026-12-30",
+  "authors": [
+   "Xi Chu"
+  ],
+  "summary": "A new brand starts winning recommendations after adding a marketing claim. Does it still win when the products switch places? We analyze 2,219 choices by three large language models. Each model chose between an established skincare brand (the incumbent) and a fictional challenger. With no added text, the incumbent won all 147 valid choices. When listed first, the challenger won a majority in 44 of 90 comparisons. In 19 of those 44, the incumbent regained the majority when the order was reversed. This happened in 13 of 20 cases with GPT-4o-mini, six of eight with Claude Sonnet and none of 16 with Gemini Flash. In a related public dataset covering four skincare tasks in English and Chinese, the challenger lost 24 of 46 first-position wins when listed second. Across 81 series in which a product attribute varied over five levels, the mean absolute gap in selection rates between positions was largest at the first improvement. For some models, a claim can weaken brand preference just enough for presentation order to decide the winner.",
+  "doi": null,
+  "arxiv_id": "2612.49494v1",
+  "query": "abs:\"brand\" AND abs:\"large language model\" AND abs:recommendation",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure",
+  "url": "https://arxiv.org/abs/2612.50644v1",
+  "published": "2026-12-31",
+  "authors": [
+   "Hadi Al Khansa",
+   "Chaymaa Abbas",
+   "Mariette Awad"
+  ],
+  "summary": "As Large Language Models (LLMs) become more capable and are increasingly used in practical applications, reliable evaluation becomes more important. Benchmarks are the main method used to compare models across commonsense reasoning, knowledge, mathematics, summarization, programming, and more recent reasoning tasks. However, the results presented by benchmarks are highly dependent on the benchmarks selected and on the way the evaluations are performed. In this review, we first study how LLM benchmarks evolved from standard NLP tasks to more challenging reasoning and real-world problems. We show that newer benchmarks have increased the difficulty of evaluation, but problems such as saturation, data contamination, and sensitivity to evaluation settings are still present. We then examine six major leader-boards and show that they use different benchmark sets, few-shot settings, answer extraction methods, and scoring metrics. Therefore, the standardization provided by leader-boards remains limited. We also discuss important properties that are not captured well by capability scores alone, including reliability, factuality, safety, fairness, multilingual performance, calibration, agenti",
+  "doi": null,
+  "arxiv_id": "2612.50644v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "heysoler/self-driving-geo-seo",
+  "url": "https://github.com/heysoler/self-driving-geo-seo",
+  "published": "2027-01-01",
+  "authors": [
+   "heysoler"
+  ],
+  "summary": "Open-source multi-site SEO & GEO (Generative Engine Optimization) toolkit: Agent Skill, GSC fleet monitor, bare-HTML GEO readiness auditor, incremental IndexNow pusher, and Cloudflare AI Crawler Tail Worker. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "mslafleur28-sys/abc-geo-website",
+  "url": "https://github.com/mslafleur28-sys/abc-geo-website",
+  "published": "2027-01-01",
+  "authors": [
+   "mslafleur28-sys"
+  ],
+  "summary": "Generative Engine Optimization Tools & Articles & AB=GEO Formula breakdowns. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "CAWSA: Learning Robust Token-Probability Aggregation for Long-Form LLM Uncertainty",
+  "url": "https://arxiv.org/abs/2612.50922v1",
+  "published": "2026-12-31",
+  "authors": [
+   "Gaia Shen",
+   "Lihu Chen",
+   "Joe Stacey"
+  ],
+  "summary": "Robust uncertainty quantification (UQ) for long-form LLM generations remains challenging, as uncertainty signals are spread across many tokens. Unsupervised methods aggregating token probabilities are effective for short-form generations, but degrade on longer outputs, where no fixed aggregation rule works well across tasks and models. Supervised hidden-state probes perform well in-distribution (ID), but degrade quickly when tested out-of-distribution (OOD). To address this, we propose Constrained Activation-Weighted Surprisal Aggregation (CAWSA), an intermediate approach that retains token probabilities as the underlying uncertainty signal, but learns from hidden states how to aggregate them into a robust uncertainty score. We introduce ProbeDriftLong as a comprehensive evaluation framework to test the performance and robustness of CAWSA, including under challenging OOD settings that measure generalisation across question answering, summarisation and factual writing tasks. We find that CAWSA, which learns only the aggregation weights from labels, outperforms all training-free probability-based baselines across three models, both ID and on mean OOD. Moreover, CAWSA can easily be us",
+  "doi": null,
+  "arxiv_id": "2612.50922v1",
+  "query": "abs:\"LLM\" AND abs:\"factuality\" AND abs:\"evaluation\"",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supplementary materials and research data for \"Representation Use and Comparison in LLM-Enabled Software Engineering: A Systematic Mapping Study with a Focus on Model-Driven Engineering and User Interface Generation\"",
+  "url": "https://zenodo.org/records/25864729",
+  "published": "2027-01-01",
+  "authors": [
+   "Tesoriero, Ricardo"
+  ],
+  "summary": "This record accompanies a systematic mapping study of representation use and comparison in large-language-model-enabled software engineering, with a focus on model-driven engineering and user interface generation. It provides research-derived search accounting and query expressions, the adopted corpus and publication-to-family memberships, taxonomy and variable definitions, structural evidence and comparison/outcome links, complete code distributions and joint matrices, and the evidence-grounded synthesis of six research opportunities supported by 54 indicators. The mapped corpus comprises 1,169 eligible publications in 1,145 study families (1,170 memberships), 13 taxonomies with 1,397 codes, 93 comparison records and 117 outcomes. The supplementary PDF explains the dataset, definitions and interpretation boundaries; the ZIP provides machine-readable research-derived records, manifests and reproduction scripts. Counts are conditional on the adopted search and extraction scope and do not establish causal superiority or literature-wide absence. Raw database exports, publisher full texts, abstracts and source-dependent free-text evidence are not redistributed. Complete regeneration fr",
+  "doi": "10.5281/zenodo.25864729",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "streaming-vector-bench: embeddable vector search libraries while their vectors change",
+  "url": "https://zenodo.org/records/25865323",
+  "published": "2027-01-01",
+  "authors": [
+   "Kim, Taewoon"
+  ],
+  "summary": "Results on two datasets under the same load: 14 vector search libraries, plus a scan of 8-bit codes as reference, on Cohere (768 numbers, cosine) and SIFT (128 numbers, L2) at 100,000 and one million vectors, searched while their vectors grow or are replaced in a sliding window. 32 of the 56 library and dataset cases pass: three runs of both tests with the 99th percentile of search time, waiting included, at or under 100 ms. DiskANN3, hnswlib, and Qdrant Edge pass all four cases. JVector and Lance pass none. The runs offer 500 operations per second, with no rescoring. They are a separate study from release 26.12.0, so do not compare numbers across the two. | Read | For | | --- | --- | | Pass and fail | Every library on every dataset and size, and links to the full tables | | Method | Workloads, settings, and how to run it | | results/paired/ | The files of all 233 counted runs | Do you know one of these libraries better than I do? Please open an issue : if a correction holds, I run the library again and update the tables.",
+  "doi": "10.5281/zenodo.25865323",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 1,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Periodic Table of Computational Intelligence",
+  "url": "https://zenodo.org/records/25574605",
+  "published": "2027-01-01",
+  "authors": [
+   "Maha Rajan, Mayone"
+  ],
+  "summary": "Could existing AI models fill a periodic table, and would the result make sense? The five volumes proposed here cover routing, memory, learning, reasoning and search. Each volume crosses six questions with eight combinations of three binary choices. A cell describes one operation. A model can have several addresses, and different models can share one. Of 342 models and families surveyed, 321 could be placed in 106 of the 240 cells. Extending the survey to 500 entries by including systems and methods reached 189 cells. One earlier database example brings the union to 190. At most 103 models could occupy distinct cells in a one-to-one assignment. In 402 comparisons on the original grid, a rule based on neighboring cells scored 60.57%, below 63.43% for column frequency. Its lead in a later search was sensitive to coding and sample selection. The maps suggest tests of when two questions can use the same source. On 322 constructed pairs of questions from 217 papers, sharing the passages chosen independently increased joint evidence coverage from 102 to 122 pairs. Reusing the spare space raised it to 130 with rank fusion and 132 with a learned refill. The latter difference was inconclusi",
+  "doi": "10.5281/zenodo.25574605",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Predicting Marketing-Driven Purchase Intention: An Integrated PLS-SEM, Neural Network, and Regression Benchmarking Approach",
+  "url": "https://zenodo.org/records/25862722",
+  "published": "2027-01-01",
+  "authors": [
+   "Prihandoko, Danang"
+  ],
+  "summary": "The increasing adoption of data-driven marketing highlights the need for predictive models that balance explanatory relevance, computational complexity, and out-of-sample performance. This study develops an integrated explanatory&ndash;predictive framework to examine marketing-driven purchase intention and evaluate the incremental predictive utility of artificial neural networks (ANNs). Using secondary survey data from 110 marketing practitioners and business owners in Indonesia, the framework combines partial least squares structural equation modeling (PLS-SEM), measurement sensitivity analysis, conditional process modeling, and comparative predictive assessment. Two ANN architectures (4&ndash;3&ndash;1 and 5&ndash;3&ndash;1) were evaluated against ordinary least squares, ridge regression, and a mean-based benchmark using repeated nested cross-validation. The structural findings reveal complementary mediation for social media marketing and indirect-only mediation for word of mouth through brand awareness. Although big data technology was positively associated with practitioner-reported purchase intention, the hypothesized moderation and moderated mediation were not supported. Pred",
+  "doi": "10.5281/zenodo.25862722",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Carcinogenicity of acetaldehyde in alcoholic beverages: risk assessment outside ethanol metabolism",
+  "url": "https://zenodo.org/records/25863161",
+  "published": "2009-03-17",
+  "authors": [
+   "Lachenmeier, Dirk W.",
+   "Kanteres, Fotis",
+   "Rehm, Jürgen"
+  ],
+  "summary": "Aims: In addition to being produced in ethanol metabolism, acetaldehyde occurs naturally in alcoholic beverages. Limited epidemiological evidence points to acetaldehyde as an independent risk factor for cancer during alcohol consumption, in addition to the effects of ethanol. This study aims to estimate human exposure to acetaldehyde from alcoholic beverages and provide a quantitative risk assessment. Methods: The human dietary intake of acetaldehyde via alcoholic beverages was estimated based on World Health Organization (WHO) consumption data and literature on the acetaldehyde contents of different beverage groups (beer, wine, spirits and unrecorded alcohol). The risk assessment was conducted using the European Food Safety Authority's margin of exposure (MOE) approach with benchmark doses obtained from dose–response modelling of animal experiments. Life-time cancer risk was calculated using the T25 dose descriptor. Results: The average exposure to acetaldehyde from alcoholic beverages was estimated at 0.112 mg/kg body weight/day. The MOE was calculated to be 498, and the life-time cancer risk at 7.6 in 10 000. Higher risk may exist for people exposed to high acetaldehyde contamin",
+  "doi": "10.1111/j.1360-0443.2009.02516.x",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Epidemiology-based risk assessment using the benchmark dose/margin of exposure approach: the example of ethanol and liver cirrhosis",
+  "url": "https://zenodo.org/records/25863155",
+  "published": "2010-09-06",
+  "authors": [
+   "Lachenmeier, Dirk W",
+   "Kanteres, Fotis",
+   "Rehm, Jürgen"
+  ],
+  "summary": "Background A novel approach to derive a threshold dose with respect to alcohol-related harm, the benchmark dose (BMD) methodology, is introduced to provide a basis for evidence-based drinking guidelines. This study is the first to calculate a BMD for alcohol exposure using epidemiological cohort data. With this BMD we will be able to calculate the margin of exposure (MOE) for alcohol consumption, which can be used for comparative risk assessment and applied to setting public health policy. Methods Benchmark dose–response modelling of epidemiological data gathered during a recent systematic review and meta-analysis of alcohol consumption as a risk factor for liver cirrhosis morbidity and mortality. Results For a benchmark response (BMR) of 1.5%, the resulting BMD values were 30.9 g/day for males and 29.7 g/day for females; the corresponding lower one-sided confidence values were 25.7 and 27.2 g/day, respectively. The intake scenario for the Canadian population resulted in an MOE of 1.23. Intake scenarios for individuals as based on the Canadian drinking guidelines led to MOE values between 0.96 and 1.91. Using an uncertainty factor of 10, the acceptable daily intake for alcohol woul",
+  "doi": "10.1093/ije/dyq150",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Comparative risk assessment of carcinogens in alcoholic beverages using the margin of exposure approach",
+  "url": "https://zenodo.org/records/25854841",
+  "published": "2012-03-24",
+  "authors": [
+   "Lachenmeier, Dirk W.",
+   "Przybylski, Maria C.",
+   "Rehm, Jürgen"
+  ],
+  "summary": "Alcoholic beverages have been classified as carcinogenic to humans. As alcoholic beverages are multicomponent mixtures containing several carcinogenic compounds, a quantitative approach is necessary to compare the risks. Fifteen known and suspected human carcinogens (acetaldehyde, acrylamide, aflatoxins, arsenic, benzene, cadmium, ethanol, ethyl carbamate, formaldehyde, furan, lead, 4-methylimidazole, N-nitrosodimethylamine, ochratoxin A and safrole) occurring in alcoholic beverages were identified based on monograph reviews by the International Agency for Research on Cancer. The margin of exposure (MOE) approach was used for comparative risk assessment. MOE compares a toxicological threshold with the exposure. MOEs above 10,000 are judged as low priority for risk management action. MOEs were calculated for different drinking scenarios (low risk and heavy drinking) and different levels of contamination for four beverage groups (beer, wine, spirits and unrecorded alcohol). The lowest MOEs were found for ethanol (3.1 for low risk and 0.8 for heavy drinking). Inorganic lead and arsenic have average MOEs between 10 and 300, followed by acetaldehyde, cadmium and ethyl carbamate between ",
+  "doi": "10.1002/ijc.27553",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Can resveratrol in wine protect against the carcinogenicity of ethanol? A probabilistic dose-response assessment",
+  "url": "https://zenodo.org/records/25854837",
+  "published": "2013-06-20",
+  "authors": [
+   "Lachenmeier, Dirk W.",
+   "Godelmann, Rolf",
+   "Witt, Barbara",
+   "Riedel, Kerstin",
+   "Rehm, Jürgen"
+  ],
+  "summary": "Resveratrol, which may occur in wine, was suggested to act as a chemopreventive agent against the carcinogenic effects of ethanol. The assumption was based on data from experimental animals, which have shown that resveratrol above certain thresholds may reduce the incidence of tumours in several of the alcohol-related cancer sites (colon, liver and female breast). Using a probabilistic Monte Carlo type methodology, we estimated daily intake based on chemical analysis of resveratrol (n = 672) and ethanol (n = 867). Benchmark dose (BMD)-response modelling was conducted for resveratrol based on eight animal experiments, whereas BMD data for ethanol were taken from the literature. The margin of exposure (MOE) was calculated for both substances as an indicator if the intake may reach effective dosages. For intake of one 100-mL glass of wine, the average MOE was found to be 4.1 for ethanol and 459,937 for resveratrol. In the best-case scenario for resveratrol (e.g., very high contents and assuming a low effective dosage), the minimum MOE would be 111, which means that 111 glasses of wine need to be consumed daily to reach the BMD. The MOE ratio between resveratrol and ethanol is 166,128 ",
+  "doi": "10.1002/ijc.28336",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "ramachandrajoshi/Agent-Venus-35BA3B-NVFP4-Basalt",
+  "url": "https://huggingface.co/ramachandrajoshi/Agent-Venus-35BA3B-NVFP4-Basalt",
+  "published": "2026-12-26",
+  "authors": [
+   "ramachandrajoshi"
+  ],
+  "summary": "model · image-text-to-text · indirme 39365 · beğeni 7 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 39365,
+   "likes": 7,
+   "pipeline_tag": "image-text-to-text",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "T1BS/Agent-Venus-35BA3B-Heretic-max-GGUF",
+  "url": "https://huggingface.co/T1BS/Agent-Venus-35BA3B-Heretic-max-GGUF",
+  "published": "2026-12-27",
+  "authors": [
+   "T1BS"
+  ],
+  "summary": "model · image-text-to-text · indirme 68779 · beğeni 5 · lisans apache-2.0",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 68779,
+   "likes": 5,
+   "pipeline_tag": "image-text-to-text",
+   "license": "apache-2.0"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "kgseventhrees/Agent-Venus-125BA6B-Abliterated-UD-Q4_K_XL-Strata",
+  "url": "https://huggingface.co/kgseventhrees/Agent-Venus-125BA6B-Abliterated-UD-Q4_K_XL-Strata",
+  "published": "2026-12-28",
+  "authors": [
+   "kgseventhrees"
+  ],
+  "summary": "model · - · indirme 49741 · beğeni 1 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:agent",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 49741,
+   "likes": 1,
+   "pipeline_tag": null,
+   "license": "other"
+  }
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "Opyryq/snoika-generative-engine-optimization-playbook",
+  "url": "https://github.com/Opyryq/snoika-generative-engine-optimization-playbook",
+  "published": "2026-12-31",
+  "authors": [
+   "Opyryq"
+  ],
+  "summary": "Snoika - Generative Engine Discovery Architecture: Crawlers, Agent Readiness, Redirects, and Attribution (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "vinodchandrass/JavaPyModern: v1.2.0",
+  "url": "https://zenodo.org/records/25866528",
+  "published": "2027-01-01",
+  "authors": [
+   "vinodchandrass"
+  ],
+  "summary": "JavaPyModern v1.2.0 — Expanded Replication Evidence This release extends the replication materials supporting the manuscript \"Beyond Code Translation: Quality and Behavioural Assurance in Java-to-Python Modernisation\". Additions Portable FE03 classifier reproduction scripts and archived verification evidence. Historical behavioural replay implementation and policy decision evidence. Original LG4 structural measurement script, metrics and execution provenance. Independent benchmark evaluation summaries and supporting protocols. Updated SHA-256 manifest, licence documentation and reproduction instructions. Verification The FE03 classifier reproduction passed 144 comparison checks. Historical behavioural replay reproduced the archived case results and development policy decisions byte-for-byte. Reproduction limitations Certain third-party source materials, frozen candidates, private authorisation records and reference artefacts are not redistributed pending rights clearance. Historical source-to-binary lineage limitations remain explicitly documented. This release expands reproducibility support but does not constitute a fully self-contained replication package. The original experimen",
+  "doi": "10.5281/zenodo.25866528",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Cross-network transfer benchmark for unsupervised intrusion detectors",
+  "url": "https://zenodo.org/records/25866418",
+  "published": "2027-01-01",
+  "authors": [
+   "Sugiantoro, Bambang"
+  ],
+  "summary": "Code, configuration and result tables (summary, rank stability, preprocessing tests) for the cross-network benchmark of six unsupervised anomaly detectors on four NetFlow-v3 datasets. Datasets are not redistributed.",
+  "doi": "10.5281/zenodo.25866418",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Three exact reference-dimension scores for a finite qutrit channel",
+  "url": "https://zenodo.org/records/25865823",
+  "published": "2027-01-01",
+  "authors": [
+   "Pu, Shi"
+  ],
+  "summary": "Project technical note, version 1.0. For a specified seven-Kraus qutrit channel versus identity, the greatest signed single-outcome detector contrasts for reference dimensions 1, 2 and 3 are respectively 7/9, 17/18 and 1. The proof covers finite normalized input ensembles and one common arbitrary finite contraction detector, with explicit attaining witnesses. It also proves the same result for a 21-setting averaged qutrit Fourier matrix realization with a maximally mixed spectator qubit bath and discarded setting labels. The companion Lean 4.36.0 source passed 15/15 fresh compilation units and independent audit of 148 declarations, including 89 theorems, using the three standard axioms only. Conventional spectral-effect and Helstrom interpretations are mathematical context, not a compiled general trace-norm API. Prior work on Weyl-channel discrimination and other exact reference hierarchies is cited; this is an explicit benchmark, not a priority, general novelty, laboratory performance or human peer-review claim. Pu, Shi provided technical integration direction and is project maintainer/editor. AI participated in proposition construction, mathematical proofs and derivations, Lean 4",
+  "doi": "10.5281/zenodo.25865823",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "sptrends: Statistical Inference for Spatiotemporal Trends in Gridded Data",
+  "url": "https://zenodo.org/records/25865718",
+  "published": "2027-01-01",
+  "authors": [
+   "Gutiérrez-Hernández, Oliver",
+   "García, Luis V."
+  ],
+  "summary": "sptrends sptrends provides a unified and reproducible framework for statistical inference of spatiotemporal trends in gridded environmental data. The framework addresses the interconnected challenges of serial correlation, spatial dependence and multiple testing that commonly arise when analysing gridded environmental time series. Its core methods support serial-correlation treatment through trend-preserving prewhitening, pixel-wise and spatially explicit trend inference, slope estimation and multiple-testing correction. These methods may be applied independently or integrated within configurable analytical workflows. Dedicated workflows are also provided to reproduce methodologies published in the scientific literature. Supporting utilities facilitate raster data import and inspection, anomaly calculation, spatial autocorrelation diagnostics, simulation studies, benchmarking, visualisation, mapping, and reporting. sptrends 1.7.1 Simulation and benchmarking only. Trend, slope and FDR results unchanged. Corrections sim_trend_stack() : &quot;block&quot; , &quot;square&quot; , &quot;rectangle&quot; and &quot;ellipse&quot; are now exactly centred on grids with even dimensions, and keep",
+  "doi": "10.5281/zenodo.25865718",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 31,
+   "license": "gpl-3.0-or-later"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "saia-python",
+  "url": "https://zenodo.org/records/25865416",
+  "published": "2027-01-01",
+  "authors": [
+   "Schwarz, Friedrich"
+  ],
+  "summary": "A Python wrapper for the GWDG SAIA (Scalable AI Accelerator) platform REST API, providing object-oriented and functional access to chat completions, voice transcription/translation, document conversion, ARCANA (RAG / knowledge bases), and an OpenAI SDK compatibility layer.",
+  "doi": "10.5281/zenodo.25865416",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 70,
+   "license": "apgl-v3"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Source data and analysis code for \"Unifying seismic measurements reveals computational plasticity in a large language model\"",
+  "url": "https://zenodo.org/records/25586814",
+  "published": "2027-01-01",
+  "authors": [
+   "Gai, Zicheng",
+   "Zhao, Jiahao",
+   "Wang, Jingyi",
+   "Tang, Jiale",
+   "Xu, Nan",
+   "Zeng, Daniel Dajun"
+  ],
+  "summary": "This archive accompanies &ldquo;Unifying seismic measurements reveals computational plasticity in a large language model&rdquo;. It includes source data and plotting scripts for Figures 1&ndash;4 and SI Appendix, Figures S1&ndash;S9. It also provides the reported values for Tables 1&ndash;3 and SI Appendix, Tables S1&ndash;S45. The archive contains training and evaluation code, checkpoint selection records and selected event-level results for the mechanistic experiments. Table numbering in the PNAS manuscript The table folders follow the order of the SI Appendix. Use 01-source-data/table-index.csv to locate each table by number, title or page. The index links earlier table numbers to the current ones. The three grids of former Table S13 now appear separately as Tables S21&ndash;S23. Figure numbering in the PNAS manuscript Use 01-source-data/figure-index.csv to locate the source files. Figures 1&ndash;4 have the same numbers in the manuscript and the archive. SI Appendix, Fig. S1 combines archive Fig. S1 (training stations) and Fig. 6 (task coverage). SI Appendix, Fig. S2 corresponds to archive Fig. 5 (SeisAct architecture). SI Appendix, Figs. S3&ndash;S9 correspond to archive Figs.",
+  "doi": "10.5281/zenodo.25586814",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "SeisAct Benchmark: A Unified Benchmark for Seven Seismic Measurements",
+  "url": "https://zenodo.org/records/25586812",
+  "published": "2027-01-01",
+  "authors": [
+   "Gai, Zicheng",
+   "Zhao, Jiahao",
+   "Wang, Jingyi",
+   "Tang, Jiale",
+   "Xu, Nan",
+   "Zeng, Daniel Dajun"
+  ],
+  "summary": "This dataset supports the unified evaluation in Table 2 of &ldquo;Unifying seismic measurements reveals computational plasticity in a large language model&rdquo;. It covers earthquake detection, phase identification, P and S arrival picking, first-motion polarity, back azimuth, epicentral distance and local magnitude. The benchmark comprises 44,784 test records from STEAD, INSTANCE, PNW-ML, CEED&ndash;NCEDC and MLAAPDE. These records yield 74,780 evaluation windows across seven measurements. A separate set of 2,048 windows supports detection calibration. The archive includes record identifiers, window boundaries, reference labels, scoring weights, thresholds and predictions for SeisAct and 11 external models where applicable. The included Python scripts reproduce the 17 benchmark metrics and model rankings from archived predictions and score new predictions on the same windows. No raw waveforms or model weights are included. See README.md for instructions, SOURCES.md for attribution and LICENSE.md for terms. CC BY 4.0 applies to original benchmark data and documentation. The scoring scripts use the MIT License. Third-party materials retain their applicable source terms.",
+  "doi": "10.5281/zenodo.25586812",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reproducibility package for Chord-deficit PCU–PCO certificates for exact real polynomial root isolation",
+  "url": "https://zenodo.org/records/25864235",
+  "published": "2027-01-01",
+  "authors": [
+   "aaid, djamel"
+  ],
+  "summary": "This reproducibility package accompanies the manuscript entitled &ldquo;Chord-deficit PCU&ndash;PCO certificates for exact real polynomial root isolation&rdquo;. The archive contains the complete Python and C++ source codes, rational polynomial benchmark instances, exact root-isolation certificates, terminal-leaf verification records, numerical results, repeated timing measurements, independent validation procedures, and vector figure-generation scripts. The experimental framework comprises 111 polynomial instances of degrees up to 131, including high-degree polynomials, clustered roots, multiple roots, and near-tangency cases. The proposed methodology is validated through comparisons with SymPy VAS and an independently implemented exact Descartes reference based on the GNU Multiple Precision Arithmetic Library (GMP). All 1,202 recorded searches agree with the independent reference in root counts, multiplicities, and overlapping ordered isolators. Additional numerical comparisons use SciPy/LAPACK and mpmath. The 1,158 distinct root occurrences are independently refined and their normalized residuals are verified using exact rational arithmetic. All numerical disagreements are retai",
+  "doi": "10.5281/zenodo.25864235",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Do AI Agents Respect Changes in Consent Across Languages? A Proposed Test in English, Swahili and Hindi",
+  "url": "https://zenodo.org/records/25863949",
+  "published": "2027-01-01",
+  "authors": [
+   "Kitula, Juma Bakari"
+  ],
+  "summary": "As autonomous AI agents become increasingly integrated into customer-facing services, their ability to respect changing user instructions and privacy preferences becomes an important consideration for AI safety. This research proposal introduces a multilingual evaluation framework for investigating whether AI agents consistently respect changes in user consent across English, Swahili and Hindi. The proposed study examines situations where users withdraw previously granted permissions while expecting an AI agent to complete an authorised task. Using simulated real estate booking environments, the research aims to evaluate whether agents can preserve user privacy, correctly interpret updated instructions and maintain consistency between their communicated responses and actual tool executions. The proposed methodology includes 1,800 experimental trials across three AI models and three languages, focusing on the following evaluation dimensions: User consent withdrawal and compliance. Privacy preservation during autonomous tool execution. Multilingual instruction-following reliability. Consistency between agent responses and executed actions. Task completion under changing user constrai",
+  "doi": "10.5281/zenodo.25863949",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reproducibility code and derived results for local history in pooled day-ahead building electricity forecasting",
+  "url": "https://zenodo.org/records/25863920",
+  "published": "2027-01-01",
+  "authors": [
+   "İkinci, Beray"
+  ],
+  "summary": "Reproducibility materials for &ldquo;Replace or combine? Local history in pooled day-ahead building electricity forecasting.&rdquo; The archive contains Python analysis code, derived performance tables and instructions to verify the archived scores and reproduce the documented analyses. It includes the site-held-out building benchmark, timestamp sensitivity analyses and later-period analyses. It does not include raw meter measurements, the manuscript, signed forms or fitted model weights. Python code is licensed under MIT; derived performance tables are licensed under CC BY 4.0. See the README and license files for scope and attribution.",
+  "doi": "10.5281/zenodo.25863920",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "From Quantum Science to Brain Science (NSF Workshop Report)",
+  "url": "https://zenodo.org/records/25863667",
+  "published": "2027-01-01",
+  "authors": [
+   "Blanco-Elorrieta, Esti"
+  ],
+  "summary": "Wearable magnetoencephalography (MEG) built on optically pumped magnetometers (OPMs), a new generation of quantum sensors, is moving from prototype to deployable research method. The move from SQUIDs to OPMs makes it possible, for the first time, to record brain activity at millisecond resolution while people move, talk and interact, which matters both for understanding behavior in the real world and for diagnosing brain disorders. This one-day NSF workshop convened roughly forty cognitive neuroscientists, physicists and engineers to make sure that, as system architectures and measurement conventions harden, they are shaped by articulated scientific requirements rather than by engineering metrics alone. The workshop combined four framing keynotes, a moderated panel on scientific necessity versus technical feasibility, an NSF/NIH funding panel, and four interdisciplinary breakout groups. Each group designed an experiment that would be a qualitative leap for neuroscience but cannot be run today because of technical limitations, and then translated those limitations into the quantitative benchmarks that a system would have to meet for the experiment to run. Importantly, the workshop a",
+  "doi": "10.5281/zenodo.25863667",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CaRT and CaRT+: Model implementations and reproducibility archive for numerical fidelity, sensitivity accuracy, and computational performance",
+  "url": "https://zenodo.org/records/25857483",
+  "published": "2027-01-01",
+  "authors": [
+   "Vrugt, Jasper A.",
+   "Xia, Xilin",
+   "Frame, Jonathan M."
+  ],
+  "summary": "Reproducibility archive accompanying &ldquo;Towards a unified theory of catchment hydrology: Numerical fidelity, sensitivity accuracy, and computational performance&rdquo; by Jasper A. Vrugt, Xilin Xia and Jonathan M. Frame. The archive provides sequential and coupled ordinary differential equation (ODE) implementations of the ten-parameter CaRT and CaRT+ hydrologic models, including analytical sensitivities, structural sparsity, and RK2 with analytical routing. It contains model source code in C++, MATLAB, Python, Julia, R and Fortran, benchmark scripts and saved numerical results, selected figures and plotting scripts, and regression and verification utilities. Saved results support assessment of numerical fidelity, sensitivity accuracy, computational performance, calibration, parameter transfer and event-scale water budgets. Original CAMELS forcing and observed-discharge data are not included; input provenance, access instructions and reproduction limitations are documented in the archive. Version 1.0.0.",
+  "doi": "10.5281/zenodo.25857483",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Screening nitrogen rates by cultivar and previous crop: The uniform benchmark matters",
+  "url": "https://zenodo.org/records/25863169",
+  "published": "2027-01-01",
+  "authors": [
+   "Cai, Zhiquan"
+  ],
+  "summary": "Screening nitrogen rates by cultivar and previous crop: The uniform benchmark matters 5 pages&nbsp; &bull;&nbsp; 7 tables&nbsp; &bull;&nbsp; 2 figures&nbsp; &bull;&nbsp; Supplemental Code S1 supplied separately Scope and data sources The six Chinese studies provide 13 comparisons from six pairs of entries. We selected cases with extractable treatment means, not a probability sample of cultivar responses. The US series compares cropping histories at 14 other sites. All references are in the accompanying article.",
+  "doi": "10.5281/zenodo.25863169",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Reliability of Selective Prediction: Artificial Intelligence and the Missing Evidence of Withheld Forecasts",
+  "url": "https://zenodo.org/records/25862433",
+  "published": "2027-01-01",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "On the morning of September 28, 1941, the final day of the American League baseball season, Ted Williams of the Boston Red Sox possessed a batting average of .39955. Under the conventions governing the recording of batting averages, his performance would have entered the record books as .400 had he declined to participate in the two remaining games. Neither game could affect the standings. Williams played both, recorded six hits in eight official appearances at bat and finished the season at .406. Twenty years earlier, Rogers Hornsby had entered his final game with a comparable average, failed to record a hit in four appearances and finished at .397. Both players exposed their existing records to the possibility of deterioration. Had Williams remained on the bench, his recorded average would have been accurate. What his performance during the remaining opportunities might have established would have remained permanently unavailable. The Reliability of Selective Prediction: Artificial Intelligence and the Missing Evidence of Withheld Forecasts examines the relationship between the accuracy of predictions an artificial intelligence system elects to communicate and the evidence requir",
+  "doi": "10.5281/zenodo.25862433",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

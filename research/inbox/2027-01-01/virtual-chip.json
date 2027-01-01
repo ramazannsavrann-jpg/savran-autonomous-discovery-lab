@@ -1,0 +1,263 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Research data for SparseMiX: Activation Sparsity and Exponent-Aware Datapath Sharing for Low-Bit VLM Prefill",
+  "url": "https://zenodo.org/records/25864084",
+  "published": "2027-01-01",
+  "authors": [
+   "Wang, Yuedong",
+   "Ding, Li",
+   "Liu, Jun",
+   "Dai, Guohao"
+  ],
+  "summary": "This dataset supports the evaluation of SparseMiX, an accelerator design for low-bit vision&ndash;language model prefill. It contains cycle-level simulation results for 84 model&ndash;request pairs, pre-layout logic and timing estimates, projected logic and SRAM areas, hardware ablations, and task scores for LLaVA-OneVision-7B, Qwen2-VL-7B and MiniCPM-V-2.6. The archive includes 17 CSV tables, a README, SHA-256 checksums and a Python verification script. The image-group statistics support paired bootstrap analysis across 9,489 model&ndash;question pairs from MME, POPE and GQA. The script recomputes the principal summaries from the supplied results. It does not rerun model inference or hardware synthesis. Model weights, raw images, prompts and generated answers are excluded.",
+  "doi": "10.5281/zenodo.25864084",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 5,
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Hybrid Fault Detection for Coefficient Arithmetic in Post-Quantum ML-KEM on FPGA: MATLAB and Verilog Reproducibility Package",
+  "url": "https://zenodo.org/records/25866009",
+  "published": "2027-01-01",
+  "authors": [
+   "Yılmazoğlu, Yasemin"
+  ],
+  "summary": "This repository provides the research software and experimental materials accompanying the conference paper entitled &ldquo;Hybrid Fault Detection for Coefficient Arithmetic in Post-Quantum ML-KEM on FPGA&rdquo;, accepted for presentation at ICCIDA 2027. The study investigates a hybrid fault detection architecture combining residue checking, arithmetic parity and output range verification for coefficient-level modular arithmetic in ML-KEM. The reproducibility package includes MATLAB simulation scripts, Verilog HDL source files, RTL testbenches, 12,000 reference test vectors, Vivado implementation scripts, FPGA resource utilization reports, timing analysis results and Python verification utilities. The experimental evaluation covers control modulus selection, functional verification, fault detection coverage and comparative FPGA implementation on a Xilinx Artix-7 device. The accompanying README provides instructions for reproducing the experiments and verifying the archived results. Software and hardware environment: - MATLAB - Verilog HDL - Xilinx Vivado 2016.1 - Python 3.9 or later - Xilinx Artix-7 XC7A100T - Digilent Nexys A7-100T These materials are provided to support research ",
+  "doi": "10.5281/zenodo.25866009",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "virtual-chip": 4,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication Package for \"Collateral-Damage Accounting in Network Intrusion Mitigation: Effects on Controller Selection and Budget Compliance\" (Replay Scripts, Protocols and Result Files)",
+  "url": "https://zenodo.org/records/25864155",
+  "published": "2027-01-01",
+  "authors": [
+   "Abdulwahab, Samaa Saad",
+   "Abdullah, Mahmood Zaki",
+   "Sallomi, Adheed Hassan"
+  ],
+  "summary": "Replication package, version 3.0, of the article \"Collateral-Damage Accounting in Network Intrusion Mitigation: Effects on Controller Selection and Budget Compliance\" (S. S. Abdulwahab, M. Z. Abdullah, A. H. Sallomi). It holds the protocols with their SHA-256 hash and approval records, the replay and analysis scripts, every result file in text form, the run log with its deviations, and the scripts that build the manuscript and check each printed number against the result files. Version 3.0 adds to version 2.0: the pre-specified test on the corrected CSE-CIC-IDS2018 (Protocol 9), the matched tuning (Protocol 10), the repetition on the corrected CIC-IDS2017 (Protocol 11), the recount by source group, the pre-specified test on CIDDS-001 with the robustness analyses of the recount (Protocol 12), and the files of two software checks. No dataset is redistributed; the sources of the datasets are listed in the README and in the Data Availability Statement of the article. The analysis and the checks were written with generative AI assistance, as described in the article; the checks are automated and are not an independent verification by a person. Versions 1.0 and 2.0 remain available as ea",
+  "doi": "10.5281/zenodo.25864155",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 101,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication package for: Precision Matters: Anti-Corruption Campaigns, Targeted Crackdowns, and Sector Returns in China's Stock Market",
+  "url": "https://zenodo.org/records/25862020",
+  "published": "2027-01-01",
+  "authors": [
+   "Li, Xuanyuan"
+  ],
+  "summary": "v4.0 (2027-01-01): manuscript copy-edit only. Reduced em-dash overuse (27 occurrences down to a single table placeholder; density 2.76 to 0.10 per thousand words) while preserving the author's voice, and corrected the CAR formula notation (product lower bound a+1 to match the code's return compounding; benchmark subscript r_{m,t} to resolve the b symbol collision). Code, data, cached panels, and all reported results are unchanged from v3.0. Supersedes v3.0.",
+  "doi": "10.5281/zenodo.25862020",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 32,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication package: Evaluating Estimation Confidence in Requirements Selection under Uncertainty",
+  "url": "https://zenodo.org/records/25861055",
+  "published": "2027-01-01",
+  "authors": [
+   "Alshamrani, Saleh A.",
+   "Alamri, Atif M.",
+   "Al-Rakhami, Mabrook S."
+  ],
+  "summary": "Code, protocols, raw results and reconstructed plans of the study. One script compares every data table of the article and its supplement with the raw results. The benchmark instances are not included and are downloaded by a script that checks their hashes.",
+  "doi": "10.5281/zenodo.25861055",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Hallo, Budapest! A GIS database and webGIS of the Budapest telephone directories (1906–1950) – dataset, code and website",
+  "url": "https://zenodo.org/records/24391859",
+  "published": "2027-01-01",
+  "authors": [
+   "Ferenczi, László"
+  ],
+  "summary": "Hall&oacute;, Budapest! is a GIS database and interactive webGIS browser (Hungarian, English, German, French) built from the Budapest telephone directories of 1906&ndash;1950, for urban-topographic and social-historical research. The alphabetical sections of ten time layers (November 1906, 1917, May 1929, May 1936, October 1945, January 1946, January 1947, March 1948, December 1949, December 1950; 222,340 mapped entries) and the classified directories of 1917, 1929, 1936, 1941, 1947, 1948 and 1949 were extracted by OCR (Tesseract; weak entries re-read with a vision model), split into entries, assigned to 21 economic sectors and geocoded to present-day OpenStreetMap address points through a historical&ndash;modern street-name concordance (Budapest Időg&eacute;p and the project&rsquo;s own list of renamings). Linked sources: house and owner registers (1926, 1931, 1933, 1938, 1942), the 1931 directory of the suburban towns, the 1921 company index (C&eacute;gmutat&oacute;), the 1906&ndash;1909 statistics of Budapest joint-stock companies, notarial company-signature deeds (1920&ndash;1944), the case register of criminal trials of the Budapest City Archives, and photographs of the Fortep",
+  "doi": "10.5281/zenodo.24391859",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "GreenCalculus — DEFRA 2026 Business Travel & Delivery-Vehicle Emission Factors",
+  "url": "https://zenodo.org/records/25864633",
+  "published": "2027-01-01",
+  "authors": [
+   "Say, Jeremiah"
+  ],
+  "summary": "The DEFRA-OGL subset of the GreenCalculus Business Travel, Freight &amp; Logistics reference: 453 machine-readable rows from the UK Government GHG Conversion Factors for Company Reporting 2026 (DESNZ, June 2026). Covers business-travel passenger factors (air by haul band and cabin class, with and without radiative forcing, plus well-to-tank; rail, bus, coach, taxi, motorbike, ferry; cars by size, market segment and fuel) and delivery vehicles (HGV, refrigerated HGV and van by class, weight band, laden % and fuel, with tank-to-wheel, well-to-tank and SECR kWh/km companions). Access Live version &mdash; revalued on every data release, with methods, worked examples and per-row provenance: https://greencalculus.com/data/business-travel-freight-logistics-emission-factors/ Open API endpoint &mdash; live JSON, no key or signup: /wp-json/greencalculus/v1/travel-freight-factors This deposit &mdash; a frozen snapshot for reproducibility: cite this version&#39;s DOI for the exact numbers you used; the concept DOI always resolves to the latest edition. What changed from the 2025 edition (v2025.70, 10.5281/zenodo.20622542 ): all 409 keys are still here and 182 carry a different value. In kg CO2",
+  "doi": "10.5281/zenodo.25864633",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 63,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Analysis code and derived data for: Separating and correcting left–right errors in hip kinematics from monocular gait video by camera reversal and image mirroring",
+  "url": "https://zenodo.org/records/25864365",
+  "published": "2027-01-01",
+  "authors": [
+   "Yang, Zhiyuan",
+   "Zhou, Luxing",
+   "Bu, Can",
+   "Chang, Fuzong",
+   "Wang, Lixin",
+   "Xue, Yijia",
+   "Bao, Chunyu",
+   "Meng, Qinghua"
+  ],
+  "summary": "Analysis code and derived data for the manuscript \"Separating and correcting left&ndash;right errors in hip kinematics from monocular gait video by camera reversal and image mirroring\" (Yang, Zhou, Bu, Chang, Wang, Xue, Bao, Meng). The scripts reproduce all computed tables and all figures of the manuscript and its Supplementary Material from two public datasets: the OpenCap LabValidation dataset (Uhlrich et al. 2023) and the gait dataset of 138 able-bodied adults and 50 stroke survivors (Van Criekinge et al. 2023). Correction to versions 1.0&ndash;1.4: in these versions the left and the right cameras were exchanged. Cameras 3 and 4 of the OpenCap dataset stood on the participant's left and cameras 0 and 1 on the right. In the outputs of these versions \"left camera\" therefore means \"right camera\" and \"near limb\" means \"far limb\", and vice versa, and the camera-side component and its interaction with the labels have the opposite sign. The values of each camera, the label-following component, the camera-independent component and the averages of two cameras are not affected. Since version 1.5, steps 1&ndash;6 are unchanged and still use the old assignment; step 7, which computes the co",
+  "doi": "10.5281/zenodo.25864365",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 76,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "University students' attitudes towards artificial intelligence and acceptance of generative AI: A cross-sectional survey dataset",
+  "url": "https://zenodo.org/records/25864089",
+  "published": "2027-01-01",
+  "authors": [
+   "Sánchez-Reina, J. Roberto",
+   "Lisdero, Pedro",
+   "Mohammadi, Leila"
+  ],
+  "summary": "This dataset contains survey responses from 266 university students from Argentina, Brazil, Spain and the United States, collected in 2024. It examines students&rsquo; general attitudes towards artificial intelligence (AI) and their acceptance of generative artificial intelligence (GenAI) in higher education. The dataset includes quantitative data from two adapted instruments and qualitative responses to an open-ended question exploring the perceived benefits, limitations and risks of GenAI in academic contexts. The data were collected through an exploratory cross-sectional study using convenience sampling.",
+  "doi": "10.5281/zenodo.25864089",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Fused Interleaved Cutting-Planes–Gaussian Refuter over Arbitrary CNF: Zero-Axiom Soundness of the Joint Derivation System",
+  "url": "https://zenodo.org/records/25864195",
+  "published": "2027-01-01",
+  "authors": [
+   "Smith, Maria"
+  ],
+  "summary": "The sole open obligation of this stage of the P-versus-NP research program is a genuine b-free polynomial-time decider for SAT on arbitrary CNF formulas: a procedure that sees only the clause list, no promised assignment, with soundness, completeness, and a polynomial worst-case step bound. The candidate mechanism studied here attacks this obligation by interleaving two classical proof systems — cutting planes (counting rows over literals with a division rule) and Gaussian elimination over the two-element field (polynomials of atoms with sum and product closure) — so that each half strengthens the other through explicit cross-rules. This paper formalizes and machine-verifies the soundness kernel of that fusion in Lean 4.35.0 with an empty axiom list, in the module `SFT.EchoContributions.CpInterleavedCore`. One joint fact type and one eight-rule inductive derivation system are defined over arbitrary clause lists; the fused soundness theorem proves that every fact derivable in the system holds in every Boolean model of the input under the sealed first-match literal semantics, and two corollaries show that either clash form refutes all models. All forty named theorems discharge with z",
+  "doi": "10.5281/zenodo.25864195",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "mathematical-discovery": 3,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "US-Bangladesh Agreement on Reciprocal Trade (2026): Clause-Level Coded Dataset",
+  "url": "https://zenodo.org/records/25864122",
+  "published": "2027-01-01",
+  "authors": [
+   "Mohsin, Simon"
+  ],
+  "summary": "This dataset codes the US-Bangladesh Agreement on Reciprocal Trade, signed on 9 February 2026, at clause level. It contains 150 coded units. Each records who must act, how binding the wording is, whether the clause links to third countries, whether it depends on a US decision, whether it contains a safeguard, and which peace or sustainability field it mainly affects. In the final codes, Bangladesh is the actor in 123 units (116 hard duties, 7 soft duties). The United States is the actor in 14 units (6 hard duties, 3 soft duties, 4 rights, 1 clarification). The remaining units concern both Parties (6) or no actor (7). These counts show how duties are distributed in the text. They do not measure economic weight or legal effect. The workbook (.xlsx) contains: - README: overview and limits - Summary: counts by formula and inter-coder agreement - Clauses: 150 units with final codes, paraphrased content and both coders' original codes - Purchases: six purchase categories compared with press-reported action - Deadlines: 20 dated or time-limited obligations - Timeline: 14 dated events, with sources - Interviews: paraphrased answers from 20 expert participants, without names - Codebook: var",
+  "doi": "10.5281/zenodo.25864122",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

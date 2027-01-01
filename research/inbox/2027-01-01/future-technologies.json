@@ -1,0 +1,578 @@
+[
+ {
+  "source": "arxiv",
+  "reliability": "preprint",
+  "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+  "url": "https://arxiv.org/abs/2612.49216v1",
+  "published": "2026-12-30",
+  "authors": [
+   "Shih-Hsuan Chiu",
+   "Ming-Syan Chen"
+  ],
+  "summary": "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the temporal locality inherent in multi-turn interactions and missing opportunities to reuse LM-head rows across turns. To address this limitation, we formulate the cross-turn LM-head caching problem and introduce SLMCoach, a context-adaptive framework for efficient multi-turn SLM inference. By exploiting contextual continuity across dialogue turns, SLMCoach selectively retains LM-head rows with high reuse potential and incrementally updates a budget-constrained cache, reducing redundant parameter movement across consecutive queries. Empirical evaluations on a multi-turn dialogue benchmark demonstrate that SLMCoach reduces the LM-head footprint by 99.2% and peak GPU memory by 51.5% while maintaining response fidelity relative to full-head inf",
+  "doi": null,
+  "arxiv_id": "2612.49216v1",
+  "query": "abs:\"small language model\" AND abs:\"on-device\"",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "tuta0030/rime-llm-rerank",
+  "url": "https://github.com/tuta0030/rime-llm-rerank",
+  "published": "2026-12-31",
+  "authors": [
+   "tuta0030"
+  ],
+  "summary": "Local LLM rerank filter + personal word-frequency ledger for Rime (Weasel on Windows, Trime on Android), with memory-gentle on-device inference. (★1, lisans: NOASSERTION)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Diffusion, DC Conductivity, and Mobility Edges in the Three-Dimensional Anderson Model",
+  "url": "https://zenodo.org/records/25865918",
+  "published": "2027-01-01",
+  "authors": [
+   "Wen, Jiaxu"
+  ],
+  "summary": "Result. At fixed weak disorder in the three-dimensional Anderson model with independent uniform site energies, we connect the position of the mobility edges with a pointwise law for quantum diffusion. At every energy of the open interior window, the density of states, diffusion coefficient and sharp zero-temperature dc conductivity are continuous, positive and finite and obey the Einstein relation. The two-cut estimate gives an explicit logarithmic rate for the current kernel. Mobility edges. We extend the fixed-window transport analysis to a moving interval that reaches beyond the clean band. Both the boundary of strong dynamical localization and that of the closed absolutely continuous support are confined near |E| = 6 + 0.08424367… λ². For ℓ = 1 + log(1/λ), the inner error is ελ⁴ℓ¹⁹² and the exterior localization bound has correction λ⁴ log(1/λ)/(72π²) + O(λ⁴). This one-sided coefficient belongs to a sufficient condition for localization. At fixed energy just outside the clean band we obtain at least two transitions as disorder increases. An open family of sloping cuts exhibits at least three. We also control the spectral weight of arbitrarily short intervals within the shifted ",
+  "doi": "10.5281/zenodo.25865918",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 108,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "feed",
+  "reliability": "official-doc",
+  "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+  "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+  "published": "2026-12-31",
+  "authors": [
+   "news.mit.edu"
+  ],
+  "summary": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Self-Gravitating Photon Cores and Inner-Extremal Regular Black Holes: An Integrated RET Study of Energy–Geometry Reconstruction, Conserved Kinetic Sources, Optical Confinement and Coupled Axial Response",
+  "url": "https://zenodo.org/records/25866627",
+  "published": "2027-01-01",
+  "authors": [
+   "Buckreus, Patrick Frank"
+  ],
+  "summary": "The distinction between regular geometry, constrained state reconstruction and dynamical stability motivates a continuation of the Raumenergietheorie (RET) research on regular black holes. We extend the published treatment of conserved matter and radial stability to massless kinetic photon populations, optical trapping, angular-momentum response and physically admissible coupling of inner and outer effective sources. A spherical Einstein&ndash;Vlasov photon shell provides a reference core with regular local geometry and separated optical turning branches. Conserved charge&ndash;vacuum matching and exact conditional energy-condition certificates give effective two-horizon and inner-extremal continuations. A global radius bound excludes preservation of specified original exterior parameters under a restricted energy-condition contract; varying the exterior parameters gives a constructive conditional alternative. First-order axial frame dragging is derived from the kinetic distribution, while axial conservation prevents spontaneous generation of net angular momentum in a closed initially unbiased population. The angular normal-stress mismatch of a rotating collar is converted into an ",
+  "doi": "10.5281/zenodo.25866627",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "From Ordered Quantum Measurements to Generalized Hydrodynamics in a Bose Gas and a Spin Chain",
+  "url": "https://zenodo.org/records/25865575",
+  "published": "2027-01-01",
+  "authors": [
+   "Wen, Jiaxu"
+  ],
+  "summary": "Result. In the repulsive Lieb–Liniger Bose gas and the spin-½ XXZ chain, the derivative of a single spatially ordered pair of density readings determines the nonlinear current on the measured spectral rows. The resulting graph transports incident populations across flat portions of the available-state coordinate. Two releases can follow the same weak density trajectory and still have different currents at a prescribed time. At fixed positive field the XXX equilibrium blocks have a length-independent expected joining cost, also on two copies. Method. A compensated rapidity shift in the gas and a physical time increment at a cut in the spin chain implement the same comparison. Differentiating the sharp and smoothed spatial orders under the same density constraints removes a covariance left undetermined by separate averages. Two copies translated to the same center convert entropy saturation and uniqueness into spatial-mean convergence of interval states. Scope. A linear thermal entropy cost and a deterministic entrance suffice for weak gas transport without a common rapidity envelope. For the stated finite-source spin Gibbs preparations the interval result holds on the easy axis and ",
+  "doi": "10.5281/zenodo.25865575",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Research data for SparseMiX: Activation Sparsity and Exponent-Aware Datapath Sharing for Low-Bit VLM Prefill",
+  "url": "https://zenodo.org/records/25864084",
+  "published": "2027-01-01",
+  "authors": [
+   "Wang, Yuedong",
+   "Ding, Li",
+   "Liu, Jun",
+   "Dai, Guohao"
+  ],
+  "summary": "This dataset supports the evaluation of SparseMiX, an accelerator design for low-bit vision&ndash;language model prefill. It contains cycle-level simulation results for 84 model&ndash;request pairs, pre-layout logic and timing estimates, projected logic and SRAM areas, hardware ablations, and task scores for LLaVA-OneVision-7B, Qwen2-VL-7B and MiniCPM-V-2.6. The archive includes 17 CSV tables, a README, SHA-256 checksums and a Python verification script. The image-group statistics support paired bootstrap analysis across 9,489 model&ndash;question pairs from MME, POPE and GQA. The script recomputes the principal summaries from the supplied results. It does not rerun model inference or hardware synthesis. Model weights, raw images, prompts and generated answers are excluded.",
+  "doi": "10.5281/zenodo.25864084",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 5,
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supplementary Data for Deep Learning-Enabled Versatile Shape Perception for Soft Robots via Single-Ended Multimode Fiber",
+  "url": "https://zenodo.org/records/25833055",
+  "published": "2026-12-31",
+  "authors": [
+   "He, Zhaofan",
+   "Wang, lele",
+   "Geng, Haidi",
+   "Lu, Zhengyang",
+   "He, Tiantian",
+   "Zhong, Hongkun",
+   "Zhang, Hailong",
+   "Zhu, Runfeng",
+   "Zhao, Qingxiang",
+   "Meng, Yuan"
+  ],
+  "summary": "Supplementary data for deep learning-enabled versatile shape perception for soft robots using a single-ended multimode fiber (MMF).&nbsp;This repository supplements the original dataset and code ( https://doi.org/10.5281/zenodo.19601658 ).",
+  "doi": "10.5281/zenodo.25833055",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 1752,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MultiThermo-100M: An Open, Large-Scale, Subsystem-Matched Thermodynamic Data Set for Binary, Ternary, and Quaternary Molecular Mixtures",
+  "url": "https://zenodo.org/records/25834230",
+  "published": "2026-12-31",
+  "authors": [
+   "Ye, Jinlin",
+   "Zhang, Wei"
+  ],
+  "summary": "MultiThermo-100M is a large-scale, subsystem-matched thermodynamic dataset designed to facilitate the study of molecular interactions, multicomponent thermodynamics, and machine learning for molecular mixtures. The dataset comprises 107,647,125 thermodynamic state points generated using COSMO-RS calculations for 50 molecular compounds, covering 1,225 binary, 19,600 ternary, and 230,300 quaternary mixtures at five temperatures (278.15, 298.15, 318.15, 338.15, and 358.15 K). A distinguishing feature of MultiThermo-100M is its subsystem-matched composition sampling strategy, which preserves the relative mole ratios of shared components across different mixture orders. This enables systematic investigations of the relationship between lower-order subsystems and higher-order mixtures, as well as the transferability of thermodynamic information across mixture orders. Thermodynamic properties The dataset includes twelve thermodynamic properties, covering activity coefficients, activities, excess chemical potentials, molar Gibbs energies of mixing, and excess molar Gibbs energies, together with their combinatorial and residual contributions. Molecular identities, canonical SMILES, temperat",
+  "doi": "10.5281/zenodo.25834230",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supporting Data and Analytical Codes for Crop-Specific Agricultural Drought and Yield Response Assessment in Saurashtra, India (1991–2023)",
+  "url": "https://zenodo.org/records/25866895",
+  "published": "2027-01-01",
+  "authors": [
+   "Pandya, Parthsarthi"
+  ],
+  "summary": "This repository contains supporting datasets, analytical results, equations and Python codes associated with the manuscript entitled &ldquo;Integrating Rainfall Distribution Anomalies and Remotely Sensed Crop Conditions for Crop-Specific Agricultural Drought and Yield Response Assessment.&rdquo; The dataset comprises 363 district-year observations covering 11 districts of Saurashtra, Gujarat, India, during 1991&ndash;2023. It includes meteorological drought indicators, remotely sensed crop condition indicators, observed crop yields, standardized indicators, standardization statistics, crop-specific Meteorological Composite Indices (MCIs), Composite Drought Indices (CDIs), crop yield anomalies, drought severity classes and descriptive statistics. The repository also provides equations and weighting coefficients for constructing crop-specific MCIs and CDIs, along with Python scripts for MCI calculation and Random Forest-based indicator weighting and CDI development. A README file describing the datasets, variables, analytical codes and execution procedures is included. These materials support the reproducibility and transparency of the district-level analytical framework developed fo",
+  "doi": "10.5281/zenodo.25866895",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PMC-PaIR: Clinically similar medical image pairs from PubMed Central case reports",
+  "url": "https://zenodo.org/records/25866593",
+  "published": "2027-01-01",
+  "authors": [
+   "Shmueli, Guy",
+   "Hope, Tom"
+  ],
+  "summary": "PMC-PaIR contains 85,828 clinically similar medical image pairs comprising 86,623 images and their captions from 55,862 citation-linked PubMed Central case reports. Each pair describes a shared imaging modality, anatomical region and diagnosis. The dataset includes 316,978 image-level label assignments and article-disjoint training, validation and test partitions. Version 2.0.1 clarifies licensing and attribution. The images, captions, pairs, annotations, partitions and credit tables are unchanged from version 2.0.0. The preprint describes the original dataset release . Please cite the specific dataset version used. Usage Download all 19 files together. See README.txt for integrity verification, extraction and usage instructions, and LICENSE.md for licensing details. Licensing and attribution The complete PMC-PaIR collection of images, captions, image pairs and annotations is licensed under the Creative Commons Attribution&ndash;NonCommercial&ndash;ShareAlike 4.0 International licence ( CC BY-NC-SA 4.0 ). Credit each image and caption as specified in attribution.csv. Data sources and acknowledgments PMC-PaIR builds on published and locally regenerated PMC-Patients resources, with r",
+  "doi": "10.5281/zenodo.25866593",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 584,
+   "license": "cc-by-nc-sa-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Snow depth, sea ice thickness and interface positions derived from measurements of SIMBA buoys deployed in the Arctic Ocean, 2012–2026",
+  "url": "https://zenodo.org/records/25866737",
+  "published": "2027-01-01",
+  "authors": [
+   "Salganik, Evgenii"
+  ],
+  "summary": "This dataset contains measurements and derived snow and sea ice properties from 73 Snow and Ice Mass Balance Array (SIMBA) buoys deployed in the Arctic Ocean, with observations spanning 2012&ndash;2026. The original buoy files were downloaded from the Sea Ice Portal. For each buoy, the NetCDF file contains environmental temperature, temperature changes after 30 and 120 seconds of sensor heating, geographic positions, air-snow, snow-ice and ice-water interface positions, and snow and sea ice thickness. The interface positions were selected manually from temperature profiles and time&ndash;depth plots, reviewed, and interpolated to the actual observation times. Snow and ice thickness are stored directly in the NetCDF files. The exported thickness series are not smoothed. Vertical positions are in metres, positive downward, with zero at the initial snow-ice interface. The archive also contains the reviewed manual selections, deployment metadata and MATLAB scripts used to produce the NetCDF files.",
+  "doi": "10.5281/zenodo.25866737",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Supporting data and reproducibility code for \"Reinitiation and dose re-titration after treatment interruption: a regulatory analysis of US FDA-approved novel drugs, 2018–2025\"",
+  "url": "https://zenodo.org/records/25866429",
+  "published": "2027-01-01",
+  "authors": [
+   "Balcı, Hakan",
+   "Baskın, Veysel"
+  ],
+  "summary": "This repository contains the supporting datasets, analytical code, and documentation for the study entitled &ldquo;Reinitiation and dose re-titration after treatment interruption: a regulatory analysis of US FDA-approved novel drugs, 2018&ndash;2025.&rdquo; The study screened 398 novel drug approvals issued by the US Food and Drug Administration (FDA) between 2018 and 2025. Of these, 60 products underwent detailed eligibility assessment, yielding a core cohort of 29 products. The expanded analyses characterize pharmacokinetic and pharmacodynamic properties, supporting FDA review evidence, and changes between initial and latest relevant prescribing information through December 29, 2026. The repository includes: Product-level screening, eligibility, dosing and reinitiation records. Source-linked pharmacokinetic/pharmacodynamic data, FDA review evidence and document inventories. Paired initial and latest prescribing information comparisons. Pre-adjudication assessment codes, agreement analyses and source-linked adjudication records. Sensitivity analyses and numerical data underlying all tables and figures. Python code, documentation, and file integrity checksums supporting reproducibi",
+  "doi": "10.5281/zenodo.25866429",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 16,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reading a Product Basis: Irreversibility and the Gap Between Separable and Two-Way LOCC Distillation",
+  "url": "https://zenodo.org/records/25866255",
+  "published": "2027-01-01",
+  "authors": [
+   "Wen, Jiaxu"
+  ],
+  "summary": "Result. We prove that separable operations (SEP) can recover the full entanglement cost of a bipartite state while two-way LOCC fails to recover even a constant fraction: any complete bipartite orthogonal product basis that cannot be recursively split into locally orthogonal spans has a positive whole-word reading exponent E &gt; 0 (p_n &lt;= 2^(-nE)) and generates a family of states rho_r (r &gt;= 1) with E_C(rho_r) = D_SEP(rho_r) = r ebits per copy and 0 &lt; D_LOCC(rho_r) &lt; log2(1 + 2^(-r)), even though D_SEP &gt; 0 and D_LOCC &gt; 0 remain equivalent at every fixed finite dimension. For the nine-state domino basis, a single rank-36 state of local dimension 8214 yields D_SEP = log2 1369 ebits per copy with a two-way LOCC deficit below 0.209 and above 0.001026 (via Abel&#x27;s one-letter value) or 0.0001507 (elementary). Method. A common Bell-contraction identity links coherent overlap to fixed-register shield statistics without requiring any label report: on the rank-36 state, Sidon-set phase averaging over F_37^2 trades word concentration against reduced purity; on the growing family rho_r, submatrix-incoherent auxiliary bases and local auxiliary purification separate heavy ",
+  "doi": "10.5281/zenodo.25866255",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Hybrid Fault Detection for Coefficient Arithmetic in Post-Quantum ML-KEM on FPGA: MATLAB and Verilog Reproducibility Package",
+  "url": "https://zenodo.org/records/25866009",
+  "published": "2027-01-01",
+  "authors": [
+   "Yılmazoğlu, Yasemin"
+  ],
+  "summary": "This repository provides the research software and experimental materials accompanying the conference paper entitled &ldquo;Hybrid Fault Detection for Coefficient Arithmetic in Post-Quantum ML-KEM on FPGA&rdquo;, accepted for presentation at ICCIDA 2027. The study investigates a hybrid fault detection architecture combining residue checking, arithmetic parity and output range verification for coefficient-level modular arithmetic in ML-KEM. The reproducibility package includes MATLAB simulation scripts, Verilog HDL source files, RTL testbenches, 12,000 reference test vectors, Vivado implementation scripts, FPGA resource utilization reports, timing analysis results and Python verification utilities. The experimental evaluation covers control modulus selection, functional verification, fault detection coverage and comparative FPGA implementation on a Xilinx Artix-7 device. The accompanying README provides instructions for reproducing the experiments and verifying the archived results. Software and hardware environment: - MATLAB - Verilog HDL - Xilinx Vivado 2016.1 - Python 3.9 or later - Xilinx Artix-7 XC7A100T - Digilent Nexys A7-100T These materials are provided to support research ",
+  "doi": "10.5281/zenodo.25866009",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "virtual-chip": 4,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A cross-chain dataset and open framework for interdisciplinary scientific inquiry into token launch platforms",
+  "url": "https://zenodo.org/records/25866323",
+  "published": "2027-01-01",
+  "authors": [
+   "Ou, Shilin",
+   "Wang, Yutian",
+   "Zhang, Luyao",
+   "Yu, Xuewen",
+   "Li, Lingfang",
+   "Cong, Lin William"
+  ],
+  "summary": "Web3AI4IO provides code and interactive figures for studying token registration, trading and issuance across three blockchains. The code reproduces comparisons from a token-age panel, temporal networks and a calendar-event panel. Data reuse terms vary by source.",
+  "doi": "10.5281/zenodo.25866323",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "RCDS (Recursive Causal Differentiable Structure)",
+  "url": "https://zenodo.org/records/25866221",
+  "published": "2027-01-01",
+  "authors": [
+   "Cavell, Christopher D."
+  ],
+  "summary": "An open research software project investigating Recursive Causal Differentiable Structure through mathematical formalization, computational modeling, simulation, and reproducible experimentation. The project represents an exploratory research framework rather than an established or experimentally validated scientific theory. Code is licensed under the MIT License and documentation under CC BY 4.0; see the License section of the README.",
+  "doi": "10.5281/zenodo.25866221",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 46,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "IntelArchive: Intelligence Studies Database dataset",
+  "url": "https://zenodo.org/records/25865089",
+  "published": "2027-01-01",
+  "authors": [
+   "Ozkan, Yusuf A."
+  ],
+  "summary": "This dataset contains metadata of publications within the Intelligence Studies Network database ( https://intelarchive.io/ ). The dataset is updated at least twice a year. The data sources and the collection methodology are available in the following paper:&nbsp; Ozkan, Yusuf A. &lsquo;&ldquo;Intelligence Studies Network&rdquo;: A Human-Curated Database for Indexing Resources with Open-Source Tools&rsquo;. arXiv, 7 August 2024. https://doi.org/10.48550/arXiv.2408.03868 . &nbsp; all_items.csv : metadata records of all publications within the Intelligence Studies Network database&nbsp; all_items_duplicated.csv : metadata records of all publications within the Intelligence Studies Network database duplicated for each collection where the item is assigned to citations.csv : citation records for items within the Intelligence Studies Network database (citation record are not available for all records) institutions_database.csv:&nbsp; institutions (e.g. academic programs, government organisations, research centres) working/studying on intelligence events_database - events_v1.csv AND events_database&nbsp;- events_v2.csv:&nbsp; records of events organised by different institutions covering ",
+  "doi": "10.5281/zenodo.25865089",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 2942,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "HFSS dataset and validation files for the DENFIS-CRG inverse design of a 2.4 GHz 2 × 2 patch array",
+  "url": "https://zenodo.org/records/25862589",
+  "published": "2027-01-01",
+  "authors": [
+   "Tozoğlu, Çağlar",
+   "Kayabasi, Ahmet",
+   "Toprak, Rabia"
+  ],
+  "summary": "HFSS dataset and validation files for the inverse design of a 2.4 GHz 2 &times; 2 microstrip patch array on FR4 with DENFIS-CRG (DENFIS-derived cycle-consistent residual-gated architecture). The record holds the 500 simulated designs of a Latin hypercube with their unit-cube coordinates, the outer folds and inner-loop selection log of the nested cross-validation, an audit script that checks the dataset against relations between its columns, the HFSS exports of the runs reported in the paper (inverse candidates, confirmation and sensitivity runs, four-output model candidates, pattern search and prototype), and ten Touchstone files of the measured S11 of the fabricated prototype. The README describes every file, the simulation settings, the reading rules and the four known defects of the dataset. All files are in denfis_crg_hfss_dataset_v1.0.zip; README.md is also provided separately.",
+  "doi": "10.5281/zenodo.25862589",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for \"From molecules to mixtures: distilling solvation information to predict plant cuticle partitioning\"",
+  "url": "https://zenodo.org/records/25863909",
+  "published": "2027-01-01",
+  "authors": [
+   "Aakash, Ahmad",
+   "Sharafat, Mohammad Yaqoob",
+   "Abbas, Muhammad Umer",
+   "Ajmal, Maryam",
+   "Nabi, Deedar"
+  ],
+  "summary": "Study overview Plant cuticles can retain contaminants from air and water. Direct measurements of cuticle partitioning are scarce, and many constituents of complex mixtures remain unidentified. This study examines how the exposure medium affects which molecular properties and chromatographic measurements help predict partitioning. The models can help analysts prioritize mixture constituents for identification under different exposure conditions. Data and computational methods The dataset contains 151 cuticle&ndash;water and 94 cuticle&ndash;air reference values. The air dataset includes 50 direct measurements in dewaxed tomato fruit cuticles at 25 &deg;C. When we fitted and tested models using only these 50 measurements, adding air&ndash;water partitioning to an octanol&ndash;water model reduced the leave-one-out root-mean-square error (RMSE) from 0.64 to 0.23 log units. We used knowledge distillation to extend the calibration of comprehensive two-dimensional gas chromatography (GC&times;GC) models to 79 nonpolar compounds. We supplemented literature values with predictions from Abraham solvation models and tested model transfer using measured retention times from four additional ch",
+  "doi": "10.5281/zenodo.25863909",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Numerical data for Orientational Ornstein–Zernike theory for hard-ellipsoid crystals: Percus–Yevick- and hypernetted-chain-type closures",
+  "url": "https://zenodo.org/records/25865489",
+  "published": "2027-01-01",
+  "authors": [
+   "MATSUGAMI, Masaru"
+  ],
+  "summary": "This dataset contains the numerical results supporting a study of orientational correlations in hard-ellipsoid crystals on a rigid lattice using the orientational Ornstein&ndash;Zernike equation with Percus&ndash;Yevick- and hypernetted-chain-type closures. The dataset includes angular profiles of the total, direct, and indirect correlation functions obtained from Monte Carlo simulations and numerical solutions of the two closures, harmonic-expansion coefficients of the retained correlation functions, spatial decompositions of indirect correlations, statistical uncertainties, and numerical convergence results. Numerical data underlying all figures and tables in the manuscript and its supplementary material are provided in CSV and NPZ formats, together with documentation describing the data organization, notation, and reconstruction procedures. The computational codes used in this study are available from the corresponding author upon reasonable request.",
+  "doi": "10.5281/zenodo.25865489",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Strong Weihrauch Degrees of Mixed Rank-One Projection Means: Two Exact Endpoint Formulas and Constructive Adjacent Answers",
+  "url": "https://zenodo.org/records/25865601",
+  "published": "2027-01-01",
+  "authors": [
+   "Higuchi, Joaquim Reizi"
+  ],
+  "summary": "抄録 We study a fixed finite family of weighted orthogonal projections, including a positive mass at the identity, with two other kinds of gates: rank-one projections and complements of rank-one projections. We give exact rational formulas for the largest possible smallest eigenvalue of their mean; the sign of the difference between the two total proper weights selects one of two formulas. A trace-compression argument and constructive Schur--Horn majorization give sharpness. A two-coordinate construction realizes the lower part of the spectral interval using square roots of rational numbers. A uniform imaginary perturbation, acting differently on the two groups, yields a finite-name reduction of the adjacent-answer problem at every dyadic threshold strictly above the fixed floor. This identifies the strong Weihrauch degree of the least dyadic spectral-gap exponent for the stipulated rank profile. The claim is a represented-space result, not a bound on arbitrary physical gate costs or a classification of general higher-rank means. 検証範囲(Lean で形式検証した範囲と未検証部分) Pinned Lean 4.36.0 and Mathlib, complete 246-module IQTG source closure. 225 earlier verified dependency sources are byte-identic",
+  "doi": "10.5281/zenodo.25865601",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "MAICO: quantificação dedutiva do desequilíbrio econômico-financeiro em contratos de obras",
+  "url": "https://zenodo.org/records/25865319",
+  "published": "2027-01-01",
+  "authors": [
+   "Campos, Antoniel"
+  ],
+  "summary": "Resumo A quantifica&ccedil;&atilde;o do desequil&iacute;brio econ&ocirc;mico-financeiro em contratos de obras apresenta dificuldades quando os impactos se manifestam de forma sist&ecirc;mica, difusa e acumulada, resistindo &agrave; individualiza&ccedil;&atilde;o por atividades ou eventos. Este artigo desenvolve e demonstra o M&eacute;todo de Avalia&ccedil;&atilde;o de Impacto em Contrato de Obras (MAICO), fundamentado em uma arquitetura dedutiva que adota o contrato como unidade prim&aacute;ria de an&aacute;lise. A pesquisa &eacute; metodol&oacute;gica, aplicada, quantitativa e proposicional, acompanhada de estudo de caso demonstrativo. O m&eacute;todo utiliza curvas f&iacute;sico-financeiras a pre&ccedil;os iniciais, prazo agregado, estima&ccedil;&atilde;o estat&iacute;stica da produtividade natural da contratada e valora&ccedil;&atilde;o horizontal dos impactos peri&oacute;dicos, considerando a mobiliza&ccedil;&atilde;o e a capacidade produtiva dos recursos. A exequibilidade da linha de base &eacute; examinada por testes externos de compress&atilde;o temporal e concentra&ccedil;&atilde;o geom&eacute;trica. No caso estudado, a linha de base foi preservada e a produtividade natural",
+  "doi": "10.5281/zenodo.25865319",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Patient-Aware Evaluation of Hybrid Swin-Unet for Brain Tumor MRI Classification: code, notebook, figures and result tables",
+  "url": "https://zenodo.org/records/25863936",
+  "published": "2027-01-01",
+  "authors": [
+   "Chishti, M Asif",
+   "Iqbal, Mehwish",
+   "Javed, Abqa",
+   "Shoaib, Muhammad",
+   "Ali, Sikandar",
+   "Kamal, Shahid",
+   "Jan, Salman"
+  ],
+  "summary": "This archive contains the code, final notebook, figures, supplementary figures and result tables for the paper \"Patient-Aware Evaluation of Hybrid Swin-Unet for Brain Tumor MRI Classification\" (submitted to IEEE Access). The study evaluates a hybrid Swin-Unet (Swin Transformer encoder with a small convolutional decoder) and three baselines (Swin-T, ResNet-50, plain CNN) on a merged public four-class brain tumor MRI collection. Exact copies, label conflicts and cross-class near-duplicates were removed (10,456 to 8,093 images). 4,184 images were linked to 233 patients of the Figshare set by image matching, and whole groups were assigned to train (5,698), validation (1,214) and test (1,181). Results are reported for three seeds with group-aware bootstrap intervals, temperature scaling, selective prediction (abstention) and patient-level voting. Contents: scripts for the split, training (initial and final recipe), analysis, Grad-CAM with a deletion check, test-set duplicate check and Figshare patient audit; the final notebook; main Figures 1 to 5; supplementary Figures S1 and S2 (Grad-CAM illustrations only, no localization claim); result tables (CSV); README, license and citation file",
+  "doi": "10.5281/zenodo.25863936",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Electrochemical, Glial, and Fluid Neural Networks: A Multi-Scale Computational Synthesis of Brain Signalling, Cerebrospinal Dynamics, Astrocytic Coupling, and Microglial Pruning",
+  "url": "https://zenodo.org/records/25865284",
+  "published": "2027-01-01",
+  "authors": [
+   "Mamun, Syed Muntasir"
+  ],
+  "summary": "Biological neural networks are routinely abstracted in computer science as weighted graphs of thresholded electrical units, yet the living human nervous system operates as a tightly coupled electrochemical, metabolic, glial, and fluid-dynamical organ. Action potentials propagate electrically along myelinated axons on millisecond timescales, whereas inter-neuronal communication across chemical synapses relies on calcium-triggered vesicle exocytosis, receptor gating, second-messenger cascades, and enzymatic biochemical transformations rather than elemental transmutation. Surrounding this fast signalling fabric lies an active physiological infrastructure: cerebrospinal fluid (CSF) and the aquaporin-4 (AQP4)-dependent glymphatic pathway condition the extracellular milieu and clear neurotoxic metabolites during sleep; perisynaptic astrocytic leaflets form tripartite synapses that buffer extracellular potassium, recycle glutamate, shuttle glycolytic lactate to active neurons, and release gliotransmitters; and resident microglia sculpt synaptic topology across development, adult learning, and forgetting through complement-mediated and phosphatidylserine-dependent pruning. This 46-page KSC",
+  "doi": "10.5281/zenodo.25865284",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

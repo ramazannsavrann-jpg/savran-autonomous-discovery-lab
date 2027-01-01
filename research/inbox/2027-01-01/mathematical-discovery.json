@@ -1,0 +1,366 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A color-functional comparison criterion for terminal-anchored monadic presentations",
+  "url": "https://zenodo.org/records/25867034",
+  "published": "2027-01-01",
+  "authors": [
+   "Higuchi, Joaquim Reizi"
+  ],
+  "summary": "抄録 We give an explicit sufficient condition for the word problem of a monoid presented by a single monadic relation a=v_1 a … v_k a, where the v_i are words over a finite alphabet disjoint from a and v_1 is nonempty. Decompose each run before a into a maximal number of terminal copies of v_1 and a residual word, its color. If among v_2,…,v_k equal colors always have equal exponents, a deterministic head comparison terminates on all original inputs and decides the least contextual congruence. The proof uses an exact block translation, bounded left cancellation, and a decreasing count of original blocks. Four companion Lean 4.36.0 modules formalize the decision theorem including original-word semantics. This is a restricted sufficient criterion, not a resolution of the general one-relation monoid word problem. 検証範囲(Lean で形式検証した範囲と未検証部分) Four exact ordinary Lean 4.36.0 Werror module builds: Atlas240AnchorCore, Atlas240ColorRuns, Atlas240ColorBlocks, Atlas240ColorCompare. Mathlib pinned fc4f59e577feb1a4956671bc04ac18aaaf8cd842. Fourteen printed theorem roots use only standard Lean axioms where needed, no admitted lemma or custom axiom. Main root Atlas240ColorCompare.decideRaw_correct p",
+  "doi": "10.5281/zenodo.25867034",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 5
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A sample-size threshold proportional to dimension for Gaussian ridge regression, uniform over all models",
+  "url": "https://zenodo.org/records/25866335",
+  "published": "2027-01-01",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "Unrefereed research paper with a written proof. Ridge regression fits a linear model while penalising large coefficients. Nakkiran, Venkat, Kakade and Ma conjectured that, with Gaussian features and the best penalty at each sample size, one more observation never makes the expected risk worse. Dusini and Patil (arXiv:2612.24121) proved this for all large samples, with a threshold that depends on the model and grows without limit as the signal weakens. Result. With d features and n &ge; 20,000 d observations, one more observation strictly lowers the expected risk at any fixed penalty per observation, for every positive definite covariance, signal and noise level; hence the best achievable risk falls as well. One threshold, proportional to d, serves all models. For a fixed penalty no threshold below d is possible. Limits. The conjecture remains open for d &ge; 2 and n &lt; 20,000 d, which includes the double-descent region. The constant is crude, and for strong signals the earlier threshold is smaller. That some threshold depending only on d exists follows from a compactness argument; the contribution is the linear dependence and the explicit constant. Contents. The paper (LaTeX and ",
+  "doi": "10.5281/zenodo.25866335",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-zero"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Fused Interleaved Cutting-Planes–Gaussian Refuter over Arbitrary CNF: Zero-Axiom Soundness of the Joint Derivation System",
+  "url": "https://zenodo.org/records/25864195",
+  "published": "2027-01-01",
+  "authors": [
+   "Smith, Maria"
+  ],
+  "summary": "The sole open obligation of this stage of the P-versus-NP research program is a genuine b-free polynomial-time decider for SAT on arbitrary CNF formulas: a procedure that sees only the clause list, no promised assignment, with soundness, completeness, and a polynomial worst-case step bound. The candidate mechanism studied here attacks this obligation by interleaving two classical proof systems — cutting planes (counting rows over literals with a division rule) and Gaussian elimination over the two-element field (polynomials of atoms with sum and product closure) — so that each half strengthens the other through explicit cross-rules. This paper formalizes and machine-verifies the soundness kernel of that fusion in Lean 4.35.0 with an empty axiom list, in the module `SFT.EchoContributions.CpInterleavedCore`. One joint fact type and one eight-rule inductive derivation system are defined over arbitrary clause lists; the fused soundness theorem proves that every fact derivable in the system holds in every Boolean model of the input under the sealed first-match literal semantics, and two corollaries show that either clash form refutes all models. All forty named theorems discharge with z",
+  "doi": "10.5281/zenodo.25864195",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "mathematical-discovery": 3,
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Mecanisme de europenizare a politicii regionale în Republica Moldova: condiționalitate, capacitate instituțională și guvernanță multinivel",
+  "url": "https://zenodo.org/records/25865814",
+  "published": "2026-12-01",
+  "authors": [
+   "Cornea, Sergiu"
+  ],
+  "summary": "This study examines the mechanisms through which Europeanisation may reshape regional policy in the Republic of Moldova during its preparation for accession to the European Union. It addresses the relationship between European conditionality, institutional capacity and multilevel governance, asking under what circumstances accession-related commitments can be translated into effective territorial cooperation and sustainable public action. The central argument is that legislative approximation and the establishment of formal administrative structures do not necessarily produce effective implementation. Outcomes depend instead on institutional congruence, understood as the verifiable correspondence between assigned functions, legal competences, available resources, the territorial scale of intervention and accountability arrangements. The research develops a qualitative, document-based analysis informed by Europeanisation theory, the external incentives model, institutionalism and multilevel governance. It examines Moldovan legislation and strategic documents, European Commission assessments for 2023&ndash;2025, the national accession programme, European regulatory instruments and st",
+  "doi": "10.5281/zenodo.25865814",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Three exact reference-dimension scores for a finite qutrit channel",
+  "url": "https://zenodo.org/records/25865823",
+  "published": "2027-01-01",
+  "authors": [
+   "Pu, Shi"
+  ],
+  "summary": "Project technical note, version 1.0. For a specified seven-Kraus qutrit channel versus identity, the greatest signed single-outcome detector contrasts for reference dimensions 1, 2 and 3 are respectively 7/9, 17/18 and 1. The proof covers finite normalized input ensembles and one common arbitrary finite contraction detector, with explicit attaining witnesses. It also proves the same result for a 21-setting averaged qutrit Fourier matrix realization with a maximally mixed spectator qubit bath and discarded setting labels. The companion Lean 4.36.0 source passed 15/15 fresh compilation units and independent audit of 148 declarations, including 89 theorems, using the three standard axioms only. Conventional spectral-effect and Helstrom interpretations are mathematical context, not a compiled general trace-norm API. Prior work on Weyl-channel discrimination and other exact reference hierarchies is cited; this is an explicit benchmark, not a priority, general novelty, laboratory performance or human peer-review claim. Pu, Shi provided technical integration direction and is project maintainer/editor. AI participated in proposition construction, mathematical proofs and derivations, Lean 4",
+  "doi": "10.5281/zenodo.25865823",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "mathematical-discovery": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Strong Weihrauch Degrees of Mixed Rank-One Projection Means: Two Exact Endpoint Formulas and Constructive Adjacent Answers",
+  "url": "https://zenodo.org/records/25865601",
+  "published": "2027-01-01",
+  "authors": [
+   "Higuchi, Joaquim Reizi"
+  ],
+  "summary": "抄録 We study a fixed finite family of weighted orthogonal projections, including a positive mass at the identity, with two other kinds of gates: rank-one projections and complements of rank-one projections. We give exact rational formulas for the largest possible smallest eigenvalue of their mean; the sign of the difference between the two total proper weights selects one of two formulas. A trace-compression argument and constructive Schur--Horn majorization give sharpness. A two-coordinate construction realizes the lower part of the spectral interval using square roots of rational numbers. A uniform imaginary perturbation, acting differently on the two groups, yields a finite-name reduction of the adjacent-answer problem at every dyadic threshold strictly above the fixed floor. This identifies the strong Weihrauch degree of the least dyadic spectral-gap exponent for the stipulated rank profile. The claim is a represented-space result, not a bound on arbitrary physical gate costs or a classification of general higher-rank means. 検証範囲(Lean で形式検証した範囲と未検証部分) Pinned Lean 4.36.0 and Mathlib, complete 246-module IQTG source closure. 225 earlier verified dependency sources are byte-identic",
+  "doi": "10.5281/zenodo.25865601",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The top three coefficients in Sokal's Domb conjecture",
+  "url": "https://zenodo.org/records/25866917",
+  "published": "2027-01-01",
+  "authors": [
+   "Davis, Joshua W"
+  ],
+  "summary": "Preprint, version 1. Not yet independently refereed. The check programs and their logs are in the companion code record, linked under related works. &nbsp; &nbsp; STATEMENT &nbsp; Alan Sokal conjectured that every determinant built from the Domb polynomials, and every one built from the little Domb polynomials, has no negative coefficient once it is expanded around x = 1. This paper proves that the top three coefficients are positive, for every choice of rows and columns in both families. The conjectures themselves stay open. &nbsp; &nbsp; MOTIVATION &nbsp; The two conjectures are problems P1.4 and P1.5 on the list of positivity problems kept by Bishal Deb, where both are marked open. A determinant mixes terms of both signs, so nothing in its definition says that the result must be positive. The top end is the place where exact answers can be had for every size at once. &nbsp; &nbsp; METHOD &nbsp; Exact algebra, no calculus. Everything at the top end is built from the central binomials 1, 2, 6, 20, 70, and from one rule: n c(n) = (4n &minus; 2) c(n &minus; 1). That rule turns the question into one about a small matrix with almost nothing in it. Every step is written out. &nbsp; &nb",
+  "doi": "10.5281/zenodo.25866917",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "PathInv: A formal framework for path-sensitive loop invariant inference via colored petri net analysis",
+  "url": "https://doi.org/10.1016/j.jss.2026.113234",
+  "published": "2027-05",
+  "authors": [
+   "Abeer S. Hadad",
+   "Jiangbin Zheng",
+   "Adeeb A. Ahmed"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.jss.2026.113234",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "kingjones777/Ornith-1.5-9B-ROCmFP4-STRIX-LEAN-GGUF",
+  "url": "https://huggingface.co/kingjones777/Ornith-1.5-9B-ROCmFP4-STRIX-LEAN-GGUF",
+  "published": "2026-08-20",
+  "authors": [
+   "kingjones777"
+  ],
+  "summary": "model · image-text-to-text · indirme 3361 · beğeni 0 · lisans mit",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 3361,
+   "likes": 0,
+   "pipeline_tag": "image-text-to-text",
+   "license": "mit"
+  }
+ },
+ {
+  "source": "huggingface",
+  "reliability": "model-hub",
+  "title": "kingjones777/Qwen3.8-Flash-Next-ROCmFP4-STRIX_LEAN-GGUF",
+  "url": "https://huggingface.co/kingjones777/Qwen3.8-Flash-Next-ROCmFP4-STRIX_LEAN-GGUF",
+  "published": "2026-08-26",
+  "authors": [
+   "kingjones777"
+  ],
+  "summary": "model · text-generation · indirme 5551 · beğeni 15 · lisans other",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "model:lean",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "kind": "model",
+   "downloads": 5551,
+   "likes": 15,
+   "pipeline_tag": "text-generation",
+   "license": "other"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Math Brain: Shared, Auditable Memory for Multi-Agent Mathematical Research",
+  "url": "https://doi.org/10.5281/zenodo.24150837",
+  "published": "2026-11-12",
+  "authors": [
+   "Yitzchak Shmalo"
+  ],
+  "summary": "Language-model agents now do a good deal of research mathematics, but what one session establishes is lost to the next: a counterexample found at noon is unknown to the agent that takes up the same problem at one o'clock, and corrected statements and failed routes vanish with the session that found them. We describe Math Brain, a shared memory built to keep them. It is a store of mathematical cards (definitions, theorems with their exact hypotheses, sources, and the agents' own proofs, counterexamples, computations and corrected statements) joined by typed links; on 22 October 2026 it held 13,306 cards and 19,362 links, 231 of them retracted and kept in the record. Agents reach it through a hook that serves a few cards on each prompt and stays silent on weak matches, a recall tool that prints whole cards with their identifiers and links, link strengths that grow with joint use, and a write-back gate that lands a packet of new cards only when a held-out recall test shows that it costs no answer. We give the structure and the ranking in full and prove the invariants on which safe sharing rests: append-only revision, order-independent bundle digests, acyclic supersession and dependenc",
+  "doi": "10.5281/zenodo.24150837",
+  "arxiv_id": null,
+  "query": "machine learning mathematical conjecture",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 382,
+   "type": "preprint",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "oa_url": "https://zenodo.org/records/24156239/files/math-brain-shared-auditable-memory.pdf",
+   "openalex_id": "https://openalex.org/W7225911150"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Europenizarea politicilor de dezvoltare regională: traiectorii instituționale comparative în Letonia și Republica Moldova",
+  "url": "https://zenodo.org/records/25865220",
+  "published": "2026-12-01",
+  "authors": [
+   "Mandaji, Elena"
+  ],
+  "summary": "This chapter presents a comparative analysis of the evolution of regional development policies in Latvia and the Republic of Moldova, examining how two states with a shared post-Soviet institutional legacy developed different approaches to territorial governance, administrative reform and European integration. The research seeks to identify the political, legislative and institutional factors that shaped these trajectories and to assess the relevance of the Latvian experience for the development of regional policy in the Republic of Moldova. Particular attention is paid to the relationship between the continuity of reforms, institutional capacity, multilevel governance and access to European policy instruments. The analytical framework draws on institutional approaches to regional development, theories of multilevel governance and the place-based perspective on territorial policy. Regional development is understood not simply as a mechanism for redistributing financial resources, but as a political and institutional process involving the coordination of public authorities, the organization of territorial competences and the adaptation of policy interventions to regional characteris",
+  "doi": "10.5281/zenodo.25865220",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Social Media Usage, Textese Habits and Undergraduates' Written English Accuracy in Public Universities in Ekiti State, Nigeria",
+  "url": "https://zenodo.org/records/25848207",
+  "published": "2026-12-30",
+  "authors": [
+   "OJO Richard Olumide"
+  ],
+  "summary": "Abstract The pervasive use of social media among Nigerian youths has raised concerns about its effect on the quality of written English, which remains the medium of instruction and assessment in Nigerian universities. This study examined social media usage and textese habits as correlates of undergraduates' written English accuracy in public universities in Ekiti State, Nigeria. The study adopted the descriptive survey design of the correlational type. The population comprised all undergraduates in the three public universities in Ekiti State. A sample of 450 undergraduates was selected through the multistage sampling procedure, out of which 432 (96.0%) provided complete data. Two instruments were used: a Social Media Usage and Textese Questionnaire (SMUTQ) and a Written English Accuracy Test (WEAT). The reliability coefficients of the questionnaire sub-scales were 0.85 and 0.86, while the inter-rater reliability of the WEAT was 0.88. Data were analysed using frequency counts, percentages, mean, standard deviation, Pearson Product Moment Correlation and multiple regression at 0.05 level of significance. Findings revealed that social media usage among undergraduates was high (74.5%)",
+  "doi": "10.5281/zenodo.25848207",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Z13 Cipher Pattern Research",
+  "url": "https://zenodo.org/records/25866435",
+  "published": "2027-01-01",
+  "authors": [
+   "Go, Namhyeon"
+  ],
+  "summary": "z13_cipher_decrypt 1.1.8 released This release continues the documentation and refinement of the exploratory Z13 cipher research. It preserves the existing candidate results and analysis methodology while further clarifying the relationship between the initial structural investigation and subsequent statistical and documentary research. Candidate Results Two different grouping experiments produced closely related 13-character candidate strings (excluding the space). The four-symbol merge experiment produced GENEVEVE VINGE , while the 3+2 grouping experiment produced GENEVIVE VINGE . Both results have the same 8+5 character structure. More importantly, their first-name portions are highly similar: they share seven of eight characters in the same positions, differing only at zero-based position 5 ( E versus I ). The similarity is notable because the two strings emerged from different grouping configurations rather than from the same normalization hypothesis. This suggests that alternative structural assumptions applied to the ciphertext can lead to closely related candidate patterns. Another candidate, EILEENE NEWLEN , had already appeared in the initial pattern-matching results but ",
+  "doi": "10.5281/zenodo.25866435",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Résolution et certification d'un problème d'optimisation de découpe par le moteur A.R.D. V19",
+  "url": "https://zenodo.org/records/25866013",
+  "published": "2027-01-01",
+  "authors": [
+   "Jarrand-Martin, Virginie"
+  ],
+  "summary": "Cette publication pr&eacute;sente une exp&eacute;rimentation du moteur d&eacute;monstratif A.R.D. V19 appliqu&eacute; &agrave; un probl&egrave;me d'optimisation issu d'une situation concr&egrave;te de menuiserie. L'objectif consiste &agrave; d&eacute;terminer le nombre minimal de planches n&eacute;cessaires pour produire un ensemble de morceaux de longueurs impos&eacute;es. L'article expose la solution obtenue, la d&eacute;monstration math&eacute;matique de son optimalit&eacute; ainsi que l'unicit&eacute; de la r&eacute;partition optimale des morceaux. Cette &eacute;tude illustre la distinction entre la recherche d'une solution r&eacute;alisable et la certification de son optimalit&eacute;. Les r&eacute;sultats math&eacute;matiques pr&eacute;sent&eacute;s sont v&eacute;rifiables ind&eacute;pendamment du moteur. L'architecture interne, le code source et les m&eacute;canismes de fonctionnement d'A.R.D. V19 ne sont pas divulgu&eacute;s. Cette exp&eacute;rimentation s'inscrit dans le programme de recherche consacr&eacute; aux architectures relationnelles dynamiques.",
+  "doi": "10.5281/zenodo.25866013",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Characterization of kerogen molecular structures and hydrocarbon generation kinetics for immature shales in the Triassic Chang 73 sub-member, Ordos basin",
+  "url": "https://doi.org/10.1016/j.uncres.2026.100616",
+  "published": "2027-11",
+  "authors": [
+   "Yuyin Xue",
+   "Congsheng Bian",
+   "Tong Qu",
+   "Deyong Shao",
+   "Yongxin Li",
+   "Ligang Geng",
+   "Weiyong Dan",
+   "Yalong Zhou",
+   "Jianqiang Wang",
+   "Genshun Yao"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.uncres.2026.100616",
+  "arxiv_id": null,
+  "query": "automated conjecture generation",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {}
+ }
+]
