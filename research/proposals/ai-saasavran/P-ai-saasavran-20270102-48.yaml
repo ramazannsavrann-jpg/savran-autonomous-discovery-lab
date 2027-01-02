@@ -1,0 +1,40 @@
+id: P-ai-saasavran-20270102-48
+project: ai-saasavran
+status: proposed
+evidence_class: E
+created: '2027-01-02'
+source:
+  title: 'Cross-Session Narrative Memory vs. RAG, MemGPT and GraphRAG: A Reproducible Synthetic Benchmark, a Parallel
+    AI-Assistant Run and a Reconciliation'
+  url: https://zenodo.org/records/25895878
+  reliability: open-dataset
+  published: '2027-01-02'
+  cited_by_count: 0
+claim:
+  text: per system) finds that CSNM scores 94.0 &plusmn; 1.5% exact match, against 49.0 &plusmn; 2.1% for Vanil
+  value: 1.5
+  unit: '%'
+  metric: quality
+opportunity_score: 5.0
+score_parts:
+  relevance: 1
+  claims: 2
+  complexity: 0
+  novelty: 0
+  reproducible: 2
+  impact: 0.0
+question: Kaynaktaki iddia (1.5 % (quality)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine
+  uyarlanabilir mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 1.5 % (quality) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile
+  ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: python -m lab hypothesis new ai-saasavran "Cross-Session Narrative Memory vs. RAG, MemGPT and GraphRAG:"
+  --source https://zenodo.org/records/25895878

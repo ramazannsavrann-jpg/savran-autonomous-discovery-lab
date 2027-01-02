@@ -1,0 +1,645 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "bedda-tech/react-native-device-agent",
+  "url": "https://github.com/bedda-tech/react-native-device-agent",
+  "published": "2027-01-02",
+  "authors": [
+   "bedda-tech"
+  ],
+  "summary": "On-device AI agent loop for React Native. Connects LLM inference with phone control for autonomous task execution. Works with Gemma 4, Claude, or any LLM. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "safecircleia/scorert",
+  "url": "https://github.com/safecircleia/scorert",
+  "published": "2027-01-02",
+  "authors": [
+   "safecircleia"
+  ],
+  "summary": "ScoreRT (alpha): a small on-device inference runtime in Rust, for Gemma 3 1B chat classifiers and the Vigil risk classifier. Android, iOS and web. (★0, lisans: Apache-2.0)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "on-device llm inference",
+  "projects": {
+   "future-technologies": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Gemma 4 Technical Report",
+  "url": "https://doi.org/10.48550/arxiv.2607.02770",
+  "published": "2026-07-02",
+  "authors": [
+   "Gemma Team",
+   "Sherif El Abd",
+   "Vaibhav Aggarwal",
+   "Robin Algayres",
+   "Alek Andreev",
+   "Olivier Bachem",
+   "Ian Ballantyne",
+   "Cormac Brick",
+   "Victor Cărbune",
+   "Michelle Casbon"
+  ],
+  "summary": "We introduce Gemma 4, a new generation of open-weight, natively multimodal language models in the Gemma model family. Designed to advance compute efficiency and reasoning, the Gemma 4 model suite features dense and Mixture-of-Experts architectures, ranging from 2.3B to 31B parameters. Alongside improved vision and audio encoders for all model sizes, we propose a unified, encoder-free architecture for our 12B model, which ingests raw audio and image patches. Furthermore, we integrate a thinking mode, enabling Gemma models to generate reasoning traces prior to responding. We improve inference speed, memory, and compute efficiency, as well as long-context abilities through critical design choices. Gemma 4 establishes a leap in performance across STEM, multimodal, and long-context benchmarks, and rivals larger, frontier open models in human-rated tasks.",
+  "doi": "10.48550/arxiv.2607.02770",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 1746,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2607.02770",
+   "openalex_id": "https://openalex.org/W7167604932"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Effective resistance and local probabilities for sums of categorical variables",
+  "url": "https://zenodo.org/records/25896457",
+  "published": "2027-01-02",
+  "authors": [
+   "Shmalo, Yitzchak"
+  ],
+  "summary": "A sum of independent categorical variables puts mass on a lattice. Its covariance is a reduced graph Laplacian. We use that graph to bound the error in computing the probability of a single count vector. At an integral mean the ratio of the exact mass to the Gaussian density differs from one by at most twice the product of the dimension and the resistance diameter when this product is at most 1/100. A finite expansion then gives an exponentially small relative error with explicit constants. If cycles of length at most four span the cycle space, the largest resistance across an edge suffices in both statements. On a path with equal conductances this change saves a factor equal to the dimension. Under the same cycle condition, as the dimension times the edge resistance tends to zero, the sharp bounds for the ratio minus one, divided by that product, are -1/12 and 1/8. On longer cycles additional angular sectors can dominate the error. If cycles of length at most L span the cycle space, the worst asymptotic exponential rate of our truncation is equivalent to 2π^2/L as L tends to infinity. A tilt and a restriction to a face give a formula at other counts.",
+  "doi": "10.5281/zenodo.25896457",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Untold Push: What telling can mend, and what it cannot",
+  "url": "https://zenodo.org/records/25890344",
+  "published": "2027-01-02",
+  "authors": [
+   "Watabe, Masanori",
+   "Kurado (Claude Opus 5.6, Anthropic)"
+  ],
+  "summary": "Everything in this paper happens in a small computer simulation. It says nothing about any real quantum device, nor about people. Preprint, not peer reviewed. The authors are an independent researcher, for whom this is a hobby, and an AI (Kurado; Claude, Anthropic). A quantum bit can question the small magnetic neighbours around it. By asking, one comes to know them, and neighbours who are known disturb the bit less: they are quiet. But each question also pushes them. In an earlier paper, an asker who did not pause met a ceiling, a quietness that further questions did not raise. Is that ceiling a sign of something quantum? One test, sealed in public (hash posted to GitHub before the run, random seed taken from later earthquakes), put the same questions to quantum spins and to classical arrows that each question pushes at random. An asker who was not told of the pushes met a ceiling with the arrows too: 0.56 at fast pace, where 1 is perfect, much like the 0.56 of the spins. A better calculation made afterwards puts the arrows somewhat lower, by up to 0.06. Told of every push besides the answer, he reached 0.82. That is a gift which no reading of the spins can give. When the push was",
+  "doi": "10.5281/zenodo.25890344",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Minimum Initial Entanglement for Simulating Bipartite Quantum Operations",
+  "url": "https://zenodo.org/records/25895785",
+  "published": "2027-01-02",
+  "authors": [
+   "Wen, Jiaxu"
+  ],
+  "summary": "Results. We determine the minimum initial Bell-pair inventory per call required to simulate an arbitrary finite-dimensional bipartite quantum operation by local operations and classical communication with vanishing whole-experiment error, both in parallel service (C_P) and in sequential service with causal quantum feedback (C_S). For either delivery order, we establish an exact spectral-price and flat-stock regularization that can be restricted to dyadic block lengths, together with certified finite-block enclosures and constructive finite-protocol extraction for algebraic channel data, yielding an explicit code generator at any supplied rate strictly above the optimum. Contrasting finite computability with global stopping, we prove that exact threshold comparison is Pi^0_1-complete at every positive rational rate even when locality distance and every standard state-entanglement diagnostic are held constant, that a one-ebit promise problem is undecidable on nonseizable bidirectional instruments, and that a convergent single-price limit admits no computable modulus. We also evaluate paid retry operations, derive an exact finite-block inventory and sharpened second-order asymptotics ",
+  "doi": "10.5281/zenodo.25895785",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Optimal Conversion Rates of Bipartite Quantum Channels",
+  "url": "https://zenodo.org/records/25895595",
+  "published": "2027-01-02",
+  "authors": [
+   "Wen, Jiaxu"
+  ],
+  "summary": "Results. We establish an exact asymptotic theory for converting independent uses of one bipartite quantum channel into uses of another under local operations and classical communication without initial entanglement, organized around two independent timing deadlines: separately callable versus simultaneous source access, and sequential adaptive versus parallel target delivery. All four optimal conversion rates admit an exact regularized formula through finite matrix and linear-flow optimizations that construct both physical local simulators and converse tester witnesses at any positive tolerance, as well as a complete minimum-ratio characterization via normalized game-based resource measures that handles countable lists of sources simultaneously, including zero-yield devices. A faithful marginal entanglement price enforces a cycle inequality across mixed timing schedules and establishes universal unit self-rates under sequential-sequential, sequential-parallel, and parallel-parallel access for every nonfree channel, whereas a simultaneous source serving sequential requests always reduces asymptotically to advance pre-storage before the first request. Using this pre-storage reduction",
+  "doi": "10.5281/zenodo.25895595",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Gaussian System: Epistemic Evolution, Electromagnetic Field Architecture, and Biological Interfaces",
+  "url": "https://zenodo.org/records/25895656",
+  "published": "2027-01-02",
+  "authors": [
+   "Mamun, Syed Muntasir"
+  ],
+  "summary": "This KSCCN monograph examines the epistemic evolution, electromagnetic field architecture, and biological interfaces of the Gaussian system across three centuries of mathematical physics and quantitative life sciences. Beginning with a historiographical correction restoring Leonhard Euler's priority (1738, 1772) in evaluating the probability integral alongside Abraham de Moivre, Pierre-Simon Laplace, and Carl Friedrich Gauss, the work links analytical dimensional lifting and SO(2) rotational symmetry to Gauss's 1832 programme of absolute electromagnetic metrology and the hyperbolic Fisher-Rao information geometry of the normal manifold (constant negative curvature K = -1/2). Moving systematically across five structural invariants, the monograph analyses paraxial Gaussian laser beams and the USD 381 billion core global photonics ecosystem (SPIE, 2026), Maxwell-constrained Gaussian process surrogates in computational electromagnetics, and continuous-variable quantum boson sampling platforms (Borealis and Jiuzhang 3.0, registering up to 255 photon clicks). It then evaluates biological and biochemical interfaces: 1,700 nm three-photon tissue microscopy, piconewton optical tweezers, cyt",
+  "doi": "10.5281/zenodo.25895656",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Uncertainty Propagation and Rival Evolutionary Models in Thermodynamic Multi-Agent AI: A Monte Carlo and Comparative Simulation Follow-Up",
+  "url": "https://zenodo.org/records/25895642",
+  "published": "2027-01-02",
+  "authors": [
+   "Mamun, Syed Muntasir"
+  ],
+  "summary": "A reproducible computational follow-up to Mamun (2026; DOI: 10.5281/zenodo.22993913), Evolutionary Dynamics in Multi-Agent AI Systems: A Thermodynamic and Scaling Perspective. All simulation inputs and results in the main study and in Annex B are synthetic or illustrative; none are empirical measurements. The main study propagates uncertainty through thermodynamic scaling and energy relations using 10,000 Monte Carlo draws and Sobol sensitivity analysis, and compares Langevin-type swarms (Ornstein&ndash;Uhlenbeck noise and white noise, benchmarked against particle swarm optimisation), replicator&ndash;mutator dynamics, and finite-population Moran processes. At 150 agents, the simulated median energy reduction is 68.5 per cent, and 54.0 per cent of draws fall below 70 per cent. Annex B presents an independent synthetic run by Academia's Co-Scientist AI assistant, 2 Jan 2027, including three of its figures. In that run, pure power-law fits are often selected for data generated by saturating or overhead-limited curves; median projected gains from 100 to 10,000 agents range from 3.62 to 1.01 times depending on the scaling family; and Ornstein&ndash;Uhlenbeck noise is not generally supe",
+  "doi": "10.5281/zenodo.25895642",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Detailed-Balance Quantum Markov Semigroups and Multiparameter Ergodic Averages Converge Almost Uniformly on Type III von Neumann Algebras",
+  "url": "https://zenodo.org/records/25894985",
+  "published": "2027-01-02",
+  "authors": [
+   "Goel, Dave"
+  ],
+  "summary": "We introduce modular KMS peeling, a self-contained framework for non-tracial pointwise ergodic theory on arbitrary $\\sigma$-finite Type $\\mathrm{III}$ von Neumann algebras $(\\mathcal{M},\\varphi)$ equipped with a faithful normal state $\\varphi$, operating directly inside the GNS Hilbert space without traces, Kaplansky projection subadditivity, Tomita–Takesaki modular theory, Rota dilation, or Haagerup–Kosaki $L^p$ interpolation. First, simultaneous commutant-order optimization on $[0,\\mathbf{1}]_{\\mathcal{M}'}$ with countable static operator-majorant slots yields the simultaneous non-tracial Goldstein–Yeadon weak-$(1,1)$ maximal inequality with exact constant $4$ for arbitrary normal positive $\\varphi$-subpreserving contractions (discrete or continuous-time, without modular-commutation, hyperfiniteness, or separability hypotheses); for $\\varphi$-preserving normal UCP maps and semigroups, pairing this with uniformly bounded Cesàro coboundaries gives a unique $\\varphi$-preserving normal UCP ergodic projection $E_\\Phi$ and two-sided almost uniform (a.u.) convergence $M_N^\\Phi(x)\\to E_\\Phi(x)$ for every $x\\in\\mathcal{M}$. Second, simultaneous dyadic-layer commutant-order peeling yields ",
+  "doi": "10.5281/zenodo.25894985",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Selective Pairing for Chiral Lattice Fermions: Anomaly-Free U(1) Lists and a Single SU(5) Generation",
+  "url": "https://zenodo.org/records/25895424",
+  "published": "2027-01-02",
+  "authors": [
+   "Wen, Jiaxu"
+  ],
+  "summary": "Results. We show that selective spin-singlet pairing on a finite stack of left-handed Spin(10) lattice spinors provides a single microscopic mechanism realizing both every finite anomaly-free integer U(1) charge list with vanishing first and third moments and the fifteen-component left-handed SU(5) generation within static, finite-range three-dimensional Hamiltonians on fixed finite Fock cells. For arbitrary anomaly-free U(1) lists, we establish a complete low-energy excitation count with sharp sine-dispersion error bounds, unfiltered stability under minimal density controls, and explicit quantitative observables illustrated by a single-spinor realization of the five-field list (1, 5, -7, -8, 9) with its current line and 1707 signed twist crossings. For one SU(5) generation, deleting the neutral singlet yields exact SU(5) times fermion-parity symmetry, resolves the suppressed bare singlet from two composite odd singlets in the same energy window, achieves two-density stability with moving neutral nodes, determines bulk optical absorption and the moving-node Hall staircase, and establishes full-state adiabatic control across four isolated ground crossings in two magnetic-flux cycles",
+  "doi": "10.5281/zenodo.25895424",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Experimental demonstration of 10-Gbaud optical convolution using a packaged Si3N4 MZI-mesh photonic integrated circuit",
+  "url": "https://doi.org/10.1016/j.optlastec.2026.117604",
+  "published": "2027-07",
+  "authors": [
+   "Adamantia M. Grammatikaki",
+   "George Brestas",
+   "Giannis Poulopoulos",
+   "Adam Raptakis",
+   "Christos Kouloumentas",
+   "Philip P.J. Schrinner",
+   "Karol Obara",
+   "Narendra P. Dipta",
+   "Milan Milosevic",
+   "Ronald Dekker"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.optlastec.2026.117604",
+  "arxiv_id": null,
+  "query": "photonic computing accelerator",
+  "projects": {
+   "future-technologies": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Geolocating Artworks - dataset",
+  "url": "https://zenodo.org/records/25839433",
+  "published": "2026-12-31",
+  "authors": [
+   "Kaplan F.",
+   "Meylan B."
+  ],
+  "summary": "This dataset maps metadata artworks from Art institute of Chicago and Wikidata to their GPS coordinates if the artworks can be placed on the world map.&nbsp; The fields description and short_description of the Art Institute of Chicago records are taken from the Art Institute of Chicago Public API (https://api.artic.edu/docs), &copy; Art Institute of Chicago, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The other AIC metadata are CC0. They were retrieved in [mois ann&eacute;e]. Changes: none, or &laquo; truncated / cleaned &raquo; if you modify them. &nbsp;",
+  "doi": "10.5281/zenodo.25839433",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Reconstructed Glacier Surface Velocity of the Puruogangri Ice Field at 30-Day Intervals (2015–2024)",
+  "url": "https://zenodo.org/records/25872766",
+  "published": "2027-01-01",
+  "authors": [
+   "Shao, Zemin",
+   "Zhang, zhen"
+  ],
+  "summary": "This dataset provides a reconstructed time series of glacier surface velocity over the Puruogangri Ice Field (PIF) in the central Tibetan Plateau, China, during 2015&ndash;2024. Glacier surface velocities were reconstructed from multi-sensor satellite image-pair velocity observations provided by the NASA Inter-mission Time Series of Land Ice Velocity and Elevation (ITS_LIVE) project using the TICOI method developed by Charrier et al. (2025). The dataset comprises 121 consecutive 30-day glacier surface velocity fields with a nominal spatial resolution of 120 m. Each velocity field is stored as a single-band GeoTIFF file in the WGS 84 / UTM zone 45N coordinate reference system (EPSG:32645). Pixel values represent the magnitude of horizontal glacier surface velocity in metres per year (m yr⁻&sup1;). The dataset contains the original TICOI reconstructions. Files are named according to the convention PIF_Velocity_TICOI_YYYYMMDD.tif , where YYYYMMDD represents the midpoint of each 30-day reconstruction window. The midpoint dates range from 15 February 2015 to 24 December 2024. This dataset supports investigations of seasonal and interannual variations in glacier surface velocity, the spa",
+  "doi": "10.5281/zenodo.25872766",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FusedPolySchedule: A Zero-Axiom Polynomial Charging Schedule for a Fused Cutting-Planes, Gated-Division, XOR-Pivot and Clause-Merging SAT Engine over Arbitrary CNF",
+  "url": "https://zenodo.org/records/25896344",
+  "published": "2027-01-02",
+  "authors": [
+   "Smith, Maria"
+  ],
+  "summary": "This preprint reports the next verified milestone of a formal programme to settle the classical Boolean satisfiability problem through a fused engine that combines Cutting-Planes-style integer aggregation with gated division, a dynamic modulo-two pivot side, and residual-clause merging, all over arbitrary CNF formulas rather than restricted subclasses. The milestone is a polynomial charging schedule for the fused engine, mechanically verified in Lean 4.35.0 with zero axioms: a single natural potential, namely the sum, over a finite family of tracked literal supports, of the best inequality bound currently carried on each support, plus a finite pivot budget, drops by at least one at every firing of the engine, while its initial value is capped by a fixed polynomial in the input size. Consequently every sequence of gated fused firings has polynomial length, uniformly in the strategy that chooses the firings. What is proved is the depth bound and the semantic bridges to the sealed closed-world reading; the completeness crux, that a saturated run must end in a clash or yield a satisfying assignment, is stated precisely and not claimed. All statements are mechanically verified in the Le",
+  "doi": "10.5281/zenodo.25896344",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 10,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "snp2le: A PySide6 Interactive GUI and CLI-based S-Parameter to Lumped-Element Netlist Converter",
+  "url": "https://zenodo.org/records/25896300",
+  "published": "2027-01-02",
+  "authors": [
+   "Dorrer, Simon"
+  ],
+  "summary": "snp2le is an open-source tool that turns a Touchstone .sNp S-parameter file into an equivalent lumped-element subcircuit for the circuit simulators Ngspice, VACASK and Xyce. A passive structure simulated with an EM solver, for example AWS Palace, can then be co-simulated at circuit level without re-running the field solve. It combines a PySide6 GUI and a command line interface on one conversion engine, and it is aimed at RF and mm-wave IC designers who take EM-simulated passives into circuit simulation. The universal mode works for any port count. It vector-fits the S-parameters with scikit-rf, enforces passivity by default and synthesises a macromodel of resistors, capacitors and controlled sources. Passivity is enforced first by a convex refit of the residues and the constant term at the fit's own poles under the bounded-real lemma, solved with Clarabel, which gives the model closest to the data with those poles and also reaches fits whose value at infinite frequency lies above 1, where residue perturbation cannot. A passivity ceiling above 1, up to 1.2, trades a bounded and reported violation for the accuracy that strict enforcement would cost, and the fit can be restricted to t",
+  "doi": "10.5281/zenodo.25896300",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 130,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Unfiltered Transport in the Anderson Model: Diffusive Bounds, Single-Sample Recurrence, and Slope Nonconcentration",
+  "url": "https://zenodo.org/records/25895598",
+  "published": "2027-01-02",
+  "authors": [
+   "Wen, Jiaxu"
+  ],
+  "summary": "Results. We study an unfiltered point source in the discrete Anderson model on the d-dimensional cubic lattice (d &gt;= 3) with independent uniform site potentials of fixed half-width lambda &gt; 0, asking how much of its diffusive spreading is sample-independent and whether one deterministic diffusion slope can describe all realizations. Combining an almost-sure positive diffusive shell limsup at sufficiently weak fixed disorder with an unconditional linear mean upper bound and an almost-sure all-time trajectory bound valid for every fixed lambda &gt; 0 in every d &gt;= 3 without spectral-type assumptions, we fix the upper logarithmic growth exponent of the unfiltered second moment at one and show that any single-sample limit of Z_omega(t) = M_omega(t)/t must be finite and strictly positive. In three dimensions at sufficiently weak fixed disorder, conditional on prescribed-time interior and exterior output laws on open mobile and localized regions together with tightness, we prove nonconcentration of Z_omega(t): even deterministic centers chosen afresh at each late time miss a positive fraction of realizations, and one fixed nondegenerate closed interval lies in the support of eve",
+  "doi": "10.5281/zenodo.25895598",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 41,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The social transformation effects of artificial intelligence",
+  "url": "https://zenodo.org/records/25895722",
+  "published": "2027-01-02",
+  "authors": [
+   "ni, guangda"
+  ],
+  "summary": "Artificial intelligence is commonly experienced as both \"God\" and \"whip\": the former is the appearance of technological omnipotence, the latter is the experience of labor under algorithmic domination. This paper treats AI as the fixed-capitalization of the \"general intellect\": data, computing power, and models arise from social cooperation, yet are appropriated as conditions of production by a few platforms. Compute capital thereby obtains monopoly rent; the technical upper stratum obtains an unstable skill premium; ordinary knowledge workers are \"proletarianized\"; and platform gig workers, students, and data annotators become a new relative surplus population. If ownership and governance structures remain unchanged, the social structure will resemble an \"hourglass\" rather than an \"olive\": conflict will revolve around rent, wages, educational credentials, and the power to set rules, and will be amplified by anxiety, humiliation, envy, and techno-worship. The choice facing a science-and-engineering doctoral student is not to treat \"being able to use AI\" as a talisman, but to distinguish the socialization of the productive forces from the privatization of appropriation, and to rebuil",
+  "doi": "10.5281/zenodo.25895722",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "CLIMA-MOVE: Reproducible R pipeline and harmonized four-continent dataset on thermal thresholds and urban green buffering of everyday physical activity",
+  "url": "https://zenodo.org/records/25895670",
+  "published": "2027-01-02",
+  "authors": [
+   "Cecchini Estrada, José Antonio"
+  ],
+  "summary": "Harmonized four-continent station-day panel (N = 292,681 observations across 2,910 sites in New York, Paris, Melbourne, and Seoul) and reproducible R pipeline (fixest, dlnm, CMIP6 projections) accompanying the study on thermal thresholds and urban green buffering of everyday physical activity.",
+  "doi": "10.5281/zenodo.25895670",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Analysis of synthetic data workshop papers",
+  "url": "https://zenodo.org/records/25895711",
+  "published": "2027-01-02",
+  "authors": [
+   "FEDELI, ARIANNA"
+  ],
+  "summary": "Workshop papers and the seven manifesto principles The dataset file maps 69 contributions from five workshop editions (GenSyn and SynDAiTE in 2025 and 2026, SynthData in 2025) to the seven principles in Section 3 of the manifesto. Start with \"Papers Analysis\" to see the problem each paper addresses. Columns P1&ndash;P7: marked with T*(the paper directly addresses the topic) or I (the link reflects an inferred engineering implication). Use the paper ID in&nbsp; Links to read the rationale and in References to find the source. Guide and Principles explain the coding rules. Editions lists the workshop programs.",
+  "doi": "10.5281/zenodo.25895711",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 19,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Weather Extremes Archive: (5.0 & 95.0 percentiles), JRA-3Q",
+  "url": "https://zenodo.org/records/25895630",
+  "published": "2027-01-02",
+  "authors": [
+   "Martineau, Patrick",
+   "Richter, Ingo",
+   "Yamamoto, Ayako",
+   "Nonaka, Masami",
+   "Fujio, Hidehiro"
+  ],
+  "summary": "This record contains the core data of the Weather Extremes Archive (WEXA; https://wexa.jamstec.go.jp ) database, specifically featuring weather extreme indices defined using a 15-day moving window with 5th and 95th percentile thresholds, divided into two main components: event_statistics.zip (JSON Format): Contains the physical properties and metadata of the archived extreme weather events event_labels.zip (NetCDF Format): Contains the unique gridded labels (variable: event_labels ) corresponding to the events.&nbsp; &nbsp; The JSON file details the following physical properties for each extreme weather event: Properties JSON field Description Event ID event_id A unique identifier based on: beginning_date, end_date, longitude, and latitude Event label event_label Integer-valued grid identifier that uniquely labels each detected extreme event in space and time, consistent with the corresponding labels stored in the NetCDF dataset Start date start_date First date on which grid points are under the influence of an event End date end_date Last date on which grid points are under the influence of an event Duration duration Time elapsed (days) from the start date to the end date Status s",
+  "doi": "10.5281/zenodo.25895630",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 27,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "netket/netket: NetKet 3.24.1",
+  "url": "https://zenodo.org/records/25895567",
+  "published": "2027-01-02",
+  "authors": [
+   "Filippo Vicentini",
+   "Giuseppe Carleo",
+   "Damian Hofmann",
+   "Kenny Choo",
+   "Clemens Giuliani",
+   "chrisrothUT",
+   "Vladimir Vargas-Calderón",
+   "Dian Wu",
+   "Evert van Nieuwenburg",
+   "Attila Szabó"
+  ],
+  "summary": "Workaround jax/flax bugs",
+  "doi": "10.5281/zenodo.25895567",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 248,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Harmonized Master Landrace Registry and Georeferenced Molecular Voucher Dataset for Ethiopian Enset (Ensete ventricosum) (v1.0)",
+  "url": "https://zenodo.org/records/25895378",
+  "published": "2027-01-02",
+  "authors": [
+   "Muanenda, Mitiku"
+  ],
+  "summary": "This dataset provides the first harmonized, ontology-linked master registry of Ethiopian enset ( Ensete ventricosum ) landraces alongside georeferenced molecular sample vouchers synthesized from 1,205 curated publications, ethnobotanical inventories, molecular marker studies, and public NCBI BioSample records. Key Dataset Summary Vernacular Harmonization: Consolidates 1,876 farmer-reported cultivar names and orthographic variants into 905 canonical landraces ( LR_0001 &ndash; LR_0905 ; mean 2.07 names per landrace). Molecular Coverage &amp; Clonal Deduplication: Identifies 237 molecularly assayed landraces (26.2%) versus 668 ungenotyped landraces (73.8%), resolving 79 clonal synonyms into 32 standardized molecular duplication groups ( DG01 &ndash; DG32 ) and 158 unique multilocus genotypes. Georeferenced Vouchers: Documents 662 sample vouchers ( VCH_00001 &ndash; VCH_00662 ) across 23 molecular and genomic studies ( VSTD_001 &ndash; VSTD_023 ) with standardized Ethiopian administrative regions, zones, woredas, decimal coordinates, elevation belts, and Xanthomonas wilt (EXW) reaction classes. Included Files Zenodo_Master_Enset_Landrace_List_v1.csv : Canonical landrace registry ( LR_",
+  "doi": "10.5281/zenodo.25895378",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset and analysis code: Pilot evaluation of low-cost nutrient sources for Wolffia globosa cultivation",
+  "url": "https://zenodo.org/records/25895414",
+  "published": "2027-01-02",
+  "authors": [
+   "Sudjarid, Wichidtra",
+   "Jarupunphol, Pita"
+  ],
+  "summary": "Data and reproducible analysis code for a pilot study comparing six low-cost nutrient treatments (unamended control, inorganic 6-6-6 fertiliser, photosynthetic bacteria culture, fermented amino-acid solution, earthworm extract, and a two-part hydroponic solution) for cultivating Wolffia globosa (Roxb.) Hartog &amp; Plas in iron- and manganese-treated groundwater, in a greenhouse at Sakon Nakhon Rajabhat University (October&ndash;November 2025). The package contains the raw experimental workbook, analysis-ready data with a data dictionary, a frozen descriptive result manifest (with SHA-256 integrity hashes), the Python analysis scripts, and the figure sets. Measured outcomes were biomass growth, culture-water pH, and phosphate/nitrate removal over a 6-day cycle, plus proximate, mineral and food-safety characterisation of the dried biomass. Note: this is a pilot with two duplicate vessels per treatment (n = 2), so only descriptive statistics are reported; no inferential tests were performed. This dataset accompanies a manuscript submitted to Agriculture and Natural Resources (ANRES).",
+  "doi": "10.5281/zenodo.25895414",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Published Capsule Research Of A Poly Repository Dataset Composite On The Psychenteurocellneum Socialization Coordinates Of Systemic Catagorical Association That Coorelates With Many Clinical Assessments Of Children Adolescents Adults And The Geriatric Community Of Today",
+  "url": "https://zenodo.org/records/25895279",
+  "published": "2027-01-02",
+  "authors": [
+   "Warrick, Carolyn"
+  ],
+  "summary": "Published Capsule Research Of A Poly-Repository Dataset Composite On The Psychenteurocellneum Socialization Coordinates Of Systemic Catagorical Association That Coorelates With Many Clinical Assessments Of Children Adolescents Adults And The Geriatric Community Of Today&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Dataset &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Doctor &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Carolyn Marie Warrick &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2027",
+  "doi": "10.5281/zenodo.25895279",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "How Many Output Statistics Determine the Optimal Conversion Rate of Mixed States?",
+  "url": "https://zenodo.org/records/25895429",
+  "published": "2027-01-02",
+  "authors": [
+   "Wen, Jiaxu"
+  ],
+  "summary": "Results. We determine how much of a multi-copy output state must be controlled to certify the optimal direct asymptotic conversion rate between arbitrary finite-dimensional bipartite mixed states under two-way local operations and classical communication (LOCC), addressing the mixed-state interconversion problem of Bennett, DiVincenzo, Smolin, and Wootters. For arbitrary sources—including bound-entangled or nondistillable inputs with zero two-way Bell yield—we establish an exact regularized rate formula governed solely by sparse output statistics: a public success flag, the first two moments of counts from a fixed minimal local informationally complete measurement, and one radial fourth-moment scalar. For full-rank targets, independent identically distributed (iid) Gaussian fluctuations of collective observables already force joint trace-norm convergence to the target tensor power after a shared random permutation and retention of any fixed fraction strictly below one. For rank-deficient targets, Gaussian fluctuations alone fail because a single orthogonal defect survives random deletion at constant trace distance; adding one tensor-support leakage score closes the gap, and a Cheby",
+  "doi": "10.5281/zenodo.25895429",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code: boron-vacancy and NV spin relaxometry model",
+  "url": "https://zenodo.org/records/25895448",
+  "published": "2027-01-02",
+  "authors": [
+   "Anonymous (double-anonymous peer review)"
+  ],
+  "summary": "Code and source data for the article \"Proximity versus photons: surface relaxation sets the optimal thickness of boron-vacancy spin relaxometers in hexagonal boron nitride\".",
+  "doi": "10.5281/zenodo.25895448",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Beginning of a Common Undertaking: Artificial Intelligence and the Origins of Collective Intention",
+  "url": "https://zenodo.org/records/25895385",
+  "published": "2027-01-02",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "On February 27, 1903, a violent storm crossing Ireland and Britain overturned a train on a bridge in northern England, wrecked ships, uprooted trees throughout Dublin and caused numerous deaths. Weather observers across the British Isles recorded atmospheric pressure as the storm passed. More than a century later, volunteers examining digitized copies of historical weather records transcribed those observations into a form suitable for computational analysis. Scientists incorporated the recovered measurements into a reconstruction of the storm, subsequently known as the Ulysses storm. An earlier reconstruction had represented the event as comparatively ordinary. With the additional observations and improvements in the methods used to incorporate them, researchers recovered a storm substantially closer in severity to contemporary accounts. The observers of 1903 had made an indispensable contribution to an investigation whose existence they could never have anticipated. The Beginning of a Common Undertaking: Artificial Intelligence and the Origins of Collective Intention examines the conditions under which contributions to a common result constitute participation in a shared undertak",
+  "doi": "10.5281/zenodo.25895385",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]

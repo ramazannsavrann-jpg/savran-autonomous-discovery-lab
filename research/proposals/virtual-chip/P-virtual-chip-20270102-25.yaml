@@ -1,0 +1,39 @@
+id: P-virtual-chip-20270102-25
+project: virtual-chip
+status: proposed
+evidence_class: E
+created: '2027-01-02'
+source:
+  title: A C++17 Thread Pool for High-Performance Scientific Computing
+  url: https://zenodo.org/records/25891167
+  reliability: open-dataset
+  published: '2027-01-02'
+  cited_by_count: 0
+claim:
+  text: ecuting tasks up to 56 bytes is now roughly up to 2x faster. The pool no longer uses std::jthread , st
+  value: 2.0
+  unit: x
+  metric: speed
+opportunity_score: 7.37
+score_parts:
+  relevance: 1
+  claims: 3
+  complexity: 0
+  novelty: 0
+  reproducible: 2
+  impact: 1.37
+question: Kaynaktaki iddia (2× (speed)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine uyarlanabilir
+  mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 2× (speed) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10 ile ölçülür
+  (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: python -m lab hypothesis new virtual-chip "A C++17 Thread Pool for High-Performance Scientific Computin"
+  --source https://zenodo.org/records/25891167

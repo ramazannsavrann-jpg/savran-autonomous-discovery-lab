@@ -1,0 +1,615 @@
+[
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "getinsearch/geo-resources",
+  "url": "https://github.com/getinsearch/geo-resources",
+  "published": "2027-01-02",
+  "authors": [
+   "getinsearch"
+  ],
+  "summary": "Generative Engine Optimization resources for AI search visibility, brand representation, and responsible measurement. (★0, lisans: yok)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 5
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "showinai/geo-seo",
+  "url": "https://github.com/showinai/geo-seo",
+  "published": "2027-01-02",
+  "authors": [
+   "showinai"
+  ],
+  "summary": "Zero-dependency Generative Engine Optimization (GEO) citation telemetry: URL canonicalization, Jaccard/RBO overlap, citation gap, and drift. (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "generative engine optimization",
+  "projects": {
+   "ai-saasavran": 4
+  },
+  "meta": {}
+ },
+ {
+  "source": "github",
+  "reliability": "open-source-code",
+  "title": "ankitmishra01/ai-visibility",
+  "url": "https://github.com/ankitmishra01/ai-visibility",
+  "published": "2027-01-02",
+  "authors": [
+   "ankitmishra01"
+  ],
+  "summary": "Open-source toolkit: see what AI assistants say about your brand, which sources they cite, and which team owns each gap. Free engines only (Gemini, Groq, OpenRouter, Ollama). (★0, lisans: MIT)",
+  "doi": null,
+  "arxiv_id": null,
+  "query": "llm brand visibility",
+  "projects": {
+   "ai-saasavran": 3
+  },
+  "meta": {}
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "A Survey of AI-Generated Content (AIGC)",
+  "url": "https://doi.org/10.1145/3704262",
+  "published": "2025-01-22",
+  "authors": [
+   "Yihan Cao",
+   "Siyu Li",
+   "Yixin Liu",
+   "Zhiling Yan",
+   "Yutong Dai",
+   "Philip S. Yu",
+   "Lichao Sun"
+  ],
+  "summary": "Recently, Artificial Intelligence Generated Content (AIGC) has gained significant attention from society, especially with the rise of Generative AI (GAI) techniques such as ChatGPT, GPT-4 [165], DALL-E-3 [184], and Sora [137]. AIGC involves using AI models to create digital content, such as images, music, and natural language, with the goal of making the content creation process more efficient and accessible. Large-scale models have become increasingly important in AIGC as they provide better intent extraction and generation results. This survey provides a comprehensive review of the history of generative models and recent advances in AIGC, focusing on both unimodal and multimodal interaction. From the perspective of unimodality, we introduce the generation tasks and relative models of text and image. From the perspective of multimodality, we introduce the cross-application between the modalities mentioned above. Finally, the survey discusses the existing open problems and future challenges in AIGC. Overall, this survey serves as a valuable resource for individuals interested in understanding the background and secrets behind the impressive performance of AIGC techniques.",
+  "doi": "10.1145/3704262",
+  "arxiv_id": null,
+  "query": "large language model agents software",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "cited_by_count": 1639,
+   "type": "article",
+   "venue": "ACM Computing Surveys",
+   "oa_url": "https://arxiv.org/pdf/2303.04226",
+   "openalex_id": "https://openalex.org/W4405114800"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for: Malicious or Merely Instructed? What Detectors of Compromised LLM Agents Really Detect",
+  "url": "https://zenodo.org/records/25895989",
+  "published": "2027-01-02",
+  "authors": [
+   "Warpechowski, Kamil",
+   "Kuraś, Paweł",
+   "Księżopolski, Bogdan"
+  ],
+  "summary": "Dialogues of eight language-model agents with and without planted agents, the code that generated and scored them, all result files and the pre-registration log (Polish original with a condensed English version) of the study \"Malicious or Merely Instructed? What Detectors of Compromised LLM Agents Really Detect\". The study asks whether detectors of compromised agents, such as the graph defense G-Safeguard, recognise harm or only an unusual instruction. All tables and figures can be regenerated from the stored results without calling a language model; see README.md. Code, results and documentation are CC BY 4.0. Questions from MMLU (MIT) and MMLU-Redux (CC BY 4.0), quoted agent instructions of G-Safeguard and model outputs remain under their own terms, listed in README.md. The dialogues contain model-generated arguments for false answers and are not a source of facts.",
+  "doi": "10.5281/zenodo.25895989",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "nf-core/proteinfamilies: v3.1.0 - Graviera",
+  "url": "https://zenodo.org/records/25895976",
+  "published": "2027-01-02",
+  "authors": [
+   "Evangelos Karatzas",
+   "nf-core bot",
+   "eparisis",
+   "Gabriele",
+   "ChrisTzaferis",
+   "Konstantinos Giatras",
+   "Ian Sillitoe",
+   "Martín Beracochea",
+   "James A. Fellows Yates",
+   "Juan F. Mosquera"
+  ],
+  "summary": "Added #212 --run_clans groups each sample's final families into clans: families that largely cover the same residues of the same proteins. It is off by default and changes no other result. The clans, the similar family pairs and a summary are in families/&lt;id&gt;/clans/ , and the MultiQC report counts them. (by @vagkaratzas) Fixed #273 --run_phylogenetic_inference no longer stops the run when CMAPLE cannot finish its tree search on a divergent family: the family is tried again with --search FAST , which gives a less optimised tree. (by @vagkaratzas) #269 Sequence and HMM descriptions with bytes that are not UTF-8 no longer stop a run; in sequence descriptions such a byte becomes � . An input sequence whose name has such a byte stops the run with a clear error. (by @vagkaratzas) #256 Families of the standard algorithm, updated families and merged families only take domains that are significant on their own: the independent E-value of the domain must be at most --search_evalue_cutoff . Before, only the whole sequence was tested, so a protein with one good domain could bring in a second, insignificant one. Results change slightly. (by @vagkaratzas) #255 With --skip_recruiting , an u",
+  "doi": "10.5281/zenodo.25895976",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 135,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "EcoTrust: Fail-Closed Carbon-Water Cloud Scheduling for Regulated AI Inference Workloads",
+  "url": "https://zenodo.org/records/25895386",
+  "published": "2027-01-02",
+  "authors": [
+   "Akhtar, Muhammad Waseem",
+   "Javed, Syed Umar",
+   "Hussain, Basharat"
+  ],
+  "summary": "Reproducibility artifact (GitHub release v2.0.6, commit d09568f) for \"EcoTrust: Fail-Closed Carbon-Water Cloud Scheduling for Regulated AI Inference Workloads.\" Includes 23 WaterWise audit runs (pinned NTFS lexicographic and numeric file orders plus 4 Borg Seed-40 raw JSON run archives), 1,462 core Borg/Alibaba runs, 118,076 MILP solver windows, 7,776 10-min lower-bound windows, 20 Azure LLM trace replays, including 15 causal runs with completion-based feedback and five runs with a fixed 128-token estimate, 800 dual-T4 dispatch records (778 completed inferences, 10 internal SHA-256 chains), 864 Shapley compliance-cost replays, 6 PDF/PNG figures, 39 automated pytest checks, and validation scripts. The WaterWise license is included in baseline/waterwise/LICENSE. The Microsoft Azure trace is distributed under CC BY 4.0, with attribution provided in README.md. &nbsp;",
+  "doi": "10.5281/zenodo.25895386",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 5,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "aofrog: benchmark data and retrieval package for all-optical FROG of isolated attosecond pulses",
+  "url": "https://zenodo.org/records/25892868",
+  "published": "2027-01-02",
+  "authors": [
+   "Li, Gefei",
+   "Li, Zhe",
+   "Zhong, Shiyang",
+   "Zhang, Xiaokang",
+   "Dong, Quanli",
+   "Chen, Yunlin",
+   "Teng, Hao",
+   "Wei, Zhiyi"
+  ],
+  "summary": "Code and data for the manuscript A benchmark dataset and open-source retrieval package for all-optical FROG of isolated attosecond pulses (Data Express in Light Facility). The archive contains the aofrog retrieval package (PCGPA-assisted narrowband decoding algorithm, PANDA), six measured delay-energy spectrograms recorded with a collinear polarization-gated 2150-nm driver, sixteen synthetic traces generated from known complex fields, and 177 retrieval records with the retrieved field, gate, reconstruction and error history. Measured traces: 339 energy channels, 80.1-224.4 eV (0.427 eV sampling), 250 delay points, -58.1 to +58.1 fs (0.467 fs sampling). Synthetic traces cover 30-924 as. See README.md for the file layout, record fields and usage. The archive is split into nine parts, aofrog_zenodo.zip.001 to .009 . Concatenate them in order before unzipping: cat aofrog_zenodo.zip.00* &gt; aofrog_zenodo.zip on Linux/macOS, or copy /b aofrog_zenodo.zip.001+...+aofrog_zenodo.zip.009 aofrog_zenodo.zip on Windows. Version 2 adds ten experimental traces recorded at 60 and 70 kPa, gas-cell positions from 1 mm before to 2 mm after the focus, two arbitrary settings and one extended delay scan",
+  "doi": "10.5281/zenodo.25892868",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 104,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "hollylessthan/governed-metric-decision-eval: Governed Metric Decision Evaluation — v1.1.0",
+  "url": "https://zenodo.org/records/25892422",
+  "published": "2027-01-02",
+  "authors": [
+   "Fangyu Lo"
+  ],
+  "summary": "Governed Metric Decision Evaluation — v1.1.0 Reproducibility artifact accompanying the research manuscript Execute, Clarify, or Reject? An Empirical Study of LLM Decisions on Governed Metric Requests . What's new Three additional holdout evaluation repetitions for each of the three evaluated models. Anthropic interpreter token-budget sensitivity evaluation. Validated case-level outputs, terminal failure records, and longitudinal analysis covering 3,480 planned robustness evaluation cells. Standalone inference runner with frozen request configurations, output validation, format repair, dependency handling, and resumable execution. Pinned Qwen runtime dependencies and model snapshot verification. Updated offline reproduction workflow covering all nine manuscript tables. Updated documentation and SHA-256 integrity checksums. Reproducibility Run python -B reproduce.py from the repository root using Python 3.10 or newer. Offline reproduction requires no API credentials, GPU, model weights, or paid inference. Optional instructions for repeating inference experiments are provided in inference/README.md . The original evaluation records are preserved. Repeated observations are treated as r",
+  "doi": "10.5281/zenodo.25892422",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 2
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Toward Predictive Observability: Anomaly Detection in Cloud-Native Infrastructure Metrics Using Victoria Metrics Time Series",
+  "url": "https://zenodo.org/records/25894410",
+  "published": "2022-11-23",
+  "authors": [
+   "Birajdar, Priyanka"
+  ],
+  "summary": "The cloud-native infrastructure produces huge amounts of time series metrics of containers, Kubernetes clusters, microservices, and distributed services; hence, anomaly detection becomes a crucial process. Existing monitoring methods and static threshold approaches are limited due to their reliance on the manually created rules, poor adaptability to the changes in workload, and inability to detect hidden temporal anomalies. These constraints may lead to the late identification of faults and excessive false alarms. Thus, to solve this issue, this paper introduces Predictive VictoriaMetrics Observability and Anomaly Detection (PVOAD), a framework based on the machine learning approach that combines VictoriaMetrics time-series and adaptive temporal anomaly detection for cloud-native infrastructure. In terms of performance, a synthetic cloud-native metrics dataset comprised of CPU usage, memory usage, network traffic, latency, and request rate was used for evaluation. The PVOAD model attained an accuracy of 96.4% and an F1-score of 94.8% in anomaly detection, as well as a 95.1% precision and a 94.6% recall rate, thereby surpassing the representative baseline methods, which on average w",
+  "doi": "10.5281/zenodo.25894410",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Gemma 4 Technical Report",
+  "url": "https://doi.org/10.48550/arxiv.2607.02770",
+  "published": "2026-07-02",
+  "authors": [
+   "Gemma Team",
+   "Sherif El Abd",
+   "Vaibhav Aggarwal",
+   "Robin Algayres",
+   "Alek Andreev",
+   "Olivier Bachem",
+   "Ian Ballantyne",
+   "Cormac Brick",
+   "Victor Cărbune",
+   "Michelle Casbon"
+  ],
+  "summary": "We introduce Gemma 4, a new generation of open-weight, natively multimodal language models in the Gemma model family. Designed to advance compute efficiency and reasoning, the Gemma 4 model suite features dense and Mixture-of-Experts architectures, ranging from 2.3B to 31B parameters. Alongside improved vision and audio encoders for all model sizes, we propose a unified, encoder-free architecture for our 12B model, which ingests raw audio and image patches. Furthermore, we integrate a thinking mode, enabling Gemma models to generate reasoning traces prior to responding. We improve inference speed, memory, and compute efficiency, as well as long-context abilities through critical design choices. Gemma 4 establishes a leap in performance across STEM, multimodal, and long-context benchmarks, and rivals larger, frontier open models in human-rated tasks.",
+  "doi": "10.48550/arxiv.2607.02770",
+  "arxiv_id": null,
+  "query": "retrieval augmented generation evaluation",
+  "projects": {
+   "future-technologies": 2,
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "cited_by_count": 1746,
+   "type": "preprint",
+   "venue": "arXiv",
+   "oa_url": "https://arxiv.org/pdf/2607.02770",
+   "openalex_id": "https://openalex.org/W7167604932"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Learning the Lab, Not the Law: An Audit Framework for Structure-Level Domain Confounding in Symbolic Scientific Discovery",
+  "url": "https://zenodo.org/records/25894117",
+  "published": "2026-10-22",
+  "authors": [
+   "Gil Ruiz, Jesús",
+   "Díaz Rodríguez, Hernán",
+   "Ariza Ruiz, David"
+  ],
+  "summary": "When symbolic regression (SR) is run on data pooled from several facilities, a compact expression can fit well and still describe where the measurements happen to lie rather than a physical relationship. We present an audit framework for this structure-level domain confounding. A design-identifiability screen (Stage 0) checks, from design metadata alone, which dimensionless groups the experiments can separate; honesty tests, discriminant tests, few-cluster inference and normalized conformal prediction then assign separate verdicts to the fitted law and to any structure selected by model selection. On 14,400 simulated designs the rank/condition-number screen is correct for 79% against 66% for a pairwise-correlation screen applied to the same design. On a factorial benchmark of 2880 simulated corpora in nine regimes, the discriminant tests recognized a genuine transition at the reference threshold in 100% of the main regime (320/320) and flagged a structure in 1.4% of the 1600 corpora without one; after the conformal check, 74% of the genuine transitions of the main regime (37.5% across the four genuine-transition regimes) and 0.06% of the others were reported as physics. A genuine t",
+  "doi": "10.3390/a19110907",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Can AI Get the Whole Answer Right? Vision-Language Models on Economics, Business and Engineering Briefs",
+  "url": "https://zenodo.org/records/25894286",
+  "published": "2026-12-31",
+  "authors": [
+   "Bossi, Manuel"
+  ],
+  "summary": "I tested six vision-language models on 24 professional briefs that require four to 100 results from charts, maps, networks or engineering drawings. The best model matched 70.72% of the required results on average and got the whole answer right in 43.06% of attempts. Across all six models, 16.78% of attempts were fully correct, and most classified failures began with a counting, location or measurement error. On one brief, all six models miscounted the chart while their totals still added up, so an arithmetic check alone would have accepted all six.",
+  "doi": "10.5281/zenodo.25894286",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Beyond Functional Acceptance: Requirement-Dependent Quality Trade-offs in LLM-Generated Java Patches -- Replication Package",
+  "url": "https://zenodo.org/records/25540206",
+  "published": "2027-01-02",
+  "authors": [
+   "Alsawalqah, Hamad",
+   "ABADLEH, AHMAD",
+   "Al-Shboul, Bashar"
+  ],
+  "summary": "This replication package accompanies the manuscript entitled &ldquo;Beyond Functional Acceptance: Requirement-Dependent Quality Trade-offs in LLM-Generated Java Patches.&rdquo; The study investigates how the comparative quality of large language model-generated and developer-written Java patches depends on software requirements, operating conditions, and subsequent software changes. The investigation comprises 66 repair pairs with recorded functional acceptance, including a detailed assessment of 27 pairs from 12 software projects. The package contains patch-generation and selection records, patch identities, available historical source materials, requirement specifications, experimental probes, analytical models, raw measurements, comparative assessment records, and reproduction scripts. It supports the examination of requirement-dependent quality trade-offs, exact analytical quality regions, inherited and introduced deficiencies, historical software adaptations, and comparative assessment under incomplete evidence. The accompanying documentation describes the organization of the materials, execution environments, reproduction procedures, and correspondence between the reported fi",
+  "doi": "10.5281/zenodo.25540206",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Cross-Session Narrative Memory vs. RAG, MemGPT and GraphRAG: A Reproducible Synthetic Benchmark, a Parallel AI-Assistant Run and a Reconciliation",
+  "url": "https://zenodo.org/records/25895878",
+  "published": "2027-01-02",
+  "authors": [
+   "Mamun, Syed Muntasir"
+  ],
+  "summary": "Revised edition, 2 January 2027. Follow-up to Mamun (2026), Cross-Session Narrative Memory (CSNM): A Cognitive Architecture for Longitudinal Human-AI Integration and Identity Stability (DOI: 10.5281/zenodo.22994103). All datasets, queries and reported results are synthetic benchmark results produced with local architectural proxies and a deterministic extractive reader. No official RAG, MemGPT/Letta or Microsoft GraphRAG system and no language model was executed. The author's benchmark (10 seeds, 24 sessions and 40 queries per seed, 400 queries per system) finds that CSNM scores 94.0 &plusmn; 1.5% exact match, against 49.0 &plusmn; 2.1% for Vanilla RAG, 61.3 &plusmn; 3.5% for a MemGPT-style proxy and 59.0 &plusmn; 3.4% for a GraphRAG-style proxy, with the gap concentrated in temporal ordering and contradiction updates. A strengthened RAG control added in this revision, with task-aware post-processing and a wider candidate pool, scores 100.0%; a budget-matched variant limited to five passages scores 87.5%. Removing the Narrative Coherence Layer changes overall accuracy by +0.7 points (not significant), and removing Narrative Gravity raises it to 96.7%. A parallel synthetic run by Ac",
+  "doi": "10.5281/zenodo.25895878",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Anomaly Cancellation, Local Realization, and Full Low-Energy Spectrum of Chiral Weyl Matter for Compact Connected Lie Groups",
+  "url": "https://zenodo.org/records/25895591",
+  "published": "2027-01-02",
+  "authors": [
+   "Wen, Jiaxu"
+  ],
+  "summary": "Results. For any compact connected Lie group G and finite-dimensional unitary representation V on a three-dimensional spin lattice with an independent spin structure, on-site G action, and conserved fermion parity at neutrality, a complete charged local Weyl matter theory is realizable by a static finite-range Hamiltonian with fixed finite site Hilbert space and no extra infrared sector if and only if the full ordinary-spin anomaly vanishes: both linear and polarized cubic traces vanish on the Lie algebra and the reduced Dirac eta phase equals one on every closed spin five-manifold carrying a principal G-bundle. This criterion is equivalent to the vanishing of the shifted realification class r(b^{-1}[E]) in KO^2(B) over a finite six-dimensional approximation to BG, and reduces via Yuan&#x27;s spin-bordism theorem after local and unit-instanton parity tests to one lens-space background L(n,1) x T^2 per same-prime cyclic torsion pair in pi_1(G), as demonstrated by the SU(2)^3/Z_2^2 trifundamental negative control. Whenever the criterion holds, the constructed filtered Hamiltonian reproduces the full ordered low-energy many-body spectrum at zero field to O_Z(L^{-4}) relative to sine d",
+  "doi": "10.5281/zenodo.25895591",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Scripts for the ggwas paper (GigaScience revision, ggwas 0.99.17)",
+  "url": "https://zenodo.org/records/25895647",
+  "published": "2027-01-02",
+  "authors": [
+   "Czech, Bartosz"
+  ],
+  "summary": "Scripts that download the public data and reproduce the figures and Table 1 of the revised manuscript \"ggwas: a ggplot2 toolkit for genome-wide association study visualization\" (GigaScience), together with the ggwas 0.99.17 source package they were run with, the R session information and the benchmark results. See README.md for the steps. Version 2 changes one line of generate_figure1.R: Fig. 1D draws the lead variant with a smaller marker, so that it no longer hides two variants in strong LD with it. All other files are the same as in version 1.",
+  "doi": "10.5281/zenodo.25895647",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Public PDF Accessibility Benchmark v2.0.0: Fake-Green Rendered-Contrast Audit (3,022 Public PDFs), ZUGFeRD Dual Conformance & N=60 Public-Domain Reproducibility Pack",
+  "url": "https://zenodo.org/records/25894874",
+  "published": "2027-01-02",
+  "authors": [
+   "Yang, Shuo"
+  ],
+  "summary": "Public PDF Accessibility Benchmark v2.0.0 is the audit-hardened, zero-PII open dataset and reproducibility archive accompanying The Fake-Green Compliance Gap: Rendered-Contrast Failure and Dual-Standard Collision Across 3,022 Public PDFs (Preprint DOI: 10.5281/zenodo.25894885 ) and its companion industry/policy report (Report DOI: 10.5281/zenodo.25894887 ). Key Verified Empirical Findings (v2.0.0): Across 3,022 SHA-256-unique public PDFs (737 domains; 2,564 deduplicated compiled; 2,105 contrast-assessed vector PDFs), 46.91% (821/1,750; domain-clustered 95% CI [40.31%, 54.71%]) of real-world open-web vector PDFs fail 240-DPI WCAG 2.1/2.2 SC 1.4.3 color contrast even after passing 100% of veraPDF PDF/UA-1 checks, versus just 7.32% (26/355; 0.0% in the veraPDF corpus) in open-source validator/parser test suites—a 6.4x test-suite blind spot . On N=22 matched European ZUGFeRD/Factur-X hybrid invoices (20 valid raw PDF/A-3b), single-profile PDF/UA-1 tagging causes 100% archival cannibalization (0/20), which deterministic dual-XMP + GTS_PDFA1 ICC reconciliation restores to 20/20 (100.0%, exact paired McNemar p = 1.91e-6) with 21/21 bit-exact embedded XML SHA-256 preservation. Archive Cont",
+  "doi": "10.5281/zenodo.25894874",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 87,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "IngreScope: substances in foods, dietary supplements and cosmetics",
+  "url": "https://zenodo.org/records/25894227",
+  "published": "2027-01-02",
+  "authors": [
+   "Görög, György"
+  ],
+  "summary": "IngreScope links foods, dietary supplement labels and cosmetic ingredients through one list of chemical substances, so that the same substance can be followed from a food to a supplement label and to its entry in EU cosmetics law. The package holds 28 tables in Apache Parquet, the pictures used in the web app, and the documentation. Main contents:&nbsp; 71 , 381 substances; 992 foods with 5 , 330 , 328 food-substance records from FooDB; 70 , 164 ingredient names on 214 , 764 US supplement labels from NIH DSLD; 32 , 876 cosmetic ingredients from EU CosIng; 787 , 117 product-substance rows from Open Food Facts; the EU register of health claims; and a list of the opinions of the EU scientific committees on cosmetic ingredients. Start with docs/DATA_DICTIONARY.md. The file llms.txt leads AI agents to the documentation and the data.&nbsp; Known limits. Most food records are not measurements: 3 , 764 , 695 are predictions by FooDB, and for 790 , 854 FooDB does not say where they come from. 502 , 843 records give an amount above zero, and 41 , 531 of these are marked as doubtful, with the reason. These marks cover only the kinds of error that were looked for; an amount without a mark is n",
+  "doi": "10.5281/zenodo.25894227",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-nc-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "TysirAI",
+  "url": "https://zenodo.org/records/25893978",
+  "published": "2027-01-02",
+  "authors": [
+   "Bekhouche, Salah Eddine"
+  ],
+  "summary": "One framework for the datasets and models of a field: load, evaluate, train, compose.",
+  "doi": "10.5281/zenodo.25893978",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 23,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "How Robust Are Lightweight Prompt-Injection Detectors? An Evaluation under Obfuscation and Multi-Turn Attacks",
+  "url": "https://zenodo.org/records/25893528",
+  "published": "2027-01-02",
+  "authors": [
+   "Druthi C"
+  ],
+  "summary": "Lightweight prompt-injection detectors (e.g. TF-IDF features with linear classifiers) are CPU-friendly and easy to deploy, but typically evaluated on random splits of a single dataset. We evaluate three such detectors (word-level SVM, word level logistic regression, character-level logistic regression) on two public prompt-injection datasets with a fixed false-positive rate threshold of 1%, using cross-dataset transfer, character-level obfuscation, split-payload multi-turn attacks and security-related benign prompts. We find that while in-distribution recall at 1% FPR is high (0.98&ndash;0.99), accuracy can be low (0.64&ndash;0.66) on cross dataset transfer. Observed FPRs at thresholds calibrated for 1% can be as high as 0.69. Leetspeak, zero-width insertion, character spacing can drop recall for clean-trained detectors to 0.13 or lower. If we only train on obfuscated injections, detectors can have 97&ndash;100% false positives on obfuscated benign text. Balanced training generalizes poorly to unseen transforms (e.g. 0.00 recall for leetspeak and base64 with character n-grams). However, input canonicalization can bring recall back to 0.94&ndash;0.99 with false-positive rates at mos",
+  "doi": "10.5281/zenodo.25893528",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Code and benchmark data for \"Distribution of relaxation times in hydrogen energy conversion: a critical review from fuel cells to water electrolysers\"",
+  "url": "https://zenodo.org/records/25525326",
+  "published": "2027-01-02",
+  "authors": [
+   "Trocino, Stefano"
+  ],
+  "summary": "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Python code and data supporting the topical review &ldquo;Distribution of relaxation times in hydrogen energy conversion: a critical review from fuel cells to water electrolysers&rdquo; (S. Trocino, Journal of Physics: Energy). The archive contains: (i) a synthetic PEM-electrolyser-like impedance spectrum with a known ground-truth distribution of relaxation times (DRT) and the Tikhonov/non-negative least-squares inversion code used to quantify the effect of the regularisation parameter, the frequency range and the lead inductance; (ii) the code and derived results of the re-analysis of an open dataset of a cell in a solid oxide electrolysis stack (K&ouml;nigshofer et al., Mendeley Data, doi:10.17632/n78tkm784n.1; the spectra are not redistributed and must be downloaded from the original repository); (iii) the code and data that reproduce figures 1&ndash;12 of the revised review. Requirements: Python 3 with numpy, matplotlib and pandas. See README.txt for details. Version 1.1 (January 2027): adds the model calculations and figures of the revised manuscript (revision_models.py, revision_results.json, revision_figures.",
+  "doi": "10.5281/zenodo.25525326",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 263,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Intelligent Real-Time Password Strength Classification Using Multi- Feature Extraction and Machine Learning",
+  "url": "https://zenodo.org/records/25893307",
+  "published": "2027-01-02",
+  "authors": [
+   "Yashmitha M N"
+  ],
+  "summary": "With the continuous and rapid expansion of digital infrastructure and web-based applications, secure user authentication remains a fundamental cornerstone of modern cybersecurity architecture. Traditional password security policies predominantly rely on static length requirements and elementary character-class constraints, which frequently prove inadequate against sophisticated automated guessing attacks, dictionary traversals, and large-scale credential stuffing operations. This paper proposes an intelligent, real-time password strength classification framework that leverages a robust multi-feature extraction pipeline combined with optimized machine learning classification algorithms. By evaluating both fundamental lexical properties and complex behavioral entropy metrics, our empirical approach achieves superior predictive accuracy alongside minimal inference latency. Comprehensive experimental evaluations on diverse benchmark datasets demonstrate that our proposed ensemble classifier outperforms conventional heuristic evaluators, making it exceptionally well-suited for deployment across live web registration gateways and high-throughput mobile authentication portals without intr",
+  "doi": "10.5281/zenodo.25893307",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Massive-Parallel Trajectory Calculations (MPTRAC)",
+  "url": "https://zenodo.org/records/25893301",
+  "published": "2027-01-02",
+  "authors": [
+   "Hoffmann, Lars",
+   "Clemens, Jan",
+   "Brase, Robin",
+   "Griessbach, Sabine",
+   "Haghighi Mood, Kaveh",
+   "Heng, Yi",
+   "Liu, Mingzhao",
+   "Lu, Yen-Sen",
+   "Meyer, Catrin",
+   "Nikfal, Amir"
+  ],
+  "summary": "Massive-Parallel Trajectory Calculations (MPTRAC) is a Lagrangian particle dispersion model for the analysis of atmospheric transport processes in the free troposphere and stratosphere. Changes in this release Comprehensive scientific and numerical review of the model physics, chemistry, transport, and diagnostic modules. New radionuclide ground-inventory and tracer mass-budget diagnostics. Improved MPI spatial domain decomposition, meteorological data ingestion, and GPU particle exchange. Extended netCDF-4 compression and per-variable quantization capabilities. Improved portability across x86-64, ARM64, and NVIDIA GPU platforms. Expanded regression testing, continuous integration, and scientific validation. Substantially revised user and developer documentation. Scientific and numerical changes Added radionuclide deposition and ground-inventory output, plus scheduled tracer mass-budget output for checking airborne mass and tracked losses. Corrected sedimentation direction and invalid-particle handling; strengthened wet and dry deposition calculations, parameter checks, and radioactive decay/deposition validation. Dry deposition now has explicit modes and uses a geometric surface l",
+  "doi": "10.5281/zenodo.25893301",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 720,
+   "license": "gpl-3.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "How Many Initial Windows Predict a Spin Wave?",
+  "url": "https://zenodo.org/records/25892761",
+  "published": "2027-01-02",
+  "authors": [
+   "Wen, Jiaxu"
+  ],
+  "summary": "Results. We determine the initial spatial data, measurement precision and sample complexity required to predict a diffusively scaled spin wave in the zero-field easy-axis spin-1/2 XXZ chain at fixed finite inverse temperature. For full complex reduced density matrices on unions of at most k sliding windows of width w_L → ∞ with w_L = o(L), bounded likelihood ratios yield finite required orders (illustrated by a certified infinite-temperature cosine-train benchmark where tolerance 0.075 requires order four inside 0.2 to 1.8 times the reference state, whereas every fixed order fails without this band under the same 0.5-nat entropy budget with the same thermal mean energy) and polynomial sample costs in the system scale, separated from relative entropy at infinite temperature by a sharp convex tail transition. With total relative entropy as the sole tail constraint, allowing k to grow with L uncovers two strictly separated error plateaus 0 &lt; B₂ &lt; A for every positive budget, with window orders of √(L/w_L) between them and L/√(w_L) below B₂. Below B₂, writing m = L²/w_L, sufficiently small adversarial trace-norm error delta per reduced matrix forces order max{√(m), m/log(1/delta)",
+  "doi": "10.5281/zenodo.25892761",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "TraceWeave: Metamorphic Testing and Log Normalization for LLM-Based CI Build-Failure Diagnosis (Unified Replication Package v2)",
+  "url": "https://zenodo.org/records/25892772",
+  "published": "2027-01-02",
+  "authors": [
+   "Yin, Zixuan"
+  ],
+  "summary": "Unified STVR replication package (Version 2) containing all 26,538 SHA-256-sealed evaluations (20,712 primary, 36 superseded, 5,790 supplementary), 120 paired seals, frozen datasets across four benchmark tiers (confirm_144, real_ci_36, controlled_120, real_hist_commits_20), the executable offline CI gate and normalizer CLI (tools/traceweave_gate.py), the offline archive verifier (verify_all.py), retrospective outcome-blind budget transfer and lexical-overlap diagnostics (scripts/analyze_stvr_deep_diagnostics.py), and 270/270 verified SHA-256 checksums. Run python -B verify_all.py offline with Python 3.10+ standard library.",
+  "doi": "10.5281/zenodo.25892772",
+  "arxiv_id": null,
+  "query": "LLM benchmark",
+  "projects": {
+   "ai-saasavran": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 3,
+   "license": "cc-by-4.0"
+  }
+ }
+]

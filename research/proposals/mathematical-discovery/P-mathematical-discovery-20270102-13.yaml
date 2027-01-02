@@ -1,0 +1,40 @@
+id: P-mathematical-discovery-20270102-13
+project: mathematical-discovery
+status: proposed
+evidence_class: E
+created: '2027-01-02'
+source:
+  title: Sharp Minimum Lengths, Complete Classification, and Controlled-Controlled-Z Polarization for Multi-Logical
+    Qutrit Transversal Non-Clifford Codes
+  url: https://zenodo.org/records/25894556
+  reliability: open-dataset
+  published: '2027-01-02'
+  cited_by_count: 0
+claim:
+  text: 1,0,2,0) logical gate of external [[24,2,3]]_3 at 15.1% lower resource cost at 1% noise and double-polari
+  value: 15.1
+  unit: '%'
+  metric: resource
+opportunity_score: 7.0
+score_parts:
+  relevance: 1
+  claims: 4
+  complexity: 0
+  novelty: 0
+  reproducible: 2
+  impact: 0.0
+question: Kaynaktaki iddia (15.1 % (resource)) bizim ölçüm ortamımızda yeniden üretilebilir mi, ve SAVRAN hedefine
+  uyarlanabilir mi?
+experiment:
+  type: yeni-modul-gerekli
+  note: 'lab/experiments/modules/ altına yeni modül + config izin listesi: PR + sahibin onayı. İnternetten bulunan
+    kod çalıştırılmaz; yöntem kaynaktan okunup yeniden yazılır.'
+baseline: Kaynaktaki temel yöntem ya da laboratuvardaki mevcut klasik varyant
+success_criterion: İddia edilen 15.1 % (resource) değerinin en az yarısı, ≥ 3 tekrarda, değişim katsayısı < %10
+  ile ölçülür (aynı makinede, aynı parametre).
+failure_modes:
+- iddia yalnız kaynağın donanımına/veri setine özgü
+- temel yöntem zayıf seçilmiş (adil olmayan karşılaştırma)
+- ölçüm gürültüsü farkı örtüyor
+next_step: python -m lab hypothesis new mathematical-discovery "Sharp Minimum Lengths, Complete Classification,
+  and Controll" --source https://zenodo.org/records/25894556

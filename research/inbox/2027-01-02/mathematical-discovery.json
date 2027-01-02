@@ -1,0 +1,416 @@
+[
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Olympiad-level formal mathematical reasoning with reinforcement learning",
+  "url": "https://doi.org/10.1038/s41586-025-09833-y",
+  "published": "2025-11-12",
+  "authors": [
+   "Thomas Hubert",
+   "Rishi Mehta",
+   "Laurent Sartran",
+   "Miklós Z. Horváth",
+   "Goran Žužić",
+   "Eric Wieser",
+   "Aja Huang",
+   "Julian Schrittwieser",
+   "Yannick Schroecker",
+   "Hussain Masoom"
+  ],
+  "summary": "A long-standing goal of artificial intelligence (AI) is to build systems capable of complex reasoning in vast domains, a task epitomized by mathematics with its boundless concepts and demand for rigorous proof. Recent AI systems, often reliant on human data, typically lack the formal verification necessary to guarantee correctness. By contrast, formal languages such as Lean1 offer an interactive environment that grounds reasoning, and reinforcement learning (RL) provides a mechanism for learning in such environments. Here we present AlphaProof, an AlphaZero-inspired2 agent that learns to find formal proofs through RL by training on millions of auto-formalized problems. For the most difficult problems, it uses test-time RL, a method of generating and learning from millions of related problem variants at inference time to enable deep, problem-specific adaptation. AlphaProof substantially improves state-of-the-art results on historical mathematics competition problems. At the 2024 International Mathematical Olympiad competition, our AI system, with AlphaProof as its core reasoning engine, solved three out of the five non-geometry problems, including the competition's most difficult pr",
+  "doi": "10.1038/s41586-025-09833-y",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "cited_by_count": 529,
+   "type": "article",
+   "venue": "Nature",
+   "oa_url": "https://www.nature.com/articles/s41586-025-09833-y_reference.pdf",
+   "openalex_id": "https://openalex.org/W4416186944"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Bilinear Rank of <2,3,3> Is 15 and R_k(<3,3,3>) >= 20 over Every Field",
+  "url": "https://zenodo.org/records/25895709",
+  "published": "2027-01-02",
+  "authors": [
+   "Demin, Daniil"
+  ],
+  "summary": "We prove unconditionally that the exact bilinear rank of 2x3 by 3x3 matrix multiplication is R_k(&lt;2,3,3&gt;) = 15 over every field k of arbitrary characteristic by a short, elementary, computer-free argument. Combined with the known complex border rank 14 (Smirnov 2013; Conner-Harper-Landsberg 2019), this settles the twenty-three-year {14, 15} gap over C and Q and establishes the strict separation between border rank and exact rank for &lt;2,3,3&gt; over C. Using this exact rectangular bound, we present a self-contained, characteristic-free six-page proof that R_k(&lt;3,3,3&gt;) &gt;= 20 over every field k, improving Blaser's 2003 published lower bound of 19 over C and Q with zero computer search and zero finite-algebra casework. After ruling out rank-one inputs of support size 3 &lt;= s &lt;= 14 in a hypothetical 19-term formula, the remaining case s &gt;= 15 is excluded via a 30x30 Koszul exterior multiplication map K of nullity t &lt;= 4: for t &gt; 0 a symplectic cross-product pairing on the free rank-two module of orthogonal columns restricts extra decomposable bivectors to at most one line in all characteristics (including characteristic 2), and for t = 0 the Hilbert-Burch",
+  "doi": "10.5281/zenodo.25895709",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 3
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Per una classificazione del patrimonio tradizionale nel Satyricon: il caso di Olla sociorum male feruet (Petron. 38.13)",
+  "url": "https://zenodo.org/records/25895053",
+  "published": "2026-11-05",
+  "authors": [
+   "Luchi, Marco"
+  ],
+  "summary": "This paper presents a research project devoted to the analysis and classification of the traditional heritage found in Petronius&rsquo; Satyricon . Its aim is to demonstrate how the use of proverbial expressions is fundamental to mimesis and the linguistic characterization of the characters, while also highlighting Greek and Latin cultural continuity through the survival of these expressions in modern languages. To this end, the study adopts a philological and literary analysis of individual expressions, based on a dedicated record sheet that integrates the following paremiological dimensions: Translation: a version as faithful as possible to the original register. Context: examination of the passage in which the expression contributes to mimesis and the linguistic characterization of the characters. Typology: a taxonomy inspired by the models of Sevilla Mu&ntilde;oz and Franceschi, adapted to the classical context under the supervision of Prof. Garc&iacute;a Romero and Prof. B&eacute;rchez Casta&ntilde;o. It first distinguishes between &ldquo;paremia&rdquo; and &ldquo;phraseologism&rdquo; and then identifies the formal typology of each element. Classification: Kuusi&rsquo;s univer",
+  "doi": "10.5281/zenodo.25895053",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "presentation",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "One Normal Sample, One Population Variance: Completed-Case Warrant and the Positive-Pivot Oracle Test of the Median Anchor",
+  "url": "https://zenodo.org/records/25896051",
+  "published": "2026-12-14",
+  "authors": [
+   "Nerdrum, Hjalte"
+  ],
+  "summary": "Say statisticians A and B analyze thousands of finite samples from normal populations during their lifetimes. A always uses variance estimate f(S^2) and B always uses S^2, and at the end of their careers the population variances are oracularly revealed. Whose estimator turns out to be the better choice overall? It seems elementary, B is the winner: by the Law of Large Numbers, E[S^2] = sigma^2, and any other estimator will introduce systematic bias and inflate mean squared error. But assuming repeated trials, the LLN, and i.i.d. is in this case more than heroic, it is a mistake: there is in fact no pooling across these \"trials\" at all, there is no LLN at all, and the number of samples - \"trials\" - will never enter the estimator formulas. This is non-ergodic statistics: the repeated N = 1 problem yields unexpected yet exact mathematical solutions independent of ensemble averaging. This paper - one of two companion manuscripts introducing a formal framework for the repeated N = 1 problem - overturns the textbook consensus on S^2 for single-realization scale estimation. On the multi-population track (K to infinity, N_i = 1), it formalizes completed-case warrant and proves exact oracle",
+  "doi": "10.5281/zenodo.25896051",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 44,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "One Normal Sample, One Population Variance: A Score-Root Characterization and Bidirectional Birkhoff Analysis",
+  "url": "https://zenodo.org/records/25895261",
+  "published": "2026-12-14",
+  "authors": [
+   "Nerdrum, Hjalte"
+  ],
+  "summary": "Say statisticians A and B analyze thousands of finite samples from normal populations during their lifetimes. A always uses variance estimate f(S^2) and B always uses S^2, and at the end of their careers the population variances are oracularly revealed. Whose estimator turns out to be the better choice overall? It seems elementary, B is the winner: by the Law of Large Numbers, E[S^2] = sigma^2, and any other estimator will introduce systematic bias and inflate mean squared error. But assuming repeated trials, the LLN, and i.i.d. is in this case more than heroic, it is a mistake: there is in fact no pooling across these \"trials\" at all, there is no LLN at all, and the number of samples - \"trials\" - will never enter the estimator formulas. This is non-ergodic statistics: the repeated N = 1 problem yields unexpected yet exact mathematical solutions independent of ensemble averaging. This paper - one of two companion manuscripts introducing a formal framework for the repeated N = 1 problem - overturns the textbook consensus on S^2 for single-realization scale estimation. On the trajectory and centering track (T to infinity, N = 1), it proves that smooth score-root invariance and recipr",
+  "doi": "10.5281/zenodo.25895261",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 42,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "FusedPolySchedule: A Zero-Axiom Polynomial Charging Schedule for a Fused Cutting-Planes, Gated-Division, XOR-Pivot and Clause-Merging SAT Engine over Arbitrary CNF",
+  "url": "https://zenodo.org/records/25896344",
+  "published": "2027-01-02",
+  "authors": [
+   "Smith, Maria"
+  ],
+  "summary": "This preprint reports the next verified milestone of a formal programme to settle the classical Boolean satisfiability problem through a fused engine that combines Cutting-Planes-style integer aggregation with gated division, a dynamic modulo-two pivot side, and residual-clause merging, all over arbitrary CNF formulas rather than restricted subclasses. The milestone is a polynomial charging schedule for the fused engine, mechanically verified in Lean 4.35.0 with zero axioms: a single natural potential, namely the sum, over a finite family of tracked literal supports, of the best inequality bound currently carried on each support, plus a finite pivot budget, drops by at least one at every firing of the engine, while its initial value is capped by a fixed polynomial in the input size. Consequently every sequence of gated fused firings has polynomial length, uniformly in the strategy that chooses the firings. What is proved is the depth bound and the semantic bridges to the sealed closed-world reading; the completeness crux, that a saturated run must end in a clash or yield a satisfying assignment, is stated precisely and not claimed. All statements are mechanically verified in the Le",
+  "doi": "10.5281/zenodo.25896344",
+  "arxiv_id": null,
+  "query": "quantum computing dataset",
+  "projects": {
+   "mathematical-discovery": 2,
+   "future-technologies": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 10,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Cybergenic 2027 Preclinical 3D PDO Pre-Screen ROI and Multi-Omic QC Proof Brief (Thin Method-Level Summary)",
+  "url": "https://zenodo.org/records/25896278",
+  "published": "2027-01-02",
+  "authors": [
+   "Cybergenic Research"
+  ],
+  "summary": "Thin method-level executive proof brief summarizing Cybergenic's fragility-audited, zero-development-reuse preclinical cancer model QC benchmarks across 66+ unseen public oncology cohorts and 10 unseen 3D patient-derived organoid (PDO) repositories (WCM Pan-Cancer n=113, NCI HCMI 2025, MSK Bladder/Prostate, Endometrial 2021 n=757 / 448 paired across 15 epithelial organs, NatComm 2022 PDAC n=87, Schutte 2017 and van de Wetering 2015 CRC drug screens). Covers Pillar 23B array-free RNA-seq + WES/panel PDO normal-overgrowth detection (95.8% recall at 0.000% FPR, MCC +0.9673; 100.0% in-scope epithelial parental driver-dropout RRR at 0/367 FPR, Fisher p=1.19e-7; HCMI PURPLE purity p=2.08e-4), Pillar 23C single-assay bulk RNA-seq read-level QC (46/46 diploid-clean recall, 0/21 cancer PDO FPR), Pillars 22A/22B+C methylation+CNV (93.2% adult-GBM at 0/786 non-CNS FPR; 93.9% pure colon PDO at 0/33 adult cancer PDO FPR), six bare-RNA/functional screen QC axes, explicit negative boundaries (Axis 7 single-run drug combinations), zero-retention security, and live interactive 60-second coded testing at https://cybergenic.im/panel-qc. All internal scoring parameters, thresholds, weights, probe IDs,",
+  "doi": "10.5281/zenodo.25896278",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Local and Global Vacuum Realization of Smooth Massless Einstein–Vlasov Metrics",
+  "url": "https://zenodo.org/records/25895610",
+  "published": "2027-01-02",
+  "authors": [
+   "Wen, Jiaxu"
+  ],
+  "summary": "Results. We show that pure vacuum gravitational waves can reproduce the spacetime curvature, momentum flux, and anisotropic stresses of a smooth four-dimensional collisionless massless Einstein-Vlasov gas with no symmetry or smallness assumptions, both on a fixed local neighborhood of any interior event and globally by a single sequence on the entire underlying manifold. Locally (Theorem 1), whenever the initial third radial moment of the particle distribution is finite and smooth on a spacelike disk through an interior event, a self-contained construction produces smooth vacuum metrics on a single harmonic coordinate neighborhood converging uniformly to the target metric, with first derivatives uniformly bounded in L^4 and converging weakly in local L^2, realizing the full Vlasov stress. Globally (Theorem 2), for any smooth globally hyperbolic massless Einstein-Vlasov spacetime satisfying the same smooth finite third radial moment condition on a Cauchy surface -- permitting noncompact or nonorientable slices, gas reaching every spatial end, arbitrary duration of regular evolution, and projected caustics -- there exists a single sequence of maximal globally hyperbolic vacuum develo",
+  "doi": "10.5281/zenodo.25895610",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 37,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Date of a Capability: Artificial Intelligence and the Retrospective Judgment of Opportunity",
+  "url": "https://zenodo.org/records/25895581",
+  "published": "2027-01-02",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "On November 8, 1969, a man identifying himself as the Zodiac mailed the San Francisco Chronicle a message containing 340 symbols. An earlier communication from the same individual had been deciphered within approximately one week, and investigators initially anticipated that the new message would be understood within days. More than half a century passed before David Oranchak, Sam Blake and Jarl Van Eycke announced their discovery in December 2020. The Federal Bureau of Investigation confirmed the result on December 11. The message contained no identification of its author. Its eventual interpretation nevertheless introduced a consequential retrospective question. If the technological capacity required to obtain the result had existed before the discovery, how much earlier could someone reasonably have been expected to obtain it? The Date of a Capability: Artificial Intelligence and the Retrospective Judgment of Opportunity examines the conditions under which the subsequent demonstration of a technological capability establishes that an earlier opportunity to exercise it existed. Its governing proposition is that the history of a capability contains at least three distinguishable d",
+  "doi": "10.5281/zenodo.25895581",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "PreLiX – Prehospital Literature Index: articles and classification",
+  "url": "https://zenodo.org/records/25895300",
+  "published": "2027-01-02",
+  "authors": [
+   "Andersson, Joakim"
+  ],
+  "summary": "PreLiX ( prelix.org ) is a free index of peer-reviewed research in prehospital and emergency care, published from 2000 onwards. This dataset contains every article shown on the site at the time of the version, with bibliographic metadata from PubMed and OpenAlex and the classification PreLiX adds: relevance level, clinical area and subcategories, tags for drugs, procedures, devices, responders, populations, settings and perspectives, study type, and the quality registers and national databases each article names. Articles are found with a published PubMed search and a list of journals outside PubMed, filtered by journal quality requirements and classified by a language model against published rules. Classification is measured against a reference standard of more than 1,800 articles judged by people and independent AI models; the figures for this version are in README.md. The method is described at prelix.org/about . Abstracts are not included: they belong to the authors or publishers. A new version is published every quarter. Cite the concept DOI to refer to the dataset in general, or a version DOI to refer to the exact data you used. This version (2027-01-02): 45,781 articles publ",
+  "doi": "10.5281/zenodo.25895300",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 15,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "crossref",
+  "reliability": "indexed-publication",
+  "title": "Modified SRC process for ethane recovery from medium- and high-pressure lean natural gas",
+  "url": "https://doi.org/10.1016/j.fuel.2026.142946",
+  "published": "2027-04",
+  "authors": [
+   "Jiatong Tan",
+   "Chen Wang",
+   "Ruogan Chai",
+   "Haili Hu"
+  ],
+  "summary": "",
+  "doi": "10.1016/j.fuel.2026.142946",
+  "arxiv_id": null,
+  "query": "formal verification Lean 4 mathlib",
+  "projects": {
+   "mathematical-discovery": 2
+  },
+  "meta": {}
+ },
+ {
+  "source": "openalex",
+  "reliability": "indexed-publication",
+  "title": "Agentic AI: a comprehensive survey of architectures, applications, and future directions",
+  "url": "https://doi.org/10.1007/s10462-025-11422-4",
+  "published": "2025-11-14",
+  "authors": [
+   "Mohamad Abou Ali",
+   "Fadi Dornaika",
+   "Jinan Charafeddine"
+  ],
+  "summary": "Agentic AI represents a transformative shift in artificial intelligence, but its rapid advancement has led to a fragmented understanding, often conflating modern neural systems with outdated symbolic models—a practice known as conceptual retrofitting. This survey cuts through this confusion by introducing a novel dual-paradigm framework that categorizes agentic systems into two distinct lineages: the symbolic/classical (relying on algorithmic planning and persistent state) and the neural/generative (leveraging stochastic generation and prompt-driven orchestration). Through a systematic PRISMA-based review of 90 studies (2018–2025), we provide a comprehensive analysis structured around this framework across three dimensions: (1) the theoretical foundations and architectural principles defining each paradigm; (2) domain-specific implementations in healthcare, finance, and robotics, demonstrating how application constraints dictate paradigm selection; and (3) paradigm-specific ethical and governance challenges, revealing divergent risks and mitigation strategies. Our analysis reveals that the choice of paradigm is strategic: symbolic systems dominate safety-critical domains (e.g., hea",
+  "doi": "10.1007/s10462-025-11422-4",
+  "arxiv_id": null,
+  "query": "automated theorem proving",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "cited_by_count": 552,
+   "type": "article",
+   "venue": "Artificial Intelligence Review",
+   "oa_url": "https://link.springer.com/content/pdf/10.1007/s10462-025-11422-4.pdf",
+   "openalex_id": "https://openalex.org/W4416209823"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "lanky",
+  "url": "https://zenodo.org/records/25895985",
+  "published": "2027-01-02",
+  "authors": [
+   "Wei, Xiaoyu"
+  ],
+  "summary": "Write mathematics as Python and run it. Statements are tested, decided or proved, and the answer says which.",
+  "doi": "10.5281/zenodo.25895985",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 36,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Sharp Minimum Lengths, Complete Classification, and Controlled-Controlled-Z Polarization for Multi-Logical Qutrit Transversal Non-Clifford Codes",
+  "url": "https://zenodo.org/records/25894556",
+  "published": "2027-01-02",
+  "authors": [
+   "Shu, Chaoxi",
+   "Zhang, Meng",
+   "Cai, Xintian",
+   "Peng, Qing"
+  ],
+  "summary": "Distilling multiple qutrit magic states per block lowers space overhead, yet minimum lengths for distance-three qutrit codes with a transversal non-Clifford gate remained unknown beyond one logical qutrit. The transversal Singleton bound permits lengths 10 and 12, far below doubling constructions of lengths 27 and 35. Combining a componentwise Schur-square bound (co-attributed to Mirandola and Zemor, 2015, and Prakash, 2026), projective-plane exclusions, pigeonhole compression, and cross-checked reverse-projection exhaustion, we prove the exact minima N_min(2, d_Z ≥ 3, 3) = 21 and N_min(3, d_Z ≥ 3, 3) = 24. At length 21, all 960 projective two-spaces form four monomial classes. Class 1 delivers two separable U magic states with zero Pauli correction, while Class 2 matches the exact (1,0,2,0) logical gate of external [[24,2,3]]_3 at 15.1% lower resource cost at 1% noise and double-polarizes to CCZ_3. At length 24, one Pauli gate Z_12^{-1} cancels every mod-9 phase error (collapsing 1,458/2,187 mismatches to 0/2,187). All optimal codes are benchmarked against external [[24,2,3]]_3, [[27,2,3]]_3, and [[35,3,3]]_3 baselines under identical Z-twirled noise with exact rational root brack",
+  "doi": "10.5281/zenodo.25894556",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Limits of a Maker's Testimony: Artificial Intelligence and the Authority to Explain What One Has Made",
+  "url": "https://zenodo.org/records/25895763",
+  "published": "2027-01-02",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "In November 2019, a software entrepreneur reported that he and his wife had applied for the Apple Card and received substantially different credit limits despite filing their taxes jointly. His limit was 20 times hers. Apple co-founder Steve Wozniak subsequently described a similar experience involving his own marriage. Carey Halio, chief executive of Goldman Sachs Bank USA, the institution responsible for the lending decisions, stated that the bank did not know applicants' gender or marital status when they applied. She also stated that its credit decisions were not based upon gender. Both statements could have been entirely accurate. Establishing the first, however, would leave an important question concerning the evidence required to establish the second. The Limits of a Maker&rsquo;s Testimony: Artificial Intelligence and the Authority to Explain What One Has Made examines the extent to which the people responsible for developing an artificial intelligence system possess the authority to explain its behavior. Its governing proposition is that a maker's knowledge of her intentions, her knowledge of the arrangements through which a system was constructed and her knowledge of the ",
+  "doi": "10.5281/zenodo.25895763",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Equal Angular Energies, Opposite Conversion of Gravitational and Electromagnetic Waves",
+  "url": "https://zenodo.org/records/25895593",
+  "published": "2027-01-02",
+  "authors": [
+   "Wen, Jiaxu"
+  ],
+  "summary": "Results. We show that two families of exact Einstein-Maxwell solutions can share the same limiting spacetime geometry, the same resolved electromagnetic field, and the same incoming polarization covariance in each sector separately, yet convert high-frequency energy between gravitational and electromagnetic waves in opposite directions. The datum that resolves this ambiguity is the real cross-sector covariance between a gravitational wave and an electromagnetic wave propagating on the same null ray. Without imposing a coordinate gauge, a single-wavelength ansatz, or second-derivative bounds, we prove that for any sequence of smooth Einstein-Maxwell or Einstein-massless scalar solutions with locally uniform metric convergence to a smooth limit, distributional field convergence, and local L^p bounds on metric gradients and fields for p &gt; 3, the full real joint covariance obeys a closed linear matrix transport equation along null geodesics. Its total energy trace streams collisionlessly and sources the limiting Einstein equation, while in Einstein-Maxwell the resolved transverse field generates reversible cross-sector rotation; four real scalar observables form a closed rotation sy",
+  "doi": "10.5281/zenodo.25895593",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Burden of Comparability: Artificial Intelligence and the Cost of Preserving an Earlier Classification",
+  "url": "https://zenodo.org/records/25895497",
+  "published": "2027-01-02",
+  "authors": [
+   "Cary, Alexandra"
+  ],
+  "summary": "On October 1, 2015, hospitals across the United States changed the classification system used to record patient diagnoses. A patient admitted with coronary artery disease could remain in precisely the same physical condition overnight while the code representing that condition changed substantially. One Boston investigation identified 414.00 under the earlier classification and I25.1 under its successor. The revised edition of the International Classification of Diseases permitted greater descriptive specificity and addressed limitations in the earlier system. For predictive programs trained on historical hospital records, however, the disappearance of familiar diagnostic codes introduced a different problem. In a subsequent experiment, one model trained to identify patients at risk of developing sepsis deteriorated until its ability to distinguish between a patient who would develop the condition and one who would not barely exceeded chance. The Burden of Comparability: Artificial Intelligence and the Cost of Preserving an Earlier Classification examines the distribution of responsibility for maintaining the comparability of records when institutions revise the categories upon whi",
+  "doi": "10.5281/zenodo.25895497",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The Faithful Oath: French Grand Orient Political & Doctrinal Influence",
+  "url": "https://zenodo.org/records/25895543",
+  "published": "2027-01-02",
+  "authors": [
+   "s0lydman"
+  ],
+  "summary": "&nbsp; The Faithful Oath Republican duty, Anderson&rsquo;s Constitution, and the Union Chain: faith as the recognition of finite agency before an infinite ideal. The core synthesis is this: the Republican oath and Anderson&rsquo;s Constitution both bind finite agents to an infinite ideal, but they do so differently. The Republican oath binds the citizen to the universal claims of liberty, equality, and fraternity; Anderson&rsquo;s Constitution binds the Mason to a shared moral minimum. When faith is removed from the latter, the gap between the finite agent and the infinite duty is no longer acknowledged. What remains is not a purer universalism, but a corruptible antinomy: the agent claims the infinite ideal while refusing the limits that make it livable. The antinomy between the two oaths The Republican oath is addressed to the people and to the future. It promises a society that no single generation can fully realize. The Andersonian oath is addressed to the Fraternity and to the tradition. It promises a moral unity that no single lodge can fully embody. Both are therefore oaths of participation, not of possession. The citizen does not own the Republic; the Mason does not own the",
+  "doi": "10.5281/zenodo.25895543",
+  "arxiv_id": null,
+  "query": "formal proof dataset",
+  "projects": {
+   "mathematical-discovery": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 30,
+   "license": "cc-by-4.0"
+  }
+ }
+]

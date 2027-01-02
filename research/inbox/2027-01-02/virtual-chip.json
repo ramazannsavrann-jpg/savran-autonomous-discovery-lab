@@ -1,0 +1,449 @@
+[
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Design and Implementation of Logic Gates using Artificial Neural Networks on FPGA",
+  "url": "https://zenodo.org/records/25894440",
+  "published": "2017-10-31",
+  "authors": [
+   "Madela, Bharath Rao",
+   "Sai, V. Yaswanth Siva"
+  ],
+  "summary": "In this paper, a hardware implementation of artificial neural networks and implementation of logic gates using artificial neural networks on Field Programmable Gate Arrays (FPGA) is presented. A digital system architecture for feed forward multilayer neural network is realized. The parallel structure of a neural network makes it potentially fast for the computation of certain tasks that makes a neural network well suited for implementation in VLSI technology. Then logic gates are implemented using Feed Forward Neural Network. FPGA has been used to reduce the unit neuron hardware by designing the activation function inside the neuron without the need of lookup tables. The whole design is realized using Verilog HDL and is implemented on FPGA.",
+  "doi": "10.5281/zenodo.25894440",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 4
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Replication Data and Code: Looking Back at \"Estimating the Helpfulness and Economic Impact of Product Reviews\": A 2027 Retrospective and Clean Unseen-Product Benchmark",
+  "url": "https://zenodo.org/records/25873651",
+  "published": "2027-01-01",
+  "authors": [
+   "Ipeirotis, Panos"
+  ],
+  "summary": "Clean, variant-deduplicated single-review dataset ( N = 6,467 Amazon reviews with at least five helpfulness votes across 370 products in Audio &amp; Video, Digital Cameras, and DVDs) and Python replication scripts accompanying the January 2027 retrospective paper Looking Back at \"Estimating the Helpfulness and Economic Impact of Product Reviews\": A 2027 Retrospective and Clean Unseen-Product Benchmark by Panos Ipeirotis, revisiting Anindya Ghose and Panagiotis G. Ipeirotis ( IEEE Transactions on Knowledge and Data Engineering , 23(10), 1498&ndash;1512, 2011). Contents: (1) data/clean_helpfulness_reviews.csv.gz : deduplicated single-review benchmark with full review text and all original 2008 covariates; (2) code/01_extract_from_raw_archives.py : deterministic extraction and Amazon variant-syndication deduplication pipeline from the original public crawl archives; (3) code/02_run_econometrics_and_ml.py : within-ASIN fixed-effects helpfulness regressions (2008 readability/spellcheck and probabilistic character-perplexity/SLOR specifications), 5-fold unseen-ASIN Random Forest and LightGBM benchmarks, and 7-day sales-rank mean-reversion diagnostics; (4) code/03_modern_embeddings_extens",
+  "doi": "10.5281/zenodo.25873651",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Simulation Data for Execution-Aware Predictive Traffic Control for a Roadside Agent Managing Multiple Intersections",
+  "url": "https://zenodo.org/records/25894729",
+  "published": "2027-01-02",
+  "authors": [
+   "Zhou, Xingshan"
+  ],
+  "summary": "This dataset accompanies the study &ldquo;Execution-Aware Predictive Traffic Control for a Roadside Agent Managing Multiple Intersections.&rdquo; It contains 22 CSV tables derived from SUMO 1.25.0 simulations across three urban road networks in China (Xiongan, Yuelu, and Wen County) under five traffic conditions. The dataset covers 480 matched departure schedules for the main evaluation and 384 additional schedules for localized blockage experiments. It includes traffic demand and event configurations, comparative traffic control results, component ablation studies, cross-network transfer evaluations, regional request decisions, prediction feedback measurements, and closed-loop computational latency distributions. The accompanying README describes the experimental design, variable definitions, measurement units, and aggregation procedures. A manifest provides file sizes, row counts, and SHA-256 checksums to facilitate data verification and reuse. ChatGPT and Codex (OpenAI) assisted with the development of simulation and analysis code, data organization, and preparation of the accompanying documentation. The reported measurements were obtained from SUMO simulations and execution log",
+  "doi": "10.5281/zenodo.25894729",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 2
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "mmWave Human/Non-Human Radar Dataset Video Recordings",
+  "url": "https://zenodo.org/records/25867463",
+  "published": "2027",
+  "authors": [
+   "Yadav, Satyapreet Singh",
+   "Krishna, Adithya",
+   "Kumar, Sneha Vinoth",
+   "Tensingh, Samuel",
+   "H, Shankaranarayanan",
+   "Sanghvi, Hetul",
+   "Seelamantula, Chandra Sekhar",
+   "Thakur, Chetan Singh"
+  ],
+  "summary": "This restricted record contains the mosaicked reference videos used to annotate the mmWave Human/Non-Human Radar Dataset: https://doi.org/10.5281/zenodo.25592648 It contains 6,756 video clips, one for each radar recording, with matching recording identifiers. Each clip is about 10 s long (640 x 480 pixels, 30 frames per second, no audio). The radar data, annotations and documentation are openly available in the main record and can be used without these videos. &nbsp;Every frame has been mosaicked in 8-pixel blocks to obscure faces, screens and documents.&nbsp; Access may be given to researchers who need the videos to interpret or verify the radar annotations. Requests should state the applicant's name, affiliation, institutional email address and purpose, and explain why the radar data and labels alone are not sufficient. Please contact the below email address for access request: satyapreets@iisc.ac.in, csthakur@iisc.ac.in",
+  "doi": "10.5281/zenodo.25867463",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "video",
+   "downloads": 0,
+   "license": null
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "mmWave Human/Non-Human Radar Dataset",
+  "url": "https://zenodo.org/records/25592648",
+  "published": "2027",
+  "authors": [
+   "Yadav, Satyapreet Singh",
+   "Krishna, Adithya",
+   "Kumar, Sneha Vinoth",
+   "Tensingh, Samuel",
+   "H, Shankaranarayanan",
+   "Sanghvi, Hetul",
+   "Seelamantula, Chandra Sekhar",
+   "Thakur, Chetan Singh"
+  ],
+  "summary": "Raw 60 GHz FMCW radar captures of human presence and non-human clutter&nbsp;motion, recorded in seven distinct indoor spaces across ten capture&nbsp;sessions, with window-level presence and motion labels. 6,756 recordings of&nbsp;9.6 s each (approximately 18.0 hours of radar), of which 6,460 carry&nbsp;validated labels across 17,258 annotated 6.4 s windows. Four of the six test&nbsp;sessions were recorded in rooms that appear in no training session,&nbsp;supporting a strict room-disjoint evaluation of cross-room transfer.",
+  "doi": "10.5281/zenodo.25592648",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Data and code for \"When do shared pass identifiers change a benchmark decision? Exact guarantees under workload shifts and incomplete matching\"",
+  "url": "https://zenodo.org/records/25891308",
+  "published": "2027-01-02",
+  "authors": [
+   "Uludağ, Fatih"
+  ],
+  "summary": "This dataset and computational reproducibility package accompanies the research article &ldquo;When do shared pass identifiers change a benchmark decision? Exact guarantees under workload shifts and incomplete matching&rdquo;. The repository contains 300 archived Apache Spark execution measurements covering Apache Iceberg, Apache Hudi and Delta Lake, twenty SQL query definitions, sixty performance summaries, nine update attempts, 200 paired SQLite timing measurements and computational results from 4,800 simulated benchmark archives. The package provides Python implementations of assignment-based optimization, workload sensitivity analysis, mathematical decision certification and numerical verification procedures. The archived analyses can be reproduced locally without access to Google Cloud services. The original cloud warehouse, complete infrastructure logs and query result sets are unavailable. The original benchmark measurements were supported by the Google Cloud Research Credits Program. Research data, documentation and original figures are distributed under CC BY 4.0. Original research software is distributed under the MIT License. See LICENSES_V6.txt for component-specific li",
+  "doi": "10.5281/zenodo.25891308",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A C++17 Thread Pool for High-Performance Scientific Computing",
+  "url": "https://zenodo.org/records/25891167",
+  "published": "2027-01-02",
+  "authors": [
+   "Shoshany, Barak"
+  ],
+  "summary": "v6.0.0 (2027-01-02) A major new release with numerous new features, improvements, bug fixes, and performance optimizations! Please note that code written using previous releases may need to be modified to work with the new release. The changes needed to migrate to the new API are explicitly indicated below for your convenience. Performance improvements: Tasks are now stored in a new internal class, BS::tp_detail::any_task . Callable objects up to 56 bytes are stored inline, inside the task queue itself, avoiding heap allocations. This includes all the tasks created by the block, loop, and sequence functions, the tasks created by submit_task() for callable objects of up to 32 bytes, and most lambdas. std::move_only_function is no longer used, and its polyfill (introduced in v5.1.0) has been removed. In benchmarks, submitting and executing tasks up to 56 bytes is now roughly up to 2x faster. The pool no longer uses std::jthread , std::stop_token , and std::condition_variable_any in C++20 and C++23. The library started using them in v5.0.0 for improved safety, but I've discovered that this caused a performance regression, since the stop token mechanism incurs a large overhead. The poo",
+  "doi": "10.5281/zenodo.25891167",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 549,
+   "license": "mit-license"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "A Comment on Ricci-Cubic Holographic Dark Energy: Phase Space, Structure Growth, and the Radiation Era",
+  "url": "https://zenodo.org/records/25889829",
+  "published": "2027-01-02",
+  "authors": [
+   "doucette, doug"
+  ],
+  "summary": "This comment examines the exact dynamical-systems treatment of the Ricci-cubic holographic dark-energy model given by Ranjit, Rudra and Kundu. Their two fixed points are confirmed, but five interpretive and quantitative corrections follow. The system is strictly one-dimensional. The second variable used in the published reduction is conserved by the constraint and does not generate additional dynamics; the vanishing eigenvalue at each fixed point points off the physical surface rather than along it. The growth rate of the unstable matter-era fixed point is smaller than stated: at the authors&rsquo; benchmark it equals 4.107 rather than 4.928, because a factor arising from the response of the dark-energy density was omitted. Direct integration confirms the corrected value. The published table of structure growth shows a mild enhancement relative to the standard model, reaching 2.8 percent when the two models are normalized to the same present amplitude and larger still when they are matched in the early matter era. The text&rsquo;s claim of a 4-to-7-percent suppression therefore has the wrong sign. Because dark energy fades rapidly toward the past, matter dominates longer and fluctu",
+  "doi": "10.5281/zenodo.25889829",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "abhiTronix/Orthotile: Orthotile v0.4.0",
+  "url": "https://zenodo.org/records/25889383",
+  "published": "2027-01-02",
+  "authors": [
+   "Abhishek Thakur"
+  ],
+  "summary": "Added Overlapping tiles: generate_tiles(tile_dimensions=512, overlap=64) . When stitching, each tile gives up half the overlap on the sides that face other tiles, so seams are away from the tile edges. The default is 0, which gives the same files as before. Documentation with a quick start that runs as it is, guides, an API page, and a benchmark against SAHI that you can run yourself. A logo, a banner and a demo, made from public domain aerial photos. Changed Stitcher raises a ValueError if the tile positions don't match the tile size and overlap. Before, it saved a wrong image. The README is shorter. Details moved to the documentation.",
+  "doi": "10.5281/zenodo.25889383",
+  "arxiv_id": null,
+  "query": "FPGA benchmark",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "software",
+   "downloads": 0,
+   "license": "apache2.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Motion event framing in learner English across proficiency levels: Processed summary data and R scripts",
+  "url": "https://zenodo.org/records/25895185",
+  "published": "2027-01-02",
+  "authors": [
+   "Anonymous"
+  ],
+  "summary": "This repository contains the processed dataset and R code accompanying the study \"Self-motion event framing in learner English across proficiency levels: A corpus-based study of L1 typological influence\". The dataset comprises 102,847 candidate expressions extracted from the EFCAMDAT Cleaned_Subcorpus, including 50,452 self-motion expressions retained for analysis across four L1 backgrounds (French, Spanish, German, and Russian) and five CEFR levels (A1&ndash;C1). The R script reproduces the statistical analyses, tables, and figure reported in the study. Original learner texts are not redistributed.",
+  "doi": "10.5281/zenodo.25895185",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Estimating the one-step kinetic energy loss of a flow solver at zero molecular viscosity: energy budgets and scaled restarts",
+  "url": "https://zenodo.org/records/25894800",
+  "published": "2027-01-02",
+  "authors": [
+   "Park, Hyojin",
+   "Choi, Hoan-Suk",
+   "Yoo, Nam-Hyun",
+   "Yang, Jinhong"
+  ],
+  "summary": "This dataset accompanies the study &ldquo;Estimating the one-step kinetic energy loss of a flow solver at zero molecular viscosity: energy budgets and scaled restarts&rdquo;. It compares a viscous-step energy budget with a direct restart from the same field at zero molecular viscosity and tests estimates obtained from positive viscosities. Version 1.6.0 adds the leading term of the forward energy budget evaluated at twelve saved or reconstructed Taylor&ndash;Green vortex fields. The comparison covers eight rotational schemes and three time steps. It also adds forward budgets for 15 stored vortex states with WALE, each tested with two combinations of convection scheme and time step. Both analyses reuse the recorded one-step losses and direct references. They are retrospective comparisons. Forward_budget.zip contains the fields, operator evaluations, independent checks in physical and Fourier space, exact arithmetic tests, results for individual cases, and the final figures and plotting scripts for the article and its supplement. This archive alone is sufficient to reproduce the added analyses and the twelve figures on a CPU. The 37 data and software files from version 1.5.0 are reta",
+  "doi": "10.5281/zenodo.25894800",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 69,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dataset for: An Integrated AI Framework for Targeted Depression Drug Discovery: Leveraging Cheminformatics and Genomics",
+  "url": "https://zenodo.org/records/25894928",
+  "published": "2027-01-02",
+  "authors": [
+   "Miloudi, Ahmed"
+  ],
+  "summary": "This dataset supports the findings of the manuscript titled: \"An Integrated AI Framework for Targeted Depression Drug Discovery: Leveraging Cheminformatics and Genomics\". This compressed archive (.zip) contains the key datasets generated and analysed during the study. The files include: Processed Bioactivity Data: The curated dataset derived from the ChEMBL database, including compound IDs, SMILES strings, and calculated pIC50 values used for model training. Molecular Descriptors Matrix: The final feature matrix containing the 1875 molecular descriptors computed using PaDEL-Descriptor for each compound. GWAS-derived Target List: The list of prioritized gene targets identified from the analysis of public Genome-Wide Association Study (GWAS) summary statistics. Final Candidate Compounds List: The prioritized list of candidate molecules linking potent compounds (predicted by the DNN model) to genetically relevant targets. The purpose of this data deposit is to ensure full reproducibility of our computational experiments and to provide a valuable resource for the scientific community. The primary raw data was sourced from ChEMBL and the Psychiatric Genomics Consortium (PGC).",
+  "doi": "10.5281/zenodo.25894928",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 317,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Photovoltaic shading monitoring: paired power references, alarm calibration and energy deficit calculations",
+  "url": "https://zenodo.org/records/25895067",
+  "published": "2027-01-02",
+  "authors": [
+   "Hu, Jiaming"
+  ],
+  "summary": "This dataset supports the study &ldquo;Environmental Reference Correction and Alarm Calibration for Photovoltaic Shading Monitoring&rdquo;. It contains processed measurements from a rooftop photovoltaic plant on La R&eacute;union, paired predictions before and after environmental correction, calibration and evaluation date resamples, and tables of alarm rates and reference-relative energy deficits. Python scripts reproduce key checks using frozen neural predictions. The archive also includes inputs and verification scripts for the irradiance and temperature benchmarks. The underlying measurements are from Graillet et al., version 3 (https://doi.org/10.5281/zenodo.7828879). The original model and code release is available separately at https://doi.org/10.5281/zenodo.23342783.",
+  "doi": "10.5281/zenodo.25895067",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Zinc and magnesium losses in laser powder bed fusion of aluminium alloys: data and code",
+  "url": "https://zenodo.org/records/25894260",
+  "published": "2027-01-02",
+  "authors": [
+   "aourag, hafid"
+  ],
+  "summary": "This dataset contains published zinc and magnesium contents of powders and parts for aluminium alloys processed by laser powder bed fusion (LPBF), with the code used in the associated article, \"Zinc and magnesium losses in laser powder bed fusion of aluminium alloys: absolute losses transfer poorly between studies, but the two losses are correlated\". The main table contains 100 conditions in 27 series taken from the literature, with the method of analysis, a quality class, the source and, when published, the laser power, scan speed, hatch spacing, layer thickness and plate temperature. The copper content is also given when available. Two studies found after the main calculations are supplied in a separate file (third check). The deposit also contains the errors obtained when each study is excluded in turn, the solidification paths of 7075 and the corresponding Kou cracking index, the protocol of the second check, the dated working files, the result files, the figures and the Python scripts. The scripts recalculate Tables 2 to 4, the errors of Table 1 and Figs. 1 to 7 of the article. The compositions were taken from published tables, texts and figures. No new experiment was performe",
+  "doi": "10.5281/zenodo.25894260",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "The 2027 State of Public PDF Accessibility & Remediation Economics: Empirical Benchmarks, Dual-Standard Compliance & Institutional TCO",
+  "url": "https://zenodo.org/records/25894887",
+  "published": "2027-01-02",
+  "authors": [
+   "Yang, Shuo"
+  ],
+  "summary": "Companion 24-page Swiss editorial industry, regulatory, and Total Cost of Ownership (TCO) report translating the empirical benchmarks of The Fake-Green Compliance Gap (Preprint DOI: 10.5281/zenodo.25894885 ; Open Dataset Concept DOI: 10.5281/zenodo.25660456 ) into executive decision frameworks. Covers the verified 2026–2028 transatlantic enforcement calendar (U.S. DOJ ADA Title II 91 FR 20902, HHS Section 504 91 FR 25496, EU EAA, Germany BFSG &amp; E-Rechnung, France RGAA/ARCOM/Factur-X, UK PSBAR, Canada SOR/2025-255), six genuine remediation archetypes with transparent trade-offs, a four-archetype all-in Year-1 TCO model incorporating risk-stratified Track 2 human QA budgets (1.4x–27.3x compression), ±40% global demand sensitivity, and practitioner playbooks. Bundled with complete WCAG-accessible Markdown, structured JSON, and llms.txt agent-first mirrors.",
+  "doi": "10.5281/zenodo.25894887",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "publication",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Launch records of 75 orbital rockets, 2001 to 2026, scored and ranked (Data Settles It, Episode 41)",
+  "url": "https://zenodo.org/records/25894747",
+  "published": "2027-01-02",
+  "authors": [
+   "Data Settles It Lab"
+  ],
+  "summary": "Whose rockets have the best and worst launch records this century? This dataset scores 75 rockets on every orbital launch from 1 January 2001 to 28 December 2026. Each needs at least five launches. The score is 100 × (successes + 1) ÷ (launches + 2). The files include both tens, all 3,039 counted launches with the catalogue&#x27;s own code and how we counted it, tests under other rules and disputed launches, the 48 rockets left out, a comparison with a second source and a script that rebuilds the tables. A launch record is not a prediction, and it is not a measure of crew safety. Iranian counts are disputed. Two launches that the catalogue lists as successes count as failures here, by its own scoring scale. The tests show the result without that choice. Adapted from GCAT (J. McDowell, planet4589.org/space/gcat), CC BY 4.0. Its author has not endorsed this work.",
+  "doi": "10.5281/zenodo.25894747",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Letrozole plus human menopausal gonadotropin versus clomiphene citrate plus human menopausal gonadotropin for ovarian stimulation in intrauterine insemination among ovulatory non-PCOS infertile women: a systematic review, head-to-head meta-analysis and network meta-analysis",
+  "url": "https://zenodo.org/records/25894658",
+  "published": "2027-01-02",
+  "authors": [
+   "xuhui yang",
+   "yuanfei wu",
+   "feng he",
+   "xiqian zhang"
+  ],
+  "summary": "Version V6.3 of the replication package for the final Journal of Evidence-Based Medicine submission (V8 manuscript): \"Letrozole plus human menopausal gonadotropin versus clomiphene citrate plus human menopausal gonadotropin for ovarian stimulation in intrauterine insemination among ovulatory non-PCOS infertile women: a systematic review, head-to-head meta-analysis and network meta-analysis\". The package contains 6 main tables, 12 main figures and Supporting Figure S1 (ROBINS-I traffic-light plot) supplied as 13 separately submitted 300-dpi RGB TIFF files, 96 unique included bibliographic records (109 study entries; 101 references), four mutually exclusive prespecified frameworks (M_PER, M_CYC, S_PER, S_CYC; 1,314 arm-level records: 203 / 30 / 193 / 888), RoB 2 (31 unique candidate randomized records: 7 low, 21 some concerns, 3 high; 28 included), ROBINS-I (253 non-randomized assessments), cleaned datasets, results.json, summary.csv, complete Python/NumPy analysis and figure-generation scripts, search strategy, PRISMA 2020 checklist, Supporting Tables S1 and S3-S6, the JEBM cover letter, README.txt and MD5 CHECKSUMS.txt. Search dates: 1 September-10 December 2026. PROSPERO CRD420261",
+  "doi": "10.5281/zenodo.25894658",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Widely-targeted UPLC-MS/MS metabolomics profiles of Moringa oleifera root, leaf and seed",
+  "url": "https://zenodo.org/records/25894637",
+  "published": "2027-01-02",
+  "authors": [
+   "Xiao, Mingxia",
+   "Ren, Baolan",
+   "Wang, Leng",
+   "Zhao, Chunpan",
+   "Long, Jiming",
+   "Ma, Zhiliang",
+   "Li, Haiquan",
+   "Zhang, Zubing",
+   "Gao, Baocai"
+  ],
+  "summary": "This dataset provides processed widely-targeted UPLC-MS/MS (MRM) metabolomics data comparing root, leaf and seed tissues of Moringa oleifera. It includes the peak area matrix (3396 features across 9 samples and 3 pooled quality control samples), full metabolite and database annotation, pairwise differential statistics (Root vs Leaf, Root vs Seed, Leaf vs Seed), quality control metrics and analytical methods. The data support the study of bioactive constituents, antioxidant activity, antibacterial effects and bacterial membrane damage by extracts of the three tissues. Raw instrument files were not provided under the commercial service agreement. This revised version replaces Supplementary_Data_Package_1228.zip with Analysis_code_20270101.zip (596 entries), the consolidated analysis code archive shared with the molecular-dynamics record, containing MD processing scripts, FBA model inputs and scripts, and network-pharmacology and docking scripts and outputs. The original processed peak-area data, annotations and statistical outputs are retained. Supplementary Figure 13 is also provided as a standalone file. Version 3 is openly available.",
+  "doi": "10.5281/zenodo.25894637",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 6929,
+   "license": "cc-by-4.0"
+  }
+ },
+ {
+  "source": "zenodo",
+  "reliability": "open-dataset",
+  "title": "Dual-objective screening of hydrogen-donor solvents and experimental evaluation in coal modification",
+  "url": "https://zenodo.org/records/25892908",
+  "published": "2027-07-01",
+  "authors": [
+   "liu, xudong"
+  ],
+  "summary": "This dataset contains molecular descriptors, bond dissociation enthalpy (BDE), theoretical hydrogen-donating capacity (HDC) of hydrogen-donor solvents used in the machine learning model, together with the prediction results of the optimal models.",
+  "doi": "10.5281/zenodo.25892908",
+  "arxiv_id": null,
+  "query": "RTL dataset",
+  "projects": {
+   "virtual-chip": 1
+  },
+  "meta": {
+   "resource_type": "dataset",
+   "downloads": 0,
+   "license": "cc-by-4.0"
+  }
+ }
+]
